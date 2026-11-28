@@ -592,8 +592,8 @@ window.FR_SEARCH_INDEX = [
         "title":  "Accounting and Reporting of Financial Instruments",
         "subtitle":  "CA Final Financial Reporting (Paper 1) Syllabus",
         "url":  "../final/fr/financial_instruments.html",
-        "keywords":  "accounting and reporting of financial instruments chapter 11 ind as 32 ind as 109 ind as 107 financial instruments classification measurement amortised cost fvtoci fvtpl compound instruments split accounting sppi test business model expected credit loss ecl hedge accounting derivatives embedded comprehensive 7 units covering financial assets \u0026 liabilities, sppi test \u0026 business model test, compound instruments, embedded derivatives, derecognition, expected credit loss (ecl 3-stage model), and hedge accounting.",
-        "summary":  "Comprehensive 7 Units covering Financial Assets \u0026 Liabilities, SPPI Test \u0026 Business Model Test, Compound Instruments, Embedded Derivatives, Derecognition, Expected Credit Loss (ECL 3-Stage Model), and Hedge Accounting."
+        "keywords":  "accounting and reporting of financial instruments chapter 11 ind as 32 ind as 109 ind as 107 financial instruments classification measurement amortised cost fvtoci fvtpl compound instruments split accounting fccb carve out sppi test business model expected credit loss ecl 3-stage model hedge accounting derivatives embedded derecognition 10 percent test debt equity swap tata capital reliance 22 mcqs tyk",
+        "summary":  "• Units 1-2: Scope, BM & SPPI Tests, EIR, Off-Market Loans, 6 Reclassification Cases & 3-Stage ECL • Units 3-4: Ind AS 32 Equity/Liability, Puttable Exception, FCCB Carve-Out, Compound Split, Offsetting, Derivatives & Embedded FX • Units 5-7: Derecognition, 10% FL Test, Hedges, Ind AS 107 Disclosures, Tata Capital & Reliance Extracts, Solved TYK Q1-Q7 & 22 Topic MCQs."
     },
     {
         "type":  "chapter",
@@ -797,27 +797,67 @@ window.FR_SEARCH_INDEX = [
     },
     {
         "type":  "section",
-        "title":  "Ind AS 109: Financial Instruments (Recognition \u0026 Measurement)",
+        "title":  "Ch 11 Unit 1: Scope, FA/FL/Equity Definitions & Own-Use Contracts",
+        "subtitle":  "Chapter 11: Accounting and Reporting of Financial Instruments",
+        "url":  "../final/fr/financial_instruments.html#u1-scope",
+        "keywords":  "financial asset financial liability equity contract own use net settlement scope exclusions proposed dividend deposit perpetual bond target ccps",
+        "summary":  "Definitions of Financial Asset, Financial Liability, and Equity Instrument, 11-row scope exclusion matrix (Ind AS 109/32/107), and own-use vs net settlement criteria."
+    },
+    {
+        "type":  "section",
+        "title":  "Ind AS 109: Classification, Measurement, EIR, Reclassification & ECL",
         "subtitle":  "Chapter 11: Accounting and Reporting of Financial Instruments",
         "url":  "../final/fr/financial_instruments.html#indas109",
-        "keywords":  "ind as 109 financial instruments classification amortized cost fvtoci fvtpl business model test sppi test solely payments of principal and interest expected credit loss ecl 3-stage model derivatives embedded derivatives hedge accounting",
-        "summary":  "Classification of financial assets based on Business Model and SPPI tests into Amortized Cost, FVTOCI, or FVTPL. Expected Credit Loss (ECL) staging (12-month vs lifetime), and hedge accounting."
+        "keywords":  "ind as 109 financial instruments classification amortized cost fvtoci fvtpl business model test sppi test negative compensation eir off market loans reclassification 6 cases expected credit loss ecl 3-stage model provision matrix",
+        "summary":  "BM & SPPI tests, EIR & off-market deposits/parent-sub loans, all 6 asset reclassification cases, and General 3-Stage / Simplified / POCI Expected Credit Loss (ECL) models."
     },
     {
         "type":  "section",
-        "title":  "Ind AS 32: Financial Instruments: Presentation",
+        "title":  "Ind AS 32: Equity vs. Liability, Puttable Exception, FCCB & Compound Split",
         "subtitle":  "Chapter 11: Accounting and Reporting of Financial Instruments",
         "url":  "../final/fr/financial_instruments.html#indas32",
-        "keywords":  "ind as 32 financial instruments presentation equity vs liability contractual obligation compound financial instruments split accounting convertible debentures treasury shares offsetting",
-        "summary":  "Classification of financial instruments as liability or equity based on contractual obligation to deliver cash. Compound instruments (convertible bonds) split accounting into debt and equity."
+        "keywords":  "ind as 32 financial instruments presentation equity vs liability puttable exception 6 rules fixed for fixed fccb carve out compound financial instruments split accounting early repurchase treasury shares offsetting",
+        "summary":  "Puttable 6-condition exception, Fixed-for-Fixed 4-row matrix, Ind AS 32.11(b)(ii) FCCB carve-out, compound residual split & early extinguishment, treasury shares, and offsetting criteria."
     },
     {
         "type":  "section",
-        "title":  "Ind AS 107: Financial Instruments: Disclosures",
+        "title":  "Ch 11 Unit 4: Derivatives, Prepaid Swaps & Embedded Derivatives Separation",
+        "subtitle":  "Chapter 11: Accounting and Reporting of Financial Instruments",
+        "url":  "../final/fr/financial_instruments.html#u4-deriv",
+        "keywords":  "derivatives 3 criteria prepaid swap embedded derivatives host financial asset never separate close relation foreign currency b4.3.8 prepayment 103 oilseeds",
+        "summary":  "Three derivative criteria, prepaid IRS/share forwards, strict ban on separating Ind AS 109 financial asset hosts, non-financial FX rules, and USD machinery worked journal entries."
+    },
+    {
+        "type":  "section",
+        "title":  "Ch 11 Unit 5: Recognition, T vs T+2, 9-Step Derecognition & 10% FL Test",
+        "subtitle":  "Chapter 11: Accounting and Reporting of Financial Instruments",
+        "url":  "../final/fr/financial_instruments.html#u5-derec",
+        "keywords":  "trade date settlement date regular way derecognition pass through continuing involvement 10 percent test extinguishment modification appendix d debt for equity swap jk ltd",
+        "summary":  "Trade vs Settlement date tables, 9-step financial asset derecognition & continuing involvement, 10% quantitative liability modification test, and Appendix D debt-for-equity swaps."
+    },
+    {
+        "type":  "section",
+        "title":  "Ch 11 Unit 6: Hedge Accounting (Fair Value, Cash Flow & Net Investment)",
+        "subtitle":  "Chapter 11: Accounting and Reporting of Financial Instruments",
+        "url":  "../final/fr/financial_instruments.html#u6-hedge",
+        "keywords":  "hedge accounting fair value hedge cash flow hedge net investment hedge basis adjustment cfhr ineffectiveness net written option",
+        "summary":  "Eligible hedged items & instruments, 3 effectiveness criteria, lower-of CFHR cap, basis adjustment into PPE/inventory, and FCTR net investment hedges."
+    },
+    {
+        "type":  "section",
+        "title":  "Ind AS 107: Financial Instruments Disclosures & Listed Extracts",
         "subtitle":  "Chapter 11: Accounting and Reporting of Financial Instruments",
         "url":  "../final/fr/financial_instruments.html#indas107",
-        "keywords":  "ind as 107 financial instruments disclosures credit risk liquidity risk market risk maturity analysis sensitivity analysis collateral transfers",
-        "summary":  "Qualitative and quantitative disclosures on exposure to risks: Credit risk (credit quality, aging, ECL), Liquidity risk (contractual undiscounted cash flow maturity), and Market risk sensitivity."
+        "keywords":  "ind as 107 financial instruments disclosures credit risk liquidity risk undiscounted maturity analysis market risk sensitivity tata capital reliance industries",
+        "summary":  "Balance sheet categories, FVTPL own-credit, offsetting table, Level 1-3 fair value sensitivity, risk disclosures (Credit, Liquidity, Market), and Tata Capital & Reliance Extracts."
+    },
+    {
+        "type":  "section",
+        "title":  "Ch 11 Comprehensive Problems, TYK Q1-Q7 & 22 Topic MCQs",
+        "subtitle":  "Chapter 11: Accounting and Reporting of Financial Instruments",
+        "url":  "../final/fr/financial_instruments.html#ch11-tyk",
+        "keywords":  "chapter 11 comprehensive illustrations 1 2 3 4 5 6 tyk practice questions wheel co mr x 50 cr loan k ltd sun ltd moon ltd ps ltd 22 mcqs",
+        "summary":  "Comprehensive Illustrations 1-6, Solved TYK Practice Questions Q1-Q7 (Wheel Co, K Ltd, Sun Ltd guarantee, PS Ltd tender buyback), and 22 interactive topic-wise MCQs."
     },
     {
         "type":  "section",
