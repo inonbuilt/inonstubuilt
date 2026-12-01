@@ -12,9 +12,12 @@
 
   <!-- Preconnects & DNS Prefetch for Core Web Vitals -->
   <link rel="dns-prefetch" href="https://unpkg.com" />
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
+  <link rel="dns-prefetch" href="https://api.open-meteo.com" />
   <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
   <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
   <link rel="preconnect" href="https://unpkg.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 
   <!-- External Assets -->
   <link rel="stylesheet" href="./style.css" />
@@ -142,14 +145,21 @@
   <!-- Deferred Non-Critical Scripts -->
   <script defer src="https://unpkg.com/mqtt@5.10.3/dist/mqtt.min.js"></script>
   <script defer src="./app.js"></script>
+  <script type="module" src="./weather3d.js"></script>
 </head>
 
 <body>
+  <!-- 3D Weather-Reactive Background Canvas -->
+  <canvas id="caWeather3dCanvas" aria-hidden="true"></canvas>
+  <!-- Foreground Surface Weather Canvas (Rain & Wind on Divs/Logo) -->
+  <canvas id="caWeatherFxCanvas" aria-hidden="true"></canvas>
+
   <!-- Koyeb-Style Sticky Top Navigation Bar -->
   <header class="koyeb-navbar" id="mainModeToggles">
     <div class="koyeb-nav-inner">
       <!-- Left: Brand Identity -->
-      <a href="#" class="koyeb-brand" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;" aria-label="Calcium Notes Home">
+      <a href="#" class="koyeb-brand" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;"
+        aria-label="Calcium Notes Home">
         <img src="./fevicol.png" alt="Calcium Notes" class="koyeb-brand-icon" />
         <span class="koyeb-brand-name">Calcium Notes</span>
       </a>
@@ -166,14 +176,16 @@
             <button type="button" class="koyeb-nav-link td-nav-item td-dropdown-trigger" id="tdProductsTrigger"
               aria-expanded="false" aria-haspopup="true" onclick="toggleProductsDropdown(event)"
               title="Explore Study Tools, Modes &amp; Resources">
-              <svg class="td-nav-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="td-nav-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="3" y="3" width="7" height="7"></rect>
                 <rect x="14" y="3" width="7" height="7"></rect>
                 <rect x="14" y="14" width="7" height="7"></rect>
                 <rect x="3" y="14" width="7" height="7"></rect>
               </svg>
               <span>Products</span>
-              <svg class="td-nav-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="td-nav-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="6 9 12 15 18 9"></polyline>
               </svg>
             </button>
@@ -182,33 +194,38 @@
             <div class="td-products-dropdown" id="tdProductsDropdown" role="menu" aria-label="Products Menu">
               <div class="td-dropdown-inner">
                 <!-- Product 1: Mock Exam Simulator -->
-                <a href="./bin/exam/examcover.html" target="_blank" rel="noopener noreferrer" class="td-dropdown-item" onclick="closeMobileMenu(); closeProductsDropdown();" role="menuitem">
+                <a href="./bin/exam/examcover.html" target="_blank" rel="noopener noreferrer" class="td-dropdown-item"
+                  onclick="closeMobileMenu(); closeProductsDropdown();" role="menuitem">
                   <div class="td-dropdown-icon td-icon-green">📝</div>
                   <div class="td-dropdown-text">
                     <div class="td-dropdown-title">
                       <span>SPOM Exam Lab</span>
                       <span class="td-badge-glow">CBT Mock</span>
                     </div>
-                    <div class="td-dropdown-desc">Computer-based mock test series, instant scoring &amp; analytics.</div>
+                    <div class="td-dropdown-desc">Computer-based mock test series, instant scoring &amp; analytics.
+                    </div>
                   </div>
                   <div class="td-dropdown-arrow">→</div>
                 </a>
 
                 <!-- Product 2: Study Squad & Live Meet -->
-                <a href="javascript:void(0)" class="td-dropdown-item" onclick="closeMobileMenu(); closeProductsDropdown(); openSquadModal(true);" role="menuitem">
+                <a href="javascript:void(0)" class="td-dropdown-item"
+                  onclick="closeMobileMenu(); closeProductsDropdown(); openSquadModal(true);" role="menuitem">
                   <div class="td-dropdown-icon td-icon-emerald">📹</div>
                   <div class="td-dropdown-text">
                     <div class="td-dropdown-title">
                       <span>Study Squad</span>
                       <span class="td-badge-live">Live</span>
                     </div>
-                    <div class="td-dropdown-desc">WebRTC public &amp; private rooms, silent co-study &amp; accountability.</div>
+                    <div class="td-dropdown-desc">WebRTC public &amp; private rooms, silent co-study &amp;
+                      accountability.</div>
                   </div>
                   <div class="td-dropdown-arrow">→</div>
                 </a>
 
                 <!-- Product 3: Revision Notes Lab -->
-                <a href="./bin/notes/notes.html" target="_blank" rel="noopener noreferrer" class="td-dropdown-item" onclick="closeMobileMenu(); closeProductsDropdown();" role="menuitem">
+                <a href="./bin/notes/notes.html" target="_blank" rel="noopener noreferrer" class="td-dropdown-item"
+                  onclick="closeMobileMenu(); closeProductsDropdown();" role="menuitem">
                   <div class="td-dropdown-icon td-icon-indigo">📚</div>
                   <div class="td-dropdown-text">
                     <div class="td-dropdown-title">
@@ -221,7 +238,8 @@
                 </a>
 
                 <!-- Product 4: Stress Relief Games -->
-                <a href="./semag/semag.html" target="_blank" rel="noopener noreferrer" class="td-dropdown-item" onclick="closeMobileMenu(); closeProductsDropdown();" role="menuitem">
+                <a href="./semag/semag.html" target="_blank" rel="noopener noreferrer" class="td-dropdown-item"
+                  onclick="closeMobileMenu(); closeProductsDropdown();" role="menuitem">
                   <div class="td-dropdown-icon td-icon-amber">🎮</div>
                   <div class="td-dropdown-text">
                     <div class="td-dropdown-title">Stress Relief Games</div>
@@ -232,7 +250,8 @@
 
                 <!-- Dropdown Footer -->
                 <div class="td-dropdown-footer">
-                  <a href="./bin/Resources/resources.html" target="_blank" rel="noopener noreferrer" class="td-dropdown-footer-link" onclick="closeMobileMenu(); closeProductsDropdown();">
+                  <a href="./bin/Resources/resources.html" target="_blank" rel="noopener noreferrer"
+                    class="td-dropdown-footer-link" onclick="closeMobileMenu(); closeProductsDropdown();">
                     <span>📑 Explore All CA Resources &amp; Question Papers</span>
                     <span class="td-footer-arrow">↗</span>
                   </a>
@@ -242,9 +261,12 @@
           </div>
 
           <!-- 2. Reading Mode Symbol -->
-          <button type="button" class="koyeb-nav-link td-nav-item td-icon-btn" onclick="closeMobileMenu(); openReadMode();"
-            title="Reading Mode – Distraction-Free Notes &amp; Revision Lab" aria-label="Reading Mode" data-tooltip="Reading Mode">
-            <svg class="td-nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <button type="button" class="koyeb-nav-link td-nav-item td-icon-btn"
+            onclick="closeMobileMenu(); openReadMode();"
+            title="Reading Mode – Distraction-Free Notes &amp; Revision Lab" aria-label="Reading Mode"
+            data-tooltip="Reading Mode">
+            <svg class="td-nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
               <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
             </svg>
@@ -252,9 +274,12 @@
           </button>
 
           <!-- 3. Planning Mode Symbol -->
-          <button type="button" class="koyeb-nav-link td-nav-item td-icon-btn" onclick="closeMobileMenu(); openPlanningMode();"
-            title="Planning Mode – ICAI Syllabus Timetable &amp; Pomodoro" aria-label="Planning Mode" data-tooltip="Planning Mode">
-            <svg class="td-nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <button type="button" class="koyeb-nav-link td-nav-item td-icon-btn"
+            onclick="closeMobileMenu(); openPlanningMode();"
+            title="Planning Mode – ICAI Syllabus Timetable &amp; Pomodoro" aria-label="Planning Mode"
+            data-tooltip="Planning Mode">
+            <svg class="td-nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
               <line x1="16" y1="2" x2="16" y2="6"></line>
               <line x1="8" y1="2" x2="8" y2="6"></line>
@@ -267,7 +292,8 @@
           <button type="button" class="koyeb-nav-link td-nav-item td-icon-btn" id="topBarFriendsBtn"
             onclick="(function(e){ e.preventDefault(); closeMobileMenu(); if (typeof window.openFriendsModal === 'function') { window.openFriendsModal(); } })(event)"
             title="Friends – Unique ID Hub &amp; Study Requests" aria-label="Friends Hub" data-tooltip="Friends">
-            <svg class="td-nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="td-nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
               <circle cx="9" cy="7" r="4"></circle>
               <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
@@ -278,9 +304,11 @@
           </button>
 
           <!-- 5. Study Wrap Symbol -->
-          <button type="button" class="koyeb-nav-link td-nav-item td-icon-btn" onclick="closeMobileMenu(); openShareModal();"
-            title="Study Wrap – Daily Study Summary" aria-label="Study Wrap" data-tooltip="Study Wrap">
-            <svg class="td-nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <button type="button" class="koyeb-nav-link td-nav-item td-icon-btn"
+            onclick="closeMobileMenu(); openShareModal();" title="Study Wrap – Daily Study Summary"
+            aria-label="Study Wrap" data-tooltip="Study Wrap">
+            <svg class="td-nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 2l2.4 7.2h7.6l-6 4.8 2.4 7.2-6.4-4.8-6.4 4.8 2.4-7.2-6-4.8h7.6z"></path>
             </svg>
             <span class="td-mobile-label">Study Wrap</span>
@@ -296,7 +324,8 @@
             onclick="closeMobileMenu(); openProfileModal();"
             title="Open CA Student Profile, Level, Mood, Bio &amp; Backup/Restore">
             <div id="topBarAvatarWrap" class="koyeb-avatar-wrap">
-              <img id="topBarAvatarImg" src="" alt="" style="width:100%; height:100%; object-fit:cover; display:none;" />
+              <img id="topBarAvatarImg" src="" alt=""
+                style="width:100%; height:100%; object-fit:cover; display:none;" />
               <span id="topBarAvatarInitials">👤</span>
             </div>
             <div class="koyeb-profile-meta">
@@ -323,14 +352,60 @@
       </div>
 
       <!-- Mobile / Tablet Menu Toggle Button -->
-      <button type="button" class="koyeb-mobile-toggle" id="menuToggleBtn"
-        onclick="toggleTopMenu()" aria-label="Toggle navigation menu" aria-expanded="false">
+      <button type="button" class="koyeb-mobile-toggle" id="menuToggleBtn" onclick="toggleTopMenu()"
+        aria-label="Toggle navigation menu" aria-expanded="false">
         <span id="menuToggleIcon">☰</span>
       </button>
     </div>
   </header>
 
   <div class="page">
+    <!-- Live Weather, Place, Temperature & Animation Switcher -->
+    <div class="weather-widget" id="weatherWidget" aria-label="Live Weather and 3D Animation">
+      <div class="weather-widget-main">
+        <span class="weather-icon" id="weatherIcon" aria-hidden="true">🌦️</span>
+        <div class="weather-meta">
+          <button type="button" id="weatherPlaceBtn" class="weather-place-btn" title="Click to change city"
+            aria-label="Change weather city">
+            <span class="weather-place" id="weatherPlace">Madanapalle</span>
+          </button>
+          <span class="weather-sep" aria-hidden="true">•</span>
+          <span class="weather-temp" id="weatherTemp">--°C</span>
+          <span class="weather-sep weather-cond-sep" aria-hidden="true">•</span>
+          <span class="weather-cond" id="weatherCond">Syncing weather...</span>
+        </div>
+        <form id="weatherCityForm" class="weather-city-form" hidden>
+          <input type="text" id="weatherCityInput" class="weather-city-input" placeholder="Enter city..."
+            aria-label="City name" autocomplete="off" />
+          <button type="submit" class="weather-city-submit">Set</button>
+          <button type="button" id="weatherCityCancel" class="weather-city-cancel" aria-label="Cancel">✕</button>
+        </form>
+      </div>
+      <div class="weather-widget-controls">
+        <button type="button" id="weatherLocateBtn" class="weather-locate-btn" title="Use exact GPS location"
+          aria-label="Use exact GPS location">
+          📍 <span class="weather-locate-text">Location</span>
+        </button>
+        <button type="button" id="weatherTimeBtn" class="weather-time-btn" title="Switch Day / Night"
+          aria-label="Toggle Day and Night">
+          🌙 Night
+        </button>
+        <label class="weather-anim-picker" for="weatherAnimSelect" title="Preview different 3D weather animations">
+          <span class="weather-anim-label">Anim</span>
+          <select id="weatherAnimSelect" class="weather-anim-select" aria-label="Choose weather animation">
+            <option value="live">🌐 Live</option>
+            <option value="rain">🌧️ Rain</option>
+            <option value="thunderstorm">⛈️ Thunderstorm</option>
+            <option value="sunny">☀️ Sunny</option>
+            <option value="night">🌙 Night</option>
+            <option value="windy">💨 Windy</option>
+            <option value="snow">❄️ Snow</option>
+            <option value="cloudy">☁️ Cloudy</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
     <div class="logo" id="heroLogoContainer">
       <model-viewer id="heroModelViewer" class="floating-logo" data-src="./logo.glb" auto-rotate auto-rotate-delay="0"
         rotation-per-second="20deg" camera-controls disable-zoom exposure="1.4" shadow-intensity="1.5">
@@ -355,11 +430,12 @@
       <div class="update-left">
         <span class="update-badge">NEW</span>
         <span class="update-message" id="updateMessage">
-          SPOM Set C &amp; D Updates Released!
+          SPOM Set C &amp; B - AI Integrated Prefinal Exams Are Now Available!
         </span>
       </div>
       <div class="update-actions">
-        <a href="#noticeSection" id="updateLink" class="update-link" target="_blank" rel="noopener noreferrer">View Update</a>
+        <a href="#noticeSection" id="updateLink" class="update-link" target="_blank" rel="noopener noreferrer">View
+          Update</a>
         <span class="update-close" onclick="closeUpdate()">✕</span>
       </div>
     </div>
@@ -470,7 +546,7 @@
         X
       </a>
     </div>
-    <div>
+    <div style="margin-top: 10px;">
       <a href="./about-us.html" target="_blank" rel="noopener noreferrer">About US</a>
       <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
     </div>
@@ -506,8 +582,11 @@
         </button>
       </div>
     </div>
-    <div class="rm-body rm-iframe-wrapper" style="padding: 0; overflow: auto; -webkit-overflow-scrolling: touch; display: block; width: 100%; height: calc(100% - 56px); flex: 1 1 auto;">
-      <div class="rm-lazy-loader"><div class="rm-lazy-spinner"></div><span>Loading Read Mode...</span></div>
+    <div class="rm-body rm-iframe-wrapper"
+      style="padding: 0; overflow: auto; -webkit-overflow-scrolling: touch; display: block; width: 100%; height: calc(100% - 56px); flex: 1 1 auto;">
+      <div class="rm-lazy-loader">
+        <div class="rm-lazy-spinner"></div><span>Loading Read Mode...</span>
+      </div>
       <iframe id="readModeIframe" data-src="./readmode.html" scrolling="yes"
         allow="fullscreen; autoplay; microphone; camera; display-capture" allowfullscreen
         style="width: 100%; height: 100%; min-height: 100%; border: none; display: block;"></iframe>
@@ -544,10 +623,14 @@
         </button>
       </div>
     </div>
-    <div class="rm-body rm-iframe-wrapper" style="padding: 0; overflow: auto; -webkit-overflow-scrolling: touch; display: block; width: 100%; height: calc(100% - 56px); flex: 1 1 auto;">
-      <div class="rm-lazy-loader"><div class="rm-lazy-spinner"></div><span>Loading Planning Mode...</span></div>
-      <iframe id="planModeIframe" data-src="./pv4.html" scrolling="yes" allow="fullscreen; autoplay; microphone; camera; display-capture"
-        allowfullscreen style="width: 100%; height: 100%; min-height: 100%; border: none; display: block;"></iframe>
+    <div class="rm-body rm-iframe-wrapper"
+      style="padding: 0; overflow: auto; -webkit-overflow-scrolling: touch; display: block; width: 100%; height: calc(100% - 56px); flex: 1 1 auto;">
+      <div class="rm-lazy-loader">
+        <div class="rm-lazy-spinner"></div><span>Loading Planning Mode...</span>
+      </div>
+      <iframe id="planModeIframe" data-src="./pv4.html" scrolling="yes"
+        allow="fullscreen; autoplay; microphone; camera; display-capture" allowfullscreen
+        style="width: 100%; height: 100%; min-height: 100%; border: none; display: block;"></iframe>
     </div>
   </div>
 
@@ -576,10 +659,14 @@
         </button>
       </div>
     </div>
-    <div class="rm-body rm-iframe-wrapper" style="padding: 0; overflow: auto; -webkit-overflow-scrolling: touch; display: block; width: 100%; height: calc(100% - 56px); flex: 1 1 auto;">
-      <div class="rm-lazy-loader"><div class="rm-lazy-spinner"></div><span>Loading Friends Hub...</span></div>
-      <iframe id="friendsModeIframe" data-src="./frid.html" scrolling="yes" allow="fullscreen; clipboard-read; clipboard-write"
-        allowfullscreen style="width: 100%; height: 100%; min-height: 100%; border: none; display: block;"></iframe>
+    <div class="rm-body rm-iframe-wrapper"
+      style="padding: 0; overflow: auto; -webkit-overflow-scrolling: touch; display: block; width: 100%; height: calc(100% - 56px); flex: 1 1 auto;">
+      <div class="rm-lazy-loader">
+        <div class="rm-lazy-spinner"></div><span>Loading Friends Hub...</span>
+      </div>
+      <iframe id="friendsModeIframe" data-src="./frid.html" scrolling="yes"
+        allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen
+        style="width: 100%; height: 100%; min-height: 100%; border: none; display: block;"></iframe>
     </div>
   </div>
 
@@ -592,7 +679,9 @@
         pointer-events: none;
         transition: opacity 0.2s ease;
       ">
-    <div class="rm-lazy-loader"><div class="rm-lazy-spinner"></div><span>Loading Study Squad...</span></div>
+    <div class="rm-lazy-loader">
+      <div class="rm-lazy-spinner"></div><span>Loading Study Squad...</span>
+    </div>
     <iframe id="sturmIframe" data-src="./sturm.html"
       allow="camera *; microphone *; autoplay *; display-capture *; fullscreen *; camera; microphone; autoplay; fullscreen"
       allowfullscreen
@@ -617,10 +706,7 @@
     </div>
   </div>
 
-  <!-- ═══════════════════════════════════════════════════════════════
-       STUDY SQUAD LOBBY  –  lives in index.html (parent)
-       Shown BEFORE the sturm iframe opens, so it works over everything
-  ═══════════════════════════════════════════════════════════════════ -->
+  <!-- STUDY SQUAD LOBBY POPUP -->
   <div id="squadLobbyOverlay" role="dialog" aria-modal="true" aria-label="Study Squad Lobby">
     <div class="sq-lobby-card">
       <button class="sq-lobby-close" onclick="hideLobby()" title="Close">&#x2715;</button>
@@ -656,7 +742,8 @@
         <div id="sqPublicRoomsList" class="sq-public-rooms-list">
           <div class="sq-no-rooms-card">
             <div class="sq-no-rooms-icon">📡</div>
-            <div class="sq-no-rooms-txt">No public study rooms live right now.<br>Host one below to study with peers!</div>
+            <div class="sq-no-rooms-txt">No public study rooms live right now.<br>Host one below to study with peers!
+            </div>
           </div>
         </div>
       </div>

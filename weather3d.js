@@ -1,0 +1,2112 @@
+import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
+
+const DEFAULT_COORDS = { lat: 13.5503, lon: 79.5019, label: "Madanapalle" };
+
+const CLIMATE_MODES = {
+  live: "Live Weather",
+  rain: "Rain",
+  thunderstorm: "Thunderstorm",
+  sunny: "Sunny",
+  night: "Clear Night",
+  windy: "Windy",
+  snow: "Snow",
+  cloudy: "Cloudy",
+};
+
+const CLIMATE_ICONS = {
+  rain: "🌧️",
+  thunderstorm: "⛈️",
+  sunny: "☀️",
+  night: "🌙",
+  windy: "💨",
+  snow: "❄️",
+  cloudy: "☁️",
+};
+
+function mapWmoToClimate(code, windKmh, isDay = true) {
+  if (code >= 95) {
+    return "thunderstorm";
+  }
+  if (typeof windKmh === "number" && windKmh >= 28 && (code === 0 || code === 1 || code === 2 || code === 3)) {
+    return "windy";
+  }
+  if ((code >= 51 && code <= 67) || (code >= 80 && code <= 82)) {
+    return "rain";
+  }
+  if ((code >= 71 && code <= 77) || code === 85 || code === 86) {
+    return "snow";
+  }
+  if (code === 0 || code === 1) {
+    return isDay ? "sunny" : "night";
+  }
+  return "cloudy";
+}
+
+function createMoonTexture() {
+  const c = document.createElement("canvas");
+  c.width = 128;
+  c.height = 128;
+  const g = c.getContext("2d");
+
+  const outer = g.createRadialGradient(64, 64, 24, 64, 64, 62);
+  outer.addColorStop(0, "rgba(226, 232, 240, 0.55)");
+  outer.addColorStop(0.5, "rgba(148, 163, 184, 0.18)");
+  outer.addColorStop(1, "rgba(15, 23, 42, 0)");
+  g.fillStyle = outer;
+  g.fillRect(0, 0, 128, 128);
+
+  g.save();
+  g.beginPath();
+  g.arc(64, 64, 30, 0, Math.PI * 2);
+  g.clip();
+
+  const disc = g.createRadialGradient(54, 54, 4, 64, 64, 34);
+  disc.addColorStop(0, "#ffffff");
+  disc.addColorStop(0.65, "#e2e8f0");
+  disc.addColorStop(1, "#94a3b8");
+  g.fillStyle = disc;
+  g.fillRect(30, 30, 68, 68);
+
+  // Subtle lunar craters
+  const craters = [
+    [52, 54, 7, 0.14],
+    [72, 68, 9, 0.16],
+    [66, 46, 5, 0.12],
+    [48, 74, 5.5, 0.12],
+    [77, 52, 4, 0.1],
+  ];
+  for (const [x, y, r, alpha] of craters) {
+    g.fillStyle = `rgba(100, 116, 139, ${alpha})`;
+    g.beginPath();
+    g.arc(x, y, r, 0, Math.PI * 2);
+    g.fill();
+  }
+  g.restore();
+
+  const tex = new THREE.CanvasTexture(c);
+  tex.needsUpdate = true;
+  return tex;
+}
+
+function createGlowTexture(innerRgba, midRgba) {
+  const c = document.createElement("canvas");
+  c.width = 64;
+  c.height = 64;
+  const g = c.getContext("2d");
+  const grad = g.createRadialGradient(32, 32, 2, 32, 32, 30);
+  grad.addColorStop(0, innerRgba);
+  grad.addColorStop(0.45, midRgba);
+  grad.addColorStop(1, "rgba(0, 0, 0, 0)");
+  g.fillStyle = grad;
+  g.fillRect(0, 0, 64, 64);
+  return new THREE.CanvasTexture(c);
+}
+
+function createCloudTexture(variantIndex = 0) {
+  const c = document.createElement("canvas");
+  c.width = 256;
+  c.height = 128;
+  const g = c.getContext("2d");
+
+  // Deterministic pseudo-random puff layout per variant for realistic cumulus silhouettes
+  const puffLayouts = [
+    [
+      [128, 70, 56, 0.72, 235],
+      [82, 78, 42, 0.62, 210],
+      [174, 78, 44, 0.62, 210],
+      [108, 52, 42, 0.78, 255],
+      [152, 54, 38, 0.76, 250],
+      [52, 86, 30, 0.45, 190],
+      [204, 86, 30, 0.45, 190],
+      [128, 92, 52, 0.35, 165],
+    ],
+    [
+      [120, 68, 54, 0.72, 240],
+      [164, 64, 48, 0.74, 248],
+      [76, 78, 38, 0.58, 205],
+      [200, 82, 34, 0.5, 195],
+      [136, 46, 36, 0.8, 255],
+      [96, 56, 34, 0.7, 238],
+      [134, 92, 56, 0.34, 160],
+    ],
+    [
+      [136, 70, 54, 0.72, 238],
+      [90, 66, 46, 0.74, 245],
+      [182, 80, 38, 0.55, 200],
+      [56, 84, 32, 0.46, 188],
+      [114, 48, 38, 0.8, 255],
+      [156, 56, 34, 0.7, 235],
+      [128, 92, 54, 0.34, 162],
+    ],
+  ];
+
+  const puffs = puffLayouts[variantIndex % puffLayouts.length];
+  for (const [cx, cy, r, alpha, shade] of puffs) {
+    const grad = g.createRadialGradient(cx, cy - r * 0.15, r * 0.1, cx, cy, r);
+    const lo = Math.max(120, shade - 45);
+    grad.addColorStop(0, `rgba(${shade}, ${shade + 2}, ${Math.min(255, shade + 8)}, ${alpha})`);
+    grad.addColorStop(0.55, `rgba(${lo}, ${lo + 8}, ${Math.min(255, lo + 20)}, ${alpha * 0.55})`);
+    grad.addColorStop(1, "rgba(15, 23, 42, 0)");
+    g.fillStyle = grad;
+    g.beginPath();
+    g.arc(cx, cy, r, 0, Math.PI * 2);
+    g.fill();
+  }
+
+  const tex = new THREE.CanvasTexture(c);
+  tex.needsUpdate = true;
+  return tex;
+}
+
+function createRainStreakTexture() {
+  const c = document.createElement("canvas");
+  c.width = 12;
+  c.height = 96;
+  const g = c.getContext("2d");
+
+  // Tapered optical motion-blur streak: transparent tail at top -> bright refracting drop head near bottom
+  const vGrad = g.createLinearGradient(0, 0, 0, 96);
+  vGrad.addColorStop(0.0, "rgba(186, 230, 253, 0)");
+  vGrad.addColorStop(0.35, "rgba(186, 230, 253, 0.16)");
+  vGrad.addColorStop(0.78, "rgba(224, 242, 254, 0.58)");
+  vGrad.addColorStop(0.93, "rgba(255, 255, 255, 0.88)");
+  vGrad.addColorStop(1.0, "rgba(224, 242, 254, 0)");
+
+  g.fillStyle = vGrad;
+  g.fillRect(4, 0, 4, 96);
+
+  // Soft outer glow halo around the core streak
+  const hGrad = g.createLinearGradient(0, 0, 12, 0);
+  hGrad.addColorStop(0, "rgba(0, 0, 0, 0)");
+  hGrad.addColorStop(0.5, "rgba(255, 255, 255, 1)");
+  hGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
+  g.globalCompositeOperation = "destination-in";
+  g.fillStyle = hGrad;
+  g.fillRect(0, 0, 12, 96);
+
+  const tex = new THREE.CanvasTexture(c);
+  tex.needsUpdate = true;
+  return tex;
+}
+
+function createRainMistTexture() {
+  const c = document.createElement("canvas");
+  c.width = 256;
+  c.height = 128;
+  const g = c.getContext("2d");
+  const grad = g.createRadialGradient(128, 64, 12, 128, 64, 118);
+  grad.addColorStop(0, "rgba(148, 163, 184, 0.18)");
+  grad.addColorStop(0.55, "rgba(100, 116, 139, 0.08)");
+  grad.addColorStop(1, "rgba(15, 23, 42, 0)");
+  g.fillStyle = grad;
+  g.fillRect(0, 0, 256, 128);
+  const tex = new THREE.CanvasTexture(c);
+  tex.needsUpdate = true;
+  return tex;
+}
+
+function createSnowflakeTexture(variant = 0) {
+  const c = document.createElement("canvas");
+  c.width = 128;
+  c.height = 128;
+  const g = c.getContext("2d");
+  const cx = 64;
+  const cy = 64;
+
+  // Soft icy frost aura
+  const aura = g.createRadialGradient(cx, cy, 4, cx, cy, 56);
+  aura.addColorStop(0, "rgba(224, 242, 254, 0.36)");
+  aura.addColorStop(0.55, "rgba(186, 230, 253, 0.12)");
+  aura.addColorStop(1, "rgba(186, 230, 253, 0)");
+  g.fillStyle = aura;
+  g.fillRect(0, 0, 128, 128);
+
+  g.save();
+  g.translate(cx, cy);
+  g.strokeStyle = "rgba(248, 250, 252, 0.96)";
+  g.fillStyle = "rgba(248, 250, 252, 0.95)";
+  g.lineCap = "round";
+  g.lineJoin = "round";
+  g.shadowColor = "rgba(125, 211, 252, 0.85)";
+  g.shadowBlur = 4;
+
+  const armLen = variant === 2 ? 40 : 44;
+
+  for (let i = 0; i < 6; i++) {
+    g.save();
+    g.rotate((i * Math.PI) / 3);
+
+    // Main crystal spine
+    g.lineWidth = variant === 1 ? 2.1 : 2.6;
+    g.beginPath();
+    g.moveTo(0, 0);
+    g.lineTo(0, -armLen);
+    g.stroke();
+
+    // Branch pairs along each arm
+    const branches =
+      variant === 0
+        ? [
+            [15, 11],
+            [27, 13],
+            [36, 7],
+          ]
+        : variant === 1
+          ? [
+              [12, 9],
+              [22, 12],
+              [31, 9],
+              [38, 5],
+            ]
+          : [
+              [16, 8],
+              [28, 10],
+            ];
+
+    g.lineWidth = 1.7;
+    for (const [dist, len] of branches) {
+      g.beginPath();
+      g.moveTo(0, -dist);
+      g.lineTo(-len * 0.72, -(dist + len * 0.68));
+      g.moveTo(0, -dist);
+      g.lineTo(len * 0.72, -(dist + len * 0.68));
+      g.stroke();
+    }
+
+    if (variant === 2) {
+      // Crystal tip diamond
+      g.beginPath();
+      g.moveTo(0, -armLen - 4);
+      g.lineTo(4, -armLen + 2);
+      g.lineTo(0, -armLen + 6);
+      g.lineTo(-4, -armLen + 2);
+      g.closePath();
+      g.fill();
+    }
+
+    g.restore();
+  }
+
+  // Hexagonal inner ring
+  g.lineWidth = 1.8;
+  g.beginPath();
+  const hexR = variant === 2 ? 14 : 9.5;
+  for (let i = 0; i < 6; i++) {
+    const a = (i * Math.PI) / 3;
+    const hx = Math.cos(a) * hexR;
+    const hy = Math.sin(a) * hexR;
+    if (i === 0) g.moveTo(hx, hy);
+    else g.lineTo(hx, hy);
+  }
+  g.closePath();
+  g.stroke();
+
+  g.restore();
+  const tex = new THREE.CanvasTexture(c);
+  tex.needsUpdate = true;
+  return tex;
+}
+
+function createCaWeatherTexture() {
+  const c = document.createElement("canvas");
+  c.width = 128;
+  c.height = 128;
+  const g = c.getContext("2d");
+
+  g.font = "800 44px 'Segoe UI', Arial, sans-serif";
+  g.textAlign = "center";
+  g.textBaseline = "middle";
+  g.fillStyle = "#ffffff";
+  g.fillText("CA", 64, 64);
+
+  const tex = new THREE.CanvasTexture(c);
+  tex.needsUpdate = true;
+  return tex;
+}
+
+function generateLightningVertices(startX, startY, endY, z) {
+  const segments = [];
+  const steps = 11;
+  let prevX = startX;
+  let prevY = startY;
+  let prevZ = z;
+
+  for (let i = 1; i <= steps; i++) {
+    const t = i / steps;
+    const targetY = startY + (endY - startY) * t;
+    const jitter = (1 - t * 0.35) * 1.45;
+    const nextX = prevX + (Math.random() - 0.5) * jitter * 2;
+    const nextZ = prevZ + (Math.random() - 0.5) * 0.5;
+    segments.push(prevX, prevY, prevZ, nextX, targetY, nextZ);
+
+    // Spawn secondary fork branches in the upper-middle span
+    if (i >= 2 && i <= 7 && Math.random() < 0.55) {
+      let bx = nextX;
+      let by = targetY;
+      let bz = nextZ;
+      const dir = Math.random() < 0.5 ? -1 : 1;
+      const branchSteps = 3 + Math.floor(Math.random() * 3);
+      for (let b = 0; b < branchSteps; b++) {
+        const bnx = bx + dir * (0.45 + Math.random() * 0.85);
+        const bny = by - (0.65 + Math.random() * 0.85);
+        const bnz = bz + (Math.random() - 0.5) * 0.3;
+        segments.push(bx, by, bz, bnx, bny, bnz);
+        bx = bnx;
+        by = bny;
+        bz = bnz;
+      }
+    }
+
+    prevX = nextX;
+    prevY = targetY;
+    prevZ = nextZ;
+  }
+
+  return new Float32Array(segments);
+}
+
+class WeatherSceneController {
+  constructor() {
+    this.canvas = document.getElementById("caWeather3dCanvas");
+    if (!this.canvas) return;
+
+    const localHour = new Date().getHours();
+    this.liveIsDay = localHour >= 6 && localHour < 18;
+    this.timeOverride = null; // null = auto (liveIsDay), "day" | "night" = manual
+    this.selectedMode = "live";
+    this.liveClimate = this.liveIsDay ? "cloudy" : "night";
+    this.liveMeta = { tempC: null, windKmh: 10, place: DEFAULT_COORDS.label };
+    this.activeClimate = this.liveClimate;
+    this.isActive = false;
+    this.rafId = null;
+    this.clock = new THREE.Clock();
+
+    this.scene = new THREE.Scene();
+    this.camera = new THREE.PerspectiveCamera(
+      52,
+      Math.max(window.innerWidth, 1) / Math.max(window.innerHeight, 1),
+      0.1,
+      120
+    );
+    this.camera.position.set(0, 0, 26);
+
+    this.renderer = new THREE.WebGLRenderer({
+      canvas: this.canvas,
+      alpha: true,
+      antialias: window.devicePixelRatio <= 1.5,
+      powerPreference: "low-power",
+    });
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+    this.renderer.setSize(window.innerWidth, window.innerHeight, false);
+
+    this.ambientLight = new THREE.AmbientLight(0x93c5fd, 1.1);
+    this.scene.add(this.ambientLight);
+
+    this.sunLight = new THREE.PointLight(0xfbbf24, 2.2, 80);
+    this.sunLight.position.set(11, 8, 8);
+    this.scene.add(this.sunLight);
+
+    this.moonLight = new THREE.PointLight(0xcbd5e1, 0, 90);
+    this.moonLight.position.set(10, 8, 6);
+    this.scene.add(this.moonLight);
+
+    this.lightningLight = new THREE.PointLight(0xbae6fd, 0, 140);
+    this.lightningLight.position.set(0, 9, -4);
+    this.scene.add(this.lightningLight);
+
+    this.weatherGroup = new THREE.Group();
+    this.scene.add(this.weatherGroup);
+
+    this.sunGroup = new THREE.Group();
+    this.scene.add(this.sunGroup);
+    this.buildSunRig();
+
+    this.nightGroup = new THREE.Group();
+    this.scene.add(this.nightGroup);
+    this.buildNightRig();
+
+    this.stormGroup = new THREE.Group();
+    this.scene.add(this.stormGroup);
+    this.buildStormRig();
+
+    this.cloudGroup = new THREE.Group();
+    this.scene.add(this.cloudGroup);
+    this.buildCloudBank();
+
+    this.particleCount = window.innerWidth < 640 ? 140 : 250;
+    this.particles = [];
+    this.splashes = [];
+    this.buildParticlePool();
+
+    this.initSurfaceFx();
+    this.pointerTarget = { x: 0, y: 0 };
+    this.bindEvents();
+    this.applyClimate(this.activeClimate);
+    this.syncVisibility();
+    this.fetchLiveWeather(false);
+  }
+
+  initSurfaceFx() {
+    this.fxCanvas = document.getElementById("caWeatherFxCanvas");
+    this.fxCtx = this.fxCanvas ? this.fxCanvas.getContext("2d") : null;
+    this.fxDpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    this.surfaceTargets = [];
+    this.lastTargetScan = 0;
+
+    this.logoEl = document.getElementById("heroLogoContainer");
+    this.logoViewer = document.getElementById("heroModelViewer");
+    this.lastLogoExposure = "";
+    this.lastLogoRot = "";
+    this.lastLogoFilter = "";
+
+    const isNarrow = window.innerWidth < 640;
+    // Multi-depth foreground rain streaks colliding with div top edges
+    this.fgRain = Array.from({ length: isNarrow ? 44 : 82 }, () => {
+      const depth = Math.random(); // 0 = distant fine, 1 = close fast
+      return {
+        x: Math.random() * window.innerWidth,
+        y: Math.random() * window.innerHeight,
+        len: 18 + depth * 34 + Math.random() * 14,
+        speed: 620 + depth * 520 + Math.random() * 180,
+        width: 0.65 + depth * 0.85,
+        alpha: 0.14 + depth * 0.34,
+      };
+    });
+
+    // Water droplets clinging to, pooling along the top rim, and sliding down divs
+    this.divDrops = Array.from({ length: isNarrow ? 34 : 62 }, (_, idx) => ({
+      targetIdx: idx,
+      nx: 0.04 + Math.random() * 0.92,
+      ny: idx % 3 === 0 ? 0 : 0.06 + Math.random() * 0.85,
+      r: 1.7 + Math.random() * 2.4,
+      state: idx % 3 === 0 ? "rim" : "cling",
+      vy: 0,
+      wobble: Math.random() * Math.PI * 2,
+      trail: 0,
+      alpha: 0.72 + Math.random() * 0.24,
+    }));
+
+    this.divSplashes = [];
+
+    // Wind ribbons & surface eddies hugging divs
+    this.windRibbons = Array.from({ length: isNarrow ? 16 : 26 }, () => ({
+      x: Math.random() * window.innerWidth,
+      y: Math.random() * window.innerHeight,
+      len: 75 + Math.random() * 110,
+      speed: 260 + Math.random() * 240,
+      amp: 6 + Math.random() * 10,
+      phase: Math.random() * Math.PI * 2,
+      alpha: 0.14 + Math.random() * 0.18,
+    }));
+
+    this.windDivEddies = Array.from({ length: isNarrow ? 16 : 26 }, (_, idx) => ({
+      targetIdx: idx,
+      nx: Math.random(),
+      ny: Math.random(),
+      vx: 0.18 + Math.random() * 0.35,
+      phase: Math.random() * Math.PI * 2,
+      size: 10 + Math.random() * 16,
+      alpha: 0.22 + Math.random() * 0.25,
+    }));
+
+    this.resizeSurfaceFx();
+  }
+
+  resizeSurfaceFx() {
+    if (!this.fxCanvas) return;
+    this.fxDpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    const w = Math.max(window.innerWidth, 1);
+    const h = Math.max(window.innerHeight, 1);
+    this.fxCanvas.width = Math.round(w * this.fxDpr);
+    this.fxCanvas.height = Math.round(h * this.fxDpr);
+    if (this.fxCtx) {
+      this.fxCtx.setTransform(this.fxDpr, 0, 0, this.fxDpr, 0, 0);
+    }
+  }
+
+  updateSurfaceTargets(force = false) {
+    const now = performance.now();
+    if (!force && now - this.lastTargetScan < 140) return;
+    this.lastTargetScan = now;
+
+    const els = document.querySelectorAll(
+      "#weatherWidget, #heroLogoContainer, .button a, .motivation-box, .update-banner, .notice"
+    );
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const list = [];
+
+    els.forEach((el) => {
+      const r = el.getBoundingClientRect();
+      if (r.width < 24 || r.height < 20 || r.bottom < 0 || r.top > vh || r.right < 0 || r.left > vw) {
+        return;
+      }
+      if (el.id === "heroLogoContainer") {
+        // Trim transparent padding around the 3D model so hits match the logo silhouette
+        list.push({
+          left: r.left + r.width * 0.18,
+          right: r.right - r.width * 0.18,
+          top: r.top + r.height * 0.16,
+          bottom: r.bottom - r.height * 0.14,
+          width: r.width * 0.64,
+          height: r.height * 0.70,
+          isLogo: true,
+        });
+      } else {
+        list.push({
+          left: r.left,
+          right: r.right,
+          top: r.top,
+          bottom: r.bottom,
+          width: r.width,
+          height: r.height,
+          isLogo: false,
+        });
+      }
+    });
+
+    this.surfaceTargets = list;
+  }
+
+  spawnDivSplash(x, y) {
+    if (this.divSplashes.length > 68) return;
+    // Micro crown spray (upward-outward mist droplets + surface splash ring)
+    this.divSplashes.push({
+      isRing: true,
+      x,
+      y,
+      r: 2.2,
+      life: 0.18,
+      maxLife: 0.18,
+    });
+    const count = 2 + (Math.random() < 0.55 ? 1 : 0);
+    for (let i = 0; i < count; i++) {
+      const dir = i === 0 ? -1 : i === 1 ? 1 : Math.random() - 0.5;
+      this.divSplashes.push({
+        isRing: false,
+        x,
+        y,
+        vx: dir * (28 + Math.random() * 58),
+        vy: -(38 + Math.random() * 68),
+        r: 0.75 + Math.random() * 0.9,
+        life: 0.22 + Math.random() * 0.15,
+        maxLife: 0.36,
+      });
+    }
+  }
+
+  updateLogoImpact(elapsed, climate, flashBoost) {
+    if (!this.logoEl) return;
+    const isDay = this.isDayActive();
+    const isStorm = climate === "thunderstorm";
+    const isRain = climate === "rain";
+    const hasRain = isRain || isStorm;
+    const isWindy = climate === "windy";
+    const isSnow = climate === "snow";
+    const isClear = climate === "sunny" || climate === "night";
+
+    let tx = 0;
+    let ty = 0;
+    let rotZ = 0;
+    let exposure = isDay ? 1.4 : 1.08;
+    let rotSpeed = "20deg";
+    let glow = "drop-shadow(0 12px 24px rgba(15, 23, 42, 0.45))";
+
+    if (isWindy) {
+      const gust = 0.5 + 0.5 * Math.sin(elapsed * 1.55) * Math.cos(elapsed * 0.68);
+      const wave = Math.sin(elapsed * 4.2) * (1.2 + gust * 2.2);
+      tx = 4 + gust * 13 + wave * 0.4;
+      ty = -Math.sin(elapsed * 2.3) * (2.5 + gust * 3.5);
+      rotZ = 1.6 + gust * 5.2 + wave * 0.35;
+      exposure = isDay ? 1.45 : 1.12;
+      rotSpeed = `${Math.round(36 + gust * 48)}deg`;
+      glow = `drop-shadow(${Math.round(-6 - gust * 8)}px 10px 24px rgba(45, 212, 191, ${(0.22 + gust * 0.22).toFixed(2)}))`;
+    } else if (hasRain) {
+      const impact = flashBoost > 0.35 ? Math.sin(elapsed * 42) * flashBoost * 2.5 : 0;
+      const patter = Math.sin(elapsed * 9.5) * (isStorm ? 1.1 : 0.55);
+      tx = impact + patter * 0.4;
+      ty = Math.abs(patter) * 1.2;
+      rotZ = impact * 0.6;
+      exposure = (isDay ? 1.12 : 0.88) + flashBoost * (isStorm ? 1.65 : 1.35);
+      rotSpeed = isStorm ? "34deg" : "26deg";
+      const glowAlpha = Math.min(0.85, 0.2 + flashBoost * 0.65);
+      glow = `drop-shadow(0 10px ${Math.round(22 + flashBoost * 28)}px rgba(56, 189, 248, ${glowAlpha.toFixed(2)}))`;
+    } else if (isSnow) {
+      tx = Math.sin(elapsed * 0.8) * 3.5;
+      rotZ = Math.sin(elapsed * 0.6) * 1.4;
+      exposure = isDay ? 1.42 : 1.18;
+      rotSpeed = "14deg";
+      glow = "drop-shadow(0 10px 26px rgba(186, 230, 253, 0.34))";
+    } else if (isClear) {
+      exposure = isDay ? 1.68 : 1.08;
+      rotSpeed = isDay ? "22deg" : "15deg";
+      glow = isDay
+        ? "drop-shadow(0 10px 28px rgba(251, 191, 36, 0.35))"
+        : "drop-shadow(0 10px 26px rgba(186, 230, 253, 0.28))";
+    }
+
+    this.logoEl.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0) rotate(${rotZ.toFixed(2)}deg)`;
+
+    if (this.logoViewer) {
+      const expStr = exposure.toFixed(2);
+      if (expStr !== this.lastLogoExposure) {
+        this.lastLogoExposure = expStr;
+        this.logoViewer.setAttribute("exposure", expStr);
+      }
+      if (rotSpeed !== this.lastLogoRot) {
+        this.lastLogoRot = rotSpeed;
+        this.logoViewer.setAttribute("rotation-per-second", rotSpeed);
+      }
+      if (glow !== this.lastLogoFilter) {
+        this.lastLogoFilter = glow;
+        this.logoViewer.style.filter = glow;
+      }
+    }
+  }
+
+  renderSurfaceFx(dt, elapsed, climate, flashBoost) {
+    const ctx = this.fxCtx;
+    if (!ctx) return;
+
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    ctx.clearRect(0, 0, w, h);
+
+    const isStorm = climate === "thunderstorm";
+    const isRain = climate === "rain";
+    const hasRain = isRain || isStorm;
+    const isWindy = climate === "windy";
+    if (!hasRain && !isWindy) return;
+
+    this.updateSurfaceTargets();
+    const targets = this.surfaceTargets;
+    if (!targets.length) return;
+
+    if (hasRain) {
+      const tilt = isStorm ? 0.24 : 0.16;
+      // 1. Tapered gradient rain streaks colliding with top edges of divs
+      ctx.lineCap = "round";
+      for (let i = 0; i < this.fgRain.length; i++) {
+        const r = this.fgRain[i];
+        const prevY = r.y;
+        r.x += r.speed * tilt * dt;
+        r.y += r.speed * dt;
+
+        let hitTop = false;
+        for (let t = 0; t < targets.length; t++) {
+          const box = targets[t];
+          if (r.x >= box.left && r.x <= box.right && prevY <= box.top && r.y >= box.top) {
+            if (Math.random() < 0.65) {
+              this.spawnDivSplash(r.x, box.top);
+            }
+            hitTop = true;
+            break;
+          }
+        }
+
+        if (hitTop || r.y > h + 30) {
+          r.y = -20 - Math.random() * 100;
+          r.x = Math.random() * (w + 140) - 70;
+        } else if (r.x > w + 50) {
+          r.x = -25;
+        }
+
+        const tailX = r.x - r.len * tilt;
+        const tailY = r.y - r.len;
+        const streakAlpha = Math.min(0.85, r.alpha + flashBoost * 0.28);
+        const grad = ctx.createLinearGradient(tailX, tailY, r.x, r.y);
+        grad.addColorStop(0, "rgba(186, 230, 253, 0)");
+        grad.addColorStop(0.55, `rgba(186, 230, 253, ${(streakAlpha * 0.42).toFixed(2)})`);
+        grad.addColorStop(1, `rgba(240, 249, 255, ${streakAlpha.toFixed(2)})`);
+
+        ctx.strokeStyle = grad;
+        ctx.lineWidth = r.width;
+        ctx.beginPath();
+        ctx.moveTo(tailX, tailY);
+        ctx.lineTo(r.x, r.y);
+        ctx.stroke();
+      }
+
+      // 2. Crown splashes & impact mist bouncing off div top edges
+      for (let i = this.divSplashes.length - 1; i >= 0; i--) {
+        const sp = this.divSplashes[i];
+        sp.life -= dt;
+        if (sp.life <= 0) {
+          this.divSplashes.splice(i, 1);
+          continue;
+        }
+        const tNorm = Math.max(0, sp.life / sp.maxLife);
+        if (sp.isRing) {
+          const rw = (1 - tNorm) * 7 + 2;
+          ctx.strokeStyle = `rgba(224, 242, 254, ${(tNorm * 0.45).toFixed(2)})`;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.ellipse(sp.x, sp.y, rw, 1.4, 0, 0, Math.PI * 2);
+          ctx.stroke();
+        } else {
+          sp.vy += 340 * dt;
+          sp.x += sp.vx * dt;
+          sp.y += sp.vy * dt;
+          ctx.fillStyle = `rgba(224, 242, 254, ${(tNorm * 0.72).toFixed(2)})`;
+          ctx.beginPath();
+          ctx.arc(sp.x, sp.y, sp.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      // 3. Refractive glass-lens water droplets staying & sliding down the divs
+      for (let i = 0; i < this.divDrops.length; i++) {
+        const d = this.divDrops[i];
+        const box = targets[d.targetIdx % targets.length];
+        if (!box) continue;
+
+        if (d.state === "rim") {
+          d.r += dt * (isStorm ? 0.55 : 0.32);
+          if (d.r > 3.4) {
+            d.state = "slide";
+            d.vy = 20 + Math.random() * 26;
+            d.trail = 0;
+          }
+        } else if (d.state === "cling") {
+          d.r += dt * 0.14;
+          if (d.r > 3.7 && Math.random() < 0.04) {
+            d.state = "slide";
+            d.vy = 18 + Math.random() * 24;
+            d.trail = 0;
+          }
+        } else {
+          d.wobble += dt * 6.5;
+          d.vy = Math.min(125, d.vy + 48 * dt);
+          const stepY = d.vy * dt;
+          d.ny += stepY / Math.max(box.height, 24);
+          d.nx += (Math.sin(d.wobble) * 11 * dt) / Math.max(box.width, 24);
+          d.nx = Math.max(0.03, Math.min(0.97, d.nx));
+          d.trail = Math.min(28, d.trail + stepY * 0.72);
+
+          if (d.ny >= 1.0) {
+            this.spawnDivSplash(box.left + d.nx * box.width, box.bottom);
+            d.state = Math.random() < 0.55 ? "rim" : "cling";
+            d.nx = 0.04 + Math.random() * 0.92;
+            d.ny = d.state === "rim" ? 0 : 0.06 + Math.random() * 0.72;
+            d.r = 1.4 + Math.random() * 1.5;
+            d.vy = 0;
+            d.trail = 0;
+          }
+        }
+
+        const px = box.left + d.nx * box.width;
+        const py = box.top + d.ny * box.height;
+        const rx = d.r * (d.state === "slide" ? 0.86 : 1.04);
+        const ry = d.r * (d.state === "slide" ? 1.24 : 0.94);
+
+        if (d.state === "slide" && d.trail > 2) {
+          const tGrad = ctx.createLinearGradient(px, py - d.trail, px, py);
+          tGrad.addColorStop(0, "rgba(186, 230, 253, 0)");
+          tGrad.addColorStop(1, "rgba(186, 230, 253, 0.28)");
+          ctx.strokeStyle = tGrad;
+          ctx.lineWidth = Math.max(0.9, rx * 0.55);
+          ctx.beginPath();
+          ctx.moveTo(px, py - d.trail);
+          ctx.lineTo(px, py);
+          ctx.stroke();
+        }
+
+        const shimmer = Math.min(1, d.alpha + flashBoost * 0.32);
+
+        // Micro contact shadow under the water bead
+        ctx.fillStyle = "rgba(2, 6, 23, 0.36)";
+        ctx.beginPath();
+        ctx.ellipse(px + 0.6, py + 1.0, rx, ry, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Refractive lens gradient (dark upper edge -> bright sky-refracted bottom)
+        const lensGrad = ctx.createLinearGradient(px, py - ry, px, py + ry);
+        lensGrad.addColorStop(0, `rgba(15, 23, 42, ${(shimmer * 0.42).toFixed(2)})`);
+        lensGrad.addColorStop(0.55, `rgba(148, 163, 184, ${(shimmer * 0.14).toFixed(2)})`);
+        lensGrad.addColorStop(1, `rgba(186, 230, 253, ${(shimmer * 0.52).toFixed(2)})`);
+        ctx.fillStyle = lensGrad;
+        ctx.beginPath();
+        ctx.ellipse(px, py, rx, ry, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Bright bottom refraction crescent
+        ctx.strokeStyle = `rgba(224, 242, 254, ${(shimmer * 0.72).toFixed(2)})`;
+        ctx.lineWidth = 0.75;
+        ctx.beginPath();
+        ctx.ellipse(px, py, rx, ry, 0, 0.25, Math.PI - 0.25);
+        ctx.stroke();
+
+        // Tiny crisp top-left specular pinpoint
+        ctx.fillStyle = `rgba(255, 255, 255, ${(shimmer * 0.9).toFixed(2)})`;
+        ctx.beginPath();
+        ctx.arc(px - rx * 0.34, py - ry * 0.34, Math.max(0.45, rx * 0.22), 0, Math.PI * 2);
+        ctx.fill();
+      }
+    } else if (isWindy) {
+      const gust = 0.55 + 0.45 * Math.sin(elapsed * 1.55) * Math.cos(elapsed * 0.68);
+
+      // 1. Air streams flowing around and curving over div edges
+      ctx.lineCap = "round";
+      for (let i = 0; i < this.windRibbons.length; i++) {
+        const rb = this.windRibbons[i];
+        rb.phase += dt * 3.2;
+        rb.x += rb.speed * (0.75 + gust * 0.7) * dt;
+        if (rb.x - rb.len > w + 30) {
+          rb.x = -20 - Math.random() * 100;
+          rb.y = Math.random() * h;
+        }
+
+        let deflectY = 0;
+        for (let t = 0; t < targets.length; t++) {
+          const box = targets[t];
+          if (rb.x > box.left - 24 && rb.x - rb.len < box.right + 28) {
+            const midY = (box.top + box.bottom) * 0.5;
+            if (rb.y >= box.top - 14 && rb.y <= box.bottom + 14) {
+              deflectY += rb.y < midY ? -(rb.y - (box.top - 14)) * 0.45 : (box.bottom + 14 - rb.y) * 0.45;
+            }
+          }
+        }
+
+        const y0 = rb.y + deflectY + Math.sin(rb.phase) * rb.amp;
+        const y1 = rb.y + deflectY + Math.sin(rb.phase - 0.9) * rb.amp;
+        const grad = ctx.createLinearGradient(rb.x - rb.len, y1, rb.x, y0);
+        grad.addColorStop(0, "rgba(153, 246, 228, 0)");
+        grad.addColorStop(0.55, `rgba(153, 246, 228, ${(rb.alpha + gust * 0.14).toFixed(2)})`);
+        grad.addColorStop(1, "rgba(224, 242, 254, 0)");
+
+        ctx.strokeStyle = grad;
+        ctx.lineWidth = 1.4;
+        ctx.beginPath();
+        ctx.moveTo(rb.x - rb.len, y1);
+        ctx.quadraticCurveTo(rb.x - rb.len * 0.45, (y0 + y1) * 0.5 - 6, rb.x, y0);
+        ctx.stroke();
+      }
+
+      // 2. Swirling wind wisps lingering right across the divs
+      for (let i = 0; i < this.windDivEddies.length; i++) {
+        const ed = this.windDivEddies[i];
+        const box = targets[ed.targetIdx % targets.length];
+        if (!box) continue;
+
+        ed.phase += dt * (2.6 + gust * 2.2);
+        ed.nx += ed.vx * (0.7 + gust * 0.8) * dt;
+        if (ed.nx > 1.05) {
+          ed.nx = -0.05;
+          ed.ny = 0.08 + Math.random() * 0.84;
+        }
+
+        const px = box.left + ed.nx * box.width;
+        const py = box.top + ed.ny * box.height + Math.sin(ed.phase) * 5;
+        ctx.strokeStyle = `rgba(153, 246, 228, ${(ed.alpha + gust * 0.12).toFixed(2)})`;
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        ctx.moveTo(px - ed.size, py + Math.cos(ed.phase) * 3);
+        ctx.quadraticCurveTo(px - ed.size * 0.4, py - 4, px, py);
+        ctx.stroke();
+      }
+    }
+  }
+
+  buildNightRig() {
+    // Twinkling 3D starfield behind the clouds
+    const starCount = window.innerWidth < 640 ? 95 : 170;
+    const positions = new Float32Array(starCount * 3);
+    const colors = new Float32Array(starCount * 3);
+    const palette = [
+      [0.95, 0.98, 1.0],
+      [0.75, 0.88, 1.0],
+      [1.0, 0.95, 0.82],
+    ];
+
+    for (let i = 0; i < starCount; i++) {
+      positions[i * 3] = (Math.random() - 0.5) * 68;
+      positions[i * 3 + 1] = -8 + Math.random() * 26;
+      positions[i * 3 + 2] = -20 + Math.random() * 7;
+      const c = palette[i % palette.length];
+      colors[i * 3] = c[0];
+      colors[i * 3 + 1] = c[1];
+      colors[i * 3 + 2] = c[2];
+    }
+
+    const starGeo = new THREE.BufferGeometry();
+    starGeo.setAttribute("position", new THREE.BufferAttribute(positions, 3));
+    starGeo.setAttribute("color", new THREE.BufferAttribute(colors, 3));
+
+    const starTex = createGlowTexture(
+      "rgba(255, 255, 255, 1)",
+      "rgba(186, 230, 253, 0.45)"
+    );
+    this.starMat = new THREE.PointsMaterial({
+      size: 0.48,
+      map: starTex,
+      vertexColors: true,
+      transparent: true,
+      opacity: 0.85,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+    });
+    this.starField = new THREE.Points(starGeo, this.starMat);
+    this.nightGroup.add(this.starField);
+
+    // Moon disc & atmospheric halo
+    const moonHaloTex = createGlowTexture(
+      "rgba(226, 232, 240, 0.72)",
+      "rgba(125, 211, 252, 0.22)"
+    );
+    this.moonHalo = new THREE.Sprite(
+      new THREE.SpriteMaterial({
+        map: moonHaloTex,
+        transparent: true,
+        opacity: 0.75,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+      })
+    );
+    this.moonHalo.position.set(10.2, 7.2, -8.5);
+    this.moonHalo.scale.set(9.2, 9.2, 1);
+
+    this.moonSprite = new THREE.Sprite(
+      new THREE.SpriteMaterial({
+        map: createMoonTexture(),
+        transparent: true,
+        opacity: 0.96,
+        depthWrite: false,
+      })
+    );
+    this.moonSprite.position.set(10.2, 7.2, -8.2);
+    this.moonSprite.scale.set(4.8, 4.8, 1);
+
+    this.nightGroup.add(this.moonHalo, this.moonSprite);
+    this.nightGroup.visible = false;
+  }
+
+  isDayActive() {
+    if (this.timeOverride === "day") return true;
+    if (this.timeOverride === "night") return false;
+    return this.liveIsDay;
+  }
+
+  toggleDayNight() {
+    this.timeOverride = this.isDayActive() ? "night" : "day";
+    this.applyClimate(this.activeClimate);
+  }
+
+  buildStormRig() {
+    const skyFlashGeo = new THREE.PlaneGeometry(140, 80);
+    this.skyFlashMat = new THREE.MeshBasicMaterial({
+      color: 0xbae6fd,
+      transparent: true,
+      opacity: 0,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+    });
+    this.skyFlashMesh = new THREE.Mesh(skyFlashGeo, this.skyFlashMat);
+    this.skyFlashMesh.position.set(0, 2, -24);
+    this.stormGroup.add(this.skyFlashMesh);
+
+    const boltGeo = new THREE.BufferGeometry();
+    boltGeo.setAttribute(
+      "position",
+      new THREE.BufferAttribute(generateLightningVertices(0, 9.5, -5.5, -5), 3)
+    );
+
+    this.lightningCoreMat = new THREE.LineBasicMaterial({
+      color: 0xf8fafc,
+      transparent: true,
+      opacity: 0,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+    });
+    this.lightningHaloMat = new THREE.LineBasicMaterial({
+      color: 0x38bdf8,
+      transparent: true,
+      opacity: 0,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+    });
+
+    this.lightningCore = new THREE.LineSegments(boltGeo, this.lightningCoreMat);
+    this.lightningHalo = new THREE.LineSegments(boltGeo, this.lightningHaloMat);
+    this.lightningHalo.scale.set(1.03, 1, 1);
+    this.stormGroup.add(this.lightningHalo, this.lightningCore);
+
+    this.lightningState = {
+      nextStrikeIn: 1.2,
+      flashTimer: 0,
+      flashDuration: 0.48,
+      originX: 0,
+      hasBolt: false,
+    };
+    this.stormGroup.visible = false;
+  }
+
+  buildCloudBank() {
+    const cloudTextures = [
+      createCloudTexture(0),
+      createCloudTexture(1),
+      createCloudTexture(2),
+    ];
+
+    this.cloudClusters = [];
+    const clusterCount = window.innerWidth < 640 ? 9 : 14;
+    for (let i = 0; i < clusterCount; i++) {
+      const cluster = new THREE.Group();
+      const baseX = ((i / clusterCount) - 0.5) * 52 + (Math.random() - 0.5) * 4;
+      const baseY = 5.4 + Math.random() * 5.6;
+      const baseZ = -13 + Math.random() * 7;
+      const clusterScale = 0.85 + Math.random() * 0.75;
+      const puffs = [];
+
+      // Each volumetric cloud bank combines 3 layered textured puffs
+      for (let p = 0; p < 3; p++) {
+        const mat = new THREE.SpriteMaterial({
+          map: cloudTextures[(i + p) % cloudTextures.length],
+          color: 0xcbd5e1,
+          transparent: true,
+          opacity: 0.6,
+          depthWrite: false,
+        });
+        const sprite = new THREE.Sprite(mat);
+        const offsetX = (p - 1) * (2.6 + Math.random() * 1.4);
+        const offsetY = (p === 1 ? 0.55 : -0.25) + (Math.random() - 0.5) * 0.5;
+        const offsetZ = (p - 1) * 0.6;
+        const w = (9.5 + Math.random() * 4.5) * clusterScale;
+        const h = w * (0.48 + Math.random() * 0.1);
+        sprite.position.set(offsetX, offsetY, offsetZ);
+        sprite.scale.set(w, h, 1);
+        cluster.add(sprite);
+        puffs.push({ sprite, mat, isUnderbelly: p !== 1 });
+      }
+
+      cluster.position.set(baseX, baseY, baseZ);
+      this.cloudGroup.add(cluster);
+      this.cloudClusters.push({
+        group: cluster,
+        puffs,
+        baseX,
+        baseY,
+        baseZ,
+        speed: 0.35 + Math.random() * 0.55,
+        phase: Math.random() * Math.PI * 2,
+      });
+    }
+    this.cloudGroup.visible = false;
+  }
+
+  buildSunRig() {
+    const sunTex = createGlowTexture(
+      "rgba(254, 240, 138, 1)",
+      "rgba(251, 146, 60, 0.55)"
+    );
+    const sunMat = new THREE.SpriteMaterial({
+      map: sunTex,
+      transparent: true,
+      opacity: 0.9,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+    });
+    this.sunSprite = new THREE.Sprite(sunMat);
+    this.sunSprite.position.set(10.5, 7.2, -6);
+    this.sunSprite.scale.set(9.5, 9.5, 1);
+    this.sunGroup.add(this.sunSprite);
+
+    this.sunRays = [];
+    const rayGeo = new THREE.PlaneGeometry(0.18, 6.5);
+    const rayMat = new THREE.MeshBasicMaterial({
+      color: 0xfde047,
+      transparent: true,
+      opacity: 0.22,
+      blending: THREE.AdditiveBlending,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+    });
+
+    for (let i = 0; i < 8; i++) {
+      const ray = new THREE.Mesh(rayGeo, rayMat);
+      const angle = (i / 8) * Math.PI * 2;
+      ray.position.set(
+        10.5 + Math.cos(angle) * 4.2,
+        7.2 + Math.sin(angle) * 4.2,
+        -6.2
+      );
+      ray.rotation.z = angle - Math.PI / 2;
+      this.sunGroup.add(ray);
+      this.sunRays.push({ mesh: ray, baseAngle: angle });
+    }
+    this.sunGroup.visible = false;
+  }
+
+  buildParticlePool() {
+    const rainStreakTex = createRainStreakTexture();
+    const rainGeo = new THREE.PlaneGeometry(0.11, 2.75);
+    this.rainMat = new THREE.MeshBasicMaterial({
+      map: rainStreakTex,
+      color: 0xdbeafe,
+      transparent: true,
+      opacity: 0.68,
+      blending: THREE.AdditiveBlending,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+    });
+    this.rainCount = window.innerWidth < 640 ? 380 : 750;
+    this.rainParticles = [];
+    for (let i = 0; i < this.rainCount; i++) {
+      const depth = Math.random(); // 0 = far mist-like streaks, 1 = near crisp fast streaks
+      this.rainParticles.push({
+        x: (Math.random() - 0.5) * 48,
+        y: (Math.random() - 0.5) * 30,
+        z: -16 + depth * 28,
+        speed: 0.72 + depth * 0.65 + Math.random() * 0.28,
+        lenScale: 0.7 + depth * 0.95,
+        widthScale: 0.55 + depth * 0.75,
+        phase: Math.random() * Math.PI * 2,
+      });
+    }
+
+    const mistTex = createRainMistTexture();
+    this.rainMistSprites = [];
+    for (let i = 0; i < 6; i++) {
+      const mistMat = new THREE.SpriteMaterial({
+        map: mistTex,
+        color: 0x94a3b8,
+        transparent: true,
+        opacity: 0.24,
+        depthWrite: false,
+      });
+      const mist = new THREE.Sprite(mistMat);
+      mist.position.set((i - 2.5) * 11, -2 + (i % 3) * 3.5, -10 + (i % 2) * 5);
+      mist.scale.set(22, 11, 1);
+      mist.visible = false;
+      this.weatherGroup.add(mist);
+      this.rainMistSprites.push({
+        sprite: mist,
+        speed: 1.6 + (i % 3) * 0.7,
+        baseY: mist.position.y,
+        phase: i * 1.1,
+      });
+    }
+
+    const splashGeo = new THREE.RingGeometry(0.12, 0.2, 18);
+    const splashMat = new THREE.MeshBasicMaterial({
+      color: 0xbae6fd,
+      transparent: true,
+      opacity: 0.42,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+    });
+    const splashCount = window.innerWidth < 640 ? 22 : 40;
+
+    const snowTextures = [
+      createSnowflakeTexture(0),
+      createSnowflakeTexture(1),
+      createSnowflakeTexture(2),
+    ];
+
+    this.caTexture = createCaWeatherTexture();
+
+    const moteTex = createGlowTexture(
+      "rgba(254, 249, 195, 0.95)",
+      "rgba(250, 204, 21, 0.35)"
+    );
+    const moteMat = new THREE.SpriteMaterial({
+      map: moteTex,
+      transparent: true,
+      opacity: 0.75,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+    });
+
+    this.meshes = {
+      rain: new THREE.InstancedMesh(rainGeo, this.rainMat, this.rainCount),
+      splashes: new THREE.InstancedMesh(splashGeo, splashMat, splashCount),
+      snowSprites: [],
+      moteSprites: [],
+      caSprites: [],
+    };
+    this.weatherGroup.add(this.meshes.rain, this.meshes.splashes);
+
+    for (let i = 0; i < splashCount; i++) {
+      this.splashes.push({
+        x: 0,
+        y: -11.5,
+        z: 0,
+        life: 0,
+        maxLife: 0.36,
+        active: false,
+      });
+    }
+
+    const spritePoolSize = Math.min(this.particleCount, 90);
+    for (let i = 0; i < spritePoolSize; i++) {
+      const snowMat = new THREE.SpriteMaterial({
+        map: snowTextures[i % snowTextures.length],
+        transparent: true,
+        opacity: 0.9,
+        depthWrite: false,
+      });
+      const snow = new THREE.Sprite(snowMat);
+      const mote = new THREE.Sprite(moteMat.clone());
+      this.weatherGroup.add(snow, mote);
+      this.meshes.snowSprites.push(snow);
+      this.meshes.moteSprites.push(mote);
+    }
+
+    const caCount = window.innerWidth < 640 ? 12 : 18;
+    this.caParticles = [];
+    for (let i = 0; i < caCount; i++) {
+      const caMat = new THREE.SpriteMaterial({
+        map: this.caTexture,
+        transparent: true,
+        opacity: 0.85,
+        depthWrite: false,
+      });
+      const caSprite = new THREE.Sprite(caMat);
+      this.weatherGroup.add(caSprite);
+      this.meshes.caSprites.push(caSprite);
+      this.caParticles.push({
+        x: (Math.random() - 0.5) * 40,
+        y: (Math.random() - 0.5) * 24,
+        z: -4 + Math.random() * 14,
+        speed: 0.7 + Math.random() * 0.7,
+        phase: Math.random() * Math.PI * 2,
+        scale: 1.0 + Math.random() * 0.55,
+      });
+    }
+
+    this.dummy = new THREE.Object3D();
+    for (let i = 0; i < this.particleCount; i++) {
+      this.particles.push({
+        x: (Math.random() - 0.5) * 44,
+        y: (Math.random() - 0.5) * 28,
+        z: (Math.random() - 0.5) * 24,
+        speed: 0.65 + Math.random() * 1.15,
+        phase: Math.random() * Math.PI * 2,
+        scale: 0.55 + Math.random() * 0.95,
+        rot: Math.random() * Math.PI * 2,
+        spin: (Math.random() - 0.5) * 1.2,
+      });
+    }
+  }
+
+  applyClimate(climate) {
+    this.activeClimate = climate;
+    const isDay = this.isDayActive();
+    const isClear = climate === "sunny" || climate === "night";
+    const isSunny = isClear && isDay;
+    const isClearNight = isClear && !isDay;
+    const isRain = climate === "rain";
+    const isStorm = climate === "thunderstorm";
+    const hasRain = isRain || isStorm;
+    const isWindy = climate === "windy";
+    const isSnow = climate === "snow";
+    const hasClouds = climate === "cloudy" || hasRain || isWindy || isSnow;
+
+    this.sunGroup.visible = isSunny;
+    this.sunLight.intensity = isSunny ? 2.8 : isDay ? 1.15 : hasRain ? 0.35 : 0.45;
+    this.nightGroup.visible = !isDay;
+    this.moonSprite.visible = !isDay && !hasRain;
+    this.moonHalo.visible = !isDay && !hasRain;
+    this.moonLight.intensity = !isDay && !hasRain ? (isClearNight ? 1.5 : 0.9) : 0;
+    this.starMat.opacity = isClearNight ? 0.92 : hasRain ? 0.2 : 0.52;
+    this.ambientLight.intensity = isDay
+      ? isStorm
+        ? 0.95
+        : isRain
+          ? 1.05
+          : 1.35
+      : isStorm
+        ? 0.65
+        : isRain
+          ? 0.78
+          : 0.95;
+
+    this.stormGroup.visible = hasRain;
+    if (!hasRain) {
+      this.lightningLight.intensity = 0;
+      this.skyFlashMat.opacity = 0;
+      this.lightningCoreMat.opacity = 0;
+      this.lightningHaloMat.opacity = 0;
+    } else {
+      this.lightningState.nextStrikeIn = isStorm ? 0.55 : 0.95;
+      this.lightningState.flashTimer = 0;
+    }
+
+    if (isDay) {
+      if (isStorm) {
+        document.body.style.background =
+          "radial-gradient(circle at 30% 18%, #334155 0%, #1e293b 48%, #0f172a 85%)";
+      } else if (isRain) {
+        document.body.style.background =
+          "radial-gradient(circle at 25% 20%, #3b4f6e 0%, #1e293b 50%, #0f172a 85%)";
+      } else if (isClear) {
+        document.body.style.background =
+          "radial-gradient(circle at 75% 18%, #0284c7 0%, #1d4ed8 42%, #0f172a 85%)";
+      } else if (isWindy) {
+        document.body.style.background =
+          "radial-gradient(circle at 18% 25%, #0d9488 0%, #1e3a5f 45%, #0f172a 85%)";
+      } else if (isSnow) {
+        document.body.style.background =
+          "radial-gradient(circle at 30% 20%, #38bdf8 0%, #1e3a8a 48%, #0f172a 88%)";
+      } else {
+        document.body.style.background =
+          "radial-gradient(circle at 25% 25%, #2563eb 0%, #1e3a8a 45%, #0f172a 85%)";
+      }
+    } else {
+      if (isStorm) {
+        document.body.style.background =
+          "radial-gradient(circle at 30% 18%, #1e293b 0%, #0b1120 45%, #03060c 85%)";
+      } else if (isRain) {
+        document.body.style.background =
+          "radial-gradient(circle at 25% 20%, #1e293b 0%, #0d1526 48%, #050811 82%)";
+      } else if (isClear) {
+        document.body.style.background =
+          "radial-gradient(circle at 75% 18%, #1e1b4b 0%, #0f172a 44%, #020617 85%)";
+      } else if (isWindy) {
+        document.body.style.background =
+          "radial-gradient(circle at 15% 30%, #0f766e 0%, #0f172a 48%, #040812 84%)";
+      } else if (isSnow) {
+        document.body.style.background =
+          "radial-gradient(circle at 30% 20%, #1e3a8a 0%, #0b132b 55%, #040711 88%)";
+      } else {
+        document.body.style.background =
+          "radial-gradient(circle at 20% 30%, #172554 0%, #0f172a 52%, #050814 88%)";
+      }
+    }
+
+    this.meshes.rain.visible = hasRain || isWindy;
+    this.rainMat.opacity = isStorm ? 0.78 : isRain ? 0.66 : 0.32;
+    this.meshes.splashes.visible = hasRain;
+    this.rainMistSprites.forEach(({ sprite }) => {
+      sprite.visible = hasRain;
+      sprite.material.opacity = isStorm ? 0.26 : 0.18;
+    });
+    this.meshes.snowSprites.forEach((s, idx) => {
+      s.visible = isSnow && idx < this.particles.length;
+    });
+    this.meshes.moteSprites.forEach((s, idx) => {
+      s.visible = isClear && idx < this.particles.length;
+      if (isClear) {
+        s.material.color.setHex(isDay ? 0xfef08a : 0xbae6fd);
+        s.material.opacity = isDay ? 0.78 : 0.45;
+      }
+    });
+
+    const caTint = isSnow
+      ? 0xf0f9ff
+      : hasRain
+        ? 0xdbeafe
+        : isWindy
+          ? 0xccfbf1
+          : isClear
+            ? isDay
+              ? 0xfef08a
+              : 0xe0e7ff
+            : 0xe2e8f0;
+    this.meshes.caSprites.forEach((s) => {
+      s.visible = true;
+      s.material.color.setHex(caTint);
+      s.material.opacity = isSnow ? 0.9 : hasRain ? 0.82 : isWindy ? 0.85 : isClear ? (isDay ? 0.84 : 0.78) : 0.72;
+    });
+
+    this.cloudGroup.visible = hasClouds;
+    this.cloudClusters.forEach((cluster) => {
+      cluster.puffs.forEach(({ mat, isUnderbelly }) => {
+        if (hasRain) {
+          if (isDay) {
+            mat.color.setHex(isUnderbelly ? 0x334155 : 0x64748b);
+          } else {
+            mat.color.setHex(isUnderbelly ? 0x1e293b : 0x475569);
+          }
+          mat.opacity = isStorm ? 0.88 : 0.78;
+        } else if (isWindy) {
+          mat.color.setHex(isDay ? 0xe2e8f0 : 0x94a3b8);
+          mat.opacity = isDay ? 0.56 : 0.46;
+        } else if (isSnow) {
+          mat.color.setHex(isUnderbelly ? 0xcbd5e1 : 0xf0f9ff);
+          mat.opacity = isDay ? 0.52 : 0.38;
+        } else {
+          mat.color.setHex(
+            isDay
+              ? isUnderbelly
+                ? 0xcbd5e1
+                : 0xf8fafc
+              : isUnderbelly
+                ? 0x64748b
+                : 0x94a3b8
+          );
+          mat.opacity = isDay ? 0.74 : 0.56;
+        }
+      });
+    });
+
+    document.body.classList.toggle("weather-fx-rain", isRain);
+    document.body.classList.toggle("weather-fx-storm", isStorm);
+    document.body.classList.toggle("weather-fx-wind", isWindy);
+
+    if (!hasRain && !isWindy && this.fxCtx) {
+      this.fxCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+    }
+    this.updateSurfaceTargets(true);
+    this.updateStatusBadge();
+  }
+
+  updateStatusBadge() {
+    const isDay = this.isDayActive();
+    const isClear = this.activeClimate === "sunny" || this.activeClimate === "night";
+    const displayClimate = isClear ? (isDay ? "sunny" : "night") : this.activeClimate;
+    const label = CLIMATE_MODES[displayClimate] || "Live Weather";
+    const icon = CLIMATE_ICONS[displayClimate] || "🌦️";
+    const prefix = this.selectedMode === "live" ? "Live" : "Preview";
+    const hasTemp = typeof this.liveMeta.tempC === "number";
+    const hasWind = typeof this.liveMeta.windKmh === "number";
+    const tempText = hasTemp ? `${Math.round(this.liveMeta.tempC)}°C` : "--°C";
+    const placeText = this.liveMeta.place || DEFAULT_COORDS.label;
+
+    const iconEl = document.getElementById("weatherIcon");
+    if (iconEl) iconEl.textContent = icon;
+
+    const placeEl = document.getElementById("weatherPlace");
+    if (placeEl) placeEl.textContent = placeText;
+
+    const tempEl = document.getElementById("weatherTemp");
+    if (tempEl) tempEl.textContent = tempText;
+
+    const timeBtn = document.getElementById("weatherTimeBtn");
+    if (timeBtn) {
+      timeBtn.textContent = isDay ? "☀️ Day" : "🌙 Night";
+      timeBtn.classList.toggle("is-day", isDay);
+    }
+
+    const condEl = document.getElementById("weatherCond");
+    if (condEl) {
+      if (this.selectedMode === "live") {
+        const windStr = hasWind ? ` • ${Math.round(this.liveMeta.windKmh)} km/h` : "";
+        condEl.textContent = `${label}${windStr}`;
+      } else {
+        condEl.textContent = `Preview: ${label}`;
+      }
+    }
+
+    const badge = document.getElementById("weatherStatusBadge");
+    if (badge) {
+      const tempPart = hasTemp ? ` • ${tempText}` : "";
+      const windPart = hasWind ? ` • ${Math.round(this.liveMeta.windKmh)} km/h` : "";
+      const placePart = this.selectedMode === "live" && placeText ? ` (${placeText})` : "";
+      badge.textContent = `${prefix}: ${label}${tempPart}${windPart}${placePart}`;
+    }
+  }
+
+  setClimate(mode, skipFetch = false) {
+    this.selectedMode = CLIMATE_MODES[mode] ? mode : "live";
+    document.querySelectorAll(".weather-pill").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.climate === this.selectedMode);
+    });
+
+    const animSelect = document.getElementById("weatherAnimSelect");
+    if (animSelect && animSelect.value !== this.selectedMode) {
+      animSelect.value = this.selectedMode;
+    }
+
+    if (this.selectedMode === "live") {
+      this.timeOverride = null;
+      this.applyClimate(this.liveClimate);
+      if (!skipFetch) this.fetchLiveWeather(false);
+    } else {
+      if (this.selectedMode === "sunny") this.timeOverride = "day";
+      else if (this.selectedMode === "night") this.timeOverride = "night";
+      this.applyClimate(this.selectedMode);
+    }
+  }
+
+  getSavedCoords() {
+    try {
+      const raw = localStorage.getItem("calcium_weather_city");
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (
+        parsed &&
+        typeof parsed.lat === "number" &&
+        typeof parsed.lon === "number" &&
+        parsed.label
+      ) {
+        return parsed;
+      }
+    } catch (_) {}
+    return null;
+  }
+
+  saveCoords(lat, lon, label) {
+    try {
+      localStorage.setItem(
+        "calcium_weather_city",
+        JSON.stringify({ lat: Number(lat), lon: Number(lon), label })
+      );
+    } catch (_) {}
+  }
+
+  async resolvePlaceName(lat, lon) {
+    try {
+      const url =
+        `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${encodeURIComponent(lat)}` +
+        `&longitude=${encodeURIComponent(lon)}&localityLanguage=en`;
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) return "Near You";
+      const data = await res.json();
+      return (data && (data.city || data.principalSubdivision || data.locality)) || "Near You";
+    } catch (_) {
+      return "Near You";
+    }
+  }
+
+  async searchAndSetCity(cityQuery) {
+    const q = (cityQuery || "").trim();
+    if (!q) return false;
+    const condEl = document.getElementById("weatherCond");
+    if (condEl) condEl.textContent = "Searching city...";
+
+    try {
+      const url =
+        `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}` +
+        `&count=1&language=en&format=json`;
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) {
+        this.updateStatusBadge();
+        return false;
+      }
+      const data = await res.json();
+      const hit = data && data.results && data.results[0];
+      if (!hit) {
+        if (condEl) condEl.textContent = `City "${q}" not found`;
+        setTimeout(() => this.updateStatusBadge(), 2200);
+        return false;
+      }
+
+      const reqId = (this.latestRequestId || 0) + 1;
+      this.latestRequestId = reqId;
+      this.saveCoords(hit.latitude, hit.longitude, hit.name);
+      await this.queryOpenMeteo(hit.latitude, hit.longitude, hit.name, reqId);
+      return true;
+    } catch (_) {
+      this.updateStatusBadge();
+      return false;
+    }
+  }
+
+  async queryOpenMeteo(lat, lon, placeName, requestId) {
+    try {
+      const url =
+        `https://api.open-meteo.com/v1/forecast?latitude=${encodeURIComponent(lat)}` +
+        `&longitude=${encodeURIComponent(lon)}&current=temperature_2m,weather_code,wind_speed_10m,is_day`;
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) return;
+      const data = await res.json();
+      const cur = data && data.current;
+      if (!cur) return;
+      if (typeof requestId === "number" && requestId < (this.latestRequestId || 0)) return;
+
+      if (typeof cur.is_day === "number") {
+        this.liveIsDay = cur.is_day === 1;
+      }
+      this.liveMeta = {
+        tempC: cur.temperature_2m,
+        windKmh: cur.wind_speed_10m,
+        place: placeName || DEFAULT_COORDS.label,
+      };
+      this.liveClimate = mapWmoToClimate(cur.weather_code, cur.wind_speed_10m, this.liveIsDay);
+
+      if (this.selectedMode === "live") {
+        this.applyClimate(this.liveClimate);
+      } else {
+        this.updateStatusBadge();
+      }
+    } catch (_) {
+      this.updateStatusBadge();
+    }
+  }
+
+  fetchLiveWeather(forcePrompt) {
+    const activeCoords = this.getSavedCoords() || DEFAULT_COORDS;
+    const baseReqId = (this.latestRequestId || 0) + 1;
+    this.latestRequestId = baseReqId;
+    this.queryOpenMeteo(activeCoords.lat, activeCoords.lon, activeCoords.label, baseReqId);
+
+    // Only query browser geolocation when the user explicitly clicks the Location button.
+    // Auto-running geolocation on page load overwrites the city with coarse desktop IP locations.
+    if (!forcePrompt || !navigator.geolocation) return;
+
+    const condEl = document.getElementById("weatherCond");
+    if (condEl) condEl.textContent = "Locating...";
+
+    navigator.geolocation.getCurrentPosition(
+      async (pos) => {
+        const accuracy = pos && pos.coords ? pos.coords.accuracy : Infinity;
+        if (typeof accuracy === "number" && accuracy > 5000) {
+          if (condEl) condEl.textContent = "GPS unavailable (using city)";
+          setTimeout(() => this.updateStatusBadge(), 2200);
+          return;
+        }
+
+        const geoReqId = (this.latestRequestId || 0) + 1;
+        this.latestRequestId = geoReqId;
+        const lat = Number(pos.coords.latitude.toFixed(4));
+        const lon = Number(pos.coords.longitude.toFixed(4));
+        const placeName = await this.resolvePlaceName(lat, lon);
+        this.saveCoords(lat, lon, placeName);
+        this.queryOpenMeteo(lat, lon, placeName, geoReqId);
+      },
+      () => {
+        this.updateStatusBadge();
+      },
+      { enableHighAccuracy: true, timeout: 8000, maximumAge: 0 }
+    );
+  }
+
+  hasBlockingOverlay() {
+    if (document.querySelector(".rm-active, .lobby-visible")) return true;
+    const sturm = document.getElementById("sturmOverlay");
+    return Boolean(sturm && sturm.style.opacity === "1");
+  }
+
+  syncVisibility() {
+    const shouldRun = !document.hidden && !this.hasBlockingOverlay();
+    if (shouldRun && !this.isActive) {
+      this.isActive = true;
+      this.clock.start();
+      this.renderFrame();
+    } else if (!shouldRun && this.isActive) {
+      this.isActive = false;
+      if (this.rafId) {
+        cancelAnimationFrame(this.rafId);
+        this.rafId = null;
+      }
+    }
+  }
+
+  triggerLightningStrike(isStorm) {
+    const originX = (Math.random() - 0.5) * 26;
+    const originY = 8.8 + Math.random() * 2.2;
+    const endY = -5.5 + Math.random() * 4.5;
+    const boltZ = -5.5 + Math.random() * 2.5;
+    const showBolt = isStorm || Math.random() < 0.72;
+
+    if (showBolt) {
+      const verts = generateLightningVertices(originX, originY, endY, boltZ);
+      this.lightningCore.geometry.setAttribute(
+        "position",
+        new THREE.BufferAttribute(verts, 3)
+      );
+      this.lightningCore.geometry.computeBoundingSphere();
+    }
+
+    this.lightningLight.position.set(originX, originY, -3);
+    this.lightningState.originX = originX;
+    this.lightningState.hasBolt = showBolt;
+    this.lightningState.flashDuration = isStorm ? 0.52 : 0.44;
+    this.lightningState.flashTimer = this.lightningState.flashDuration;
+    this.lightningState.nextStrikeIn = isStorm
+      ? 1.5 + Math.random() * 2.4
+      : 3.2 + Math.random() * 3.8;
+  }
+
+  updateStorm(dt, isStorm) {
+    if (!this.stormGroup.visible) return 0;
+
+    const st = this.lightningState;
+    st.nextStrikeIn -= dt;
+    if (st.nextStrikeIn <= 0) {
+      this.triggerLightningStrike(isStorm);
+    }
+
+    let flashBoost = 0;
+    if (st.flashTimer > 0) {
+      st.flashTimer = Math.max(0, st.flashTimer - dt);
+      const progress = 1 - st.flashTimer / st.flashDuration;
+      // Natural double-flicker envelope: sharp first peak + secondary shimmer + decay
+      const firstPulse = Math.exp(-Math.pow((progress - 0.12) / 0.08, 2));
+      const secondPulse = 0.72 * Math.exp(-Math.pow((progress - 0.36) / 0.11, 2));
+      flashBoost = Math.min(1, firstPulse + secondPulse);
+
+      this.lightningLight.intensity = flashBoost * (isStorm ? 18 : 13);
+      this.skyFlashMat.opacity = flashBoost * (isStorm ? 0.24 : 0.16);
+      if (st.hasBolt) {
+        this.lightningCoreMat.opacity = flashBoost * 0.95;
+        this.lightningHaloMat.opacity = flashBoost * 0.55;
+      } else {
+        this.lightningCoreMat.opacity = 0;
+        this.lightningHaloMat.opacity = 0;
+      }
+    } else {
+      this.lightningLight.intensity = 0;
+      this.skyFlashMat.opacity = 0;
+      this.lightningCoreMat.opacity = 0;
+      this.lightningHaloMat.opacity = 0;
+    }
+
+    return flashBoost;
+  }
+
+  updateClouds(dt, elapsed, windStrength, hasRain, isStorm, flashBoost) {
+    if (!this.cloudGroup.visible) return;
+
+    const driftMult = windStrength > 10 ? 2.6 : hasRain ? 1.35 : 0.65;
+    for (let i = 0; i < this.cloudClusters.length; i++) {
+      const c = this.cloudClusters[i];
+      c.baseX += c.speed * driftMult * dt;
+      if (c.baseX > 28) c.baseX = -28;
+
+      const bobY = Math.sin(elapsed * 0.35 + c.phase) * 0.25;
+      c.group.position.set(c.baseX, c.baseY + bobY, c.baseZ);
+
+      if (hasRain) {
+        const dist = Math.abs(c.baseX - this.lightningState.originX);
+        const prox = Math.max(0, 1 - dist / 18);
+        const glow = flashBoost * (0.28 + 0.72 * prox);
+        const isDay = this.isDayActive();
+
+        for (const puff of c.puffs) {
+          const base = isDay
+            ? puff.isUnderbelly
+              ? 0.24
+              : 0.44
+            : puff.isUnderbelly
+              ? 0.14
+              : 0.30;
+          const lit = Math.min(0.95, base + glow * (isStorm ? 0.65 : 0.52));
+          puff.mat.color.setRGB(lit * 0.85, lit * 0.92, lit);
+        }
+      }
+    }
+  }
+
+  spawnSplash(x, z) {
+    for (let i = 0; i < this.splashes.length; i++) {
+      const sp = this.splashes[i];
+      if (!sp.active) {
+        sp.active = true;
+        sp.x = x;
+        sp.y = -11.4 + (Math.random() - 0.5) * 1.4;
+        sp.z = z;
+        sp.life = sp.maxLife;
+        return;
+      }
+    }
+  }
+
+  renderFrame() {
+    if (!this.isActive) return;
+
+    const dt = Math.min(this.clock.getDelta(), 0.05);
+    const elapsed = this.clock.elapsedTime;
+    const climate = this.activeClimate;
+    const isStorm = climate === "thunderstorm";
+    const isRain = climate === "rain";
+    const hasRain = isRain || isStorm;
+    const windStrength =
+      climate === "windy"
+        ? 16
+        : isStorm
+          ? 7.5
+          : isRain
+            ? 4.8
+            : climate === "snow"
+              ? 2.4
+              : 0.8;
+
+    this.camera.position.x += (this.pointerTarget.x * 2.2 - this.camera.position.x) * 0.04;
+    this.camera.position.y += (this.pointerTarget.y * 1.5 - this.camera.position.y) * 0.04;
+    this.camera.lookAt(0, 0, 0);
+
+    if (this.sunGroup.visible) {
+      const pulse = 1 + Math.sin(elapsed * 2.1) * 0.06;
+      this.sunSprite.scale.set(9.5 * pulse, 9.5 * pulse, 1);
+      this.sunRays.forEach(({ mesh, baseAngle }) => {
+        mesh.rotation.z = baseAngle - Math.PI / 2 + elapsed * 0.14;
+      });
+    }
+
+    if (this.nightGroup.visible) {
+      const moonPulse = 1 + Math.sin(elapsed * 1.3) * 0.04;
+      this.moonHalo.scale.set(9.2 * moonPulse, 9.2 * moonPulse, 1);
+      this.starField.rotation.z = elapsed * 0.004;
+      const baseStarOpacity =
+        climate === "night" || (climate === "sunny" && !this.isDayActive())
+          ? 0.86
+          : hasRain
+            ? 0.18
+            : 0.48;
+      this.starMat.opacity = baseStarOpacity + Math.sin(elapsed * 1.7) * 0.08;
+    }
+
+    const flashBoost = this.updateStorm(dt, isStorm);
+    this.updateClouds(dt, elapsed, windStrength, hasRain, isStorm, flashBoost);
+
+    if (this.meshes.rain.visible) {
+      const baseFall = isStorm ? 36 : isRain ? 29 : 11;
+      const slant = Math.atan2(windStrength, baseFall);
+      this.rainMat.opacity = Math.min(0.95, (isStorm ? 0.78 : isRain ? 0.66 : 0.32) + flashBoost * 0.22);
+
+      for (let i = 0; i < this.rainCount; i++) {
+        const rp = this.rainParticles[i];
+        rp.x += (windStrength + Math.sin(rp.phase + elapsed) * 0.6) * dt;
+        rp.y -= baseFall * rp.speed * dt;
+
+        if (rp.y < -13.5) {
+          if (hasRain && Math.random() < (isStorm ? 0.22 : 0.14)) {
+            this.spawnSplash(rp.x, rp.z);
+          }
+          rp.y = 13.5 + Math.random() * 3.5;
+          rp.x = (Math.random() - 0.5) * 48;
+        }
+        if (rp.x > 25) rp.x = -25;
+        if (rp.x < -25) rp.x = 25;
+
+        this.dummy.position.set(rp.x, rp.y, rp.z);
+        this.dummy.rotation.set(0, 0, slant);
+        const wScale = (climate === "windy" ? 0.6 : 0.9) * rp.widthScale;
+        const hScale = (isStorm ? 1.3 : isRain ? 1.05 : 0.85) * rp.lenScale;
+        this.dummy.scale.set(wScale, hScale, 1);
+        this.dummy.updateMatrix();
+        this.meshes.rain.setMatrixAt(i, this.dummy.matrix);
+      }
+      this.meshes.rain.instanceMatrix.needsUpdate = true;
+    }
+
+    if (hasRain) {
+      for (let i = 0; i < this.rainMistSprites.length; i++) {
+        const m = this.rainMistSprites[i];
+        m.sprite.position.x += (windStrength * 0.45 + m.speed) * dt;
+        m.sprite.position.y = m.baseY + Math.sin(elapsed * 0.4 + m.phase) * 0.8;
+        m.sprite.material.opacity = (isStorm ? 0.24 : 0.16) + flashBoost * 0.14;
+        if (m.sprite.position.x > 30) m.sprite.position.x = -30;
+      }
+    }
+
+    for (let i = 0; i < this.particles.length; i++) {
+      const p = this.particles[i];
+      p.phase += dt * 2.4;
+
+      if (climate === "snow") {
+        p.x += (Math.sin(p.phase) * 1.6 + windStrength * 0.25) * dt;
+        p.y -= 3.2 * p.speed * dt;
+      } else if (climate === "sunny" || climate === "night") {
+        p.x += Math.cos(p.phase * 0.6) * 0.7 * dt;
+        p.y += Math.sin(p.phase * 0.8) * 0.65 * dt;
+      } else {
+        p.x += (windStrength * 0.35 + Math.cos(p.phase * 0.4) * 0.5) * dt;
+        p.y += Math.sin(p.phase * 0.5) * 0.25 * dt;
+      }
+
+      if (p.y < -15) p.y = 15;
+      if (p.y > 15) p.y = -15;
+      if (p.x > 23) p.x = -23;
+      if (p.x < -23) p.x = 23;
+
+      const snow = this.meshes.snowSprites[i];
+      if (snow && snow.visible) {
+        snow.position.set(p.x, p.y, p.z);
+        snow.material.rotation = p.rot + elapsed * p.spin;
+        const s = 0.88 * p.scale;
+        snow.scale.set(s, s, 1);
+      }
+
+      const mote = this.meshes.moteSprites[i];
+      if (mote && mote.visible) {
+        mote.position.set(p.x, p.y, p.z);
+        const m = (0.45 + Math.sin(p.phase * 1.5) * 0.15) * p.scale;
+        mote.scale.set(m, m, 1);
+      }
+    }
+
+    // Animate clean "CA" particles across all weather animations
+    const isClear = climate === "sunny" || climate === "night";
+    const isDay = this.isDayActive();
+    for (let i = 0; i < this.caParticles.length; i++) {
+      const cp = this.caParticles[i];
+      const ca = this.meshes.caSprites[i];
+      if (!ca || !ca.visible) continue;
+
+      cp.phase += dt * 1.9;
+      if (climate === "snow") {
+        cp.x += (Math.sin(cp.phase) * 1.4 + windStrength * 0.22) * dt;
+        cp.y -= 2.6 * cp.speed * dt;
+        ca.material.rotation = Math.sin(cp.phase * 0.7) * 0.2;
+      } else if (hasRain) {
+        const caFall = (isStorm ? 22 : 17) * cp.speed;
+        cp.x += (windStrength + Math.sin(cp.phase) * 0.8) * dt;
+        cp.y -= caFall * dt;
+        ca.material.rotation = Math.atan2(windStrength, isStorm ? 22 : 17) * 0.45;
+        ca.material.opacity = Math.min(1, 0.76 + flashBoost * 0.24);
+      } else if (climate === "windy") {
+        cp.x += windStrength * 0.85 * cp.speed * dt;
+        cp.y += Math.cos(cp.phase * 1.2) * 1.8 * dt;
+        ca.material.rotation = Math.sin(cp.phase) * 0.15;
+      } else if (isClear) {
+        cp.x += Math.cos(cp.phase * 0.55) * 0.75 * dt;
+        cp.y += Math.sin(cp.phase * 0.75) * 0.65 * dt;
+        ca.material.rotation = Math.sin(cp.phase * 0.5) * 0.12;
+        ca.material.opacity = (isDay ? 0.76 : 0.68) + Math.sin(cp.phase * 1.3) * 0.15;
+      } else {
+        // Cloudy: gentle horizontal drift
+        cp.x += (windStrength * 0.45 + Math.cos(cp.phase * 0.4) * 0.4) * dt;
+        cp.y += Math.sin(cp.phase * 0.5) * 0.3 * dt;
+        ca.material.rotation = Math.sin(cp.phase * 0.4) * 0.08;
+      }
+
+      if (cp.y < -14) cp.y = 14;
+      if (cp.y > 14) cp.y = -14;
+      if (cp.x > 23) cp.x = -23;
+      if (cp.x < -23) cp.x = 23;
+
+      ca.position.set(cp.x, cp.y, cp.z);
+      const cs = (climate === "snow" ? 0.95 : 0.88) * cp.scale;
+      ca.scale.set(cs, cs, 1);
+    }
+
+    if (this.meshes.splashes.visible) {
+      for (let i = 0; i < this.splashes.length; i++) {
+        const sp = this.splashes[i];
+        if (sp.active) {
+          sp.life -= dt;
+          if (sp.life <= 0) {
+            sp.active = false;
+            this.dummy.position.set(0, -30, 0);
+            this.dummy.scale.set(0.0001, 0.0001, 0.0001);
+          } else {
+            const t = 1 - sp.life / sp.maxLife;
+            const ringScale = 0.35 + t * 1.75;
+            const fadeScale = ringScale * (1 - t * 0.35);
+            this.dummy.position.set(sp.x, sp.y, sp.z);
+            this.dummy.rotation.set(-Math.PI / 2 + 0.25, 0, 0);
+            this.dummy.scale.set(fadeScale, fadeScale, 1);
+          }
+        } else {
+          this.dummy.position.set(0, -30, 0);
+          this.dummy.scale.set(0.0001, 0.0001, 0.0001);
+        }
+        this.dummy.updateMatrix();
+        this.meshes.splashes.setMatrixAt(i, this.dummy.matrix);
+      }
+      this.meshes.splashes.instanceMatrix.needsUpdate = true;
+    }
+
+    this.renderer.render(this.scene, this.camera);
+    this.updateLogoImpact(elapsed, climate, flashBoost);
+    this.renderSurfaceFx(dt, elapsed, climate, flashBoost);
+    this.rafId = requestAnimationFrame(() => this.renderFrame());
+  }
+
+  bindEvents() {
+    window.addEventListener(
+      "resize",
+      () => {
+        const w = Math.max(window.innerWidth, 1);
+        const h = Math.max(window.innerHeight, 1);
+        this.camera.aspect = w / h;
+        this.camera.updateProjectionMatrix();
+        this.renderer.setSize(w, h, false);
+        this.resizeSurfaceFx();
+        this.updateSurfaceTargets(true);
+      },
+      { passive: true }
+    );
+
+    window.addEventListener(
+      "scroll",
+      () => {
+        this.updateSurfaceTargets(true);
+      },
+      { passive: true }
+    );
+
+    window.addEventListener(
+      "mousemove",
+      (e) => {
+        this.pointerTarget.x = (e.clientX / Math.max(window.innerWidth, 1) - 0.5) * 2;
+        this.pointerTarget.y = -(e.clientY / Math.max(window.innerHeight, 1) - 0.5) * 2;
+      },
+      { passive: true }
+    );
+
+    document.addEventListener("visibilitychange", () => this.syncVisibility());
+
+    const observer = new MutationObserver(() => this.syncVisibility());
+    [
+      "readModeOverlay",
+      "planningModeOverlay",
+      "friendsModeOverlay",
+      "squadLobbyOverlay",
+      "sturmOverlay",
+    ].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) {
+        observer.observe(el, {
+          attributes: true,
+          attributeFilter: ["class", "style"],
+        });
+      }
+    });
+
+    document.querySelectorAll(".weather-pill").forEach((btn) => {
+      btn.addEventListener("click", () => this.setClimate(btn.dataset.climate));
+    });
+
+    const animSelect = document.getElementById("weatherAnimSelect");
+    if (animSelect) {
+      animSelect.addEventListener("change", (e) => {
+        this.setClimate(e.target.value);
+      });
+    }
+
+    const locBtn = document.getElementById("weatherLocateBtn");
+    if (locBtn) {
+      locBtn.addEventListener("click", () => {
+        this.setClimate("live", true);
+        this.fetchLiveWeather(true);
+      });
+    }
+
+    const timeBtn = document.getElementById("weatherTimeBtn");
+    if (timeBtn) {
+      timeBtn.addEventListener("click", () => {
+        this.toggleDayNight();
+      });
+    }
+
+    const placeBtn = document.getElementById("weatherPlaceBtn");
+    const cityForm = document.getElementById("weatherCityForm");
+    const cityInput = document.getElementById("weatherCityInput");
+    const cityCancel = document.getElementById("weatherCityCancel");
+    const weatherMeta = document.querySelector(".weather-meta");
+
+    const toggleCityEditor = (open) => {
+      if (!cityForm || !weatherMeta) return;
+      cityForm.hidden = !open;
+      weatherMeta.hidden = open;
+      if (open && cityInput) {
+        cityInput.value = this.liveMeta.place || DEFAULT_COORDS.label;
+        cityInput.focus();
+        cityInput.select();
+      }
+    };
+
+    if (placeBtn && cityForm) {
+      placeBtn.addEventListener("click", () => toggleCityEditor(true));
+      cityForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const val = cityInput ? cityInput.value : "";
+        toggleCityEditor(false);
+        await this.searchAndSetCity(val);
+      });
+      if (cityCancel) {
+        cityCancel.addEventListener("click", () => toggleCityEditor(false));
+      }
+    }
+  }
+}
+
+const controller = new WeatherSceneController();
+window.CalciumWeather3D = {
+  setClimate: (mode) => controller.setClimate(mode),
+  refreshLiveWeather: () => controller.fetchLiveWeather(true),
+  setCity: (name) => controller.searchAndSetCity(name),
+};
