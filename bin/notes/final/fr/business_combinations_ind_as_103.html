@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 12: Ind AS 103 Business Combinations | Financial Reporting Notes</title>
+  <meta name="description" content="Complete CA Final Financial Reporting Chapter 12 study notes on Ind AS 103 Business Combinations — explained clearly with easy everyday examples covering Business Definition &amp; Concentration Test, Acquisition Method, Purchase Consideration, PPA Exceptions, Goodwill &amp; Bargain Purchase Carve-Out, Measurement Period, Reverse Acquisitions, Appendix C Common Control, HUL &amp; L&amp;T Extracts, all 40 Illustrations, TYK Q1–Q10, and 18 Interactive MCQs." />
+
+  <!-- Schema.org LearningResource Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "Chapter 12: Ind AS 103 Business Combinations",
+    "description": "Exhaustive study guide covering Business vs Asset Acquisition, Substantive Process & Concentration Test, Acquirer Identification, Acquisition Date, Step Acquisitions, Purchase Consideration, PPA Exceptions, Goodwill & Bargain Purchase, Reverse Acquisitions, Appendix C Common Control Pooling of Interest, HUL & L&T Extracts, and Solved Practice Questions.",
+    "educationalLevel": "CA Final",
+    "learningResourceType": "Study Notes"
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'\\[',right:'\\]',display:true},{left:'$',right:'$',display:false},{left:'\\(',right:'\\)',display:false}]});"></script>
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="../../assets/template.css" />
+
+  <style>
+    :root {
+      --primary: #1d4ed8;
+      --primary-light: #eff6ff;
+      --primary-border: #bfdbfe;
+      --accent: #0f766e;
+      --accent-light: #f0fdfa;
+      --amber: #b45309;
+      --amber-light: #fffbeb;
+      --purple: #6d28d9;
+      --purple-light: #f5f3ff;
+      --slate: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+      --card: #ffffff;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--slate);
+      line-height: 1.65;
+    }
+
+    .layout { display: flex; height: calc(100vh - 60px); }
+    .sidebar { width: 300px; background: #ffffff; border-right: 1px solid var(--border); overflow-y: auto; padding: 18px 14px; flex-shrink: 0; }
+    .sidebar-section-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin: 14px 8px 6px; }
+    .sidebar-link { display: block; padding: 7px 11px; border-radius: 8px; text-decoration: none; color: var(--slate); font-size: 0.85rem; font-weight: 500; margin-bottom: 2px; }
+    .sidebar-link:hover, .sidebar-link.active { background: var(--primary-light); color: var(--primary); font-weight: 700; }
+    .content { flex: 1; overflow-y: auto; padding: 28px 34px 64px; background: var(--bg); }
+    .content-container { max-width: 1000px; margin: 0 auto; }
+    .topbar-left, .topbar-right { display: flex; align-items: center; gap: 12px; }
+    .sidebar-toggle, .toggle-btn { background: #f1f5f9; border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; font-weight: 600; cursor: pointer; }
+    .brand, .topbar-link { text-decoration: none; color: #0f172a; font-weight: 700; font-size: 0.9rem; }
+    .topbar-link { color: var(--primary); }
+
+    /* Simple Example & Intuition Box */
+    .simple-box {
+      background: linear-gradient(135deg, #ecfeff 0%, #f0fdf4 100%);
+      border: 1.5px solid #5eead4;
+      border-left: 5px solid #0d9488;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+    .simple-box h4 {
+      margin: 0 0 8px;
+      color: #0f766e;
+      font-size: 1rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .simple-box p, .simple-box ul {
+      margin: 6px 0;
+      color: #134e4a;
+      font-size: 0.94rem;
+    }
+
+    /* Hero */
+    .chapter-hero {
+      background: linear-gradient(135deg, #1e1b4b 0%, #1d4ed8 55%, #0f766e 100%);
+      color: #fff;
+      border-radius: 18px;
+      padding: 34px 32px;
+      margin-bottom: 28px;
+      box-shadow: 0 12px 30px rgba(29, 78, 216, 0.2);
+    }
+    .chapter-hero .hero-tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .chapter-hero h1 { margin: 0 0 10px; font-size: 2rem; font-weight: 800; line-height: 1.22; color: #fff; }
+    .chapter-hero p { margin: 0 0 18px; color: #dbeafe; font-size: 0.99rem; max-width: 860px; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; }
+    .hero-badge { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22); padding: 6px 12px; border-radius: 8px; font-size: 0.81rem; font-weight: 600; color: #f8fafc; }
+
+    /* Section Cards */
+    .section-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 26px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+    }
+    .section-header { display: flex; align-items: flex-start; gap: 14px; padding-bottom: 16px; margin-bottom: 18px; border-bottom: 2px solid #f1f5f9; }
+    .section-num { background: var(--primary); color: #fff; font-weight: 800; font-size: 0.88rem; min-width: 36px; height: 36px; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .section-title { margin: 0 0 4px; font-size: 1.36rem; font-weight: 800; color: #0f172a; }
+    .section-sub { margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .section-tag { display: inline-block; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); margin-bottom: 6px; }
+    .sub-title { font-size: 1.08rem; font-weight: 700; color: #0f172a; margin: 20px 0 10px; border-left: 4px solid var(--primary); padding-left: 10px; }
+
+    /* Flow & Formula Cards */
+    .flow-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 16px 0; }
+    .flow-step { background: #f8fafc; border: 1px solid var(--border); border-top: 4px solid var(--primary); border-radius: 12px; padding: 14px 16px; }
+    .flow-step .flow-num { display: inline-block; font-size: 0.74rem; font-weight: 800; color: var(--primary); text-transform: uppercase; margin-bottom: 4px; }
+    .flow-step strong { display: block; margin-bottom: 6px; color: #0f172a; font-size: 0.95rem; }
+    .flow-step p { margin: 0; font-size: 0.87rem; color: #475569; }
+
+    .diagram-box { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 14px; padding: 18px; margin: 18px 0; overflow-x: auto; }
+    .diagram-caption { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 10px; text-align: center; }
+
+    .formula-card { background: #f8fafc; border: 1.5px solid var(--primary-border); border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
+    .formula-title { font-weight: 700; color: var(--primary); font-size: 0.9rem; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.03em; }
+    .callout-amber { background: var(--amber-light); border: 1px solid #fde68a; border-left: 5px solid #d97706; border-radius: 10px; padding: 14px 18px; margin: 16px 0; }
+    .callout-amber .callout-title { font-weight: 700; color: #92400e; margin-bottom: 6px; }
+    .callout-blue { background: var(--primary-light); border: 1px solid var(--primary-border); border-left: 5px solid var(--primary); border-radius: 10px; padding: 14px 18px; margin: 16px 0; }
+    .callout-blue .callout-title { font-weight: 700; color: #1e40af; margin-bottom: 6px; }
+    .callout-green { background: #f0fdf4; border: 1px solid #bbf7d0; border-left: 5px solid #16a34a; border-radius: 10px; padding: 14px 18px; margin: 16px 0; }
+    .callout-green .callout-title { font-weight: 700; color: #166534; margin-bottom: 6px; }
+
+    .extract-box { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 12px; padding: 18px 20px; margin: 18px 0; }
+    .extract-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+    .extract-badge { background: #0f172a; color: #fff; font-size: 0.74rem; font-weight: 700; padding: 3px 9px; border-radius: 6px; text-transform: uppercase; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; margin: 16px 0; border: 1px solid var(--border); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.89rem; }
+    th, td { padding: 10px 13px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+    tr:last-child td { border-bottom: none; }
+
+    /* Accordions */
+    .tyk-card { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 12px; padding: 18px 20px; margin: 16px 0; }
+    .tyk-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+    .tyk-badge { background: #e0e7ff; color: #3730a3; font-weight: 700; font-size: 0.78rem; padding: 4px 10px; border-radius: 6px; }
+    .btn-toggle-sol { background: #0f172a; color: #fff; border: none; padding: 6px 14px; border-radius: 8px; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+    .btn-toggle-sol:hover { background: var(--primary); }
+    .tyk-solution { display: none; margin-top: 14px; padding-top: 14px; border-top: 1.5px dashed #cbd5e1; font-size: 0.92rem; }
+
+    /* Interactive Topic MCQ Card */
+    .topic-quiz-card { background: #fefce8; border: 1.5px solid #fde047; border-radius: 14px; padding: 18px 20px; margin: 22px 0 8px; }
+    .quiz-q-header { font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #854d0e; margin-bottom: 6px; }
+    .quiz-question { font-weight: 600; color: #0f172a; margin: 0 0 12px; }
+    .mcq-options-grid { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 12px; }
+    .mcq-option-item { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 10px 14px; cursor: pointer; font-size: 0.91rem; transition: all 0.16s ease; }
+    .mcq-option-item:hover { border-color: var(--primary); background: #f8fafc; }
+    .mcq-option-item.selected-correct, .mcq-option-item.correct { background: #dcfce7 !important; border-color: #16a34a !important; color: #14532d !important; font-weight: 600; }
+    .mcq-option-item.selected-wrong, .mcq-option-item.wrong { background: #fee2e2 !important; border-color: #dc2626 !important; color: #7f1d1d !important; }
+    .mcq-option-item.reveal-correct { background: #f0fdf4 !important; border-color: #22c55e !important; color: #15803d !important; font-style: italic; }
+    .btn-show-ans { background: #854d0e; color: #fff; border: none; padding: 6px 13px; border-radius: 8px; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+    .explanation-box { display: none; margin-top: 12px; background: #ffffff; border-left: 4px solid #16a34a; padding: 12px 14px; border-radius: 8px; font-size: 0.9rem; }
+
+    pre.je-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 0.84rem; font-family: 'JetBrains Mono', monospace; line-height: 1.5; }
+    .topbar-btn { text-decoration: none; background: #f1f5f9; border: 1px solid var(--border); color: var(--slate); border-radius: 10px; font-weight: 600; font-size: 0.88rem; }
+    .topbar-btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+  </style>
+</head>
+<body>
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="sidebar-toggle toggle-btn" id="sidebar-toggle" onclick="toggleSidebar()" aria-label="Toggle navigation">&#9776;</button>
+      <a href="../../notes/frnotes.html" class="brand">&larr; FR Hub</a>
+      <span class="crumb-sep">/</span>
+      <span class="crumb-curr">Chapter 12: Ind AS 103 — Business Combinations</span>
+    </div>
+    <div class="topbar-right">
+      <div class="progress-container">
+        <div class="progress-bar" id="reading-progress"></div>
+      </div>
+      <a href="financial_instruments.html" class="topbar-link">&larr; Ch 11</a>
+      <a href="../../notes/frnotes.html" class="topbar-link">All Chapters</a>
+      <a href="group_entities_consolidation.html" class="topbar-link">Ch 13 &rarr;</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-section-label">Foundations &amp; Scope</div>
+      <a href="#overview" class="sidebar-link active">01. Big Picture &amp; Business vs. Asset Acquisition</a>
+      <a href="#scope-business" class="sidebar-link">02. Business Definition, Substantive Process &amp; Concentration Test</a>
+
+      <div class="sidebar-section-label">The Acquisition Method (Steps 1–4)</div>
+      <a href="#acquirer-date" class="sidebar-link">03. Step 1 (Acquirer) &amp; Step 2 (Acquisition Date)</a>
+      <a href="#step-pc" class="sidebar-link">04. Step Acquisitions, Contract Alone &amp; Purchase Consideration</a>
+      <a href="#ppa-exceptions" class="sidebar-link">05. Step 3 (PPA), Recognition/Measurement Exceptions &amp; Intangibles</a>
+      <a href="#goodwill-nci-period" class="sidebar-link">06. NCI, Goodwill vs. Bargain Purchase, 1-Yr Window &amp; Separate Deals</a>
+      <a href="#subseq-disc" class="sidebar-link">07. Subsequent Accounting &amp; Ind AS 103 Disclosures</a>
+
+      <div class="sidebar-section-label">Special Transactions &amp; Common Control</div>
+      <a href="#reverse-acq" class="sidebar-link">08. Reverse Acquisitions (Worked Models)</a>
+      <a href="#common-ctrl" class="sidebar-link">09. Appendix C: Common Control, Demergers &amp; Illus 40</a>
+
+      <div class="sidebar-section-label">Extracts, Comparison &amp; Practice</div>
+      <a href="#extracts" class="sidebar-link">10. HUL &amp; L&amp;T Listed Company Extracts</a>
+      <a href="#as14-carve" class="sidebar-link">11. Ind AS 103 vs. AS 14, IFRS 3 Carve-Out/In &amp; Ind AS 10 App A</a>
+      <a href="#ch12-tyk" class="sidebar-link">12. Solved Practice Questions (TYK Q1–Q10)</a>
+      <a href="#master-synthesis" class="sidebar-link">13. 10-Second Master Cheat Sheet</a>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content" id="mainContent">
+      <div class="content-container">
+
+        <!-- HERO -->
+        <div class="chapter-hero">
+          <div class="hero-tag">Financial Reporting &bull; Chapter 12 &bull; Module 5 Master Guide</div>
+          <h1>Ind AS 103: Business Combinations</h1>
+          <p>Everything from the Concentration Test &amp; Substantive Process Flowchart, Identifying the Accounting Acquirer, Step Acquisitions, Purchase Consideration, PPA Exceptions, Contingent Consideration, SBP Replacement Awards &amp; Goodwill/Bargain Purchase Carve-Out to Reverse Acquisitions, Appendix C Common Control Mergers, HUL &amp; L&amp;T Extracts, and TYK Q1–Q10 — explained neatly with easy everyday examples.</p>
+          <div class="hero-badges">
+            <span class="hero-badge">Ind AS 103 &amp; Appendix C</span>
+            <span class="hero-badge">All 40 Illustrations + Ex 1–19</span>
+            <span class="hero-badge">HUL &amp; L&amp;T Real Extracts</span>
+            <span class="hero-badge">18 Interactive Topic MCQs</span>
+          </div>
+        </div>
+
+        <!-- ==================== SECTION 1: OVERVIEW & BUSINESS VS ASSET ==================== -->
+        <section class="section-card" id="overview">
+          <div class="section-header">
+            <div class="section-num">01</div>
+            <div>
+              <h2 class="section-title">Big Picture: Buying a Running Shop vs. Buying Loose Furniture</h2>
+              <p class="section-sub">How Ind AS 103 works &amp; the 5 massive accounting differences between a Business Combination and an Asset Acquisition</p>
+            </div>
+          </div>
+
+          <div class="simple-box">
+            <h4>💡 Easy Example: Buying a Famous Bakery vs. Buying an Empty Oven &amp; Flour!</h4>
+            <p>Suppose you spend ₹10 lakh in two different ways:<br>
+            &bull; <strong>Case A (Asset Acquisition):</strong> You buy a second-hand baking oven and a recipe patent from a closed shop. No bakers, no running kitchen, no active system. That is just a <strong>collection of assets</strong>! You simply split the ₹10 lakh bill (plus registration stamp duty!) among the oven and patent based on their fair values — <strong>zero Goodwill, zero Deferred Tax, zero Bargain Gain</strong>!<br>
+            &bull; <strong>Case B (Business Combination):</strong> You buy a <strong>running bakery</strong> — oven + master chef + secret recipes + loyal morning customers! Because a living business creates extra earning power (reputation/synergy), Ind AS 103 treats it totally differently: every asset/liability enters at <strong>Fair Value</strong>, extra price paid becomes <strong>Goodwill</strong>, legal/stamp-duty fees hit <strong>P&amp;L immediately</strong>, and Deferred Taxes + Contingent Liabilities MUST be booked!</p>
+          </div>
+
+          <div class="diagram-box">
+            <div class="diagram-caption">Ind AS 103 Chapter Roadmap (5 Core Pillars)</div>
+            <svg viewBox="0 0 880 230" width="100%" role="img" aria-label="Ind AS 103 Chapter Overview Flowchart">
+              <defs>
+                <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+                  <path d="M0,0 L0,6 L7,3 z" fill="#1d4ed8" />
+                </marker>
+              </defs>
+              <rect x="305" y="10" width="270" height="40" rx="8" fill="#1e1b4b" />
+              <text x="440" y="35" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">Ind AS 103: Business Combinations</text>
+
+              <line x1="440" y1="50" x2="440" y2="70" stroke="#1d4ed8" stroke-width="2" />
+              <line x1="88" y1="70" x2="792" y2="70" stroke="#1d4ed8" stroke-width="2" />
+              <line x1="88" y1="70" x2="88" y2="90" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrowBlue)" />
+              <line x1="264" y1="70" x2="264" y2="90" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrowBlue)" />
+              <line x1="440" y1="70" x2="440" y2="90" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrowBlue)" />
+              <line x1="616" y1="70" x2="616" y2="90" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrowBlue)" />
+              <line x1="792" y1="70" x2="792" y2="90" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrowBlue)" />
+
+              <rect x="12" y="94" width="152" height="52" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5" />
+              <text x="88" y="116" text-anchor="middle" fill="#1e40af" font-size="12" font-weight="700">1. Definition &amp; Scope</text>
+              <text x="88" y="134" text-anchor="middle" fill="#334155" font-size="10.5">Input + Process / Conc. Test</text>
+
+              <rect x="188" y="94" width="152" height="52" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+              <text x="264" y="116" text-anchor="middle" fill="#166534" font-size="12" font-weight="700">2. Acquisition Method</text>
+              <text x="264" y="134" text-anchor="middle" fill="#334155" font-size="10.5">Acquirer, Date, PC, PPA, GW</text>
+
+              <rect x="364" y="94" width="152" height="52" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" />
+              <text x="440" y="116" text-anchor="middle" fill="#92400e" font-size="12" font-weight="700">3. Subsequent Acct</text>
+              <text x="440" y="134" text-anchor="middle" fill="#334155" font-size="10.5">Reacq. Rights, Indem, CC</text>
+
+              <rect x="540" y="94" width="152" height="52" rx="8" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" />
+              <text x="616" y="116" text-anchor="middle" fill="#5b21b6" font-size="12" font-weight="700">4. Appendix C</text>
+              <text x="616" y="134" text-anchor="middle" fill="#334155" font-size="10.5">Common Control Pooling</text>
+
+              <rect x="716" y="94" width="152" height="52" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" />
+              <text x="792" y="116" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">5. Disclosures</text>
+              <text x="792" y="134" text-anchor="middle" fill="#334155" font-size="10.5">Goodwill, Pro-forma, Extracts</text>
+
+              <rect x="188" y="166" width="504" height="48" rx="8" fill="#fefce8" stroke="#eab308" stroke-width="1.2" />
+              <text x="440" y="186" text-anchor="middle" fill="#854d0e" font-size="11.5" font-weight="700">4-Step Acquisition Method Sequence:</text>
+              <text x="440" y="203" text-anchor="middle" fill="#1e293b" font-size="11">Step 1: Identify Acquirer &rarr; Step 2: Acquisition Date &rarr; Step 3: Assets, Liabilities &amp; NCI &rarr; Step 4: Goodwill / Bargain Gain</text>
+            </svg>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Accounting Area</th>
+                  <th>Business Combination (Ind AS 103)</th>
+                  <th>Asset Acquisition (Group of Assets — Out of Ind AS 103!)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Intangibles &amp; Goodwill</strong></td>
+                  <td>Separately identifiable intangibles (brands, patents, customer lists) recognised at <strong>Fair Value</strong>. Residual excess = <strong>Goodwill</strong> asset!</td>
+                  <td>Recognised intangibles (meeting Ind AS 38 criteria) &amp; other assets get allocated overall cost on <strong>Relative Fair Value</strong> basis. <strong>NO Goodwill!</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Transaction Costs (incl. Stamp Duty)</strong></td>
+                  <td>All acquisition-related costs (legal, advisory, finder fees, stamp duty) are <strong>EXPENSED to P&amp;L immediately</strong>!</td>
+                  <td>Transaction costs are <strong>CAPITALISED</strong> as part of the cost of the individual assets acquired!</td>
+                </tr>
+                <tr>
+                  <td><strong>Deferred Tax Accounting</strong></td>
+                  <td>Recognise DTA / DTL on Fair Value temporary differences of assets/liabilities acquired (<strong>Exception to Ind AS 12.15 Initial Recognition Exemption</strong>!).</td>
+                  <td><strong>NO Deferred Tax</strong> recognised on initial recognition (Ind AS 12.15 exemption applies!).</td>
+                </tr>
+                <tr>
+                  <td><strong>Price &lt; Fair Value of Net Assets</strong></td>
+                  <td>Book a <strong>Gain on Bargain Purchase</strong> in <strong>OCI</strong> (if clear evidence exists) or directly in <strong>Equity (Capital Reserve)</strong>!</td>
+                  <td>Total cost paid is simply spread pro-rata across assets at lower amounts — <strong>NO Bargain Purchase Gain!</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Contingent Liabilities Assumed</strong></td>
+                  <td><strong>RECOGNISED</strong> at Fair Value if it is a present obligation with reliably measurable FV (even if NOT probable!).</td>
+                  <td><strong>NOT recognised</strong> (governed strictly by Ind AS 37 probable-outflow test!).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Illustration 1 — Asset Acquisition</span>
+              <strong>Equipment &amp; Patent Bought for ₹1,000 Cr Cash + Land (Relative Fair Value Allocation!)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-il1" onclick="toggleSolution('sol-c12-il1')">Show Solution</button>
+            </div>
+            <p>An entity acquires an Equipment (estimated FV ₹500 cr) and a Patent (estimated FV ₹1,000 cr) relating to a newly commercialised product (no business acquired — developing market, no workforce/processes). It pays <strong>₹1,000 crore cash</strong> plus <strong>Land</strong> (Fair Value <strong>₹400 crore</strong>, Carrying Value <strong>₹100 crore</strong>). Zero transaction costs. How is this accounted for?</p>
+            <div class="tyk-solution" id="sol-c12-il1">
+              <ul>
+                <li><strong>Total Cost of Asset Acquisition (More Reliably Measurable Side = Consideration Given):</strong> Cash ₹1,000 cr + Land FV ₹400 cr = <strong>₹1,400 crore</strong>!</li>
+                <li><strong>Gain on Land Derecognition:</strong> \( ₹400\text{ cr FV} - ₹100\text{ cr Carrying Value} = \mathbf{₹300\text{ cr Gain in P&amp;L}} \)!</li>
+                <li><strong>Relative Fair Value Allocation (Total FV of assets received = ₹500 + ₹1,000 = ₹1,500 cr; Zero Goodwill &amp; Zero Bargain Gain!):</strong>
+                  <br>&bull; <strong>Equipment:</strong> \( \frac{500}{1,500} \times ₹1,400\text{ cr} = \mathbf{₹467\text{ crore}} \) (rounded from ₹466.67 cr).
+                  <br>&bull; <strong>Patent:</strong> \( \frac{1,000}{1,500} \times ₹1,400\text{ cr} = \mathbf{₹933\text{ crore}} \) (rounded from ₹933.33 cr).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 1 — Business Combination vs. Asset Acquisition</div>
+            <p class="quiz-question">1. Entity X buys a closed factory’s machinery (FV ₹60 cr) and land (FV ₹40 cr) without acquiring employees, processes, or customer contracts (an Asset Acquisition), paying ₹85 cr cash plus ₹5 cr land transfer stamp duty. How are Stamp Duty, Deferred Tax, and the ₹10 cr discount below Fair Value treated?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q1')">A) Expense ₹5 cr stamp duty in P&amp;L, book ₹15 cr Bargain Gain in OCI, and recognise Deferred Tax on the step-down.</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q1')">B) Capitalise ₹5 cr stamp duty (Total cost = ₹90 cr), allocate ₹90 cr proportionally (Machinery ₹54 cr, Land ₹36 cr), NO Bargain Gain, and NO initial Deferred Tax!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q1')">C) Record Machinery at ₹60 cr, Land at ₹40 cr, and Negative Goodwill ₹15 cr in Capital Reserve.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q1')">D) Expense ₹5 cr stamp duty to P&amp;L and recognise Assets at ₹85 cr.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q1', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q1">
+              <strong>Correct: B.</strong> Because it is an <strong>Asset Acquisition</strong> (Ind AS 103.2(b)), stamp duty is capitalised into cost (₹85 + ₹5 = ₹90 cr), cost is allocated on relative Fair Values (60:40 &rarr; ₹54 cr &amp; ₹36 cr), NO bargain purchase gain is recognised, and Ind AS 12.15 blocks initial deferred taxes!
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== SECTION 2: BUSINESS DEFINITION & CONCENTRATION TEST ==================== -->
+        <section class="section-card" id="scope-business">
+          <div class="section-header">
+            <div class="section-num">02</div>
+            <div>
+              <h2 class="section-title">Scope, Definition of "Business", Substantive Process &amp; Concentration Test</h2>
+              <p class="section-sub">Para 2 Scope Exclusions, Input–Process–Output Elements, B7A Concentration Test &amp; Examples 1–7 / Illustrations 2–3</p>
+            </div>
+          </div>
+
+          <div class="simple-box">
+            <h4>💡 Easy Example: The 1-Minute "Concentration Shortcut" &amp; the Kitchen Chef Test!</h4>
+            <p>Before spending months doing complex Ind AS 103 fair-value accounting, Ind AS 103 gives accountants a <strong>fast shortcut called the Optional Concentration Test</strong>:<br>
+            &bull; Imagine you buy a company for ₹1,100 cr, and <strong>₹1,000 cr (91%!) of all its gross assets is just ONE giant Building</strong> (<em>Example 1</em>). Wait — 91% of what you bought is essentially a building, not a complex factory! The Concentration Test says: <strong>"STOP! Treat it as an Asset Acquisition! No more checking needed!"</strong><br>
+            &bull; If it FAILS the shortcut (e.g., 40% Factory, 30% Brand, 30% Recipes — spread across different assets), then apply the <strong>Kitchen Test</strong>: Does it have at least an <strong>Input</strong> (ingredients/machines) + a <strong>Substantive Process</strong> (a real cooking recipe + skilled chefs, NOT just billing/HR clerks!) capable of making Outputs (even if sales haven’t started yet, like a biotech startup)? If YES &rarr; <strong>Business Combination!</strong></p>
+          </div>
+
+          <h3 class="sub-title">2.1 Scope &amp; Elements of a Business (Ind AS 103 Para 2, B7)</h3>
+          <ul>
+            <li><strong>Two Scope Exclusions (`Para 2`):</strong> Ind AS 103 does <em>NOT</em> apply to: (a) <strong>Formation of a Joint Arrangement</strong> (in the financial statements of the joint arrangement itself!), and (b) Acquisition of an asset or group of assets that <strong>does NOT constitute a business</strong>. *(Common control combinations ARE covered by Appendix C carve-in!)*</li>
+            <li><strong>Two Essentials of Business Combination:</strong> (1) Acquirer obtains <strong>Control</strong> (Ind AS 110 definition), AND (2) Acquiree is a <strong>Business</strong>. Ways to obtain control: transferring cash/assets, incurring liabilities, issuing equity shares, mixed consideration, OR <strong>without transferring consideration (even by contract alone!)</strong>. Structures include legal merger, subsidiary creation, "roll-up / put-together" into a new entity, or former owners of one combining firm gaining control.</li>
+            <li><strong>Three Elements of a Business:</strong>
+              <br>1. <strong>Input:</strong> Any economic resource (PPE, IP/patents, materials, employees) capable of contributing to outputs.
+              <br>2. <strong>Process:</strong> Any system, standard, protocol, or rule (strategic/operational/resource management processes, or intellectual capacity of an organised workforce) applied to inputs. <em>Exam Trap:</em> Back-office accounting, billing, payroll, and admin systems are <strong>NOT</strong> output-creating processes!
+              <br>3. <strong>Output:</strong> Goods/services to customers, investment income (dividends/interest), or other ordinary income. <em>Note:</em> Outputs are NOT required on Day 1 (e.g., R&amp;D startup)!</li>
+          </ul>
+
+          <h3 class="sub-title">2.2 Optional Concentration Test (Para B7A–B7B) — 3-Step Shortcut</h3>
+          <div class="formula-card">
+            <div class="formula-title">Gross Assets Formula for the Concentration Test</div>
+            $$\text{FV of Gross Assets Acquired} = \underbrace{(\text{FV of Consideration} + \text{FV of NCI} + \text{FV of Previously Held Interest})}_{\text{Total Fair Value Paid / Attributable}} + \text{FV of Liabilities Assumed} - (\text{Cash \&amp; Cash Equivalents} + \text{DTA} + \text{Goodwill from DTLs})$$
+          </div>
+          <ul>
+            <li><strong>Test Outcome:</strong> Optional per transaction! If <strong>"Substantially all"</strong> of Gross Assets FV sits in a <strong>single identifiable asset</strong> or <strong>group of similar identifiable assets</strong> &rarr; <strong>Asset Acquisition (STOP!)</strong>. If NOT met (or entity skips the shortcut), move to the <strong>Substantive Process Test</strong> below!</li>
+            <li><strong>Single Identifiable Asset (`B7B(d)`):</strong> Attached tangible assets that cannot be physically removed/used separately without significant cost or value drop (e.g., <em>Land + Building</em>) = <strong>ONE single asset</strong>!</li>
+            <li><strong>6 Asset Pairs That Are NEVER "Similar" (`B7B(f)`):</strong> (i) Tangible vs. Intangible; (ii) Tangible assets in <em>different classes</em> (unless attached like land + building); (iii) Identifiable Intangibles in <em>different classes</em> (e.g., trademark vs patent); (iv) Financial vs. Non-financial asset; (v) Financial assets in <em>different classes</em>; (vi) Same-class assets with <em>significantly different risk characteristics</em> (e.g., luxury Dubai hotel vs budget roadside motel!).</li>
+          </ul>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Example 1 — Concentration Test Math</span>
+              <strong>Entity A Holds 20% + Buys 50% in Property Entity B (91% Building Concentration!)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-ex1" onclick="toggleSolution('sol-c12-ex1')">Show Working</button>
+            </div>
+            <p>Entity A holds 20% in Entity B and buys 50% more for ₹300 cr (Entity B total equity FV = ₹400 cr &rarr; 30% NCI FV = ₹120 cr; 20% old stake FV = ₹80 cr). Fair values inside Entity B: <strong>Building ₹1,000 cr</strong>, Cash ₹200 cr, Financial Liabilities ₹800 cr, DTL ₹150 cr. Apply the Concentration Test!</p>
+            <div class="tyk-solution" id="sol-c12-ex1">
+              <ul>
+                <li>(i) Consideration + NCI + Pre-held Interest = \( 300 + 120 + 80 = \mathbf{₹500\text{ crore}} \)</li>
+                <li>(ii) Add Liabilities Assumed (excluding DTL!) = \( \mathbf{₹800\text{ crore}} \)</li>
+                <li>(iii) Less Cash &amp; Cash Equivalents = \( \mathbf{(₹200\text{ crore})} \)</li>
+                <li><strong>Fair Value of Gross Assets Acquired</strong> = \( 500 + 800 - 200 = \mathbf{₹1,100\text{ crore}} \).</li>
+                <li><strong>Concentration % in Building:</strong> \( \frac{₹1,000\text{ cr}}{₹1,100\text{ cr}} = \mathbf{91\%} \)! Since substantially all value sits in a single identifiable asset (Building), Test is MET &rarr; <strong>Asset Acquisition!</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="sub-title">2.3 Detailed "Substantive Process" Flowchart (When Concentration Test Fails / Skipped)</h3>
+          <div class="diagram-box">
+            <div class="diagram-caption">Decision Tree: When Does an Acquired Process Qualify as Substantive?</div>
+            <svg viewBox="0 0 880 295" width="100%" role="img" aria-label="Substantive Process Flowchart">
+              <defs>
+                <marker id="arrBlk" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+                  <path d="M0,0 L0,6 L7,3 z" fill="#334155" />
+                </marker>
+              </defs>
+              <rect x="20" y="18" width="175" height="48" rx="22" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8" />
+              <text x="107" y="39" text-anchor="middle" fill="#1e40af" font-size="11.5" font-weight="700">Acquired Inputs</text>
+              <text x="107" y="54" text-anchor="middle" fill="#1e40af" font-size="11.5" font-weight="700">&amp; Processes?</text>
+
+              <line x1="195" y1="42" x2="310" y2="42" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrBlk)" />
+              <text x="250" y="34" text-anchor="middle" fill="#dc2626" font-size="11" font-weight="700">NO</text>
+              <rect x="315" y="18" width="235" height="48" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+              <text x="432" y="38" text-anchor="middle" fill="#991b1b" font-size="11.5" font-weight="700">NO Substantive Process</text>
+              <text x="432" y="54" text-anchor="middle" fill="#7f1d1d" font-size="11">Account as Asset Acquisition</text>
+
+              <line x1="107" y1="66" x2="107" y2="115" stroke="#16a34a" stroke-width="1.8" marker-end="url(#arrBlk)" />
+              <text x="128" y="95" fill="#16a34a" font-size="11" font-weight="700">YES</text>
+
+              <rect x="20" y="120" width="175" height="58" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.8" />
+              <text x="107" y="144" text-anchor="middle" fill="#92400e" font-size="11.5" font-weight="700">Do Outputs Exist at</text>
+              <text x="107" y="160" text-anchor="middle" fill="#92400e" font-size="11.5" font-weight="700">Acquisition Date?</text>
+
+              <!-- YES OUTPUTS BRANCH (TOP) -->
+              <line x1="195" y1="134" x2="255" y2="112" stroke="#16a34a" stroke-width="1.6" marker-end="url(#arrBlk)" />
+              <text x="220" y="114" fill="#16a34a" font-size="10.5" font-weight="700">YES</text>
+              <rect x="260" y="80" width="275" height="62" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.3" />
+              <text x="397" y="98" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">1) Critical to continue producing outputs AND</text>
+              <text x="397" y="113" text-anchor="middle" fill="#334155" font-size="10.2">includes organised skilled workforce; OR</text>
+              <text x="397" y="128" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">2) Unique/scarce OR hard to replace w/o delay?</text>
+
+              <line x1="535" y1="111" x2="620" y2="111" stroke="#16a34a" stroke-width="1.6" marker-end="url(#arrBlk)" />
+              <text x="577" y="103" text-anchor="middle" fill="#16a34a" font-size="10.5" font-weight="700">YES</text>
+
+              <!-- NO OUTPUTS BRANCH (BOTTOM) -->
+              <line x1="195" y1="164" x2="255" y2="205" stroke="#d97706" stroke-width="1.6" marker-end="url(#arrBlk)" />
+              <text x="218" y="198" fill="#b45309" font-size="10.5" font-weight="700">NO</text>
+              <rect x="260" y="175" width="275" height="72" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.3" />
+              <text x="397" y="195" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="700">BOTH Required (Stricter Test!):</text>
+              <text x="397" y="211" text-anchor="middle" fill="#334155" font-size="10.2">(a) Critical to develop inputs into outputs AND</text>
+              <text x="397" y="226" text-anchor="middle" fill="#334155" font-size="10.2">(b) Includes organised skilled workforce +</text>
+              <text x="397" y="240" text-anchor="middle" fill="#334155" font-size="10.2">developable inputs (IP, mineral rights, etc.)?</text>
+
+              <line x1="535" y1="211" x2="620" y2="178" stroke="#16a34a" stroke-width="1.6" marker-end="url(#arrBlk)" />
+              <text x="580" y="185" fill="#16a34a" font-size="10.5" font-weight="700">YES</text>
+
+              <rect x="625" y="92" width="235" height="106" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+              <text x="742" y="132" text-anchor="middle" fill="#14532d" font-size="13" font-weight="800">Substantive Process</text>
+              <text x="742" y="150" text-anchor="middle" fill="#14532d" font-size="13" font-weight="800">Acquired!</text>
+              <text x="742" y="172" text-anchor="middle" fill="#166534" font-size="11.5" font-weight="700">&rarr; BUSINESS COMBINATION</text>
+
+              <line x1="397" y1="247" x2="397" y2="270" stroke="#dc2626" stroke-width="1.5" />
+              <line x1="397" y1="270" x2="620" y2="270" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arrBlk)" />
+              <text x="505" y="264" text-anchor="middle" fill="#dc2626" font-size="10.5" font-weight="700">IF NO TO EITHER BRANCH</text>
+              <rect x="625" y="248" width="235" height="40" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" />
+              <text x="742" y="272" text-anchor="middle" fill="#991b1b" font-size="11.5" font-weight="700">No Substantive Process &rarr; Asset Acq.</text>
+            </svg>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Examples 2–7 &amp; Illustrations 2–3</span>
+              <strong>All 8 Business vs. Asset Acquisition Case Rulings</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-bus8" onclick="toggleSolution('sol-c12-bus8')">Show Case Matrix</button>
+            </div>
+            <ul>
+              <li><strong>Example 2:</strong> Co Y buys 100% shares of liquor manufacturer Co X (factory + raw material + testers + directors).</li>
+              <li><strong>Example 3 &amp; Illustration 2 (Pre-Revenue R&amp;D Entities):</strong> Biotech/tech startup with research engineers + pending drug patents + manufacturing plant/regulatory approval plan, but <em>₹0 revenue so far</em>!</li>
+              <li><strong>Example 4 vs. Example 5 (Investment Property):</strong> Co P owns 3 warehouses w/ single tenants + outsourced basic security/cleaning (Part-time HO admin doesn't transfer) <strong>vs.</strong> Co Q owns multi-tenant residential condos + 5 active lease-mgmt/marketing employees!</li>
+              <li><strong>Example 6:</strong> Competitor Co A buys Co S’s factory, goods &amp; workers, but seller Co S keeps its HO payroll &amp; accounting dept.</li>
+              <li><strong>Example 7:</strong> Property developer buys a blank "shell company" instead of incorporating a new subsidiary.</li>
+              <li><strong>Illustration 3:</strong> Co B buys Co A’s R&amp;D, plant &amp; customer contracts, leaving behind only Co A’s sales force (Co B already has a sales force!).</li>
+            </ul>
+            <div class="tyk-solution" id="sol-c12-bus8">
+              <ul>
+                <li><strong>Example 2 (Business):</strong> Full integrated inputs + operational/mgmt processes = Business Combination.</li>
+                <li><strong>Example 3 &amp; Illustration 2 (Business!):</strong> Outputs (sales) are NOT mandatory on acquisition date! Skilled workforce + patents/plant + customer-access plan satisfy No-Outputs Substantive Process test!</li>
+                <li><strong>Example 4 (Asset Acquisition!) vs. Example 5 (Business!):</strong> Ancillary maintenance/security on passive long-term warehouses gets low weight and is easily replaceable &rarr; Co P = <strong>Asset Acquisition</strong>! Co Q’s 5 tenant-selection &amp; active lease-negotiation staff actively create value &rarr; <strong>Business Combination</strong>!</li>
+                <li><strong>Example 6 (Business!):</strong> Head office payroll &amp; accounting are purely administrative, NOT output-creating processes — leaving them behind doesn’t stop Business status!</li>
+                <li><strong>Example 7 (NOT a Business!):</strong> Shell company has no inputs/processes &rarr; treated like incorporating a new subsidiary (no goodwill!).</li>
+                <li><strong>Illustration 3 (Business!):</strong> Missing sales force is easily replicated by market participants (and Co B already has its own sales team) &rarr; still a Business!</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 2 — Substantive Process &amp; Real Estate</div>
+            <p class="quiz-question">2. Entity A buys 100% of Property Co P, which owns three leased single-tenant warehouses. P has NO employees; basic maintenance/cleaning is outsourced to third-party vendors, and part-time lease admin stays behind with the seller. How is this treated?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q2')">A) Asset Acquisition — ancillary maintenance/cleaning is easily replaceable and not a critical substantive process.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q2')">B) Business Combination — because rental income (Output) exists on Day 1.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q2')">C) Must recognise Goodwill equal to 10% of warehouse fair value.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q2')">D) Accounted under Ind AS 111 Joint Arrangements.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q2', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q2">
+              <strong>Correct: A.</strong> As explained in <strong>Example 4</strong>, outsourced basic maintenance/security is ancillary and easily replaceable without an organised workforce or active lease-management team &rarr; <strong>Asset Acquisition</strong>! (Compare <strong>Example 5</strong> where 5 active tenant-management staff make it a Business!)
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 3 — Concentration Test Formula</div>
+            <p class="quiz-question">3. In a transaction to buy 100% of Target Ltd for ₹600 cr cash, Target has: Factory Building (FV ₹850 cr), Cash (₹100 cr), Deferred Tax Asset (₹50 cr), and Trade Payables/Debt (₹400 cr). What is the Fair Value of Gross Assets Acquired for the Para B7A Concentration Test?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q3')">A) ₹600 crore</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q3')">B) ₹1,000 crore</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q3')">C) ₹850 crore (600 Consideration + 400 Liabilities &minus; 100 Cash &minus; 50 DTA), meaning 100% is in the Building!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q3')">D) ₹950 crore</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q3', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q3">
+              <strong>Correct: C.</strong> Gross Assets = Consideration (₹600 cr) + Liabilities Assumed (₹400 cr) &minus; Cash (₹100 cr) &minus; DTA (₹50 cr) = <strong>₹850 cr</strong>! Here ₹850 cr / ₹850 cr = 100% is in a single Factory Building &rarr; Asset Acquisition!
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== SECTION 3: STEP 1 & STEP 2 ==================== -->
+        <section class="section-card" id="acquirer-date">
+          <div class="section-header">
+            <div class="section-num">03</div>
+            <div>
+              <h2 class="section-title">Step 1: Identifying the Acquirer &amp; Step 2: Acquisition Date</h2>
+              <p class="section-sub">Control + Potential Voting Rights (Illus 4), Share-Swap Tie-Breakers (Illus 5–6, Ex 8–11) &amp; Control Date vs. Court/LOI/CCI Dates (Ex 12, Illus 7–10, 39)</p>
+            </div>
+          </div>
+
+          <div class="simple-box">
+            <h4>💡 Easy Example: Who Is Driving the Bus, and When Did They Grab the Steering Wheel?</h4>
+            <ul>
+              <li><strong>Step 1 — Who Is the Acquirer?</strong> Don’t just look at whose name is on the stationery or who printed the new shares! Even if small Company A legally prints 10 lakh shares and sends them to giant Company B, the <strong>B shareholders now own 80% of the combined bus and appoint the directors</strong>! So <strong>Company B is the real (Accounting) Acquirer</strong> (we revalue Company A’s assets, NOT Company B’s!). Also count <strong>Potential Voting Rights</strong> (e.g., an option you can exercise anytime!).</li>
+              <li><strong>Step 2 — What Is the Acquisition Date?</strong> It is NOT when you sign a handshake paper (Letter of Intent), NOT a backdated "Appointed Date" from January, and NOT while you are still waiting for the Government/CCI police to say YES! It is the <strong>exact day the Acquirer actually takes control of the steering wheel</strong>!</li>
+            </ul>
+          </div>
+
+          <h3 class="sub-title">3.1 Step 1 — Identifying the Acquirer (Ind AS 110 + B14–B18 Indicators)</h3>
+          <ol>
+            <li><strong>Primary Rule (`Ind AS 110`):</strong> Acquirer obtains Control = (a) Power over investee + (b) Exposure to variable returns + (c) Ability to use power to affect returns. Look beyond &gt;50% ordinary shares: check Board control, rights of non-controlling holders, and <strong>currently exercisable Potential Voting Rights</strong>!</li>
+            <li><strong>Cash / Liability Deals (`Para B14`):</strong> Usually the entity paying cash/assets or incurring liabilities.</li>
+            <li><strong>Equity Exchange Deals — 6 Tie-Breakers (`Para B15–B18`, when control isn’t obvious):</strong>
+              <br>&bull; <strong>(a) Relative Voting Rights post-combination:</strong> Group retaining/receiving largest % votes (**Illus 5**: NewCo Meera issues 100 to Veera + 50 to Zeera &rarr; Veera gets 66.67% = **Veera is Acquirer**!).
+              <br>&bull; <strong>(b) Largest Minority Interest:</strong> If no single group holds majority, entity whose single owner/organised group holds largest minority vote.
+              <br>&bull; <strong>(c) Governing Body Composition:</strong> Owners able to elect/appoint/remove majority of Board (**Ex 8** vs **Ex 9**!).
+              <br>&bull; <strong>(d) Senior Management Dominance:</strong> Former management dominating combined entity (**Illus 6**: NewCo Super Ltd borrows bank loan, buys Focus Ltd, controls Board &amp; Mgmt = **Super Ltd is Acquirer**!).
+              <br>&bull; <strong>(e) Payment of Valuation Premium:</strong> Entity paying a premium over pre-combination FV of the other entity.
+              <br>&bull; <strong>(f) Relative Size &amp; Initiator:</strong> Significantly larger entity (assets/revenues/profit); in 3+ entity deals, who initiated + relative size.</li>
+          </ol>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Illustration 4, Example 11 &amp; Examples 8–9</span>
+              <strong>Potential Voting Rights, Reverse Takeover &amp; NewCo Spin-Off Acquirer Analysis</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-acq" onclick="toggleSolution('sol-c12-acq')">Show Solutions</button>
+            </div>
+            <ul>
+              <li><strong>Illustration 4 (Potential Voting Rights):</strong> P Ltd holds 40,000 / 1,00,000 shares of X Ltd + a currently exercisable 12-month call option for 25,000 new shares at a <em>small</em> premium to market. Two other shareholders hold 35,000 &amp; 25,000 + exercisable options for 2,000 shares each. Does P Ltd control X Ltd?</li>
+              <li><strong>Example 8 vs. Example 9:</strong> Small Co A absorbs large Co B by issuing Co B shareholders 10 Co A shares per 1 B share = 70% of combined shares + Co B runs management (Ex 9). Contrast Co A giving Co B only 20% (Ex 8).</li>
+              <li><strong>Example 11 (Spin-Off via New Co D):</strong> Co A incorporates NewCo D with independent board; D raises IPO equity cash from public investors (99% new investors, 1% A) and pays cash to buy Businesses B &amp; C from Co A. Who is Acquirer?</li>
+            </ul>
+            <div class="tyk-solution" id="sol-c12-acq">
+              <ul>
+                <li><strong>Illustration 4 (YES — P Ltd Controls!):</strong> Options are <em>currently exercisable</em> without conditions; exercising gives P Ltd \( \frac{65,000}{1,25,000} = 52\% \) (or even if all others exercise too: \( \frac{65,000}{1,29,000} = \mathbf{50.39\% &gt; 50\%} \)), and the small out-of-the-money premium still leaves economic substance (majority control!).</li>
+                <li><strong>Example 8 vs. Example 9:</strong> In Ex 8, Co A = both Legal &amp; Accounting Acquirer. In Ex 9, Co A is <em>Legal Acquirer</em>, but <strong>Co B (70% votes + Mgmt) is Accounting Acquirer</strong> (Reverse Acquisition &rarr; fair-value Co A’s net assets, NOT Co B’s!).</li>
+                <li><strong>Example 11 (Co D is Acquirer!):</strong> Arm’s-length new investors (99%) gained substantive control over Businesses B &amp; C using cash &rarr; Co D applies Acquisition Accounting!</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="sub-title">3.2 Step 2 — Determining the Acquisition Date (Illustrations 7–10, 39 &amp; Example 12)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Scenario / Illustration</th>
+                  <th>Key Dates Given</th>
+                  <th>Acquisition Date Ruling</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Example 12</strong> (Shareholder Agreement)</td>
+                  <td>Appointed date 1 Apr; Agreement 1 Jun; <strong>Board control 1 Jul</strong>; Cash 15 Jul; Share transfer 1 Aug.</td>
+                  <td><strong>1st July 20X1</strong> (Date control over Board obtained — NOT 1 Apr appointed date!).</td>
+                </tr>
+                <tr>
+                  <td><strong>Illustration 7</strong> (Non-Binding LOI)</td>
+                  <td>Non-binding Letter of Intent signed today; closing in 2 months.</td>
+                  <td><strong>NOT today</strong> — non-binding LOI never transfers control!</td>
+                </tr>
+                <tr>
+                  <td><strong>Illustration 8</strong> (Cash Fallback)</td>
+                  <td>Effective control passes <strong>1 Apr</strong>; SH vote on shares 30 Apr (if rejected, must pay cash!).</td>
+                  <td><strong>1st April</strong> — control transferred on 1 Apr &amp; payment unconditional (shares or cash)!</td>
+                </tr>
+                <tr>
+                  <td><strong>Illustration 9</strong> (No Court Scheme)</td>
+                  <td>Agreement retroactive to 1 Jan profits; power to direct operations passes <strong>1 Mar</strong>.</td>
+                  <td><strong>1st March 20X1</strong> — cannot acquire control before agreement gives power!</td>
+                </tr>
+                <tr>
+                  <td><strong>Illustration 10</strong> (Substantive CCI Approval)</td>
+                  <td>Price &amp; terms agreed today, subject to mandatory Competition Commission of India (CCI) scrutiny.</td>
+                  <td><strong>Date CCI approves</strong> — substantive regulatory clearance blocks control until granted!</td>
+                </tr>
+                <tr>
+                  <td><strong>Illustration 39</strong> (Shyam Ltd / Ram Ltd)</td>
+                  <td>Board auth 10 May (₹75); Offer 15 May (₹60); SH vote 10 Jun (₹85); <strong>Shares allotted 15 Jun (₹90)</strong>.</td>
+                  <td><strong>15th June 20X2</strong>! Purchase Consideration = \( 12,000 \times ₹90 = \mathbf{₹10,80,000} \)!</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 4 — Acquisition Date vs. Appointed Date</div>
+            <p class="quiz-question">4. Shyam Ltd (listed) offers 12,000 shares to Ram Ltd’s shareholders. Ram’s board accepts on 31 May (price ₹70); joint press release on 2 June (₹80); Ram’s shareholders approve on 10 June (₹85); shares are formally allotted and control passes on 15 June (₹90). No court scheme applies. What is Acquisition Date &amp; Purchase Consideration?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q4')">A) 31 May 20X2; PC = ₹8,40,000 (12,000 × ₹70).</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q4')">B) 10 June 20X2; PC = ₹10,20,000 (12,000 × ₹85).</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q4')">C) 15 June 20X2 (share allotment/control transfer date); PC = ₹10,80,000 (12,000 × ₹90).</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q4')">D) 10 May 20X2; PC = ₹9,00,000.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q4', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q4">
+              <strong>Correct: C.</strong> Per <strong>Illustration 39</strong>, control actually transferred when the shares were allotted on <strong>15 June 20X2</strong>, so equity consideration is measured at the <strong>15 June Fair Value (₹90)</strong> = <strong>₹10,80,000</strong>!
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 5 — Acquirer Tie-Breaker</div>
+            <p class="quiz-question">5. Veera Ltd and Zeera Ltd combine by setting up NewCo Meera Ltd, which issues 100 shares to Veera’s shareholders and 50 shares to Zeera’s shareholders (equal voting rights per share). Who is the Accounting Acquirer under Ind AS 103?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q5')">A) Meera Ltd (because it legally issued the new equity shares).</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q5')">B) Veera Ltd (its owners receive 66.67% [100/150] voting rights in the combined entity).</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q5')">C) Zeera Ltd (minority control).</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q5')">D) None — must apply pooling of interest method.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q5', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q5">
+              <strong>Correct: B.</strong> Per <strong>Illustration 5</strong> (Para B15(a) &amp; B18), when a NewCo merely acts as vehicle issuing shares to two combining entities, the entity whose shareholders hold the largest relative voting rights (Veera 66.67%) is the Accounting Acquirer!
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== SECTION 4: STEP ACQUISITIONS & PURCHASE CONSIDERATION ==================== -->
+        <section class="section-card" id="step-pc">
+          <div class="section-header">
+            <div class="section-num">04</div>
+            <div>
+              <h2 class="section-title">Step Acquisitions, Contract-Alone Combos &amp; Purchase Consideration</h2>
+              <p class="section-sub">Para 37–43, Step-Acquisition Remeasurement (Illus 11), Dual-Listed Contract Alone (Illus 12), Stamp Duty/License Costs (Illus 13–14) &amp; Contingent Consideration (Ex 14)</p>
+            </div>
+          </div>
+
+          <div class="simple-box">
+            <h4>💡 Easy Example: Buying a Bike in Installments — You MUST Re-Value Your Old Share Today!</h4>
+            <p>Suppose last year you owned <strong>30%</strong> of a startup (recorded at ₹8,850 cr). Today you buy the remaining <strong>70%</strong> for ₹25,000 cr and become Boss! Can you add ₹8,850 cr (old) + ₹25,000 cr (new) to find total Purchase Price? <strong>NO!</strong> Crossing from 30% &rarr; 100% is a <strong>giant economic boundary event</strong>! Ind AS 103 says: pretend you sold your old 30% today at today’s <strong>Fair Value (₹9,000 cr)</strong> and bought 100% fresh! Book the ₹150 cr gain (plus recycle any old Foreign Exchange OCI!) in P&amp;L today — <em>UNLESS</em> your old 30% was an Ind AS 109 <strong>FVOCI Equity share</strong> (remember Ch 11: FVOCI Equity gains stay in OCI forever — NEVER recycled to P&amp;L!).</p>
+          </div>
+
+          <h3 class="sub-title">4.1 Purchase Consideration Composition &amp; Special Cases</h3>
+          <div class="formula-card">
+            <div class="formula-title">Total Purchase Consideration Transferred (Para 37)</div>
+            $$\text{PC} = \text{FV of Cash &amp; Other Assets Transferred} + \text{FV of Liabilities Incurred to Former Owners} + \text{FV of Equity Issued by Acquirer} + \text{Day-1 FV of Contingent Consideration}$$
+            <p style="font-size:12px;color:#475569;margin-top:4px;"><em>Watch the 3 Exceptions:</em> (1) Exchanged <strong>Share-Based Payment Replacement Awards</strong> are measured per <strong>Ind AS 102</strong> (market-based measure, NOT fair value!); (2) If non-monetary assets (e.g., Land) are given to <em>former sellers</em> &rarr; remeasure to FV &amp; book gain/loss in P&amp;L; if transferred <em>into the acquiree itself</em> so Acquirer still controls it post-merger &rarr; measure at <strong>Carrying Amount</strong> with NO P&amp;L gain/loss!; (3) Direct transaction costs (finder’s fees, legal, due diligence, staff deal bonuses, <strong>stamp duty [Illus 13]</strong>, <strong>spectrum transfer fee to regulator [Illus 14]</strong>) = <strong>EXPENSED to P&amp;L immediately</strong> (share/debt issue costs follow Ind AS 32/109).</p>
+          </div>
+
+          <div class="callout-blue">
+            <div class="callout-title">Step Acquisitions (`Para 42`, Ex 13) &amp; Obtaining Control Without Consideration (`Para 43`, Illus 12)</div>
+            <ul>
+              <li><strong>Step Acquisition (e.g., Fruits Ltd: 15% + 20% + 65% = 90% on 31 Mar 20X3; or obtaining control over a Joint Operation business):</strong> Before control, account under Ind AS 109 or Ind AS 28. On Acquisition Date, remeasure previously held interest to <strong>Acquisition-Date Fair Value</strong>:
+                <br>&bull; Recognise gain/loss in <strong>P&amp;L</strong> (and recycle FCTR/hedge OCI to P&amp;L!).
+                <br>&bull; If previously elected as <strong>Ind AS 109 FVOCI Equity</strong> &rarr; remeasurement gain/loss goes to <strong>OCI</strong> (NEVER P&amp;L!). If Equity-method Associate had <strong>Ind AS 16 PPE Revaluation Reserve</strong> &rarr; transfer directly to <strong>Retained Earnings</strong>!</li>
+              <li><strong>Control Without Transferring Consideration (`Para 43`):</strong> Happens via (a) Acquiree share buyback leaving investor with majority, (b) Lapsing of minority veto rights, OR (c) <strong>Contract Alone / Dual Listed Corp (DLC) / Stapling</strong>! Attribute 100% of Acquiree’s equity to <strong>Non-Controlling Interest</strong> (Controlling Interest = ₹0)!</li>
+            </ul>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Illustrations 11 &amp; 12</span>
+              <strong>Step Acquisition (PQR Ltd 30%&rarr;100%, With OCI Recycling) &amp; Contract Alone DLC (Sita/Beta)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-step" onclick="toggleSolution('sol-c12-step')">Show Full Solutions &amp; JEs</button>
+            </div>
+            <ul>
+              <li><strong>Illustration 11 (Step Acquisition of Associate):</strong> On 1 Apr 20X1, PQR bought 30% of XYZ for ₹8,000 cr (Equity Method Ind AS 28). By 31 Mar 20X2, PQR booked: Share of Profit ₹700 cr + FCTR in OCI ₹100 cr + PPE Reval Reserve in OCI ₹50 cr &rarr; Carrying Amount = <strong>₹8,850 cr</strong>. On 1 Apr 20X2, PQR pays <strong>₹25,000 cr cash</strong> for remaining 70%. FV of old 30% stake = <strong>₹9,000 cr</strong>; FV of XYZ Net Identifiable Assets = <strong>₹30,000 cr</strong>. Pass CFS Journal Entry!</li>
+              <li><strong>Illustration 12 (Contract Alone Dual-Listed Corp):</strong> Sita Ltd (FV ₹100 cr) &amp; Beta Ltd (FV ₹80 cr; Net Identifiable Assets ₹70 cr) form a DLC with zero cash/share exchange. Board has 10 members: 6 from Sita, 4 from Beta. Measure Goodwill (NCI @ FV)!</li>
+            </ul>
+            <div class="tyk-solution" id="sol-c12-step">
+              <ul>
+                <li><strong>Illustration 11 Solution:</strong>
+                  <br>&bull; Total Deemed Price: Cash ₹25,000 cr + FV of 30% stake ₹9,000 cr = <strong>₹34,000 cr</strong>. Less Net Identifiable Assets ₹30,000 cr = <strong>Goodwill ₹4,000 cr</strong>!
+                  <br>&bull; Gain on Remeasuring 30% Stake to P&amp;L: \( ₹9,000 - ₹8,850 = ₹150\text{ cr} \) PLUS recycle FCTR in OCI \( ₹100\text{ cr} \) = <strong>₹250 cr Gain in P&amp;L</strong>!
+                  <br>&bull; PPE Revaluation Reserve (₹50 cr) cannot recycle to P&amp;L per Ind AS 16 &rarr; Transfer directly to <strong>Retained Earnings</strong>!
+                  <pre class="je-box">Identifiable Net Assets (XYZ) Dr       ₹30,000 cr
+Goodwill Dr                             ₹4,000 cr
+FCTR (OCI Recycle) Dr                     ₹100 cr
+PPE Revaluation Reserve (OCI) Dr           ₹50 cr
+    To Bank                                    ₹25,000 cr
+    To Investment in Associate (XYZ)            ₹8,850 cr
+    To Retained Earnings (PPE Reval transfer)      ₹50 cr
+    To Gain on Previously Held Interest (P&amp;L)     ₹250 cr</pre></li>
+                <li><strong>Illustration 12 Solution:</strong> Sita controls 6/10 Board seats &rarr; <strong>Sita = Acquirer</strong>, Beta = Acquiree. Since Consideration = Nil, Group Interest = Nil, and 100% NCI @ FV = ₹80 cr:
+                  <br><strong>Goodwill</strong> = \( (0 + \text{NCI } ₹80\text{ cr} + 0) - ₹70\text{ cr Net Assets} = \mathbf{₹10\text{ crore}} \)!</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 6 — Step Acquisition With FVOCI Equity vs. Associate OCI</div>
+            <p class="quiz-question">6. Company A earlier bought 5% of Company B for ₹1,00,000 and elected Ind AS 109 <strong>FVOCI (Equity)</strong>. On 31 Mar 20X2, Fair Value is ₹1,05,000 (₹5,000 unrealised gain sits in OCI Reserve). On 1 Apr 20X2, Company A buys the remaining 95% of B to take control. Where does the ₹5,000 pre-existing gain go on 1 April 20X2?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q6')">A) Recycled into Statement of Profit &amp; Loss on 1 Apr 20X2 as gain on step acquisition.</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q6')">B) Remains in OCI / Equity (NEVER recycled to P&amp;L!), while Goodwill calculation uses the full Fair Value of ₹1,05,000 for the 5% stake!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q6')">C) Reversed back to ₹1,00,000 historical cost.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q6')">D) Reduced from Purchase Consideration.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q6', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q6">
+              <strong>Correct: B.</strong> Per Para 42 (and <strong>TYK Q5</strong>!), OCI from an old stake is handled on the <em>exact same basis as if disposed directly</em>! Since Ind AS 109 FVOCI Equity gains NEVER recycle to P&amp;L on sale, the ₹5,000 stays in OCI/Equity, and ₹1,05,000 enters Purchase Consideration!
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 7 — Acquisition Stamp Duty &amp; Regulatory Fees</div>
+            <p class="quiz-question">7. ABC Ltd acquires PQR Ltd (a running telecom business) and pays ₹2 crore stamp duty on transferring land plus ₹5 crore one-time fee to the Telecom Regulator to transfer PQR’s wireless spectrum license as part of the business combination. How are these ₹7 crore costs treated?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q7')">A) Capitalise ₹2 cr to Land (Ind AS 16) and ₹5 cr to Spectrum License (Ind AS 38).</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q7')">B) Expense ALL ₹7 crore directly to P&amp;L as acquisition-related costs under Ind AS 103.53!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q7')">C) Add ₹7 crore to Goodwill.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q7')">D) Amortise over 5 years in OCI.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q7', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q7">
+              <strong>Correct: B.</strong> Under <strong>Illustrations 13 &amp; 14</strong> (`Para 53`), stamp duty and regulatory transfer fees paid to execute a business combination are <strong>expensed to P&amp;L immediately</strong>! (Notice: Under separate asset purchase — HUL's ₹91 cr Horlicks IPR Ind AS 38 case — those fees ARE capitalised!)
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== SECTION 5: STEP 3 PPA, EXCEPTIONS & INTANGIBLES ==================== -->
+        <section class="section-card" id="ppa-exceptions">
+          <div class="section-header">
+            <div class="section-num">05</div>
+            <div>
+              <h2 class="section-title">Step 3: Purchase Price Allocation (PPA), Exceptions &amp; Intangibles</h2>
+              <p class="section-sub">Para 10–31 Fair Value Principle, the 8 Recognition/Measurement Exceptions (Ex 15–16, Illus 15–16), Intangibles Criteria (Ex 17, Illus 17–18) &amp; Assembled Workforce</p>
+            </div>
+          </div>
+
+          <div class="simple-box">
+            <h4>💡 Easy Example: Putting Price Tags on Every Item in the Bought Bag — Plus 8 Special Rebels!</h4>
+            <p>Imagine opening the shopping bag of the company you just bought. Ind AS 103 says:<br>
+            1. <strong>Even Hidden Gems Get Recorded!</strong> Even if the seller didn’t record their famous Brand Name, Customer Database (<em>Illus 17</em>), or half-finished Cancer Drug Research (<em>Illus 18</em>) on their balance sheet, YOU must pull them out and put Fair Value tags on them!<br>
+            2. <strong>No Imaginary Future Costs!</strong> You CANNOT invent a provision today for staff you *plan* to fire or branches you *plan* to close next month!<br>
+            3. <strong>The 8 Rule-Breakers (Exceptions):</strong> Almost everything enters at today’s <strong>Fair Value</strong> — EXCEPT 8 special items that either break the Recognition rule (<strong>Contingent Liabilities</strong>!), break the Fair Value Measurement rule (<strong>SBP Awards, Held-for-Sale, Reacquired Rights</strong>!), or break BOTH (<strong>Taxes, Employee Gratuity/Pension, Indemnification Assets, Leases</strong>!).</p>
+          </div>
+
+          <h3 class="sub-title">5.1 Recognition Rules &amp; Designation Exceptions (`Para 10–17`)</h3>
+          <ul>
+            <li><strong>Asset &amp; Liability Framework:</strong> Must satisfy definitions in the Framework on Acquisition Date (specifically the 2011 Ind AS Framework footnote!). Expected future restructuring/exit/relocation liabilities not yet obligatory on Acquisition Date = <strong>NOT recognised in PPA</strong> (charge to post-combination P&amp;L!).</li>
+            <li><strong>Re-Classify on Acquisition Date (`Para 15`):</strong> Re-classify Financial Assets/Liabilities (AC/FVOCI/FVTPL), Hedge designations, and Embedded Derivative separations based on conditions existing on <strong>Acquisition Date</strong> — <strong>ONE Exception (`Para 17`):</strong> When the <em>Acquiree is a Lessor</em>, do NOT re-assess Operating vs. Finance Lease classification (unless the lease is modified!).</li>
+          </ul>
+
+          <div class="diagram-box">
+            <div class="diagram-caption">Exceptions to PPA Recognition &amp; Measurement Principles (Acquisition Date Only!)</div>
+            <div class="flow-grid">
+              <div class="flow-step" style="border-top-color:#dc2626;">
+                <span class="flow-num" style="color:#dc2626;">Recognition Only Exception</span>
+                <strong>1. Contingent Liabilities (`Para 23`)</strong>
+                <p><strong>Possible obligation:</strong> NOT recognised.<br><strong>Present obligation (NOT probable, FV reliable):</strong> <strong>RECOGNISED!</strong> (Even though Ind AS 37 prohibits! <em>Ex 15</em> ₹2M on ₹10M suit).<br><strong>Probable, unreliable FV:</strong> NOT recognised.</p>
+              </div>
+              <div class="flow-step" style="border-top-color:#0f766e;">
+                <span class="flow-num" style="color:#0f766e;">Both Rec &amp; Meas Exceptions</span>
+                <strong>2. Taxes, Gratuity, Indem &amp; Leases</strong>
+                <p>&bull; <strong>Income Taxes:</strong> Ind AS 12 (no IRE!).<br>&bull; <strong>Employee Benefits:</strong> Ind AS 19.<br>&bull; <strong>Indemnification Assets:</strong> Same basis as indemnified liability (collectability + cap, <em>Illus 15–16</em>).<br>&bull; <strong>Lessee Leases (Ind AS 116):</strong> Lease Liab = PV remaining payments; ROU = Lease Liab &plusmn; off-market terms (skip &le;12m/low-value).</p>
+              </div>
+              <div class="flow-step" style="border-top-color:#6d28d9;">
+                <span class="flow-num" style="color:#6d28d9;">Measurement Only Exceptions</span>
+                <strong>3. SBP, HFS, Reacq. Rights, Ins.</strong>
+                <p>&bull; <strong>Share-Based Payments:</strong> Ind AS 102 Market-Based Measure.<br>&bull; <strong>Assets Held for Sale:</strong> Ind AS 105 Fair Value less Costs to Sell.<br>&bull; <strong>Reacquired Rights:</strong> Remaining contractual term <em>ignoring renewals</em>!<br>&bull; <strong>Insurance Contracts:</strong> Ind AS 117.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Example 16 &amp; Illustrations 15–18</span>
+              <strong>Indemnification Caps, Unreliable Class Actions, 10M User Database &amp; In-Process R&amp;D</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-ppa" onclick="toggleSolution('sol-c12-ppa')">Show Worked Rulings</button>
+            </div>
+            <ul>
+              <li><strong>Example 16 (Indemnification Deductible):</strong> Claim against Target B = ₹250 FV. Seller indemnifies losses <em>above ₹100</em>.</li>
+              <li><strong>Illustration 15 (Indemnification Cap):</strong> PQR sued for ₹2 cr pesticide claim; Seller XYZ indemnifies up to <strong>₹1 cr</strong>. Contingent Liability FV = <strong>₹70 lakh</strong> (Case A) vs <strong>₹1.2 crore</strong> (Case B).</li>
+              <li><strong>Illustration 16 (Indemnification When Liability Unreliable):</strong> 10 class-action lawsuits up to ₹1 cr each; seller indemnifies up to ₹10 cr, but claim variance makes Liability FV <em>unmeasurable reliably</em>.</li>
+              <li><strong>Illustration 17 (Customer Database):</strong> Acquirer A buys e-commerce Co E with 10 million registered users, though neither A nor E intends to sell the list.</li>
+              <li><strong>Illustration 18 (In-Process R&amp;D Drugs):</strong> Drug 1 still in clinical trials (no regulatory approval yet, expected in 2 yrs); Drug 2 already approved. Recognise both?</li>
+            </ul>
+            <div class="tyk-solution" id="sol-c12-ppa">
+              <ul>
+                <li><strong>Example 16:</strong> Recognise Liability <strong>₹250</strong> and Indemnification Asset = \( 250 - 100 = \mathbf{₹150} \) (net Goodwill effect ₹100)!</li>
+                <li><strong>Illustration 15:</strong> Case A: Liability ₹70L + Indemnification Asset ₹70L (nil net impact on Goodwill). Case B: Liability ₹1.20 cr, Indemnification Asset <strong>capped at ₹1.00 cr</strong>!</li>
+                <li><strong>Illustration 16:</strong> Since no contingent liability can be recognised (fails reliable measurement), recognise <strong>NO Indemnification Asset</strong> either!</li>
+                <li><strong>Illustration 17 (Separability Criterion):</strong> Customer lists are frequently licensed in the market; <em>lack of intent to sell does NOT matter</em>! Recognise Customer Database separately from Goodwill (unless legally prohibited by confidentiality agreements, <em>Ex 17</em>)!</li>
+                <li><strong>Illustration 18 (In-Process R&amp;D `Ind AS 38.33–34`):</strong> In a Business Combination, probability &amp; reliable measurement criteria are <em>always deemed satisfied</em>! Recognise <strong>BOTH Drug 1 and Drug 2</strong> at their acquisition-date Fair Values! *(Post-acquisition R&amp;D follows normal Ind AS 38.54–62!)*</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout-amber">
+            <div class="callout-title">Intangibles Identification Rules &amp; Non-Identifiable Items (Para B31–B40)</div>
+            <p>Recognise an intangible separately from Goodwill if it meets EITHER: (1) <strong>Contractual-Legal Criterion</strong> (e.g., power plant operating license, royalty patent license even if not transferable alone) OR (2) <strong>Separability Criterion</strong> (capable of being sold/licensed individually or together with a related contract/deposit liability, e.g., unpatented know-how tied to a trademark!). <em>Always look in SPA clauses, R&amp;D costs, marketing spend &amp; "defensive acquisitions" (e.g., Coca-Cola buying Thums Up!).</em><br>
+            <strong>NEVER Separate from Goodwill (`10.3.3`):</strong> (a) <strong>Assembled Workforce</strong> (existing team skill/cohesion stays inside Goodwill!), and (b) Potential future customer contracts still under negotiation on Acquisition Date!</p>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 8 — PPA Exceptions: Contingent Liability &amp; Indemnification</div>
+            <p class="quiz-question">8. PQR Ltd is a defendant in a consumer lawsuit seeking ₹2 crore. Seller XYZ Ltd indemnifies Buyer ABC Ltd up to ₹1 crore for any adverse judgment. On the acquisition date, ABC Ltd reliably measures the Fair Value of the lawsuit obligation at ₹1.2 crore, even though outflow is assessed as <em>not probable</em> under Ind AS 37. What does ABC Ltd recognise in PPA?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q8')">A) Nothing — under Ind AS 37, contingent liabilities that are not probable are disclosed only, not recognised.</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q8')">B) Contingent Liability of ₹1.2 crore AND Indemnification Asset capped at ₹1.0 crore!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q8')">C) Net Liability of ₹20 lakh only (offsetting liability and indemnification asset).</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q8')">D) Contingent Liability ₹1.2 crore + Indemnification Asset ₹1.2 crore.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q8', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q8">
+              <strong>Correct: B.</strong> Ind AS 103.23 overrides Ind AS 37: a present obligation with reliably measurable FV (₹1.2 cr) MUST be recognised even if not probable! Meanwhile, per <strong>Illustration 15</strong>, the Indemnification Asset is limited to the contractual cap of <strong>₹1.0 crore</strong> (presented gross, not netted!).
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 9 — Intangible Assets vs. Assembled Workforce</div>
+            <p class="quiz-question">9. Which of the following acquired items MUST BE SUBSUMED INTO GOODWILL rather than recognised as a separate Intangible Asset under Ind AS 103?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q9')">A) Acquiree’s unapproved Phase-2 In-Process R&amp;D pharmaceutical project.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q9')">B) E-commerce database of 10 million registered users that Buyer has no intention to sell.</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q9')">C) Acquiree’s trained Assembled Workforce (existing experienced employee base) &amp; prospective un-signed customer deals under negotiation.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q9')">D) A non-transferable government nuclear power operating licence tied to the plant.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q9', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q9">
+              <strong>Correct: C.</strong> Per Para B37–B38 (`10.3.3`), an <strong>Assembled Workforce</strong> and non-binding prospective customer negotiations fail identifiability/asset criteria and are <strong>subsumed into Goodwill</strong>! (A = recognised per Illus 18; B = separable per Illus 17; D = contractual-legal per `10.3.1`!)
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ==================== SECTION 6: NCI, GOODWILL, BARGAIN PURCHASE, WINDOW & SEPARATE DEALS ==================== -->
+        <section class="section-card" id="goodwill-nci-period">
+          <div class="section-header">
+            <div class="section-num">06</div>
+            <div>
+              <h2 class="section-title">NCI Measurement, Goodwill vs. Bargain Purchase Carve-Out, 1-Yr Window &amp; Separate Deals</h2>
+              <p class="section-sub">Full vs. Partial Goodwill (Illus 29), Bargain Purchase Carve-Out (Ex 18, Illus 21), Measurement Period (Illus 22–23), Reacquired Rights &amp; Pre-Existing Deals (Illus 19–20, 24), Employee Earn-Outs (Illus 25–26) &amp; ESOP Replacement (Ex 19, Illus 27–28)</p>
+            </div>
+          </div>
+
+          <div class="simple-box">
+            <h4>💡 Easy Example: Two Ways to Measure Co-Owners (NCI), The 1-Year Fix Window &amp; Hidden Bonuses!</h4>
+            <ul>
+              <li><strong>NCI (Minority Shareholders) &amp; Goodwill (`Illus 29`):</strong> Suppose you buy 60% of a company whose Net Assets = ₹150 cr, paying ₹97.5 cr. How do we value the remaining 40% partners? Ind AS 103 lets you pick EITHER: (1) <strong>Fair Value Method (Full Goodwill)</strong> — include the minority’s full market value (₹65 cr), giving Goodwill = ₹12.5 cr; OR (2) <strong>Proportionate Share Method (Partial Goodwill)</strong> — value minority at \( 40\% \times ₹150\text{ cr} = ₹60\text{ cr} \), giving Goodwill = ₹7.5 cr (only your 60% share of Goodwill!). <em>Catch:</em> Other NCI types (like un-exchanged ESOPs or preference shares without pro-rata liquidation rights) MUST use Fair Value!</li>
+              <li><strong>Bargain Purchase Gain (`Carve-Out!`):</strong> Bought ₹20 cr net assets for just ₹19.2 cr in a distressed sale? <strong>Double-check all valuations first!</strong> Under global IFRS 3, that ₹80 lakh profit goes straight to P&amp;L — <strong>NOT in India!</strong> Under Ind AS 103, it goes to <strong>OCI &rarr; Capital Reserve</strong> (if forced/distress reason is clear) or <strong>Directly to Capital Reserve in Equity</strong> (if no clear reason)!</li>
+              <li><strong>The 1-Year Eraser Window (`Measurement Period`):</strong> Didn’t finish valuing a factory on Deal Day? You get up to <strong>1 year</strong> to retrospectively adjust <strong>Goodwill</strong> — <em>ONLY</em> for facts that already existed on Deal Day! New post-deal luck/accidents go to P&amp;L!</li>
+              <li><strong>Catching Hidden Separate Deals (`Illus 24–28`):</strong> If you settle an old lawsuit during the takeover, OR promise founders an earn-out <em>"only if you stay working for 2 years!"</em>, peel those out — lawsuit settlement hits <strong>P&amp;L</strong> today, and "stay-and-work" earn-outs are <strong>Post-Combination Salary Expense</strong>, NOT Purchase Consideration!</li>
+            </ul>
+          </div>
+
+          <h3 class="sub-title">6.1 Non-Controlling Interest (`Para 19`), Goodwill (`Para 32`) &amp; Bargain Purchase (`Para 34–36A`)</h3>
+          <div class="formula-card">
+            $$\text{Goodwill (or Bargain Gain if negative)} = \big[\text{PC Transferred} + \text{NCI} + \text{FV of Previously Held Interest}\big] - \text{Net Identifiable Assets Acquired}$$
+            <p style="font-size:12px;color:#475569;margin-top:4px;"><em>Equity-Only Reliable FV Rule (`Para 33`):</em> In a pure share-for-share swap, if the <strong>Acquiree’s equity FV is more reliably measurable</strong> than the Acquirer’s equity FV, measure Goodwill using Acquiree’s equity FV! Note: Bargain Purchase Gain is NEVER allocated to NCI (100% belongs to Acquirer)! Also, NCI per-share FV may differ from Acquirer’s per-share price due to a <em>Control Premium</em> vs. <em>NCI Discount</em>.</p>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Illustrations 29 &amp; 21 + Example 18</span>
+              <strong>NCI Choice (Classic/Natural: ₹12.5 Cr vs ₹7.5 Cr) &amp; Bargain Purchase Forced Sale (A/B Ltd: ₹80L vs ₹1 Cr)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-gwbp" onclick="toggleSolution('sol-c12-gwbp')">Show Full Comparison</button>
+            </div>
+            <ul>
+              <li><strong>Illustration 29 (NCI Choice):</strong> Classic Ltd buys 60% of Natural Ltd for ₹97.5 cr. Natural Net Assets FV = ₹150 cr (CV ₹120 cr); 40% NCI FV = ₹65 cr. Show JEs under both NCI options!</li>
+              <li><strong>Example 18 &amp; Illustration 21 (Bargain Purchase):</strong> Forced UK regulatory sale (Ex 18) / A Ltd buys 80% of B Ltd in distressed deadline sale for ₹15 cr cash; Net Assets FV = ₹20 cr; 20% NCI FV = ₹4.2 cr (Illus 21).</li>
+            </ul>
+            <div class="tyk-solution" id="sol-c12-gwbp">
+              <ul>
+                <li><strong>Illustration 29 Entries (`₹ in cr`):</strong>
+                  <br>&bull; <em>NCI @ Fair Value:</em> Net Assets Dr 150 + <strong>Goodwill Dr 12.5</strong> / Cr NCI 65 + Cr Bank/Inv 97.5 (`97.5 + 65 - 150 = 12.5`).
+                  <br>&bull; <em>NCI @ Proportionate Share (`40% × 150 = 60`):</em> Net Assets Dr 150 + <strong>Goodwill Dr 7.5</strong> / Cr NCI 60 + Cr Bank/Inv 97.5 (`97.5 + 60 - 150 = 7.5`).</li>
+                <li><strong>Illustration 21 Solution (`Clear Forced-Sale Reason Exists`):</strong>
+                  <br>&bull; After reassessing all valuations/completeness:
+                  <br>&bull; If NCI @ FV (₹4.2 cr): \( 20 - (15 + 4.2) = \mathbf{₹80\text{ lakh Gain in OCI &rarr; Capital Reserve}} \)!
+                  <br>&bull; If NCI @ Proportionate Share (`20% × 20 = ₹4 cr`): \( 20 - (15 + 4) = \mathbf{₹1\text{ crore Gain in OCI &rarr; Capital Reserve}} \)!
+                  <br><em>Note:</em> If there were <strong>NO clear evidence</strong> of underlying bargain reason (`Para 36A`), recognise directly in <strong>Equity (Capital Reserve)</strong> bypassing OCI!</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="sub-title">6.2 Measurement Period Window (`Para 45–50`, Maximum 1 Year!)</h3>
+          <div class="diagram-box">
+            <div class="diagram-caption">3-Way Decision Flow for Post-Acquisition Adjustments</div>
+            <div class="flow-grid">
+              <div class="flow-step" style="border-top-color:#16a34a;">
+                <span class="flow-num" style="color:#16a34a;">Case 1: Existed on Acq Date + &le; 1 Yr</span>
+                <strong>Retrospective Goodwill Adjustment</strong>
+                <p>Restate comparative assets/liabilities &amp; adjust <strong>Goodwill</strong> retrospectively (<em>Illus 23 Oct:</em> ₹1 cr claim &rarr; ₹2 cr = +₹1 cr Goodwill).</p>
+              </div>
+              <div class="flow-step" style="border-top-color:#dc2626;">
+                <span class="flow-num" style="color:#dc2626;">Case 2: Existed on Acq Date + &gt; 1 Yr</span>
+                <strong>Prior Period Error (`Ind AS 8`)</strong>
+                <p>Measurement window closed! Any missed acquisition-date error found after 1 year must be corrected as an <strong>Ind AS 8 Prior Period Error</strong> (<em>Illus 23 Feb 20X2:</em> decrease from ₹2 cr to ₹1.9 cr not adjusted if due to after-window info).</p>
+              </div>
+              <div class="flow-step" style="border-top-color:#d97706;">
+                <span class="flow-num" style="color:#d97706;">Case 3: New Post-Acq Event/Fact</span>
+                <strong>Normal Ind AS / P&amp;L Charge</strong>
+                <p>Never touch Goodwill! (<em>Illus 22:</em> New contract won on 31 Mar 20X2 creating DTA = P&amp;L/estimate change! <em>Illus 23 Feb:</em> Ind AS 37 rise to ₹2.2 cr = ₹20L in P&amp;L!)</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="sub-title">6.3 Separate Transactions, Pre-Existing Relationships, Employee Earn-Outs &amp; ESOP Replacements</h3>
+          <p>Under <strong>Para 51–52</strong>, identify separate arrangements by checking: (I) <em>Reasons</em> (who benefits?), (II) <em>Who initiated</em>, and (III) <em>Timing</em> (negotiated alongside merger?).</p>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Illustrations 19, 20 &amp; 24</span>
+              <strong>Pre-Existing Relationships: Lawsuit (Progressive/Regressive) &amp; Reacquired License (Vadapav / ABC-PQR)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-pre" onclick="toggleSolution('sol-c12-pre')">Show Exact Split Entries</button>
+            </div>
+            <ul>
+              <li><strong>Illustration 24 (Non-Contractual Lawsuit):</strong> Progressive sued by Regressive (Progressive already booked ₹10M liability). Progressive buys 100% of Regressive for <strong>₹500M</strong> when lawsuit settlement FV = <strong>₹20M</strong>.</li>
+              <li><strong>Illustration 19 (Reacquired Right @ Market Terms):</strong> Franchisor Vadapav buys Franchisee Efficient Ltd; franchise contract matches current market terms.</li>
+              <li><strong>Illustration 20 (Unfavourable Reacquired Right):</strong> ABC buys PQR for <strong>₹1 crore</strong>. 4 yrs ago ABC gave PQR a 10-yr license for ₹2,50,000 (unamortised carrying = ₹1,50,000). Termination clause = unexpired fee + 20% = <strong>₹1,80,000</strong>. Current 6-yr market license value = <strong>₹4,50,000</strong> (so unfavourable by `₹4.5L − ₹1.5L = ₹3,00,000`). Compute settlement loss, PC &amp; Intangible Asset!</li>
+            </ul>
+            <div class="tyk-solution" id="sol-c12-pre">
+              <ul>
+                <li><strong>Illustration 24 (Fair Value Rule):</strong> Deduct <strong>₹20M</strong> from Purchase Price (PC = <strong>₹480M</strong>!). Derecognise old ₹10M liability and charge excess <strong>₹10M</strong> (`20M − 10M`) as <strong>Loss on Litigation Settlement in P&amp;L</strong>!</li>
+                <li><strong>Illustration 19:</strong> Recognise Reacquired Franchise Intangible Asset at Fair Value (amortised over remaining contractual term ignoring renewals!); ₹0 settlement gain/loss because at market terms!</li>
+                <li><strong>Illustration 20 (Lesser-of Formula `B52(b)`):</strong>
+                  <br>1. Reacquired License Intangible Asset recognised in PPA at 6-yr Market FV (no renewals!) = <strong>₹4,50,000</strong>.
+                  <br>2. Contractual Settlement Loss = <strong>Lesser of</strong>: (i) Unfavourable amount `₹3,00,000` (`4.5L − 1.5L`) OR (ii) Stated termination penalty `₹1,80,000` = <strong>₹1,80,000 Loss in P&amp;L</strong>!
+                  <br>3. Net Purchase Consideration for PQR = \( ₹1,00,00,000 - ₹1,80,000 = \mathbf{₹98,20,000} \) (`₹98.2 lakh`)! *(If (ii) &lt; (i), remaining `₹1.2L` stays embedded in business combination accounting/intangible!)*</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout-amber">
+            <div class="callout-title">Contingent Payments to Selling Employee-Shareholders (Para B55 Indicators a–h, Illus 25–26)</div>
+            <ul>
+              <li><strong>Golden Litmus Test (`B55(a)`):</strong> If contingent earn-out is <strong>automatically forfeited upon leaving employment</strong> &rarr; <strong>100% Post-Combination Employee Remuneration Expense (Ind AS 19)</strong>, NEVER Purchase Consideration!</li>
+              <li><strong>Other 7 Indicators (`b–h`):</strong> Employment period &ge; earn-out period, base salary level, incremental per-share payout only to employees, % shares owned, valuation range linkage, multiple-of-earnings (vs % profit share), and off-market side leases!</li>
+              <li><strong>Illus 25 (KKV/VIVA):</strong> USD 20M cash + USD 2M contingent on 21% EBITDA <em>and</em> staying 2 yrs &rarr; PC = <strong>USD 20M</strong>; USD 2M = Employee Cost!</li>
+              <li><strong>Illus 26 (ABC/XYZ):</strong> 3 equal owners (2 employees, 1 non-employee). Non-employee gets ₹1 cr; 2 employee-owners get ₹60L + ₹1.5–2 cr forfeited if they quit &rarr; PC per employee-owner = <strong>₹60L</strong>; ₹1.5–2 cr = Post-combination Compensation!</li>
+            </ul>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Example 19 &amp; Illustrations 27–28</span>
+              <strong>Share-Based Payment (ESOP) Replacement vs. Non-Replacement Awards (`Ind AS 102` Integration!)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-sbp" onclick="toggleSolution('sol-c12-sbp')">Show Formulas &amp; Solutions</button>
+            </div>
+            <p><strong>Pre-Combination Attribution Formula (`Para B57–B62`):</strong><br>
+            \(\text{Pre-Combination Amount (in PC if Replaced; in NCI if Non-Replaced)} = \text{MBM}_{\text{Acquiree Award}} \times \frac{\text{Completed Vesting Period}}{\max(\text{Original Vesting Period},\; \text{Revised Total Vesting Period})} \times \text{Expected Vesting \%}\)<br>
+            \(\text{Post-Combination Employee Expense (P&amp;L over remaining service)} = \text{MBM}_{\text{Replacement Award}} - \text{Pre-Combination Amount}\)</p>
+            <ul>
+              <li><strong>Rule Trap 1 (Voluntary Replacement):</strong> If acquiree ESOPs would expire due to takeover and Acquirer had <em>NO legal/contractual/agreement obligation</em> to replace them &rarr; <strong>0% in PC, 100% Post-Combination Compensation Cost!</strong></li>
+              <li><strong>Rule Trap 2 (`Example 19`):</strong> If pre-combination MBM = ₹100 and 95% expected to vest &rarr; include <strong>₹95</strong> in PC; later actual vesting changes go to P&amp;L compensation cost, NOT Goodwill!</li>
+              <li><strong>Illustration 27 (Replacement Award — Green/Pollution):</strong> Original 5-yr ESOP (2 yrs completed; Acq-date MBM = <strong>₹500</strong>). Green MUST replace with new ESOP vesting in 2 more yrs (Total revised = 4 yrs; MBM = <strong>₹600</strong>). Split PC vs Employee Cost!</li>
+              <li><strong>Illustration 28 (Non-Replacement Award — P/Q Ltd):</strong> Original 5-yr ESOP (2 yrs completed; MBM = <strong>₹500</strong>). Acquirer P does NOT replace, but cuts remaining vesting from 3 yrs to 2 yrs (settles in Q’s own shares). Split NCI vs Employee Cost!</li>
+            </ul>
+            <div class="tyk-solution" id="sol-c12-sbp">
+              <ul>
+                <li><strong>Illustration 27 (Green/Pollution — Obligatory Replacement):</strong>
+                  <br>&bull; Denominator = \( \max(5\text{ orig}, 4\text{ revised}) = 5\text{ yrs} \).
+                  <br>&bull; <strong>Pre-Combination (Included in Purchase Consideration):</strong> \( ₹500 \times \frac{2}{5} = \mathbf{₹200} \).
+                  <br>&bull; <strong>Post-Combination (Ind AS 102 Compensation Expense over 2 yrs):</strong> \( ₹600 - ₹200 = \mathbf{₹400} \) (₹200/yr)!</li>
+                <li><strong>Illustration 28 (P/Q Ltd — Non-Replacement Equity-Settled in Q’s Shares):</strong>
+                  <br>&bull; Pre-Combination (Credited to <strong>NCI</strong> on Day 1): \( ₹500 \times \frac{2}{5} = \mathbf{₹200} \)! *(Note: Vested non-replaced awards go 100% to NCI at MBM!)*
+                  <br>&bull; Post-Combination (Debited to P&amp;L Employee Expense &amp; Credited to <strong>NCI</strong> over 2 remaining yrs): \( ₹500 - ₹200 = \mathbf{₹300} \)!</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 10 — Bargain Purchase Gain Presentation (India Carve-Out!)</div>
+            <p class="quiz-question">10. Under Ind AS 103, after completing its full review, Alpha Ltd discovers a Bargain Purchase Gain of ₹16 lakh on buying Beta Pvt Ltd in a legally forced sale by deadline. How is ₹16 lakh recognised?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q10')">A) Statement of Profit &amp; Loss immediately as Other Income.</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q10')">B) Other Comprehensive Income (OCI) on Acquisition Date, accumulated in Equity as Capital Reserve (allocated 100% to Alpha, 0% to NCI!).</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q10')">C) Amortised to P&amp;L over 5 years like AS 14.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q10')">D) Split 80% to Alpha and 20% to NCI in Retained Earnings.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q10', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q10">
+              <strong>Correct: B.</strong> Unlike global IFRS 3 (which sends bargain gains to P&amp;L), <strong>Ind AS 103.34 Carve-Out</strong> recognises bargain gains with clear underlying forced-sale evidence in <strong>OCI &rarr; Capital Reserve</strong> (or directly in Equity if no clear evidence under `Para 36A`), never to NCI!
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 11 — 1-Year Measurement Period Window</div>
+            <p class="quiz-question">11. ABC Ltd acquires XYZ Ltd on 15 Jan 20X1 (Year-End 31 Mar) and provisionally books a pre-existing customer delay claim at ₹1.0 cr. In Oct 20X1, new evidence proves the acquisition-date value was actually ₹2.0 cr. Then in Feb 20X2 (after the 1-yr window), Ind AS 37 assessment rises to ₹2.2 cr. How are the Oct 20X1 (+₹1 cr) and Feb 20X2 (+₹20L) jumps accounted for?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q11')">A) Both +₹1 cr and +₹20L increase Goodwill.</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q11')">B) Oct 20X1 (+₹1 cr) adjusts 20X1 comparative Goodwill retrospectively; Feb 20X2 (+₹20L, after 1-year window) hits Statement of Profit &amp; Loss!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q11')">C) Both hit Statement of Profit &amp; Loss.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q11')">D) Adjust only prospectively without restating 31 Mar 20X1 comparatives.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q11', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q11">
+              <strong>Correct: B.</strong> Under <strong>Illustration 23</strong> (`Para 45`), October 20X1 is within the 1-year window and relates to acquisition-date facts &rarr; retrospective adjustment (+₹1 cr Liability &amp; +₹1 cr Goodwill). February 20X2 is outside the 1-year window &rarr; Ind AS 37 increase (+₹20 lakh) goes to <strong>P&amp;L</strong>!
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 12 — Reacquired Right &amp; ESOP Replacement</div>
+            <p class="quiz-question">12. Green Ltd acquires Pollution Ltd and is obligated to replace Pollution’s 5-yr ESOP (2 yrs completed; original Acq-date MBM = ₹500) with Green’s own ESOP vesting in 2 more yrs (total revised 4 yrs; MBM = ₹600). How much goes to Purchase Consideration vs. Post-Combination Employee Expense?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q12')">A) PC = ₹250 (500 × 2/4); Expense = ₹350.</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q12')">B) PC = ₹200 (500 × 2 / max[5, 4]); Expense = ₹400 (600 &minus; 200) over 2 yrs!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q12')">C) PC = ₹600; Expense = ₹0.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q12')">D) PC = ₹0; Expense = ₹600.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q12', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q12">
+              <strong>Correct: B.</strong> Per <strong>Illustration 27</strong> (`Para B58`), always divide completed years (`2`) by the <strong>GREATER of original (`5`) or total revised (`4`)</strong> = `2/5 × ₹500 = ₹200` in Purchase Consideration; remaining `₹600 − ₹200 = ₹400` goes to Employee Expense over the next 2 years!
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== SECTION 7: SUBSEQUENT MEASUREMENT & DISCLOSURES ==================== -->
+        <section class="section-card" id="subseq-disc">
+          <div class="section-header">
+            <div class="section-num">07</div>
+            <div>
+              <h2 class="section-title">Subsequent Measurement Rules (`Section 11`) &amp; Mandatory Disclosures (`Section 12`)</h2>
+              <p class="section-sub">How Reacquired Rights, Contingent Liabilities, Indemnification Assets &amp; Contingent Consideration evolve after Deal Day + Disclosure Checklist</p>
+            </div>
+          </div>
+
+          <div class="simple-box">
+            <h4>💡 Easy Example: Life After the Wedding — Four Special Rules You Must Follow!</h4>
+            <p>Once the wedding (Acquisition Date) ends, normal assets follow their regular Ind AS (PPE follows Ind AS 16, Inventory follows Ind AS 2). Only 4 special wedding items follow custom Ind AS 103 follow-up rules:<br>
+            1. <strong>Reacquired Rights:</strong> Amortise over the leftover contract months (ignore renewals!); if you re-sell it, deduct carrying value.<br>
+            2. <strong>Contingent Liability:</strong> Never casually reduce a lawsuit reserve! Keep it at the <strong>HIGHER</strong> of (a) Ind AS 37 provision OR (b) original Fair Value minus Ind AS 115 amortised income!<br>
+            3. <strong>Indemnification Asset:</strong> Mirrors its twin Liability (up to contractual cap &amp; bad-debt check)!<br>
+            4. <strong>Contingent Consideration (Earn-Out):</strong> If settled in <strong>Fixed Own Shares (Equity)</strong> &rarr; Lock it, NEVER re-measure! If settled in <strong>Cash / Variable Shares (Liability)</strong> &rarr; Re-measure to Fair Value every Balance Sheet date and book every swing directly in <strong>P&amp;L</strong> (NEVER touch Goodwill unless it’s an Acq-Date fact inside the 1-year window!).</p>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Special Item (`Para 54–58`)</th>
+                  <th>Subsequent Measurement Rule Until Settled / Cancelled / Expired</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Reacquired Rights (`Para 55`)</strong></td>
+                  <td>Amortise over <strong>remaining contractual period</strong> of the contract (excluding renewal expectations). On third-party resale, include carrying amount in gain/loss.</td>
+                </tr>
+                <tr>
+                  <td><strong>2. Contingent Liabilities Recognised (`Para 56`)</strong></td>
+                  <td>Measure at the <strong>HIGHER of</strong>: (a) Ind AS 37 amount, OR (b) Initial amount less cumulative Ind AS 115 income (where appropriate).</td>
+                </tr>
+                <tr>
+                  <td><strong>3. Indemnification Assets (`Para 57`)</strong></td>
+                  <td>Measure on the <strong>same basis as the indemnified item</strong>, subject to contractual cap and management collectability assessment (when not @ FV). Derecognise only when collected/sold/rights lost.</td>
+                </tr>
+                <tr>
+                  <td><strong>4. Contingent Consideration (`Para 58`)</strong></td>
+                  <td>&bull; <strong>Classified as Equity (Ind AS 32 fixed-for-fixed):</strong> <strong>NEVER re-measured</strong>; settlement stays within Equity!<br>&bull; <strong>Asset / Liability (Ind AS 109 or non-109, post-acq earnings/milestone targets):</strong> Remeasured to <strong>Fair Value at each reporting date &rarr; Change recognised in P&amp;L!</strong> (Only 1-yr measurement-period acq-date facts adjust Goodwill.)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout-blue">
+            <div class="callout-title">Key Disclosure Requirements (`Ind AS 103 Para 59–63, B64–B67`)</div>
+            <ul>
+              <li><strong>Scope:</strong> Applies to material combinations during the period AND after reporting period before approval (unless initial accounting incomplete — disclose why!).</li>
+              <li><strong>Key Items `(a)–(q)`:</strong> Acquiree name/description, Acquisition date, % voting acquired, Business reasons &amp; Goodwill qualitative factors (synergies, assembled workforce), Major classes of PC, Contingent Consideration/Indemnification undiscounted outcome range (or note if unlimited!), Acquired Receivables (FV, gross contractual, uncollectible estimate!), Contingent Liabilities (Ind AS 37.85/86), Tax-deductible Goodwill, Separate Transactions &amp; Expense line items (incl. equity/debt issue costs), Bargain Purchase Gain (OCI vs Direct Equity + reason), NCI valuation technique, Step Acquisition pre-held FV &amp; P&amp;L/OCI gain/loss, plus **Acquiree Revenue &amp; P&amp;L post-acquisition** AND **Combined Pro-Forma Revenue &amp; P&amp;L as if acquired on Day 1 of the year** (or explain why impracticable)!</li>
+              <li><strong>Follow-Up (`Para B67`):</strong> Incomplete provisional accounting reasons, Contingent consideration valuation updates, and Full <strong>Goodwill Reconciliation</strong> (Opening gross &minus; impairment &plus; additions &minus; HFS &plusmn; DTA adjustments &plusmn; Ind AS 21 FX = Closing)!</li>
+            </ul>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 13 — Subsequent Measurement of Contingent Consideration (TYK Q10 Contrast!)</div>
+            <p class="quiz-question">13. On 1 Apr 20X1, A Ltd buys 100% of B Ltd, agreeing to issue contingent consideration after 1 year if B’s PBIT exceeds ₹1 cr (Acq-date FV = ₹25 lakh). Target is met on 31 Mar 20X2 when A’s share price is ₹25. Compare Case (i): A must issue a <strong>FIXED 2,00,000 shares</strong> vs. Case (ii): A must issue <strong>VARIABLE shares worth ₹40,00,000</strong>:</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q13')">A) Both adjust Goodwill by +₹15 lakh on 31 Mar 20X2.</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q13')">B) Case (i) is Equity (fixed shares) &rarr; NO re-measurement (settled at ₹25L in Equity)! Case (ii) is Financial Liability (variable shares) &rarr; remeasure ₹25L &rarr; ₹40L booking <strong>₹15 lakh LOSS in P&amp;L</strong> (issue 1,60,000 shares @ ₹10 FV + ₹15 premium)!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q13')">C) Case (i) books ₹25L loss in P&amp;L; Case (ii) settles inside Equity with zero P&amp;L.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q13')">D) Both are Financial Liabilities re-measured through OCI.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q13', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q13">
+              <strong>Correct: B.</strong> Per Para 58 &amp; <strong>TYK Question 10</strong>: Fixed shares = Equity under Ind AS 32 (zero subsequent re-measurement!). Variable shares worth ₹40L = Financial Liability (Ind AS 32 currency rule), so the ₹15L jump (`₹40L − ₹25L`) hits <strong>P&amp;L</strong> (issuing `40L/25 = 1,60,000` shares)!
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== SECTION 8: REVERSE ACQUISITIONS ==================== -->
+        <section class="section-card" id="reverse-acq">
+          <div class="section-header">
+            <div class="section-num">08</div>
+            <div>
+              <h2 class="section-title">Reverse Acquisitions — When the Acquiree Swallows the Acquirer!</h2>
+              <p class="section-sub">Legal vs. Accounting Roles, Deemed Share Swap Math, Most Reliable Fair Value &amp; Consolidated Balance Sheet Structure (Example 9, Illus 38(b), TYK Q2)</p>
+            </div>
+          </div>
+
+          <div class="simple-box">
+            <h4>💡 Easy Example: Backdoor Listing — Small Public Shell Prints Shares to Buy Giant Private Firm!</h4>
+            <p>Suppose tiny listed Company A (30,000 shares) wants to merge with huge Company B (60,000 shares). Instead of B doing complex IPO paperwork, <strong>Company A legally prints 1,50,000 brand-new shares</strong> and hands them to Company B’s owners! Wait — now Company B’s owners hold <strong>1,50,000 out of 1,80,000 combined shares (83.33%!)</strong> and take 6 out of 8 Board seats!<br>
+            Who really took over whom? <strong>Company B took over Company A!</strong><br>
+            So in Consolidated Balance Sheet:<br>
+            &bull; Keep <strong>Company B’s (Accounting Acquirer)</strong> Assets, Liabilities, and Retained Earnings at <strong>Book Cost</strong>!<br>
+            &bull; Re-value <strong>Company A’s (Accounting Acquiree)</strong> Assets &amp; Liabilities to <strong>Fair Value</strong>, and compute Goodwill on <em>A</em>!<br>
+            &bull; How much did B "effectively pay" for A? Imagine B had issued shares directly to A’s shareholders to give B’s owners that exact same 83.33% slice (`60,000 / 83.33% = 72,000 total`, so B would issue `12,000` shares to A)! Multiply those deemed shares by B’s share price (or use A’s quoted share price if A is listed &amp; more reliable, like <em>TYK Q2</em>!).</p>
+          </div>
+
+          <div class="callout-blue">
+            <div class="callout-title">4-Step Formula for Reverse Acquisitions (Never Miss a Mark!)</div>
+            <ol>
+              <li><strong>Identify Roles:</strong> Legal Parent (Share Issuer) = <strong>Accounting Acquiree</strong>. Legal Subsidiary (Share Recipient gaining majority %/board control) = <strong>Accounting Acquirer</strong>! *(Accounting Acquiree must still be a Business!)*</li>
+              <li><strong>Deemed Consideration Effectively Transferred by Accounting Acquirer (Legal Sub B):</strong>
+                $$\text{Deemed Shares Issued by B} = \left(\frac{\text{B's Pre-Existing Shares}}{\text{B's Post-Combo \% Ownership}}\right) - \text{B's Pre-Existing Shares}$$
+                Multiply by B’s Acq-Date FV per share — <strong>OR</strong> if Legal Parent A’s quoted share price is more reliable, use <code>(A’s Pre-Existing Shares &times; A’s Quoted Price)</code>!</li>
+              <li><strong>Goodwill:</strong> Deemed Consideration Transferred &minus; Net Fair Value of Legal Parent A’s Identifiable Assets &amp; Liabilities!</li>
+              <li><strong>Consolidated Balance Sheet Assembly:</strong>
+                <br>&bull; Assets &amp; Liabilities = B @ <strong>Historical Book Value</strong> + A @ <strong>Fair Value</strong> + Goodwill.
+                <br>&bull; <strong>Retained Earnings &amp; Pre-Combo Reserves</strong> = Purely <strong>B’s (Accounting Acquirer)</strong> balances (A’s RE vanishes!).
+                <br>&bull; <strong>Issued Share Capital + Securities Premium (Amount ₹):</strong> <code>B’s Pre-Existing Issued Capital + Deemed Consideration Transferred</code> — <em>HOWEVER, Share Count &amp; Par Structure shown in Notes reflects Legal Parent A’s actual share count (`Total Shares Issued`)</em>!</li>
+            </ol>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Example 9 &amp; Illustration 38(b)</span>
+              <strong>Worked Reverse Acquisitions: Entity A &amp; B (12,000 Deemed Shares) + ABX Ltd Amalgamation (BX 56% / AX 44%)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-rev" onclick="toggleSolution('sol-c12-rev')">Show Step-by-Step Solutions</button>
+            </div>
+            <ul>
+              <li><strong>Example 9 (Entity A + B):</strong> Before deal, A has 30,000 shares (Net Assets FV = Carrying = ₹1,100k); B has 60,000 shares (Equity ₹2,300k). A issues 2.5 shares per 1 B share = 1,50,000 shares to B’s owners (83.33%; 6/8 directors). B’s share FV = <strong>₹105</strong>; A’s share = ₹20. Compute Deemed Consideration &amp; Goodwill!</li>
+              <li><strong>Illustration 38(b) (ABX Ltd Taking Over Larger BX Ltd &amp; Smaller AX Ltd):</strong> NewCo ABX Ltd takes over AX Ltd (Net Assets BV ₹9,050k; PPE FV ₹9,500k vs ₹8,500k; Inv FV ₹1,300k vs ₹1,250k; Total Net Assets FV = <strong>₹10,100k</strong>; Business FV = <strong>₹11,000k</strong>) and larger BX Ltd (Share Cap ₹7,000k = 700k ₹10 shares; Other Equity ₹2,700k; Business FV = <strong>₹14,000k</strong> &rarr; ₹20/share). BX dominates ABX! Draft ABX Balance Sheet!</li>
+            </ul>
+            <div class="tyk-solution" id="sol-c12-rev">
+              <ul>
+                <li><strong>Example 9 Solution (`Entity B = Accounting Acquirer`):</strong>
+                  <br>&bull; Total deemed B shares for 83.33% (`1,50,000 / 1,80,000`): \( \frac{60,000}{60/72\text{?}} \text{ i.e., } 30,000 / 2.5 = \mathbf{12,000\text{ shares}} \) (`12,000 / 72,000 = 16.67%` to A; `60,000 / 72,000 = 83.33%` to B!).
+                  <br>&bull; Effective PC = \( 12,000 \times ₹105 = \mathbf{₹12,60,000} \). Less A’s Net Assets FV ₹11,00,000 = <strong>Goodwill ₹1,60,000</strong>!</li>
+                <li><strong>Illustration 38(b) Solution (`BX Ltd = Accounting Acquirer` @ Historical Cost!):</strong>
+                  <br>1. Voting Power Check (ABX @ ₹10/share): AX = 1,100k shares (<strong>44%</strong>); BX = 1,400k shares (<strong>56%</strong>; Total 2,500k shares). Thus <strong>BX is Accounting Acquirer</strong>!
+                  <br>2. Deemed Shares BX Would Issue: BX’s 700k shares = 56% &rarr; Total = \( 700k / 0.56 = 1,250k \) shares &rarr; Deemed Shares to AX = \( 1,250k - 700k = \mathbf{550k\text{ shares}} \).
+                  <br>3. Deemed Consideration: BX share value = \( ₹14,000k / 700k = ₹20/\text{sh} \) &rarr; \( 550k \times ₹20 = \mathbf{₹11,000\text{ thousand}} \).
+                  <br>4. <strong>Goodwill on AX Ltd:</strong> \( ₹11,000k - ₹10,100k\text{ (AX Net Assets FV)} = \mathbf{₹900\text{ thousand}} \).
+                  <br>5. <strong>Merged Balance Sheet of ABX Ltd (`₹ in '000`):</strong>
+                  <br>&bull; <em>Assets (Total = <strong>₹30,200k</strong>):</em> PPE `9,500 (AX FV) + 7,500 (BX BV) = 17,000` + Goodwill `900` + Inv `1,600` + Inventory `1,300 + 2,750 = 4,050` + Trade Rec `5,800` + Cash `850`.
+                  <br>&bull; <em>Equity &amp; Liab (Total = <strong>₹30,200k</strong>):</em> Share Capital `1,250k shares × ₹10 = 12,500` + Other Equity `BX Reserves (2,000 + 500 + 100 + 100 = 2,700) + Sec Prem on 550k sh (5,500) = 8,200` + 12% Deb `7,000` + Trade Payables `2,500`!</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 14 — Reverse Acquisition Measurement Trap</div>
+            <p class="quiz-question">14. In a Reverse Acquisition, Legal Parent A (Listed, 100 shares @ reliable quoted price ₹16; Net Assets FV ₹1,300) issues 150 shares to Legal Subsidiary B’s shareholders (Unlisted, 60 shares @ estimated FV ₹40; Book Equity ₹2,000 [SC 600 + RE 1,400]). What are Goodwill and Consolidated Retained Earnings?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q14')">A) Goodwill ₹300; Consolidated RE = ₹2,200 (800 + 1,400).</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q14')">B) Deemed PC = ₹1,600 (using A’s more reliable quoted shares `100 × ₹16` = B’s `40 × ₹40`); Goodwill = ₹300 (`1,600 − 1,300`); Consolidated RE = <strong>₹1,400</strong> (B’s RE only)!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q14')">C) Goodwill = ₹400; Consolidated RE = ₹800 (A’s RE).</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q14')">D) Re-value B’s assets to Fair Value and record A at book value.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q14', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q14">
+              <strong>Correct: B.</strong> Per <strong>TYK Question 2</strong> (`Para B20`): Since Entity B (Legal Sub) owns `150/250 = 60%`, B is the Accounting Acquirer! Revalue A’s Net Assets to ₹1,300, use A’s more reliable quoted price (`100 × ₹16 = ₹1,600`) &rarr; Goodwill = ₹300, and keep <strong>ONLY B’s Retained Earnings (₹1,400)</strong> (`Total Equity = 600 + 1,600 [issued equity] + 1,400 [RE] = ₹3,600`)!
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== SECTION 9: APPENDIX C COMMON CONTROL & DEMERGERS ==================== -->
+        <section class="section-card" id="common-ctrl">
+          <div class="section-header">
+            <div class="section-num">09</div>
+            <div>
+              <h2 class="section-title">Appendix C (Carve-In): Common Control Combinations, Demergers &amp; Mega Illustration 40</h2>
+              <p class="section-sub">Same Ultimate Controlling Party/Group + Not Transitory (Illus 30–33), 6 Pooling of Interest Rules &amp; Comparative Restatement (Illus 34–38), plus Full Consolidated Opening Balance Sheet (Illus 40)</p>
+            </div>
+          </div>
+
+          <div class="simple-box">
+            <h4>💡 Easy Example: Moving Your Pen From Your Left Pocket to Your Right Pocket!</h4>
+            <p>Suppose Dad (Company X) owns two shops: Shop Y and Shop Z. Tomorrow Dad merges Shop Y into Shop Z (or splits off a division into NewCo Mini Ltd where the <em>exact same shareholders</em> own both!). Did Dad actually buy a new shop from a stranger? <strong>NO!</strong> The exact same Boss owned everything before AND after!<br>
+            So <strong>Appendix C (an India-only Carve-In!)</strong> forbids fake Fair-Value write-ups or Goodwill! Instead, you use the <strong>Pooling of Interest Method</strong>: copy all Assets &amp; Liabilities at old <strong>Book Values</strong>, keep all Reserves with their <strong>exact original names/identities</strong> (so dividend-eligible General Reserve stays dividend-eligible!), record issued shares at <strong>Face/Nominal Value</strong>, dump any balancing gap into a separate <strong>Capital Reserve</strong>, and <strong>restate last year’s comparative numbers</strong> as if they were always together!</p>
+          </div>
+
+          <h3 class="sub-title">9.1 When Is a Transaction Under "Common Control"? (Para 2–7 &amp; Illustrations 30–33)</h3>
+          <ul>
+            <li><strong>Definition:</strong> All combining entities/businesses are ultimately controlled by the <strong>same party or parties BOTH before and after</strong> the combination, AND that control is <strong>NOT transitory</strong>!</li>
+            <li><strong>NCI Doesn’t Stop Common Control:</strong> Even a partially-owned subsidiary (e.g., 60% owned) is controlled by the same ultimate parent!</li>
+            <li><strong>Group of Individuals (`Illus 31` vs `Illus 32`):</strong> Individuals acting together qualify <strong>ONLY IF bound by a contractual shareholders’ agreement</strong> giving collective control (`Illus 31`: B, C, D @ 25% each WITH agreement = Common Control; `Illus 32`: NO contractual agreement, merely voting pattern = <strong>NOT Common Control</strong>!).</li>
+            <li><strong>Transitory Trap (`Illus 33` &amp; `TYK Q7`):</strong> Cannot evade fair-value Acquisition Accounting by parking Y Ltd under Parent ABC for 1 day (1 Apr) and transferring to Sub X Ltd next day (2 Apr)! Because ABC’s common control was temporary/<strong>transitory</strong>, X Ltd must apply normal Acquisition Method (`Ind AS 103`), NOT Pooling! <em>Note:</em> Common control prior to an IPO or sale of the combined entity does NOT by itself make control transitory!</li>
+          </ul>
+
+          <h3 class="sub-title">9.2 The 6 Golden Rules of Pooling of Interest Method (`Appendix C Para 8–12`)</h3>
+          <div class="flow-grid">
+            <div class="flow-step"><span class="flow-num">Rule 1</span><strong>Book Values Only</strong><p>Record all transferor assets &amp; liabilities at existing <strong>Carrying Amounts</strong>.</p></div>
+            <div class="flow-step"><span class="flow-num">Rule 2</span><strong>Policy Harmonisation Only</strong><p>NO fair value adjustments or new assets/goodwill — adjust ONLY to align uniform accounting policies!</p></div>
+            <div class="flow-step"><span class="flow-num">Rule 3</span><strong>Restate Comparatives (`Illus 34`)</strong><p>Restate prior periods from beginning of earliest period presented (or from later date when common control actually began)!</p></div>
+            <div class="flow-step"><span class="flow-num">Rule 4</span><strong>Consideration @ Nominal</strong><p>Shares/securities issued as consideration are recorded at <strong>Nominal Value</strong> (non-cash assets given = FV).</p></div>
+            <div class="flow-step"><span class="flow-num">Rule 5</span><strong>Reserve Identity Preserved</strong><p>General Reserve stays General Reserve; Reval Reserve stays Reval Reserve (Retained Earnings combined or General Reserve)!</p></div>
+            <div class="flow-step"><span class="flow-num">Rule 6</span><strong>Difference = Capital Reserve</strong><p><code>(Share Cap Issued + Cash/Assets &minus; Transferor Share Capital)</code> &rarr; <strong>Capital Reserve</strong> shown separately with note!</p></div>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Illustrations 30, 34, 35, 36, 37, 38(a)</span>
+              <strong>Restatement Dates (Illus 34), Debt-Funded Sub (Illus 35), Demergers (Illus 36–37) &amp; Amalgamation (Illus 38a)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-cc" onclick="toggleSolution('sol-c12-cc')">Show All 6 Worked Solutions</button>
+            </div>
+            <ul>
+              <li><strong>Illustration 30:</strong> Parent X transfers Sub Y under Sub Z in exchange for Z shares &rarr; Common Control!</li>
+              <li><strong>Illustration 34 (Prior-Period Restatement):</strong> Merger date 1 Oct 20X9 (FY end 31 Mar). Case (a) Controlled since incorporation; Case (b) Investor A acquired Acquirer ABC in 20X0, but acquired DEF only on <strong>1 Oct 20X8</strong>!</li>
+              <li><strong>Illustration 35 (Entity A/B/C):</strong> Entity A (owns 100% of B since 20X1) sets up NewCo Entity C, which borrows ₹2,00,000 loan to buy 100% of B from A (B net assets: FV ₹1,50,000, CV ₹1,00,000).</li>
+              <li><strong>Illustration 36 (Enterprise Ltd &rarr; Turnaround Ltd Loss-Making Demerger):</strong> Mobiles Division (Net PPE ₹100 cr [500&minus;400], CA ₹500 cr, CL ₹400 cr, Loans ₹300 cr, Losses −₹100 cr; Net book liability = <strong>−₹100 cr</strong>!) sold to Turnaround Ltd (52% dominant owner!) for ₹25 cr via 1 cr ₹10 shares @ ₹15 premium. Draft JEs &amp; Turnaround BS!</li>
+              <li><strong>Illustration 37 (Maxi Mini Ltd &rarr; Mini Ltd Demerger + NAV Proof):</strong> 5 cr ₹10 shares (FV ₹50 cr) issued by Mini Ltd for Mini Div (Net PPE ₹200 cr [300&minus;100], CA ₹300 cr, CL ₹100 cr, Loan ₹100 cr &rarr; Net Assets = ₹300 cr). Check Shareholder Wealth!</li>
+              <li><strong>Illustration 38(a) (AX &amp; BX Common Control Amalgamation into ABX Ltd):</strong> Preserve all reserves (GR ₹3,500k, P&amp;L ₹1,500k, Inv Allow ₹600k, Exp Profit ₹150k = ₹5,750k), issue shares so profit rights stay unaltered!</li>
+            </ul>
+            <div class="tyk-solution" id="sol-c12-cc">
+              <ul>
+                <li><strong>Illus 34:</strong> (a) Restate full FY 20X8-X9 comparatives from <strong>1 Apr 20X8</strong> + include PQR from 1 Apr 20X9! (b) Restate FY 20X8-X9 comparatives ONLY from <strong>1 Oct 20X8</strong> (when A got common control of DEF)!</li>
+                <li><strong>Illus 35:</strong> Entity C is merely a group reorganisation vehicle under Entity A &rarr; B’s assets enter C’s CFS at <strong>₹1,00,000 Book Value</strong> (NO ₹1,50,000 FV step-up, NO Goodwill)!</li>
+                <li><strong>Illus 36 (Turnaround Ltd):</strong> In Enterprise Ltd: derecognise Loans 300 + CL 400 + Accum Dep 400 / Cr PPE 500 + CA 500 + P&amp;L Surplus Gain 100 (Leaves Laptops div BS ₹225 cr). In Turnaround Ltd: PPE 100 + CA 500 / Cr Loans 300 + CL 400 + Equity SC 10 + Sec Prem 15 + <strong>Capital Reserve (Debit!) (125)</strong> [`25 − (600 − 700)`] &rarr; Other Equity = −₹110 cr (BS Total = ₹600 cr)!</li>
+                <li><strong>Illus 37 (Maxi Mini / Mini Ltd):</strong> Mini Ltd records PPE 200 + CA 300 / Cr CL 100 + Loan 100 + Eq SC 50 + <strong>Capital Reserve 250</strong> (BS Total = ₹500 cr). Pre-demerger NAV = ₹700 cr / 5 cr = <strong>₹140/share</strong>; Post-demerger = ₹80 (Maxi Mini) + ₹60 (Mini) = <strong>₹140 total unchanged</strong>!</li>
+                <li><strong>Illus 38(a) (ABX Ltd):</strong> AX &amp; BX Net Assets = 9,050k &amp; 9,700k (Total 18,750k); Share Capital combined = 13,000k (`6,275k` to AX + `6,725k` to BX in ratio `9050:9700` to keep profit rights unaltered!); Other Equity preserved = 5,750k; Total ABX BS = <strong>₹28,250k</strong>!</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">Mega Illustration 40 (Exam Benchmark!)</span>
+              <strong>Professional Ltd Acquires 70% of Dynamic Ltd — Share Swap, Minimum Deferred Earn-Out, Founder Salary, SBP Replacement, Lawsuit, DTA &amp; Opening Consolidated Balance Sheet!</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-il40" onclick="toggleSolution('sol-c12-il40')">Show Full Working &amp; CBS</button>
+            </div>
+            <p>On 1 Apr 20X2, Professional Ltd acquires 70% of Dynamic Ltd (4,00,000 ₹100 shares = ₹400L): (1) Issues 1 Prof share (FV <strong>₹40</strong>, Face ₹10) for 2 Dynamic shares acquired; (2) Promises additional payment after 2 yrs = <em>Higher of ₹35L or 25% of Year-1 excess profits</em> (preceding profit ₹10L, expects ₹20L total &rarr; ₹35L minimum guaranteed; discount @ <strong>10%</strong>); (3) Pays <strong>₹20L</strong> to founder shareholder <em>if he stays 2 yrs</em>; (4) Replaces Dynamic’s 4-yr ESOP (2 yrs done; Orig MBM <strong>₹5L</strong>, Replaced MBM <strong>₹8L</strong>, 1-yr remaining); (5) Dynamic PPE FV = <strong>₹350L</strong> (BV ₹500L); (6) Unrecorded Lawsuit FV = <strong>₹5L</strong> (claim ₹50L); Tax Rate = <strong>30%</strong>! Draft Opening CBS!</p>
+            <div class="tyk-solution" id="sol-c12-il40">
+              <ul>
+                <li><strong>WN 1 — Purchase Consideration (`₹ in lakh`):</strong>
+                  <br>&bull; Shares Issued to Dynamic: `4,00,000 × 70% × (1/2) = 1,40,000 shares × ₹40` = <strong>₹56.00L</strong> (SC ₹14L + Sec Prem ₹42L!).
+                  <br>&bull; Deferred Consideration (`Minimum ₹35L floor discounted 2 yrs @ 10%`): \( \frac{35}{1.1^2} = \mathbf{₹28.93L} \) (booked in Long-Term Provisions; Founder ₹20L stays 100% Post-Combination Salary!).
+                  <br>&bull; Replacement Award (`Pre-comb = ₹5L × 2 / max[4, 3]`): <strong>₹2.50L</strong> (Balance ₹5.5L expensed over 1 yr!).
+                  <br>&rarr; <strong>Total PC = `56.00 + 28.93 + 2.50` = ₹87.43 Lakh!</strong></li>
+                <li><strong>WN 2 — Net Identifiable Assets &amp; Deferred Tax (`₹ in lakh`):</strong>
+                  <br>&bull; Dynamic Book Equity = \( 400 + 225 = ₹625L \). Less PPE write-down `(₹150L)` &amp; Lawsuit Liability `(₹5L)` = Net FV Adjustments <strong>−₹155L</strong> &rarr; Pre-Tax Net Assets = <strong>₹470L</strong>.
+                  <br>&bull; Add Deferred Tax Asset on −₹155L downward FV adjustments (`155 × 30%`) = <strong>+₹46.50L</strong> (reduces Dynamic’s ₹35L DTL + Prof’s ₹40L DTL to Net DTL <strong>₹28.50L</strong>!).
+                  <br>&rarr; <strong>Net Identifiable Assets (X+Y) = ₹516.50 Lakh!</strong></li>
+                <li><strong>WN 3 — NCI &amp; Bargain Purchase Gain / Capital Reserve (`₹ in lakh`):</strong>
+                  <br>&bull; 30% NCI (`Proportionate Share`): \( 516.50 \times 30\% = \mathbf{₹154.95L} \).
+                  <br>&bull; <strong>Capital Reserve:</strong> \( 516.50 - 154.95 - 87.43 = \mathbf{₹274.12\text{ Lakh}} \)!</li>
+                <li><strong>Opening Consolidated Balance Sheet Total (1 Apr 20X2) = ₹3,230 Lakh:</strong> Assets (`PPE 650 + Inv 500 + Invt 400 + TR 750 + Cash 300 + Others 630 = 3,230`) = Equity (`SC 514 + Other Eq 810 + Repl 2.5 + SP 42 + Cap Res 274.12 [1,128.62] + NCI 154.95`) + Liabilities (`LTB 450 + LTP 148.93 + DTL 28.5 + STB 250 + TP 550 + Lawsuit 5`)!</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 15 — Transitory Common Control Trap</div>
+            <p class="quiz-question">15. Parent ABC acquired X Ltd years ago. On 1 April 2X17, ABC acquires 100% of unrelated Y Ltd, and on 2 April 2X17 transfers Y Ltd into X Ltd. In X Ltd’s Consolidated Financial Statements, how must Y Ltd be accounted for?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q15')">A) Appendix C Pooling of Interest (book values) because both X and Y had common Parent ABC on 2 April.</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q15')">B) Normal Ind AS 103 Acquisition Method (Fair Values + Goodwill)! Because ABC’s common control over Y was <strong>transitory</strong> (1 day), Appendix C does NOT apply!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q15')">C) Restate X Ltd’s comparatives back to 1 April 2XX0.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q15')">D) Recognise as an Asset Acquisition under Ind AS 16.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q15', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q15">
+              <strong>Correct: B.</strong> Per <strong>Illustration 33</strong> (`Appendix C Para 2`), placing two companies briefly under a parent cannot bypass Acquisition Accounting! Because common control was <strong>transitory</strong>, X Ltd applies normal Fair-Value Ind AS 103 Acquisition Method!
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 16 — Pooling Comparative Restatement Rule</div>
+            <p class="quiz-question">16. Investor A has controlled ABC Ltd since 20X0 and acquired DEF Ltd only on 1st October 20X8. On 1st October 20X9, ABC acquires DEF in a valid common control combination (Year-end 31 March). How are ABC’s FY 20X8-X9 comparatives restated?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q16')">A) Do not restate FY 20X8-X9 at all — include DEF only from 1 Oct 20X9.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q16')">B) Restate full FY 20X8-X9 from 1st April 20X8.</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q16')">C) Restate comparatives ONLY from <strong>1st October 20X8</strong> (when common control began!), and include DEF for 1 Apr–1 Oct 20X9 in current year!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q16')">D) Revalue DEF’s assets to Fair Value on 1 Oct 20X9.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q16', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q16">
+              <strong>Correct: C.</strong> Per <strong>Illustration 34(b)</strong> (`Appendix C Para 9(iii)`), prior periods are restated from the earliest period presented <em>unless common control began later</em> — in which case restate only from that common control start date (1st October 20X8)!
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== SECTION 10: LISTED ENTITY EXTRACTS ==================== -->
+        <section class="section-card" id="extracts">
+          <div class="section-header">
+            <div class="section-num">10</div>
+            <div>
+              <h2 class="section-title">Real-World Listed Entity Annual Report Extracts (HUL &amp; L&amp;T)</h2>
+              <p class="section-sub">Exact Disclosures from Hindustan Unilever Ltd. (GSK CH Merger) and Larsen &amp; Toubro Ltd. (Mindtree &amp; L&amp;T Gulf Acquisitions)</p>
+            </div>
+          </div>
+
+          <div class="extract-box">
+            <div class="extract-head">
+              <span class="extract-badge">Hindustan Unilever Ltd.</span>
+              <strong>FY 2020–21 Standalone Note 40: Amalgamation of GlaxoSmithKline Consumer Healthcare Ltd. (1 April 2020)</strong>
+            </div>
+            <ul>
+              <li><strong>Acquisition Date &amp; Equity Swap:</strong> Approved by NCLT Mumbai (Sep 2019) &amp; Chandigarh (Mar 2020); filed ROC &amp; Board approved <strong>1 April 2020</strong>. Allotted `4.39` HUL shares per GSK CH share = `18,46,23,812` shares @ NSE close `₹2,179.65` = <strong>₹40,242 crore Consideration</strong>!</li>
+              <li><strong>Text-Book Contrast on Transaction Costs!</strong> Share issue costs <strong>₹44 crore</strong> debited to Equity (`Ind AS 32`, Investing Cash Flow); Direct M&amp;A costs <strong>₹146 crore</strong> <em>expensed in Exceptional P&amp;L</em> (`Ind AS 103.53`, Operating Cash Flow)!</li>
+              <li><strong>PPA Table (`₹ in cr`):</strong> Identifiable Assets <strong>₹31,445</strong> (incl. Right to Use Horlicks `₹19,274`, Boost Trademark `₹4,800`, Indemnification Asset `₹608`, Cash `₹300`, Trade Rec `₹651` 100% collectible) &minus; Identifiable Liabilities <strong>₹8,468</strong> (incl. DTL `₹6,132`, Direct Tax &amp; Other Contingent Liability Provisions FV `₹1,038` against `₹3,583` litigations) = Net Assets <strong>₹22,977 cr</strong> &rarr; <strong>Goodwill = ₹17,265 crore</strong> (non-tax-deductible post Finance Act 2021)!</li>
+              <li><strong>Brilliant Asset-Acquisition Contrast (Note 40(C)):</strong> Separately, HUL bought legal Horlicks IPR from GSK Plc for `₹3,045 cr` + <strong>₹91 cr stamp/transaction costs = ₹3,136 cr</strong> capitalised under **Ind AS 38** (whereas the ₹146 cr Ind AS 103 merger cost was expensed!) — Cash Flow Investing!</li>
+            </ul>
+          </div>
+
+          <div class="extract-box">
+            <div class="extract-head">
+              <span class="extract-badge">Larsen &amp; Toubro Ltd.</span>
+              <strong>FY 2019–20 / FY 2020–21 Note 44: Mindtree Ltd. (July 2, 2019) &amp; L&amp;T Gulf (Nov 20, 2019)</strong>
+            </div>
+            <ul>
+              <li><strong>Extract 2 — Mindtree Step Acquisition (`28.86% + 31.20% = 60.06%`):</strong>
+                <br>&bull; <em>Step-Acquisition Re-measurement (`Ind AS 103.42` + FVOCI!):</em> Open Offer 31.20% cash `₹5,038.57 cr` + FV of prior 28.86% stake `₹4,333.96 cr` = Total Consideration `₹9,372.53 cr`! Because L&amp;T had classified its initial 28.86% stake at **FVOCI**, the remeasurement loss of <strong>₹329.89 cr was recognised in OCI</strong> (NOT P&amp;L)!
+                <br>&bull; <em>PPA &amp; Goodwill:</em> Net Identifiable Assets `₹5,067.86 cr` (Customer Relationships `₹2,826.40 cr`, Trade Names `₹297.00 cr`, Contingent Tax Liability `₹26.85 cr`, DTL `₹1,126.18 cr`); 39.94% NCI @ Proportionate Share = `₹2,023.88 cr` &rarr; <strong>Goodwill = ₹6,328.55 cr</strong>! Transaction costs `₹96.39 cr` expensed to P&amp;L.</li>
+              <li><strong>Extract 3 — L&amp;T Gulf (`50% + 50%` Step Acquisition) &amp; Group Amalgamations:</strong> Cash for new 50% `₹25.00 cr` + FV of existing 50% `₹25.00 cr` = `₹50.00 cr` &minus; Net Assets `₹24.42 cr` = <strong>Goodwill ₹25.58 cr</strong>! Plus Notes 44(e)–(f): NCLT-approved wholly-owned subsidiary amalgamations (L&amp;T Shipbuilding, L&amp;T Realty/Equipment/Machinery) under Appointed Dates!</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ==================== SECTION 11: AS 14 COMPARISON & CARVE OUT/IN ==================== -->
+        <section class="section-card" id="as14-carve">
+          <div class="section-header">
+            <div class="section-num">11</div>
+            <div>
+              <h2 class="section-title">Ind AS 103 vs. AS 14/AS 21, IFRS 3 Carve-Out/In &amp; Ind AS 10 Appendix A</h2>
+              <p class="section-sub">Section 15–17 Comprehensive Differences, Why India Carved Out Bargain Gain &amp; Carved In Appendix C</p>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Basis</th>
+                  <th>Ind AS 103 (Converged Standard)</th>
+                  <th>AS 14 / AS 21 (Indian GAAP)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>1. Applicability</strong></td><td>All business combinations (except JV formation &amp; non-business asset deals).</td><td>AS 14 covers legal amalgamations/mergers; AS 21 covers subsidiaries separately.</td></tr>
+                <tr><td><strong>2. Accounting Method</strong></td><td>ONLY <strong>Acquisition Method</strong> (except Common Control under Appendix C &rarr; Pooling).</td><td>Both Pooling of Interest &amp; Purchase Method allowed under AS 14 conditions.</td></tr>
+                <tr><td><strong>3. Effective Date</strong></td><td>Date Acquirer <strong>obtains Control</strong> (even if court scheme names earlier Appointed Date — unless substantive court scheme rules differently per standalone!).</td><td>Generally court scheme’s Appointed Date; AS 14 does not define acquisition date.</td></tr>
+                <tr><td><strong>4. Valuation Base</strong></td><td>Identifiable assets, liabilities &amp; NCI at <strong>Fair Value</strong> (subject to exceptions).</td><td>Book values (Pooling) or Book/Fair values (AS 14 Purchase); AS 21 uses book values.</td></tr>
+                <tr><td><strong>5. NCI / Minority</strong></td><td>Fair Value OR Proportionate Share of Net Identifiable Assets (`shown inside Equity`).</td><td>Proportionate book equity only; shown outside Shareholders’ Equity (`AS 21`).</td></tr>
+                <tr><td><strong>6. Goodwill</strong></td><td><strong>NOT amortised</strong> — tested annually for impairment under <strong>Ind AS 36</strong>!</td><td>Goodwill on amalgamation in nature of purchase <strong>amortised &le; 5 years</strong>!</td></tr>
+                <tr><td><strong>7. Reverse Acquisition &amp; Contingent Consid.</strong></td><td>Explicit detailed guidance &amp; Fair Value rules.</td><td>No specific guidance in AS 14!</td></tr>
+                <tr><td><strong>8. Bargain Gain / Capital Reserve</strong></td><td><strong>OCI &rarr; Capital Reserve</strong> (or Direct Equity if no clear evidence) — Carve-out!</td><td>Capital Reserve under Reserves &amp; Surplus directly.</td></tr>
+                <tr><td><strong>9. Common Control</strong></td><td>Mandatory **Appendix C** (Carve-In) Pooling of Interest Method.</td><td>No separate standard rules differentiating common control.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="flow-grid">
+            <div class="callout-amber" style="margin:0;">
+              <div class="callout-title">IFRS 3 Carve-Out (Bargain Purchase Gain)</div>
+              <p><strong>IFRS 3:</strong> Recognises Bargain Purchase Gain immediately in <strong>Profit or Loss</strong>.<br>
+              <strong>Ind AS 103 Carve-Out:</strong> Recognises Bargain Purchase Gain in <strong>OCI &rarr; Capital Reserve</strong> (if clear evidence of forced/distress reason exists) or <strong>Directly in Equity (Capital Reserve)</strong> if no clear reason exists — preserving Indian GAAP principle that buying a business creates a capital reserve, not distributable operating profit! *(Same carve-out in Ind AS 28!)*</p>
+            </div>
+            <div class="callout-green" style="margin:0;">
+              <div class="callout-title">IFRS 3 Carve-In (Appendix C Common Control) &amp; Ind AS 10 App A</div>
+              <p><strong>IFRS 3 Carve-In:</strong> IFRS 3 excludes Common Control completely; India added mandatory **Appendix C** (Pooling of Interest).<br>
+              <strong>Note on Chapter Learning Outcome #16 (Ind AS 10 Appendix A):</strong> When an entity distributes non-cash assets (e.g., shares/property) to owners as dividend, recognise <strong>Dividend Payable at Fair Value of assets</strong> when declared (remeasure each date via Equity) and book <strong>(Fair Value &minus; Carrying Amount) in P&amp;L</strong> on settlement (excluded if asset stays under <em>Common Control</em>!).</p>
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 17 — IFRS 3 Differences &amp; Carve-Out</div>
+            <p class="quiz-question">17. Which statement accurately describes the Indian Ind AS 103 divergence from IFRS 3 and AS 14?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q17')">A) Ind AS 103 amortises Goodwill over 5 years like AS 14, and ignores Common Control like IFRS 3.</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q17')">B) Ind AS 103 has a Carve-Out routing Bargain Purchase Gain to OCI/Capital Reserve (instead of IFRS 3 P&amp;L) and a Carve-In adding Appendix C Common Control Pooling; Goodwill is NOT amortised but tested annually under Ind AS 36!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q17')">C) AS 14 mandates Fair Value for all NCI and reverse acquisitions.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q17')">D) Ind AS 103 allows amortising Goodwill over 10 years for private companies.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q17', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q17">
+              <strong>Correct: B.</strong> Ind AS 103 tests Goodwill annually for impairment (never amortised), routes Bargain Purchase Gains to OCI/Capital Reserve (Carve-Out), and adds Appendix C Common Control accounting (Carve-In)!
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== SECTION 12: SOLVED PRACTICE QUESTIONS (TYK Q1–Q10) ==================== -->
+        <section class="section-card" id="ch12-tyk">
+          <div class="section-header">
+            <div class="section-num">12</div>
+            <div>
+              <h2 class="section-title">Solved Chapter 12 Practice Questions (All TYK Q1 to Q10)</h2>
+              <p class="section-sub">Complete worked exam problems with step-by-step calculations — click Show Solution to verify every rupee!</p>
+            </div>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">TYK Question 1</span>
+              <strong>Step Acquisition (25% &rarr; 90%), Contingent Consideration &amp; Transaction Cost (Company A &amp; B)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-tyk1" onclick="toggleSolution('sol-c12-tyk1')">Show Solution</button>
+            </div>
+            <p>Co A holds 25% of Co B (carrying value ₹6,00,000; FV ₹20,00,000). On 1 Nov, Co A buys +65% (total 90%) paying: Cash ₹59,00,000 + 1,00,000 shares @ ₹10 + Contingent consideration ₹7,00,000 (not probable, Acq-date FV = <strong>₹3,00,000</strong>) + Transaction cost ₹1,00,000. 10% NCI FV = ₹7,50,000; Net Identifiable Assets FV = ₹60,00,000.</p>
+            <div class="tyk-solution" id="sol-c12-tyk1">
+              <ul>
+                <li><strong>Purchase Consideration + Pre-Held Equity:</strong> Cash ₹59,00,000 + Shares ₹10,00,000 + Contingent Consid FV ₹3,00,000 + 25% Pre-Held FV ₹20,00,000 = <strong>₹92,00,000</strong>.</li>
+                <li><strong>Remeasurement Gain on 25% Equity-Method Stake:</strong> \( ₹20,00,000 - ₹6,00,000 = \mathbf{₹14,00,000\text{ Gain in P&amp;L}} \)!</li>
+                <li><strong>Transaction Costs:</strong> <strong>₹1,00,000 Expensed to P&amp;L</strong> (never in PC!).</li>
+                <li><strong>Goodwill:</strong> \( ₹92,00,000 + ₹7,50,000\text{ (NCI)} - ₹60,00,000\text{ (Net Assets)} = \mathbf{₹39,50,000} \)!</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">TYK Question 2</span>
+              <strong>Reverse Acquisition Full Balance Sheet (Entity A 100 sh @ ₹16 &harr; Entity B 60 sh @ ₹40)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-tyk2" onclick="toggleSolution('sol-c12-tyk2')">Show Solution</button>
+            </div>
+            <p>31 Dec 20X1: A (CA 500, NCA 1,300 [FV <strong>1,500</strong>], CL 300, NCL 400, SC 300 [100 sh], RE 800) issues 150 shares (2.5:1) to B (CA 700, NCA 3,000, CL 600, NCL 1,100, SC 600 [60 sh], RE 1,400). A’s quoted share = ₹16; B’s estimated share = ₹40. Compute PC, Goodwill &amp; CBS!</p>
+            <div class="tyk-solution" id="sol-c12-tyk2">
+              <ul>
+                <li><strong>Acquirer:</strong> B shareholders own `150/250 = 60%` &rarr; <strong>Entity B = Accounting Acquirer</strong>!</li>
+                <li><strong>Effective PC (Using A’s More Reliable Quoted Market Price!):</strong> `100 shares × ₹16` = <strong>₹1,600</strong> (same as B’s `40 deemed sh × ₹40`!).</li>
+                <li><strong>Goodwill:</strong> \( ₹1,600 - (500 + 1,500 - 300 - 400 = ₹1,300\text{ A Net Assets FV}) = \mathbf{₹300} \).</li>
+                <li><strong>Consolidated Balance Sheet (31 Dec 20X1 — Total ₹6,000):</strong>
+                  <br>&bull; Assets: NCA `3,000 + 1,500 = 4,500` + Goodwill `300` + CA `700 + 500 = 1,200` = <strong>₹6,000</strong>.
+                  <br>&bull; Equity: Issued Equity `600 + 1,600 = 2,200` (split by B structure: SC `1,000` [250 sh] + Sec Prem `1,200`) + Retained Earnings `1,400 (B ONLY!)` = <strong>₹3,600</strong>; Liabilities = NCL `1,500` + CL `900` = <strong>₹2,400</strong>!</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">TYK Questions 3, 4, 5, 6 &amp; 7</span>
+              <strong>Measurement Window Scenarios (Q3), NCI Options (Q4), FVOCI 5% (Q5), Bargain 20L (Q6) &amp; Transitory Control (Q7)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-tyk37" onclick="toggleSolution('sol-c12-tyk37')">Show Solutions Q3–Q7</button>
+            </div>
+            <ul>
+              <li><strong>Q3 (Bank F/E Acquired Loan):</strong> Scen 1 receives Borrower B’s pre-acq Sep FS showing operational drop; Scen 2 learns Borrower B lost a major customer <em>in Dec 20X1 after Oct acquisition</em>.</li>
+              <li><strong>Q4 (Distress Sale NCI):</strong> 90% bought for ₹85 cr; 10% NCI FV = ₹15 cr; Net Assets FV = ₹100 cr.</li>
+              <li><strong>Q5 (FVOCI Step Acquisition):</strong> 5% bought ₹1,00,000 @ FVOCI (₹5,000 gain in OCI); buys remaining 95%.</li>
+              <li><strong>Q6 (Bargain Purchase Review):</strong> 70% of S bought for ₹5M; Net Assets FV = ₹10M (Prop NCI 30% = ₹3M).</li>
+              <li><strong>Q7 (Mr. Ram Common Control):</strong> Entity B (owned by Mr. Ram) issues 40% new shares to Ram, who immediately swaps them for 100% of Entity A (diverse unrelated group). Common control?</li>
+            </ul>
+            <div class="tyk-solution" id="sol-c12-tyk37">
+              <ul>
+                <li><strong>Q3:</strong> Scen 1 = Pre-acquisition fact within 1-yr window &rarr; reduce loan FV &amp; <strong>increase Goodwill</strong>! Scen 2 = Post-acquisition Dec event &rarr; <strong>Ind AS 109 ECL Loss in P&amp;L</strong> (zero Goodwill change!).</li>
+                <li><strong>Q4:</strong> Option 1 (FV): <strong>₹15 cr</strong>; Option 2 (Prop Share): \( 10\% \times ₹100\text{ cr} = \mathbf{₹10\text{ cr}} \).</li>
+                <li><strong>Q5:</strong> Recognise ₹5,000 gain in **OCI** (never recycled to P&amp;L under Ind AS 109); include FV ₹1,05,000 in acquisition accounting!</li>
+                <li><strong>Q6:</strong> Procedures appropriate (qualified valuer + review confirmed no hidden separate deals). Bargain Purchase Gain = \( ₹10\text{M} - (₹5\text{M} + ₹3\text{M}) = \mathbf{₹20,00,000} \).</li>
+                <li><strong>Q7:</strong> <strong>NO!</strong> Mr. Ram’s control over Entity A &amp; Entity B prior to combination was purely <strong>transitory</strong> — Entity B applies Ind AS 103 Acquisition Method!</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tyk-card">
+            <div class="tyk-header">
+              <span class="tyk-badge">TYK Questions 8, 9 &amp; 10</span>
+              <strong>Forced Sale JE (Q8), JKL Deferred Tax + 10% Goodwill Impairment (Q9) &amp; Contingent Equity vs. Liability (Q10)</strong>
+              <button class="btn-toggle-sol" id="btn-sol-c12-tyk810" onclick="toggleSolution('sol-c12-tyk810')">Show Solutions Q8–Q10</button>
+            </div>
+            <ul>
+              <li><strong>Q8 (Alpha/Beta 80% Forced Sale):</strong> Assets ₹500L, Liab ₹100L (Net ₹400L), Cash paid ₹300L, 20% NCI FV ₹84L. Pass JE + alternative Prop NCI!</li>
+              <li><strong>Q9 (ABC Ltd 75% of JKL Ltd on 1 Jul 20X1 + 10% Goodwill Impairment on 31 Mar 20X2):</strong> JKL has 1,20,00,000 shares (`FV ₹6`). ABC issues 2 shares (`FV ₹6.50`) per 3 acquired; pays deferred `₹71,50,000` on 30 Jun 20X2 (@ 10% borrowing cost); Contingent consideration FV on 1 Jul = `₹2,50,00,000` (falls to `₹2,20,00,000` on 31 Mar 20X2!). JKL Net Assets CV = `₹6 cr`, FV = `₹7 cr`, <strong>Tax rate = 20%</strong>! Compute 10% Goodwill Impairment under both NCI methods!</li>
+              <li><strong>Q10:</strong> Worked in Quick Check 13 (`Fixed 2L shares = Equity ₹25L, no P&amp;L vs Variable shares = Liability ₹25L &rarr; ₹40L, ₹15L P&amp;L Loss`).</li>
+            </ul>
+            <div class="tyk-solution" id="sol-c12-tyk810">
+              <ul>
+                <li><strong>Q8:</strong> Bargain Gain (@ FV NCI ₹84L) = \( 400 - (300 + 84) = \mathbf{₹16\text{ lakh in OCI/Capital Reserve}} \). Entry: <code>Identifiable Assets 500 / Cr Bank 300 + Liab 100 + OCI/CapRes 16 + NCI 84</code>. Under Prop NCI (`20% × 400 = ₹80L`), Gain = <strong>₹20 lakh</strong>!</li>
+                <li><strong>Q9 (`₹ in '000`, Trap: Deduct DTL on ₹1 cr FV Step-Up!):</strong>
+                  <br>1. <em>Purchase Consideration:</em> Shares `12,000 × 75% × (2/3) × ₹6.50 = 39,000`; Deferred `7,150 / 1.10 = 6,500`; Contingent `25,000` &rarr; Total PC = <strong>₹70,500k</strong> (`Note:` 31 Mar contingent drop to ₹22,000k = ₹3,000k P&amp;L gain, does NOT cut Goodwill!).
+                  <br>2. <em>Net Assets Acquired (after 20% DTL on FV uplift!):</em> \( 70,000 - [20\% \times (70,000 - 60,000)] = 70,000 - 2,000 = \mathbf{₹68,000\text{ thousand}} \).
+                  <br>3. <em>Method 1 (NCI @ Fair Value `3,000 × ₹6 = ₹18,000`):</em> Goodwill = \( 70,500 + 18,000 - 68,000 = \mathbf{₹20,500k} \) &rarr; <strong>10% Impairment = ₹2,050 thousand</strong>!
+                  <br>4. <em>Method 2 (NCI @ Prop Share `25% × 68,000 = ₹17,000`):</em> Goodwill = \( 70,500 + 17,000 - 68,000 = \mathbf{₹19,500k} \) &rarr; <strong>10% Impairment = ₹1,950 thousand</strong>!</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="topic-quiz-card">
+            <div class="quiz-q-header">Quick Check 18 — Deferred Tax Inside TYK Q9 Net Assets!</div>
+            <p class="quiz-question">18. ABC Ltd acquires 75% of JKL Ltd whose Net Assets have Carrying Value ₹6 crore and Fair Value ₹7 crore (applicable tax rate 20%, ignoring tax-base uplift). Contingent consideration drops by ₹30 lakh after 9 months due to lower revenue growth. What Net Identifiable Assets enter JKL’s Goodwill formula?</p>
+            <div class="mcq-options-grid">
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q18')">A) ₹7.00 crore (never deduct DTL on business combinations).</div>
+              <div class="mcq-option-item" data-correct="true" onclick="checkOption(this, true, 'ans-c12-q18')">B) <strong>₹6.80 crore</strong> (`₹7.00 cr FV − 20% DTL ₹0.20 cr on the ₹1 cr FV step-up`), and the post-acq ₹30L contingent liability drop goes to P&amp;L (NOT Goodwill)!</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q18')">C) ₹6.00 crore carrying value.</div>
+              <div class="mcq-option-item" data-correct="false" onclick="checkOption(this, false, 'ans-c12-q18')">D) ₹6.80 crore, plus reduce Goodwill by ₹30 lakh when contingent consideration drops.</div>
+            </div>
+            <button class="btn-show-ans" onclick="toggleAnswer('ans-c12-q18', this)">Show Answer</button>
+            <div class="explanation-box" id="ans-c12-q18">
+              <strong>Correct: B.</strong> Per <strong>TYK Question 9</strong> (`Para 24`), a Deferred Tax Liability of `20% × ₹1 cr = ₹20 lakh` MUST be deducted from Net Identifiable Assets (`₹7 cr − ₹0.20 cr = ₹6.80 cr`), and post-acquisition changes in contingent consideration hit <strong>P&amp;L</strong> without touching Goodwill!
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== SECTION 13: MASTER CHEAT SHEET ==================== -->
+        <section class="section-card" id="master-synthesis">
+          <div class="section-header">
+            <div class="section-num">13</div>
+            <div>
+              <h2 class="section-title">10-Second Ind AS 103 Exam Revision Cheat Sheet</h2>
+              <p class="section-sub">Every single trap across Ind AS 103 in one quick-scan matrix</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>High-Yield Exam Trap</th>
+                  <th>The Golden Ind AS 103 Rule</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Stamp Duty / M&amp;A Legal Fees</strong></td><td>Business Combination = <strong>Expense to P&amp;L</strong> (`Para 53`). Separate Asset Deal = <strong>Capitalise</strong>! (Debt/Equity issue fees follow Ind AS 32/109.)</td></tr>
+                <tr><td><strong>Concentration Test (`B7A`)</strong></td><td>Optional shortcut: Gross Assets = `(PC + NCI + PreHeld) + Liab − Cash − DTA − DTL-GW`. If &ldquo;substantially all&rdquo; in 1 asset/similar group &rarr; <strong>Asset Acquisition!</strong></td></tr>
+                <tr><td><strong>Bargain Purchase Gain (Carve-Out!)</strong></td><td>Double-check valuations first! Clear forced-sale reason &rarr; <strong>OCI &rarr; Capital Reserve</strong>. No clear reason &rarr; <strong>Directly Equity (Cap Res)</strong>. NEVER P&amp;L, NEVER NCI!</td></tr>
+                <tr><td><strong>Step Acquisition Re-Measurement</strong></td><td>Old Equity-Method/FVTPL stake &rarr; FV gain/loss + FCTR recycle to <strong>P&amp;L</strong>. Old Ind AS 109 <strong>FVOCI Equity</strong> &rarr; gain/loss stays in <strong>OCI</strong>! PPE Reval &rarr; <strong>Retained Earnings</strong>!</td></tr>
+                <tr><td><strong>Acquisition Date</strong></td><td>When <strong>Control transfers</strong> — NOT Non-Binding LOI, NOT backdated Contract Appointed Date, NOT before Substantive CCI approval!</td></tr>
+                <tr><td><strong>PPA Exceptions</strong></td><td>Contingent Liab (present + reliable FV recognised even if improbable); DTA/DTL (no Ind AS 12 IRE!); Indem Asset (capped &amp; same basis); Lessee ROU/Liab; Assembled Workforce = Goodwill!</td></tr>
+                <tr><td><strong>1-Year Window vs. Post-Acq</strong></td><td>Acq-date facts inside 1 yr &rarr; Retrospective Goodwill. Missed acq-date facts &gt; 1 yr &rarr; Ind AS 8 Error. Post-acq events (earn-outs, customer defaults) &rarr; <strong>P&amp;L</strong>!</td></tr>
+                <tr><td><strong>Founder Earn-Out &amp; ESOPs</strong></td><td>Forfeited on quitting &rarr; 100% <strong>Employee Salary</strong>! Obligatory ESOP replacement: `Orig MBM × Completed / max(Orig, Revised)` = PC; excess = Post-comb Comp!</td></tr>
+                <tr><td><strong>Reverse Acquisition</strong></td><td>Legal Parent = Accounting Acquiree (revalue to FV); Legal Sub = Accounting Acquirer (keep at BV + Keep its RE!).</td></tr>
+                <tr><td><strong>Appendix C Common Control</strong></td><td>Same ultimate party/group (under contract) &amp; NOT transitory &rarr; <strong>Pooling of Interest</strong>: Book Values, Preserve Reserves, Restate Comparatives, Cap Res balancing figure!</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Footer Prev/Next Chapter Navigation -->
+        <div class="footer-nav" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:24px;flex-wrap:wrap;">
+          <a href="financial_instruments.html" class="topbar-btn" style="padding:10px 16px;">&larr; Prev: Chapter 11 (Financial Instruments)</a>
+          <a href="../../notes/frnotes.html" class="topbar-btn primary" style="padding:10px 18px;">Back to FR Notes Hub</a>
+          <a href="group_entities_consolidation.html" class="topbar-btn" style="padding:10px 16px;">Next: Chapter 13 (Consolidated FS) &rarr;</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function toggleSolution(id) {
+      const box = document.getElementById(id);
+      const btn = document.getElementById('btn-' + id);
+      if (!box) return;
+      const opening = box.style.display !== 'block';
+      box.style.display = opening ? 'block' : 'none';
+      if (btn) btn.textContent = opening ? 'Hide Solution' : 'Show Solution';
+    }
+  </script>
+  <script src="../../assets/template.js"></script>
+</body>
+</html>

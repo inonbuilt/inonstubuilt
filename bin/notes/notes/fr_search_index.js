@@ -600,8 +600,8 @@ window.FR_SEARCH_INDEX = [
         "title":  "Ind AS 103: Business Combinations",
         "subtitle":  "CA Final Financial Reporting (Paper 1) Syllabus",
         "url":  "../final/fr/business_combinations_ind_as_103.html",
-        "keywords":  "ind as 103: business combinations chapter 12 ind as 103 business combinations acquisition method purchase consideration nci non controlling interest goodwill bargain purchase reverse acquisition common control appendix c pooling of interest acquisition method, purchase consideration measurement, nci valuation (proportionate vs fair value), goodwill / gain on bargain purchase, reverse acquisitions \u0026 appendix c common control transactions.",
-        "summary":  "Acquisition Method, Purchase Consideration measurement, NCI valuation (Proportionate vs Fair Value), Goodwill / Gain on Bargain Purchase, Reverse Acquisitions \u0026 Appendix C Common Control Transactions."
+        "keywords":  "ind as 103 business combinations chapter 12 concentration test substantive process asset acquisition acquirer acquisition date step acquisition purchase consideration stamp duty ppa exceptions intangibles assembled workforce nci non controlling interest goodwill bargain purchase carve out measurement period reacquired rights sbp replacement reverse acquisition common control appendix c pooling of interest demerger hul mindtree l&t as 14 tyk 18 mcqs",
+        "summary":  "• Foundations: Business vs. Asset Acquisition, Concentration Test & Substantive Process Flowchart • Acquisition Steps: Acquirer, Control Date, Step Acquisitions, PPA Exceptions, Goodwill & Bargain Gain Carve-Out, 1-Yr Window, Employee Earn-Outs & ESOPs • Special Combos & Practice: Reverse Acquisitions, Appendix C Common Control & Demergers, HUL & L&T Extracts, Solved TYK Q1-Q10 & 18 Topic MCQs."
     },
     {
         "type":  "chapter",
@@ -737,7 +737,7 @@ window.FR_SEARCH_INDEX = [
         "subtitle":  "Chapter 8: Ind AS on Disclosures in Financial Statements",
         "url":  "../final/fr/disclosures_ind_as.html#ind-as-24-tyk",
         "keywords":  "chapter 8 ind as 24 33 108 mcq quiz tyk illustrations solutions",
-        "summary":  "37 topic-wise interactive MCQs with detailed explanations, all 32 ICAI illustrations, and all 13 Test Your Knowledge problems solved step by step."
+        "summary":  "37 topic-wise interactive MCQs with detailed explanations, all 32 illustrations, and all 13 Test Your Knowledge problems solved step by step."
     },
     {
         "type":  "section",
@@ -858,6 +858,46 @@ window.FR_SEARCH_INDEX = [
         "url":  "../final/fr/financial_instruments.html#ch11-tyk",
         "keywords":  "chapter 11 comprehensive illustrations 1 2 3 4 5 6 tyk practice questions wheel co mr x 50 cr loan k ltd sun ltd moon ltd ps ltd 22 mcqs",
         "summary":  "Comprehensive Illustrations 1-6, Solved TYK Practice Questions Q1-Q7 (Wheel Co, K Ltd, Sun Ltd guarantee, PS Ltd tender buyback), and 22 interactive topic-wise MCQs."
+    },
+    {
+        "type":  "section",
+        "title":  "Ch 12 Business vs. Asset Acquisition & Concentration Test (Ind AS 103)",
+        "subtitle":  "Chapter 12: Ind AS 103 Business Combinations",
+        "url":  "../final/fr/business_combinations_ind_as_103.html#scope-business",
+        "keywords":  "business combination asset acquisition stamp duty concentration test b7a substantive process input process output investment property shell company",
+        "summary":  "Key differences between Business Combination and Asset Acquisition, Optional Concentration Test (91% rule), and Substantive Process Flowchart (with/without outputs)."
+    },
+    {
+        "type":  "section",
+        "title":  "Ch 12 Acquirer, Control Date, Step Acquisitions & Purchase Consideration",
+        "subtitle":  "Chapter 12: Ind AS 103 Business Combinations",
+        "url":  "../final/fr/business_combinations_ind_as_103.html#acquirer-date",
+        "keywords":  "identify acquirer potential voting rights acquisition date appointed date cci approval step acquisition contract alone dual listed corporation contingent consideration",
+        "summary":  "Control & potential voting rights, share-swap tie-breakers, control date vs appointed date vs CCI clearance, step acquisitions (OCI recycling vs FVOCI), and direct transaction costs."
+    },
+    {
+        "type":  "section",
+        "title":  "Ch 12 PPA Exceptions, Intangibles, Goodwill & Bargain Purchase Carve-Out",
+        "subtitle":  "Chapter 12: Ind AS 103 Business Combinations",
+        "url":  "../final/fr/business_combinations_ind_as_103.html#ppa-exceptions",
+        "keywords":  "ppa exceptions contingent liability indemnification asset reacquired right intangible customer list r&d assembled workforce goodwill nci fair value bargain purchase oci carve out measurement period",
+        "summary":  "8 PPA exceptions, Contractual-Legal vs Separability intangibles, NCI methods, Bargain Purchase Carve-Out (OCI/Capital Reserve), 1-year measurement window, earn-outs, and ESOP replacements."
+    },
+    {
+        "type":  "section",
+        "title":  "Ch 12 Reverse Acquisitions & Appendix C Common Control Pooling",
+        "subtitle":  "Chapter 12: Ind AS 103 Business Combinations",
+        "url":  "../final/fr/business_combinations_ind_as_103.html#reverse-acq",
+        "keywords":  "reverse acquisition deemed shares accounting acquirer appendix c common control transitory pooling of interest demerger turnaround maxi mini comparative restatement professional dynamic",
+        "summary":  "Reverse acquisition deemed share swap math & consolidated structure, plus Appendix C Common Control Pooling of Interest rules, demergers, transitory tests, and Illustration 40."
+    },
+    {
+        "type":  "section",
+        "title":  "Ch 12 HUL & L&T Extracts, AS 14 Comparison, TYK Q1-Q10 & 18 MCQs",
+        "subtitle":  "Chapter 12: Ind AS 103 Business Combinations",
+        "url":  "../final/fr/business_combinations_ind_as_103.html#ch12-tyk",
+        "keywords":  "hul gsk horlicks mindtree l&t gulf as 14 carve out carve in tyk practice questions jkl goodwill impairment 18 mcqs",
+        "summary":  "HUL & L&T real-world annual report extracts, Ind AS 103 vs AS 14 comparison, IFRS 3 Carve-Out/In, Solved TYK Q1-Q10, and 18 interactive topic-wise MCQs."
     },
     {
         "type":  "section",
