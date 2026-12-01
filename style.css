@@ -473,10 +473,29 @@ footer {
 .toast-dismiss { margin-left: auto; background: #2563eb; color: white; border: none; cursor: pointer; padding: 8px 14px; border-radius: 8px; font-weight: 700; font-size: 0.78rem; transition: background 0.3s; }
 .toast-dismiss:hover { background: #1e40af; }
 
-/* ── SCROLLBAR ── */
-::-webkit-scrollbar { width: 5px; }
-::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb { background: rgba(59,130,246,0.3); border-radius: 3px; }
+/* ── SCROLLBAR (keep scrolling, hide visible scrollbar) ── */
+:root,
+html,
+body,
+* {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+:root::-webkit-scrollbar,
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar,
+::-webkit-scrollbar {
+    width: 0px !important;
+    height: 0px !important;
+    background: transparent !important;
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-thumb {
+    background: transparent !important;
+}
 
 @media (max-width: 900px) {
     #readModeOverlay, #planningModeOverlay, #friendsModeOverlay {
@@ -2261,7 +2280,7 @@ video.v-filter-beauty {
 
 @media (max-width: 980px) {
     body {
-        overflow-x: hidden;
+        overflow-x: clip;
     }
 
     .page {
@@ -2604,7 +2623,9 @@ video.v-filter-beauty {
 
 .sq-lobby-card::-webkit-scrollbar,
 .sq-public-rooms-list::-webkit-scrollbar {
-    width: 5px;
+    width: 0px;
+    height: 0px;
+    background: transparent;
 }
 
 .sq-lobby-card::-webkit-scrollbar-track,
