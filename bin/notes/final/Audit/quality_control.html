@@ -96,13 +96,23 @@
         }
 
         /* Base Body Typography - ALWAYS HANDWRITTEN DEFAULT */
+        html, body {
+            height: auto !important;
+            min-height: 100%;
+            overflow-y: visible !important;
+            overflow-x: clip !important;
+        }
+
         body {
             font-family: var(--notes-body) !important;
             font-size: 18px !important;
             line-height: 1.72 !important;
             color: var(--text-black) !important;
             background-color: #fdfbf7 !important;
-            overflow-x: hidden;
+        }
+
+        section[id], div[id^="section-"] {
+            scroll-margin-top: 84px;
         }
 
         /* All Main Headings in Patrick Hand + Deep Navy Blue (#1e3a8a) */
@@ -842,37 +852,41 @@
 
             <!-- 2. SQC 1 Master Framework -->
             <section id="section-sqc1-intro">
-                <h2 class="section-heading">2. SQC 1: Quality Control for Firms Performing Engagements</h2>
+                <h2 class="section-heading">1.1 Objective (SQC 1)</h2>
 
                 <p>
-                    <strong class="law">SQC 1</strong> requires that every firm shall establish a system of quality control designed to provide it with <strong class="kw">reasonable assurance</strong> that:
-                </p>
-
-                <div class="flowchart-grid">
-                    <div class="flow-step-card" style="border-color: #2563eb; background: #eff6ff;">
-                        <span class="flow-step-num" style="background:#2563eb; color:#fff;">CORE OBJECTIVE 1</span>
-                        <div class="flow-step-title" style="color:#1e40af;">Compliance with Standards &amp; Law</div>
-                        <p>The firm and its personnel comply with <strong class="kw">professional standards</strong> and applicable <strong class="kw">regulatory and legal requirements</strong>.</p>
-                    </div>
-
-                    <div class="flow-step-card" style="border-color: #059669; background: #ecfdf5;">
-                        <span class="flow-step-num" style="background:#059669; color:#fff;">CORE OBJECTIVE 2</span>
-                        <div class="flow-step-title" style="color:#065f46;">Appropriateness of Issued Reports</div>
-                        <p>Reports issued by the firm or its engagement partners are <strong class="kw">appropriate in the circumstances</strong>.</p>
-                    </div>
-                </div>
-
-                <p>
-                    <strong class="kw-crit">Universal Applicability:</strong> SQC 1 applies to <strong class="kw-crit">all firms irrespective of their constitution</strong> (Sole proprietorship, Partnership, LLP).
+                    The objective of this <strong class="law">SQC</strong> is to provide guidance to the audit firm for its auditing practice and describes the elements of control and other matters essential to the effective design, implementation, and maintenance of quality control system.
                 </p>
                 <p>
-                    <strong class="kw">Documentation &amp; Communication:</strong> Quality control policies and procedures must be <strong class="kw">formally documented</strong> and <strong class="kw">communicated</strong> to the firm's personnel. By communicating, the firm encourages staff to communicate their views and concerns on quality control matters without fear.
+                    The objective of the SQC is to implement quality control procedures at the <strong class="kw">firm level</strong> that provide <strong class="kw">reasonable assurance</strong> that:
+                </p>
+                <ul style="list-style: none; padding-left: 12px;">
+                    <li>a) The firm performs engagements in accordance with <strong class="kw">professional standards and regulatory requirements</strong>, and</li>
+                    <li>b) Enable the firm to issue <strong class="kw">reports that are appropriate in the circumstances</strong>.</li>
+                </ul>
+                <p>
+                    <strong class="kw-crit">This quality control standard applies to all firms irrespective of their constitution.</strong>
                 </p>
             </section>
 
             <!-- 3. The 6 Core Elements (HEAL ME) -->
             <section id="section-sqc1-elements">
-                <h2 class="section-heading">3. The 6 Mandatory Elements of SQC 1 (HEAL ME Mnemonic)</h2>
+                <h2 class="section-heading">1.1.1 Elements of System of Quality Control</h2>
+
+                <p>
+                    The firm's system of quality control should include policies and procedures addressing each of the following elements:
+                </p>
+                <ul style="list-style: none; padding-left: 12px;">
+                    <li>a) <strong class="kw">Leadership responsibilities for quality within the firm</strong>,</li>
+                    <li>b) <strong class="kw">Ethical requirements</strong>,</li>
+                    <li>c) <strong class="kw">Acceptance and continuance of client relationships and specific engagements</strong>,</li>
+                    <li>d) <strong class="kw">Human resources</strong>,</li>
+                    <li>e) <strong class="kw">Engagement performance</strong>,</li>
+                    <li>f) <strong class="kw">Monitoring</strong>.</li>
+                </ul>
+                <p>
+                    Quality control policies and procedures should be <strong class="kw">documented and communicated</strong> to the firm's personnel.
+                </p>
 
                 <div class="mnemonic-box">
                     <div class="mnemonic-header">🧠 Signature Mnemonic: "HEAL ME"</div>
@@ -891,45 +905,47 @@
 
                 <!-- Element L: Leadership -->
                 <div class="concept-card" id="section-element-leadership">
-                    <div class="concept-card-title">Pillar L: Leadership Responsibilities for Quality within the Firm</div>
+                    <div class="concept-card-title">1.1.2 Leadership Responsibilities for Quality within the Firm</div>
                     <p>
-                        The firm must establish policies and procedures designed to promote an internal culture based on the recognition that <strong class="kw">quality is essential in performing engagements</strong>:
+                        <strong class="law">SQC 1</strong> requires firms to establish policies and procedures designed to promote an internal culture based on the recognition that <strong class="kw">quality is essential in performing engagements</strong>. Such policies and procedures should require the firm's <strong class="kw">CEO or the firm's managing partners</strong> to assume ultimate responsibility for the firm's system of quality control.
                     </p>
-                    <ul>
-                        <li><strong class="kw">Ultimate Responsibility:</strong> The firm’s <strong class="kw">Chief Executive Officer (CEO)</strong> or the <strong class="kw">Managing Partners</strong> must assume ultimate responsibility for the firm’s system of quality control.</li>
-                        <li><strong class="kw">Operational Oversight:</strong> Persons assigned operational responsibility for the quality control system by the CEO/managing partners must possess <strong class="kw">sufficient and appropriate experience, ability, and the necessary authority</strong> to assume that responsibility.</li>
-                        <li><strong class="kw-crit">Commercial Considerations Must NOT Override Quality:</strong> The firm’s business strategy is subject to the overriding requirement to achieve quality in all engagements. <strong class="kw-crit">Audit quality is paramount and non-negotiable</strong>.</li>
-                        <li><strong class="kw">HR Compensation Alignment:</strong> Policies addressing performance evaluation, compensation, and promotion (including incentive systems) must be designed to demonstrate the firm’s overriding commitment to quality rather than commercial fee generation.</li>
-                        <li><strong class="kw">Resource Devotion:</strong> The firm must devote sufficient financial, technological, and intellectual resources for developing and supporting quality control policies.</li>
+                    <p>
+                        Further, persons assigned operational responsibilities for the firm's quality control system should have <strong class="kw">sufficient and appropriate experience, ability, and the necessary authority</strong> to assume that responsibility.
+                    </p>
+
+                    <h4 class="subtopic-title">Commitment to achieve Quality</h4>
+                    <p>
+                        It has been laid down clearly that the firm's business strategy is subject to the overriding requirement for the firm to achieve quality in all the engagements that the firm performs. Essentially, it implies that <strong class="kw-crit">audit quality is paramount in all engagements. It is non-negotiable.</strong> In this regard, it should be ensured that:
+                    </p>
+                    <ul style="list-style: none; padding-left: 12px;">
+                        <li>a) The firm assigns its management responsibilities so that <strong class="kw-crit">commercial considerations do not override the quality of work performed</strong>,</li>
+                        <li>b) The firm's policies and procedures addressing <strong class="kw">performance evaluation, compensation, and promotion (including incentive systems)</strong> with regard to its personnel are designed to demonstrate the firm's overriding commitment to quality,</li>
+                        <li>c) The firm devotes <strong class="kw">sufficient resources</strong> for the development, documentation, and support of its quality control policies and procedures.</li>
                     </ul>
                 </div>
 
                 <!-- Element E: Ethical Requirements -->
                 <div class="concept-card" id="section-element-ethics">
-                    <div class="concept-card-title">Pillar E: Ethical Requirements &amp; Independence Policies</div>
+                    <div class="concept-card-title">1.1.3 Ethical Requirements</div>
                     <p>
-                        The firm must establish policies and procedures providing reasonable assurance that the firm and its personnel comply with the <strong class="law">Code of Ethics</strong> issued by ICAI.
+                        The firm should establish policies and procedures designed to provide it with reasonable assurance that the firm and its personnel comply with relevant ethical requirements contained in the <strong class="law">Code of Ethics issued by ICAI</strong>.
                     </p>
-
-                    <h4 class="subtopic-title">5 Fundamental Principles of Professional Ethics</h4>
-                    <ul>
-                        <li><strong class="kw">1. Integrity:</strong> Being straightforward, honest, and truthful in all professional and business relationships.</li>
-                        <li><strong class="kw">2. Objectivity:</strong> Not allowing bias, conflict of interest, or undue influence of others to override professional judgments.</li>
-                        <li><strong class="kw">3. Professional Competence and Due Care:</strong> Maintaining professional knowledge and skill at the level required to ensure competent professional service based on up-to-date legislation.</li>
-                        <li><strong class="kw">4. Confidentiality:</strong> Respecting the confidentiality of information acquired as a result of professional relationships, and not disclosing such information to third parties without proper authority or legal duty.</li>
-                        <li><strong class="kw">5. Professional Behaviour:</strong> Complying with relevant laws and regulations and avoiding any conduct that discredits the profession.</li>
+                    <p>
+                        The Code of Ethics establishes the fundamental principles which include <strong class="kw">integrity, objectivity, professional competence, and due care, confidentiality, and professional behavior</strong>. Fundamental principles should be emphasized by actions of the leadership of the firm, spreading awareness and training, monitoring, and a process for dealing with non-compliance.
+                    </p>
+                    <p>
+                        Observation of <strong class="kw">"Independence"</strong> in all engagements is the founding requirement. The firm should establish policies and procedures designed to provide it with reasonable assurance that the firm, its personnel, and (<strong class="kw">including experts contracted by the firm and network firm</strong>) maintain independence where required by the Code. Such policies and procedures should enable the firm to:
+                    </p>
+                    <ul style="list-style: none; padding-left: 12px;">
+                        <li>a) <strong class="kw">Communicate</strong> its independence requirements to its personnel,</li>
+                        <li>b) <strong class="kw">Identify and evaluate circumstances and relationships</strong> that create threats to independence and take appropriate action to eliminate those threats or reduce them to an acceptable level by applying safeguards, or, if considered appropriate, to <strong class="kw-crit">withdraw from the engagement</strong>.</li>
                     </ul>
-
-                    <h4 class="subtopic-title">Independence Policies &amp; Safeguards</h4>
                     <p>
-                        Observance of <strong class="kw">Independence</strong> in all assurance engagements is the founding requirement. The firm’s policies must enable it to:
+                        There should exist a mechanism in the firm by which engagement partners provide with relevant information about client engagements and personnel of firm promptly. Engagement partners should promptly notify the firm for appropriate action. It is the firm's responsibility to ensure that independence requirements are satisfied.
                     </p>
-                    <ol>
-                        <li><strong class="kw">Communicate</strong> independence requirements to its personnel and network firm personnel.</li>
-                        <li><strong class="kw">Identify and evaluate circumstances and relationships</strong> that create threats to independence.</li>
-                        <li><strong class="kw">Take appropriate action</strong> to eliminate threats or reduce them to an acceptable level by applying safeguards, or withdrawing from the engagement.</li>
-                        <li>Establish a mechanism where engagement partners promptly provide the firm with client information, and personnel promptly notify the firm of independence threats and breaches.</li>
-                    </ol>
+                    <p>
+                        <strong class="kw-gold">At least annually, obtain written confirmation of compliance</strong> with its policies and procedures on independence from all firm personnel required to be independent as per the Code.
+                    </p>
 
                     <div class="trap-box">
                         <div class="trap-header">⚡ Exam Key Rule: Familiarity Threat &amp; Partner Rotation</div>
@@ -937,7 +953,6 @@
                             Using the same senior personnel on assurance engagements over a prolonged period creates a serious <strong class="kw-crit">Familiarity Threat</strong>.
                         </p>
                         <ul>
-                            <li><strong class="kw-gold">Annual Written Confirmations:</strong> <strong class="kw-gold">At least annually</strong>, the firm must obtain written confirmation of compliance with independence policies from <strong class="kw">all firm personnel</strong> required to be independent.</li>
                             <li><strong class="kw-gold">7-Year Rotation for Listed Entities:</strong> For financial statement audits of <strong class="kw-crit">listed entities</strong>, the <strong class="kw">Engagement Partner must be rotated after a pre-defined period, normally not more than 7 years</strong>.</li>
                             <li><strong class="kw">Sole Practitioner Exception:</strong> Where audit of a listed entity is conducted by a sole practitioner, partner rotation is physically impossible. Therefore, quality control is maintained through <strong class="kw-law">mandatory Peer Review</strong> of such firms.</li>
                         </ul>
@@ -946,38 +961,32 @@
 
                 <!-- Element A: Acceptance & Continuance -->
                 <div class="concept-card" id="section-element-acceptance">
-                    <div class="concept-card-title">Pillar A: Acceptance and Continuance of Client Relationships</div>
+                    <div class="concept-card-title">1.1.4 Acceptance and Continuance of Client Relationships and Specific Engagements</div>
                     <p>
-                        Before accepting a new client or deciding whether to continue an existing engagement, the firm must acquire vital information across three critical dimensions:
+                        A firm before accepting an engagement should acquire vital information about the client. Such information should help the firm to decide about:
+                    </p>
+                    <ul style="list-style: none; padding-left: 12px;">
+                        <li>a) <strong class="kw">Integrity of the client, promoters, and key managerial personnel</strong>,</li>
+                        <li>b) <strong class="kw">Competence (including capabilities, time, and resources)</strong> to perform the engagement,</li>
+                        <li>c) <strong class="kw">Compliance with ethical requirements</strong>.</li>
+                    </ul>
+                    <p>
+                        The firm should obtain such information as it considers necessary in the circumstances before accepting an engagement with a new client, when deciding whether to continue an existing engagement, and when considering acceptance of a new engagement or existing client. Where issues have been identified, and the firm decides to accept or continue the client relationship or a specific engagement, it should <strong class="kw">document how the issues are resolved</strong>.
                     </p>
 
-                    <div class="flowchart-grid">
-                        <div class="flow-step-card">
-                            <span class="flow-step-num">DIMENSION 1</span>
-                            <div class="flow-step-title">Client Integrity</div>
-                            <p>Assessing the integrity of promoters, principal owners, and key managerial personnel.</p>
-                        </div>
-                        <div class="flow-step-card">
-                            <span class="flow-step-num">DIMENSION 2</span>
-                            <div class="flow-step-title">Firm Competence</div>
-                            <p>Ensuring the firm has the capabilities, competence, time, and resources to perform the work.</p>
-                        </div>
-                        <div class="flow-step-card">
-                            <span class="flow-step-num">DIMENSION 3</span>
-                            <div class="flow-step-title">Ethical Compliance</div>
-                            <p>Ensuring compliance with relevant ethical requirements and independence rules.</p>
-                        </div>
-                    </div>
-
-                    <h4 class="subtopic-title">7 Specific Matters Evaluated for Client Integrity</h4>
-                    <ul>
-                        <li><strong class="kw">1. Identity &amp; Business Reputation:</strong> Reputation of client’s principal owners, key management, related parties, and TCWG.</li>
-                        <li><strong class="kw">2. Business Operations:</strong> Nature of client’s operations, business model, and commercial practices.</li>
-                        <li><strong class="kw">3. Accounting Attitude:</strong> Attitude of owners and management towards aggressive interpretation of accounting standards and internal controls.</li>
-                        <li><strong class="kw-crit">4. Fee Pressure:</strong> Whether the client is aggressively concerned with maintaining the firm's fees as low as possible.</li>
-                        <li><strong class="kw-crit">5. Scope Limitations:</strong> Indications of inappropriate limitations placed on the scope of audit work.</li>
-                        <li><strong class="kw-crit">6. Crime / Money Laundering:</strong> Indications that the client might be involved in money laundering, tax fraud, or other criminal activities.</li>
-                        <li><strong class="kw">7. Predecessor Auditor:</strong> Reasons for proposed appointment and why the previous auditor was not reappointed.</li>
+                    <h4 class="subtopic-title">1.1.5 Integrity of a Client</h4>
+                    <p>
+                        With regard to the integrity of a client, matters that the firm considers include, for example:
+                    </p>
+                    <ul style="list-style: none; padding-left: 12px;">
+                        <li>a) Identity and business reputation of the client's principal owners, key management parties, and TCWG.</li>
+                        <li>b) Nature of the client's operations, including its business practices.</li>
+                        <li>c) Information concerning the attitude of the client's principal owners, key management, and others towards such matters as aggressive interpretation of AS and internal control environment.</li>
+                        <li>d) Whether the client is aggressively concerned with maintaining the firm's fees as low as possible.</li>
+                        <li>e) Indications of an inappropriate limitation in the scope of work.</li>
+                        <li>f) Indications that the client might be involved in money laundering or other criminal activities.</li>
+                        <li>g) Reasons for proposed appointment of the firm and non-reappointment of previous firm.</li>
+                        <li>h) Extent of knowledge the firm will have regarding the integrity of the client will generally be within the context of an ongoing relationship with that client.</li>
                     </ul>
 
                     <h4 class="subtopic-title">6 Specific Matters Evaluated for Firm Competence &amp; Resources</h4>
@@ -1035,42 +1044,68 @@
                         <li>Standardized methods of reviewing performance of work and audit documentation.</li>
                     </ul>
 
-                    <h4 class="subtopic-title">1. Consultation in Difficult or Contentious Matters</h4>
+                    <h4 class="subtopic-title">Consultation in Difficult or Contentious Matters</h4>
+                    <p>
+                        Consultation should take place in difficult or contentious matters. Consultation includes discussion at the appropriate professional level within or outside the firm who have specialized expertise. It helps to improve the application of professional judgment.
+                    </p>
+                    <p>
+                        Consultation procedures require consultation with those having appropriate seniority and experience within the firm (or outside the firm) on significant technical and other matters and appropriate documentation and implementation of consultations.
+                    </p>
+                    <p>
+                        A firm needing to consult externally, for example, a firm without appropriate resources, may take advantage of advisory services provided by other firms or professional regulatory bodies. Complete and proper documentation should be maintained on involved and results of consultations.
+                    </p>
+
+                    <h4 class="subtopic-title">1.1.7 Engagement Quality Control Review (EQCR)</h4>
+                    <p>
+                        Significant judgments made in an engagement should be reviewed by an engagement quality control reviewer for an objective view before the report is issued.
+                    </p>
+                    <p>
+                        The extent of the review depends on the complexity of the engagement and the risk that the report might not be appropriate in the circumstances. The review does not address the responsibilities of the engagement partner.
+                    </p>
+                    <p>
+                        An engagement quality control reviewer is a partner, other person in the firm (who is a member of ICAI), or a suitably qualified external person, or a team made up of such individuals with the capabilities and competence to act as an engagement partner, for example, a partner or an employee (with appropriate experience) of another firm.
+                    </p>
+                    <p>
+                        In addition, the engagement quality control reviewer for an audit of the FS of a listed entity is an individual with sufficient and appropriate experience and authority to act as an engagement partner on audits of FS of listed entities. It is necessary to maintain objectivity of such reviewer. Therefore, participation in engagement or making decisions by the engagement team is to be avoided at all costs. However, the engagement partner may act as an engagement quality control reviewer during the engagement so as not to compromise objectivity and eligibility to perform the role.
+                    </p>
+                    <p>
+                        <strong class="kw-crit">EQCR is mandatory for all audits of FS of listed entities.</strong> In respect of other engagements, the firm should devise criteria to determine cases requiring performance of EQCR.
+                    </p>
+                    <p>
+                        An EQCR for audits of FS of listed entities includes considering the following:
+                    </p>
                     <ul>
-                        <li><strong class="kw">Definition:</strong> Consultation involves discussion at the appropriate professional level with individuals inside or outside the firm who possess specialized expertise.</li>
-                        <li><strong class="kw">Promotion of Quality:</strong> Improves application of professional judgment. Appropriate documentation of the issue and the resulting conclusions must be maintained and implemented.</li>
-                        <li><strong class="kw">External Consultation:</strong> Firms lacking internal specialists may consult advisory services of other firms, ICAI expert panels, or regulatory bodies.</li>
+                        <li>Engagement team's evaluation of firm's independence in relation to specific engagements.</li>
+                        <li>Significant risks identified during the engagement &amp; the responses to those risks.</li>
+                        <li>Judgments made, particularly with respect to materiality &amp; significant risks.</li>
+                        <li>Whether consultation has taken place on matters involving differences of opinion or difficult or contentious matters, &amp; conclusions arising from those consultations.</li>
+                        <li>Significance &amp; disposition of corrected &amp; uncorrected misstatements identified during engagement.</li>
+                        <li>Matters to be communicated to management &amp; TCWG, where applicable, other such as regulatory bodies.</li>
+                        <li>Whether working papers selected for review reflect the work performed in relation to significant judgments &amp; support the conclusions reached.</li>
+                        <li>The appropriateness of the report to be issued.</li>
                     </ul>
 
-                    <h4 class="subtopic-title">2. Differences of Opinion</h4>
-                    <ul>
-                        <li>Differences may arise within the engagement team, with those consulted, or between the EP and the EQCR.</li>
-                        <li>The engagement team must follow firm policies for resolving differences.</li>
-                        <li><strong class="kw-crit">Strict Prohibition:</strong> The <strong class="kw-crit">audit report shall NOT be issued until all differences of opinion are formally resolved</strong>!</li>
+                    <h4 class="subtopic-title">1.1.8 Differences of Opinion</h4>
+                    <p>
+                        There might be differences of opinion within engagement team, with those consult between engagement partner &amp; engagement quality control reviewer. The report is only be issued after resolution of such differences.
+                    </p>
+                    <p>
+                        In case, recommendations of engagement quality control reviewer are not accepted, engagement partner &amp; matter is not resolved to reviewer's satisfaction, the matter be resolved by following established procedures of firm like by consulting with an practitioner or firm, or a professional or regulatory body.
+                    </p>
+
+                    <h4 class="subtopic-title">1.1.9 Engagement Documentation</h4>
+                    <p>
+                        Policies &amp; procedures should be designed to maintain confidentiality, safe custody, integrity, accessibility &amp; retrievability of engagement documentation.
+                    </p>
+                    <p>
+                        Care should be taken that policies &amp; procedures on documentation of the EQCR should require documentation that:
+                    </p>
+                    <ul style="list-style: none; padding-left: 12px;">
+                        <li>a) The procedures required by the firm's policies on EQCR have been performed.</li>
+                        <li>b) The EQCR has been completed before the report is issued.</li>
+                        <li>c) The reviewer is not aware of any unresolved matters that would cause the reviewer to believe that the significant judgments the engagement team made &amp; the conclusions they reached were not appropriate.</li>
                     </ul>
 
-                    <h4 class="subtopic-title">3. Engagement Quality Control Review (EQCR)</h4>
-                    <ul>
-                        <li><strong class="kw-crit">Mandatory for Listed Entities:</strong> An EQCR is statutorily mandatory for all audits of financial statements of <strong class="kw-crit">listed entities</strong>.</li>
-                        <li><strong class="kw">Other Engagements:</strong> Firm must establish objective criteria (e.g. public interest, high financial leverage, regulatory scrutiny) requiring an EQCR.</li>
-                        <li><strong class="kw-crit">Timing Rule:</strong> The report <strong class="kw-crit">shall NOT be dated or signed until the completion of the EQCR</strong>!</li>
-                        <li><strong class="kw">Who can be an EQCR:</strong> A partner, other qualified person in the firm (must be a member of ICAI), a suitably qualified external person, or a team of such individuals. For listed entities, the reviewer must have sufficient experience and authority to act as an audit EP on listed companies.</li>
-                        <li><strong class="kw-crit">Objectivity Safeguard:</strong> The EQCR must maintain absolute objectivity. The reviewer <strong class="kw-crit">cannot make decisions</strong> for the team or participate in audit fieldwork. If consultations between EP and EQCR become so extensive that objectivity is impaired, the firm <strong class="kw-crit">must appoint a replacement reviewer</strong>!</li>
-                    </ul>
-
-                    <h4 class="subtopic-title">8 Matters Evaluated by EQCR for Listed Entities</h4>
-                    <ol>
-                        <li>The engagement team’s evaluation of the firm’s <strong class="kw">independence</strong> in relation to the audit engagement.</li>
-                        <li><strong class="kw">Significant risks</strong> identified during the engagement and the audit responses to those risks.</li>
-                        <li><strong class="kw">Judgments made</strong>, particularly regarding materiality and significant risks.</li>
-                        <li>Whether <strong class="kw">appropriate consultation</strong> took place on difficult or contentious matters and conclusions reached.</li>
-                        <li>Significance and disposition of <strong class="kw">corrected and uncorrected misstatements</strong>.</li>
-                        <li>Matters to be communicated to management and <strong class="kw">TCWG</strong> and regulatory bodies.</li>
-                        <li>Whether <strong class="kw">working papers selected for review</strong> reflect the work performed and support conclusions.</li>
-                        <li>The <strong class="kw">appropriateness of the auditor's report</strong> to be issued.</li>
-                    </ol>
-
-                    <h4 class="subtopic-title">4. Engagement Documentation: Assembly &amp; Retention Rules</h4>
                     <div class="flowchart-grid">
                         <div class="flow-step-card" style="border-color:#2563eb; background:#eff6ff;">
                             <span class="flow-step-num" style="background:#2563eb; color:#fff;">ASSEMBLY TIMELINE</span>
@@ -1088,7 +1123,6 @@
                     <h4 class="subtopic-title">Special Documentation Nuances in SQC 1</h4>
                     <ul>
                         <li><strong class="kw">Multiple Reports:</strong> Where two or more different reports are issued on the same subject matter (e.g. component report for group consolidation and later statutory audit report), the 60-day assembly limit applies to <strong class="kw">each report as a separate engagement</strong>.</li>
-                        <li><strong class="kw">5 Core Document Controls:</strong> Policies must maintain the <strong class="kw">Confidentiality, Safe Custody, Integrity, Accessibility, and Retrievability</strong> of documentation.</li>
                         <li><strong class="kw">Scanning Paper Documents:</strong> When physical working papers are scanned into electronic files:
                             <ol>
                                 <li>Generate scanned copies reflecting the entire content (including manual signatures, annotations, and cross-references).</li>
@@ -1097,22 +1131,25 @@
                             </ol>
                         </li>
                         <li><strong class="kw">Property of the Firm:</strong> Working papers are the <strong class="kw">sole property of the firm</strong>. The firm may, at its discretion, share extracts with clients provided it does not undermine validity of work or independence.</li>
-                        <li><strong class="kw">EQCR Documentation:</strong> The reviewer must document that (i) EQCR procedures were performed, (ii) EQCR was completed on or before report date, and (iii) reviewer is not aware of any unresolved matters.</li>
                     </ul>
                 </div>
 
                 <!-- Element M: Monitoring -->
                 <div class="concept-card" id="section-element-monitoring">
-                    <div class="concept-card-title">Pillar M: Monitoring &amp; Inspection</div>
+                    <div class="concept-card-title">1.1.6 Monitoring</div>
                     <p>
-                        The firm must ensure its system of quality control is <strong class="kw">relevant, adequate, operating effectively, and complied with in practice</strong>:
+                        The firm should ensure that policies &amp; procedures relating to the system of quality control are relevant, adequate, operating effectively &amp; complied with in practice. Such policies &amp; procedures should include an ongoing consideration &amp; evaluation of the firm's system of quality control, including a periodic inspection of a selection of completed engagements.
+                    </p>
+                    <p>
+                        Quality control of engagements has to be monitored taking into account following factors:
                     </p>
                     <ul>
-                        <li><strong class="kw">Ongoing Evaluation:</strong> Continuously assessing the design of the QC system in light of new professional standards and legal developments.</li>
-                        <li><strong class="kw-gold">Periodic Inspection of Completed Engagements:</strong> Requires cyclical inspection of <strong class="kw-gold">at least one completed engagement for each engagement partner</strong>.</li>
-                        <li><strong class="kw-crit">Inspector Independence:</strong> Persons inspecting an engagement must <strong class="kw-crit">NOT be involved</strong> in performing that engagement or its EQCR.</li>
-                        <li><strong class="kw">Handling Complaints &amp; Allegations:</strong> Policies to investigate complaints from clients, staff, or third parties regarding non-compliance with standards.</li>
-                        <li><strong class="kw">Remedial Actions:</strong> Taking disciplinary and corrective actions against personnel who violate quality policies.</li>
+                        <li>Deciding whether quality control system of firm has been appropriately designed &amp; effectively implemented.</li>
+                        <li>Examining whether new developments in professional standards, legal &amp; regulatory requirements have been reflected in the quality control policies.</li>
+                        <li>Conducting monitoring by entrusting responsibility of monitoring process to a partner or other persons with sufficient &amp; appropriate experience &amp; authority in the firm.</li>
+                        <li>Dealing with complaints &amp; allegations against the firm or any employees of it of non-compliance with professional standards or appropriate regulatory requirements by a person within or outside the firm.</li>
+                        <li>Taking appropriate remedial actions against personnel who did not conform to quality control policies.</li>
+                        <li>Taking action when deficiencies in design or operation of firm's quality control policies &amp; procedures, or non-compliance with firm's quality control system are identified.</li>
                     </ul>
                 </div>
             </section>
@@ -1216,46 +1253,48 @@
             <section id="section-oversight">
                 <h2 class="section-heading">6. External Review &amp; Quality Oversight Mechanisms</h2>
 
-                <div class="flowchart-grid">
-                    <div class="flow-step-card" style="border-top: 4px solid #1e40af;">
-                        <span class="flow-step-num">ICAI PEER REVIEW</span>
-                        <div class="flow-step-title">Peer Review Board (PRB)</div>
-                        <p>
-                            Constituted by the <strong class="law">Council of ICAI</strong>. Evaluates whether a Practice Unit (PU) has established adequate SQC 1 quality control systems and whether they are being implemented in assurance engagements.
-                        </p>
-                        <p>
-                            <strong>Outcome:</strong> Unqualified report results in issuance of a <strong class="kw">Peer Review Certificate</strong> (mandatory for listed company audits). Qualified report leads to refusal with reasons and a scheduled follow-on review.
-                        </p>
-                    </div>
-
-                    <div class="flow-step-card" style="border-top: 4px solid #059669;">
-                        <span class="flow-step-num">CENTRAL GOVT STATUTORY BODY</span>
-                        <div class="flow-step-title">Quality Review Board (QRB)</div>
-                        <p>
-                            Established under <strong class="law">Section 28A of the Chartered Accountants Act, 1949</strong>. Comprises members nominated by Central Govt and ICAI Council.
-                        </p>
-                        <p>
-                            <strong>Functions:</strong> (a) Recommends standards to Council, (b) Reviews quality of services including audits via technical reviewers empanelled on risk-based criteria, (c) Guides members to improve quality. Reviews non-NFRA entities.
-                        </p>
-                    </div>
-
-                    <div class="flow-step-card" style="border-top: 4px solid #b91c1c;">
-                        <span class="flow-step-num">INDEPENDENT REGULATOR</span>
-                        <div class="flow-step-title">NFRA (Section 132)</div>
-                        <p>
-                            Constituted under <strong class="law">Section 132(1) of Companies Act, 2013</strong>. Oversees compliance of accounting and auditing standards for <strong class="kw-crit">Public Interest Entities (PIEs)</strong> under Rule 3 of NFRA Rules, 2018 (all listed entities, large unlisted public companies, banks, insurance).
-                        </p>
-                        <p>
-                            <strong>Powers:</strong> Can investigate auditors under Section 132(4), debar CAs, and impose massive monetary penalties.
-                        </p>
-                    </div>
+                <div class="concept-card">
+                    <div class="concept-card-title">1.1.10 Peer Review Board</div>
+                    <p>
+                        The peer review Board is constituted by <strong class="law">Council of ICAI</strong>. The main objective of the Board is to ensure that, in carrying out assurance assignments:
+                    </p>
+                    <ul>
+                        <li>Technical, professional &amp; ethical standards including regulatory requirements are complied with by members of ICAI.</li>
+                        <li>Proper systems are in place including documentation thereof which demonstrate quality of assurance services provided by members.</li>
+                        <li>The peer review is meant for purpose of enhancing quality of professional assurance services as envisaged by the technical, professional &amp; ethical standards &amp; other regulatory requirements.</li>
+                    </ul>
+                    <p>
+                        Once a Practice Unit is subjected to Peer review, its assurance engagements pertaining to Peer review period are subject to examination &amp; review by the Reviewer. On completion of this exercise, a <strong class="kw">"peer review certificate"</strong> is issued by the Practice Unit that same cannot be issued along with the reasons therefor to the Disciplinary Directorate for its examination.
+                    </p>
                 </div>
 
-                <div class="trap-box">
-                    <div class="trap-header">⚡ Division of Jurisdiction: NFRA vs QRB</div>
+                <div class="concept-card">
+                    <div class="concept-card-title">1.1.11 Quality Review Board</div>
                     <p>
-                        Overseeing the audit quality of <strong class="kw-crit">listed companies and large public interest entities</strong> falls exclusively under <strong class="kw-crit">NFRA</strong>. <strong class="kw">QRB</strong> can only review audit quality in respect of entities <em>other than</em> those covered under Rule 3 of NFRA Rules, 2018 or those specifically referred to QRB by NFRA!
+                        Quality review Board has been set up by <strong class="law">Central Government</strong>. It consists of members nominated by Central govt &amp; Council of ICAI. The functions of QRB are:
                     </p>
+                    <ul style="list-style: none; padding-left: 12px;">
+                        <li>a) To make recommendations to the Council regarding the quality of services provided by the members of the Institute.</li>
+                        <li>b) To review the quality of services provided by the members of the Institute.</li>
+                        <li>c) To guide the members of the Institute to improve the quality of services &amp; adhere to the various statutory &amp; other regulatory requirements.</li>
+                        <li>d) To forward cases of non-compliance with various statutory &amp; regulatory requirements by the members of the Institute or firms, noticed by it during the course of its audit review to the <strong class="kw-crit">Disciplinary Directorate</strong> for its examination.</li>
+                    </ul>
+                    <p>
+                        The statutory auditors in respect of the companies are identified for their audit review based upon <strong class="kw">risk-based approach</strong>. The review is carried out by technical auditors who are empanelled by QRB on engagement basis from across the country.
+                    </p>
+                </div>
+
+                <div class="concept-card">
+                    <div class="concept-card-title">1.1.12 National Financial Reporting Authority (NFRA)</div>
+                    <p>
+                        NFRA has been constituted in terms of <strong class="law">Section 132(1) of Companies Act, 2013</strong>. NFRA also include the following:
+                    </p>
+                    <ul>
+                        <li>Monitor &amp; enforce compliance with accounting standards &amp; auditing standards.</li>
+                        <li>Oversee the quality of service of the professions associated with ensuring compliance with such standards &amp; suggest measures for improvement in the quality of services.</li>
+                        <li>It has power to monitor &amp; enforce compliance with AS &amp; SA &amp; oversee the quality of audit services of listed companies. Such companies include listed companies, insurance companies, financial companies &amp; other companies as provided for in rule of <strong class="law">NFRA Rules, 2018</strong>.</li>
+                        <li>Therefore, overseeing quality of audit services of listed companies falls under the jurisdiction of <strong class="kw-crit">NFRA</strong>. <strong class="kw">QRB</strong> can review quality of audit services provided by the members of the Institute only in respect of entities other than those specified under NFRA Rules, 2018.</li>
+                    </ul>
                 </div>
             </section>
 
