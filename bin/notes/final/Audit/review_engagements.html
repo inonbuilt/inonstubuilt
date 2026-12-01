@@ -76,12 +76,23 @@
             padding: 0;
         }
 
+        html, body {
+            height: auto !important;
+            min-height: 100%;
+            overflow-y: visible !important;
+            overflow-x: clip !important;
+        }
+
         body {
             font-family: var(--notes-body);
             font-size: 1.15rem;
             line-height: 1.7;
             color: var(--text-black);
             background-color: #f1f5f9;
+        }
+
+        section[id], div[id^="section-"] {
+            scroll-margin-top: 84px;
         }
 
         h1, h2, h3, h4, h5, h6 {
