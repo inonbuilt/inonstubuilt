@@ -21,6 +21,14 @@
 
   <!-- External Assets -->
   <link rel="stylesheet" href="./style.css" />
+  <style>
+    :root, html, body, * { scrollbar-width: none; -ms-overflow-style: none; }
+    :root::-webkit-scrollbar, html::-webkit-scrollbar, body::-webkit-scrollbar, *::-webkit-scrollbar {
+      width: 0px !important;
+      height: 0px !important;
+      background: transparent !important;
+    }
+  </style>
   <link rel="icon" href="./fevicol.png" type="image/png" />
   <link rel="icon" sizes="192x192" href="./fevicol.png" />
   <link rel="apple-touch-icon" href="./fevicol.png" />
@@ -367,7 +375,7 @@
         <div class="weather-meta">
           <button type="button" id="weatherPlaceBtn" class="weather-place-btn" title="Click to change city"
             aria-label="Change weather city">
-            <span class="weather-place" id="weatherPlace">Madanapalle</span>
+            <span class="weather-place" id="weatherPlace">Locating...</span>
           </button>
           <span class="weather-sep" aria-hidden="true">•</span>
           <span class="weather-temp" id="weatherTemp">--°C</span>
