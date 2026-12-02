@@ -381,7 +381,8 @@ class WeatherSceneController {
     this.canvas = document.getElementById("caWeather3dCanvas");
     if (!this.canvas) return;
 
-    const initialCoords = this.getSavedCoords() || this.getAutoCoords(true);
+    const initialCoords =
+      this.getManualCoords() || this.getAutoCoords(true);
     const localHour = new Date().getHours();
     this.liveIsDay = localHour >= 6 && localHour < 18;
     this.timeOverride = null; // null = auto (liveIsDay), "day" | "night" = manual
@@ -1534,51 +1535,182 @@ class WeatherSceneController {
     }
   }
 
-  getSavedCoords() {
+  getManualCoords() {
     try {
-      const raw = localStorage.getItem("calcium_weather_city");
+      const raw = localStorage.getItem("calcium_weather_manual_city");
       if (!raw) return null;
       const parsed = JSON.parse(raw);
-      if (
-        parsed &&
-        isValidCoordinates(parsed.lat, parsed.lon) &&
-        parsed.label
-      ) {
+      if (parsed && isValidCoordinates(parsed.lat, parsed.lon) && parsed.label) {
         return parsed;
       }
     } catch (_) {}
     return null;
   }
 
-  saveCoords(lat, lon, label) {
+  saveManualCoords(lat, lon, label) {
     try {
       localStorage.setItem(
-        "calcium_weather_city",
-        JSON.stringify({ lat: Number(lat), lon: Number(lon), label })
+        "calcium_weather_manual_city",
+        JSON.stringify({ lat: Number(lat), lon: Number(lon), label, ts: Date.now() })
       );
     } catch (_) {}
   }
 
-  requestGpsLocation(timeoutMs = 12000) {
+  getGpsCoords(allowStale = false) {
+    try {
+      const raw = localStorage.getItem("calcium_weather_gps_city");
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (parsed && isValidCoordinates(parsed.lat, parsed.lon) && parsed.label) {
+        const ageMs = Date.now() - (parsed.ts || 0);
+        if (allowStale || ageMs < 15 * 60 * 1000) {
+          return parsed;
+        }
+      }
+    } catch (_) {}
+    return null;
+  }
+
+  saveGpsCoords(lat, lon, label, accuracy) {
+    try {
+      localStorage.setItem(
+        "calcium_weather_gps_city",
+        JSON.stringify({
+          lat: Number(lat),
+          lon: Number(lon),
+          label,
+          accuracy: typeof accuracy === "number" ? accuracy : null,
+          ts: Date.now(),
+        })
+      );
+    } catch (_) {}
+  }
+
+  requestGpsLocation(timeoutMs = 20000) {
+    if (typeof this.cancelActiveGeoWatch === "function") {
+      this.cancelActiveGeoWatch();
+      this.cancelActiveGeoWatch = null;
+    }
+
     return new Promise((resolve) => {
       if (!navigator.geolocation) {
-        resolve(null);
+        resolve({ status: "unsupported", fix: null });
         return;
       }
 
-      // A single high-accuracy request may immediately return a coarse network fix.
-      // Watch for improving fixes and keep the best one until we reach useful accuracy.
       let watchId = null;
-      let timer = null;
+      let mainTimer = null;
+      let refineTimer = null;
+      let fallbackProbeTimer = null;
+      let permRef = null;
       let bestFix = null;
       let settled = false;
-      const finish = (result) => {
+
+      const cleanup = () => {
+        if (watchId !== null) {
+          try {
+            navigator.geolocation.clearWatch(watchId);
+          } catch (_) {}
+          watchId = null;
+        }
+        if (mainTimer !== null) {
+          clearTimeout(mainTimer);
+          mainTimer = null;
+        }
+        if (refineTimer !== null) {
+          clearTimeout(refineTimer);
+          refineTimer = null;
+        }
+        if (fallbackProbeTimer !== null) {
+          clearTimeout(fallbackProbeTimer);
+          fallbackProbeTimer = null;
+        }
+        if (permRef) {
+          try {
+            permRef.onchange = null;
+          } catch (_) {}
+          permRef = null;
+        }
+        if (this.cancelActiveGeoWatch === cancelFromOutside) {
+          this.cancelActiveGeoWatch = null;
+        }
+      };
+
+      const finish = (status, fix) => {
         if (settled) return;
         settled = true;
-        if (watchId !== null) navigator.geolocation.clearWatch(watchId);
-        if (timer !== null) clearTimeout(timer);
-        resolve(result);
+        cleanup();
+        resolve({ status, fix });
       };
+
+      const cancelFromOutside = () => finish("cancelled", null);
+      this.cancelActiveGeoWatch = cancelFromOutside;
+
+      const tryLowAccuracyFallback = (reasonStatus, stopWatchFirst = true) => {
+        if (settled) return;
+        if (bestFix) {
+          finish("ok", bestFix);
+          return;
+        }
+        if (stopWatchFirst) cleanup();
+        try {
+          navigator.geolocation.getCurrentPosition(
+            (pos) => {
+              const coords = pos && pos.coords;
+              const lat = coords && coords.latitude;
+              const lon = coords && coords.longitude;
+              const accuracy =
+                coords && Number.isFinite(coords.accuracy) ? coords.accuracy : null;
+              if (isValidCoordinates(lat, lon)) {
+                finish("ok", { lat, lon, accuracy });
+              } else if (stopWatchFirst) {
+                finish(reasonStatus, null);
+              }
+            },
+            (err) => {
+              if (err && err.code === 1) {
+                finish("denied", null);
+              } else if (stopWatchFirst) {
+                finish(reasonStatus, null);
+              }
+            },
+            { enableHighAccuracy: false, timeout: 8000, maximumAge: 0 }
+          );
+        } catch (_) {
+          if (stopWatchFirst) finish(reasonStatus, null);
+        }
+      };
+
+      const scheduleGrantedProbe = () => {
+        if (settled || fallbackProbeTimer !== null) return;
+        // Give high-accuracy GPS 10s to lock before probing network/Wi-Fi geolocation
+        fallbackProbeTimer = setTimeout(() => {
+          if (!settled && !bestFix) {
+            tryLowAccuracyFallback("timeout", false);
+          }
+        }, 10000);
+      };
+
+      if (navigator.permissions && typeof navigator.permissions.query === "function") {
+        navigator.permissions
+          .query({ name: "geolocation" })
+          .then((perm) => {
+            if (settled || !perm) return;
+            permRef = perm;
+            if (perm.state === "granted") {
+              scheduleGrantedProbe();
+            } else if (perm.state === "prompt") {
+              perm.onchange = () => {
+                if (perm.state === "granted") {
+                  scheduleGrantedProbe();
+                } else if (perm.state === "denied") {
+                  finish("denied", null);
+                }
+              };
+            }
+          })
+          .catch(() => {});
+      }
 
       try {
         watchId = navigator.geolocation.watchPosition(
@@ -1586,24 +1718,44 @@ class WeatherSceneController {
             const coords = pos && pos.coords;
             const lat = coords && coords.latitude;
             const lon = coords && coords.longitude;
-            const accuracy = coords && coords.accuracy;
-            if (!isValidCoordinates(lat, lon) || !Number.isFinite(accuracy)) return;
+            if (!isValidCoordinates(lat, lon)) return;
+
+            const accuracy =
+              coords && Number.isFinite(coords.accuracy) ? coords.accuracy : 99999;
 
             if (!bestFix || accuracy < bestFix.accuracy) {
               bestFix = { lat, lon, accuracy };
             }
-            // Stop early for a fix accurate enough for neighborhood-level weather.
-            if (accuracy <= 1000) finish({ lat, lon, accuracy });
+
+            // Accept immediately on precise local fix (<= 1.5 km)
+            if (accuracy <= 1500) {
+              finish("ok", bestFix);
+              return;
+            }
+
+            // Otherwise wait briefly (4.5s) for a sharper GPS fix before accepting the device fix
+            if (refineTimer === null) {
+              refineTimer = setTimeout(() => {
+                if (bestFix) finish("ok", bestFix);
+              }, 4500);
+            }
           },
-          () => finish(bestFix && bestFix.accuracy <= 10000 ? bestFix : null),
+          (err) => {
+            if (err && err.code === 1) {
+              finish("denied", null);
+            } else {
+              // On desktop/Windows Chrome, enableHighAccuracy: true can emit code 2/3 -> retry with Wi-Fi/OS location
+              tryLowAccuracyFallback("unavailable", true);
+            }
+          },
           { enableHighAccuracy: true, timeout: timeoutMs, maximumAge: 0 }
         );
-        timer = setTimeout(
-          () => finish(bestFix && bestFix.accuracy <= 10000 ? bestFix : null),
-          timeoutMs
-        );
+
+        mainTimer = setTimeout(() => {
+          tryLowAccuracyFallback("timeout", true);
+        }, timeoutMs);
       } catch (_) {
-        finish(null);
+        tryLowAccuracyFallback("error", true);
       }
     });
   }
@@ -1703,10 +1855,30 @@ class WeatherSceneController {
         `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${encodeURIComponent(lat)}` +
         `&longitude=${encodeURIComponent(lon)}&localityLanguage=en`;
       const data = await this.fetchJsonWithTimeout(url, 3500);
-      return (data && (data.city || data.principalSubdivision || data.locality)) || "Near You";
-    } catch (_) {
-      return "Near You";
-    }
+      const bdcName =
+        data && (data.city || data.locality || data.principalSubdivision);
+      if (bdcName) return bdcName;
+    } catch (_) {}
+
+    try {
+      const nomUrl =
+        `https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${encodeURIComponent(lat)}` +
+        `&lon=${encodeURIComponent(lon)}&zoom=12&accept-language=en`;
+      const nom = await this.fetchJsonWithTimeout(nomUrl, 3500);
+      const addr = nom && nom.address;
+      const nomName =
+        addr &&
+        (addr.city ||
+          addr.town ||
+          addr.village ||
+          addr.suburb ||
+          addr.county ||
+          addr.state_district ||
+          addr.state);
+      if (nomName) return nomName;
+    } catch (_) {}
+
+    return "Near You";
   }
 
   async searchAndSetCity(cityQuery) {
@@ -1734,7 +1906,7 @@ class WeatherSceneController {
 
       const reqId = (this.latestRequestId || 0) + 1;
       this.latestRequestId = reqId;
-      this.saveCoords(hit.latitude, hit.longitude, hit.name);
+      this.saveManualCoords(hit.latitude, hit.longitude, hit.name);
       await this.queryOpenMeteo(hit.latitude, hit.longitude, hit.name, reqId);
       return true;
     } catch (_) {
@@ -1749,10 +1921,22 @@ class WeatherSceneController {
         `https://api.open-meteo.com/v1/forecast?latitude=${encodeURIComponent(lat)}` +
         `&longitude=${encodeURIComponent(lon)}&current=temperature_2m,weather_code,wind_speed_10m,is_day`;
       const res = await fetch(url, { cache: "no-store" });
-      if (!res.ok) return;
+      if (!res.ok) {
+        if (typeof requestId !== "number" || requestId >= (this.latestRequestId || 0)) {
+          if (placeName) this.liveMeta.place = placeName;
+          this.updateStatusBadge();
+        }
+        return;
+      }
       const data = await res.json();
       const cur = data && data.current;
-      if (!cur) return;
+      if (!cur) {
+        if (typeof requestId !== "number" || requestId >= (this.latestRequestId || 0)) {
+          if (placeName) this.liveMeta.place = placeName;
+          this.updateStatusBadge();
+        }
+        return;
+      }
       if (typeof requestId === "number" && requestId < (this.latestRequestId || 0)) return;
 
       if (typeof cur.is_day === "number") {
@@ -1771,13 +1955,16 @@ class WeatherSceneController {
         this.updateStatusBadge();
       }
     } catch (_) {
-      this.updateStatusBadge();
+      if (typeof requestId !== "number" || requestId >= (this.latestRequestId || 0)) {
+        if (placeName) this.liveMeta.place = placeName;
+        this.updateStatusBadge();
+      }
     }
   }
 
   async fetchIpFallback(lookupId = this.locationLookupId) {
     const ipLoc = await this.detectIpLocation();
-    if (lookupId !== this.locationLookupId) return false;
+    if (lookupId !== this.locationLookupId || this.gpsResolvedLookupId === lookupId) return false;
     if (ipLoc) {
       const reqId = (this.latestRequestId || 0) + 1;
       this.latestRequestId = reqId;
@@ -1791,36 +1978,106 @@ class WeatherSceneController {
 
   async fetchLiveWeather(forcePrompt) {
     const condEl = document.getElementById("weatherCond");
+    const placeEl = document.getElementById("weatherPlace");
     const lookupId = (this.locationLookupId || 0) + 1;
     this.locationLookupId = lookupId;
 
-    if (forcePrompt) {
-      if (condEl) condEl.textContent = "Locating...";
-      const gps = await this.requestGpsLocation(30000);
-      if (lookupId !== this.locationLookupId) return;
-      if (gps) {
-        const geoReqId = (this.latestRequestId || 0) + 1;
-        this.latestRequestId = geoReqId;
-        const placeName = await this.resolvePlaceName(gps.lat, gps.lon);
-        this.saveCoords(gps.lat, gps.lon, placeName);
-        await this.queryOpenMeteo(gps.lat, gps.lon, placeName, geoReqId);
-        return;
+    const applyGpsFix = async (fix) => {
+      if (!fix || lookupId !== this.locationLookupId) return false;
+      this.gpsResolvedLookupId = lookupId;
+      const geoReqId = (this.latestRequestId || 0) + 1;
+      this.latestRequestId = geoReqId;
+      const placeName = await this.resolvePlaceName(fix.lat, fix.lon);
+      if (lookupId !== this.locationLookupId) return false;
+      this.saveGpsCoords(fix.lat, fix.lon, placeName, fix.accuracy);
+      const placeBtn = document.getElementById("weatherPlaceBtn");
+      if (placeBtn) {
+        if (typeof fix.accuracy === "number" && fix.accuracy <= 3000) {
+          placeBtn.title = `Exact location (±${Math.round(fix.accuracy)} m) • Click to change city`;
+        } else if (typeof fix.accuracy === "number" && fix.accuracy > 10000) {
+          placeBtn.title = `Approximate browser location (±${Math.round(fix.accuracy / 1000)} km) • Click to change city`;
+        } else {
+          placeBtn.title = "Tracked browser location • Click to change city";
+        }
       }
-      if (condEl) condEl.textContent = "GPS unavailable — keeping your current location";
-      setTimeout(() => this.updateStatusBadge(), 3000);
-      return;
+      await this.queryOpenMeteo(fix.lat, fix.lon, placeName, geoReqId);
+      return true;
+    };
+
+    if (forcePrompt) {
+      const locBtn = document.getElementById("weatherLocateBtn");
+      try {
+        localStorage.removeItem("calcium_geo_declined");
+        localStorage.removeItem("calcium_weather_manual_city");
+      } catch (_) {}
+      if (locBtn) locBtn.classList.add("is-locating");
+      if (placeEl) placeEl.textContent = "Locating...";
+      if (condEl) condEl.textContent = "Tracking location...";
+
+      try {
+        const gpsRes = await this.requestGpsLocation(20000);
+        if (lookupId !== this.locationLookupId || (gpsRes && gpsRes.status === "cancelled")) {
+          return;
+        }
+
+        if (gpsRes && gpsRes.fix) {
+          await applyGpsFix(gpsRes.fix);
+          return;
+        }
+
+        if (gpsRes && gpsRes.status === "denied") {
+          try {
+            localStorage.setItem("calcium_geo_declined", "1");
+          } catch (_) {}
+        } else {
+          const recentGps = this.getGpsCoords(false);
+          if (recentGps) {
+            const reqId = (this.latestRequestId || 0) + 1;
+            this.latestRequestId = reqId;
+            await this.queryOpenMeteo(recentGps.lat, recentGps.lon, recentGps.label, reqId);
+            return;
+          }
+        }
+
+        // Exact GPS unavailable/denied -> fall back seamlessly to IP address tracking
+        const placeBtn = document.getElementById("weatherPlaceBtn");
+        if (placeBtn) {
+          placeBtn.title =
+            gpsRes && gpsRes.status === "denied"
+              ? "Location permission blocked in browser (using IP) • Click to change city"
+              : "IP-based location (browser GPS unavailable) • Click to change city";
+        }
+        if (condEl) {
+          condEl.textContent =
+            gpsRes && gpsRes.status === "denied" && !window.isSecureContext
+              ? "Needs HTTPS/localhost • Using IP..."
+              : "Using IP location...";
+        }
+        if (await this.fetchIpFallback(lookupId)) {
+          return;
+        }
+        const fallback = this.getAutoCoords(true) || DEFAULT_COORDS;
+        const reqId = (this.latestRequestId || 0) + 1;
+        this.latestRequestId = reqId;
+        this.queryOpenMeteo(fallback.lat, fallback.lon, fallback.label, reqId);
+        return;
+      } finally {
+        if (locBtn && lookupId === this.locationLookupId) {
+          locBtn.classList.remove("is-locating");
+        }
+      }
     }
 
-    // 1. User-pinned / previously verified GPS city
-    const saved = this.getSavedCoords();
-    if (saved) {
+    // 1. Respect manually typed city
+    const manual = this.getManualCoords();
+    if (manual) {
       const reqId = (this.latestRequestId || 0) + 1;
       this.latestRequestId = reqId;
-      this.queryOpenMeteo(saved.lat, saved.lon, saved.label, reqId);
+      this.queryOpenMeteo(manual.lat, manual.lon, manual.label, reqId);
       return;
     }
 
-    // 2. Fresh auto-detected city cache (< 30 min)
+    // 2. First preference on load: IP address location (precise GPS runs only when user clicks Track Location)
     const freshAuto = this.getAutoCoords(false);
     if (freshAuto) {
       const reqId = (this.latestRequestId || 0) + 1;
@@ -1829,14 +2086,11 @@ class WeatherSceneController {
       return;
     }
 
-    // 3. First-time visitor or expired cache: auto-detect visitor's respective city via IP
     if (await this.fetchIpFallback(lookupId)) {
-      if (lookupId !== this.locationLookupId) return;
       return;
     }
-    if (lookupId !== this.locationLookupId) return;
 
-    // 4. Offline / blocked fallback
+    if (lookupId !== this.locationLookupId) return;
     const fallback = this.getAutoCoords(true) || DEFAULT_COORDS;
     const reqId = (this.latestRequestId || 0) + 1;
     this.latestRequestId = reqId;

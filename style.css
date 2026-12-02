@@ -3581,6 +3581,12 @@ footer {
     border-color: rgba(56, 189, 248, 0.55);
 }
 
+.weather-locate-btn.is-locating {
+    background: rgba(56, 189, 248, 0.28);
+    border-color: rgba(125, 211, 252, 0.8);
+    opacity: 0.88;
+}
+
 .weather-time-btn {
     background: rgba(99, 102, 241, 0.16);
     border: 1px solid rgba(129, 140, 248, 0.4);
