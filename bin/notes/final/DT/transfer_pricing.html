@@ -4,1177 +4,174 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chapter 24: Transfer Pricing &amp; Anti-Avoidance Measures | CA Final DT Notes | Calcium Notes</title>
-
-    <!-- Meta tags for SEO -->
     <meta name="description"
         content="Master CA Final Direct Tax Chapter 24: Transfer Pricing under Sections 161 to 177 of the Income-tax Act, 2025. Covers Associated Enterprises (Sec 162), International Transactions (Sec 163), Specified Domestic Transactions (Sec 164), Arm's Length Price Methods (Sec 165), Reference to TPO (Sec 166), Safe Harbour (Sec 167), Advance Pricing Agreements (Sec 168-169), Secondary Adjustments (Sec 170), CbCR & Master File (Sec 171 & 511), Notified Jurisdictional Area (Sec 176), and Thin Capitalization (Sec 177).">
     <meta name="keywords"
         content="Transfer Pricing, Section 92, Section 161, Section 162, Section 165, Arm's Length Price, ALP, CUP, TNMM, Range Concept, Secondary Adjustment, Section 170, Section 92CE, Section 177, Thin Capitalization, Section 94B, CbCR, Section 511, Master File, Form 3CEB, AY 2025-26, AY 2026-27">
     <meta name="author" content="Calcium Notes">
+    <title>Chapter 24: Transfer Pricing &amp; Anti-Avoidance Measures | CA Final DT Notes | Calcium Notes</title>
     <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/DT/transfer_pricing.html">
-
-    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
-    <!-- MathJax for KaTeX math formatting -->
+    <link rel="stylesheet" href="dt_book.css">
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-light: #3b82f6;
-            --primary-dark: #0f172a;
-            --accent: #d97706;
-            --accent-light: #fef3c7;
-            --danger: #dc2626;
-            --danger-light: #fee2e2;
-            --success: #16a34a;
-            --success-light: #dcfce7;
-            --info: #0284c7;
-            --info-light: #e0f2fe;
-            --warning: #ca8a04;
-            --warning-light: #fef9c3;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-500: #64748b;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --border-color: #e2e8f0;
-            --card-bg: #ffffff;
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-            --heading-one-color: #1e3a8a;
-            --subheading-one-color: #0284c7;
-            --text-black: #000000;
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: var(--font-sans);
-            background-color: var(--slate-50);
-            color: var(--slate-800);
-            line-height: 1.75;
-            font-size: 17px;
-            overflow-x: hidden;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-        #scroll-progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: rgba(226, 232, 240, 0.6);
-            z-index: 9999;
-            backdrop-filter: blur(2px);
-        }
-
-        #scroll-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-            border-radius: 0 2px 2px 0;
-            transition: width 0.1s linear;
-            box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-        }
-
-        /* Layout Structure */
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sidebar Styling */
-        .sidebar {
-            width: 310px;
-            background-color: #ffffff;
-            border-right: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
-            height: 100vh;
-            overflow-y: auto;
-            flex-shrink: 0;
-            display: flex;
-            flex-direction: column;
-            z-index: 50;
-        }
-
-        .sidebar-header {
-            padding: 20px;
-            border-bottom: 1px solid var(--border-color);
-            background: linear-gradient(180deg, #ffffff 0%, var(--slate-50) 100%);
-        }
-
-        .sidebar-brand {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 800;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-        }
-
-        .sidebar-brand span {
-            color: var(--accent);
-        }
-
-        .sidebar-search {
-            padding: 12px 20px;
-            border-bottom: 1px solid var(--border-color);
-            background-color: var(--slate-50);
-        }
-
-        .sidebar-search-box {
-            position: relative;
-        }
-
-        .sidebar-search-box input {
-            width: 100%;
-            padding: 8px 12px 8px 34px;
-            border: 1px solid var(--slate-200);
-            border-radius: 6px;
-            font-size: 13px;
-            outline: none;
-            transition: border-color 0.2s, box-shadow 0.2s;
-            background: #fff;
-        }
-
-        .sidebar-search-box input:focus {
-            border-color: var(--primary-light);
-            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
-        }
-
-        .sidebar-search-box i {
-            position: absolute;
-            left: 11px;
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--slate-400);
-            font-size: 13px;
-        }
-
-        .sidebar-nav {
-            list-style: none;
-            padding: 12px 0;
-            flex-grow: 1;
-        }
-
-        .sidebar-section-title {
-            padding: 12px 20px 6px 20px;
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--slate-400);
-        }
-
-        .sidebar-item {
-            margin-bottom: 2px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 8px 20px;
-            color: var(--slate-600);
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 500;
-            transition: all 0.15s ease;
-            border-left: 3px solid transparent;
-        }
-
-        .sidebar-link:hover {
-            color: var(--primary);
-            background-color: var(--slate-50);
-        }
-
-        .sidebar-link.active {
-            color: var(--primary);
-            background-color: #eff6ff;
-            border-left-color: var(--primary);
-            font-weight: 600;
-        }
-
-        .sidebar-badge {
-            font-size: 10.5px;
-            padding: 2px 7px;
-            border-radius: 10px;
-            background-color: var(--slate-100);
-            color: var(--slate-500);
-            font-weight: 600;
-        }
-
-        .sidebar-link.active .sidebar-badge {
-            background-color: #dbeafe;
-            color: var(--primary);
-        }
-
-        .sidebar-footer {
-            padding: 16px 20px;
-            border-top: 1px solid var(--border-color);
-            background-color: var(--slate-50);
-            font-size: 12px;
-            color: var(--slate-500);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .sidebar-footer a {
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        /* Main Content Area */
-        .main-content {
-            flex-grow: 1;
-            padding: 40px;
-            max-width: 1080px;
-            margin: 0 auto;
-        }
-
-        /* Hero Banner */
-        .chapter-header {
-            margin-bottom: 35px;
-            padding-bottom: 25px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .chapter-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 12px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--primary);
-            background-color: #eff6ff;
-            padding: 5px 12px;
-            border-radius: 20px;
-            margin-bottom: 12px;
-        }
-
-        .chapter-title {
-            font-family: var(--font-heading);
-            font-size: 2.25rem;
-            font-weight: 800;
-            color: var(--slate-900);
-            line-height: 1.25;
-            margin-bottom: 12px;
-        }
-
-        .chapter-desc {
-            font-size: 16px;
-            color: var(--slate-600);
-            max-width: 860px;
-            line-height: 1.6;
-        }
-
-        .chapter-meta-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            margin-top: 18px;
-            padding-top: 16px;
-            border-top: 1px dashed var(--slate-200);
-            font-size: 13px;
-            color: var(--slate-500);
-        }
-
-        .meta-pill {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            background: #fff;
-            padding: 4px 10px;
-            border-radius: 6px;
-            border: 1px solid var(--slate-200);
-        }
-
-        .meta-pill i {
-            color: var(--primary-light);
-        }
-
-        /* Content Sections */
-        .content-section {
-            margin-bottom: 50px;
-            scroll-margin-top: 30px;
-        }
-
-        .section-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 20px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid var(--slate-200);
-        }
-
-        .section-title-wrap {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .section-badge {
-            font-family: var(--font-mono);
-            font-size: 13px;
-            font-weight: 600;
-            background-color: var(--primary);
-            color: #ffffff;
-            padding: 4px 10px;
-            border-radius: 6px;
-            letter-spacing: 0.02em;
-        }
-
-        .section-title {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--slate-900);
-        }
-
-        .section-nav-pills {
-            display: flex;
-            gap: 8px;
-        }
-
-        .nav-pill {
-            font-size: 12px;
-            padding: 4px 10px;
-            border-radius: 20px;
-            background: var(--slate-100);
-            color: var(--slate-600);
-            font-weight: 500;
-        }
-
-        .nav-pill.active {
-            background: var(--primary-light);
-            color: #fff;
-        }
-
-        /* Statutory & Theory Cards */
-        .statutory-box {
-            background-color: #ffffff;
-            border: 1px solid #bfdbfe;
-            border-left: 5px solid var(--primary-light);
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 24px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-        }
-
-        .statutory-box-header {
-            font-family: var(--font-heading);
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 12px;
-        }
-
-        .statutory-box-body p {
-            color: var(--slate-700);
-            margin-bottom: 10px;
-        }
-
-        .statutory-box-body p:last-child {
-            margin-bottom: 0;
-        }
-
-        .theory-card {
-            background-color: #ffffff;
-            border: 1px solid var(--border-color);
-            border-radius: 10px;
-            padding: 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-        }
-
-        .theory-title {
-            font-family: var(--font-heading);
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--slate-900);
-            margin-bottom: 14px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .theory-title i {
-            color: var(--primary-light);
-        }
-
-        /* Callouts */
-        .callout {
-            border-radius: 8px;
-            padding: 16px 20px;
-            margin: 18px 0;
-            font-size: 14.5px;
-            line-height: 1.6;
-        }
-
-        .callout-header {
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 6px;
-        }
-
-        .callout-info {
-            background-color: var(--info-light);
-            border-left: 4px solid var(--info);
-            color: #0369a1;
-        }
-
-        .callout-warning {
-            background-color: var(--warning-light);
-            border-left: 4px solid var(--warning);
-            color: #854d0e;
-        }
-
-        .callout-danger {
-            background-color: var(--danger-light);
-            border-left: 4px solid var(--danger);
-            color: #991b1b;
-        }
-
-        .callout-success {
-            background-color: var(--success-light);
-            border-left: 4px solid var(--success);
-            color: #166534;
-        }
-
-        /* Tables */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 18px 0;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: #fff;
-        }
-
-        .tax-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 13.5px;
-            text-align: left;
-        }
-
-        .tax-table th {
-            background-color: var(--slate-100);
-            color: var(--slate-700);
-            font-weight: 600;
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .tax-table td {
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--slate-100);
-            color: var(--slate-700);
-            vertical-align: top;
-        }
-
-        .tax-table tbody tr:last-child td {
-            border-bottom: none;
-        }
-
-        .tax-table tbody tr:hover {
-            background-color: var(--slate-50);
-        }
-
-        .badge-tag {
-            display: inline-block;
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-size: 11px;
-            font-weight: 600;
-        }
-
-        .tag-success {
-            background: var(--success-light);
-            color: var(--success);
-        }
-
-        .tag-danger {
-            background: var(--danger-light);
-            color: var(--danger);
-        }
-
-        .tag-warning {
-            background: var(--warning-light);
-            color: var(--warning);
-        }
-
-        .tag-info {
-            background: var(--info-light);
-            color: var(--info);
-        }
-
-        /* Formula Box */
-        .formula-box {
-            background-color: var(--slate-900);
-            color: #ffffff;
-            border-radius: 8px;
-            padding: 18px 24px;
-            margin: 18px 0;
-        }
-
-        .formula-title {
-            font-family: var(--font-mono);
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--slate-400);
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .formula-content {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            color: #38bdf8;
-            text-align: center;
-        }
-
-        /* Examples & Solutions */
-        .example-box {
-            background-color: #ffffff;
-            border: 1px solid #e0e7ff;
-            border-radius: 10px;
-            padding: 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-        }
-
-        .example-title {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: #3730a3;
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .btn-solution {
-            background-color: #eff6ff;
-            color: var(--primary);
-            border: 1px solid #bfdbfe;
-            padding: 8px 16px;
-            border-radius: 6px;
-            font-size: 13px;
-            font-weight: 600;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            margin: 14px 0 6px 0;
-            transition: all 0.2s ease;
-        }
-
-        .btn-solution:hover {
-            background-color: var(--primary);
-            color: #ffffff;
-            border-color: var(--primary);
-        }
-
-        .solution-card {
-            display: none;
-            background-color: var(--slate-50);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 20px;
-            margin-top: 14px;
-        }
-
-        /* Lists */
-        .styled-list {
-            list-style: none;
-            padding-left: 0;
-            margin: 10px 0;
-        }
-
-        .styled-list li {
-            position: relative;
-            padding-left: 24px;
-            margin-bottom: 8px;
-            color: var(--slate-700);
-        }
-
-        .styled-list li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: var(--success);
-            font-weight: 700;
-        }
-
-        /* Grids */
-        .grid-2 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 18px;
-            margin: 16px 0;
-        }
-
-        .grid-3 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-            margin: 16px 0;
-        }
-
-        /* Bottom Nav */
-        .bottom-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding-top: 30px;
-            margin-top: 40px;
-            border-top: 1px solid var(--border-color);
-        }
-
-        .nav-btn {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-            color: var(--slate-700);
-            padding: 10px 18px;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: #fff;
-            font-size: 14px;
-            font-weight: 600;
-            transition: all 0.2s ease;
-        }
-
-        .nav-btn:hover {
-            background-color: var(--slate-50);
-            border-color: var(--primary-light);
-            color: var(--primary);
-        }
-
-        .nav-label {
-            font-size: 11px;
-            color: var(--slate-400);
-            text-transform: uppercase;
-        }
-
-        .nav-title {
-            font-size: 14px;
-            font-weight: 700;
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
 </head>
 
 <body>
-    <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <a href="../../notes/dtnotes.html" class="sidebar-brand">
-                    <i class="fa-solid fa-scale-unbalanced-flip"></i>
-                    <div>Calcium <span>DT Notes</span></div>
-                </a>
-            </div>
-
-            <div class="sidebar-search">
-                <div class="sidebar-search-box">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="sidebar-search-input" placeholder="Quick find section/topic...">
-                </div>
-            </div>
-
-            <ul class="sidebar-nav">
-                <li class="sidebar-section-title">1. AE, Transactions &amp; Charge</li>
-                <li class="sidebar-item">
-                    <a href="#sec-2-71" class="sidebar-link">
-                        <span>Meaning of NBFC</span>
-                        <span class="sidebar-badge">Sec 2(71)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-161" class="sidebar-link">
-                        <span>Charge of Transfer Pricing</span>
-                        <span class="sidebar-badge">Sec 161</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-162" class="sidebar-link">
-                        <span>Associated Enterprises (AE)</span>
-                        <span class="sidebar-badge">Sec 162</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-163" class="sidebar-link">
-                        <span>International Transactions</span>
-                        <span class="sidebar-badge">Sec 163</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-164" class="sidebar-link">
-                        <span>Specified Domestic Trans.</span>
-                        <span class="sidebar-badge">Sec 164</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">2. ALP Methods, TPO &amp; APAs</li>
-                <li class="sidebar-item">
-                    <a href="#sec-165" class="sidebar-link">
-                        <span>Arm's Length Price Methods</span>
-                        <span class="sidebar-badge">Sec 165</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-166" class="sidebar-link">
-                        <span>Reference to TPO</span>
-                        <span class="sidebar-badge">Sec 166</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-167" class="sidebar-link">
-                        <span>Safe Harbour Rules</span>
-                        <span class="sidebar-badge">Sec 167</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-168" class="sidebar-link">
-                        <span>Advance Pricing Agreements</span>
-                        <span class="sidebar-badge">Sec 168</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-169" class="sidebar-link">
-                        <span>Modified Return under APA</span>
-                        <span class="sidebar-badge">Sec 169</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">3. Secondary Adj. &amp; Anti-Avoidance</li>
-                <li class="sidebar-item">
-                    <a href="#sec-170" class="sidebar-link">
-                        <span>Secondary Adjustments</span>
-                        <span class="sidebar-badge">Sec 170</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-171" class="sidebar-link">
-                        <span>TP Documentation &amp; Master File</span>
-                        <span class="sidebar-badge">Sec 171</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-172" class="sidebar-link">
-                        <span>Accountant's Report (3CEB)</span>
-                        <span class="sidebar-badge">Sec 172</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-174" class="sidebar-link">
-                        <span>Transfer of Income Abroad</span>
-                        <span class="sidebar-badge">Sec 174</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-176" class="sidebar-link">
-                        <span>Notified Jurisdictional Area</span>
-                        <span class="sidebar-badge">Sec 176</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-177" class="sidebar-link">
-                        <span>Thin Capitalization (EBITDA)</span>
-                        <span class="sidebar-badge">Sec 177</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-511" class="sidebar-link">
-                        <span>Country-by-Country (CbCR)</span>
-                        <span class="sidebar-badge">Sec 511</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">4. Practical Application (TYK)</li>
-                <li class="sidebar-item">
-                    <a href="#sec-tyk" class="sidebar-link">
-                        <span>ICAI TYK (Q1 to Q11)</span>
-                        <span class="sidebar-badge">TYK 1-11</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-1" class="sidebar-link">
-                        <span>TYK 1: TP Adjustments Effect</span>
-                        <span class="sidebar-badge">No VI-A</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-2" class="sidebar-link">
-                        <span>TYK 2: Mr. Hari Voting Power</span>
-                        <span class="sidebar-badge">Sec 162</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-3" class="sidebar-link">
-                        <span>TYK 3: I. Ltd Billets CUP</span>
-                        <span class="sidebar-badge">CUP Method</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-4" class="sidebar-link">
-                        <span>TYK 4: X Ltd &amp; Yen Ltd Japan</span>
-                        <span class="sidebar-badge">Deemed AE</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-5" class="sidebar-link">
-                        <span>TYK 5: Anush Motors Ltd</span>
-                        <span class="sidebar-badge">Sec 161(3)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-6" class="sidebar-link">
-                        <span>TYK 6: Safe Harbour &amp; APA</span>
-                        <span class="sidebar-badge">Legislative</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-7" class="sidebar-link">
-                        <span>TYK 7: XE Ltd &amp; Zilla Inc</span>
-                        <span class="sidebar-badge">Tolerance Band</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-8" class="sidebar-link">
-                        <span>TYK 8: AE Situations Analysis</span>
-                        <span class="sidebar-badge">51% Loan</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-9" class="sidebar-link">
-                        <span>TYK 9: NP Ltd Interest 30%</span>
-                        <span class="sidebar-badge">Sec 177</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-10" class="sidebar-link">
-                        <span>TYK 10: MNO Ltd CbCR &amp; MF</span>
-                        <span class="sidebar-badge">BEPS 13</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-11" class="sidebar-link">
-                        <span>TYK 11: Beta Ltd SDT Units</span>
-                        <span class="sidebar-badge">Sec 164</span>
-                    </a>
-                </li>
-            </ul>
-
-            <div class="sidebar-footer">
-                <span>AY 2025-26 &amp; AY 2026-27</span>
-                <a href="../../notes/dtnotes.html"><i class="fa-solid fa-list-check"></i> Index</a>
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="main-content">
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="transfer_pricing_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="transfer_pricing.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 24 &bull; Transfer Pricing</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-            <!-- Header Hero Banner -->
-            <div class="chapter-header">
-                <div class="chapter-tag">
-                    <i class="fa-solid fa-scale-balanced"></i> CA Final Direct Tax Laws &bull; Module 4: International
-                    Taxation &amp; Anti-Avoidance
-                </div>
-                <h1 class="chapter-title">Chapter 24: Transfer Pricing &amp; Other Anti-Avoidance Measures</h1>
-                <p class="chapter-desc">
-                    Exhaustive study notes on Transfer Pricing under Chapter X / Sections 161 to 177 of the Income-tax
-                    Act, 2025 and Finance Act, 2026. Covers Associated Enterprises criteria under Section 162,
-                    International and Deemed International Transactions under Section 163, Specified Domestic
-                    Transactions (SDT &gt; ₹20 Crores) under Section 164, Arm's Length Price determination methods and
-                    Range Concept (35th to 65th percentile) under Section 165, TPO references under Section 166, Safe
-                    Harbour Rules under Section 167, Advance Pricing Agreements (APA) under Sections 168-169, Secondary
-                    Adjustments under Section 170 (90-day repatriation / 20.9664% additional tax), 3-tier BEPS
-                    documentation (Master File &amp; CbCR under Section 511), Notified Jurisdictional Area under Section
-                    176, and Thin Capitalization interest deduction cap (30% EBITDA) under Section 177.
-                </p>
-                <div class="chapter-meta-bar">
-                    <div class="meta-pill"><i class="fa-solid fa-book-bookmark"></i> All 16 Cataloged Sections Fully
-                        Mapped</div>
-                    <div class="meta-pill"><i class="fa-solid fa-calendar-days"></i> Applicable for AY 2025-26 &amp; AY
-                        2026-27</div>
-                    <div class="meta-pill"><i class="fa-solid fa-earth-americas"></i> OECD BEPS Actions 4 &amp; 13 Fully
-                        Integrated</div>
-                    <div class="meta-pill"><i class="fa-solid fa-graduation-cap"></i> 9 In-Text Illustrations + 11 ICAI
-                        TYK Questions</div>
-                </div>
-            </div>
-
-
-            <!-- ========================================================================= -->
-            <!-- MODULE 1: ARM'S LENGTH PRINCIPLE, CHARGE, AE, AND TRANSACTIONS           -->
-            <!-- ========================================================================= -->
-
-            <!-- 24.1 INTRODUCTION & 24.2 MEANING OF ARM'S LENGTH PRINCIPLE -->
-            <section id="sec-intro" class="section-card">
+        <h1 class="chapter-title">Chapter 24: Transfer Pricing &amp; Other Anti-Avoidance Measures</h1>
+        <div class="chapter-subtitle-book">Module 3 &bull; International Tax &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">Exhaustive study notes on Transfer Pricing under Chapter X / Sections 161 to 177 of the Income-tax Act, 2025 and Finance Act, 2026. Covers Associated Enterprises criteria under Section 162, International and Deemed International Transactions under Section 163, Specified Domestic Transactions (SDT &gt; ₹20 Crores) under Section 164, Arm's Length Price determination methods and Range Concept (35th to 65th percentile) under Section 165, TPO references under Section 166, Safe Harbour Rules under Section 167, Advance Pricing Agreements (APA) under Sections 168-169, Secondary Adjustments under Section 170 (90-day repatriation / 20.9664% additional tax), 3-tier BEPS documentation (Master File &amp; CbCR under Section 511), Notified Jurisdictional Area under Section 176, and Thin Capitalization interest deduction cap (30% EBITDA) under Section 177.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (4):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Arm's Length Price (ALP) Multiple-Year, Tolerance &amp; 3rd Method Flow [Sec 92C]</strong> <span class="sec-pill">1%/3% Tolerance Band & Range!</span></li><li><strong>Section 92CE Secondary Adjustment &amp; Repatriation Flow</strong> <span class="sec-pill">> Rs.1 Crore Trigger | 90 Days Repatriate!</span></li><li><strong>Section 94B Interest Disallowance Cap (30% EBITDA Rule)</strong> <span class="sec-pill">Excess Interest > Rs.1 Crore to NR AE!</span></li><li><strong>Three-Tier BEPS Action 13 TP Documentation &amp; Penalties</strong> <span class="sec-pill">Local File | Master File | CbCR!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (16 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-intro" class="index-link">
+                    <span>Introduction to Transfer Pricing &amp; Arm's Length Principle (ALP)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-2-71" class="index-link">
+                    <span>Meaning of Non-Banking Financial Company (NBFC)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-161" class="index-link">
+                    <span>Charge of Transfer Pricing &amp; Non-Reduction Rule</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-162" class="index-link">
+                    <span>Associated Enterprises (AE) &amp; Deemed AE Criteria</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-163" class="index-link">
+                    <span>International Transactions &amp; Deemed International Transactions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-164" class="index-link">
+                    <span>Specified Domestic Transactions (SDT &gt; ₹20 Crores)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-165" class="index-link">
+                    <span>Determination of Arm's Length Price (ALP) &amp; The 5+1 Statutory Methods</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-166" class="index-link">
+                    <span>Reference by Assessing Officer to Transfer Pricing Officer (TPO)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-167" class="index-link">
+                    <span>Safe Harbour Rules for Determination of Arm's Length Price</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-168" class="index-link">
+                    <span>Advance Pricing Agreements (APA) &amp; Modified Return of Income</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-170" class="index-link">
+                    <span>Secondary Adjustments in Transfer Pricing</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-171" class="index-link">
+                    <span>Transfer Pricing Documentation, Accountant's Report &amp; BEPS CbCR</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-174" class="index-link">
+                    <span>Avoidance of Income-tax by Transfer of Income to Non-Residents</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-176" class="index-link">
+                    <span>Transactions with Notified Jurisdictional Area (NJA)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-177" class="index-link">
+                    <span>Limitation on Interest Deduction (Thin Capitalization / BEPS Action 4)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>ICAI Test Your Knowledge (TYK) &mdash; Fully Solved Board Questions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>Introduction to Transfer Pricing &amp; Arm's Length Principle ...</span>
+            <span>Ch 24 &bull; Transfer Pricing</span>
+        </div>
+        <section id="sec-intro" class="section-card">
                 <div class="section-header">
                     <div class="section-number">24.1 - 24.4</div>
                     <div class="section-title-wrap">
                         <h2 class="section-title">Introduction to Transfer Pricing &amp; Arm's Length Principle (ALP)
                         </h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Section 94B Interest Disallowance Cap (30% EBITDA Rule)</span><span class="fc-sec-badge">Excess Interest > Rs.1 Crore to NR AE!</span></div>
+  <div class="fc-calc">
+    <div class="fc-calc-row fc-calc-add"><span class="fc-calc-op">1</span><span>Trigger: Indian Co. / PE pays Interest <strong>&gt; Rs. 1 Crore</strong> to Non-Resident Associated Enterprise (or AE Guarantee!)</span><span class="fc-calc-note">Banks/Ins &amp; NBFCs Exempt!</span></div>
+    <div class="fc-calc-row fc-calc-add"><span class="fc-calc-op">2</span><span>Maximum Allowable Interest = <strong>30% of EBITDA</strong> (Earnings Before Interest, Taxes, Depreciation &amp; Amortisation)</span><span class="fc-calc-note">Statutory Ceiling</span></div>
+    <div class="fc-calc-row fc-calc-total"><span class="fc-calc-op">=</span><span>EXCESS INTEREST DISALLOWED = Min(Total AE Interest Paid, Total Interest Minus 30% EBITDA) &rarr; <strong>Carry Forward 8 AYs!</strong></span><span class="fc-calc-note">C/F u/s 94B(4)</span></div>
+  </div>
+</div>
+
                         <div class="section-subtitle">Economic Rationale, Objectives, Global Standards &amp; Practical
                             Difficulties</div>
                     </div>
@@ -1244,9 +241,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- SECTION 2(71): MEANING OF NON-BANKING FINANCIAL COMPANY -->
-            <section id="sec-2-71" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-2-71" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 2(71)</div>
                     <div class="section-title-wrap">
@@ -1287,9 +283,8 @@
                     </p>
                 </div>
             </section>
-
-            <!-- SECTION 161: CHARGE OF TRANSFER PRICING -->
-            <section id="sec-161" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-161" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 161</div>
                     <div class="section-title-wrap">
@@ -1387,9 +382,18 @@
                     </p>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 9</span>
+        </div>
+    </div>
 
-            <!-- SECTION 162: ASSOCIATED ENTERPRISES -->
-            <section id="sec-162" class="section-card">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>Associated Enterprises (AE) &amp; Deemed AE Criteria</span>
+            <span>Ch 24 &bull; Transfer Pricing</span>
+        </div>
+        <section id="sec-162" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 162</div>
                     <div class="section-title-wrap">
@@ -1556,9 +560,18 @@
                     </p>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 9</span>
+        </div>
+    </div>
 
-            <!-- SECTION 163: INTERNATIONAL TRANSACTIONS & DEEMED INTERNATIONAL TRANSACTIONS -->
-            <section id="sec-163" class="section-card">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>International Transactions &amp; Deemed International Transact...</span>
+            <span>Ch 24 &bull; Transfer Pricing</span>
+        </div>
+        <section id="sec-163" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 163</div>
                     <div class="section-title-wrap">
@@ -1670,13 +683,24 @@
                     </div>
                 </div>
             </section>
-
-            <!-- SECTION 164: SPECIFIED DOMESTIC TRANSACTIONS -->
-            <section id="sec-164" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-164" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 164</div>
                     <div class="section-title-wrap">
                         <h2 class="section-title">Specified Domestic Transactions (SDT &gt; ₹20 Crores)</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Three-Tier BEPS Action 13 TP Documentation &amp; Penalties</span><span class="fc-sec-badge">Local File | Master File | CbCR!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Which Documentation Threshold Did the MNE Group / Entity Cross?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">TIER 1: LOCAL FILE &amp; 3CEB [Sec 92D / 92E]</span><br><strong>Form 3CEB:</strong> ALL International / SDTs (<strong>31st Oct</strong>; Penalty Rs.1L!).<br><strong>92D Docs:</strong> Aggregate Int'l Trans <strong>&gt; Rs. 1 Crore</strong> (Penalty: <strong>2%</strong> of trans value!).</div>
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">TIER 2 MASTER FILE [3CEAA] &amp; TIER 3 CbCR [286]</span><br>&bull; <strong>Master File (30th Nov):</strong> Group Revenue <strong>&gt; Rs. 500 Cr</strong> AND Int'l Trans &gt; 50Cr (Intangible &gt;10Cr)! Penalty Rs. 5 Lakh.<br>&bull; <strong>CbCR [Sec 286]:</strong> Consolidated Group Revenue <strong>&gt;= Rs. 6,400 Crore</strong> (750M EUR)! Penalty Rs. 5k/15k/50k per day!</div>
+    </div>
+  </div>
+</div>
+
                         <div class="section-subtitle">Application of Transfer Pricing to Purely Domestic Inter-Unit
                             Transactions &amp; Concessional Regimes</div>
                     </div>
@@ -1756,19 +780,35 @@
                     </p>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 9</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================================================= -->
-            <!-- MODULE 2: ARM'S LENGTH PRICE METHODS, TPO, SAFE HARBOUR & APA             -->
-            <!-- ========================================================================= -->
-
-            <!-- SECTION 165: DETERMINATION OF ARM'S LENGTH PRICE -->
-            <section id="sec-165" class="section-card">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>Determination of Arm's Length Price (ALP) &amp; The 5+1 Statut...</span>
+            <span>Ch 24 &bull; Transfer Pricing</span>
+        </div>
+        <section id="sec-165" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 165</div>
                     <div class="section-title-wrap">
                         <h2 class="section-title">Determination of Arm's Length Price (ALP) &amp; The 5+1 Statutory
                             Methods</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Arm's Length Price (ALP) Multiple-Year, Tolerance &amp; 3rd Method Flow [Sec 92C]</span><span class="fc-sec-badge">1%/3% Tolerance Band & Range!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">How Many Comparable Uncontrolled Transactions Are Identified (CUP / RPM / CPM / PSM / TNMM)?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">>= 6 COMPARABLES (RPM/CPM/TNMM/CUP)</span><br>Use <strong>35th to 65th Percentile Range Concept!</strong> (Weighted avg 3 yrs). If TP inside 35–65th &rarr; Accepted! Else adjust to <strong>Median (50th %ile)</strong>!</div>
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">< 6 COMPARABLES -> ARITHMETIC MEAN</span><br>Apply Arithmetic Mean! Safe harbor Tolerance Band: <strong>1%</strong> (Wholesale Trading) / <strong>3%</strong> (Others) — if beyond band, adjust from exact Mean!</div>
+    </div>
+  </div>
+</div>
+
                         <div class="section-subtitle">CUP, RPM, CPM, PSM, TNMM, Other Method, Range Concept (35th-65th
                             Percentile) &amp; 3% Tolerance Band</div>
                     </div>
@@ -1935,8 +975,8 @@
                             includes 3 months warranty provided by US Ltd. In contrast, IND Ltd. bears its own warranty
                             costs. Therefore, the value of 3 months warranty must be subtracted from the CMI price to
                             make it comparable to IND Ltd.'s purchase:
-                            <br>Value of 3-month warranty = \( ext{₹}1,000 imes rac{3}{12} = ext{₹}250 ext{ per
-                            unit}\).
+                            <br>Value of 3-month warranty = ₹1,000 &times; rac{3}{12} = ₹250 per
+                            unit.
                         </p>
                         <div class="table-responsive">
                             <table class="tax-table">
@@ -2256,11 +1296,10 @@
                         <h4 style="color: var(--primary); margin-bottom: 8px;">Step 1: Check AE Status under Section
                             162(1)(b)</h4>
                         <p>
-                            Loan advanced by Andes Inc. = \( ext{MD } 1,60,000 imes ext{₹}45 = ext{₹}72,00,000\) (₹72
+                            Loan advanced by Andes Inc. = MD 1,60,000 &times; ₹45 = ₹72,00,000 (₹72
                             Lakhs).
                             <br>Total assets of Andes Ltd. = ₹125 Lakhs.
-                            <br>Percentage of loan to total assets = \(rac{ ext{₹}72 ext{ Lakhs}}{ ext{₹}125 ext{
-                            Lakhs}} imes 100 = \mathbf{57.60\%}\).
+                            <br>Percentage of loan to total assets = rac{ ₹72 Lakhs}{ ₹125 Lakhs} &times; 100 = <strong>57.60%</strong>.
                             <br>Since the loan constitutes <strong>&ge; 51%</strong> of the book value of total assets,
                             Andes Inc. and Andes Ltd. are <strong>deemed Associated Enterprises</strong> under Section
                             162(1)(b)!
@@ -2271,8 +1310,8 @@
                         <p>
                             Total Costs of Gama Ltd. = Direct Costs (₹600 L) + Indirect Costs (₹200 L) = ₹800 Lakhs.
                             <br>Operating Profit = ₹200 Lakhs.
-                            <br><strong>Operating Margin on Total Cost (PLI)</strong> = \(rac{ ext{₹}200 ext{ Lakhs}}{
-                            ext{₹}800 ext{ Lakhs}} imes 100 = \mathbf{25.00\%}\).
+                            <br><strong>Operating Margin on Total Cost (PLI)</strong> = rac{ ₹200 Lakhs}{
+                            ₹800 Lakhs} &times; 100 = <strong>25.00%</strong>.
                         </p>
 
                         <h4 style="color: var(--primary); margin-top: 14px; margin-bottom: 8px;">Step 3: Arm's Length
@@ -2348,14 +1387,14 @@
                                     <td><strong>Computation of Bounds</strong></td>
                                     <td>
                                         Arrange dataset values in <strong>ascending order</strong>.
-                                        <br>&bull; 35th Percentile Position = \(N imes 0.35\)
-                                        <br>&bull; 65th Percentile Position = \(N imes 0.65\)
+                                        <br>&bull; 35th Percentile Position = N &times; 0.35
+                                        <br>&bull; 65th Percentile Position = N &times; 0.65
                                         <br><em>Rule:</em> If position is fractional, take the <strong>next higher
                                             integer</strong>. If whole number, take <strong>mean of that value and next
                                             succeeding value</strong>.
                                     </td>
                                     <td>
-                                        $$ ext{ALP} = rac{\sum ext{Values}}{N}$$
+                                        <div class="formula-box">ALP = rac{&Sigma; Values}{N}</div>
                                         Simple arithmetic average of all values in dataset.
                                     </td>
                                 </tr>
@@ -2369,8 +1408,8 @@
                                 </tr>
                                 <tr>
                                     <td><strong>Adjustment if Outside</strong></td>
-                                    <td>ALP is set to <strong>Median (50th percentile)</strong>: Position = \(N imes
-                                        0.50\).</td>
+                                    <td>ALP is set to <strong>Median (50th percentile)</strong>: Position = N &times;
+                                        0.50.</td>
                                     <td>Adjustment made from actual price to the <strong>exact arithmetic mean</strong>
                                         (no tolerance benefit allowed if boundary exceeded!).</td>
                                 </tr>
@@ -2384,23 +1423,32 @@
                         <p>
                             Suppose comparable operating profit margins in ascending order are: <strong>8%, 10%, 12%,
                                 15%, 18%, 20%, 22%</strong> (N = 7).
-                            <br>&bull; <strong>35th percentile:</strong> \(7 imes 0.35 = 2.45\) &rarr; Next higher is
+                            <br>&bull; <strong>35th percentile:</strong> 7 &times; 0.35 = 2.45 &rarr; Next higher is
                             3rd position = <strong>12%</strong>.
-                            <br>&bull; <strong>65th percentile:</strong> \(7 imes 0.65 = 4.55\) &rarr; Next higher is
+                            <br>&bull; <strong>65th percentile:</strong> 7 &times; 0.65 = 4.55 &rarr; Next higher is
                             5th position = <strong>18%</strong>.
                             <br>&bull; <strong>Arm's Length Range:</strong> <strong>[12% to 18%]</strong>.
                             <br>&bull; If tested party margin is <strong>14%</strong>: Within range &rarr; Price
                             accepted at arm's length (Zero adjustment).
                             <br>&bull; If tested party margin is <strong>10%</strong>: Outside range &rarr; ALP becomes
-                            <strong>Median (4th position: \(7 imes 0.5 = 3.5
-                                ightarrow 4 ext{th}\)) = 15%</strong>!
+                            <strong>Median (4th position: 7 &times; 0.5 = 3.5
+                                ightarrow 4 th) = 15%</strong>!
                         </p>
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 9</span>
+        </div>
+    </div>
 
-            <!-- SECTION 166: REFERENCE TO TPO -->
-            <section id="sec-166" class="section-card">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>Reference by Assessing Officer to Transfer Pricing Officer (TPO)</span>
+            <span>Ch 24 &bull; Transfer Pricing</span>
+        </div>
+        <section id="sec-166" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 166</div>
                     <div class="section-title-wrap">
@@ -2442,9 +1490,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- SECTION 167: SAFE HARBOUR RULES -->
-            <section id="sec-167" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-167" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 167</div>
                     <div class="section-title-wrap">
@@ -2524,9 +1571,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- SECTIONS 168 & 169: ADVANCE PRICING AGREEMENTS (APA) -->
-            <section id="sec-168" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-168" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 168 - 169</div>
                     <div class="section-title-wrap">
@@ -2615,18 +1661,35 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 9</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================================================= -->
-            <!-- MODULE 3: SECONDARY ADJUSTMENTS, BEPS REPORTING & ANTI-AVOIDANCE           -->
-            <!-- ========================================================================= -->
-
-            <!-- SECTION 170: SECONDARY ADJUSTMENTS IN TRANSFER PRICING -->
-            <section id="sec-170" class="section-card">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>Secondary Adjustments in Transfer Pricing</span>
+            <span>Ch 24 &bull; Transfer Pricing</span>
+        </div>
+        <section id="sec-170" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 170</div>
                     <div class="section-title-wrap">
                         <h2 class="section-title">Secondary Adjustments in Transfer Pricing</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Section 92CE Secondary Adjustment &amp; Repatriation Flow</span><span class="fc-sec-badge">> Rs.1 Crore Trigger | 90 Days Repatriate!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">Primary Adjustment > Rs. 1 Crore<small>Suo-motu, Accepted AO order, APA, Safe Harbor, or MAP</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">Option A: Repatriate Excess Cash<small>Bring excess money to India within <strong>90 Days</strong> (From ANY AE!)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-warn">Option B: Deemed Loan Interest [Rule 10CB]<small>INR: SBI 1Y MCLR + 3.25% | Forex: LIBOR/ARR + 3.00% yearly till repatriated!</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">Option C: 18% (+12% SC = 20.966%) One-Time Tax<small>Pay flat additional tax u/s 92CE(2A) &rarr; Interest stops forever!</small></div>
+  </div>
+</div>
+
                         <div class="section-subtitle">Primary vs Secondary Adjustments, 90-Day Repatriation Rule,
                             Imputed Interest &amp; 20.9664% Additional Tax Option</div>
                     </div>
@@ -2740,7 +1803,7 @@
                             162(1)(b)]:</h4>
                         <p>
                             Loan advanced by PQR Ltd. = ₹6 Crores. Book value of total assets of XYZ Inc. = ₹10 Crores.
-                            <br>Percentage = \(rac{ ext{₹}6 ext{ Cr}}{ ext{₹}10 ext{ Cr}} imes 100 = \mathbf{60\%}\).
+                            <br>Percentage = rac{ ₹6 Cr}{ ₹10 Cr} &times; 100 = <strong>60%</strong>.
                             <br>Since the loan constitutes <strong>&ge; 51%</strong> of the book value of total assets
                             of the borrowing enterprise, PQR Ltd. and XYZ Inc. are <strong>Associated
                                 Enterprises</strong> under Section 162(1)(b).
@@ -2753,7 +1816,7 @@
                             <strong>Comparable Uncontrolled Price (CUP) Method</strong> is the Most Appropriate Method.
                             <br>Dataset contains 2 entries (less than 6 entries), so the <strong>Arithmetic
                                 Mean</strong> governs:
-                            $$ ext{ALP} = rac{ ext{₹}9,000 + ext{₹}9,500}{2} = \mathbf{ ext{₹}9,250 ext{ per unit}}$$
+                            <div class="formula-box">ALP = rac{ ₹9,000 + ₹9,500}{2} = <strong>₹9,250 per unit</strong></div>
                             The deviation between actual contracted price (₹7,400) and ALP (₹9,250) is 25%, far
                             exceeding the 3% tolerance band. Hence, ₹9,250 is the ALP.
                         </p>
@@ -2812,7 +1875,7 @@
                                 <strong>Option B &mdash; Pay Additional Tax @ 20.9664% in lieu of Repatriation:</strong>
                                 PQR Ltd. can exercise the option to pay additional income-tax under Section 170(2A) at
                                 the rate of 18% + 12% surcharge + 4% cess = <strong>20.9664%</strong>:
-                                $$ ext{Additional Tax} = ext{₹}3,70,00,000 imes 20.9664\% = \mathbf{ ext{₹}77,57,568}$$
+                                <div class="formula-box">Additional Tax = ₹3,70,00,000 &times; 20.9664% = <strong>₹77,57,568</strong></div>
                                 Once this tax is paid, PQR Ltd. is not required to repatriate the ₹3.70 Crores, and no
                                 imputed interest will be charged.
                             </li>
@@ -2820,9 +1883,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 9</span>
+        </div>
+    </div>
 
-            <!-- SECTIONS 171, 172 & 511: DOCUMENTATION, AUDIT REPORT & CBCR -->
-            <section id="sec-171" class="section-card">
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>Transfer Pricing Documentation, Accountant's Report &amp; BEPS...</span>
+            <span>Ch 24 &bull; Transfer Pricing</span>
+        </div>
+        <section id="sec-171" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 171, 172 &amp; 511</div>
                     <div class="section-title-wrap">
@@ -2896,9 +1968,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- SECTION 174: TRANSFER OF INCOME TO NON-RESIDENTS -->
-            <section id="sec-174" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-174" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 174</div>
                     <div class="section-title-wrap">
@@ -2939,9 +2010,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- SECTION 176: NOTIFIED JURISDICTIONAL AREA (NJA) -->
-            <section id="sec-176" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-176" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 176</div>
                     <div class="section-title-wrap">
@@ -3051,7 +2121,7 @@
                             prescribes a concessional rate of 5%, Section 176(5) provides that tax shall be deducted at
                             the highest of: rate in the Act, rate in force, or <strong>30%</strong>. Therefore, tax must
                             be withheld at <strong>30% plus 4% Cess = 31.20%</strong>:
-                            $$ ext{TDS to be Deducted} = ext{₹}5,00,000 imes 31.20\% = \mathbf{ ext{₹}1,56,000}$$
+                            <div class="formula-box">TDS to be Deducted = ₹5,00,000 &times; 31.20% = <strong>₹1,56,000</strong></div>
                         </p>
                         <p>
                             <strong>3. Tax Liability of Assessee:</strong> While withholding is at 31.20%, in
@@ -3062,9 +2132,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 7 of 9</span>
+        </div>
+    </div>
 
-            <!-- SECTION 177: THIN CAPITALIZATION (30% EBITDA INTEREST CAP) -->
-            <section id="sec-177" class="section-card">
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>Limitation on Interest Deduction (Thin Capitalization / BEPS A...</span>
+            <span>Ch 24 &bull; Transfer Pricing</span>
+        </div>
+        <section id="sec-177" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Sec 177</div>
                     <div class="section-title-wrap">
@@ -3093,10 +2172,10 @@
                             <div class="formula-title"><i class="fa-solid fa-calculator"></i> Interest Disallowance
                                 Formula</div>
                             <div class="formula-content">
-                                $$ ext{Disallowance} = ext{Actual Interest Paid/Payable to AE} - [30\% ext{ of
-                                EBITDA}]$$
-                                $$ ext{Maximum Deduction Allowed} = \min( ext{Actual Interest to AE}, 30\% ext{ of
-                                EBITDA})$$
+                                <div class="formula-box">Disallowance = Actual Interest Paid/Payable to AE - [30% of
+                                EBITDA]</div>
+                                <div class="formula-box">Maximum Deduction Allowed = min( Actual Interest to AE, 30% of
+                                EBITDA)</div>
                             </div>
                         </div>
                         <p style="margin-top: 8px;"><strong>(2) Deemed Debt from AE:</strong> Where debt is issued by an
@@ -3238,12 +2317,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 8 of 9</span>
+        </div>
+    </div>
 
-            <!-- ========================================================================= -->
-            <!-- MODULE 4: ICAI TEST YOUR KNOWLEDGE (TYK QUESTIONS 1 TO 11)                -->
-            <!-- ========================================================================= -->
-
-            <section id="sec-tyk" class="section-card">
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>ICAI Test Your Knowledge (TYK) &mdash; Fully Solved Board Ques...</span>
+            <span>Ch 24 &bull; Transfer Pricing</span>
+        </div>
+        <section id="sec-tyk" class="section-card">
                 <div class="section-header">
                     <div class="section-number">TYK 1 - 11</div>
                     <div class="section-title-wrap">
@@ -3658,16 +2743,16 @@
                             The dataset contains only <strong>3 comparable uncontrolled prices</strong> (USD 90, USD 92,
                             USD 88). Since the dataset has <strong>less than 6 entries</strong>, the Range Concept does
                             NOT apply. The <strong>Arithmetic Mean</strong> governs:
-                            $$\text{Arithmetic Mean (ALP)} = \frac{\text{USD } 90 + \text{USD } 92 + \text{USD } 88}{3}
-                            = \mathbf{\text{USD } 90\text{ per unit}}$$
+                            <div class="formula-box">Arithmetic Mean (ALP) = <span class="formula-frac"><span class="formula-num">USD 90 + USD 92 + USD 88</span><span class="formula-den">3</span></span>
+                            = <strong>USD 90per unit</strong></div>
                         </p>
 
                         <h4 style="color: var(--primary); margin-top: 14px; margin-bottom: 8px;">Step 2: Test the 3%
                             Tolerance Band</h4>
                         <p>
                             Actual contracted price charged to Zilla Inc. = USD 82 per unit.
-                            <br>Variation from ALP = \(\frac{\text{USD } 90 - \text{USD } 82}{\text{USD } 82} \times 100
-                            = \mathbf{9.76\%}\).
+                            <br>Variation from ALP = <span class="formula-frac"><span class="formula-num">USD 90 - USD 82</span><span class="formula-den">USD 82</span></span> &times; 100
+                            = <strong>9.76%</strong>.
                             <br>Since 9.76% far exceeds the maximum statutory tolerance limit of <strong>3%</strong>, no
                             tolerance band benefit is available!
                         </p>
@@ -3974,113 +3059,16 @@
                     </div>
                 </div>
             </section>
-
-
-            <!-- Bottom Navigation Bar -->
-            <nav class="bottom-nav">
-                <a href="advance_rulings.html" class="nav-btn">
-                    <i class="fa-solid fa-arrow-left"></i>
-                    <div>
-                        <div class="nav-label">Previous Chapter</div>
-                        <div class="nav-title">Chapter 23: Advance Rulings</div>
-                    </div>
-                </a>
-
-                <a href="../../notes/dtnotes.html" class="nav-btn" style="text-align: center;">
-                    <i class="fa-solid fa-list-check"></i>
-                    <div>
-                        <div class="nav-label">Master Index</div>
-                        <div class="nav-title">All Chapters</div>
-                    </div>
-                </a>
-
-                <a href="beps.html" class="nav-btn" style="text-align: right;">
-                    <div>
-                        <div class="nav-label">Next Chapter</div>
-                        <div class="nav-title">Chapter 25: Fundamentals of BEPS &rarr;</div>
-                    </div>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </nav>
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 9 of 9</span>
+        </div>
     </div>
-
-    <!-- Interactive Scripts -->
-    <script>
-        // Reading Progress Bar
-        window.addEventListener('scroll', function () {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            const progressBar = document.getElementById('scroll-progress-bar');
-            if (progressBar) {
-                progressBar.style.width = scrolled + '%';
-            }
-        });
-
-        // Toggle Solution Cards
-        function toggleSolution(id) {
-            const card = document.getElementById(id);
-            if (!card) return;
-            const btn = card.previousElementSibling;
-            if (card.style.display === 'block') {
-                card.style.display = 'none';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = '<i class="fa-solid fa-eye"></i> View Comprehensive Solution';
-                }
-            } else {
-                card.style.display = 'block';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = '<i class="fa-solid fa-eye-slash"></i> Hide Solution';
-                }
-            }
-        }
-
-        // Sidebar Search / Quick Find
-        const searchInput = document.getElementById('sidebar-search-input');
-        if (searchInput) {
-            searchInput.addEventListener('input', function (e) {
-                const term = e.target.value.toLowerCase().trim();
-                const items = document.querySelectorAll('.sidebar-nav .sidebar-item');
-                items.forEach(function (item) {
-                    const text = item.textContent.toLowerCase();
-                    if (text.includes(term)) {
-                        item.style.display = 'block';
-                    } else {
-                        item.style.display = 'none';
-                    }
-                });
-            });
-        }
-
-        // Scrollspy to Highlight Active Sidebar Link
-        window.addEventListener('DOMContentLoaded', function () {
-            const sections = document.querySelectorAll('section[id], div[id^="tyk-"]');
-            const navLinks = document.querySelectorAll('.sidebar-link');
-
-            window.addEventListener('scroll', function () {
-                let current = '';
-                const scrollPos = window.pageYOffset || document.documentElement.scrollTop;
-
-                sections.forEach(function (section) {
-                    const sectionTop = section.offsetTop - 120;
-                    const sectionHeight = section.offsetHeight;
-                    if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                if (current) {
-                    navLinks.forEach(function (link) {
-                        link.classList.remove('active');
-                        if (link.getAttribute('href') === '#' + current) {
-                            link.classList.add('active');
-                        }
-                    });
-                }
-            });
-        });
-    </script>
+    <div class="chapter-nav-row">
+        <a href="advance_rulings.html" class="chapter-nav-btn">&larr; Prev: Ch 23 &bull; Board for Advance Rulings</a>
+        <a href="beps.html" class="chapter-nav-btn">Next: Ch 25 &bull; BEPS &amp; MLI &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
 
 </html>

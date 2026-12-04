@@ -4,1161 +4,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chapter 8: Deductions from Gross Total Income | CA Final DT | Calcium Notes</title>
     <meta name="description"
         content="Comprehensive CA Final Direct Tax revision notes on Deductions from Gross Total Income (Chapter VIII, Sections 122 to 154 of Income-tax Act, 2025; formerly Chapter VI-A, Sections 80C to 80U of 1961 Act). Includes all 19 ICAI Illustrations and 5 Test Your Knowledge questions.">
+    <title>Chapter 8: Deductions from Gross Total Income | CA Final DT | Calcium Notes</title>
     <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/DT/deductions_via.html">
     <link rel="icon" href="../../../../fevicol.png" type="image/png">
-
-    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- KaTeX for High Quality Math & Formulas -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"
-        onload="renderMathInElement(document.body);"></script>
-
-    <style>
-        :root {
-            --primary-color: #2563eb;
-            --primary-hover: #1d4ed8;
-            --primary-light: #eff6ff;
-            --secondary-color: #0f172a;
-            --text-color: #1e293b;
-            --text-muted: #64748b;
-            --bg-color: #f8fafc;
-            --card-bg: #ffffff;
-            --card-bg-hover: #f1f5f9;
-            --border-color: #e2e8f0;
-            --success-color: #10b981;
-            --success-bg: #ecfdf5;
-            --warning-color: #f59e0b;
-            --warning-bg: #fffbeb;
-            --danger-color: #ef4444;
-            --danger-bg: #fef2f2;
-            --purple-color: #8b5cf6;
-            --purple-bg: #f5f3ff;
-            --rose-color: #f43f5e;
-            --rose-bg: #fff1f2;
-            --emerald-color: #059669;
-            --emerald-bg: #d1fae5;
-            --slate-color: #475569;
-            --slate-bg: #f8fafc;
-            --sidebar-width: 320px;
-            --header-height: 64px;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-            line-height: 1.6;
-            font-size: 15px;
-        }
-
-        /* Topbar / Header */
-        .topbar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: var(--header-height);
-            background: #ffffff;
-            border-bottom: 1px solid var(--border-color);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 24px;
-            z-index: 1000;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-        }
-
-        .brand-wrapper {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: inherit;
-        }
-
-        .brand-logo {
-            width: 34px;
-            height: 34px;
-            border-radius: 8px;
-            background: var(--primary-color);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-weight: 800;
-            font-size: 18px;
-        }
-
-        .brand-text h1 {
-            font-size: 16px;
-            font-weight: 700;
-            color: var(--secondary-color);
-            line-height: 1.2;
-        }
-
-        .brand-text span {
-            font-size: 12px;
-            color: var(--text-muted);
-        }
-
-        .topbar-nav {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-
-        .topbar-link {
-            text-decoration: none;
-            font-size: 13.5px;
-            font-weight: 500;
-            color: var(--text-muted);
-            transition: color 0.2s;
-            padding: 6px 10px;
-            border-radius: 6px;
-        }
-
-        .topbar-link:hover {
-            color: var(--primary-color);
-            background: var(--primary-light);
-        }
-
-        /* Layout Container */
-        .app-container {
-            display: flex;
-            margin-top: var(--header-height);
-            min-height: calc(100vh - var(--header-height));
-        }
-
-        /* Sidebar Navigation */
-        .sidebar {
-            width: var(--sidebar-width);
-            background: #ffffff;
-            border-right: 1px solid var(--border-color);
-            position: fixed;
-            top: var(--header-height);
-            bottom: 0;
-            left: 0;
-            overflow-y: auto;
-            padding: 20px 16px;
-            z-index: 100;
-        }
-
-        .sidebar-search {
-            margin-bottom: 16px;
-        }
-
-        .sidebar-search input {
-            width: 100%;
-            padding: 8px 12px;
-            border: 1px solid var(--border-color);
-            border-radius: 6px;
-            font-size: 13px;
-            background: var(--bg-color);
-            outline: none;
-            transition: border 0.2s;
-        }
-
-        .sidebar-search input:focus {
-            border-color: var(--primary-color);
-            background: #ffffff;
-        }
-
-        .sidebar-nav-group {
-            margin-bottom: 20px;
-        }
-
-        .sidebar-group-title {
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            font-weight: 700;
-            color: var(--text-muted);
-            margin-bottom: 8px;
-            padding-left: 8px;
-        }
-
-        .sidebar-nav {
-            list-style: none;
-        }
-
-        .sidebar-nav li {
-            margin-bottom: 2px;
-        }
-
-        .sidebar-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 7px 10px;
-            border-radius: 6px;
-            color: var(--text-color);
-            text-decoration: none;
-            font-size: 13px;
-            transition: all 0.2s;
-        }
-
-        .sidebar-nav a:hover {
-            background: var(--primary-light);
-            color: var(--primary-color);
-        }
-
-        .sidebar-badge {
-            font-size: 10.5px;
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-weight: 600;
-            background: var(--border-color);
-            color: var(--text-muted);
-        }
-
-        /* Main Content */
-        .content {
-            margin-left: var(--sidebar-width);
-            flex: 1;
-            padding: 36px 48px;
-            max-width: 1280px;
-        }
-
-        /* Header in Content */
-        .content-header {
-            margin-bottom: 32px;
-            padding-bottom: 20px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .chapter-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: var(--primary-light);
-            color: var(--primary-color);
-            font-size: 12px;
-            font-weight: 600;
-            padding: 4px 10px;
-            border-radius: 20px;
-            margin-bottom: 12px;
-        }
-
-        .chapter-title {
-            font-size: 32px;
-            font-weight: 800;
-            color: var(--secondary-color);
-            line-height: 1.25;
-            margin-bottom: 12px;
-        }
-
-        .chapter-desc {
-            font-size: 16px;
-            color: var(--text-muted);
-            max-width: 900px;
-        }
-
-        /* Section Cards */
-        .doc-section {
-            background: #ffffff;
-            border-radius: 12px;
-            border: 1px solid var(--border-color);
-            padding: 32px;
-            margin-bottom: 36px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-            scroll-margin-top: 80px;
-        }
-
-        .section-header {
-            margin-bottom: 24px;
-            padding-bottom: 16px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .section-tag {
-            display: inline-block;
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            padding: 3px 8px;
-            border-radius: 4px;
-            margin-bottom: 8px;
-        }
-
-        .tag-section {
-            background: var(--primary-light);
-            color: var(--primary-color);
-        }
-
-        .tag-theory {
-            background: var(--purple-bg);
-            color: var(--purple-color);
-        }
-
-        .tag-practical {
-            background: var(--success-bg);
-            color: var(--success-color);
-        }
-
-        .tag-matrix {
-            background: var(--rose-bg);
-            color: var(--rose-color);
-        }
-
-        .section-title {
-            font-size: 22px;
-            font-weight: 700;
-            color: var(--secondary-color);
-            margin-bottom: 6px;
-        }
-
-        .section-meta {
-            font-size: 13px;
-            color: var(--text-muted);
-            display: flex;
-            gap: 12px;
-            align-items: center;
-        }
-
-        .subsection-title {
-            font-size: 17px;
-            font-weight: 700;
-            color: var(--secondary-color);
-            margin: 24px 0 12px 0;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .lead-text {
-            font-size: 15.5px;
-            line-height: 1.7;
-            margin-bottom: 18px;
-        }
-
-        /* Grid System */
-        .grid {
-            display: grid;
-            gap: 20px;
-            margin: 20px 0;
-        }
-
-        .grid-2 {
-            grid-template-columns: repeat(2, 1fr);
-        }
-
-        .grid-3 {
-            grid-template-columns: repeat(3, 1fr);
-        }
-
-        @media (max-width: 900px) {
-
-            .grid-2,
-            .grid-3 {
-                grid-template-columns: 1fr;
-            }
-
-            .content {
-                padding: 20px;
-                margin-left: 0;
-            }
-
-            .sidebar {
-                display: none;
-            }
-        }
-
-        /* Cards */
-        .card {
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            padding: 20px;
-            background: #ffffff;
-        }
-
-        .card-blue {
-            border-left: 4px solid var(--primary-color);
-            background: #fdfefe;
-        }
-
-        .card-purple {
-            border-left: 4px solid var(--purple-color);
-            background: #fbfbfe;
-        }
-
-        .card-emerald {
-            border-left: 4px solid var(--emerald-color);
-            background: #fcfdfd;
-        }
-
-        .card-rose {
-            border-left: 4px solid var(--rose-color);
-            background: #fefcfd;
-        }
-
-        .card-amber {
-            border-left: 4px solid var(--warning-color);
-            background: #fffdf9;
-        }
-
-        .card-slate {
-            border-left: 4px solid var(--slate-color);
-            background: var(--slate-bg);
-        }
-
-        .card-title {
-            font-weight: 700;
-            font-size: 15px;
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--secondary-color);
-        }
-
-        /* Callout Boxes */
-        .callout {
-            border-radius: 8px;
-            padding: 16px 20px;
-            margin: 18px 0;
-            font-size: 14.5px;
-            border-left: 4px solid;
-        }
-
-        .callout-info {
-            background: var(--primary-light);
-            border-color: var(--primary-color);
-            color: #1e3a8a;
-        }
-
-        .callout-warning {
-            background: var(--warning-bg);
-            border-color: var(--warning-color);
-            color: #78350f;
-        }
-
-        .callout-danger {
-            background: var(--danger-bg);
-            border-color: var(--danger-color);
-            color: #7f1d1d;
-        }
-
-        .callout-note {
-            background: var(--purple-bg);
-            border-color: var(--purple-color);
-            color: #4c1d95;
-        }
-
-        .callout-header {
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 6px;
-        }
-
-        /* Formula Box */
-        .formula-box {
-            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-            color: #ffffff;
-            border-radius: 8px;
-            padding: 18px 24px;
-            margin: 18px 0;
-            font-family: 'JetBrains Mono', monospace;
-            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
-        }
-
-        .formula-title {
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: #94a3b8;
-            margin-bottom: 8px;
-        }
-
-        .formula-content {
-            font-size: 16px;
-            font-weight: 600;
-            color: #38bdf8;
-            overflow-x: auto;
-        }
-
-        /* Example / Provision Boxes */
-        .example-box {
-            background: #f8fafc;
-            border: 1px dashed #cbd5e1;
-            border-radius: 8px;
-            padding: 16px;
-            margin: 16px 0;
-            font-size: 14px;
-        }
-
-        .example-title {
-            font-weight: 700;
-            color: var(--secondary-color);
-            margin-bottom: 8px;
-        }
-
-        /* Data Tables */
-        .table-container {
-            overflow-x: auto;
-            margin: 20px 0;
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            background: #ffffff;
-        }
-
-        .data-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 14px;
-            text-align: left;
-        }
-
-        .data-table thead th {
-            background: #f8fafc;
-            color: var(--secondary-color);
-            font-weight: 700;
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
-        }
-
-        .data-table tbody td {
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--border-color);
-            vertical-align: top;
-        }
-
-        .data-table tbody tr:last-child td {
-            border-bottom: none;
-        }
-
-        .data-table tbody tr:hover {
-            background: #f8fafc;
-        }
-
-        .highlight-row {
-            background: #eff6ff !important;
-            font-weight: 600;
-        }
-
-        /* Lists */
-        .styled-list {
-            padding-left: 20px;
-            margin: 12px 0;
-        }
-
-        .styled-list li {
-            margin-bottom: 6px;
-        }
-
-        /* Badges */
-        .badge {
-            display: inline-block;
-            font-size: 11.5px;
-            font-weight: 600;
-            padding: 3px 8px;
-            border-radius: 4px;
-        }
-
-        .badge-primary {
-            background: var(--primary-light);
-            color: var(--primary-color);
-        }
-
-        .badge-success {
-            background: var(--success-bg);
-            color: var(--success-color);
-        }
-
-        .badge-warning {
-            background: var(--warning-bg);
-            color: #b45309;
-        }
-
-        .badge-danger {
-            background: var(--danger-bg);
-            color: var(--danger-color);
-        }
-
-        /* Illustrations & TYK Cards */
-        .illustration-card,
-        .tyk-card {
-            background: #ffffff;
-            border: 1px solid var(--border-color);
-            border-radius: 10px;
-            margin: 24px 0;
-            overflow: hidden;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
-            scroll-margin-top: 80px;
-        }
-
-        .illustration-header,
-        .tyk-header {
-            background: #f8fafc;
-            border-bottom: 1px solid var(--border-color);
-            padding: 14px 20px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .ill-badge,
-        .tyk-number {
-            font-size: 12px;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 6px;
-            background: #1e293b;
-            color: #ffffff;
-        }
-
-        .ill-title,
-        .tyk-title {
-            font-size: 16px;
-            font-weight: 700;
-            color: var(--secondary-color);
-            margin: 0;
-        }
-
-        .ill-body,
-        .tyk-body {
-            padding: 24px;
-        }
-
-        .ill-question,
-        .tyk-question {
-            background: var(--bg-color);
-            border-left: 3px solid var(--primary-color);
-            padding: 16px 20px;
-            border-radius: 0 8px 8px 0;
-            margin-bottom: 20px;
-            font-size: 14.5px;
-        }
-
-        .ill-solution,
-        .tyk-solution {
-            font-size: 14.5px;
-        }
-
-        .solution-heading {
-            font-weight: 700;
-            color: var(--secondary-color);
-            font-size: 15px;
-            margin-bottom: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .note-box {
-            background: #fffbeb;
-            border: 1px solid #fef3c7;
-            border-radius: 6px;
-            padding: 12px 16px;
-            font-size: 13.5px;
-            color: #92400e;
-        }
-
-        /* Footer Nav */
-        .page-footer {
-            margin-top: 48px;
-            padding-top: 24px;
-            border-top: 1px solid var(--border-color);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 16px;
-        }
-
-        .footer-nav-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 10px 18px;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: #ffffff;
-            color: var(--secondary-color);
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 14px;
-            transition: all 0.2s;
-        }
-
-        .footer-nav-btn:hover {
-            border-color: var(--primary-color);
-            color: var(--primary-color);
-            background: var(--primary-light);
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-        #scroll-progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: rgba(226, 232, 240, 0.6);
-            z-index: 9999;
-            backdrop-filter: blur(2px);
-        }
-
-        #scroll-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-            border-radius: 0 2px 2px 0;
-            transition: width 0.1s linear;
-            box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
+    <link rel="stylesheet" href="dt_book.css">
 </head>
 
 <body>
-
-    <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-
-    <!-- Top Navigation Bar -->
-    <header class="topbar">
-        <a href="../../../../index.html" class="brand-wrapper">
-            <div class="brand-logo">C</div>
-            <div class="brand-text">
-                <h1>Calcium Notes</h1>
-                <span>CA Final Direct Tax &bull; Income-tax Act, 2025</span>
-            </div>
-        </a>
-        <nav class="topbar-nav">
-            <a href="../../notes/dtnotes.html" class="topbar-link">Chapter Index</a>
-            <a href="../../notes/dtsections.html" class="topbar-link">Section Directory</a>
-            <a href="losses_aggregation.html" class="topbar-link">&larr; Chapter 7</a>
-            <a href="assessment_entities.html" class="topbar-link">Chapter 9 &rarr;</a>
-        </nav>
-    </header>
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="deductions_via_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="deductions_via.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-
-    <div class="app-container">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-search">
-                <input type="text" id="sidebarSearchInput" placeholder="Filter sections &amp; topics..."
-                    onkeyup="filterSidebarLinks()">
-            </div>
-
-            <div class="sidebar-nav-group">
-                <div class="sidebar-group-title">8.1 General Provisions</div>
-                <ul class="sidebar-nav">
-                    <li><a href="#sec-overview"><span>General Principles [Sec 122]</span><span
-                                class="sidebar-badge">Theory</span></a></li>
-                </ul>
-            </div>
-
-            <div class="sidebar-nav-group">
-                <div class="sidebar-group-title">8.2 Deductions in Respect of Payments</div>
-                <ul class="sidebar-nav">
-                    <li><a href="#sec-sec123-specified-investments"><span>Specified Assets [Sec 123]</span><span
-                                class="sidebar-badge">80C</span></a></li>
-                    <li><a href="#sec-sec124-nps-contribution"><span>Pension Scheme (NPS) [Sec 124]</span><span
-                                class="sidebar-badge">80CCD</span></a></li>
-                    <li><a href="#sec-sec125-agnipath-scheme"><span>Agnipath Scheme [Sec 125]</span><span
-                                class="sidebar-badge">80CCH</span></a></li>
-                    <li><a href="#sec-sec126-health-insurance"><span>Health Insurance [Sec 126]</span><span
-                                class="sidebar-badge">80D</span></a></li>
-                    <li><a href="#sec-sec127-dependant-disabled"><span>Dependant Disabled [Sec 127]</span><span
-                                class="sidebar-badge">80DD</span></a></li>
-                    <li><a href="#sec-sec128-medical-treatment"><span>Medical Treatment [Sec 128]</span><span
-                                class="sidebar-badge">80DDB</span></a></li>
-                    <li><a href="#sec-sec129-higher-education"><span>Higher Education Loan [Sec 129]</span><span
-                                class="sidebar-badge">80E</span></a></li>
-                    <li><a href="#sec-sec130-house-property-loan"><span>Housing Loan Interest [Sec 130]</span><span
-                                class="sidebar-badge">80EE</span></a></li>
-                    <li><a href="#sec-sec131-affordable-housing"><span>Affordable Housing [Sec 131]</span><span
-                                class="sidebar-badge">80EEA</span></a></li>
-                    <li><a href="#sec-sec132-electric-vehicle"><span>Electric Vehicle [Sec 132]</span><span
-                                class="sidebar-badge">80EEB</span></a></li>
-                    <li><a href="#sec-sec133-donations-charitable"><span>Donations (80G) [Sec 133]</span><span
-                                class="sidebar-badge">80G</span></a></li>
-                    <li><a href="#sec-sec134-rent-paid"><span>Rent Paid [Sec 134]</span><span
-                                class="sidebar-badge">80GG</span></a></li>
-                    <li><a href="#sec-sec135-scientific-donations"><span>Scientific Research [Sec 135]</span><span
-                                class="sidebar-badge">80GGA</span></a></li>
-                    <li><a href="#sec-sec136-political-company"><span>Political (Company) [Sec 136]</span><span
-                                class="sidebar-badge">80GGB</span></a></li>
-                    <li><a href="#sec-sec137-political-person"><span>Political (Person) [Sec 137]</span><span
-                                class="sidebar-badge">80GGC</span></a></li>
-                </ul>
-            </div>
-
-            <div class="sidebar-nav-group">
-                <div class="sidebar-group-title">8.3 Deductions in Respect of Incomes</div>
-                <ul class="sidebar-nav">
-                    <li><a href="#sec-sec138-infrastructure"><span>Infrastructure Profits [Sec 138]</span><span
-                                class="sidebar-badge">80-IA</span></a></li>
-                    <li><a href="#sec-sec139-telecom"><span>Telecom Undertakings [Sec 139]</span><span
-                                class="sidebar-badge">80-IA</span></a></li>
-                    <li><a href="#sec-sec140-startups"><span>Eligible Start-ups [Sec 140]</span><span
-                                class="sidebar-badge">80-IAC</span></a></li>
-                    <li><a href="#sec-sec141-industrial-undertakings"><span>Industrial Undertakings [Sec
-                                141]</span><span class="sidebar-badge">80-IB</span></a></li>
-                    <li><a href="#sec-sec142-housing-projects"><span>Housing Projects [Sec 142]</span><span
-                                class="sidebar-badge">80-IBA</span></a></li>
-                    <li><a href="#sec-sec143-special-category-states"><span>Special Category States [Sec
-                                143]</span><span class="sidebar-badge">80-IC/IE</span></a></li>
-                    <li><a href="#sec-sec144-sez-undertakings"><span>SEZ Undertakings [Sec 144]</span><span
-                                class="sidebar-badge">80-IAB</span></a></li>
-                    <li><a href="#sec-sec145-biodegradable-waste"><span>Bio-degradable Waste [Sec 145]</span><span
-                                class="sidebar-badge">80JJA</span></a></li>
-                    <li><a href="#sec-sec146-employment-cost"><span>Employment Cost [Sec 146]</span><span
-                                class="sidebar-badge">80JJAA</span></a></li>
-                    <li><a href="#sec-sec147-ifsc-units"><span>Offshore &amp; IFSC [Sec 147]</span><span
-                                class="sidebar-badge">80LA</span></a></li>
-                    <li><a href="#sec-sec148-intercorporate-dividends"><span>Inter-Corporate Div [Sec 148]</span><span
-                                class="sidebar-badge">80M</span></a></li>
-                    <li><a href="#sec-sec149-cooperative-societies"><span>Co-operative Societies [Sec 149]</span><span
-                                class="sidebar-badge">80P</span></a></li>
-                    <li><a href="#sec-sec150-federal-cooperatives"><span>Federal Co-operatives [Sec 150]</span><span
-                                class="sidebar-badge">80PA</span></a></li>
-                    <li><a href="#sec-sec151-royalty-authors"><span>Royalty of Authors [Sec 151]</span><span
-                                class="sidebar-badge">80QQB</span></a></li>
-                    <li><a href="#sec-sec152-royalty-patents"><span>Royalty on Patents [Sec 152]</span><span
-                                class="sidebar-badge">80RRB</span></a></li>
-                </ul>
-            </div>
-
-            <div class="sidebar-nav-group">
-                <div class="sidebar-group-title">8.4 Other Incomes &amp; Other Deductions</div>
-                <ul class="sidebar-nav">
-                    <li><a href="#sec-sec153-deposit-interest"><span>Deposit Interest [Sec 153]</span><span
-                                class="sidebar-badge">80TTA/B</span></a></li>
-                    <li><a href="#sec-sec154-disabled-person"><span>Person with Disability [Sec 154]</span><span
-                                class="sidebar-badge">80U</span></a></li>
-                    <li><a href="#sec-default-regime-eligibility"><span>Default Regime Eligibility</span><span
-                                class="sidebar-badge">Sec 202</span></a></li>
-                </ul>
-            </div>
-
-            <div class="sidebar-nav-group">
-                <div class="sidebar-group-title">ICAI Illustrations (1 to 19)</div>
-                <ul class="sidebar-nav">
-                    <li><a href="#ill-1"><span>Illustration 1: Sec 122 Ceiling</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-2"><span>Illustration 2: Sec 123 Eligible Pay</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-3"><span>Illustration 3: LIC Premium Caps</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-4"><span>Illustration 4: Tuition Fees Limit</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-5"><span>Illustration 5: Housing Loan Repay</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-6"><span>Illustration 6: Sec 124 NPS Salary</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-7"><span>Illustration 7: Sec 124(1B) Tier-I</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-8"><span>Illustration 8: Sec 126 Mediclaim</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-9"><span>Illustration 9: Sec 126 Senior Parents</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-10"><span>Illustration 10: Sec 129 Higher Edu</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-11"><span>Illustration 11: Sec 130 Housing Int</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-12"><span>Illustration 12: Sec 132 EV Loan</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-13"><span>Illustration 13: Sec 133 Donations</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-14"><span>Illustration 14: Sec 134 Rent Paid</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-15"><span>Illustration 15: Sec 136 Political</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-16"><span>Illustration 16: Sec 144 SEZ Units</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-17"><span>Illustration 17: Sec 146 New Employ</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-18"><span>Illustration 18: Sec 151 Book Royalty</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                    <li><a href="#ill-19"><span>Illustration 19: Sec 153 Deposit Int</span><span
-                                class="sidebar-badge">Practice</span></a></li>
-                </ul>
-            </div>
-
-            <div class="sidebar-nav-group">
-                <div class="sidebar-group-title">Practical Case Studies (TYK)</div>
-                <ul class="sidebar-nav">
-                    <li><a href="#tyk-q1"><span>TYK 1: Mr. Srinivasan Portfolio</span><span
-                                class="sidebar-badge">Case</span></a></li>
-                    <li><a href="#tyk-q2"><span>TYK 2: X Ltd. Windmill Power Loss</span><span
-                                class="sidebar-badge">Case</span></a></li>
-                    <li><a href="#tyk-q3"><span>TYK 3: Mr. A, B &amp; C Multi-Assessee</span><span
-                                class="sidebar-badge">Case</span></a></li>
-                    <li><a href="#tyk-q4"><span>TYK 4: Navi Ltd Industrial Units</span><span
-                                class="sidebar-badge">Case</span></a></li>
-                    <li><a href="#tyk-q5"><span>TYK 5: PQR Co-op Bank Interest</span><span
-                                class="sidebar-badge">Case</span></a></li>
-                </ul>
-            </div>
-
-            <div class="sidebar-nav-group">
-                <div class="sidebar-group-title">Summary &amp; Cross-Reference</div>
-                <ul class="sidebar-nav">
-                    <li><a href="#sec-master-table"><span>Master 1961 vs 2025 Matrix</span><span
-                                class="sidebar-badge">Matrix</span></a></li>
-                </ul>
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="content">
-            <!-- Content Header -->
-            <div class="content-header">
-                <div class="chapter-pill">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-                        <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                        </polygon>
-                    </svg>
-                    Income-tax Act, 2025 &bull; Tax Year 2026-27 &bull; AY 2027-28
-                </div>
-                <h1 class="chapter-title">Chapter 8: Deductions from Gross Total Income</h1>
-                <p class="chapter-desc">
-                    Comprehensive CA Final Direct Tax notes covering Chapter VIII (Sections 122 to 154) of the
-                    Income-tax Act, 2025 (formerly Chapter VI-A, Sections 80C to 80U of the 1961 Act). Explains general
-                    statutory rules, payment-based deductions (Sections 123 to 137), profit-linked incentives (Sections
-                    138 to 152), other income deductions (Sections 153 & 154), default tax regime (Section 202)
-                    eligibility matrix, all 19 ICAI Illustrations and all 5 Test Your Knowledge practical questions.
-                </p>
-            </div>
-            <!-- ==========================================
-                 SECTION 8.1: GENERAL PROVISIONS [SEC 122]
-                 ========================================== -->
-            <section id="sec-overview" class="doc-section">
+        <h1 class="chapter-title">Calcium Notes</h1>
+        <div class="chapter-subtitle-book">Module 1 &bull; Substantive Tax &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">Income-tax Act, 2025 &bull; Tax Year 2026-27 &bull; AY 2027-28 Chapter 8: Deductions from Gross Total Income Comprehensive CA Final Direct Tax notes covering Chapter VIII (Sections 122 to 154) of the Income-tax Act, 2025 (formerly Chapter VI-A, Sections 80C to 80U of the 1961 Act). Explains general statutory rules, payment-based deductions (Sections 123 to 137), profit-linked incentives (Sections 138 to 152), other income deductions (Sections 153 & 154), default tax regime (Section 202) eligibility matrix, all 19 ICAI Illustrations and all 5 Test Your Knowledge practical questions.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Section 80JJAA Additional Employee Cost Deduction Gate (30% x 3 Years)</strong> <span class="sec-pill">Available Even Under 115BAA/BAC!</span></li><li><strong>Section 80M Inter-Corporate Dividend Cascading Elimination</strong> <span class="sec-pill">Available Under 115BAA/BAB Too!</span></li><li><strong>Section 80G Donation Deduction Classification Funnel</strong> <span class="sec-pill">Max Rs.2,000 Cash Cap!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (19 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-overview" class="index-link">
+                    <span>8.1 General Provisions Governing Deductions [Section 122]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec123-specified-investments" class="index-link">
+                    <span>8.2 Deduction in Respect of Investment in Specified Assets [Section 123]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec124-nps-contribution" class="index-link">
+                    <span>8.2B Contribution to National Pension System (NPS) [Section 124]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec125-agnipath-scheme" class="index-link">
+                    <span>8.2C Contribution to Agnipath Scheme [Section 125]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec126-health-insurance" class="index-link">
+                    <span>8.2D Deduction for Health Insurance Premium [Section 126]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec127-dependant-disabled" class="index-link">
+                    <span>8.2E Maintenance &amp; Medical Treatment of a Dependant Disabled [Section 127]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec128-medical-treatment" class="index-link">
+                    <span>8.2F Deduction for Medical Treatment of Specified Diseases [Section 128]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec129-higher-education" class="index-link">
+                    <span>8.2G Interest on Loan Taken for Higher Education [Section 129]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec130-house-property-loan" class="index-link">
+                    <span>8.2H Interest on Loans for Acquisition of Residential Property [Sections 130 &amp; 131]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec132-electric-vehicle" class="index-link">
+                    <span>8.2I Interest on Loan for Purchase of Electric Vehicle (EV) [Section 132]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec133-donations-charitable" class="index-link">
+                    <span>8.2J Donations to Certain Funds &amp; Charitable Institutions [Section 133]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec134-rent-paid" class="index-link">
+                    <span>8.2K Deduction for House Rent Paid [Section 134]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec135-scientific-donations" class="index-link">
+                    <span>8.2L Scientific Research &amp; Political Party Contributions [Sections 135 to 137]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec138-infrastructure" class="index-link">
+                    <span>8.3 Deductions in Respect of Certain Incomes (Profit-Linked Tax Holidays)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 11</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec153-deposit-interest" class="index-link">
+                    <span>8.4 Deduction for Interest on Deposits [Section 153]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 12</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec154-disabled-person" class="index-link">
+                    <span>8.5 Deduction in Case of a Person with Disability [Section 154]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 12</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-default-regime-eligibility" class="index-link">
+                    <span>8.6 Default Tax Regime [Section 202(1)]: Allowed vs Disallowed Deductions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 13</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>Test Your Knowledge: Practical Comprehensive Problems</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 14</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-master-table" class="index-link">
+                    <span>8.8 Master Statutory Matrix: Chapter VIII (Income-tax Act, 2025 vs 1961 Act)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 15</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>8.1 General Provisions Governing Deductions [Section 122]</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-overview" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-theory">Statutory Framework</span>
                     <h2 class="section-title">8.1 General Provisions Governing Deductions [Section 122]</h2>
@@ -1180,8 +195,8 @@
                 <div class="formula-box">
                     <div class="formula-title">Computation of Total Income</div>
                     <div class="formula-content">
-                        $$\text{Total Income} = \text{Gross Total Income (GTI)} - \sum \text{Deductions under Chapter
-                        VIII (Sections 122 to 154)}$$
+                        <div class="formula-box">Total Income = Gross Total Income (GTI) - &Sigma; Deductions under Chapter
+                        VIII (Sections 122 to 154)</div>
                     </div>
                 </div>
 
@@ -1331,11 +346,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 15</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 8.2: PAYMENT DEDUCTIONS - SEC 123
-                 ========================================== -->
-            <section id="sec-sec123-specified-investments" class="doc-section">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>8.2 Deduction in Respect of Investment in Specified Assets [Se...</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-sec123-specified-investments" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 123</span>
                     <h2 class="section-title">8.2 Deduction in Respect of Investment in Specified Assets [Section 123]
@@ -1792,10 +814,18 @@
                     </div>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 8.2 (CONT.): NPS [SECTION 124]
-                 ========================================== -->
-            <section id="sec-sec124-nps-contribution" class="doc-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 15</span>
+        </div>
+    </div>
+
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>8.2B Contribution to National Pension System (NPS) [Section 124]</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-sec124-nps-contribution" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 124</span>
                     <h2 class="section-title">8.2B Contribution to National Pension System (NPS) [Section 124]</h2>
@@ -1876,8 +906,8 @@
                 <div class="card card-purple" style="margin:16px 0;">
                     <h3 class="card-title">Salary Definition for Section 124</h3>
                     <p style="font-size:14px;">
-                        $$\text{Salary} = \text{Basic Salary} + \text{Dearness Allowance (if terms of employment so
-                        provide, i.e. forming part of retirement benefits)}$$
+                        <div class="formula-box">Salary = Basic Salary + Dearness Allowance (if terms of employment so
+                        provide, i.e. forming part of retirement benefits)</div>
                     </p>
                     <p style="font-size:13.5px; color:var(--text-muted); margin-top:4px;">
                         All other allowances, bonuses, commissions (even fixed turnover commission), and perquisites are
@@ -1939,10 +969,10 @@
                             <div class="formula-box" style="margin:10px 0;">
                                 <div class="formula-title">Computation of Relevant Salary for Section 124</div>
                                 <div class="formula-content">
-                                    $$\text{Basic Salary} = ₹1,00,000 \times 12 = ₹12,00,000$$
-                                    $$\text{DA forming part} = 50\% \text{ of } (40\% \text{ of } ₹12,00,000) =
-                                    ₹2,40,000$$
-                                    $$\text{Salary for Section 124} = ₹12,00,000 + ₹2,40,000 = ₹14,40,000$$
+                                    <div class="formula-box">Basic Salary = ₹1,00,000 &times; 12 = ₹12,00,000</div>
+                                    <div class="formula-box">DA forming part = 50% of (40% of ₹12,00,000) =
+                                    ₹2,40,000</div>
+                                    <div class="formula-box">Salary for Section 124 = ₹12,00,000 + ₹2,40,000 = ₹14,40,000</div>
                                 </div>
                             </div>
 
@@ -2087,11 +1117,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 15</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 8.2 (CONT.): AGNIPATH [SECTION 125]
-                 ========================================== -->
-            <section id="sec-sec125-agnipath-scheme" class="doc-section">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>8.2C Contribution to Agnipath Scheme [Section 125]</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-sec125-agnipath-scheme" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 125</span>
                     <h2 class="section-title">8.2C Contribution to Agnipath Scheme [Section 125]</h2>
@@ -2157,11 +1194,18 @@
                     </p>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 15</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 8.2 (CONT.): HEALTH INSURANCE [SEC 126]
-                 ========================================== -->
-            <section id="sec-sec126-health-insurance" class="doc-section">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>8.2D Deduction for Health Insurance Premium [Section 126]</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-sec126-health-insurance" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 126</span>
                     <h2 class="section-title">8.2D Deduction for Health Insurance Premium [Section 126]</h2>
@@ -2250,8 +1294,8 @@
                                 health insurance policy</em>.</li>
                         <li><strong>Lump-Sum Multi-Year Premium [Section 126(8)(b)]:</strong> Where premium is paid in
                             lump sum for more than 1 year, deduction allowed each relevant tax year equals:
-                            $$\text{Deduction per year} = \frac{\text{Lump-Sum Premium Paid}}{\text{Total Number of
-                            Relevant Tax Years}}$$
+                            <div class="formula-box">Deduction per year = <span class="formula-frac"><span class="formula-num">Lump-Sum Premium Paid</span><span class="formula-den">Total Number of
+                            Relevant Tax Years</span></span></div>
                         </li>
                         <li><strong>HUF Deduction:</strong> Allowed up to <strong>₹25,000</strong> (or
                             <strong>₹50,000</strong> if any member is a senior citizen) for premium paid or medical
@@ -2450,11 +1494,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 15</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 8.2 (CONT.): DEPENDANT DISABLED [SEC 127]
-                 ========================================== -->
-            <section id="sec-sec127-dependant-disabled" class="doc-section">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>8.2E Maintenance &amp; Medical Treatment of a Dependant Disabl...</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-sec127-dependant-disabled" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 127</span>
                     <h2 class="section-title">8.2E Maintenance &amp; Medical Treatment of a Dependant Disabled [Section
@@ -2514,11 +1565,8 @@
                     </ul>
                 </div>
             </section>
-
-            <!-- ==========================================
-                 SECTION 8.2 (CONT.): MEDICAL TREATMENT [SEC 128]
-                 ========================================== -->
-            <section id="sec-sec128-medical-treatment" class="doc-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec128-medical-treatment" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 128</span>
                     <h2 class="section-title">8.2F Deduction for Medical Treatment of Specified Diseases [Section 128]
@@ -2581,15 +1629,13 @@
                         for the medical treatment of the person.
                     </p>
                     <div class="formula-box" style="margin-top:8px;">
-                        $$\text{Eligible Deduction} = \min(\text{Actual Expenditure}, \text{₹40,000 or ₹1,00,000}) -
-                        \text{Insurance / Employer Reimbursement}$$
+                        <div class="formula-box">Eligible Deduction = min(Actual Expenditure, ₹40,000 or ₹1,00,000) -
+                        Insurance / Employer Reimbursement</div>
                     </div>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 8.2 (CONT.): HIGHER EDUCATION [SEC 129]
-                 ========================================== -->
-            <section id="sec-sec129-higher-education" class="doc-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec129-higher-education" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 129</span>
                     <h2 class="section-title">8.2G Interest on Loan Taken for Higher Education [Section 129]</h2>
@@ -2701,18 +1747,25 @@
                             <div class="formula-box" style="margin-top:10px;">
                                 <div class="formula-title">Total Deduction Allowable u/s 129</div>
                                 <div class="formula-content">
-                                    $$\text{Total Deduction} = ₹20,000 + ₹40,000 + ₹18,000 = ₹78,000$$
+                                    <div class="formula-box">Total Deduction = ₹20,000 + ₹40,000 + ₹18,000 = ₹78,000</div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 15</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 8.2 (CONT.): HOUSING LOANS [SEC 130 & 131]
-                 ========================================== -->
-            <section id="sec-sec130-house-property-loan" class="doc-section">
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>8.2H Interest on Loans for Acquisition of Residential Property...</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-sec130-house-property-loan" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 130 &amp; 131</span>
                     <h2 class="section-title">8.2H Interest on Loans for Acquisition of Residential Property [Sections
@@ -2831,11 +1884,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 7 of 15</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 8.2 (CONT.): ELECTRIC VEHICLE [SEC 132]
-                 ========================================== -->
-            <section id="sec-sec132-electric-vehicle" class="doc-section">
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>8.2I Interest on Loan for Purchase of Electric Vehicle (EV) [S...</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-sec132-electric-vehicle" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 132</span>
                     <h2 class="section-title">8.2I Interest on Loan for Purchase of Electric Vehicle (EV) [Section 132]
@@ -3000,15 +2060,35 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 8 of 15</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 8.2 (CONT.): DONATIONS [SEC 133]
-                 ========================================== -->
-            <section id="sec-sec133-donations-charitable" class="doc-section">
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>8.2J Donations to Certain Funds &amp; Charitable Institutions ...</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-sec133-donations-charitable" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 133</span>
                     <h2 class="section-title">8.2J Donations to Certain Funds &amp; Charitable Institutions [Section
                         133]</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Section 80G Donation Deduction Classification Funnel</span><span class="fc-sec-badge">Max Rs.2,000 Cash Cap!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">Check Mode of Payment<small>Cash <strong>&gt; Rs. 2,000 = ZERO 80G Deduction!</strong></small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">100% No Limit (e.g. PMNRF, PM CARES)<small>Full deduction without cap</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-warn">Qualifying Limit Funds (e.g. Family Plan / Temples)<small>Ceiling = <strong>10% of Adjusted GTI</strong> (Exclude LTCG/111A/VI-A!)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">Apply 100% or 50% on Adjusted Cap<small>Allocate 100%-eligible Qualifying funds BEFORE 50%-eligible!</small></div>
+  </div>
+</div>
+
                     <div class="section-meta">
                         <span>Corresponding 1961 Act: Section 80G</span>
                         <span>&bull;</span>
@@ -3077,9 +2157,9 @@
                 <div class="formula-box">
                     <div class="formula-title">Computation of Qualifying Limit &amp; Adjusted Gross Total Income</div>
                     <div class="formula-content">
-                        $$\text{Qualifying Limit} = 10\% \text{ of Adjusted Gross Total Income}$$
-                        $$\text{Adjusted GTI} = \text{GTI} - \text{LTCG (u/s 197 & 198)} - \text{STCG on Equities (u/s
-                        196)} - \sum \text{Other Ch VIII Deductions (except Sec 133)}$$
+                        <div class="formula-box">Qualifying Limit = 10% of Adjusted Gross Total Income</div>
+                        <div class="formula-box">Adjusted GTI = GTI - LTCG (u/s 197 & 198) - STCG on Equities (u/s
+                        196) - &Sigma; Other Ch VIII Deductions (except Sec 133)</div>
                     </div>
                 </div>
 
@@ -3185,11 +2265,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 9 of 15</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 8.2 (CONT.): RENT PAID [SEC 134]
-                 ========================================== -->
-            <section id="sec-sec134-rent-paid" class="doc-section">
+    <div class="book-page" id="page-10">
+        <div class="book-header">
+            <span>8.2K Deduction for House Rent Paid [Section 134]</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-sec134-rent-paid" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 134</span>
                     <h2 class="section-title">8.2K Deduction for House Rent Paid [Section 134]</h2>
@@ -3258,18 +2345,15 @@
                             <div class="formula-box" style="margin-top:8px;">
                                 <div class="formula-title">Deduction Allowable u/s 134</div>
                                 <div class="formula-content">
-                                    $$\text{Least of (i), (ii), (iii)} = ₹60,000$$
+                                    <div class="formula-box">Least of (i), (ii), (iii) = ₹60,000</div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
-
-            <!-- ==========================================
-                 SECTION 8.2 (CONT.): POLITICAL & SCIENTIFIC [SECS 135-137]
-                 ========================================== -->
-            <section id="sec-sec135-scientific-donations" class="doc-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec135-scientific-donations" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Sections 135, 136 &amp; 137</span>
                     <h2 class="section-title">8.2L Scientific Research &amp; Political Party Contributions [Sections 135
@@ -3352,17 +2436,25 @@
                             <div class="formula-box" style="margin-top:8px;">
                                 <div class="formula-title">Total Deduction Allowable to Sky Ltd. u/s 136</div>
                                 <div class="formula-content">
-                                    $$\text{Total Deduction} = ₹3,50,000 + ₹52,000 = ₹4,02,000$$
+                                    <div class="formula-box">Total Deduction = ₹3,50,000 + ₹52,000 = ₹4,02,000</div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 8.3: PROFIT-LINKED INCENTIVES
-                 ========================================== -->
-            <section id="sec-sec138-infrastructure" class="doc-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 10 of 15</span>
+        </div>
+    </div>
+
+    <div class="book-page" id="page-11">
+        <div class="book-header">
+            <span>8.3 Deductions in Respect of Certain Incomes (Profit-Linked Ta...</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-sec138-infrastructure" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Part C &bull; Section 138 to 152</span>
                     <h2 class="section-title">8.3 Deductions in Respect of Certain Incomes (Profit-Linked Tax Holidays)
@@ -3545,10 +2637,10 @@
                             <div class="formula-box">
                                 <div class="formula-title">Section 144 Deduction Formula</div>
                                 <div class="formula-content">
-                                    $$\text{Eligible Export Profit} = \text{Profit of SEZ Unit} \times
-                                    \frac{\text{Export Turnover of SEZ Unit}}{\text{Total Turnover of SEZ Unit}}$$
-                                    $$\text{Eligible Profit} = ₹45,00,000 \times \frac{₹60,00,000}{₹1,20,00,000} =
-                                    ₹22,50,000$$
+                                    <div class="formula-box">Eligible Export Profit = Profit of SEZ Unit &times;
+                                    <span class="formula-frac"><span class="formula-num">Export Turnover of SEZ Unit</span><span class="formula-den">Total Turnover of SEZ Unit</span></span></div>
+                                    <div class="formula-box">Eligible Profit = ₹45,00,000 &times; <span class="formula-frac"><span class="formula-num">₹60,00,000</span><span class="formula-den">₹1,20,00,000</span></span> =
+                                    ₹22,50,000</div>
                                 </div>
                             </div>
                             <p style="margin-top:10px;">
@@ -3891,10 +2983,18 @@
                     </div>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 8.4: DEPOSIT INTEREST [SEC 153]
-                 ========================================== -->
-            <section id="sec-sec153-deposit-interest" class="doc-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 11 of 15</span>
+        </div>
+    </div>
+
+    <div class="book-page" id="page-12">
+        <div class="book-header">
+            <span>8.4 Deduction for Interest on Deposits [Section 153]</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-sec153-deposit-interest" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 153</span>
                     <h2 class="section-title">8.4 Deduction for Interest on Deposits [Section 153]</h2>
@@ -4085,11 +3185,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ==========================================
-                 SECTION 8.5: DISABLED PERSON [SEC 154]
-                 ========================================== -->
-            <section id="sec-sec154-disabled-person" class="doc-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec154-disabled-person" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 154</span>
                     <h2 class="section-title">8.5 Deduction in Case of a Person with Disability [Section 154]</h2>
@@ -4156,15 +3253,43 @@
                     </ul>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 12 of 15</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 8.6: DEFAULT REGIME MATRIX [SEC 202]
-                 ========================================== -->
-            <section id="sec-default-regime-eligibility" class="doc-section">
+    <div class="book-page" id="page-13">
+        <div class="book-header">
+            <span>8.6 Default Tax Regime [Section 202(1)]: Allowed vs Disallowed...</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-default-regime-eligibility" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-matrix">Regime Matrix</span>
                     <h2 class="section-title">8.6 Default Tax Regime [Section 202(1)]: Allowed vs Disallowed Deductions
                     </h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Section 80M Inter-Corporate Dividend Cascading Elimination</span><span class="fc-sec-badge">Available Under 115BAA/BAB Too!</span></div>
+  <div class="fc-calc">
+    <div class="fc-calc-row fc-calc-add"><span class="fc-calc-op">1</span><span>Gross Dividend Received by Domestic Co. from Any Other Domestic / Foreign Co. / Business Trust</span><span class="fc-calc-note">Included in GTI</span></div>
+    <div class="fc-calc-row fc-calc-add"><span class="fc-calc-op">2</span><span>Dividend Distributed by Assessee Domestic Co. on or before Due Date (1 Month Prior to 139(1) Filing Due Date)</span><span class="fc-calc-note">Distribution Test</span></div>
+    <div class="fc-calc-row fc-calc-total"><span class="fc-calc-op">=</span><span>DEDUCTION u/s 80M = LOWER OF (1) Net Dividend Received vs (2) Dividend Distributed!</span><span class="fc-calc-note">Prevents Double Dividend Tax</span></div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Section 80JJAA Additional Employee Cost Deduction Gate (30% x 3 Years)</span><span class="fc-sec-badge">Available Even Under 115BAA/BAC!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Do New Regular Employees Meet Salary &amp; 240/150-Day Employment Thresholds?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">ELIGIBLE -> 30% FOR 3 ASSESSMENT YEARS!</span><br>&bull; Salary &lt;= <strong>Rs. 25,000/month</strong> paid by banking channel.<br>&bull; Employed &gt;= <strong>240 Days</strong> in PY (<strong>150 Days</strong> for Apparel, Footwear, Leather!).<br>&bull; File Form <strong>10DA</strong> 1 month prior to 139(1).</div>
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">JOINED LATE (< 240/150 DAYS THIS PY)?</span><br>If employed &gt;= 240/150 days in the <strong>NEXT PY</strong> &rarr; Deemed employed in next PY, so full 3-yr benefit starts next PY!</div>
+    </div>
+  </div>
+</div>
+
                     <div class="section-meta">
                         <span>Section 202 of Income-tax Act, 2025</span>
                         <span>&bull;</span>
@@ -4303,10 +3428,18 @@
                     </table>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 8.7: TEST YOUR KNOWLEDGE
-                 ========================================== -->
-            <section id="sec-tyk" class="doc-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 13 of 15</span>
+        </div>
+    </div>
+
+    <div class="book-page" id="page-14">
+        <div class="book-header">
+            <span>Test Your Knowledge: Practical Comprehensive Problems</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-tyk" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-practical">Practical Examination Focus</span>
                     <h2 class="section-title">Test Your Knowledge: Practical Comprehensive Problems</h2>
@@ -4816,10 +3949,18 @@
                     </div>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 8.8: MASTER COMPARISON MATRIX
-                 ========================================== -->
-            <section id="sec-master-table" class="doc-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 14 of 15</span>
+        </div>
+    </div>
+
+    <div class="book-page" id="page-15">
+        <div class="book-header">
+            <span>8.8 Master Statutory Matrix: Chapter VIII (Income-tax Act, 202...</span>
+            <span>Ch 8 &bull; Chapter VI-A Deductions</span>
+        </div>
+        <section id="sec-master-table" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-matrix">Comparative Matrix</span>
                     <h2 class="section-title">8.8 Master Statutory Matrix: Chapter VIII (Income-tax Act, 2025 vs 1961
@@ -5106,68 +4247,16 @@
                     </table>
                 </div>
             </section>
-
-            <!-- Page Navigation Footer -->
-            <footer class="page-footer">
-                <div>
-                    <a href="losses_aggregation.html" class="footer-nav-btn">
-                        <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
-                            </path>
-                        </svg>
-                        <span>Previous: Chapter 7 &mdash; Set-off &amp; Carry Forward of Losses</span>
-                    </a>
-                </div>
-                <div>
-                    <span style="font-weight: 600; color: var(--slate-700);">Calcium DT Notes &bull; CA Final</span>
-                </div>
-                <div>
-                    <a href="assessment_entities.html" class="footer-nav-btn">
-                        <span>Next: Chapter 9 &mdash; Assessment of Various Entities</span>
-                        <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
-                            </path>
-                        </svg>
-                    </a>
-                </div>
-            </footer>
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 15 of 15</span>
+        </div>
     </div>
-
-    <!-- Client-Side Search & Filter Script -->
-    <script>
-        function filterSidebarLinks() {
-            var input = document.getElementById('sidebarSearchInput');
-            var filter = input.value.toLowerCase();
-            var links = document.querySelectorAll('.sidebar-nav li');
-
-            links.forEach(function (item) {
-                var text = item.textContent || item.innerText;
-                if (text.toLowerCase().indexOf(filter) > -1) {
-                    item.style.display = "";
-                } else {
-                    item.style.display = "none";
-                }
-            });
-        }
-    </script>
-    <!-- ═══ SCROLL PROGRESS BAR SCRIPT ═══ -->
-    <script>
-        (function () {
-            const bar = document.getElementById('scroll-progress-bar');
-            if (!bar) return;
-            function updateProgress() {
-                const scrollTop = window.scrollY || document.documentElement.scrollTop;
-                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-                const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-                bar.style.width = Math.min(pct, 100) + '%';
-            }
-            window.addEventListener('scroll', updateProgress, { passive: true });
-            window.addEventListener('resize', updateProgress, { passive: true });
-            updateProgress();
-        })();
-    </script>
-
+    <div class="chapter-nav-row">
+        <a href="losses_aggregation.html" class="chapter-nav-btn">&larr; Prev: Ch 7 &bull; Set-Off &amp; Carry Forward</a>
+        <a href="assessment_entities.html" class="chapter-nav-btn">Next: Ch 9 &bull; MAT, AMT &amp; Entities &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
 
 </html>

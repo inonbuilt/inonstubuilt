@@ -4,1128 +4,133 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chapter 22: Double Taxation Relief &amp; Foreign Tax Credit | CA Final DT Notes | Calcium Notes</title>
-
-    <!-- Meta tags for SEO -->
     <meta name="description"
         content="Master CA Final Direct Tax Chapter 22: Double Taxation Relief under Section 159 (DTAA / Bilateral Relief), Section 160 (Unilateral Relief), Foreign Tax Credit under Rule 76, Tax Residency Certificate (TRC), and Permanent Establishment concepts.">
     <meta name="keywords"
         content="Double Taxation Relief, DTAA, Section 159, Section 160, Rule 76, Rule 128, FTC, Foreign Tax Credit, Permanent Establishment, PE, Section 90, Section 91, AY 2025-26, AY 2026-27">
     <meta name="author" content="Calcium Notes">
+    <title>Chapter 22: Double Taxation Relief &amp; Foreign Tax Credit | CA Final DT Notes | Calcium Notes</title>
     <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/DT/double_taxation_relief.html">
-
-    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
-    <!-- MathJax for KaTeX math formatting -->
+    <link rel="stylesheet" href="dt_book.css">
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-light: #3b82f6;
-            --primary-dark: #0f172a;
-            --accent: #d97706;
-            --accent-light: #fef3c7;
-            --danger: #dc2626;
-            --danger-light: #fee2e2;
-            --success: #16a34a;
-            --success-light: #dcfce7;
-            --info: #0284c7;
-            --info-light: #e0f2fe;
-            --warning: #ca8a04;
-            --warning-light: #fef9c3;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-500: #64748b;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --border-color: #e2e8f0;
-            --card-bg: #ffffff;
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-            --heading-one-color: #1e3a8a;
-            --subheading-one-color: #0284c7;
-            --text-black: #000000;
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: var(--font-sans);
-            background-color: var(--slate-50);
-            color: var(--slate-800);
-            line-height: 1.75;
-            font-size: 17px;
-            overflow-x: hidden;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-        #scroll-progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: rgba(226, 232, 240, 0.6);
-            z-index: 9999;
-            backdrop-filter: blur(2px);
-        }
-
-        #scroll-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-            border-radius: 0 2px 2px 0;
-            transition: width 0.1s linear;
-            box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-        }
-
-        /* Layout Structure */
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sidebar Styling */
-        .sidebar {
-            width: 310px;
-            background-color: #ffffff;
-            border-right: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
-            height: 100vh;
-            overflow-y: auto;
-            flex-shrink: 0;
-            display: flex;
-            flex-direction: column;
-            z-index: 50;
-        }
-
-        .sidebar-header {
-            padding: 20px;
-            border-bottom: 1px solid var(--border-color);
-            background: linear-gradient(180deg, #ffffff 0%, var(--slate-50) 100%);
-        }
-
-        .sidebar-brand {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 800;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-        }
-
-        .sidebar-brand span {
-            color: var(--accent);
-        }
-
-        .sidebar-search {
-            padding: 12px 20px;
-            border-bottom: 1px solid var(--border-color);
-            background-color: var(--slate-50);
-        }
-
-        .sidebar-search-box {
-            position: relative;
-        }
-
-        .sidebar-search-box input {
-            width: 100%;
-            padding: 8px 12px 8px 34px;
-            border: 1px solid var(--slate-200);
-            border-radius: 6px;
-            font-size: 13px;
-            outline: none;
-            transition: border-color 0.2s, box-shadow 0.2s;
-            background: #fff;
-        }
-
-        .sidebar-search-box input:focus {
-            border-color: var(--primary-light);
-            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
-        }
-
-        .sidebar-search-box i {
-            position: absolute;
-            left: 11px;
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--slate-400);
-            font-size: 13px;
-        }
-
-        .sidebar-nav {
-            list-style: none;
-            padding: 12px 0;
-            flex-grow: 1;
-        }
-
-        .sidebar-section-title {
-            padding: 12px 20px 6px 20px;
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--slate-400);
-        }
-
-        .sidebar-item {
-            margin-bottom: 2px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 8px 20px;
-            color: var(--slate-600);
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 500;
-            transition: all 0.15s ease;
-            border-left: 3px solid transparent;
-        }
-
-        .sidebar-link:hover {
-            color: var(--primary);
-            background-color: var(--slate-50);
-        }
-
-        .sidebar-link.active {
-            color: var(--primary);
-            background-color: #eff6ff;
-            border-left-color: var(--primary);
-            font-weight: 600;
-        }
-
-        .sidebar-badge {
-            font-size: 10.5px;
-            padding: 2px 7px;
-            border-radius: 10px;
-            background-color: var(--slate-100);
-            color: var(--slate-500);
-            font-weight: 600;
-        }
-
-        .sidebar-link.active .sidebar-badge {
-            background-color: #dbeafe;
-            color: var(--primary);
-        }
-
-        .sidebar-footer {
-            padding: 16px 20px;
-            border-top: 1px solid var(--border-color);
-            background-color: var(--slate-50);
-            font-size: 12px;
-            color: var(--slate-500);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .sidebar-footer a {
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        /* Main Content Area */
-        .main-content {
-            flex-grow: 1;
-            padding: 40px;
-            max-width: 1080px;
-            margin: 0 auto;
-        }
-
-        /* Hero Banner */
-        .chapter-header {
-            margin-bottom: 35px;
-            padding-bottom: 25px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .chapter-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 12px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--primary);
-            background-color: #eff6ff;
-            padding: 5px 12px;
-            border-radius: 20px;
-            margin-bottom: 12px;
-        }
-
-        .chapter-title {
-            font-family: var(--font-heading);
-            font-size: 2.25rem;
-            font-weight: 800;
-            color: var(--slate-900);
-            line-height: 1.25;
-            margin-bottom: 12px;
-        }
-
-        .chapter-desc {
-            font-size: 16px;
-            color: var(--slate-600);
-            max-width: 860px;
-            line-height: 1.6;
-        }
-
-        .chapter-meta-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            margin-top: 18px;
-            padding-top: 16px;
-            border-top: 1px dashed var(--slate-200);
-            font-size: 13px;
-            color: var(--slate-500);
-        }
-
-        .meta-pill {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            background: #fff;
-            padding: 4px 10px;
-            border-radius: 6px;
-            border: 1px solid var(--slate-200);
-        }
-
-        .meta-pill i {
-            color: var(--primary-light);
-        }
-
-        /* Content Sections */
-        .content-section {
-            margin-bottom: 50px;
-            scroll-margin-top: 30px;
-        }
-
-        .section-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 20px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid var(--slate-200);
-        }
-
-        .section-title-wrap {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .section-badge {
-            font-family: var(--font-mono);
-            font-size: 13px;
-            font-weight: 600;
-            background-color: var(--primary);
-            color: #ffffff;
-            padding: 4px 10px;
-            border-radius: 6px;
-            letter-spacing: 0.02em;
-        }
-
-        .section-title {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--slate-900);
-        }
-
-        .section-nav-pills {
-            display: flex;
-            gap: 8px;
-        }
-
-        .nav-pill {
-            font-size: 12px;
-            padding: 4px 10px;
-            border-radius: 20px;
-            background: var(--slate-100);
-            color: var(--slate-600);
-            font-weight: 500;
-        }
-
-        .nav-pill.active {
-            background: var(--primary-light);
-            color: #fff;
-        }
-
-        /* Statutory & Theory Cards */
-        .statutory-box {
-            background-color: #ffffff;
-            border: 1px solid #bfdbfe;
-            border-left: 5px solid var(--primary-light);
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 24px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-        }
-
-        .statutory-box-header {
-            font-family: var(--font-heading);
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 12px;
-        }
-
-        .statutory-box-body p {
-            color: var(--slate-700);
-            margin-bottom: 10px;
-        }
-
-        .statutory-box-body p:last-child {
-            margin-bottom: 0;
-        }
-
-        .theory-card {
-            background-color: #ffffff;
-            border: 1px solid var(--border-color);
-            border-radius: 10px;
-            padding: 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-        }
-
-        .theory-title {
-            font-family: var(--font-heading);
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--slate-900);
-            margin-bottom: 14px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .theory-title i {
-            color: var(--primary-light);
-        }
-
-        /* Callout Styles */
-        .callout {
-            border-radius: 8px;
-            padding: 16px 20px;
-            margin: 18px 0;
-            font-size: 14.5px;
-            line-height: 1.6;
-        }
-
-        .callout-header {
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 6px;
-        }
-
-        .callout-info {
-            background-color: var(--info-light);
-            border-left: 4px solid var(--info);
-            color: #0369a1;
-        }
-
-        .callout-warning {
-            background-color: var(--warning-light);
-            border-left: 4px solid var(--warning);
-            color: #854d0e;
-        }
-
-        .callout-danger {
-            background-color: var(--danger-light);
-            border-left: 4px solid var(--danger);
-            color: #991b1b;
-        }
-
-        .callout-success {
-            background-color: var(--success-light);
-            border-left: 4px solid var(--success);
-            color: #166534;
-        }
-
-        /* Exam Tip Box */
-        .exam-tip-box {
-            background: linear-gradient(135deg, #fef3c7 0%, #fffbeb 100%);
-            border: 1px solid #fde68a;
-            border-left: 4px solid var(--accent);
-            border-radius: 8px;
-            padding: 16px 20px;
-            margin: 20px 0;
-        }
-
-        .exam-tip-header {
-            font-family: var(--font-heading);
-            font-weight: 700;
-            color: #92400e;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 8px;
-        }
-
-        /* Tables */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 18px 0;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: #fff;
-        }
-
-        .tax-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 13.5px;
-            text-align: left;
-        }
-
-        .tax-table th {
-            background-color: var(--slate-100);
-            color: var(--slate-700);
-            font-weight: 600;
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .tax-table td {
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--slate-100);
-            color: var(--slate-700);
-            vertical-align: top;
-        }
-
-        .tax-table tbody tr:last-child td {
-            border-bottom: none;
-        }
-
-        .tax-table tbody tr:hover {
-            background-color: var(--slate-50);
-        }
-
-        .badge-tag {
-            display: inline-block;
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-size: 11px;
-            font-weight: 600;
-        }
-
-        .tag-success {
-            background: var(--success-light);
-            color: var(--success);
-        }
-
-        .tag-danger {
-            background: var(--danger-light);
-            color: var(--danger);
-        }
-
-        .tag-warning {
-            background: var(--warning-light);
-            color: var(--warning);
-        }
-
-        .tag-info {
-            background: var(--info-light);
-            color: var(--info);
-        }
-
-        /* Formula Box */
-        .formula-box {
-            background-color: var(--slate-900);
-            color: #ffffff;
-            border-radius: 8px;
-            padding: 18px 24px;
-            margin: 18px 0;
-        }
-
-        .formula-title {
-            font-family: var(--font-mono);
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--slate-400);
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .formula-content {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            color: #38bdf8;
-            text-align: center;
-        }
-
-        /* Examples & Solutions */
-        .example-box {
-            background-color: #ffffff;
-            border: 1px solid #e0e7ff;
-            border-radius: 10px;
-            padding: 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-        }
-
-        .example-title {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: #3730a3;
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .btn-solution {
-            background-color: #eff6ff;
-            color: var(--primary);
-            border: 1px solid #bfdbfe;
-            padding: 8px 16px;
-            border-radius: 6px;
-            font-size: 13px;
-            font-weight: 600;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            margin: 14px 0 6px 0;
-            transition: all 0.2s ease;
-        }
-
-        .btn-solution:hover {
-            background-color: var(--primary);
-            color: #ffffff;
-            border-color: var(--primary);
-        }
-
-        .solution-card {
-            display: none;
-            background-color: var(--slate-50);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 20px;
-            margin-top: 14px;
-        }
-
-        /* Lists */
-        .styled-list {
-            list-style: none;
-            padding-left: 0;
-            margin: 10px 0;
-        }
-
-        .styled-list li {
-            position: relative;
-            padding-left: 24px;
-            margin-bottom: 8px;
-            color: var(--slate-700);
-        }
-
-        .styled-list li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: var(--success);
-            font-weight: 700;
-        }
-
-        /* Grids */
-        .grid-2 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 18px;
-            margin: 16px 0;
-        }
-
-        .grid-3 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-            margin: 16px 0;
-        }
-
-        /* Bottom Nav */
-        .bottom-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding-top: 30px;
-            margin-top: 40px;
-            border-top: 1px solid var(--border-color);
-        }
-
-        .nav-btn {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-            color: var(--slate-700);
-            padding: 10px 18px;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: #fff;
-            font-size: 14px;
-            font-weight: 600;
-            transition: all 0.2s ease;
-        }
-
-        .nav-btn:hover {
-            background-color: var(--slate-50);
-            border-color: var(--primary-light);
-            color: var(--primary);
-        }
-
-        .nav-label {
-            font-size: 11px;
-            color: var(--slate-400);
-            text-transform: uppercase;
-        }
-
-        .nav-title {
-            font-size: 14px;
-            font-weight: 700;
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
 </head>
 
 <body>
-    <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <a href="../../notes/dtnotes.html" class="sidebar-brand">
-                    <i class="fa-solid fa-scale-unbalanced-flip"></i>
-                    <div>Calcium <span>DT Notes</span></div>
-                </a>
-            </div>
-
-            <div class="sidebar-search">
-                <div class="sidebar-search-box">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="sidebar-search-input" placeholder="Quick find topic/section...">
-                </div>
-            </div>
-
-            <ul class="sidebar-nav">
-                <li class="sidebar-section-title">1. Concepts &amp; Bilateral Relief</li>
-                <li class="sidebar-item">
-                    <a href="#sec-dt-concept" class="sidebar-link">
-                        <span>Double Taxation Concept</span>
-                        <span class="sidebar-badge">Jurisdiction</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-types-relief" class="sidebar-link">
-                        <span>Types of Relief</span>
-                        <span class="sidebar-badge">Methods</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-159" class="sidebar-link">
-                        <span>Bilateral Relief &amp; DTAA</span>
-                        <span class="sidebar-badge">Sec 159</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-trc" class="sidebar-link">
-                        <span>TRC &amp; Form 41 Rules</span>
-                        <span class="sidebar-badge">Rule 75</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">2. Unilateral Relief &amp; PE</li>
-                <li class="sidebar-item">
-                    <a href="#sec-160" class="sidebar-link">
-                        <span>Unilateral Relief</span>
-                        <span class="sidebar-badge">Sec 160</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-ftc" class="sidebar-link">
-                        <span>Foreign Tax Credit (FTC)</span>
-                        <span class="sidebar-badge">Rule 76</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-pe" class="sidebar-link">
-                        <span>Permanent Establishment (PE)</span>
-                        <span class="sidebar-badge">Article 5</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-bpo" class="sidebar-link">
-                        <span>BPO Units Taxation in India</span>
-                        <span class="sidebar-badge">Circular 5/2004</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">3. Practical Application (TYK)</li>
-                <li class="sidebar-item">
-                    <a href="#sec-tyk" class="sidebar-link">
-                        <span>ICAI TYK (Q1 to Q10)</span>
-                        <span class="sidebar-badge">TYK 1-10</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-1" class="sidebar-link">
-                        <span>TYK 1: Cosmos Limited PE</span>
-                        <span class="sidebar-badge">Non-Discrim.</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-2" class="sidebar-link">
-                        <span>TYK 2: Kalpesh Kumar Musician</span>
-                        <span class="sidebar-badge">Sec 160</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-3" class="sidebar-link">
-                        <span>TYK 3: Miss Vivitha Snooker</span>
-                        <span class="sidebar-badge">Sec 160</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-4" class="sidebar-link">
-                        <span>TYK 4: PE vs Business Conn.</span>
-                        <span class="sidebar-badge">PE Analysis</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-5" class="sidebar-link">
-                        <span>TYK 5: Unilateral Relief Rules</span>
-                        <span class="sidebar-badge">Sec 160</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-6" class="sidebar-link">
-                        <span>TYK 6: Treaty Override &amp; TRC</span>
-                        <span class="sidebar-badge">Sec 159</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-7" class="sidebar-link">
-                        <span>TYK 7: Arif Dual Resident</span>
-                        <span class="sidebar-badge">Tie-Breaker</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-8" class="sidebar-link">
-                        <span>TYK 8: Mr. Kamesh Multi-Country</span>
-                        <span class="sidebar-badge">Sec 160</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-9" class="sidebar-link">
-                        <span>TYK 9: Mr. Anil Loss Set-off</span>
-                        <span class="sidebar-badge">Sec 160</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-10" class="sidebar-link">
-                        <span>TYK 10: Mr. Ravi S &amp; T Countries</span>
-                        <span class="sidebar-badge">Sec 160</span>
-                    </a>
-                </li>
-            </ul>
-
-            <div class="sidebar-footer">
-                <span>AY 2025-26 &amp; AY 2026-27</span>
-                <a href="../../notes/dtnotes.html"><i class="fa-solid fa-list-check"></i> Index</a>
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="main-content">
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="double_taxation_relief_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="double_taxation_relief.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 22 &bull; Double Taxation Relief</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-            <!-- Header Hero Banner -->
-            <div class="chapter-header">
-                <div class="chapter-tag">
-                    <i class="fa-solid fa-globe"></i> CA Final Direct Tax Laws &bull; Module 4: International Taxation
-                </div>
-                <h1 class="chapter-title">Chapter 22: Double Taxation Relief &amp; Foreign Tax Credit</h1>
-                <p class="chapter-desc">
-                    Comprehensive study notes covering the concept of double taxation relief, bilateral relief under
-                    Section 159 (DTAA treaty override, non-discrimination, GAAR interaction, and mandatory Tax Residency
-                    Certificate / TRC in Form 41), unilateral relief under Section 160 for non-treaty countries, Foreign
-                    Tax Credit (FTC) mechanisms under Rule 76, foreign exchange conversion under Rule 206, the doctrine
-                    of Permanent Establishment (PE) under Article 5 of OECD/UN Model Conventions, and taxation of
-                    Business Process Outsourcing (BPO) units under the Income-tax Act, 2025 and Finance Act, 2026.
-                </p>
-                <div class="chapter-meta-bar">
-                    <div class="meta-pill"><i class="fa-solid fa-book-bookmark"></i> All Statutory Sections (Sec 159
-                        &amp; 160) Mapped</div>
-                    <div class="meta-pill"><i class="fa-solid fa-calendar-days"></i> Applicable for AY 2025-26 &amp; AY
-                        2026-27</div>
-                    <div class="meta-pill"><i class="fa-solid fa-scale-balanced"></i> Landmark Judicial Precedents
-                        (P.V.A.L. Kulandagan Chettiar, Azadi Bachao Andolan)</div>
-                    <div class="meta-pill"><i class="fa-solid fa-graduation-cap"></i> 2 In-Text Illustrations + 10 ICAI
-                        TYK Questions</div>
-                </div>
-            </div>
-
-
-            <!-- ========================================== -->
-            <!-- SECTION 1: CONCEPT OF DOUBLE TAXATION RELIEF -->
-            <!-- ========================================== -->
-            <section id="sec-dt-concept" class="content-section">
+        <h1 class="chapter-title">Chapter 22: Double Taxation Relief &amp; Foreign Tax Credit</h1>
+        <div class="chapter-subtitle-book">Module 3 &bull; International Tax &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">Comprehensive study notes covering the concept of double taxation relief, bilateral relief under Section 159 (DTAA treaty override, non-discrimination, GAAR interaction, and mandatory Tax Residency Certificate / TRC in Form 41), unilateral relief under Section 160 for non-treaty countries, Foreign Tax Credit (FTC) mechanisms under Rule 76, foreign exchange conversion under Rule 206, the doctrine of Permanent Establishment (PE) under Article 5 of OECD/UN Model Conventions, and taxation of Business Process Outsourcing (BPO) units under the Income-tax Act, 2025 and Finance Act, 2026.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Section 91 Unilateral Relief &amp; Average Rate Formula (No DTAA)</strong> <span class="sec-pill">LOWER of Indian vs Foreign Rate!</span></li><li><strong>Foreign Tax Credit (Rule 128) &amp; Form 67 Filing Timeline</strong> <span class="sec-pill">Up to End of Relevant AY!</span></li><li><strong>Section 90 Bilateral Relief Methods: Exemption vs Tax Credit</strong> <span class="sec-pill">Juridical vs Economic Double Tax</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (8 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-dt-concept" class="index-link">
+                    <span>Concept &amp; Dimensions of Double Taxation</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-types-relief" class="index-link">
+                    <span>Types of Relief &amp; Methods of Elimination</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-159" class="index-link">
+                    <span>Bilateral Relief, DTAAs &amp; Treaty Override</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-160" class="index-link">
+                    <span>Double Taxation Unilateral Relief (Non-Treaty Countries)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-ftc" class="index-link">
+                    <span>Foreign Tax Credit (FTC) &amp; Currency Conversion Rules</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-pe" class="index-link">
+                    <span>Concept of Permanent Establishment (PE) under DTAAs</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-bpo" class="index-link">
+                    <span>Taxation of Business Process Outsourcing (BPO) Units in India</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>ICAI Test Your Knowledge (TYK Questions 1 to 10)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>Concept &amp; Dimensions of Double Taxation</span>
+            <span>Ch 22 &bull; Double Taxation Relief</span>
+        </div>
+        <section id="sec-dt-concept" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Jurisprudential Foundation</span>
                         <h2 class="section-title">Concept &amp; Dimensions of Double Taxation</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Section 90 Bilateral Relief Methods: Exemption vs Tax Credit</span><span class="fc-sec-badge">Juridical vs Economic Double Tax</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">How Does the Applicable DTAA Eliminate Double Taxation Between Residence &amp; Source State?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">ORDINARY TAX CREDIT METHOD (MOST INDIA DTAAs)</span><br>India taxes Global Income, then deducts Foreign Tax Paid — <strong>CAPPED at Indian Tax attributable to that foreign income</strong>!</div>
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">EXEMPTION vs TAX SPARING CREDIT</span><br><strong>Exemption Method:</strong> Foreign source income excluded (w/ progression).<br><strong>Tax Sparing:</strong> India allows Deemed Credit for foreign tax exempted via tax-holiday incentives!</div>
+    </div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Foreign Tax Credit (Rule 128) &amp; Form 67 Filing Timeline</span><span class="fc-sec-badge">Up to End of Relevant AY!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">1. Compute Credit Country-by-Country<small>Lower of Indian tax or Foreign tax on EACH source</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">2. Disputed Foreign Tax Excluded<small>Allowed ONLY when dispute finally settled &amp; paid!</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-warn">3. File Form 67 Online + Certificate<small>Before filing Return OR <strong>up to End of Relevant AY</strong> (Amended Rule 128(9)!)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">4. Set-Off Against MAT / AMT Allowed<small>Excess FTC CANNOT carry forward/refund!</small></div>
+  </div>
+</div>
+
                     </div>
                     <div class="section-nav-pills">
                         <span class="nav-pill active"><i class="fa-solid fa-globe"></i> International Tax</span>
@@ -1207,11 +212,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ========================================== -->
-            <!-- SECTION 2: TYPES OF RELIEF & METHODS -->
-            <!-- ========================================== -->
-            <section id="sec-types-relief" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-types-relief" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Relief Architecture</span>
@@ -1292,11 +294,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 6</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 3: BILATERAL RELIEF & SECTION 159 -->
-            <!-- ========================================== -->
-            <section id="sec-159" class="content-section">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>Bilateral Relief, DTAAs &amp; Treaty Override</span>
+            <span>Ch 22 &bull; Double Taxation Relief</span>
+        </div>
+        <section id="sec-159" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 159</span>
@@ -1338,9 +347,9 @@
                         <div class="formula-title"><i class="fa-solid fa-scale-balanced"></i> The "More Beneficial" Rule
                             under Section 159(4)</div>
                         <div class="formula-content">
-                            $$\mathbf{Governing\ Law} = \mathbf{DTAA\ Provisions}\quad \text{OR}\quad
-                            \mathbf{Income\text{-}tax\ Act,\ 2025\ Provisions,}\quad \mathbf{WHICHEVER\ IS\ MORE\
-                            BENEFICIAL}$$
+                            <div class="formula-box"><strong>Governing Law</strong> = <strong>DTAA Provisions</strong> &nbsp;  OR &nbsp; 
+                            <strong>Income-tax Act, 2025 Provisions,</strong> &nbsp;  <strong>WHICHEVER IS MORE\
+                            BENEFICIAL</strong></div>
                         </div>
                     </div>
                     <p>Where the Central Government has entered into a DTAA under Section 159, the provisions of the
@@ -1465,16 +474,31 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 6</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 4: UNILATERAL RELIEF [SECTION 160] -->
-            <!-- ========================================== -->
-            <section id="sec-160" class="content-section">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>Double Taxation Unilateral Relief (Non-Treaty Countries)</span>
+            <span>Ch 22 &bull; Double Taxation Relief</span>
+        </div>
+        <section id="sec-160" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 160</span>
                         <h2 class="section-title">Double Taxation Unilateral Relief (Non-Treaty Countries)</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Section 91 Unilateral Relief &amp; Average Rate Formula (No DTAA)</span><span class="fc-sec-badge">LOWER of Indian vs Foreign Rate!</span></div>
+  <div class="fc-calc">
+    <div class="fc-calc-row fc-calc-add"><span class="fc-calc-op">1</span><span>Indian Average Rate = (Total Indian Tax incl. SC &amp; HEC &divide; Total Income incl. Foreign Income) &times; 100</span><span class="fc-calc-note">Wait: Include Surcharge+Cess!</span></div>
+    <div class="fc-calc-row fc-calc-add"><span class="fc-calc-op">2</span><span>Foreign Effective Rate = (Foreign Tax Paid on Doubly Taxed Income &divide; Foreign Income) &times; 100</span><span class="fc-calc-note">Source Country Rate</span></div>
+    <div class="fc-calc-row fc-calc-total"><span class="fc-calc-op">=</span><span>RELIEF u/s 91 = Doubly Taxed Income &times; <strong>LOWER OF (Indian Avg Rate OR Foreign Rate)</strong>!</span><span class="fc-calc-note">Resident Only!</span></div>
+  </div>
+</div>
+
                     </div>
                 </div>
 
@@ -1557,12 +581,12 @@
                         <div class="formula-title"><i class="fa-solid fa-percent"></i> Unilateral Relief Formula under
                             Section 160</div>
                         <div class="formula-content" style="font-size:1rem; text-align:left;">
-                            $$\mathbf{Deduction\ u/s\ 160} = \mathbf{Net\ Doubly\ Taxed\ Income} \times \mathbf{LOWER}\
-                            \text{of}:$$
-                            $$\text{(a) Average Indian Tax Rate}\quad \left[\frac{\text{Total Indian Tax (incl.
-                            Cess)}}{\text{Total Income}} \times 100\right]$$
-                            $$\text{(b) Average Foreign Tax Rate}\quad \left[\frac{\text{Total Foreign Tax
-                            Paid}}{\text{Total Foreign Doubly Taxed Income}} \times 100\right]$$
+                            <div class="formula-box"><strong>Deduction u/s 160</strong> = <strong>Net Doubly Taxed Income</strong> &times; <strong>LOWER</strong>\
+                            of:</div>
+                            <div class="formula-box">(a) Average Indian Tax Rate &nbsp;  [<span class="formula-frac"><span class="formula-num">Total Indian Tax (incl.
+                            Cess)</span><span class="formula-den">Total Income</span></span> &times; 100]</div>
+                            <div class="formula-box">(b) Average Foreign Tax Rate &nbsp;  [<span class="formula-frac"><span class="formula-num">Total Foreign Tax
+                            Paid</span><span class="formula-den">Total Foreign Doubly Taxed Income</span></span> &times; 100]</div>
                         </div>
                     </div>
 
@@ -1682,12 +706,12 @@
                                     </tr>
                                     <tr>
                                         <td>₹3,00,001 to ₹5,00,000 @ 5%</td>
-                                        <td>$2,00,000 \times 5\%$</td>
+                                        <td>2,00,000 &times; 5%</td>
                                         <td style="text-align:right;">10,000</td>
                                     </tr>
                                     <tr>
                                         <td>₹5,00,001 to ₹5,42,000 @ 20%</td>
-                                        <td>$42,000 \times 20\%$</td>
+                                        <td>42,000 &times; 20%</td>
                                         <td style="text-align:right;">8,400</td>
                                     </tr>
                                     <tr style="font-weight:600;">
@@ -1697,7 +721,7 @@
                                     </tr>
                                     <tr>
                                         <td>Add: Health and Education Cess @ 4%</td>
-                                        <td>$18,400 \times 4\%$</td>
+                                        <td>18,400 &times; 4%</td>
                                         <td style="text-align:right;">736</td>
                                     </tr>
                                     <tr style="font-weight:700;">
@@ -1712,24 +736,31 @@
                         <p style="margin-top:1rem;"><strong>Step 3: Average Tax Rates &amp; Section 160
                                 Deduction:</strong></p>
                         <ul class="styled-list">
-                            <li><strong>Average Indian Tax Rate:</strong> $\frac{19,136}{5,42,000} \times 100 =
-                                \mathbf{3.53\%}$ (or without cess: $18,400/5,42,000 = 3.39\%$).</li>
-                            <li><strong>Average Foreign Tax Rate:</strong> $\frac{11,000}{1,10,000} \times 100 =
-                                \mathbf{10.00\%}$.</li>
-                            <li><strong>Applicable Rate:</strong> Lower of Indian Rate ($3.53\%$) and Foreign Rate
-                                ($10.00\%$) = <strong>$3.53\%$</strong>.</li>
-                            <li><strong>Deduction u/s 160:</strong> $1,10,000 \times 3.5306\% = \mathbf{₹3,884}$.</li>
+                            <li><strong>Average Indian Tax Rate:</strong> <span class="formula-frac"><span class="formula-num">19,136</span><span class="formula-den">5,42,000</span></span> &times; 100 =
+                                <strong>3.53%</strong> (or without cess: 18,400/5,42,000 = 3.39%).</li>
+                            <li><strong>Average Foreign Tax Rate:</strong> <span class="formula-frac"><span class="formula-num">11,000</span><span class="formula-den">1,10,000</span></span> &times; 100 =
+                                <strong>10.00%</strong>.</li>
+                            <li><strong>Applicable Rate:</strong> Lower of Indian Rate (3.53%) and Foreign Rate
+                                (10.00%) = <strong>3.53%</strong>.</li>
+                            <li><strong>Deduction u/s 160:</strong> 1,10,000 &times; 3.5306% = <strong>₹3,884</strong>.</li>
                         </ul>
-                        <p><strong>Net Tax Liability:</strong> $19,136 - 3,884 = \mathbf{₹15,252} \approx
-                            \mathbf{₹15,250}$ (rounded off u/s 288B).</p>
+                        <p><strong>Net Tax Liability:</strong> 19,136 - 3,884 = <strong>₹15,252</strong> &approx;
+                            <strong>₹15,250</strong> (rounded off u/s 288B).</p>
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 6</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 5: FOREIGN TAX CREDIT & RULE 76 -->
-            <!-- ========================================== -->
-            <section id="sec-ftc" class="content-section">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>Foreign Tax Credit (FTC) &amp; Currency Conversion Rules</span>
+            <span>Ch 22 &bull; Double Taxation Relief</span>
+        </div>
+        <section id="sec-ftc" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Rule 76 &amp; Rule 206</span>
@@ -1822,11 +853,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ========================================== -->
-            <!-- SECTION 6: PERMANENT ESTABLISHMENT (PE) -->
-            <!-- ========================================== -->
-            <section id="sec-pe" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-pe" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Article 5</span>
@@ -1996,11 +1024,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 6</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 7: TAXATION OF BPO UNITS IN INDIA -->
-            <!-- ========================================== -->
-            <section id="sec-bpo" class="content-section">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>Taxation of Business Process Outsourcing (BPO) Units in India</span>
+            <span>Ch 22 &bull; Double Taxation Relief</span>
+        </div>
+        <section id="sec-bpo" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Circular No. 5/2004</span>
@@ -2040,12 +1075,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 6</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 8: TEST YOUR KNOWLEDGE (TYK 1 TO 10) -->
-            <!-- ========================================== -->
-            <section id="sec-tyk" class="content-section">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>ICAI Test Your Knowledge (TYK Questions 1 to 10)</span>
+            <span>Ch 22 &bull; Double Taxation Relief</span>
+        </div>
+        <section id="sec-tyk" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Practical Application</span>
@@ -2200,7 +1241,7 @@
                                         <td style="text-align:right;">60,000</td>
                                     </tr>
                                     <tr>
-                                        <td>Above ₹15,00,000 ($37,50,000 - 15,00,000 = 22,50,000$)</td>
+                                        <td>Above ₹15,00,000 (37,50,000 - 15,00,000 = 22,50,000)</td>
                                         <td>30%</td>
                                         <td style="text-align:right;">6,75,000</td>
                                     </tr>
@@ -2215,7 +1256,7 @@
                                         <td style="text-align:right;">NIL</td>
                                     </tr>
                                     <tr>
-                                        <td>Add: Health and Education Cess @ 4% ($7,05,000 \times 4\%$)</td>
+                                        <td>Add: Health and Education Cess @ 4% (7,05,000 &times; 4%)</td>
                                         <td>4%</td>
                                         <td style="text-align:right;">28,200</td>
                                     </tr>
@@ -2231,16 +1272,16 @@
                         <p style="margin-top:1rem;"><strong>Step 3: Average Tax Rates &amp; Section 160 Relief:</strong>
                         </p>
                         <ul class="styled-list">
-                            <li><strong>Average Indian Tax Rate:</strong> $\frac{7,33,200}{37,50,000} \times 100 =
-                                \mathbf{19.552\%}$.</li>
-                            <li><strong>Average Foreign Tax Rate:</strong> $\frac{1,00,000}{7,50,000} \times 100 =
-                                \mathbf{13.333\%}$.</li>
-                            <li><strong>Applicable Rate:</strong> Lower of Indian Rate ($19.552\%$) and Foreign Rate
-                                ($13.333\%$) = <strong>$13.333\%$</strong>.</li>
-                            <li><strong>Deduction u/s 160:</strong> $7,50,000 \times 13.333\% = \mathbf{₹1,00,000}$.
+                            <li><strong>Average Indian Tax Rate:</strong> <span class="formula-frac"><span class="formula-num">7,33,200</span><span class="formula-den">37,50,000</span></span> &times; 100 =
+                                <strong>19.552%</strong>.</li>
+                            <li><strong>Average Foreign Tax Rate:</strong> <span class="formula-frac"><span class="formula-num">1,00,000</span><span class="formula-den">7,50,000</span></span> &times; 100 =
+                                <strong>13.333%</strong>.</li>
+                            <li><strong>Applicable Rate:</strong> Lower of Indian Rate (19.552%) and Foreign Rate
+                                (13.333%) = <strong>13.333%</strong>.</li>
+                            <li><strong>Deduction u/s 160:</strong> 7,50,000 &times; 13.333% = <strong>₹1,00,000</strong>.
                             </li>
                         </ul>
-                        <p><strong>Net Tax Liability in India:</strong> $7,33,200 - 1,00,000 = \mathbf{₹6,33,200}$.</p>
+                        <p><strong>Net Tax Liability in India:</strong> 7,33,200 - 1,00,000 = <strong>₹6,33,200</strong>.</p>
                     </div>
                 </div>
 
@@ -2312,7 +1353,7 @@
                                         <td style="text-align:right;">1,40,000</td>
                                     </tr>
                                     <tr>
-                                        <td>Above ₹15,00,000 ($31,20,000 - 15,00,000 = 16,20,000$)</td>
+                                        <td>Above ₹15,00,000 (31,20,000 - 15,00,000 = 16,20,000)</td>
                                         <td>30%</td>
                                         <td style="text-align:right;">4,86,000</td>
                                     </tr>
@@ -2322,7 +1363,7 @@
                                         <td style="text-align:right;">5,16,000</td>
                                     </tr>
                                     <tr>
-                                        <td>Add: Health and Education Cess @ 4% ($5,16,000 \times 4\%$)</td>
+                                        <td>Add: Health and Education Cess @ 4% (5,16,000 &times; 4%)</td>
                                         <td>4%</td>
                                         <td style="text-align:right;">20,640</td>
                                     </tr>
@@ -2337,15 +1378,15 @@
 
                         <p style="margin-top:1rem;"><strong>Step 3: Average Rates &amp; Section 160 Relief:</strong></p>
                         <ul class="styled-list">
-                            <li><strong>Average Indian Tax Rate:</strong> $\frac{5,36,640}{31,20,000} \times 100 =
-                                \mathbf{17.20\%}$.</li>
-                            <li><strong>Average Foreign Tax Rate:</strong> $\frac{1,80,000}{12,00,000} \times 100 =
-                                \mathbf{15.00\%}$.</li>
-                            <li><strong>Applicable Rate:</strong> Lower of Indian Rate ($17.20\%$) and Foreign Rate
-                                ($15.00\%$) = <strong>$15.00\%$</strong>.</li>
-                            <li><strong>Deduction u/s 160:</strong> $12,00,000 \times 15\% = \mathbf{₹1,80,000}$.</li>
+                            <li><strong>Average Indian Tax Rate:</strong> <span class="formula-frac"><span class="formula-num">5,36,640</span><span class="formula-den">31,20,000</span></span> &times; 100 =
+                                <strong>17.20%</strong>.</li>
+                            <li><strong>Average Foreign Tax Rate:</strong> <span class="formula-frac"><span class="formula-num">1,80,000</span><span class="formula-den">12,00,000</span></span> &times; 100 =
+                                <strong>15.00%</strong>.</li>
+                            <li><strong>Applicable Rate:</strong> Lower of Indian Rate (17.20%) and Foreign Rate
+                                (15.00%) = <strong>15.00%</strong>.</li>
+                            <li><strong>Deduction u/s 160:</strong> 12,00,000 &times; 15% = <strong>₹1,80,000</strong>.</li>
                         </ul>
-                        <p><strong>Net Tax Liability in India:</strong> $5,36,640 - 1,80,000 = \mathbf{₹3,56,640}$.</p>
+                        <p><strong>Net Tax Liability in India:</strong> 5,36,640 - 1,80,000 = <strong>₹3,56,640</strong>.</p>
                     </div>
                 </div>
 
@@ -2666,11 +1707,11 @@
                         <p style="margin-top:1rem;"><strong>Step 2: Tax Liability under Normal Provisions:</strong></p>
                         <ul class="styled-list">
                             <li>Tax on total income ₹12,96,000: Up to ₹2.5L: Nil; ₹2.5L-5L: ₹12,500; ₹5L-10L: ₹1,00,000;
-                                Above ₹10L ($2,96,000 \times 30\%$): ₹88,800. Base Tax = ₹2,01,300.</li>
-                            <li>Add: Health and Education Cess @ 4%: $2,01,300 \times 4\% = ₹8,052$.</li>
-                            <li><strong>Total Indian Tax Payable:</strong> $\mathbf{₹2,09,352}$.</li>
-                            <li><strong>Average Indian Tax Rate:</strong> $\frac{2,09,352}{12,96,000} \times 100 =
-                                \mathbf{16.15\%}$.</li>
+                                Above ₹10L (2,96,000 &times; 30%): ₹88,800. Base Tax = ₹2,01,300.</li>
+                            <li>Add: Health and Education Cess @ 4%: 2,01,300 &times; 4% = ₹8,052.</li>
+                            <li><strong>Total Indian Tax Payable:</strong> <strong>₹2,09,352</strong>.</li>
+                            <li><strong>Average Indian Tax Rate:</strong> <span class="formula-frac"><span class="formula-num">2,09,352</span><span class="formula-den">12,96,000</span></span> &times; 100 =
+                                <strong>16.15%</strong>.</li>
                         </ul>
 
                         <p style="margin-top:1rem;"><strong>Step 3: Computation of Unilateral Relief u/s 160:</strong>
@@ -2691,14 +1732,14 @@
                                         <td><strong>Country X</strong></td>
                                         <td>
                                             - Agri income: ₹50,000<br>
-                                            - Royalty income: $6,00,000 - 50,000\text{ (exp)} - 3,00,000\text{ (u/s
-                                            151)} = ₹2,50,000$
+                                            - Royalty income: 6,00,000 - 50,000(exp) - 3,00,000(u/s
+                                            151) = ₹2,50,000
                                         </td>
                                         <td style="text-align:right; font-weight:600;">₹3,00,000</td>
                                         <td>Indian Rate: 16.15%<br>Country X Rate: 10%<br><strong>Lower = 10%</strong>
                                         </td>
-                                        <td style="text-align:right; font-weight:700;">30,000<br><small>($3,00,000
-                                                \times 10\%$)</small></td>
+                                        <td style="text-align:right; font-weight:700;">30,000<br><small>(3,00,000
+                                                &times; 10%)</small></td>
                                     </tr>
                                     <tr>
                                         <td><strong>Country Y</strong></td>
@@ -2710,8 +1751,8 @@
                                         <td style="text-align:right; font-weight:600;">₹2,46,000</td>
                                         <td>Indian Rate: 16.15%<br>Country Y Rate: 20%<br><strong>Lower =
                                                 16.15%</strong></td>
-                                        <td style="text-align:right; font-weight:700;">39,729<br><small>($2,46,000
-                                                \times 16.15\%$)</small></td>
+                                        <td style="text-align:right; font-weight:700;">39,729<br><small>(2,46,000
+                                                &times; 16.15%)</small></td>
                                     </tr>
                                     <tr style="background:#f1f5f9; font-weight:700;">
                                         <td colspan="4"><strong>Total Deduction under Section 160 (Country X + Country
@@ -2722,8 +1763,8 @@
                                 </tbody>
                             </table>
                         </div>
-                        <p style="margin-top:10px;"><strong>Net Tax Liability in India:</strong> $2,09,352 - 69,729 =
-                            ₹1,39,623 \approx \mathbf{₹1,39,620}$ (rounded off u/s 288B).</p>
+                        <p style="margin-top:10px;"><strong>Net Tax Liability in India:</strong> 2,09,352 - 69,729 =
+                            ₹1,39,623 &approx; <strong>₹1,39,620</strong> (rounded off u/s 288B).</p>
                     </div>
                 </div>
 
@@ -2819,11 +1860,11 @@
                         <p style="margin-top:1rem;"><strong>Step 2: Tax Liability &amp; Section 160 Deduction:</strong>
                         </p>
                         <ul class="styled-list">
-                            <li>Tax on ₹12,05,000: $1,12,500 + 30\% \times 2,05,000 = ₹1,74,000$.</li>
-                            <li>Add: HEC @ 4% = ₹6,960 $\rightarrow$ <strong>Total Tax = ₹1,80,960</strong>.</li>
-                            <li><strong>Average Indian Tax Rate:</strong> $\frac{1,80,960}{12,05,000} \times 100 =
-                                \mathbf{15.02\%}$.</li>
-                            <li><strong>Country N Tax Rate:</strong> $\mathbf{18.00\%}$. (Lower rate =
+                            <li>Tax on ₹12,05,000: 1,12,500 + 30% &times; 2,05,000 = ₹1,74,000.</li>
+                            <li>Add: HEC @ 4% = ₹6,960 &rarr; <strong>Total Tax = ₹1,80,960</strong>.</li>
+                            <li><strong>Average Indian Tax Rate:</strong> <span class="formula-frac"><span class="formula-num">1,80,960</span><span class="formula-den">12,05,000</span></span> &times; 100 =
+                                <strong>15.02%</strong>.</li>
+                            <li><strong>Country N Tax Rate:</strong> <strong>18.00%</strong>. (Lower rate =
                                 <strong>15.02%</strong>).
                             </li>
                         </ul>
@@ -2832,16 +1873,16 @@
                         </p>
                         <div class="formula-box">
                             <div class="formula-content" style="font-size:0.95rem; text-align:left;">
-                                $$\text{Agri Income: } ₹1,30,000\ +\ \text{Net Royalty u/s 151: } (5,50,000 - 3,00,000 =
-                                ₹2,50,000)\ +\ \text{Dividend: } ₹85,000$$
-                                $$-\ \text{Loss Set-Off: } ₹1,10,000\ =\ \mathbf{Net\ Doubly\ Taxed\ Income\ =\
-                                ₹3,55,000}$$
+                                <div class="formula-box">Agri Income: ₹1,30,000 + Net Royalty u/s 151: (5,50,000 - 3,00,000 =
+                                ₹2,50,000) + Dividend: ₹85,000</div>
+                                <div class="formula-box">- Loss Set-Off: ₹1,10,000 = <strong>Net Doubly Taxed Income =\
+                                ₹3,55,000</strong></div>
                             </div>
                         </div>
                         <ul class="styled-list">
-                            <li><strong>Deduction u/s 160:</strong> $3,55,000 \times 15.02\% = \mathbf{₹53,321}$.</li>
-                            <li><strong>Net Tax Liability:</strong> $1,80,960 - 53,321 = ₹1,27,639 \approx
-                                \mathbf{₹1,27,640}$ (rounded off u/s 288B).</li>
+                            <li><strong>Deduction u/s 160:</strong> 3,55,000 &times; 15.02% = <strong>₹53,321</strong>.</li>
+                            <li><strong>Net Tax Liability:</strong> 1,80,960 - 53,321 = ₹1,27,639 &approx;
+                                <strong>₹1,27,640</strong> (rounded off u/s 288B).</li>
                         </ul>
                     </div>
                 </div>
@@ -2946,11 +1987,11 @@
                         <p style="margin-top:1rem;"><strong>Step 2: Tax Liability under Section 115BAC:</strong></p>
                         <ul class="styled-list">
                             <li>Tax on ₹17,95,000: Up to ₹15L = ₹1,40,000; Balance ₹2,95,000 @ 30% = ₹88,500
-                                $\rightarrow$ Base Tax = ₹1,59,000.</li>
-                            <li>Add: Health and Education Cess @ 4%: $1,59,000 \times 4\% = ₹6,360$.</li>
-                            <li><strong>Total Indian Tax Payable:</strong> $\mathbf{₹1,65,360}$.</li>
-                            <li><strong>Average Indian Tax Rate:</strong> $\frac{1,65,360}{17,95,000} \times 100 =
-                                \mathbf{9.21\%}$.</li>
+                                &rarr; Base Tax = ₹1,59,000.</li>
+                            <li>Add: Health and Education Cess @ 4%: 1,59,000 &times; 4% = ₹6,360.</li>
+                            <li><strong>Total Indian Tax Payable:</strong> <strong>₹1,65,360</strong>.</li>
+                            <li><strong>Average Indian Tax Rate:</strong> <span class="formula-frac"><span class="formula-num">1,65,360</span><span class="formula-den">17,95,000</span></span> &times; 100 =
+                                <strong>9.21%</strong>.</li>
                         </ul>
 
                         <p style="margin-top:1rem;"><strong>Step 3: Deduction under Section 160:</strong></p>
@@ -2970,8 +2011,8 @@
                                         <td>Agri ₹94,000 + Royalty ₹7,30,000 = <strong>₹8,24,000</strong></td>
                                         <td>Indian Rate: 9.21%<br>Country S Rate: 16%<br><strong>Lower = 9.21%</strong>
                                         </td>
-                                        <td style="text-align:right; font-weight:700;">75,890<br><small>($8,24,000
-                                                \times 9.21\%$)</small></td>
+                                        <td style="text-align:right; font-weight:700;">75,890<br><small>(8,24,000
+                                                &times; 9.21%)</small></td>
                                     </tr>
                                     <tr>
                                         <td><strong>Country T</strong></td>
@@ -2979,8 +2020,8 @@
                                         </td>
                                         <td>Indian Rate: 9.21%<br>Country T Rate: 20%<br><strong>Lower = 9.21%</strong>
                                         </td>
-                                        <td style="text-align:right; font-weight:700;">45,037<br><small>($4,89,000
-                                                \times 9.21\%$)</small></td>
+                                        <td style="text-align:right; font-weight:700;">45,037<br><small>(4,89,000
+                                                &times; 9.21%)</small></td>
                                     </tr>
                                     <tr style="background:#f1f5f9; font-weight:700;">
                                         <td colspan="3"><strong>Total Deduction u/s 160 (Country S + Country T)</strong>
@@ -2991,133 +2032,21 @@
                                 </tbody>
                             </table>
                         </div>
-                        <p style="margin-top:10px;"><strong>Net Tax Liability in India:</strong> $1,65,360 - 1,20,927 =
-                            ₹44,433 \approx \mathbf{₹44,430}$ (rounded off u/s 288B).</p>
+                        <p style="margin-top:10px;"><strong>Net Tax Liability in India:</strong> 1,65,360 - 1,20,927 =
+                            ₹44,433 &approx; <strong>₹44,430</strong> (rounded off u/s 288B).</p>
                     </div>
                 </div>
             </section>
-
-
-            <!-- ========================================== -->
-            <!-- CHAPTER BOTTOM NAVIGATION -->
-            <!-- ========================================== -->
-            <div class="bottom-nav">
-                <a href="non_resident_taxation.html" class="nav-btn prev-btn">
-                    <i class="fa-solid fa-arrow-left"></i>
-                    <div>
-                        <div class="nav-label">Previous Chapter</div>
-                        <div class="nav-title">Chapter 21: Non-Resident Taxation</div>
-                    </div>
-                </a>
-                <a href="../../notes/dtnotes.html" class="nav-btn index-btn">
-                    <i class="fa-solid fa-list"></i>
-                    <div>
-                        <div class="nav-label">Master Index</div>
-                        <div class="nav-title">All DT Chapters</div>
-                    </div>
-                </a>
-                <a href="advance_rulings.html" class="nav-btn next-btn">
-                    <div>
-                        <div class="nav-label">Next Chapter</div>
-                        <div class="nav-title">Chapter 23: Advance Rulings (BAR)</div>
-                    </div>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </div>
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 6</span>
+        </div>
     </div>
-
-    <!-- Back to Top Floating Button -->
-    <button id="back-to-top" title="Go to top"
-        style="display:none; position:fixed; bottom:30px; right:30px; width:45px; height:45px; border-radius:50%; background:var(--primary); color:#fff; border:none; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,0.2); z-index:999; align-items:center; justify-content:center; font-size:1.1rem;">
-        <i class="fa-solid fa-arrow-up"></i>
-    </button>
-
-    <!-- JavaScript Interactions -->
-    <script>
-        // Reading Progress Bar
-        window.addEventListener('scroll', function () {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            const progressBar = document.getElementById('scroll-progress-bar');
-            if (progressBar) {
-                progressBar.style.width = scrolled + '%';
-            }
-
-            // Back to top visibility
-            const backToTop = document.getElementById('back-to-top');
-            if (backToTop) {
-                if (winScroll > 300) {
-                    backToTop.style.display = 'flex';
-                } else {
-                    backToTop.style.display = 'none';
-                }
-            }
-        });
-
-        // Back to top click
-        document.getElementById('back-to-top')?.addEventListener('click', function () {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-
-        // Solution Toggle Function
-        function toggleSolution(id) {
-            const el = document.getElementById(id);
-            if (!el) return;
-            const btn = el.previousElementSibling;
-            if (el.style.display === 'block') {
-                el.style.display = 'none';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = btn.innerHTML.replace('Hide', 'View');
-                }
-            } else {
-                el.style.display = 'block';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = btn.innerHTML.replace('View', 'Hide');
-                }
-            }
-        }
-
-        // Live Sidebar Search Filter
-        const searchInput = document.getElementById('sidebar-search-input');
-        if (searchInput) {
-            searchInput.addEventListener('input', function () {
-                const term = this.value.toLowerCase().trim();
-                const items = document.querySelectorAll('.sidebar-nav .sidebar-item');
-                items.forEach(item => {
-                    const text = item.textContent.toLowerCase();
-                    if (text.includes(term)) {
-                        item.style.display = 'block';
-                    } else {
-                        item.style.display = 'none';
-                    }
-                });
-            });
-        }
-
-        // Scrollspy for active link
-        window.addEventListener('DOMContentLoaded', () => {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const id = entry.target.getAttribute('id');
-                        document.querySelectorAll('.sidebar-link').forEach(link => {
-                            if (link.getAttribute('href') === '#' + id) {
-                                link.classList.add('active');
-                            } else {
-                                link.classList.remove('active');
-                            }
-                        });
-                    }
-                });
-            }, { rootMargin: '-20% 0px -70% 0px' });
-
-            document.querySelectorAll('section[id], div[id^="sec-"]').forEach(section => {
-                observer.observe(section);
-            });
-        });
-    </script>
+    <div class="chapter-nav-row">
+        <a href="non_resident_taxation.html" class="chapter-nav-btn">&larr; Prev: Ch 21 &bull; Non-Resident Taxation</a>
+        <a href="advance_rulings.html" class="chapter-nav-btn">Next: Ch 23 &bull; Board for Advance Rulings &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
 
 </html>

@@ -4,1085 +4,138 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chapter 26: Application and Interpretation of Tax Treaties &amp; MLI | CA Final DT Notes | Calcium Notes
-    </title>
-
-    <!-- Meta tags for SEO -->
     <meta name="description"
         content="Master CA Final Direct Tax Chapter 26: Application and Interpretation of Tax Treaties &amp; MLI. Exhaustive coverage of VCLT Articles 26, 27, 31, 32, 33, Connecting Factors (Residence vs Source), Constitutional Powers (Articles 51(c) &amp; 253), Canons of Treaty Interpretation (Golden Rule, Purposive, Effectiveness, Contemporanea Expositio), MFN Clause &amp; Supreme Court Nestle Ruling, Ambulatory vs Static Approach, and Synthesised Texts.">
     <meta name="keywords"
         content="Tax Treaties, Interpretation of DTAA, VCLT, Vienna Convention on Law of Treaties, Article 31 VCLT, Article 32 VCLT, Connecting Factors, Juridical Double Taxation, Economic Double Taxation, MFN Clause, Supreme Court Nestle Ruling, Ambulatory Approach, Static Approach, Section 90, Section 159, CA Final DT Notes AY 2025-26, AY 2026-27">
     <meta name="author" content="Calcium Notes">
+    <title>Chapter 26: Application and Interpretation of Tax Treaties &amp; MLI | CA Final DT Notes | Calcium Notes</title>
     <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/DT/tax_treaties_interpretation.html">
-
-    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
-    <!-- MathJax for KaTeX math formatting -->
+    <link rel="stylesheet" href="dt_book.css">
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-light: #3b82f6;
-            --primary-dark: #0f172a;
-            --accent: #d97706;
-            --accent-light: #fef3c7;
-            --danger: #dc2626;
-            --danger-light: #fee2e2;
-            --success: #16a34a;
-            --success-light: #dcfce7;
-            --info: #0284c7;
-            --info-light: #e0f2fe;
-            --warning: #ca8a04;
-            --warning-light: #fef9c3;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-500: #64748b;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --border-color: #e2e8f0;
-            --card-bg: #ffffff;
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-            --heading-one-color: #1e3a8a;
-            --subheading-one-color: #0284c7;
-            --text-black: #000000;
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: var(--font-sans);
-            background-color: var(--slate-50);
-            color: var(--slate-800);
-            line-height: 1.75;
-            font-size: 17px;
-            overflow-x: hidden;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-        #scroll-progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: rgba(226, 232, 240, 0.6);
-            z-index: 9999;
-            backdrop-filter: blur(2px);
-        }
-
-        #scroll-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-            border-radius: 0 2px 2px 0;
-            transition: width 0.1s linear;
-            box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-        }
-
-        /* Layout Structure */
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sidebar Navigation */
-        .sidebar {
-            width: 320px;
-            background-color: #ffffff;
-            border-right: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
-            height: 100vh;
-            overflow-y: auto;
-            flex-shrink: 0;
-            display: flex;
-            flex-direction: column;
-            z-index: 100;
-        }
-
-        .sidebar-header {
-            padding: 24px 20px 16px 20px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .sidebar-brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: var(--primary);
-            text-decoration: none;
-        }
-
-        .sidebar-brand i {
-            font-size: 1.4rem;
-            color: var(--primary-light);
-        }
-
-        .sidebar-brand span {
-            color: var(--accent);
-        }
-
-        .sidebar-search {
-            padding: 14px 20px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .sidebar-search-box {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            background-color: var(--slate-100);
-            padding: 8px 14px;
-            border-radius: 8px;
-            border: 1px solid var(--slate-200);
-        }
-
-        .sidebar-search-box i {
-            color: var(--slate-400);
-            font-size: 13px;
-        }
-
-        .sidebar-search-box input {
-            border: none;
-            background: transparent;
-            font-size: 13px;
-            width: 100%;
-            color: var(--slate-700);
-            outline: none;
-            font-family: var(--font-sans);
-        }
-
-        .sidebar-nav {
-            list-style: none;
-            padding: 14px 12px;
-            overflow-y: auto;
-            flex-grow: 1;
-        }
-
-        .sidebar-section-title {
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--slate-400);
-            padding: 12px 10px 6px 10px;
-        }
-
-        .sidebar-item {
-            margin-bottom: 3px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 8px 12px;
-            border-radius: 6px;
-            color: var(--slate-600);
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 500;
-            transition: all 0.2s ease;
-        }
-
-        .sidebar-link:hover {
-            background-color: var(--slate-100);
-            color: var(--primary);
-        }
-
-        .sidebar-link.active {
-            background-color: #eff6ff;
-            color: var(--primary);
-            font-weight: 600;
-        }
-
-        .sidebar-badge {
-            font-size: 10.5px;
-            font-weight: 600;
-            padding: 2px 6px;
-            border-radius: 4px;
-            background-color: var(--slate-200);
-            color: var(--slate-600);
-            font-family: var(--font-mono);
-        }
-
-        .sidebar-link.active .sidebar-badge {
-            background-color: var(--primary);
-            color: #ffffff;
-        }
-
-        .sidebar-footer {
-            padding: 14px 20px;
-            border-top: 1px solid var(--border-color);
-            font-size: 12px;
-            color: var(--slate-400);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .sidebar-footer a {
-            color: var(--primary-light);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        /* Main Content */
-        .main-content {
-            flex-grow: 1;
-            padding: 40px 48px 80px 48px;
-            max-width: 1120px;
-        }
-
-        @media (max-width: 1024px) {
-            .page-wrapper {
-                flex-direction: column;
-            }
-
-            .sidebar {
-                width: 100%;
-                height: auto;
-                position: relative;
-            }
-
-            .main-content {
-                padding: 24px 20px;
-            }
-        }
-
-        /* Chapter Header Banner */
-        .chapter-header {
-            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
-            border-radius: 14px;
-            padding: 36px 40px;
-            color: #ffffff;
-            margin-bottom: 36px;
-            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.15);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .chapter-header::after {
-            content: "";
-            position: absolute;
-            top: -50px;
-            right: -50px;
-            width: 200px;
-            height: 200px;
-            background: radial-gradient(circle, rgba(59, 130, 246, 0.25) 0%, rgba(255, 255, 255, 0) 70%);
-            border-radius: 50%;
-        }
-
-        .chapter-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: rgba(255, 255, 255, 0.12);
-            backdrop-filter: blur(8px);
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 12px;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: #93c5fd;
-            margin-bottom: 14px;
-        }
-
-        .chapter-title {
-            font-family: var(--font-heading);
-            font-size: 2.2rem;
-            font-weight: 800;
-            line-height: 1.25;
-            margin-bottom: 14px;
-            letter-spacing: -0.02em;
-        }
-
-        .chapter-desc {
-            font-size: 15px;
-            line-height: 1.6;
-            color: #cbd5e1;
-            max-width: 900px;
-            margin-bottom: 22px;
-        }
-
-        .chapter-meta-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            border-top: 1px solid rgba(255, 255, 255, 0.15);
-            padding-top: 18px;
-            font-size: 13px;
-            color: #94a3b8;
-        }
-
-        .meta-pill {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            color: #e2e8f0;
-        }
-
-        .meta-pill i {
-            color: #38bdf8;
-        }
-
-        /* Section Cards */
-        .section-card {
-            margin-bottom: 40px;
-            scroll-margin-top: 30px;
-        }
-
-        .section-header {
-            display: flex;
-            align-items: flex-start;
-            gap: 16px;
-            margin-bottom: 20px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid var(--slate-200);
-        }
-
-        .section-number {
-            font-family: var(--font-mono);
-            font-size: 14px;
-            font-weight: 700;
-            color: #ffffff;
-            background: var(--primary);
-            padding: 4px 10px;
-            border-radius: 6px;
-            white-space: nowrap;
-        }
-
-        .section-title-wrap {
-            flex-grow: 1;
-        }
-
-        .section-title {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--slate-900);
-            line-height: 1.3;
-        }
-
-        .section-subtitle {
-            font-size: 13.5px;
-            color: var(--slate-500);
-            margin-top: 4px;
-        }
-
-        /* Statutory Boxes */
-        .statutory-box {
-            background-color: #ffffff;
-            border: 1px solid var(--border-color);
-            border-left: 5px solid var(--primary);
-            border-radius: 10px;
-            padding: 22px;
-            margin-bottom: 22px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-        }
-
-        .statutory-box-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 1.05rem;
-            color: var(--primary);
-            margin-bottom: 12px;
-            border-bottom: 1px dashed var(--slate-200);
-            padding-bottom: 8px;
-        }
-
-        .statutory-box-body {
-            font-size: 14.5px;
-            line-height: 1.65;
-            color: var(--slate-700);
-        }
-
-        .statutory-box-body p {
-            margin-bottom: 10px;
-        }
-
-        .statutory-box-body p:last-child {
-            margin-bottom: 0;
-        }
-
-        .theory-card {
-            background-color: #ffffff;
-            border: 1px solid var(--border-color);
-            border-radius: 10px;
-            padding: 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-        }
-
-        .theory-title {
-            font-family: var(--font-heading);
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--slate-900);
-            margin-bottom: 14px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .theory-title i {
-            color: var(--primary-light);
-        }
-
-        /* Callouts */
-        .callout {
-            border-radius: 8px;
-            padding: 16px 20px;
-            margin: 18px 0;
-            font-size: 14.5px;
-            line-height: 1.6;
-        }
-
-        .callout-header {
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 6px;
-        }
-
-        .callout-info {
-            background-color: var(--info-light);
-            border-left: 4px solid var(--info);
-            color: #0369a1;
-        }
-
-        .callout-warning {
-            background-color: var(--warning-light);
-            border-left: 4px solid var(--warning);
-            color: #854d0e;
-        }
-
-        .callout-danger {
-            background-color: var(--danger-light);
-            border-left: 4px solid var(--danger);
-            color: #991b1b;
-        }
-
-        .callout-success {
-            background-color: var(--success-light);
-            border-left: 4px solid var(--success);
-            color: #166534;
-        }
-
-        /* Tables */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 18px 0;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: #fff;
-        }
-
-        .tax-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 13.5px;
-            text-align: left;
-        }
-
-        .tax-table th {
-            background-color: var(--slate-100);
-            color: var(--slate-700);
-            font-weight: 600;
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .tax-table td {
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--slate-100);
-            color: var(--slate-700);
-            vertical-align: top;
-        }
-
-        .tax-table tbody tr:last-child td {
-            border-bottom: none;
-        }
-
-        .tax-table tbody tr:hover {
-            background-color: var(--slate-50);
-        }
-
-        .badge-tag {
-            display: inline-block;
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-size: 11px;
-            font-weight: 600;
-        }
-
-        .tag-success {
-            background: var(--success-light);
-            color: var(--success);
-        }
-
-        .tag-danger {
-            background: var(--danger-light);
-            color: var(--danger);
-        }
-
-        .tag-warning {
-            background: var(--warning-light);
-            color: var(--warning);
-        }
-
-        .tag-info {
-            background: var(--info-light);
-            color: var(--info);
-        }
-
-        .tag-primary {
-            background: #dbeafe;
-            color: var(--primary);
-        }
-
-        /* Examples & Solutions */
-        .example-box {
-            background-color: #ffffff;
-            border: 1px solid #e0e7ff;
-            border-radius: 10px;
-            padding: 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-            scroll-margin-top: 30px;
-        }
-
-        .example-title {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: #3730a3;
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .btn-solution {
-            background-color: #eff6ff;
-            color: var(--primary);
-            border: 1px solid #bfdbfe;
-            padding: 8px 16px;
-            border-radius: 6px;
-            font-size: 13px;
-            font-weight: 600;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            margin: 14px 0 6px 0;
-            transition: all 0.2s ease;
-        }
-
-        .btn-solution:hover {
-            background-color: var(--primary);
-            color: #ffffff;
-            border-color: var(--primary);
-        }
-
-        .solution-card {
-            display: none;
-            background-color: var(--slate-50);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 20px;
-            margin-top: 14px;
-        }
-
-        /* Lists */
-        .styled-list {
-            list-style: none;
-            padding-left: 0;
-            margin: 10px 0;
-        }
-
-        .styled-list li {
-            position: relative;
-            padding-left: 24px;
-            margin-bottom: 8px;
-            color: var(--slate-700);
-        }
-
-        .styled-list li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: var(--success);
-            font-weight: 700;
-        }
-
-        /* Grids */
-        .grid-2 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 18px;
-            margin: 16px 0;
-        }
-
-        .grid-3 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-            margin: 16px 0;
-        }
-
-        /* Bottom Nav */
-        .bottom-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding-top: 30px;
-            margin-top: 40px;
-            border-top: 1px solid var(--border-color);
-        }
-
-        .nav-btn {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-            color: var(--slate-700);
-            padding: 10px 18px;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: #fff;
-            font-size: 14px;
-            font-weight: 600;
-            transition: all 0.2s ease;
-        }
-
-        .nav-btn:hover {
-            background-color: var(--slate-50);
-            border-color: var(--primary-light);
-            color: var(--primary);
-        }
-
-        .nav-label {
-            font-size: 11px;
-            color: var(--slate-400);
-            text-transform: uppercase;
-        }
-
-        .nav-title {
-            font-size: 14px;
-            font-weight: 700;
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
 </head>
 
 <body>
-    <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <a href="../../notes/dtnotes.html" class="sidebar-brand">
-                    <i class="fa-solid fa-scale-unbalanced-flip"></i>
-                    <div>Calcium <span>DT Notes</span></div>
-                </a>
-            </div>
-
-            <div class="sidebar-search">
-                <div class="sidebar-search-box">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="sidebar-search-input" placeholder="Quick find topic/principle...">
-                </div>
-            </div>
-
-            <ul class="sidebar-nav">
-                <li class="sidebar-section-title">1. Foundations of Tax Treaties</li>
-                <li class="sidebar-item">
-                    <a href="#sec-intro" class="sidebar-link">
-                        <span>Sources of Int'l Law</span>
-                        <span class="sidebar-badge">26.1</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-double-taxation" class="sidebar-link">
-                        <span>Connecting Factors</span>
-                        <span class="sidebar-badge">26.2</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-treaties-overview" class="sidebar-link">
-                        <span>Treaty Powers &amp; Types</span>
-                        <span class="sidebar-badge">26.3</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">2. VCLT &amp; Canons of Interpretation</li>
-                <li class="sidebar-item">
-                    <a href="#sec-vclt-rules" class="sidebar-link">
-                        <span>VCLT Arts 26, 27, 31-33</span>
-                        <span class="sidebar-badge">26.4</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-interpretation-canons" class="sidebar-link">
-                        <span>Canons of Interpretation</span>
-                        <span class="sidebar-badge">Golden &bull; Purposive</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">3. Extrinsic Aids, MFN &amp; Approaches</li>
-                <li class="sidebar-item">
-                    <a href="#sec-extrinsic-aids" class="sidebar-link">
-                        <span>Extrinsic Aids &amp; OECD</span>
-                        <span class="sidebar-badge">Commentaries</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-mfn-nestle" class="sidebar-link">
-                        <span>MFN &amp; Nestle SC Ruling</span>
-                        <span class="sidebar-badge">Cir 3/2022</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-ambulatory-static" class="sidebar-link">
-                        <span>Ambulatory vs Static</span>
-                        <span class="sidebar-badge">Art 3(2) &bull; MLI</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">4. Practical Application (TYK)</li>
-                <li class="sidebar-item">
-                    <a href="#sec-tyk" class="sidebar-link">
-                        <span>ICAI TYK (Q1 to Q5)</span>
-                        <span class="sidebar-badge">TYK 1-5</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-1" class="sidebar-link">
-                        <span>TYK 1: Connecting Factors</span>
-                        <span class="sidebar-badge">Residence/Source</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-2" class="sidebar-link">
-                        <span>TYK 2: Treaty Objectives</span>
-                        <span class="sidebar-badge">Allocation</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-3" class="sidebar-link">
-                        <span>TYK 3: Article 31 VCLT</span>
-                        <span class="sidebar-badge">General Rule</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-4" class="sidebar-link">
-                        <span>TYK 4: Extrinsic Aids</span>
-                        <span class="sidebar-badge">Travaux</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-5" class="sidebar-link">
-                        <span>TYK 5: Matrix Inc MFN Case</span>
-                        <span class="sidebar-badge">Nestle Ruling</span>
-                    </a>
-                </li>
-            </ul>
-
-            <div class="sidebar-footer">
-                <span>AY 2025-26 &amp; AY 2026-27</span>
-                <a href="../../notes/dtnotes.html"><i class="fa-solid fa-list-check"></i> Index</a>
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="main-content">
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="tax_treaties_interpretation_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="tax_treaties_interpretation.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 26 &bull; Tax Treaty Interpretation</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-            <!-- Header Hero Banner -->
-            <div class="chapter-header">
-                <div class="chapter-tag">
-                    <i class="fa-solid fa-scale-balanced"></i> CA Final Direct Tax Laws &bull; Module 4: International
-                    Taxation &amp; Tax Treaties
-                </div>
-                <h1 class="chapter-title">Chapter 26: Application and Interpretation of Tax Treaties &amp; MLI</h1>
-                <p class="chapter-desc">
-                    Exhaustive study notes on the legal architecture, constitutional foundations, and judicial
-                    interpretation of Double Taxation Avoidance Agreements (DTAAs) under public international law.
-                    Covers the Vienna Convention on the Law of Treaties (VCLT Articles 26, 27, 31, 32, 33), Connecting
-                    Factors (Residence vs Source links), Constitutional Treaty Powers (Articles 51(c) &amp; 253 of the
-                    Constitution of India), Canons of Customary International Law (Golden Rule, Purposive/Teleological
-                    Approach, Principle of Effectiveness, Liberal Construction), Extrinsic Aids (OECD/UN Commentaries,
-                    Travaux Préparatoires), the landmark Supreme Court ruling in <em>Nestle SA</em> on the Most Favoured
-                    Nation (MFN) clause, Ambulatory vs Static Approaches under Article 3(2), and Synthesised Texts under
-                    the Multilateral Instrument (MLI).
-                </p>
-                <div class="chapter-meta-bar">
-                    <div class="meta-pill"><i class="fa-solid fa-book-bookmark"></i> VCLT Articles 26, 27, 31, 32, 33
-                    </div>
-                    <div class="meta-pill"><i class="fa-solid fa-landmark"></i> Indian Constitution Articles 51(c) &amp;
-                        253</div>
-                    <div class="meta-pill"><i class="fa-solid fa-gavel"></i> SC Landmark Ruling in Nestle SA (2023)
-                    </div>
-                    <div class="meta-pill"><i class="fa-solid fa-graduation-cap"></i> 5 ICAI TYK Questions Fully Solved
-                    </div>
-                </div>
-            </div>
-
-            <!-- ========================================================================= -->
-            <!-- MODULE 1: SOURCES OF INT'L LAW, CONNECTING FACTORS & TREATIES OVERVIEW    -->
-            <!-- ========================================================================= -->
-
-            <!-- 26.1 INTRODUCTION & SOURCES OF INTERNATIONAL LAW -->
-            <section id="sec-intro" class="section-card">
+        <h1 class="chapter-title">Chapter 26: Application and Interpretation of Tax Treaties &amp; MLI</h1>
+        <div class="chapter-subtitle-book">Module 3 &bull; International Tax &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">Exhaustive study notes on the legal architecture, constitutional foundations, and judicial interpretation of Double Taxation Avoidance Agreements (DTAAs) under public international law. Covers the Vienna Convention on the Law of Treaties (VCLT Articles 26, 27, 31, 32, 33), Connecting Factors (Residence vs Source links), Constitutional Treaty Powers (Articles 51(c) &amp; 253 of the Constitution of India), Canons of Customary International Law (Golden Rule, Purposive/Teleological Approach, Principle of Effectiveness, Liberal Construction), Extrinsic Aids (OECD/UN Commentaries, Travaux Préparatoires), the landmark Supreme Court ruling in Nestle SA on the Most Favoured Nation (MFN) clause, Ambulatory vs Static Approaches under Article 3(2), and Synthesised Texts under the Multilateral Instrument (MLI).</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Section 90(2) 'Whichever Is More Beneficial' Treaty Override Selector</strong> <span class="sec-pill">Source-by-Source Selective Choice!</span></li><li><strong>VCLT Articles 31 &amp; 32 + Static vs Ambulatory Treaty Interpretation Flow</strong> <span class="sec-pill">Good Faith & Plain Meaning First!</span></li><li><strong>TRC &amp; Electronic Form 10F Compliance Gate [Sec 90(4)/(5)]</strong> <span class="sec-pill">Mandatory Treaty Claim Docs!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (9 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-intro" class="index-link">
+                    <span>Introduction &amp; Sources of Public International Law</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-double-taxation" class="index-link">
+                    <span>Double Taxation &amp; The Two Connecting Factors</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-treaties-overview" class="index-link">
+                    <span>Tax Treaties: Overview, Nature &amp; Indian Constitutional Powers</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-vclt-rules" class="index-link">
+                    <span>The Vienna Convention on the Law of Treaties (VCLT)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-interpretation-canons" class="index-link">
+                    <span>Canons of Customary International Law for Interpreting Treaties</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-extrinsic-aids" class="index-link">
+                    <span>Extrinsic Aids to Interpretation of Tax Treaties</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-mfn-nestle" class="index-link">
+                    <span>The Most Favoured Nation (MFN) Clause &amp; The Supreme Court Nestle Ruling</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-ambulatory-static" class="index-link">
+                    <span>Ambulatory vs. Static Approach &amp; MLI Synthesised Texts</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>ICAI Test Your Knowledge (TYK) &mdash; Fully Solved Board Questions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>Introduction &amp; Sources of Public International Law</span>
+            <span>Ch 26 &bull; Tax Treaty Interpretation</span>
+        </div>
+        <section id="sec-intro" class="section-card">
                 <div class="section-header">
                     <div class="section-number">26.1</div>
                     <div class="section-title-wrap">
                         <h2 class="section-title">Introduction &amp; Sources of Public International Law</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">TRC &amp; Electronic Form 10F Compliance Gate [Sec 90(4)/(5)]</span><span class="fc-sec-badge">Mandatory Treaty Claim Docs!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">Obtain TRC from Foreign Gov<small>Valid for relevant FY/calendar year</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">Check TRC Contains All 21AB Details<small>Name, Status, Nationality, TIN, Address, Stay Period</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">Missing Details? File Electronic Form 10F<small>Mandatory E-filing on India Portal (even without PAN via Non-Resident option!)</small></div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Section 90(2) 'Whichever Is More Beneficial' Treaty Override Selector</span><span class="fc-sec-badge">Source-by-Source Selective Choice!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Compare Domestic Income-Tax Act Liability vs Applicable DTAA Provision (After PPT &amp; TRC + Form 10F):</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">DOMESTIC ACT MORE BENEFICIAL -> APPLY ACT</span><br>Assessee can pick Act for one income stream (e.g. Exempt Div/CG) AND pick Treaty for another stream (e.g. 10% FTS) in the SAME year! (Check: Surcharge &amp; 4% Cess are <strong>NOT added</strong> to Treaty flat rate!).</div>
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">DTAA MORE BENEFICIAL -> APPLY TREATY</span><br>Must hold valid <strong>TRC (Tax Residency Certificate)</strong> + electronic <strong>Form 10F</strong>! Note: <strong>GAAR overrides Treaty u/s 90(2A)</strong>!</div>
+    </div>
+  </div>
+</div>
+
                         <div class="section-subtitle">Article 38(1) of the International Court of Justice (ICJ) &amp;
                             The Philosophy of Treaties</div>
                     </div>
@@ -1139,9 +192,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- 26.2 DOUBLE TAXATION & CONNECTING FACTORS -->
-            <section id="sec-double-taxation" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-double-taxation" class="section-card">
                 <div class="section-header">
                     <div class="section-number">26.2</div>
                     <div class="section-title-wrap">
@@ -1258,9 +310,18 @@
                     </ul>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 6</span>
+        </div>
+    </div>
 
-            <!-- 26.3 TAX TREATIES: AN OVERVIEW & CONSTITUTIONAL POWERS -->
-            <section id="sec-treaties-overview" class="section-card">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>Tax Treaties: Overview, Nature &amp; Indian Constitutional Powers</span>
+            <span>Ch 26 &bull; Tax Treaty Interpretation</span>
+        </div>
+        <section id="sec-treaties-overview" class="section-card">
                 <div class="section-header">
                     <div class="section-number">26.3</div>
                     <div class="section-title-wrap">
@@ -1413,17 +474,35 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 6</span>
+        </div>
+    </div>
 
-            <!-- ========================================================================= -->
-            <!-- MODULE 2: VCLT ARTICLES 26, 27, 31-33 & CANONS OF INTERPRETATION          -->
-            <!-- ========================================================================= -->
-
-            <!-- 26.4 VCLT ARTICLES 26, 27, 31, 32 & 33 -->
-            <section id="sec-vclt-rules" class="section-card">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>The Vienna Convention on the Law of Treaties (VCLT)</span>
+            <span>Ch 26 &bull; Tax Treaty Interpretation</span>
+        </div>
+        <section id="sec-vclt-rules" class="section-card">
                 <div class="section-header">
                     <div class="section-number">26.4 (VCLT)</div>
                     <div class="section-title-wrap">
                         <h2 class="section-title">The Vienna Convention on the Law of Treaties (VCLT)</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">VCLT Articles 31 &amp; 32 + Static vs Ambulatory Treaty Interpretation Flow</span><span class="fc-sec-badge">Good Faith & Plain Meaning First!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">Art 31: General Rule<small>Good faith + Ordinary meaning in Context &amp; Object/Purpose</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">Art 32: Supplementary Means<small>Use <em>Travaux Preparatoires</em> ONLY if Art 31 is ambiguous/absurd</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-warn">Static vs Ambulatory [Art 3(2)]<small>Undefined terms look to current domestic law (Ambulatory) UNLESS context bars</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">Indian Courts &amp; Unilateral Amendments<small>Domestic retrospective amendment CANNOT unilaterally rewrite DTAA!</small></div>
+  </div>
+</div>
+
                         <div class="section-subtitle">Articles 26, 27, 31 (General Rule), 32 (Supplementary Means) &amp;
                             33 (Multilingual Treaties)</div>
                     </div>
@@ -1540,9 +619,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 6</span>
+        </div>
+    </div>
 
-            <!-- CANONS OF CUSTOMARY INTERNATIONAL LAW IN INTERPRETATION -->
-            <section id="sec-interpretation-canons" class="section-card">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>Canons of Customary International Law for Interpreting Treaties</span>
+            <span>Ch 26 &bull; Tax Treaty Interpretation</span>
+        </div>
+        <section id="sec-interpretation-canons" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Canons</div>
                     <div class="section-title-wrap">
@@ -1646,13 +734,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ========================================================================= -->
-            <!-- MODULE 3: EXTRINSIC AIDS, MFN CLAUSE, NESTLE RULING & AMBULATORY APPROACH -->
-            <!-- ========================================================================= -->
-
-            <!-- EXTRINSIC AIDS TO TREATY INTERPRETATION -->
-            <section id="sec-extrinsic-aids" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-extrinsic-aids" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Extrinsic Aids</div>
                     <div class="section-title-wrap">
@@ -1738,9 +821,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 6</span>
+        </div>
+    </div>
 
-            <!-- THE MOST FAVOURED NATION (MFN) CLAUSE & NESTLE RULING -->
-            <section id="sec-mfn-nestle" class="section-card">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>The Most Favoured Nation (MFN) Clause &amp; The Supreme Court ...</span>
+            <span>Ch 26 &bull; Tax Treaty Interpretation</span>
+        </div>
+        <section id="sec-mfn-nestle" class="section-card">
                 <div class="section-header">
                     <div class="section-number">MFN &amp; Nestle</div>
                     <div class="section-title-wrap">
@@ -1825,9 +917,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- AMBULATORY VS STATIC APPROACH & MLI SYNTHESISED TEXTS -->
-            <section id="sec-ambulatory-static" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-ambulatory-static" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Approaches &amp; MLI</div>
                     <div class="section-title-wrap">
@@ -1920,12 +1011,18 @@
                     </ul>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 6</span>
+        </div>
+    </div>
 
-            <!-- ========================================================================= -->
-            <!-- MODULE 4: ICAI TEST YOUR KNOWLEDGE (TYK QUESTIONS 1 TO 5)                 -->
-            <!-- ========================================================================= -->
-
-            <section id="sec-tyk" class="section-card">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>ICAI Test Your Knowledge (TYK) &mdash; Fully Solved Board Ques...</span>
+            <span>Ch 26 &bull; Tax Treaty Interpretation</span>
+        </div>
+        <section id="sec-tyk" class="section-card">
                 <div class="section-header">
                     <div class="section-number">TYK 1 - 5</div>
                     <div class="section-title-wrap">
@@ -2252,119 +1349,23 @@
                                     imported into an existing treaty.</li>
                                 <li>Therefore, Pilu Ltd. must deduct tax at source (TDS) on the dividend of ₹50,00,000
                                     at the treaty rate of <strong>15%</strong> under the India-Country X DTAA:
-                                    $$\text{Tax Liability} = \text{₹}50,00,000 \times 15\% = \mathbf{\text{₹}7,50,000}$$
+                                    <div class="formula-box">Tax Liability = ₹50,00,000 &times; 15% = <strong>₹7,50,000</strong></div>
                                 </li>
                             </ul>
                         </div>
                     </div>
                 </div>
             </section>
-
-            <!-- Bottom Navigation Bar -->
-            <nav class="bottom-nav">
-                <a href="beps.html" class="nav-btn">
-                    <i class="fa-solid fa-arrow-left"></i>
-                    <div>
-                        <div class="nav-label">Previous Chapter</div>
-                        <div class="nav-title">Chapter 25: BEPS &amp; MLI</div>
-                    </div>
-                </a>
-
-                <a href="../../notes/dtnotes.html" class="nav-btn" style="text-align: center;">
-                    <i class="fa-solid fa-list-check"></i>
-                    <div>
-                        <div class="nav-label">Master Index</div>
-                        <div class="nav-title">All Chapters</div>
-                    </div>
-                </a>
-
-                <a href="model_tax_conventions.html" class="nav-btn" style="text-align: right;">
-                    <div>
-                        <div class="nav-label">Next Chapter</div>
-                        <div class="nav-title">Chapter 27: Model Conventions &rarr;</div>
-                    </div>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </nav>
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 6</span>
+        </div>
     </div>
-
-    <!-- Interactive Scripts -->
-    <script>
-        // Reading Progress Bar
-        window.addEventListener('scroll', function () {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            const progressBar = document.getElementById('scroll-progress-bar');
-            if (progressBar) {
-                progressBar.style.width = scrolled + '%';
-            }
-        });
-
-        // Toggle Solution Cards
-        function toggleSolution(id) {
-            const card = document.getElementById(id);
-            if (!card) return;
-            const btn = card.previousElementSibling;
-            if (card.style.display === 'block') {
-                card.style.display = 'none';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = '<i class="fa-solid fa-eye"></i> View Comprehensive Solution';
-                }
-            } else {
-                card.style.display = 'block';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = '<i class="fa-solid fa-eye-slash"></i> Hide Solution';
-                }
-            }
-        }
-
-        // Sidebar Search / Quick Find
-        const searchInput = document.getElementById('sidebar-search-input');
-        if (searchInput) {
-            searchInput.addEventListener('input', function (e) {
-                const term = e.target.value.toLowerCase().trim();
-                const items = document.querySelectorAll('.sidebar-nav .sidebar-item');
-                items.forEach(function (item) {
-                    const text = item.textContent.toLowerCase();
-                    if (text.includes(term)) {
-                        item.style.display = 'block';
-                    } else {
-                        item.style.display = 'none';
-                    }
-                });
-            });
-        }
-
-        // Scrollspy to Highlight Active Sidebar Link
-        window.addEventListener('DOMContentLoaded', function () {
-            const sections = document.querySelectorAll('section[id], div[id^="tyk-"]');
-            const navLinks = document.querySelectorAll('.sidebar-link');
-
-            window.addEventListener('scroll', function () {
-                let current = '';
-                const scrollPos = window.pageYOffset || document.documentElement.scrollTop;
-
-                sections.forEach(function (section) {
-                    const sectionTop = section.offsetTop - 120;
-                    const sectionHeight = section.offsetHeight;
-                    if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                if (current) {
-                    navLinks.forEach(function (link) {
-                        link.classList.remove('active');
-                        if (link.getAttribute('href') === '#' + current) {
-                            link.classList.add('active');
-                        }
-                    });
-                }
-            });
-        });
-    </script>
+    <div class="chapter-nav-row">
+        <a href="beps.html" class="chapter-nav-btn">&larr; Prev: Ch 25 &bull; BEPS &amp; MLI</a>
+        <a href="model_tax_conventions.html" class="chapter-nav-btn">Next: Ch 27 &bull; Model Tax Conventions &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
 
 </html>

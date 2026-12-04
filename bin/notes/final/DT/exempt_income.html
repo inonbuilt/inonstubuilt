@@ -4,9 +4,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chapter 2: Incomes Not Includible in Total Income | CA Final Direct Tax Notes | Income-tax Act, 2025</title>
-
-    <!-- SEO Meta Tags -->
     <meta name="title"
         content="Chapter 2: Incomes Not Includible in Total Income | CA Final Direct Tax Notes | Income-tax Act, 2025">
     <meta name="description"
@@ -14,16 +11,13 @@
     <meta name="keywords"
         content="CA Final DT Chapter 2, Exempt Income, Section 11, Schedules II to VII, Agricultural Income, Partial Integration, Composite Income, Rule 14, Rule 15, Rule 16, Rule 17, Section 14 disallowance, Calcium Notes">
     <meta name="author" content="Calcium Notes">
+    <title>Chapter 2: Incomes Not Includible in Total Income | CA Final Direct Tax Notes | Income-tax Act, 2025</title>
     <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/DT/exempt_income.html">
-
     <link rel="icon" href="../../../../fevicol.png" type="image/png">
-    <link rel="stylesheet" href="../../assets/template.css">
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Google Analytics -->
+    <link rel="stylesheet" href="dt_book.css">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YYJ8R39EXM"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -31,903 +25,108 @@
         gtag('js', new Date());
         gtag('config', 'G-YYJ8R39EXM');
     </script>
-
-    <style>
-        :root {
-            --primary: #1e40af;
-            --primary-hover: #1d4ed8;
-            --primary-light: #eff6ff;
-            --primary-border: #bfdbfe;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --emerald-600: #059669;
-            --emerald-50: #ecfdf5;
-            --emerald-200: #a7f3d0;
-            --rose-600: #e11d48;
-            --rose-50: #fff1f2;
-            --rose-200: #fecdd3;
-            --amber-600: #d97706;
-            --amber-50: #fffbeb;
-            --amber-200: #fde68a;
-            --indigo-600: #4f46e5;
-            --indigo-50: #eef2ff;
-            --indigo-200: #c7d2fe;
-            --purple-600: #7c3aed;
-            --purple-50: #f5f3ff;
-            --purple-200: #ddd6fe;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-        }
-
-        body {
-            background: #f8fafc;
-            color: var(--slate-800);
-            line-height: 1.75;
-            font-size: 17px;
-        }
-
-        /* Topbar */
-        .topbar {
-            height: 64px;
-            background: #ffffff;
-            border-bottom: 1px solid var(--slate-200);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 24px;
-            position: sticky;
-            top: 0;
-            z-index: 50;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-        }
-
-        .topbar-left {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-
-        .back-hub-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            color: var(--slate-600);
-            text-decoration: none;
-            font-size: 13.5px;
-            font-weight: 600;
-            padding: 7px 14px;
-            border-radius: 8px;
-            background: var(--slate-100);
-            border: 1px solid var(--slate-200);
-            transition: all 0.2s;
-        }
-
-        .back-hub-btn:hover {
-            background: var(--slate-200);
-            color: var(--slate-900);
-        }
-
-        .breadcrumb {
-            font-size: 13.5px;
-            color: var(--slate-600);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .breadcrumb a {
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .breadcrumb a:hover {
-            text-decoration: underline;
-        }
-
-        .topbar-actions {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .btn-action {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 7px 14px;
-            border-radius: 8px;
-            font-size: 13px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.2s;
-        }
-
-        .btn-outline {
-            border: 1px solid var(--slate-300);
-            color: var(--slate-700);
-            background: #ffffff;
-        }
-
-        .btn-outline:hover {
-            background: var(--slate-50);
-            border-color: var(--slate-400);
-        }
-
-        .btn-primary {
-            background: var(--primary);
-            color: #ffffff;
-            border: 1px solid var(--primary);
-        }
-
-        .btn-primary:hover {
-            background: var(--primary-hover);
-        }
-
-        /* Layout */
-        .layout-container {
-            display: flex;
-            max-width: 1600px;
-            margin: 0 auto;
-            position: relative;
-        }
-
-        /* Sidebar Navigation */
-        .sidebar {
-            width: 320px;
-            height: calc(100vh - 64px);
-            position: sticky;
-            top: 64px;
-            overflow-y: auto;
-            border-right: 1px solid var(--slate-200);
-            background: #ffffff;
-            padding: 24px 16px;
-            flex-shrink: 0;
-        }
-
-        .sidebar-section-title {
-            font-size: 11px;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--slate-600);
-            margin: 18px 0 8px 12px;
-        }
-
-        .sidebar-menu {
-            list-style: none;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            padding: 8px 12px;
-            color: var(--slate-700);
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 500;
-            border-radius: 8px;
-            transition: all 0.15s ease;
-            margin-bottom: 2px;
-            line-height: 1.4;
-        }
-
-        .sidebar-link:hover {
-            background: var(--slate-100);
-            color: var(--primary);
-        }
-
-        .sidebar-link.active {
-            background: var(--primary-light);
-            color: var(--primary);
-            font-weight: 700;
-        }
-
-        .sidebar-link .sec-tag {
-            font-size: 10.5px;
-            font-weight: 700;
-            padding: 2px 6px;
-            border-radius: 4px;
-            background: var(--slate-200);
-            color: var(--slate-700);
-            font-family: 'JetBrains Mono', monospace;
-            flex-shrink: 0;
-        }
-
-        .sidebar-link.active .sec-tag {
-            background: var(--primary);
-            color: #ffffff;
-        }
-
-        /* Main Content */
-        .content {
-            flex: 1;
-            padding: 36px 48px;
-            max-width: 1280px;
-            background: #ffffff;
-            min-height: calc(100vh - 64px);
-        }
-
-        /* Chapter Banner */
-        .chapter-header {
-            margin-bottom: 36px;
-            padding-bottom: 28px;
-            border-bottom: 2px solid var(--slate-100);
-        }
-
-        .badge-act {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: #eff6ff;
-            color: #1e40af;
-            border: 1px solid #bfdbfe;
-            padding: 4px 10px;
-            border-radius: 6px;
-            font-size: 12px;
-            font-weight: 700;
-            margin-bottom: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .chapter-title {
-            font-size: 30px;
-            font-weight: 800;
-            color: var(--slate-900);
-            letter-spacing: -0.02em;
-            margin-bottom: 8px;
-            line-height: 1.25;
-        }
-
-        .chapter-subtitle {
-            font-size: 15px;
-            color: var(--slate-600);
-            max-width: 900px;
-            line-height: 1.6;
-        }
-
-        /* Cards & Components */
-        .section-card {
-            background: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-radius: 14px;
-            padding: 28px;
-            margin-bottom: 36px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
-            transition: border-color 0.2s;
-        }
-
-        .section-card:hover {
-            border-color: var(--slate-300);
-        }
-
-        .section-heading-wrapper {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 20px;
-            padding-bottom: 14px;
-            border-bottom: 1px solid var(--slate-200);
-        }
-
-        .section-heading {
-            font-size: 20px;
-            font-weight: 800;
-            color: var(--slate-900);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .sec-pill {
-            background: var(--primary);
-            color: #ffffff;
-            font-size: 12px;
-            font-weight: 700;
-            padding: 3px 8px;
-            border-radius: 6px;
-            font-family: 'JetBrains Mono', monospace;
-        }
-
-        .provision-box {
-            background: #f8fafc;
-            border-left: 4px solid var(--primary);
-            padding: 18px 22px;
-            border-radius: 0 10px 10px 0;
-            margin: 18px 0;
-            font-size: 14.5px;
-            line-height: 1.65;
-            color: var(--slate-800);
-            border-top: 1px solid var(--slate-200);
-            border-right: 1px solid var(--slate-200);
-            border-bottom: 1px solid var(--slate-200);
-        }
-
-        .provision-title {
-            font-size: 13px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--primary);
-            margin-bottom: 8px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .highlight-box {
-            background: var(--amber-50);
-            border-left: 4px solid var(--amber-600);
-            border: 1px solid var(--amber-200);
-            border-left-width: 4px;
-            border-left-color: var(--amber-600);
-            padding: 16px 20px;
-            border-radius: 8px;
-            margin: 18px 0;
-            font-size: 14px;
-            color: #92400e;
-        }
-
-        .danger-box {
-            background: var(--rose-50);
-            border-left: 4px solid var(--rose-600);
-            border: 1px solid var(--rose-200);
-            border-left-width: 4px;
-            border-left-color: var(--rose-600);
-            padding: 16px 20px;
-            border-radius: 8px;
-            margin: 18px 0;
-            font-size: 14px;
-            color: #9f1239;
-        }
-
-        .example-box {
-            background: #ffffff;
-            border: 1px solid #bfdbfe;
-            border-radius: 12px;
-            padding: 22px;
-            margin: 22px 0;
-            box-shadow: 0 2px 4px rgba(30, 64, 175, 0.04);
-        }
-
-        .example-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 14px;
-            padding-bottom: 10px;
-            border-bottom: 1px dashed #bfdbfe;
-        }
-
-        .example-badge {
-            background: #eff6ff;
-            color: var(--primary);
-            font-weight: 700;
-            font-size: 12.5px;
-            padding: 4px 10px;
-            border-radius: 6px;
-            border: 1px solid #dbeafe;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .comp-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 16px 0;
-            font-size: 13.5px;
-            border: 1px solid var(--slate-200);
-            border-radius: 8px;
-            overflow: hidden;
-        }
-
-        .comp-table th {
-            background: #f1f5f9;
-            color: var(--slate-800);
-            font-weight: 700;
-            text-align: left;
-            padding: 10px 14px;
-            border: 1px solid var(--slate-200);
-            font-size: 13px;
-        }
-
-        .comp-table td {
-            padding: 9px 14px;
-            border: 1px solid var(--slate-200);
-            color: var(--slate-700);
-            vertical-align: top;
-        }
-
-        .comp-table tr:nth-child(even) td {
-            background: #fafafa;
-        }
-
-        .comp-table tr:hover td {
-            background: #f8fafc;
-        }
-
-        .num-col {
-            text-align: right;
-            font-family: 'JetBrains Mono', monospace;
-            font-weight: 600;
-        }
-
-        .formula-box {
-            background: #f8fafc;
-            border: 1px solid var(--slate-300);
-            border-radius: 8px;
-            padding: 14px 18px;
-            margin: 14px 0;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 13.5px;
-            color: var(--slate-900);
-            line-height: 1.5;
-        }
-
-        .step-pill {
-            display: inline-block;
-            background: var(--primary-light);
-            color: var(--primary);
-            font-weight: 700;
-            font-size: 11.5px;
-            padding: 2px 7px;
-            border-radius: 4px;
-            margin-right: 6px;
-        }
-
-        .case-tag {
-            background: var(--purple-50);
-            color: var(--purple-600);
-            border: 1px solid var(--purple-200);
-            padding: 3px 8px;
-            border-radius: 6px;
-            font-weight: 700;
-            font-size: 12px;
-            display: inline-block;
-            margin-bottom: 6px;
-        }
-
-        /* Footer Nav */
-        .ch-nav-footer {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-top: 50px;
-            padding-top: 24px;
-            border-top: 2px solid var(--slate-200);
-        }
-
-        .nav-card {
-            display: flex;
-            flex-direction: column;
-            padding: 16px 20px;
-            border-radius: 10px;
-            text-decoration: none;
-            border: 1px solid var(--slate-200);
-            background: #ffffff;
-            min-width: 260px;
-            transition: all 0.2s;
-        }
-
-        .nav-card:hover {
-            border-color: var(--primary);
-            box-shadow: 0 4px 12px rgba(30, 64, 175, 0.06);
-            transform: translateY(-2px);
-        }
-
-        .nav-card .nav-sub {
-            font-size: 11.5px;
-            font-weight: 600;
-            color: var(--slate-600);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .nav-card .nav-title {
-            font-size: 15px;
-            font-weight: 700;
-            color: var(--slate-900);
-            margin-top: 4px;
-        }
-
-        @media (max-width: 1024px) {
-            .sidebar {
-                display: none;
-            }
-
-            .content {
-                padding: 24px 20px;
-            }
-
-            .layout-container {
-                flex-direction: column;
-            }
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-        #scroll-progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: rgba(226, 232, 240, 0.6);
-            z-index: 9999;
-            backdrop-filter: blur(2px);
-        }
-
-        #scroll-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-            border-radius: 0 2px 2px 0;
-            transition: width 0.1s linear;
-            box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
 </head>
 
 <body>
-
-    <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 2 &bull; Exempt Income &amp; Agri</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
+        </div>
+        <h1 class="chapter-title">Chapter 2: Incomes Which Do Not Form Part of Total Income</h1>
+        <div class="chapter-subtitle-book">Module 1 &bull; Substantive Tax &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">Income-tax Act, 2025 • Tax Year 2026-27 • Finance Act, 2026 Chapter 2: Incomes Which Do Not Form Part of Total Income Comprehensive CA Final Direct Tax notes covering Section 11, Schedules II to VII architecture, Agricultural Income under Section 2(5), Partial Integration mathematical steps, Composite Income apportionment (Rubber, Coffee, Tea, Sugarcane), Section 14 / Rule 14 expense disallowance, and all 5 ICAI Illustrations with full tabular calculations.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Composite Agro-Industrial Income Split Decision [Rules 7, 7A, 7B, 8]</strong> <span class="sec-pill">Agri (Exempt) vs Business (Taxable)</span></li><li><strong>Partial Integration of Net Agricultural Income (5-Step Algorithm)</strong> <span class="sec-pill">Applies if Net Agri > Rs.5,000 & NAI > Exemption</span></li><li><strong>Section 14A &amp; Rule 8D Disallowance Mechanics</strong> <span class="sec-pill">Non-Obstante Override!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (7 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-intro" class="index-link">
+                    <span>2.1 Introduction: Exemption under Section 11 vs Deduction under Chapter VIII</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-agri-scope" class="index-link">
+                    <span>Sec 2(5) Agricultural Income: Constitutional Basis & Statutory Scope</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-rule14-sugar" class="index-link">
+                    <span>Composite Composite Income: Business vs Agricultural Apportionment</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-integration-theory" class="index-link">
+                    <span>Integration Partial Integration: Indirect Aggregation Mechanism</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-huf-partner" class="index-link">
+                    <span>Schedules Specific Exemptions: HUF, Firms, Disaster & Sovereign Relief</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-section14" class="index-link">
+                    <span>Sec 14 Section 14: Restriction on Allowability of Expenditure</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>TYK ICAI Test Your Knowledge: Practical Exam Problems & Solutions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
     </div>
-
-
-    <!-- Topbar -->
-    <header class="topbar">
-        <div class="topbar-left">
-            <a href="../../notes/dtnotes.html" class="back-hub-btn">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M19 12H5M12 19l-7-7 7-7" />
-                </svg>
-                DT Notes Hub
-            </a>
-            <div class="breadcrumb">
-                <span>/</span>
-                <a href="../../notes/dtnotes.html">CA Final DT</a>
-                <span>/</span>
-                <span style="font-weight: 600; color: var(--slate-800);">Chapter 2: Incomes Not Includible in Total
-                    Income</span>
-            </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>2.1 Introduction: Exemption under Section 11 vs Deduction unde...</span>
+            <span>Ch 2 &bull; Exempt Income &amp; Agri</span>
         </div>
-        <div class="topbar-actions">
-            <a href="../../notes/dtsections.html" class="btn-action btn-outline">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect x="3" y="3" width="18" height="18" rx="2" />
-                    <path d="M3 9h18M9 21V9" />
-                </svg>
-                Section Index (536 Secs)
-            </a>
-            <a href="pgbp.html" class="btn-action btn-primary">
-                Next: Chapter 3 (PGBP)
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M5 12h14M12 5l7 7-7 7" />
-                </svg>
-            </a>
-        </div>
-    </header>
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="exempt_income_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="exempt_income.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
-        </div>
-        
-
-    <div class="layout-container">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-section-title">1. Introduction & Architecture</div>
-            <ul class="sidebar-menu">
-                <li><a href="#sec-intro" class="sidebar-link active"><span class="sec-tag">2.1</span>Sec 11 vs Chapter
-                        VIII</a></li>
-                <li><a href="#sec-schedules-map" class="sidebar-link"><span class="sec-tag">Map</span>Schedules II–VII
-                        Catalog</a></li>
-            </ul>
-
-            <div class="sidebar-section-title">2. Agricultural Income</div>
-            <ul class="sidebar-menu">
-                <li><a href="#sec-agri-scope" class="sidebar-link"><span class="sec-tag">2(5)</span>Four Limbs of Agri
-                        Income</a></li>
-                <li><a href="#sec-non-agri" class="sidebar-link"><span class="sec-tag">Scope</span>What is NOT Agri
-                        Income</a></li>
-                <li><a href="#sec-farm-building" class="sidebar-link"><span class="sec-tag">Land</span>Urban Land & 10
-                        Examples</a></li>
-                <li><a href="#sec-case-shooting" class="sidebar-link"><span class="sec-tag">Case</span>Film Shooting
-                        Precedent</a></li>
-            </ul>
-
-            <div class="sidebar-section-title">3. Composite Income & Rules</div>
-            <ul class="sidebar-menu">
-                <li><a href="#sec-rule14-sugar" class="sidebar-link"><span class="sec-tag">Sugar</span>Rule 14 & Illus 1
-                        (Amar)</a></li>
-                <li><a href="#sec-composite-rules" class="sidebar-link"><span class="sec-tag">Table</span>Rubber, Coffee
-                        & Tea</a></li>
-                <li><a href="#sec-rubber-illus2" class="sidebar-link"><span class="sec-tag">Illus 2</span>Mr. Nilesh
-                        Rubber Latex</a></li>
-            </ul>
-
-            <div class="sidebar-section-title">4. Partial Integration</div>
-            <ul class="sidebar-menu">
-                <li><a href="#sec-integration-theory" class="sidebar-link"><span
-                            class="sec-tag">Principle</span>Integration Conditions</a></li>
-                <li><a href="#sec-integration-formula" class="sidebar-link"><span class="sec-tag">Zn</span>Formula: Zn =
-                        Xn − Yn</a></li>
-                <li><a href="#sec-integration-illus4" class="sidebar-link"><span class="sec-tag">Illus 4</span>Mr. X
-                        Full Calculations</a></li>
-            </ul>
-
-            <div class="sidebar-section-title">5. Other Exemptions & Sec 14</div>
-            <ul class="sidebar-menu">
-                <li><a href="#sec-huf-partner" class="sidebar-link"><span class="sec-tag">HUF/Firm</span>Member &
-                        Partner Share</a></li>
-                <li><a href="#sec-disaster-awards" class="sidebar-link"><span class="sec-tag">Disaster</span>Disaster
-                        Relief (Illus 5)</a></li>
-                <li><a href="#sec-tribes-sikkim" class="sidebar-link"><span class="sec-tag">Tribes</span>ST & Sikkim
-                        Exemptions</a></li>
-                <li><a href="#sec-local-univ" class="sidebar-link"><span class="sec-tag">Univ</span>Local Bodies &
-                        Hospitals</a></li>
-                <li><a href="#sec-section14" class="sidebar-link"><span class="sec-tag">Sec 14</span>Expense
-                        Disallowance & R. 14</a></li>
-                <li><a href="#sec-case-kribhco" class="sidebar-link"><span class="sec-tag">Case</span>CIT v. Kribhco
-                        (Ch. VIII)</a></li>
-            </ul>
-
-            <div class="sidebar-section-title">6. ICAI Practical Questions</div>
-            <ul class="sidebar-menu">
-                <li><a href="#sec-tyk" class="sidebar-link"><span class="sec-tag">TYK</span>Practical Questions
-                        (1–3)</a></li>
-            </ul>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="content">
-            <!-- Chapter Header Banner -->
-            <div class="chapter-header">
-                <div class="badge-act">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2.5">
-                        <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-                    </svg>
-                    Income-tax Act, 2025 • Tax Year 2026-27 • Finance Act, 2026
-                </div>
-                <h1 class="chapter-title">Chapter 2: Incomes Which Do Not Form Part of Total Income</h1>
-                <p class="chapter-subtitle">
-                    Comprehensive CA Final Direct Tax notes covering Section 11, Schedules II to VII architecture,
-                    Agricultural Income under Section 2(5), Partial Integration mathematical steps, Composite Income
-                    apportionment (Rubber, Coffee, Tea, Sugarcane), Section 14 / Rule 14 expense disallowance, and all 5
-                    ICAI Illustrations with full tabular calculations.
-                </p>
-            </div>
-
-            <!-- ========================================== -->
-            <!-- 1. INTRODUCTION & SECTION 11 ARCHITECTURE  -->
-            <!-- ========================================== -->
-            <section id="sec-intro" class="section-card">
+        <section id="sec-intro" class="section-card">
                 <div class="section-heading-wrapper">
                     <h2 class="section-heading">
                         <span class="sec-pill">2.1</span>
                         Introduction: Exemption under Section 11 vs Deduction under Chapter VIII
                     </h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Section 14A &amp; Rule 8D Disallowance Mechanics</span><span class="fc-sec-badge">Non-Obstante Override!</span></div>
+  <div class="fc-calc">
+    <div class="fc-calc-row fc-calc-add"><span class="fc-calc-op">1</span><span>Direct Expenditure directly relating to Exempt Income (100% Disallowed)</span><span class="fc-calc-note">Rule 8D(2)(i)</span></div>
+    <div class="fc-calc-row fc-calc-add"><span class="fc-calc-op">+</span><span>1% of Annual Average of Monthly Averages of Opening &amp; Closing Exempt Investments Value</span><span class="fc-calc-note">Rule 8D(2)(ii)</span></div>
+    <div class="fc-calc-row fc-calc-sub"><span class="fc-calc-op">CAP</span><span>CEILING TEST: Rule 8D Disallowance CANNOT exceed Total Expenditure claimed by Assessee!</span><span class="fc-calc-note">AO Recording Must!</span></div>
+    <div class="fc-calc-row fc-calc-total"><span class="fc-calc-op">=</span><span>Sec 14A Disallowed even if NO exempt income accrued during the year (Amended Explanation!)</span><span class="fc-calc-note">Expl. to Sec 14A</span></div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Composite Agro-Industrial Income Split Decision [Rules 7, 7A, 7B, 8]</span><span class="fc-sec-badge">Agri (Exempt) vs Business (Taxable)</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Which Specified Crop Is Grown &amp; Manufactured by the Taxpayer?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">TEA [Rule 8]: 60% AGRI / 40% BUS.</span><br>Flat 60% Exempt Agriculture + 40% Taxable PGBP (after Tea Dev. Allowance deduction!).</div>
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">COFFEE [Rule 7B] &amp; RUBBER [Rule 7A]</span><br><strong>Rubber (7A):</strong> 65% Agri / 35% Bus.<br><strong>Coffee Grown &amp; Cured (7B(1)):</strong> 75% Agri / 25% Bus.<br><strong>Roasted &amp; Grounded (7B(1A)):</strong> 60% Agri / 40% Bus.</div>
+    </div>
+  </div>
+</div>
+
                     <span
                         style="font-size: 12px; font-weight: 700; color: var(--primary); background: var(--primary-light); padding: 4px 10px; border-radius: 6px;">
                         Statutory Distinction
@@ -1077,11 +276,18 @@
                     </tbody>
                 </table>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 7</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- 2. AGRICULTURAL INCOME (SECTION 2(5))      -->
-            <!-- ========================================== -->
-            <section id="sec-agri-scope" class="section-card">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>Sec 2(5) Agricultural Income: Constitutional Basis & Statutory...</span>
+            <span>Ch 2 &bull; Exempt Income &amp; Agri</span>
+        </div>
+        <section id="sec-agri-scope" class="section-card">
                 <div class="section-heading-wrapper">
                     <h2 class="section-heading">
                         <span class="sec-pill">Sec 2(5)</span>
@@ -1201,8 +407,8 @@
                 <p style="font-size: 14.5px; color: var(--slate-700); margin-bottom: 14px;">
                     Under <strong>Section 2(22)(iii)</strong>, agricultural land is classified as <strong>urban</strong>
                     if it satisfies either of the following criteria:
-                    <br>1. Located within municipal or cantonment limits having a population of <strong>$\ge
-                        10,000$</strong>.
+                    <br>1. Located within municipal or cantonment limits having a population of <strong>&ge;
+                        10,000</strong>.
                     <br>2. Located outside municipal limits within the prescribed <strong>aerially measured
                         distance</strong> based on population:
                 </p>
@@ -1359,11 +565,18 @@
                     </p>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 7</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- 3. COMPOSITE INCOME & APPORTIONMENT RULES  -->
-            <!-- ========================================== -->
-            <section id="sec-rule14-sugar" class="section-card">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>Composite Composite Income: Business vs Agricultural Apportion...</span>
+            <span>Ch 2 &bull; Exempt Income &amp; Agri</span>
+        </div>
+        <section id="sec-rule14-sugar" class="section-card">
                 <div class="section-heading-wrapper">
                     <h2 class="section-heading">
                         <span class="sec-pill">Composite</span>
@@ -1398,8 +611,8 @@
                             relevant tax year.
                         </li>
                         <li><strong>Produce NOT Ordinarily Sold in Market:</strong> Market value is computed as:
-                            <br>$$ ext{Market Value} = ext{Expenses of Cultivation} + ext{Land Revenue / Rent Paid} +
-                            ext{Reasonable Profit fixed by AO}$$
+                            <br><div class="formula-box">Market Value = Expenses of Cultivation + Land Revenue / Rent Paid +
+                            Reasonable Profit fixed by AO</div>
                         </li>
                     </ul>
                 </div>
@@ -1598,16 +811,36 @@
                     </table>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 7</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- 4. PARTIAL INTEGRATION OF AGRICULTURAL INC -->
-            <!-- ========================================== -->
-            <section id="sec-integration-theory" class="section-card">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>Integration Partial Integration: Indirect Aggregation Mechanism</span>
+            <span>Ch 2 &bull; Exempt Income &amp; Agri</span>
+        </div>
+        <section id="sec-integration-theory" class="section-card">
                 <div class="section-heading-wrapper">
                     <h2 class="section-heading">
                         <span class="sec-pill">Integration</span>
                         Partial Integration: Indirect Aggregation Mechanism
                     </h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Partial Integration of Net Agricultural Income (5-Step Algorithm)</span><span class="fc-sec-badge">Applies if Net Agri > Rs.5,000 & NAI > Exemption</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">1. Add NAI + Non-Agri Income<small>Compute Gross Tax on combined total</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">2. Add NAI + Basic Exemption<small>Compute Tax on (Agri + 2.5L/3L/5L/4L)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">3. Net Tax = Step 1 - Step 2<small>Gives true marginal rate effect on Non-Agri!</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">4. Rebate (if applicable) + SC + 4% HEC<small>Never integrate for Company / Firm / LLP!</small></div>
+  </div>
+</div>
+
                     <span
                         style="font-size: 12px; font-weight: 700; color: var(--rose-600); background: var(--rose-50); padding: 4px 10px; border-radius: 6px;">
                         Formula: Zn = Xn − Yn
@@ -1894,11 +1127,18 @@
                     </table>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 7</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- 5. OTHER EXEMPTIONS IN SCHEDULES II, III, VII-->
-            <!-- ========================================== -->
-            <section id="sec-huf-partner" class="section-card">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>Schedules Specific Exemptions: HUF, Firms, Disaster & Sovereig...</span>
+            <span>Ch 2 &bull; Exempt Income &amp; Agri</span>
+        </div>
+        <section id="sec-huf-partner" class="section-card">
                 <div class="section-heading-wrapper">
                     <h2 class="section-heading">
                         <span class="sec-pill">Schedules</span>
@@ -2096,11 +1336,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 7</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- 6. SECTION 14 & RULE 14 DISALLOWANCE       -->
-            <!-- ========================================== -->
-            <section id="sec-section14" class="section-card">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>Sec 14 Section 14: Restriction on Allowability of Expenditure</span>
+            <span>Ch 2 &bull; Exempt Income &amp; Agri</span>
+        </div>
+        <section id="sec-section14" class="section-card">
                 <div class="section-heading-wrapper">
                     <h2 class="section-heading">
                         <span class="sec-pill">Sec 14</span>
@@ -2183,11 +1430,18 @@
                     </p>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 7</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- 7. ICAI TEST YOUR KNOWLEDGE (EXAM CASES)   -->
-            <!-- ========================================== -->
-            <section id="sec-tyk" class="section-card">
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>TYK ICAI Test Your Knowledge: Practical Exam Problems & Solutions</span>
+            <span>Ch 2 &bull; Exempt Income &amp; Agri</span>
+        </div>
+        <section id="sec-tyk" class="section-card">
                 <div class="section-heading-wrapper">
                     <h2 class="section-heading">
                         <span class="sec-pill">TYK</span>
@@ -2342,93 +1596,16 @@
                     </table>
                 </div>
             </section>
-
-            <!-- Master Exam Summary Box -->
-            <div
-                style="background: #ffffff; border: 2px solid var(--primary-border); border-radius: 12px; padding: 24px; margin: 36px 0;">
-                <div
-                    style="font-size: 18px; font-weight: 800; color: var(--primary); margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2.5">
-                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-                        <polyline points="22 4 12 14.01 9 11.01" />
-                    </svg>
-                    Master Exam Summary: Chapter 2 Key Takeaways
-                </div>
-                <div
-                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; font-size: 13.5px; color: var(--slate-700);">
-                    <div>• <strong>Sec 11 vs Ch. VIII:</strong> Exemptions never enter GTI; deductions under Chapter
-                        VIII enter GTI first and are then subtracted.</div>
-                    <div>• <strong>Composite Percentages:</strong> Rubber (35% B / 65% Ag); Coffee cured (25% B / 75%
-                        Ag); Coffee roasted (40% B / 60% Ag); Tea (40% B / 60% Ag).</div>
-                    <div>• <strong>Partial Integration:</strong> Applies if Net Ag Income > ₹5,000 AND non-ag income >
-                        Basic Exemption Limit. Formula: $Z_n = X_n - Y_n$.</div>
-                    <div>• <strong>Urban Agricultural Land:</strong> Population > 10k within municipality; aerial
-                        distance 2 km (10k-1L), 6 km (1L-10L), 8 km (>10L). Surplus is Capital Gain u/s 67.</div>
-                    <div>• <strong>Section 14 / Rule 14:</strong> Disallows direct expenses + 1% monthly average
-                        investments. Applies even if no exempt income earned. Does NOT apply to Ch. VIII
-                        (<em>Kribhco</em>).</div>
-                    <div>• <strong>Partner's Share [Sch III, Sl. 2]:</strong> Wholly exempt even if firm's tax is Nil
-                        due to exemptions/deductions (CBDT Circular 8/2014).</div>
-                </div>
-            </div>
-
-            <!-- Chapter Navigation Footer -->
-            <div class="ch-nav-footer">
-                <a href="basic_concepts.html" class="nav-card">
-                    <span class="nav-sub">← Previous Chapter</span>
-                    <span class="nav-title">Chapter 1: Basic Concepts & Tax Rates</span>
-                </a>
-                <a href="pgbp.html" class="nav-card" style="text-align: right;">
-                    <span class="nav-sub">Next Chapter →</span>
-                    <span class="nav-title">Chapter 3: Profits and Gains of Business or Profession (PGBP)</span>
-                </a>
-            </div>
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 7 of 7</span>
+        </div>
     </div>
-
-    <!-- Active Heading Scroll Spy & Scripts -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const sections = document.querySelectorAll('section[id]');
-            const navLinks = document.querySelectorAll('.sidebar-link');
-
-            window.addEventListener('scroll', () => {
-                let current = '';
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop;
-                    const sectionHeight = section.clientHeight;
-                    if (pageYOffset >= (sectionTop - 120)) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href') === `#${current}`) {
-                        link.classList.add('active');
-                    }
-                });
-            });
-        });
-    </script>
-    <!-- ═══ SCROLL PROGRESS BAR SCRIPT ═══ -->
-    <script>
-        (function () {
-            const bar = document.getElementById('scroll-progress-bar');
-            if (!bar) return;
-            function updateProgress() {
-                const scrollTop = window.scrollY || document.documentElement.scrollTop;
-                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-                const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-                bar.style.width = Math.min(pct, 100) + '%';
-            }
-            window.addEventListener('scroll', updateProgress, { passive: true });
-            window.addEventListener('resize', updateProgress, { passive: true });
-            updateProgress();
-        })();
-    </script>
-
+    <div class="chapter-nav-row">
+        <a href="basic_concepts.html" class="chapter-nav-btn">&larr; Prev: Ch 1 &bull; Basic Concepts</a>
+        <a href="pgbp.html" class="chapter-nav-btn">Next: Ch 3 &bull; PGBP &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
 
 </html>

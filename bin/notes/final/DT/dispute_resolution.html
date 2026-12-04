@@ -1,982 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chapter 17: Dispute Resolution Committee (DRC) (Section 379 &amp; Rules 196-197) | CA Final Direct Tax Laws | AY 2025-26 &amp; AY 2026-27</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary: #0f766e;
-            --primary-dark: #042f2e;
-            --primary-light: #0d9488;
-            --accent: #d97706;
-            --accent-light: #fef3c7;
-            --success: #059669;
-            --warning: #f59e0b;
-            --danger: #dc2626;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --card-bg: #ffffff;
-            --border-color: #e2e8f0;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            color: var(--slate-800);
-            background-color: var(--slate-50);
-            line-height: 1.6;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-#scroll-progress-container {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: rgba(226, 232, 240, 0.6);
-    z-index: 9999;
-    backdrop-filter: blur(2px);
-}
-#scroll-progress-bar {
-    height: 100%;
-    width: 0%;
-    background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-    border-radius: 0 2px 2px 0;
-    transition: width 0.1s linear;
-    box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-}
-
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sidebar Styling */
-        .sidebar {
-            width: 320px;
-            background-color: #ffffff;
-            border-right: 1px solid var(--border-color);
-            position: fixed;
-            top: 0;
-            bottom: 0;
-            left: 0;
-            overflow-y: auto;
-            z-index: 100;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .sidebar-header {
-            padding: 24px 20px 16px 20px;
-            border-bottom: 1px solid var(--slate-100);
-        }
-
-        .sidebar-title {
-            font-size: 16px;
-            font-weight: 800;
-            color: var(--primary);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .sidebar-subtitle {
-            font-size: 12px;
-            color: var(--slate-600);
-            margin-top: 4px;
-            font-weight: 500;
-        }
-
-        .sidebar-search-box {
-            padding: 12px 20px;
-            border-bottom: 1px solid var(--slate-100);
-        }
-
-        .search-input-wrapper {
-            position: relative;
-        }
-
-        .search-input-wrapper i {
-            position: absolute;
-            left: 12px;
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--slate-400);
-            font-size: 13px;
-        }
-
-        .sidebar-search-input {
-            width: 100%;
-            padding: 8px 12px 8px 34px;
-            border-radius: 8px;
-            border: 1px solid var(--slate-200);
-            font-size: 13px;
-            background: var(--slate-50);
-            outline: none;
-            transition: all 0.2s;
-        }
-
-        .sidebar-search-input:focus {
-            background: #ffffff;
-            border-color: var(--primary-light);
-            box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
-        }
-
-        .sidebar-menu {
-            padding: 16px 12px;
-            list-style: none;
-            flex-grow: 1;
-        }
-
-        .sidebar-section-title {
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            color: var(--slate-400);
-            padding: 12px 12px 6px 12px;
-        }
-
-        .sidebar-item {
-            margin-bottom: 3px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            padding: 9px 12px;
-            border-radius: 8px;
-            color: var(--slate-700);
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 500;
-            transition: all 0.2s;
-        }
-
-        .sidebar-link:hover {
-            background-color: var(--slate-100);
-            color: var(--primary);
-        }
-
-        .sidebar-link.active {
-            background-color: rgba(13, 148, 136, 0.1);
-            color: var(--primary);
-            font-weight: 700;
-        }
-
-        .sidebar-link i {
-            font-size: 14px;
-            width: 18px;
-            text-align: center;
-            color: var(--slate-400);
-        }
-
-        .sidebar-link.active i {
-            color: var(--primary);
-        }
-
-        .sidebar-footer {
-            padding: 16px 20px;
-            border-top: 1px solid var(--slate-100);
-            font-size: 12px;
-            color: var(--slate-600);
-        }
-
-        /* Main Content Container */
-        .main-content {
-            margin-left: 320px;
-            flex-grow: 1;
-            padding: 40px;
-            max-width: 1200px;
-        }
-
-        .reading-container {
-            max-width: 960px;
-            margin: 0 auto;
-        }
-
-        /* Navigation Header */
-        .breadcrumb-nav {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 13px;
-            color: var(--slate-600);
-            margin-bottom: 24px;
-        }
-
-        .breadcrumb-nav a {
-            color: var(--primary-light);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .chapter-header-box {
-            background: linear-gradient(135deg, #042f2e 0%, #0f766e 100%);
-            color: #ffffff;
-            border-radius: 16px;
-            padding: 40px;
-            margin-bottom: 40px;
-            box-shadow: 0 10px 25px -5px rgba(15, 118, 110, 0.25);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .chapter-header-box::after {
-            content: "";
-            position: absolute;
-            top: -50px;
-            right: -50px;
-            width: 250px;
-            height: 250px;
-            background: radial-gradient(circle, rgba(13, 148, 136, 0.3) 0%, rgba(255, 255, 255, 0) 70%);
-            border-radius: 50%;
-        }
-
-        .chapter-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: rgba(255, 255, 255, 0.15);
-            color: #ffffff;
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 12px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            margin-bottom: 12px;
-            backdrop-filter: blur(4px);
-        }
-
-        .chapter-title {
-            font-size: 32px;
-            font-weight: 800;
-            line-height: 1.25;
-            margin-bottom: 14px;
-        }
-
-        .chapter-desc {
-            font-size: 15px;
-            color: #ccfbf1;
-            line-height: 1.6;
-            max-width: 800px;
-        }
-
-        /* Section Styling */
-        .chapter-content-section {
-            margin-bottom: 50px;
-            scroll-margin-top: 30px;
-        }
-
-        .section-header {
-            margin-bottom: 24px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid var(--slate-200);
-        }
-
-        .section-tag {
-            font-size: 12px;
-            font-weight: 700;
-            color: var(--primary-light);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            margin-bottom: 4px;
-        }
-
-        .section-header h2 {
-            font-size: 24px;
-            font-weight: 800;
-            color: var(--primary-dark);
-            margin-bottom: 6px;
-        }
-
-        .section-meta {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-top: 8px;
-        }
-
-        .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            padding: 3px 10px;
-            border-radius: 6px;
-            font-size: 11.5px;
-            font-weight: 600;
-            background: var(--slate-100);
-            color: var(--slate-700);
-            border: 1px solid var(--slate-200);
-        }
-
-        .badge-primary {
-            background: rgba(13, 148, 136, 0.1);
-            color: #0f766e;
-            border-color: rgba(13, 148, 136, 0.2);
-        }
-
-        .badge-success {
-            background: rgba(16, 185, 129, 0.1);
-            color: #047857;
-            border-color: rgba(16, 185, 129, 0.2);
-        }
-
-        .badge-warning {
-            background: rgba(245, 158, 11, 0.1);
-            color: #b45309;
-            border-color: rgba(245, 158, 11, 0.2);
-        }
-
-        .badge-danger {
-            background: rgba(239, 68, 68, 0.1);
-            color: #b91c1c;
-            border-color: rgba(239, 68, 68, 0.2);
-        }
-
-        /* Cards & Content Blocks */
-        .card {
-            background: #ffffff;
-            border: 1px solid var(--border-color);
-            border-radius: 12px;
-            padding: 28px;
-            margin-bottom: 24px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-        }
-
-        .card h3 {
-            font-size: 18px;
-            font-weight: 700;
-            color: var(--primary-dark);
-            margin-bottom: 14px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .card h4 {
-            font-size: 15px;
-            font-weight: 700;
-            color: var(--slate-800);
-            margin: 16px 0 10px 0;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        /* Stat Grid */
-        .grid {
-            display: grid;
-            gap: 18px;
-        }
-
-        .grid-2 {
-            grid-template-columns: repeat(2, 1fr);
-        }
-
-        .grid-3 {
-            grid-template-columns: repeat(3, 1fr);
-        }
-
-        .grid-4 {
-            grid-template-columns: repeat(4, 1fr);
-        }
-
-        @media (max-width: 868px) {
-            .grid-2, .grid-3, .grid-4 {
-                grid-template-columns: 1fr;
-            }
-            .sidebar {
-                display: none;
-            }
-            .main-content {
-                margin-left: 0;
-                padding: 20px;
-            }
-        }
-
-        .stat-box {
-            background: var(--slate-50);
-            border: 1px solid var(--slate-200);
-            border-radius: 10px;
-            padding: 18px;
-            transition: all 0.2s;
-        }
-
-        .stat-box:hover {
-            border-color: var(--primary-light);
-            background: #ffffff;
-            box-shadow: 0 4px 12px -2px rgba(13, 148, 136, 0.15);
-        }
-
-        .stat-num {
-            font-size: 22px;
-            font-weight: 800;
-            color: var(--primary);
-            margin-bottom: 4px;
-        }
-
-        .stat-label {
-            font-size: 13px;
-            font-weight: 700;
-            color: var(--slate-700);
-            margin-bottom: 6px;
-        }
-
-        .stat-box p {
-            font-size: 12px;
-            color: var(--slate-600);
-            line-height: 1.5;
-        }
-
-        .panel {
-            background: var(--slate-50);
-            border: 1px solid var(--slate-200);
-            border-radius: 10px;
-            padding: 20px;
-        }
-
-        /* Table Styling */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 16px 0;
-            border-radius: 10px;
-            border: 1px solid var(--border-color);
-        }
-
-        .data-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 13px;
-            text-align: left;
-            background: #ffffff;
-        }
-
-        .data-table th {
-            background-color: var(--slate-100);
-            color: var(--slate-800);
-            font-weight: 700;
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--border-color);
-            white-space: nowrap;
-        }
-
-        .data-table td {
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--slate-200);
-            vertical-align: top;
-            line-height: 1.5;
-        }
-
-        .data-table tr:last-child td {
-            border-bottom: none;
-        }
-
-        .data-table tr:hover {
-            background-color: rgba(248, 250, 252, 0.8);
-        }
-
-        /* Callout & Alerts */
-        .callout {
-            border-left: 4px solid var(--primary-light);
-            background: rgba(13, 148, 136, 0.04);
-            border-radius: 0 8px 8px 0;
-            padding: 16px 20px;
-            margin: 16px 0;
-        }
-
-        .callout-header {
-            font-weight: 700;
-            font-size: 14px;
-            color: var(--primary-dark);
-            margin-bottom: 6px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .callout-warning {
-            border-left-color: var(--warning);
-            background: rgba(245, 158, 11, 0.05);
-        }
-
-        .callout-warning .callout-header {
-            color: var(--warning);
-        }
-
-        .callout-danger {
-            border-left-color: var(--danger);
-            background: rgba(239, 68, 68, 0.05);
-        }
-
-        .callout-danger .callout-header {
-            color: var(--danger);
-        }
-
-        .callout-info {
-            border-left-color: #0284c7;
-            background: rgba(2, 132, 199, 0.05);
-        }
-
-        .callout-info .callout-header {
-            color: #0284c7;
-        }
-
-        .alert {
-            border-radius: 8px;
-            padding: 14px 18px;
-            margin: 14px 0;
-            font-size: 13px;
-        }
-
-        .alert-info {
-            background-color: #f0f9ff;
-            border: 1px solid #bae6fd;
-            color: #0369a1;
-        }
-
-        .alert-success {
-            background-color: #f0fdf4;
-            border: 1px solid #bbf7d0;
-            color: #15803d;
-        }
-
-        .alert-danger {
-            background-color: #fef2f2;
-            border: 1px solid #fecaca;
-            color: #b91c1c;
-        }
-
-        .alert-title {
-            font-weight: 700;
-            margin-bottom: 4px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        /* Styled Lists */
-        .styled-list {
-            padding-left: 20px;
-            margin: 10px 0;
-        }
-
-        .styled-list li {
-            margin-bottom: 6px;
-            font-size: 13.5px;
-            line-height: 1.55;
-        }
-
-        /* Workflows */
-        .workflow-step {
-            display: flex;
-            gap: 14px;
-            margin-bottom: 14px;
-        }
-
-        .step-num {
-            width: 28px;
-            height: 28px;
-            background: var(--primary);
-            color: #ffffff;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 700;
-            font-size: 13px;
-            flex-shrink: 0;
-        }
-
-        .step-content {
-            flex-grow: 1;
-            font-size: 13.5px;
-        }
-
-        .step-content strong {
-            display: block;
-            margin-bottom: 2px;
-            color: var(--primary-dark);
-        }
-
-        /* Practical Problem Card */
-        .practical-card {
-            border-left: 4px solid var(--accent);
-            background: #ffffff;
-            margin-bottom: 24px;
-        }
-
-        .practical-header {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 12px;
-            border-bottom: 1px solid var(--slate-100);
-            padding-bottom: 10px;
-        }
-
-        .q-badge {
-            background: var(--accent);
-            color: #ffffff;
-            padding: 4px 10px;
-            border-radius: 6px;
-            font-size: 12px;
-            font-weight: 700;
-            text-transform: uppercase;
-        }
-
-        .problem-statement {
-            background: var(--slate-50);
-            padding: 16px;
-            border-radius: 8px;
-            font-size: 13.5px;
-            margin-bottom: 16px;
-            border: 1px solid var(--slate-200);
-            line-height: 1.6;
-        }
-
-        .solution-content {
-            font-size: 13.5px;
-            line-height: 1.6;
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dt_book.css">
 </head>
+
 <body>
-        <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <div class="sidebar-title">
-                    <i class="fa-solid fa-handshake-angle"></i> Chapter 17
-                </div>
-                <div class="sidebar-subtitle">Dispute Resolution Committee (Sec 379)</div>
-            </div>
-
-            <div class="sidebar-search-box">
-                <div class="search-input-wrapper">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="sidebar-search" class="sidebar-search-input" placeholder="Search Chapter 17...">
-                </div>
-            </div>
-
-            <ul class="sidebar-menu">
-                <li class="sidebar-section-title">DRC Architecture</li>
-                <li class="sidebar-item">
-                    <a href="#sec-overview" class="sidebar-link">
-                        <i class="fa-solid fa-sitemap"></i> 1. Statutory Framework &amp; Purpose
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-constitution-composition" class="sidebar-link">
-                        <i class="fa-solid fa-users-gear"></i> 2. Constitution &amp; Composition
-                    </a>
-                </li>
-                
-                <li class="sidebar-section-title">Eligibility &amp; Process</li>
-                <li class="sidebar-item">
-                    <a href="#sec-eligibility-criteria" class="sidebar-link">
-                        <i class="fa-solid fa-filter-circle-dollar"></i> 3. Specified Orders &amp; Conditions
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-procedure-timelines" class="sidebar-link">
-                        <i class="fa-solid fa-timeline"></i> 4. Procedure Before DRC (Rule 197)
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">Powers &amp; Outcomes</li>
-                <li class="sidebar-item">
-                    <a href="#sec-powers-immunity" class="sidebar-link">
-                        <i class="fa-solid fa-shield-halved"></i> 5. Penalty Waiver &amp; Immunity
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-ao-effect-termination" class="sidebar-link">
-                        <i class="fa-solid fa-stamp"></i> 6. AO Order &amp; Termination
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">Exam Practice</li>
-                <li class="sidebar-item">
-                    <a href="#sec-tyk" class="sidebar-link">
-                        <i class="fa-solid fa-graduation-cap"></i> 7. Test Your Knowledge (Q1 to Q3)
-                    </a>
-                </li>
-            </ul>
-
-            <div class="sidebar-footer">
-                <i class="fa-solid fa-scale-balanced"></i> Income-tax Act, 2025 &amp; FA 2026
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="main-content">
-            <div class="reading-container">
-                <!-- Breadcrumbs -->
-                <nav class="breadcrumb-nav">
-                    <a href="../../../../index.html"><i class="fa-solid fa-house"></i> Home</a>
-                    <i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i>
-                    <a href="../../notes/dtnotes.html">Direct Tax Master</a>
-                    <i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i>
-                    <span>Chapter 17: Dispute Resolution Committee</span>
-                </nav>
-
-                <!-- Chapter Banner -->
-                <header class="chapter-header-box">
-                    <span class="chapter-tag"><i class="fa-solid fa-handshake"></i> Alternate Dispute Resolution</span>
-                    <h1 class="chapter-title">Chapter 17: Dispute Resolution Committee (DRC)</h1>
-                    <p class="chapter-desc">A specialized, taxpayer-friendly dispute resolution framework under Section 379 and Rules 196 &amp; 197 of the Income-tax Act, 2025, designed to provide early tax certainty, waiver of penalty, and immunity from prosecution to small and medium taxpayers.</p>
-                </header>
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="dispute_resolution_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="dispute_resolution.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 17 &bull; Dispute Resolution (DRC)</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-
-
-<!-- ========================================================================= -->
-<!-- SECTION 1: STATUTORY FRAMEWORK & OBJECTIVE OF DRC                         -->
-<!-- ========================================================================= -->
-<section id="sec-overview" class="chapter-content-section">
+        <h1 class="chapter-title">Chapter 17: Dispute Resolution Committee (DRC)</h1>
+        <div class="chapter-subtitle-book">Module 2 &bull; Entities &amp; Procedures &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">A specialized, taxpayer-friendly dispute resolution framework under Section 379 and Rules 196 &amp; 197 of the Income-tax Act, 2025, designed to provide early tax certainty, waiver of penalty, and immunity from prosecution to small and medium taxpayers.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Dispute Resolution Committee (DRC) Eligibility Dual Gate [Sec 245MA / 379]</strong> <span class="sec-pill">Rs.50L Income & Rs.10L Variation!</span></li><li><strong>DRC Powers vs Appeal — What Relief Can DRC Grant?</strong> <span class="sec-pill">Modify, Reduce or Waive Penalty!</span></li><li><strong>Step-by-Step Faceless DRC Resolution Timeline [Rule 44DAA-DAB]</strong> <span class="sec-pill">1 Month Apply -> 6 Months Order!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (7 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-overview" class="index-link">
+                    <span>1. Statutory Architecture &amp; Rationale of Dispute Resolution Committee (DRC)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-constitution-composition" class="index-link">
+                    <span>2. Constitution &amp; Composition of Dispute Resolution Committee</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-eligibility-criteria" class="index-link">
+                    <span>3. Specified Orders, Monetary Thresholds &amp; Disqualification Conditions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-procedure-timelines" class="index-link">
+                    <span>4. Dispute Resolution Procedure, Screening &amp; Timelines (Rule 197)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-powers-immunity" class="index-link">
+                    <span>5. Modification of Orders, Waiver of Penalty &amp; Immunity from Prosecution</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-ao-effect-termination" class="index-link">
+                    <span>6. Order of Assessing Officer &amp; Termination of Proceedings</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>7. ICAI Test Your Knowledge: Practical Problems &amp; Statutory Solutions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>1. Statutory Architecture &amp; Rationale of Dispute Resolutio...</span>
+            <span>Ch 17 &bull; Dispute Resolution (DRC)</span>
+        </div>
+        <section id="sec-overview" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-sitemap"></i> Alternate Dispute Resolution</span>
         <h2>1. Statutory Architecture &amp; Rationale of Dispute Resolution Committee (DRC)</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Step-by-Step Faceless DRC Resolution Timeline [Rule 44DAA-DAB]</span><span class="fc-sec-badge">1 Month Apply -> 6 Months Order!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">Receive Specified Order / Draft<small>Within 1 Month file <strong>Form 34BC</strong> (Fee Rs. 1,000)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">DRC Screening Within 1 Month<small>Verify eligibility &amp; non-disqualification</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-warn">Modify Variation + Waive Penalty<small>May reduce/waive penalty &amp; grant prosecution immunity!</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">Final Order Within 6 Months<small>Non-appealable! (Failure to pay in time voids immunity!)</small></div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">DRC Powers vs Appeal — What Relief Can DRC Grant?</span><span class="fc-sec-badge">Modify, Reduce or Waive Penalty!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">What Action Can the Dispute Resolution Committee Take on Specified Order?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">ALLOWED POWERS</span><br>&bull; Reduce OR confirm variation proposed.<br>&bull; Waive or reduce ANY penalty &amp; grant immunity from prosecution.<br>&bull; Pass order WITHOUT enhancing variation against assessee!</div>
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">BARRED ACTIONS</span><br><strong>CANNOT enhance</strong> income beyond AO variation! Once DRC resolves, assessee forfeits right to appeal to CIT(A) / ITAT on same order!</div>
+    </div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Dispute Resolution Committee (DRC) Eligibility Dual Gate [Sec 245MA / 379]</span><span class="fc-sec-badge">Rs.50L Income & Rs.10L Variation!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Does Assessee Satisfy BOTH Monetary Thresholds &amp; Zero Disqualifications?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">ELIGIBLE -> OPT FOR DRC (Form 34BC)</span><br>&bull; Returned Income &lt;= <strong>Rs. 50 Lakh</strong> (or Loss)<br>&bull; Aggregate Variation Proposed in Order &lt;= <strong>Rs. 10 Lakh</strong>!<br>Apply within <strong>1 Month</strong> of order receipt! Grants Penalty Waiver &amp; Prosecution Immunity!</div>
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">DISQUALIFIED IF TRIGGERED:</span><br>Search u/s 132, Survey u/s 133A, Information recd under DTAA Sec 90, Detention/Prosecution under PMLA/Black Money/Benami/NDPS/IT Act!</div>
+    </div>
+  </div>
+</div>
+
         <div class="section-meta">
             <span class="badge"><i class="fa-solid fa-book"></i> Income-tax Act, 2025 &amp; Finance Act, 2026</span>
             <span class="badge"><i class="fa-solid fa-code-compare"></i> Cross-Reference: Section 245MA (1961 Act)</span>
@@ -1029,7 +177,7 @@
                     </tr>
                     <tr>
                         <td><strong>Target Class of Taxpayers</strong></td>
-                        <td><strong>Small &amp; medium domestic taxpayers</strong> (Income $\le ₹50	ext{L}$, Variations $\le ₹10	ext{L}$).</td>
+                        <td><strong>Small &amp; medium domestic taxpayers</strong> (Income &le; ₹50	L, Variations &le; ₹10	L).</td>
                         <td><strong>Eligible Assessees</strong>: Non-residents, foreign companies &amp; transfer pricing cases.</td>
                         <td><strong>All classes of taxpayers</strong> across the board.</td>
                     </tr>
@@ -1062,10 +210,7 @@
         </div>
     </div>
 </section>
-
-<!-- ========================================================================= -->
-<!-- SECTION 2: CONSTITUTION & COMPOSITION OF DRC (SEC 379 & RULE 196)         -->
-<!-- ========================================================================= -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-constitution-composition" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-users-gear"></i> Administrative Structure</span>
@@ -1103,12 +248,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 4</span>
+        </div>
+    </div>
 
-
-<!-- ========================================================================= -->
-<!-- SECTION 3: SPECIFIED ORDERS, CONDITIONS & DISQUALIFICATIONS                -->
-<!-- ========================================================================= -->
-<section id="sec-eligibility-criteria" class="chapter-content-section">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>3. Specified Orders, Monetary Thresholds &amp; Disqualificatio...</span>
+            <span>Ch 17 &bull; Dispute Resolution (DRC)</span>
+        </div>
+        <section id="sec-eligibility-criteria" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-filter-circle-dollar"></i> Eligibility Framework</span>
         <h2>3. Specified Orders, Monetary Thresholds &amp; Disqualification Conditions</h2>
@@ -1226,10 +377,7 @@
         </div>
     </div>
 </section>
-
-<!-- ========================================================================= -->
-<!-- SECTION 4: PROCEDURE & TIMELINES BEFORE DRC (RULE 197)                    -->
-<!-- ========================================================================= -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-procedure-timelines" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-timeline"></i> Procedural Roadmap</span>
@@ -1295,11 +443,7 @@
         </div>
     </div>
 </section>
-
-
-<!-- ========================================================================= -->
-<!-- SECTION 5: POWERS OF DRC, PENALTY WAIVER & IMMUNITY (SEC 379(2))          -->
-<!-- ========================================================================= -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-powers-immunity" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-shield-halved"></i> Statutory Powers</span>
@@ -1354,11 +498,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 4</span>
+        </div>
+    </div>
 
-<!-- ========================================================================= -->
-<!-- SECTION 6: AO ORDER LIMITATION & TERMINATION GROUNDS                      -->
-<!-- ========================================================================= -->
-<section id="sec-ao-effect-termination" class="chapter-content-section">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>6. Order of Assessing Officer &amp; Termination of Proceedings</span>
+            <span>Ch 17 &bull; Dispute Resolution (DRC)</span>
+        </div>
+        <section id="sec-ao-effect-termination" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-stamp"></i> Final Implementation</span>
         <h2>6. Order of Assessing Officer &amp; Termination of Proceedings</h2>
@@ -1427,12 +578,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 4</span>
+        </div>
+    </div>
 
-
-<!-- ========================================================================= -->
-<!-- SECTION 7: TEST YOUR KNOWLEDGE - PRACTICAL QUESTIONS & SOLUTIONS          -->
-<!-- ========================================================================= -->
-<section id="sec-tyk" class="chapter-content-section">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>7. ICAI Test Your Knowledge: Practical Problems &amp; Statutor...</span>
+            <span>Ch 17 &bull; Dispute Resolution (DRC)</span>
+        </div>
+        <section id="sec-tyk" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Practical Case Studies</span>
         <h2>7. ICAI Test Your Knowledge: Practical Problems &amp; Statutory Solutions</h2>
@@ -1540,113 +697,16 @@
         </div>
     </div>
 </section>
-
-<!-- CHAPTER FOOTER & NAVIGATION -->
-                <footer style="margin-top: 64px; padding-top: 32px; border-top: 2px solid var(--slate-100);">
-                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
-                        <div>
-                            <a href="appeals_revision.html" style="display: inline-flex; align-items: center; gap: 8px; color: var(--primary); text-decoration: none; font-weight: 700; font-size: 14px;">
-                                <i class="fa-solid fa-arrow-left"></i> Previous: Chapter 16 - Appeals &amp; Revision
-                            </a>
-                        </div>
-                        <div>
-                            <a href="../../notes/dtnotes.html" style="display: inline-flex; align-items: center; gap: 8px; color: var(--primary); text-decoration: none; font-weight: 700; font-size: 14px;">
-                                Chapter Index: Direct Tax Master Portal <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div style="text-align: center; margin-top: 40px; color: var(--slate-400); font-size: 13px;">
-                        <p>&copy; 2026 Calcium Notes &bull; CA Final Direct Tax Master Portal &bull; Updated for Finance Act, 2026 &amp; Income-tax Act, 2025.</p>
-                        <p style="font-size: 11.5px; margin-top: 4px;">Strictly for educational review and exam preparation based on the ICAI Study Material.</p>
-                    </div>
-                </footer>
-
-            </div> <!-- End reading-container -->
-        </main>
-    </div> <!-- End page-wrapper -->
-
-    <!-- Interactive JavaScript -->
-    <script>
-        (function() {
-            // 1. Reading Progress Bar
-            const progressBar = document.getElementById('scroll-progress-bar');
-            window.addEventListener('scroll', () => {
-                const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
-                const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
-                if (progressBar) {
-                    progressBar.style.width = progress + '%';
-                }
-            });
-
-            // 2. Sidebar Search Filter
-            const searchInput = document.getElementById('sidebar-search');
-            const menuLinks = document.querySelectorAll('.sidebar-link');
-            const sectionTitles = document.querySelectorAll('.sidebar-section-title');
-
-            if (searchInput) {
-                searchInput.addEventListener('input', function() {
-                    const query = this.value.toLowerCase().trim();
-                    menuLinks.forEach(link => {
-                        const text = link.textContent.toLowerCase();
-                        const href = link.getAttribute('href').toLowerCase();
-                        const match = text.includes(query) || href.includes(query);
-                        link.parentElement.style.display = match ? 'block' : 'none';
-                    });
-
-                    sectionTitles.forEach(title => {
-                        let next = title.nextElementSibling;
-                        let anyVisible = false;
-                        while (next && !next.classList.contains('sidebar-section-title')) {
-                            if (next.style.display !== 'none') {
-                                anyVisible = true;
-                                break;
-                            }
-                            next = next.nextElementSibling;
-                        }
-                        title.style.display = anyVisible || query === '' ? 'block' : 'none';
-                    });
-                });
-            }
-
-            // 3. Active Link Highlighting on Scroll
-            const sections = document.querySelectorAll('section[id], div[id^="ill-"], div[id^="tyk-"]');
-            const observerOptions = {
-                root: null,
-                rootMargin: '-80px 0px -70% 0px',
-                threshold: 0
-            };
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const id = entry.target.getAttribute('id');
-                        menuLinks.forEach(link => {
-                            if (link.getAttribute('href') === '#' + id) {
-                                menuLinks.forEach(l => l.classList.remove('active'));
-                                link.classList.add('active');
-                            }
-                        });
-                    }
-                });
-            }, observerOptions);
-
-            sections.forEach(sec => observer.observe(sec));
-
-            // 4. Keyboard Shortcuts
-            document.addEventListener('keydown', (e) => {
-                if (e.key === '/' && document.activeElement !== searchInput) {
-                    e.preventDefault();
-                    if (searchInput) {
-                        searchInput.focus();
-                    }
-                } else if (e.key === 'Escape' && document.activeElement === searchInput) {
-                    searchInput.value = '';
-                    searchInput.dispatchEvent(new Event('input'));
-                    searchInput.blur();
-                }
-            });
-        })();
-    </script>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 4</span>
+        </div>
+    </div>
+    <div class="chapter-nav-row">
+        <a href="appeals_revision.html" class="chapter-nav-btn">&larr; Prev: Ch 16 &bull; Appeals &amp; Revision</a>
+        <a href="miscellaneous_provisions.html" class="chapter-nav-btn">Next: Ch 18 &bull; Cash Limits &amp; Misc &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
+
 </html>

@@ -1,1213 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chapter 18: Miscellaneous Provisions &amp; Cash Restrictions (Sections 185 to 536) | CA Final Direct Tax Laws | AY 2025-26 &amp; AY 2026-27</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-dark: #0f172a;
-            --primary-light: #2563eb;
-            --accent: #d97706;
-            --accent-light: #fef3c7;
-            --success: #059669;
-            --warning: #f59e0b;
-            --danger: #dc2626;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --card-bg: #ffffff;
-            --border-color: #e2e8f0;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            color: var(--slate-800);
-            background-color: var(--slate-50);
-            line-height: 1.6;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-#scroll-progress-container {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: rgba(226, 232, 240, 0.6);
-    z-index: 9999;
-    backdrop-filter: blur(2px);
-}
-#scroll-progress-bar {
-    height: 100%;
-    width: 0%;
-    background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-    border-radius: 0 2px 2px 0;
-    transition: width 0.1s linear;
-    box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-}
-
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sidebar Navigation */
-        .sidebar {
-            width: 320px;
-            background-color: var(--slate-900);
-            color: var(--slate-100);
-            position: sticky;
-            top: 0;
-            height: 100vh;
-            overflow-y: auto;
-            flex-shrink: 0;
-            display: flex;
-            flex-direction: column;
-            border-right: 1px solid var(--slate-800);
-            z-index: 100;
-        }
-
-        .sidebar-header {
-            padding: 24px 20px;
-            border-bottom: 1px solid var(--slate-800);
-            background: linear-gradient(180deg, rgba(30, 58, 138, 0.4) 0%, rgba(15, 23, 42, 0.2) 100%);
-        }
-
-        .sidebar-title {
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: #ffffff;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            letter-spacing: -0.01em;
-        }
-
-        .sidebar-title i {
-            color: #60a5fa;
-        }
-
-        .sidebar-subtitle {
-            font-size: 0.8rem;
-            color: var(--slate-400);
-            margin-top: 4px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .sidebar-search-box {
-            padding: 16px 20px;
-            border-bottom: 1px solid var(--slate-800);
-        }
-
-        .search-input-wrapper {
-            position: relative;
-        }
-
-        .search-input-wrapper i {
-            position: absolute;
-            left: 12px;
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--slate-400);
-            font-size: 0.85rem;
-        }
-
-        .sidebar-search-input {
-            width: 100%;
-            padding: 9px 12px 9px 36px;
-            background-color: var(--slate-800);
-            border: 1px solid var(--slate-700);
-            border-radius: 6px;
-            color: var(--slate-100);
-            font-size: 0.85rem;
-            outline: none;
-            transition: all 0.2s;
-        }
-
-        .sidebar-search-input:focus {
-            border-color: #3b82f6;
-            background-color: var(--slate-800);
-            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
-        }
-
-        .sidebar-menu {
-            list-style: none;
-            padding: 16px 12px 32px 12px;
-            overflow-y: auto;
-            flex-grow: 1;
-        }
-
-        .sidebar-section-title {
-            font-size: 0.72rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            color: var(--slate-400);
-            padding: 12px 12px 6px 12px;
-            letter-spacing: 0.06em;
-        }
-
-        .sidebar-item {
-            margin-bottom: 2px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 9px 12px;
-            border-radius: 6px;
-            color: var(--slate-300);
-            text-decoration: none;
-            font-size: 0.86rem;
-            font-weight: 500;
-            transition: all 0.15s ease;
-        }
-
-        .sidebar-link:hover {
-            color: #ffffff;
-            background-color: var(--slate-800);
-            transform: translateX(2px);
-        }
-
-        .sidebar-link.active {
-            color: #ffffff;
-            background-color: #2563eb;
-            font-weight: 600;
-        }
-
-        .sidebar-badge {
-            font-size: 0.7rem;
-            padding: 2px 6px;
-            border-radius: 4px;
-            background-color: var(--slate-800);
-            color: #93c5fd;
-            border: 1px solid var(--slate-700);
-            font-family: monospace;
-        }
-
-        .sidebar-link.active .sidebar-badge {
-            background-color: rgba(255, 255, 255, 0.2);
-            color: #ffffff;
-            border-color: transparent;
-        }
-
-        .sidebar-footer {
-            padding: 16px 20px;
-            border-top: 1px solid var(--slate-800);
-            font-size: 0.78rem;
-            color: var(--slate-400);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background-color: rgba(15, 23, 42, 0.5);
-        }
-
-        .sidebar-footer a {
-            color: #60a5fa;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .sidebar-footer a:hover {
-            text-decoration: underline;
-        }
-
-        /* Main Content */
-        .main-content {
-            flex-grow: 1;
-            padding: 40px 48px;
-            max-width: 1200px;
-            margin: 0 auto;
-            width: calc(100% - 320px);
-        }
-
-        /* Hero Banner */
-        .chapter-header {
-            background: linear-gradient(135deg, #1e3a8a 0%, #1e293b 100%);
-            color: #ffffff;
-            padding: 36px 40px;
-            border-radius: 14px;
-            margin-bottom: 36px;
-            box-shadow: 0 10px 25px -5px rgba(30, 58, 138, 0.25);
-            position: relative;
-            overflow: hidden;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .chapter-header::after {
-            content: "";
-            position: absolute;
-            right: -20px;
-            bottom: -30px;
-            width: 240px;
-            height: 240px;
-            background: radial-gradient(circle, rgba(59, 130, 246, 0.2) 0%, transparent 70%);
-            border-radius: 50%;
-            pointer-events: none;
-        }
-
-        .chapter-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background-color: rgba(255, 255, 255, 0.15);
-            padding: 5px 12px;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 14px;
-            backdrop-filter: blur(4px);
-        }
-
-        .chapter-title {
-            font-size: 2.2rem;
-            font-weight: 800;
-            line-height: 1.25;
-            margin-bottom: 12px;
-            letter-spacing: -0.02em;
-        }
-
-        .chapter-desc {
-            font-size: 1.05rem;
-            color: #bfdbfe;
-            max-width: 850px;
-            line-height: 1.6;
-        }
-
-        .chapter-meta-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-            margin-top: 24px;
-            padding-top: 20px;
-            border-top: 1px solid rgba(255, 255, 255, 0.15);
-            font-size: 0.85rem;
-            color: #cbd5e1;
-        }
-
-        .meta-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .meta-pill i {
-            color: #93c5fd;
-        }
-
-        /* Section Cards & Layout */
-        .content-section {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 12px;
-            padding: 32px 36px;
-            margin-bottom: 32px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-            transition: box-shadow 0.2s;
-        }
-
-        .content-section:hover {
-            box-shadow: 0 8px 16px -4px rgba(0, 0, 0, 0.04);
-        }
-
-        .section-header-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 20px;
-            padding-bottom: 14px;
-            border-bottom: 2px solid var(--slate-100);
-        }
-
-        .section-heading {
-            font-size: 1.45rem;
-            font-weight: 700;
-            color: var(--slate-900);
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .section-heading i {
-            color: #2563eb;
-            font-size: 1.25rem;
-        }
-
-        .section-anchor-badge {
-            font-family: monospace;
-            font-size: 0.78rem;
-            font-weight: 600;
-            background-color: var(--slate-100);
-            color: var(--slate-700);
-            padding: 4px 10px;
-            border-radius: 6px;
-            border: 1px solid var(--slate-200);
-        }
-
-        /* Sub-sections & Headings */
-        h3.sub-heading {
-            font-size: 1.18rem;
-            font-weight: 700;
-            color: var(--slate-800);
-            margin: 24px 0 12px 0;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        h3.sub-heading i {
-            color: #3b82f6;
-            font-size: 1rem;
-        }
-
-        h4.sub-sub-heading {
-            font-size: 1.02rem;
-            font-weight: 600;
-            color: var(--slate-700);
-            margin: 18px 0 8px 0;
-        }
-
-        p {
-            margin-bottom: 14px;
-            color: var(--slate-700);
-            font-size: 0.95rem;
-        }
-
-        /* Stat Grid */
-        .stat-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-            margin: 20px 0;
-        }
-
-        .stat-card {
-            background-color: var(--slate-50);
-            border: 1px solid var(--slate-200);
-            border-radius: 10px;
-            padding: 18px 20px;
-            border-left: 4px solid #2563eb;
-        }
-
-        .stat-card.accent {
-            border-left-color: var(--accent);
-        }
-
-        .stat-card.success {
-            border-left-color: var(--success);
-        }
-
-        .stat-card.danger {
-            border-left-color: var(--danger);
-        }
-
-        .stat-card-title {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            font-weight: 600;
-            color: var(--slate-600);
-            letter-spacing: 0.04em;
-        }
-
-        .stat-card-value {
-            font-size: 1.55rem;
-            font-weight: 800;
-            color: var(--slate-900);
-            margin: 6px 0 2px 0;
-        }
-
-        .stat-card-sub {
-            font-size: 0.78rem;
-            color: var(--slate-600);
-        }
-
-        /* Callout Boxes */
-        .callout-box {
-            padding: 18px 20px;
-            border-radius: 8px;
-            margin: 18px 0;
-            display: flex;
-            gap: 14px;
-            font-size: 0.92rem;
-            border-left: 4px solid transparent;
-        }
-
-        .callout-box i {
-            font-size: 1.25rem;
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-
-        .callout-box.info {
-            background-color: #eff6ff;
-            border-left-color: #3b82f6;
-            color: #1e40af;
-        }
-        .callout-box.info i { color: #2563eb; }
-
-        .callout-box.warning {
-            background-color: #fffbeb;
-            border-left-color: #f59e0b;
-            color: #92400e;
-        }
-        .callout-box.warning i { color: #d97706; }
-
-        .callout-box.success {
-            background-color: #ecfdf5;
-            border-left-color: #10b981;
-            color: #065f46;
-        }
-        .callout-box.success i { color: #059669; }
-
-        .callout-box.danger {
-            background-color: #fef2f2;
-            border-left-color: #ef4444;
-            color: #991b1b;
-        }
-        .callout-box.danger i { color: #dc2626; }
-
-        .callout-box.purple {
-            background-color: #faf5ff;
-            border-left-color: #a855f7;
-            color: #6b21a8;
-        }
-        .callout-box.purple i { color: #9333ea; }
-
-        /* Tables */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 18px 0;
-            border-radius: 8px;
-            border: 1px solid var(--slate-200);
-        }
-
-        table.custom-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.88rem;
-            text-align: left;
-        }
-
-        table.custom-table thead {
-            background-color: var(--slate-100);
-            color: var(--slate-700);
-            font-weight: 700;
-        }
-
-        table.custom-table th, table.custom-table td {
-            padding: 12px 14px;
-            border-bottom: 1px solid var(--slate-200);
-            vertical-align: top;
-        }
-
-        table.custom-table tbody tr:last-child td {
-            border-bottom: none;
-        }
-
-        table.custom-table tbody tr:hover {
-            background-color: var(--slate-50);
-        }
-
-        /* Flow / Process Steps */
-        .step-container {
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-            margin: 20px 0;
-        }
-
-        .step-row {
-            display: flex;
-            gap: 16px;
-            align-items: flex-start;
-            background: var(--slate-50);
-            padding: 16px 18px;
-            border-radius: 8px;
-            border: 1px solid var(--slate-200);
-        }
-
-        .step-num {
-            width: 32px;
-            height: 32px;
-            background: #2563eb;
-            color: #ffffff;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 700;
-            font-size: 0.88rem;
-            flex-shrink: 0;
-        }
-
-        .step-content {
-            flex-grow: 1;
-        }
-
-        .step-title {
-            font-weight: 700;
-            color: var(--slate-900);
-            margin-bottom: 4px;
-            font-size: 0.95rem;
-        }
-
-        .step-desc {
-            font-size: 0.88rem;
-            color: var(--slate-600);
-            margin: 0;
-        }
-
-        /* Case Law Cards */
-        .caselaw-card {
-            background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
-            border: 1px solid #cbd5e1;
-            border-top: 4px solid #4338ca;
-            border-radius: 8px;
-            padding: 20px;
-            margin: 18px 0;
-        }
-
-        .caselaw-title {
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: #1e1b4b;
-            margin-bottom: 6px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .caselaw-court {
-            font-size: 0.75rem;
-            background-color: #e0e7ff;
-            color: #3730a3;
-            padding: 3px 8px;
-            border-radius: 4px;
-            font-weight: 600;
-        }
-
-        .caselaw-issue {
-            font-weight: 600;
-            color: var(--slate-700);
-            font-size: 0.88rem;
-            margin-bottom: 6px;
-        }
-
-        .caselaw-ratio {
-            font-size: 0.88rem;
-            color: var(--slate-600);
-            margin: 0;
-        }
-
-        /* TYK Cards */
-        .tyk-card {
-            background-color: #ffffff;
-            border: 1px solid var(--slate-300);
-            border-radius: 10px;
-            margin-bottom: 24px;
-            overflow: hidden;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
-        }
-
-        .tyk-header {
-            background-color: var(--slate-100);
-            padding: 16px 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid var(--slate-200);
-        }
-
-        .tyk-badge {
-            background-color: #1e3a8a;
-            color: #ffffff;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 4px;
-            font-size: 0.82rem;
-            letter-spacing: 0.03em;
-        }
-
-        .tyk-title {
-            font-weight: 700;
-            font-size: 0.98rem;
-            color: var(--slate-800);
-            margin-left: 12px;
-            flex-grow: 1;
-        }
-
-        .tyk-body {
-            padding: 20px 22px;
-        }
-
-        .tyk-question {
-            background-color: #f8fafc;
-            border-left: 4px solid #64748b;
-            padding: 14px 18px;
-            border-radius: 0 6px 6px 0;
-            margin-bottom: 18px;
-            font-size: 0.92rem;
-            color: var(--slate-800);
-        }
-
-        .tyk-solution-toggle {
-            cursor: pointer;
-            padding: 10px 16px;
-            background-color: #eff6ff;
-            color: #1d4ed8;
-            border: 1px solid #bfdbfe;
-            border-radius: 6px;
-            font-weight: 600;
-            font-size: 0.86rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            user-select: none;
-            transition: all 0.15s;
-        }
-
-        .tyk-solution-toggle:hover {
-            background-color: #dbeafe;
-        }
-
-        .tyk-solution-content {
-            margin-top: 16px;
-            padding: 18px;
-            background-color: #ffffff;
-            border: 1px solid #93c5fd;
-            border-radius: 8px;
-            display: none;
-            font-size: 0.9rem;
-            color: var(--slate-700);
-        }
-
-        .tyk-solution-content.show {
-            display: block;
-        }
-
-        /* Bottom Nav */
-        .bottom-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 24px 0;
-            margin-top: 40px;
-            border-top: 2px solid var(--slate-200);
-        }
-
-        .nav-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 12px 20px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            text-decoration: none;
-            transition: all 0.2s;
-        }
-
-        .nav-btn.prev {
-            background-color: var(--slate-200);
-            color: var(--slate-800);
-        }
-
-        .nav-btn.prev:hover {
-            background-color: var(--slate-300);
-            transform: translateX(-3px);
-        }
-
-        .nav-btn.next {
-            background-color: #1e3a8a;
-            color: #ffffff;
-        }
-
-        .nav-btn.next:hover {
-            background-color: #1e40af;
-            transform: translateX(3px);
-        }
-
-        /* Responsive */
-        @media (max-width: 992px) {
-            .page-wrapper {
-                flex-direction: column;
-            }
-            .sidebar {
-                width: 100%;
-                height: auto;
-                position: relative;
-            }
-            .main-content {
-                width: 100%;
-                padding: 24px 20px;
-            }
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dt_book.css">
 </head>
+
 <body>
-        <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <div class="sidebar-title">
-                    <i class="fa-solid fa-scale-balanced"></i> Chapter 18
-                </div>
-                <div class="sidebar-subtitle">Miscellaneous &amp; Cash Restrictions</div>
-            </div>
-
-            <div class="sidebar-search-box">
-                <div class="search-input-wrapper">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="sidebar-search" class="sidebar-search-input" placeholder="Search Chapter 18 (e.g. 185, 269ST, SFT)...">
-                </div>
-            </div>
-
-            <ul class="sidebar-menu">
-                <li class="sidebar-section-title">1. Statutory Architecture</li>
-                <li class="sidebar-item">
-                    <a href="#sec-overview" class="sidebar-link">
-                        <span>Statutory Architecture &amp; Scheme</span>
-                        <span class="sidebar-badge">Overview</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">2. Cash Restrictions</li>
-                <li class="sidebar-item">
-                    <a href="#sec-185" class="sidebar-link">
-                        <span>Acceptance of Loans/Deposits</span>
-                        <span class="sidebar-badge">Sec 185</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-186" class="sidebar-link">
-                        <span>Receipts &ge; &#8377;2 Lakhs in Cash</span>
-                        <span class="sidebar-badge">Sec 186</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-187" class="sidebar-link">
-                        <span>Mandatory Electronic Payment</span>
-                        <span class="sidebar-badge">Sec 187</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-188" class="sidebar-link">
-                        <span>Repayment of Loans/Deposits</span>
-                        <span class="sidebar-badge">Sec 188</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">3. Revenue Protection</li>
-                <li class="sidebar-item">
-                    <a href="#sec-499" class="sidebar-link">
-                        <span>Transfers to Defraud Void</span>
-                        <span class="sidebar-badge">Sec 499</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-500" class="sidebar-link">
-                        <span>Provisional Attachment of Property</span>
-                        <span class="sidebar-badge">Sec 500</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">4. Service &amp; Validity</li>
-                <li class="sidebar-item">
-                    <a href="#sec-501" class="sidebar-link">
-                        <span>Modes of Service of Notice</span>
-                        <span class="sidebar-badge">Sec 501</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-502" class="sidebar-link">
-                        <span>Authentication &amp; DIN</span>
-                        <span class="sidebar-badge">Sec 502</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-522" class="sidebar-link">
-                        <span>Technical Regularity &amp; Mistakes</span>
-                        <span class="sidebar-badge">Sec 522</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-523" class="sidebar-link">
-                        <span>Notice Deemed Valid on Appearance</span>
-                        <span class="sidebar-badge">Sec 523</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">5. Reporting Statements</li>
-                <li class="sidebar-item">
-                    <a href="#sec-507" class="sidebar-link">
-                        <span>Film Producers &amp; Events (Form 164)</span>
-                        <span class="sidebar-badge">Sec 507</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-508" class="sidebar-link">
-                        <span>SFT &amp; Reportable Accounts (Form 165)</span>
-                        <span class="sidebar-badge">Sec 508</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-452" class="sidebar-link">
-                        <span>SFT Fees &amp; Inaccuracy Penalties</span>
-                        <span class="sidebar-badge">Sec 452/455</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-510" class="sidebar-link">
-                        <span>Annual Information Statement (AIS)</span>
-                        <span class="sidebar-badge">Sec 510</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">6. Representation &amp; General</li>
-                <li class="sidebar-item">
-                    <a href="#sec-512" class="sidebar-link">
-                        <span>Publication of Defaulters</span>
-                        <span class="sidebar-badge">Sec 512</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-513" class="sidebar-link">
-                        <span>Registered Valuers</span>
-                        <span class="sidebar-badge">Sec 513-514</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-515" class="sidebar-link">
-                        <span>Authorised Representatives (AR)</span>
-                        <span class="sidebar-badge">Sec 515</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-516" class="sidebar-link">
-                        <span>Rounding Off &amp; Indemnity</span>
-                        <span class="sidebar-badge">Sec 516-518</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-526" class="sidebar-link">
-                        <span>Bar of Civil Suits</span>
-                        <span class="sidebar-badge">Sec 526</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-528" class="sidebar-link">
-                        <span>Condonation &amp; Approvals</span>
-                        <span class="sidebar-badge">Sec 528-529</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-530" class="sidebar-link">
-                        <span>Pending Legislative Provision</span>
-                        <span class="sidebar-badge">Sec 530</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-532" class="sidebar-link">
-                        <span>Faceless Schemes &amp; Rules</span>
-                        <span class="sidebar-badge">Sec 532-534</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-535" class="sidebar-link">
-                        <span>Removal of Difficulties</span>
-                        <span class="sidebar-badge">Sec 535</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-536" class="sidebar-link">
-                        <span>Repeal &amp; Savings (1961 to 2025)</span>
-                        <span class="sidebar-badge">Sec 536</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">7. Practical TYK Questions</li>
-                <li class="sidebar-item">
-                    <a href="#sec-tyk" class="sidebar-link">
-                        <span>Test Your Knowledge (Q1 to Q7)</span>
-                        <span class="sidebar-badge">TYK 1-7</span>
-                    </a>
-                </li>
-            </ul>
-
-            <div class="sidebar-footer">
-                <span>AY 2025-26 &amp; AY 2026-27</span>
-                <a href="../../notes/dtnotes.html"><i class="fa-solid fa-list-check"></i> Index</a>
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="main-content">
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="miscellaneous_provisions_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="miscellaneous_provisions.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 18 &bull; Cash Limits &amp; Misc</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-            <!-- Header Hero Banner -->
-            <div class="chapter-header">
-                <div class="chapter-tag">
-                    <i class="fa-solid fa-landmark"></i> CA Final Direct Tax Laws &bull; Paper 4 / 7
-                </div>
-                <h1 class="chapter-title">Chapter 18: Miscellaneous Provisions &amp; Cash Restrictions</h1>
-                <p class="chapter-desc">
-                    Comprehensive study notes covering statutory cash transaction prohibitions (Sections 185 to 188), fraudulent transfers &amp; provisional attachment (Sections 499 &amp; 500), service and technical regularity of notices (Sections 501 to 523), Statement of Financial Transactions (SFT) and AIS reporting (Sections 507 to 510), authorised representation (Section 515), CBDT rule-making powers, schemes, removal of difficulties, and repeal &amp; savings (Sections 533 to 536) under the Income-tax Act, 2025 and Finance Act, 2026.
-                </p>
-                <div class="chapter-meta-bar">
-                    <div class="meta-pill"><i class="fa-solid fa-book-bookmark"></i> 26 Statutory Sections Mapped</div>
-                    <div class="meta-pill"><i class="fa-solid fa-calendar-days"></i> Applicable for AY 2025-26 &amp; AY 2026-27</div>
-                    <div class="meta-pill"><i class="fa-solid fa-scale-balanced"></i> Cross-Referenced: 1961 Act &harr; 2025 Act</div>
-                    <div class="meta-pill"><i class="fa-solid fa-graduation-cap"></i> 7 ICAI TYK Questions + In-Text Illustration</div>
-                </div>
-            </div>
-
-
-            <!-- ========================================== -->
-            <!-- SECTION 1: STATUTORY ARCHITECTURE & SCHEME -->
-            <!-- ========================================== -->
-            <section id="sec-overview" class="content-section">
+        <h1 class="chapter-title">Chapter 18: Miscellaneous Provisions &amp; Cash Restrictions</h1>
+        <div class="chapter-subtitle-book">Module 2 &bull; Entities &amp; Procedures &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">Comprehensive study notes covering statutory cash transaction prohibitions (Sections 185 to 188), fraudulent transfers &amp; provisional attachment (Sections 499 &amp; 500), service and technical regularity of notices (Sections 501 to 523), Statement of Financial Transactions (SFT) and AIS reporting (Sections 507 to 510), authorised representation (Section 515), CBDT rule-making powers, schemes, removal of difficulties, and repeal &amp; savings (Sections 533 to 536) under the Income-tax Act, 2025 and Finance Act, 2026.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Cash Transaction Prohibitions &amp; 100% Penalty Grid [Secs 269SS/ST/T &amp; 40A(3)]</strong> <span class="sec-pill">Rs.10k vs Rs.20k vs Rs.2 Lakh!</span></li><li><strong>Rule 114B Mandatory PAN Quoting Triggers</strong> <span class="sec-pill">Key Exam Thresholds!</span></li><li><strong>Mandatory Electronic Modes &amp; Non-Filer Penal Rate Check [269SU / 206AA]</strong> <span class="sec-pill">Turnover > Rs. 50 Cr Prescribed Modes!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (7 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-overview" class="index-link">
+                    <span>1. Statutory Architecture &amp; Chapter Scheme</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-cash-transactions" class="index-link">
+                    <span>2. Cash Restrictions &amp; Prescribed Electronic Modes</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-fraudulent-transfers-attachment" class="index-link">
+                    <span>3. Safeguarding Revenue: Fraudulent Transfers &amp; Provisional Attachment</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-service-notice-validity" class="index-link">
+                    <span>4. Service of Notice, Authentication &amp; Technical Regularity</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-reporting-statements" class="index-link">
+                    <span>5. Statutory Reporting Obligations &amp; Information Statements</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-representation-rounding-general" class="index-link">
+                    <span>6. Authorised Representation, Rounding Off &amp; General Statutory Provisions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>7. Test Your Knowledge (ICAI TYK Questions &amp; Detailed Solutions)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>1. Statutory Architecture &amp; Chapter Scheme</span>
+            <span>Ch 18 &bull; Cash Limits &amp; Misc</span>
+        </div>
+        <section id="sec-overview" class="content-section">
                 <div class="section-header-row">
                     <h2 class="section-heading">
                         <i class="fa-solid fa-sitemap"></i>
                         <span>1. Statutory Architecture &amp; Chapter Scheme</span>
                     </h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Mandatory Electronic Modes &amp; Non-Filer Penal Rate Check [269SU / 206AA]</span><span class="fc-sec-badge">Turnover > Rs. 50 Cr Prescribed Modes!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">Turnover > Rs. 50 Crore [269SU]<small>Mandatory UPI/RuPay/BHIM else Rs. 5,000/day u/s 271DB</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">Missing PAN [206AA / 206CC]<small>TDS @ Higher of Rate / <strong>20%</strong> (5% for 194-O/194Q)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">206AB Note (Finance Act Update!)<small>Check FA 2025 omission of 206AB/206CCA easing non-filer TDS compliance burden!</small></div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Rule 114B Mandatory PAN Quoting Triggers</span><span class="fc-sec-badge">Key Exam Thresholds!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Which Specified Transaction Requires Mandatory PAN (or Form 60 if Non-Assessee)?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">BANKING, VEHICLES &amp; SHARES</span><br>&bull; Bank Cash Deposit/FD: <strong>&gt; Rs. 50,000</strong> in a day (Bank Account Open/Motor Vehicle: <strong>ALL</strong>!).<br>&bull; Unlisted Shares / Hotel / Foreign Travel Cash: <strong>&gt; Rs. 1L / Rs. 50k</strong>!</div>
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">PROPERTY &amp; HIGH-VALUE GOODS</span><br>&bull; Immovable Property Purchase/Sale: <strong>&gt; Rs. 10 Lakh</strong>.<br>&bull; Jewellery / Any Goods-Services per transaction: <strong>&gt; Rs. 2 Lakh</strong>!</div>
+    </div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Cash Transaction Prohibitions &amp; 100% Penalty Grid [Secs 269SS/ST/T &amp; 40A(3)]</span><span class="fc-sec-badge">Rs.10k vs Rs.20k vs Rs.2 Lakh!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Identify Type of Cash Receipt / Repayment / Business Payment:</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">LOAN / DEPOSIT / IMMOV. ADV [269SS &amp; 269T]</span><br>Accept/Repay Cash &gt;= <strong>Rs. 20,000</strong> (PACS/PCARD: Rs. 2L) &rarr; Penalty u/s 271D/271E = <strong>100% of Amount!</strong></div>
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">GENERAL CASH RECEIPT [269ST]</span><br>Receipt <strong>&gt;= Rs. 2,00,000</strong> in aggregate (single day / single event / single person) &rarr; Penalty u/s 271DA = <strong>100% on RECIPIENT!</strong></div>
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">BUSINESS EXPENSE [40A(3)]</span><br>Cash &gt; <strong>Rs. 10,000</strong>/day (Rs. 35k GTA) &rarr; <strong>100% Exp Disallowed!</strong> + CapEx &gt; Rs.10k excluded from Depr. Cost!</div>
+    </div>
+  </div>
+</div>
+
                     <span class="section-anchor-badge">#sec-overview</span>
                 </div>
 
@@ -1455,11 +373,18 @@
                     </table>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 7</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 2: CASH RESTRICTIONS (SECS 185-188) -->
-            <!-- ========================================== -->
-            <section id="sec-cash-transactions" class="content-section">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>2. Cash Restrictions &amp; Prescribed Electronic Modes</span>
+            <span>Ch 18 &bull; Cash Limits &amp; Misc</span>
+        </div>
+        <section id="sec-cash-transactions" class="content-section">
                 <div class="section-header-row">
                     <h2 class="section-heading">
                         <i class="fa-solid fa-money-bill-wave"></i>
@@ -1788,12 +713,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 7</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 3: REVENUE SAFEGUARDS & ATTACHMENT -->
-            <!-- ========================================== -->
-            <section id="sec-fraudulent-transfers-attachment" class="content-section">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>3. Safeguarding Revenue: Fraudulent Transfers &amp; Provisiona...</span>
+            <span>Ch 18 &bull; Cash Limits &amp; Misc</span>
+        </div>
+        <section id="sec-fraudulent-transfers-attachment" class="content-section">
                 <div class="section-header-row">
                     <h2 class="section-heading">
                         <i class="fa-solid fa-shield-halved"></i>
@@ -1980,11 +911,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 7</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 4: SERVICE, AUTHENTICATION & VALIDITY -->
-            <!-- ========================================== -->
-            <section id="sec-service-notice-validity" class="content-section">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>4. Service of Notice, Authentication &amp; Technical Regularity</span>
+            <span>Ch 18 &bull; Cash Limits &amp; Misc</span>
+        </div>
+        <section id="sec-service-notice-validity" class="content-section">
                 <div class="section-header-row">
                     <h2 class="section-heading">
                         <i class="fa-solid fa-envelope-circle-check"></i>
@@ -2197,12 +1135,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 7</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 5: STATUTORY REPORTING & STATEMENTS -->
-            <!-- ========================================== -->
-            <section id="sec-reporting-statements" class="content-section">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>5. Statutory Reporting Obligations &amp; Information Statements</span>
+            <span>Ch 18 &bull; Cash Limits &amp; Misc</span>
+        </div>
+        <section id="sec-reporting-statements" class="content-section">
                 <div class="section-header-row">
                     <h2 class="section-heading">
                         <i class="fa-solid fa-file-invoice-dollar"></i>
@@ -2600,12 +1544,18 @@
                     </p>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 7</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 6: REPRESENTATION, ROUNDING & GENERAL -->
-            <!-- ========================================== -->
-            <section id="sec-representation-rounding-general" class="content-section">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>6. Authorised Representation, Rounding Off &amp; General Statu...</span>
+            <span>Ch 18 &bull; Cash Limits &amp; Misc</span>
+        </div>
+        <section id="sec-representation-rounding-general" class="content-section">
                 <div class="section-header-row">
                     <h2 class="section-heading">
                         <i class="fa-solid fa-gavel"></i>
@@ -2988,12 +1938,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 7</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 7: TEST YOUR KNOWLEDGE (TYK 1-7)   -->
-            <!-- ========================================== -->
-            <section id="sec-tyk" class="content-section">
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>7. Test Your Knowledge (ICAI TYK Questions &amp; Detailed Solu...</span>
+            <span>Ch 18 &bull; Cash Limits &amp; Misc</span>
+        </div>
+        <section id="sec-tyk" class="content-section">
                 <div class="section-header-row">
                     <h2 class="section-heading">
                         <i class="fa-solid fa-graduation-cap"></i>
@@ -3308,115 +2264,16 @@
                     </div>
                 </div>
             </section>
-
-
-            <!-- Bottom Navigation Bar -->
-            <div class="bottom-nav">
-                <a href="dispute_resolution.html" class="nav-btn prev">
-                    <i class="fa-solid fa-arrow-left"></i> Previous: Chapter 17 (Dispute Resolution Committee)
-                </a>
-                <a href="../../notes/dtnotes.html" class="nav-btn next">
-                    Master Notes Index <i class="fa-solid fa-list-check"></i>
-                </a>
-            </div>
-        </main>
-    </div> <!-- End page-wrapper -->
-
-    <!-- Interactive JavaScript -->
-    <script>
-        (function() {
-            // 1. Reading Progress Bar
-            const progressBar = document.getElementById('scroll-progress-bar');
-            window.addEventListener('scroll', () => {
-                const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
-                const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
-                if (progressBar) {
-                    progressBar.style.width = progress + '%';
-                }
-            });
-
-            // 2. Sidebar Search Filter
-            const searchInput = document.getElementById('sidebar-search');
-            const menuLinks = document.querySelectorAll('.sidebar-link');
-            const sectionTitles = document.querySelectorAll('.sidebar-section-title');
-
-            if (searchInput) {
-                searchInput.addEventListener('input', function() {
-                    const query = this.value.toLowerCase().trim();
-                    menuLinks.forEach(link => {
-                        const text = link.textContent.toLowerCase();
-                        const item = link.closest('.sidebar-item');
-                        if (!query || text.includes(query)) {
-                            item.style.display = 'block';
-                        } else {
-                            item.style.display = 'none';
-                        }
-                    });
-
-                    // Hide empty section titles
-                    sectionTitles.forEach(title => {
-                        let nextEl = title.nextElementSibling;
-                        let hasVisible = false;
-                        while (nextEl && nextEl.classList.contains('sidebar-item')) {
-                            if (nextEl.style.display !== 'none') {
-                                hasVisible = true;
-                                break;
-                            }
-                            nextEl = nextEl.nextElementSibling;
-                        }
-                        title.style.display = (!query || hasVisible) ? 'block' : 'none';
-                    });
-                });
-            }
-
-            // Keyboard shortcut Ctrl+K to search
-            window.addEventListener('keydown', (e) => {
-                if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
-                    e.preventDefault();
-                    if (searchInput) {
-                        searchInput.focus();
-                        searchInput.select();
-                    }
-                }
-            });
-
-            // 3. Active Link Highlighting on Scroll
-            const sections = document.querySelectorAll('.content-section, [id^="sec-"]');
-            window.addEventListener('scroll', () => {
-                let current = '';
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop - 120;
-                    if (window.scrollY >= sectionTop) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                menuLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (current && link.getAttribute('href') === '#' + current) {
-                        link.classList.add('active');
-                    }
-                });
-            });
-        })();
-
-        // 4. Toggle TYK Solution Function
-        function toggleSolution(id) {
-            const sol = document.getElementById(id);
-            if (!sol) return;
-            const btn = sol.previousElementSibling;
-            if (sol.classList.contains('show')) {
-                sol.classList.remove('show');
-                if (btn) {
-                    btn.innerHTML = '<i class="fa-solid fa-eye"></i> View Detailed Statutory Solution';
-                }
-            } else {
-                sol.classList.add('show');
-                if (btn) {
-                    btn.innerHTML = '<i class="fa-solid fa-eye-slash"></i> Hide Solution';
-                }
-            }
-        }
-    </script>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 7 of 7</span>
+        </div>
+    </div>
+    <div class="chapter-nav-row">
+        <a href="dispute_resolution.html" class="chapter-nav-btn">&larr; Prev: Ch 17 &bull; Dispute Resolution (DRC)</a>
+        <a href="unethical_tax_practices.html" class="chapter-nav-btn">Next: Ch 19 &bull; Penalties &amp; Prosecution &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
+
 </html>

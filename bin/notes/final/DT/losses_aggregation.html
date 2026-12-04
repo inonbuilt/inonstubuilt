@@ -4,927 +4,195 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chapter 7: Aggregation of Income, Set-off & Carry Forward of Losses | CA Final Direct Tax Notes | Income-tax
-        Act, 2025</title>
-
-    <!-- SEO Meta Tags -->
     <meta name="title"
         content="Chapter 7: Aggregation of Income, Set-off & Carry Forward of Losses | CA Final Direct Tax Notes | Income-tax Act, 2025">
     <meta name="description"
         content="Exhaustive CA Final Direct Tax study notes for Chapter 7: Aggregation of Income, Set-Off and Carry Forward of Losses under the Income-tax Act, 2025 (Tax Year 2026-27 / AY 2027-28). Covers Section 108 intra-head set-off, Section 109 inter-head set-off, Section 110 HP loss, Section 111 capital losses, Section 112 business losses, Section 113 speculation losses, Section 114 specified business, Section 115 race horses, Section 116 amalgamation/demerger, Section 119 closely-held companies and startups, Section 120 search undisclosed income bar, Section 121 return of loss, all 6 ICAI Illustrations and all 5 Test Your Knowledge questions.">
     <meta name="keywords"
         content="CA Final, Direct Tax, Set-off and Carry Forward of Losses, Income-tax Act 2025, Section 108, Section 109, Section 110, Section 111, Section 112, Section 113, Section 114, Section 115, Section 116, Section 119, Section 120, Section 121, Unabsorbed Depreciation, Section 70, Section 71, Section 72, Section 72A, Section 79, ICAI Illustrations, Test Your Knowledge">
-
-    <!-- Fonts -->
+    <title>Chapter 7: Aggregation of Income, Set-off & Carry Forward of Losses | CA Final Direct Tax Notes | Income-tax
+        Act, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- KaTeX for High-Performance Math Rendering -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
-        onload="renderMathInElement(document.body);"></script>
-
-    <style>
-        :root {
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-500: #64748b;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-
-            --indigo-50: #eef2ff;
-            --indigo-100: #e0e7ff;
-            --indigo-500: #6366f1;
-            --indigo-600: #4f46e5;
-            --indigo-700: #4338ca;
-            --indigo-900: #312e81;
-
-            --emerald-50: #ecfdf5;
-            --emerald-100: #d1fae5;
-            --emerald-600: #059669;
-            --emerald-700: #047857;
-
-            --amber-50: #fffbeb;
-            --amber-100: #fef3c7;
-            --amber-600: #d97706;
-            --amber-700: #b45309;
-
-            --rose-50: #fff1f2;
-            --rose-100: #ffe4e6;
-            --rose-600: #e11d48;
-            --rose-700: #be123c;
-
-            --blue-50: #eff6ff;
-            --blue-100: #dbeafe;
-            --blue-600: #2563eb;
-            --blue-700: #1d4ed8;
-
-            --purple-50: #faf5ff;
-            --purple-100: #f3e8ff;
-            --purple-600: #9333ea;
-            --purple-700: #7e22ce;
-
-            --bg: #f8fafc;
-            --surface: #ffffff;
-            --text-main: #1e293b;
-            --text-muted: #64748b;
-            --border: #e2e8f0;
-            --primary: #4f46e5;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background-color: var(--bg);
-            color: var(--text-main);
-            line-height: 1.75;
-            font-size: 17px;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        /* Topbar */
-        .topbar {
-            position: sticky;
-            top: 0;
-            z-index: 50;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 2rem;
-            height: 64px;
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(8px);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .topbar-brand {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            font-weight: 800;
-            font-size: 1.15rem;
-            color: var(--indigo-700);
-            text-decoration: none;
-            letter-spacing: -0.025em;
-        }
-
-        .topbar-badge {
-            background: var(--indigo-100);
-            color: var(--indigo-700);
-            font-size: 0.75rem;
-            font-weight: 700;
-            padding: 0.25rem 0.6rem;
-            border-radius: 9999px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .topbar-nav {
-            display: flex;
-            align-items: center;
-            gap: 1.25rem;
-        }
-
-        .topbar-nav a {
-            color: var(--slate-600);
-            text-decoration: none;
-            font-size: 0.875rem;
-            font-weight: 500;
-            transition: color 0.15s ease;
-        }
-
-        .topbar-nav a:hover {
-            color: var(--primary);
-        }
-
-        /* Layout */
-        .layout-container {
-            display: flex;
-            max-width: 1600px;
-            margin: 0 auto;
-            min-height: calc(100vh - 64px);
-        }
-
-        /* Sidebar Navigation */
-        .sidebar {
-            width: 330px;
-            flex-shrink: 0;
-            position: sticky;
-            top: 64px;
-            height: calc(100vh - 64px);
-            overflow-y: auto;
-            padding: 1.5rem 1.25rem;
-            background: #ffffff;
-            border-right: 1px solid var(--border);
-            display: flex;
-            flex-direction: column;
-            gap: 1.25rem;
-        }
-
-        .sidebar-search {
-            position: relative;
-        }
-
-        .sidebar-search input {
-            width: 100%;
-            padding: 0.6rem 0.75rem 0.6rem 2.25rem;
-            font-size: 0.85rem;
-            border: 1px solid var(--slate-300);
-            border-radius: 8px;
-            background: var(--slate-50);
-            outline: none;
-            transition: border-color 0.15s ease, background 0.15s ease;
-        }
-
-        .sidebar-search input:focus {
-            border-color: var(--primary);
-            background: #ffffff;
-        }
-
-        .sidebar-search svg {
-            position: absolute;
-            left: 0.75rem;
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--slate-400);
-        }
-
-        .sidebar-heading {
-            font-size: 0.7rem;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 0.075em;
-            color: var(--slate-400);
-            margin: 0.75rem 0 0.4rem 0.5rem;
-        }
-
-        .sidebar-nav {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 0.25rem;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0.5rem 0.65rem;
-            border-radius: 6px;
-            font-size: 0.825rem;
-            font-weight: 500;
-            color: var(--slate-700);
-            text-decoration: none;
-            transition: background 0.15s ease, color 0.15s ease;
-        }
-
-        .sidebar-link:hover {
-            background: var(--slate-100);
-            color: var(--primary);
-        }
-
-        .sidebar-link.active {
-            background: var(--indigo-50);
-            color: var(--indigo-700);
-            font-weight: 600;
-        }
-
-        .sidebar-tag {
-            font-size: 0.68rem;
-            font-weight: 600;
-            padding: 0.15rem 0.45rem;
-            border-radius: 4px;
-            background: var(--slate-100);
-            color: var(--slate-600);
-        }
-
-        /* Main Content Area */
-        .content {
-            flex-grow: 1;
-            padding: 2.5rem 3.5rem;
-            max-width: 1240px;
-            overflow-x: hidden;
-        }
-
-        .content-header {
-            margin-bottom: 2.5rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .chapter-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.35rem 0.85rem;
-            border-radius: 9999px;
-            background: var(--indigo-50);
-            border: 1px solid var(--indigo-100);
-            color: var(--indigo-700);
-            font-size: 0.75rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 0.75rem;
-        }
-
-        .chapter-title {
-            font-size: 2.25rem;
-            font-weight: 800;
-            color: var(--slate-900);
-            letter-spacing: -0.03em;
-            line-height: 1.25;
-            margin-bottom: 0.75rem;
-        }
-
-        .chapter-desc {
-            font-size: 1.05rem;
-            color: var(--slate-600);
-            line-height: 1.6;
-        }
-
-        /* Section Card */
-        .section-card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 2rem;
-            margin-bottom: 2.5rem;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-        }
-
-        .section-card-title {
-            font-size: 1.45rem;
-            font-weight: 800;
-            color: var(--slate-900);
-            letter-spacing: -0.02em;
-            margin-bottom: 0.35rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .section-card-subtitle {
-            font-size: 0.875rem;
-            font-weight: 600;
-            color: var(--indigo-600);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 1rem;
-        }
-
-        /* Provision Box */
-        .provision-box {
-            background: var(--slate-50);
-            border-left: 4px solid var(--indigo-600);
-            border-radius: 0 8px 8px 0;
-            padding: 1.25rem 1.5rem;
-            margin: 1.25rem 0;
-            font-size: 0.925rem;
-            line-height: 1.7;
-            color: var(--slate-800);
-        }
-
-        .provision-title {
-            font-weight: 700;
-            color: var(--indigo-900);
-            margin-bottom: 0.5rem;
-            font-size: 0.95rem;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        /* Formula Box */
-        .formula-box {
-            background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
-            border: 1px solid var(--indigo-200);
-            border-radius: 10px;
-            padding: 1.25rem 1.75rem;
-            margin: 1.25rem 0;
-            text-align: center;
-            font-size: 1.05rem;
-            font-weight: 600;
-            color: var(--indigo-900);
-            box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.8);
-        }
-
-        /* Alert Boxes */
-        .alert-box {
-            padding: 1rem 1.25rem;
-            border-radius: 8px;
-            margin: 1.25rem 0;
-            font-size: 0.875rem;
-            line-height: 1.6;
-            display: flex;
-            gap: 0.75rem;
-            align-items: flex-start;
-        }
-
-        .alert-title {
-            font-weight: 700;
-            margin-bottom: 0.25rem;
-        }
-
-        .alert-info {
-            background: var(--blue-50);
-            border: 1px solid var(--blue-100);
-            color: var(--blue-700);
-        }
-
-        .alert-warning {
-            background: var(--amber-50);
-            border: 1px solid var(--amber-100);
-            color: var(--amber-700);
-        }
-
-        .alert-success {
-            background: var(--emerald-50);
-            border: 1px solid var(--emerald-100);
-            color: var(--emerald-700);
-        }
-
-        .alert-danger {
-            background: var(--rose-50);
-            border: 1px solid var(--rose-100);
-            color: var(--rose-700);
-        }
-
-        /* Comparison Table */
-        .comp-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.875rem;
-            margin: 1.25rem 0;
-            background: #ffffff;
-            border-radius: 8px;
-            overflow: hidden;
-            border: 1px solid var(--border);
-        }
-
-        .comp-table th {
-            background: var(--slate-100);
-            padding: 0.85rem 1rem;
-            text-align: left;
-            font-weight: 700;
-            color: var(--slate-800);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .comp-table td {
-            padding: 0.85rem 1rem;
-            border-bottom: 1px solid var(--border);
-            color: var(--slate-700);
-            vertical-align: top;
-        }
-
-        .comp-table tr:last-child td {
-            border-bottom: none;
-        }
-
-        .comp-table tr:hover td {
-            background: var(--slate-50);
-        }
-
-        .align-right {
-            text-align: right;
-        }
-
-        .num-font {
-            font-family: 'JetBrains Mono', monospace;
-        }
-
-        /* Example & TYK Box */
-        .example-box {
-            background: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-radius: 10px;
-            padding: 1.5rem;
-            margin: 1.5rem 0;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-            position: relative;
-        }
-
-        .example-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 1rem;
-            padding-bottom: 0.75rem;
-            border-bottom: 1px solid var(--slate-100);
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .example-badge {
-            background: var(--indigo-100);
-            color: var(--indigo-700);
-            font-size: 0.75rem;
-            font-weight: 700;
-            padding: 0.25rem 0.6rem;
-            border-radius: 6px;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-        }
-
-        .solution-title {
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: var(--emerald-700);
-            margin: 1rem 0 0.5rem 0;
-            display: flex;
-            align-items: center;
-            gap: 0.4rem;
-        }
-
-        /* Footer */
-        .page-footer {
-            margin-top: 4rem;
-            padding-top: 2rem;
-            border-top: 1px solid var(--border);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        .footer-nav-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.6rem 1.25rem;
-            border-radius: 8px;
-            background: #ffffff;
-            border: 1px solid var(--border);
-            color: var(--slate-700);
-            font-size: 0.875rem;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.15s ease;
-        }
-
-        .footer-nav-btn:hover {
-            border-color: var(--primary);
-            color: var(--primary);
-            background: var(--slate-50);
-        }
-
-        /* Responsive */
-        @media (max-width: 1024px) {
-            .sidebar {
-                display: none;
-            }
-
-            .content {
-                padding: 1.5rem;
-            }
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-        #scroll-progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: rgba(226, 232, 240, 0.6);
-            z-index: 9999;
-            backdrop-filter: blur(2px);
-        }
-
-        #scroll-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-            border-radius: 0 2px 2px 0;
-            transition: width 0.1s linear;
-            box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
+    <link rel="stylesheet" href="dt_book.css">
 </head>
 
 <body>
-
-    <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
+        </div>
+        <h1 class="chapter-title">Chapter 7: Aggregation of Income, Set-off and Carry Forward of Losses</h1>
+        <div class="chapter-subtitle-book">Module 1 &bull; Substantive Tax &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">Income-tax Act, 2025 &bull; Tax Year 2026-27 &bull; AY 2027-28 Chapter 7: Aggregation of Income, Set-off and Carry Forward of Losses Comprehensive CA Final Direct Tax notes covering Sections 108 to 121 of the Income-tax Act, 2025 (formerly Sections 70 to 80 of the 1961 Act). Explains inter-source and inter-head adjustments, house property loss ceiling of ₹2,00,000 and default regime bar, capital losses, speculation business loss ring-fencing, amalgamation and demerger fresh 8-year clock u/s 116, closely-held companies 51% voting test and startup exceptions u/s 119, mandatory order of set-off, Section 121 return of loss mandates, all 6 ICAI Illustrations and all 5 Test Your Knowledge practical questions.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Golden Inter-Head &amp; Carry-Forward Set-Off Rules [Sec 70-74]</strong> <span class="sec-pill">Step 1: Intra -> Step 2: Inter!</span></li><li><strong>Closely-Held Company Loss Carry-Forward Lock [Section 79]</strong> <span class="sec-pill">51% Voting Continuity Test</span></li><li><strong>Mandatory Priority Sequence of Set-Off Against Business Income</strong> <span class="sec-pill">Strict Statutory Queue!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (19 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-overview" class="index-link">
+                    <span>7.1 Concept of Set-off and Carry Forward of Losses</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec108-inter-source" class="index-link">
+                    <span>7.2 Inter-Source Adjustments (Intra-Head Set-off) [Section 108]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec108-2-ltcl-restriction" class="index-link">
+                    <span>7.2B Long-Term Capital Loss Restriction [Section 108(2)]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec109-inter-head" class="index-link">
+                    <span>7.3 Inter-Head Adjustments [Section 109]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec110-house-property-loss" class="index-link">
+                    <span>7.4 Carry Forward & Set-Off of Loss from House Property [Section 110]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec111-capital-gains-loss" class="index-link">
+                    <span>7.5 Carry Forward & Set-Off of Losses from Capital Gains [Section 111]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec112-business-loss" class="index-link">
+                    <span>7.6 Carry Forward & Set-Off of Business Losses [Section 112]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec113-speculation-loss" class="index-link">
+                    <span>7.7 Losses in Speculation Business [Section 113]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec114-specified-business-loss" class="index-link">
+                    <span>7.8 Carry Forward & Set-Off of Losses from Specified Businesses [Section 114]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec115-race-horses-loss" class="index-link">
+                    <span>7.9 Losses from Activity of Owning & Maintaining Race Horses [Section 115]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec116-amalgamation-loss" class="index-link">
+                    <span>7.10 Carry Forward & Set-Off in Amalgamation, Demerger & Business Reorganisation [Section 116]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec117-psu-reorganisation" class="index-link">
+                    <span>7.11 Carry Forward & Set-Off in PSU & Banking Amalgamations [Section 117]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec118-coop-banks-loss" class="index-link">
+                    <span>7.12 Business Reorganisation of Co-operative Banks [Section 118]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec119-closely-held-companies" class="index-link">
+                    <span>7.13 Carry Forward & Set-Off of Losses Not Permissible in Certain Cases [Section 119]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec120-search-undisclosed" class="index-link">
+                    <span>7.14 Bar on Set-Off Against Undisclosed Income Found in Search / Survey [Section 120]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-order-of-set-off" class="index-link">
+                    <span>7.15 Statutory Order of Set-off of Losses & Allowances</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 11</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec121-return-of-loss" class="index-link">
+                    <span>7.16 Mandatory Submission of Return of Losses [Section 121]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 12</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>Test Your Knowledge: Practical Comprehensive Problems</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 13</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-master-table" class="index-link">
+                    <span>7.18 Master Statutory Matrix: Income-tax Act, 2025 vs 1961 Act</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 14</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
     </div>
-
-    <!-- Topbar Header -->
-    <header class="topbar">
-        <a href="../../../../index.html" class="topbar-brand">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-            </svg>
-            <span>Calcium Notes</span>
-            <span class="topbar-badge">CA Final DT</span>
-        </a>
-        <div class="topbar-nav">
-            <a href="../../notes/dtnotes.html">Chapter Index</a>
-            <a href="../../notes/dtsections.html">Section Master</a>
-            <a href="clubbing.html">&larr; Chapter 6</a>
-            <a href="deductions_via.html">Chapter 8 &rarr;</a>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>7.1 Concept of Set-off and Carry Forward of Losses</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
         </div>
-    </header>
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="losses_aggregation_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="losses_aggregation.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
-        </div>
-        
-
-    <div class="layout-container">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-search">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-                <input type="text" id="sidebarSearchInput" placeholder="Filter sections & topics..."
-                    onkeyup="filterSidebarLinks()">
-            </div>
-
-            <div class="sidebar-heading">1. Framework & Set-Off Rules</div>
-            <ul class="sidebar-nav">
-                <li><a href="#sec-overview" class="sidebar-link"><span>Concept of Set-Off & Loss Scheme</span><span
-                            class="sidebar-tag">Intro</span></a></li>
-                <li><a href="#sec-sec108-inter-source" class="sidebar-link"><span>Inter-Source (Intra-Head)</span><span
-                            class="sidebar-tag">Sec 108</span></a></li>
-                <li><a href="#sec-sec108-2-ltcl-restriction" class="sidebar-link"><span>LTCL Set-Off
-                            Restriction</span><span class="sidebar-tag">108(2)</span></a></li>
-                <li><a href="#sec-sec109-inter-head" class="sidebar-link"><span>Inter-Head Set-Off</span><span
-                            class="sidebar-tag">Sec 109</span></a></li>
-            </ul>
-
-            <div class="sidebar-heading">2. Specific Heads & Carry Forward</div>
-            <ul class="sidebar-nav">
-                <li><a href="#sec-sec110-house-property-loss" class="sidebar-link"><span>House Property Loss (8
-                            Yrs)</span><span class="sidebar-tag">Sec 110</span></a></li>
-                <li><a href="#sec-sec111-capital-gains-loss" class="sidebar-link"><span>Capital Gains Losses (8
-                            Yrs)</span><span class="sidebar-tag">Sec 111</span></a></li>
-                <li><a href="#sec-sec112-business-loss" class="sidebar-link"><span>Business Losses (8 Yrs)</span><span
-                            class="sidebar-tag">Sec 112</span></a></li>
-                <li><a href="#sec-sec113-speculation-loss" class="sidebar-link"><span>Speculation Losses (4
-                            Yrs)</span><span class="sidebar-tag">Sec 113</span></a></li>
-                <li><a href="#sec-sec114-specified-business-loss" class="sidebar-link"><span>Specified Business
-                            (Indefinite)</span><span class="sidebar-tag">Sec 114</span></a></li>
-                <li><a href="#sec-sec115-race-horses-loss" class="sidebar-link"><span>Race Horses Losses (4
-                            Yrs)</span><span class="sidebar-tag">Sec 115</span></a></li>
-            </ul>
-
-            <div class="sidebar-heading">3. Corporate Reorganizations</div>
-            <ul class="sidebar-nav">
-                <li><a href="#sec-sec116-amalgamation-loss" class="sidebar-link"><span>Amalgamation / Demerger
-                            Loss</span><span class="sidebar-tag">Sec 116</span></a></li>
-                <li><a href="#sec-sec117-psu-reorganisation" class="sidebar-link"><span>PSU & Banking
-                            Amalgamations</span><span class="sidebar-tag">Sec 117</span></a></li>
-                <li><a href="#sec-sec118-coop-banks-loss" class="sidebar-link"><span>Co-operative Banks Loss</span><span
-                            class="sidebar-tag">Sec 118</span></a></li>
-            </ul>
-
-            <div class="sidebar-heading">4. Restrictions & Compliance</div>
-            <ul class="sidebar-nav">
-                <li><a href="#sec-sec119-closely-held-companies" class="sidebar-link"><span>Closely-Held Co. &
-                            Startups</span><span class="sidebar-tag">Sec 119</span></a></li>
-                <li><a href="#sec-sec120-search-undisclosed" class="sidebar-link"><span>Search Undisclosed Income
-                            Bar</span><span class="sidebar-tag">Sec 120</span></a></li>
-                <li><a href="#sec-order-of-set-off" class="sidebar-link"><span>Order of Set-off of Losses</span><span
-                            class="sidebar-tag">Priority</span></a></li>
-                <li><a href="#sec-sec121-return-of-loss" class="sidebar-link"><span>Mandatory Return of Loss</span><span
-                            class="sidebar-tag">Sec 121</span></a></li>
-            </ul>
-
-            <div class="sidebar-heading">5. ICAI Illustrations (1 to 6)</div>
-            <ul class="sidebar-nav">
-                <li><a href="#ill-1" class="sidebar-link"><span>Ill 1: HP & Business Loss Multi-Regime</span><span
-                            class="sidebar-tag">Exam</span></a></li>
-                <li><a href="#ill-2" class="sidebar-link"><span>Ill 2: STCL & LTCL Set-Off</span><span
-                            class="sidebar-tag">Exam</span></a></li>
-                <li><a href="#ill-3" class="sidebar-link"><span>Ill 3: Default Regime Loss Disallowance</span><span
-                            class="sidebar-tag">Exam</span></a></li>
-                <li><a href="#ill-4" class="sidebar-link"><span>Ill 4: Race Horses vs Textile Loss</span><span
-                            class="sidebar-tag">Exam</span></a></li>
-                <li><a href="#ill-5" class="sidebar-link"><span>Ill 5: Speculation vs Normal Loss</span><span
-                            class="sidebar-tag">Exam</span></a></li>
-                <li><a href="#ill-6" class="sidebar-link"><span>Ill 6: Tea Business (40%) & Loss</span><span
-                            class="sidebar-tag">Exam</span></a></li>
-            </ul>
-
-            <div class="sidebar-heading">6. Test Your Knowledge (1 to 5)</div>
-            <ul class="sidebar-nav">
-                <li><a href="#tyk-q1" class="sidebar-link"><span>TYK 1: Proprietor Death & Firm Successor</span><span
-                            class="sidebar-tag">Practice</span></a></li>
-                <li><a href="#tyk-q2" class="sidebar-link"><span>TYK 2: Amalgamation Full Computation</span><span
-                            class="sidebar-tag">Practice</span></a></li>
-                <li><a href="#tyk-q3" class="sidebar-link"><span>TYK 3: Camels for Races Loss</span><span
-                            class="sidebar-tag">Practice</span></a></li>
-                <li><a href="#tyk-q4" class="sidebar-link"><span>TYK 4: Firm PSR Change vs Loss</span><span
-                            class="sidebar-tag">Practice</span></a></li>
-                <li><a href="#tyk-q5" class="sidebar-link"><span>TYK 5: Belated Return & Unabsorbed Depr</span><span
-                            class="sidebar-tag">Practice</span></a></li>
-            </ul>
-
-            <div class="sidebar-heading">7. Matrix & Reference</div>
-            <ul class="sidebar-nav">
-                <li><a href="#sec-master-table" class="sidebar-link"><span>Act 1961 vs 2025 Matrix</span><span
-                            class="sidebar-tag">Summary</span></a></li>
-            </ul>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="content">
-            <!-- Content Header -->
-            <div class="content-header">
-                <div class="chapter-pill">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-                        <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
-                        </polygon>
-                    </svg>
-                    Income-tax Act, 2025 &bull; Tax Year 2026-27 &bull; AY 2027-28
-                </div>
-                <h1 class="chapter-title">Chapter 7: Aggregation of Income, Set-off and Carry Forward of Losses</h1>
-                <p class="chapter-desc">
-                    Comprehensive CA Final Direct Tax notes covering Sections 108 to 121 of the Income-tax Act, 2025
-                    (formerly Sections 70 to 80 of the 1961 Act). Explains inter-source and inter-head adjustments,
-                    house property loss ceiling of ₹2,00,000 and default regime bar, capital losses, speculation
-                    business loss ring-fencing, amalgamation and demerger fresh 8-year clock u/s 116, closely-held
-                    companies 51% voting test and startup exceptions u/s 119, mandatory order of set-off, Section 121
-                    return of loss mandates, all 6 ICAI Illustrations and all 5 Test Your Knowledge practical questions.
-                </p>
-            </div>
-
-            <!-- ==========================================
-                 SECTION 7.1: CONCEPT OF SET OFF & CARRY FORWARD
-                 ========================================== -->
-            <section id="sec-overview" class="doc-section">
+        <section id="sec-overview" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-theory">Statutory Framework</span>
                     <h2 class="section-title">7.1 Concept of Set-off and Carry Forward of Losses</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Mandatory Priority Sequence of Set-Off Against Business Income</span><span class="fc-sec-badge">Strict Statutory Queue!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">1. Current Year Depr. u/s 32(1)<small>Must deduct current year depr. first</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">2. B/F Business Loss [Sec 72]<small>Expires after <strong>8 AYs</strong> — absorb BEFORE Depr.!</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">3. Unabsorbed Depr. [Sec 32(2)]<small>Infinite carry-forward &amp; sets off against ANY head (except Salary)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">4. Unabsorbed Sec 35 CapEx / 36(1)(ix)<small>Family planning / Scientific research</small></div>
+  </div>
+</div>
+
                     <div class="section-meta">
                         <span>Chapter VII of Income-tax Act, 2025</span>
                         <span>&bull;</span>
@@ -1009,14 +277,24 @@
                     </ul>
                 </div>
             </section>
-
-            <!-- ==========================================
-                 SECTION 7.2: INTER SOURCE ADJUSTMENTS [SEC 108]
-                 ========================================== -->
-            <section id="sec-sec108-inter-source" class="doc-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec108-inter-source" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 108</span>
                     <h2 class="section-title">7.2 Inter-Source Adjustments (Intra-Head Set-off) [Section 108]</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Golden Inter-Head &amp; Carry-Forward Set-Off Rules [Sec 70-74]</span><span class="fc-sec-badge">Step 1: Intra -> Step 2: Inter!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Which Loss Head Is Being Adjusted?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">HOUSE PROPERTY LOSS</span><br><strong>Inter-head cap:</strong> Max <strong>Rs. 2,00,000</strong>/yr (Old Regime ONLY; ZERO Inter-head set-off under Sec 115BAC!).<br>C/F: <strong>8 AYs</strong> (even if return filed LATE!).</div>
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">BUSINESS / SPECULATIVE / 35AD / CG</span><br><strong>Business Loss CANNOT set off against Salary!</strong><br><strong>LTCL:</strong> ONLY against LTCG (8 AYs). <strong>STCL:</strong> STCG or LTCG (8 AYs).<br><strong>Speculation:</strong> ONLY Speculation Profit (<strong>4 AYs</strong>).</div>
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">SEC 139(1) TIMELY FILING RULE!</span><br><strong>Mandatory Timely Return u/s 139(1)</strong> to C/F Business, Speculation, CG, Owning Horses! (Exception: <strong>House Property Loss &amp; Unabsorbed Depr.</strong> can be C/F even on BELATED return!).</div>
+    </div>
+  </div>
+</div>
+
                     <div class="section-meta">
                         <span>Corresponding 1961 Act: Section 70</span>
                         <span>&bull;</span>
@@ -1088,11 +366,18 @@
                     </ol>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 14</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 7.2B: LTCL RESTRICTION [SEC 108(2)]
-                 ========================================== -->
-            <section id="sec-sec108-2-ltcl-restriction" class="doc-section">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>7.2B Long-Term Capital Loss Restriction [Section 108(2)]</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-sec108-2-ltcl-restriction" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 108(2)</span>
                     <h2 class="section-title">7.2B Long-Term Capital Loss Restriction [Section 108(2)]</h2>
@@ -1159,11 +444,8 @@
                     </p>
                 </div>
             </section>
-
-            <!-- ==========================================
-                 SECTION 7.3: INTER HEAD ADJUSTMENTS [SEC 109]
-                 ========================================== -->
-            <section id="sec-sec109-inter-head" class="doc-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec109-inter-head" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 109</span>
                     <h2 class="section-title">7.3 Inter-Head Adjustments [Section 109]</h2>
@@ -1259,19 +541,26 @@
                 <div class="formula-box">
                     <div class="formula-title">Inter-Head Set-off Master Equation (Normal Regime)</div>
                     <div class="formula-content">
-                        $$ ext{GTI} = ext{Salaries} + \max(0, ext{HP} - \min( ext{HP Loss}, 200000)) + ( ext{PGBP} \pm
-                        ext{Permissible Set-offs}) + ext{Capital Gains} + ext{IFOS}$$
+                        <div class="formula-box">GTI = Salaries + max(0, HP - min( HP Loss, 200000)) + ( PGBP \pm
+                        Permissible Set-offs) + Capital Gains + IFOS</div>
                         <div style="font-size:0.85rem; margin-top:8px; color:var(--text-muted);">
                             Note: PGBP loss cannot reduce Salaries. Capital losses can never reduce any other head.
                         </div>
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 14</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 7.4: HOUSE PROPERTY LOSS [SEC 110]
-                 ========================================== -->
-            <section id="sec-sec110-house-property-loss" class="doc-section">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>7.4 Carry Forward & Set-Off of Loss from House Property [Secti...</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-sec110-house-property-loss" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 110</span>
                     <h2 class="section-title">7.4 Carry Forward & Set-Off of Loss from House Property [Section 110]</h2>
@@ -1552,10 +841,18 @@
                     </div>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 7.5: CAPITAL GAINS LOSSES [SEC 111]
-                 ========================================== -->
-            <section id="sec-sec111-capital-gains-loss" class="doc-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 14</span>
+        </div>
+    </div>
+
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>7.5 Carry Forward & Set-Off of Losses from Capital Gains [Sect...</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-sec111-capital-gains-loss" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 111</span>
                     <h2 class="section-title">7.5 Carry Forward & Set-Off of Losses from Capital Gains [Section 111]
@@ -1758,11 +1055,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 14</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 7.6: BUSINESS LOSSES [SEC 112]
-                 ========================================== -->
-            <section id="sec-sec112-business-loss" class="doc-section">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>7.6 Carry Forward & Set-Off of Business Losses [Section 112]</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-sec112-business-loss" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 112</span>
                     <h2 class="section-title">7.6 Carry Forward & Set-Off of Business Losses [Section 112]</h2>
@@ -1984,10 +1288,18 @@
                     </div>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 7.7: SPECULATION BUSINESS LOSSES [SEC 113]
-                 ========================================== -->
-            <section id="sec-sec113-speculation-loss" class="doc-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 14</span>
+        </div>
+    </div>
+
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>7.7 Losses in Speculation Business [Section 113]</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-sec113-speculation-loss" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 113</span>
                     <h2 class="section-title">7.7 Losses in Speculation Business [Section 113]</h2>
@@ -2090,11 +1402,8 @@
                     </p>
                 </div>
             </section>
-
-            <!-- ==========================================
-                 SECTION 7.8: SPECIFIED BUSINESS LOSSES [SEC 114]
-                 ========================================== -->
-            <section id="sec-sec114-specified-business-loss" class="doc-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec114-specified-business-loss" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 114</span>
                     <h2 class="section-title">7.8 Carry Forward & Set-Off of Losses from Specified Businesses [Section
@@ -2160,11 +1469,18 @@
                     </ul>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 14</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 7.9: RACE HORSES LOSSES [SEC 115]
-                 ========================================== -->
-            <section id="sec-sec115-race-horses-loss" class="doc-section">
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>7.9 Losses from Activity of Owning & Maintaining Race Horses [...</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-sec115-race-horses-loss" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 115</span>
                     <h2 class="section-title">7.9 Losses from Activity of Owning & Maintaining Race Horses [Section 115]
@@ -2206,8 +1522,8 @@
                             <tr>
                                 <td><strong>Loss from Specified Activity</strong></td>
                                 <td>
-                                    $$ ext{Loss} = ext{Revenue Expenditure for Owning/Maintaining Race Horses} -
-                                    ext{Income by way of Stake Money}$$
+                                    <div class="formula-box">Loss = Revenue Expenditure for Owning/Maintaining Race Horses -
+                                    Income by way of Stake Money</div>
                                     <em>Note: Capital expenditure cannot be deducted in computing such loss.</em>
                                 </td>
                             </tr>
@@ -2353,10 +1669,18 @@
                     </div>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 7.10: AMALGAMATION & DEMERGER [SEC 116]
-                 ========================================== -->
-            <section id="sec-sec116-amalgamation-loss" class="doc-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 7 of 14</span>
+        </div>
+    </div>
+
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>7.10 Carry Forward & Set-Off in Amalgamation, Demerger & Busin...</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-sec116-amalgamation-loss" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 116</span>
                     <h2 class="section-title">7.10 Carry Forward & Set-Off in Amalgamation, Demerger & Business
@@ -2545,11 +1869,8 @@
                         previously allowed shall be recaptured as deemed income of the successor entity.</li>
                 </ul>
             </section>
-
-            <!-- ==========================================
-                 SECTION 7.11: PSUs & BANKING REORGANISATION [SEC 117]
-                 ========================================== -->
-            <section id="sec-sec117-psu-reorganisation" class="doc-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec117-psu-reorganisation" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 117</span>
                     <h2 class="section-title">7.11 Carry Forward & Set-Off in PSU & Banking Amalgamations [Section 117]
@@ -2599,11 +1920,18 @@
                     </ul>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 8 of 14</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 7.12: CO-OPERATIVE BANKS [SEC 118]
-                 ========================================== -->
-            <section id="sec-sec118-coop-banks-loss" class="doc-section">
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>7.12 Business Reorganisation of Co-operative Banks [Section 118]</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-sec118-coop-banks-loss" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 118</span>
                     <h2 class="section-title">7.12 Business Reorganisation of Co-operative Banks [Section 118]</h2>
@@ -2644,8 +1972,8 @@
                 <div class="formula-box" style="margin-top:16px;">
                     <div class="formula-title">Demerger Apportionment Formula for Co-operative Banks</div>
                     <div class="formula-content">
-                        $$ ext{Loss / Depr allocated to Resulting Co-op Bank} = ext{Total Unabsorbed Loss / Depr} imes
-                        rac{ ext{Assets of Undertaking Transferred}}{ ext{Total Assets of Demerged Co-op Bank}}$$
+                        <div class="formula-box">Loss / Depr allocated to Resulting Co-op Bank = Total Unabsorbed Loss / Depr &times;
+                        rac{ Assets of Undertaking Transferred}{ Total Assets of Demerged Co-op Bank}</div>
                     </div>
                 </div>
 
@@ -2679,10 +2007,8 @@
                     </p>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 7.13: RESTRICTIONS ON LOSSES [SEC 119]
-                 ========================================== -->
-            <section id="sec-sec119-closely-held-companies" class="doc-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec119-closely-held-companies" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 119</span>
                     <h2 class="section-title">7.13 Carry Forward & Set-Off of Losses Not Permissible in Certain Cases
@@ -2796,8 +2122,8 @@
                         the income of the tax year, unless:
                     </p>
                     <div class="formula-box" style="margin:10px 0; background:rgba(255,255,255,0.05);">
-                        $$ ext{Voting Power of Continuing Shareholders on Last Day of Current Year} \ge 51\% ext{ of
-                        Total Voting Power}$$
+                        <div class="formula-box">Voting Power of Continuing Shareholders on Last Day of Current Year &ge; 51% of
+                        Total Voting Power</div>
                     </div>
                     <p>
                         That is, persons who beneficially held shares carrying <strong>not less than 51% of the voting
@@ -2861,15 +2187,34 @@
                     </ol>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 9 of 14</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 7.14: SEARCH UNDISCLOSED INCOME [SEC 120]
-                 ========================================== -->
-            <section id="sec-sec120-search-undisclosed" class="doc-section">
+    <div class="book-page" id="page-10">
+        <div class="book-header">
+            <span>7.14 Bar on Set-Off Against Undisclosed Income Found in Search...</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-sec120-search-undisclosed" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 120</span>
                     <h2 class="section-title">7.14 Bar on Set-Off Against Undisclosed Income Found in Search / Survey
                         [Section 120]</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Closely-Held Company Loss Carry-Forward Lock [Section 79]</span><span class="fc-sec-badge">51% Voting Continuity Test</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">On Last Day of Loss-Set-Off Year, Do Shareholders Holding >= 51% Voting Power in Loss Year Still Hold >= 51%?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">YES (>= 51% CONTINUES) -> C/F ALLOWED!</span><br>Brought-forward business losses fully allowed (Wait: Change due to Death/Gift to relative, IBC Resolution Plan, or Eligible Startup 100% continuity within 10 yrs is EXEMPT from Sec 79 bar!).</div>
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">NO (< 51% CONTINUES) -> BUSINESS LOSS LAPSED!</span><br><strong>Business Loss CANNOT be carried forward</strong>! CRITICAL TRAP: <strong>Unabsorbed Depreciation u/s 32(2) is NOT hit by Sec 79</strong> and survives!</div>
+    </div>
+  </div>
+</div>
+
                     <div class="section-meta">
                         <span>Corresponding 1961 Act: Section 79A</span>
                         <span>&bull;</span>
@@ -2914,11 +2259,18 @@
                     </p>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 10 of 14</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 7.15: ORDER OF SET-OFF OF LOSSES
-                 ========================================== -->
-            <section id="sec-order-of-set-off" class="doc-section">
+    <div class="book-page" id="page-11">
+        <div class="book-header">
+            <span>7.15 Statutory Order of Set-off of Losses & Allowances</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-order-of-set-off" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-theory">Statutory Hierarchy</span>
                     <h2 class="section-title">7.15 Statutory Order of Set-off of Losses & Allowances</h2>
@@ -3317,11 +2669,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 11 of 14</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 7.16: RETURN OF LOSSES [SEC 121]
-                 ========================================== -->
-            <section id="sec-sec121-return-of-loss" class="doc-section">
+    <div class="book-page" id="page-12">
+        <div class="book-header">
+            <span>7.16 Mandatory Submission of Return of Losses [Section 121]</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-sec121-return-of-loss" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-section">Section 121</span>
                     <h2 class="section-title">7.16 Mandatory Submission of Return of Losses [Section 121]</h2>
@@ -3396,10 +2755,18 @@
                     </p>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 7.17: TEST YOUR KNOWLEDGE
-                 ========================================== -->
-            <section id="sec-tyk" class="doc-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 12 of 14</span>
+        </div>
+    </div>
+
+    <div class="book-page" id="page-13">
+        <div class="book-header">
+            <span>Test Your Knowledge: Practical Comprehensive Problems</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-tyk" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-practical">Practical Examination Focus</span>
                     <h2 class="section-title">Test Your Knowledge: Practical Comprehensive Problems</h2>
@@ -3900,10 +3267,18 @@
                     </div>
                 </div>
             </section>
-            <!-- ==========================================
-                 SECTION 7.18: MASTER COMPARISON MATRIX
-                 ========================================== -->
-            <section id="sec-master-table" class="doc-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 13 of 14</span>
+        </div>
+    </div>
+
+    <div class="book-page" id="page-14">
+        <div class="book-header">
+            <span>7.18 Master Statutory Matrix: Income-tax Act, 2025 vs 1961 Act</span>
+            <span>Ch 7 &bull; Set-Off &amp; Carry Forward</span>
+        </div>
+        <section id="sec-master-table" class="doc-section">
                 <div class="section-header">
                     <span class="section-tag tag-matrix">Comparative Matrix</span>
                     <h2 class="section-title">7.18 Master Statutory Matrix: Income-tax Act, 2025 vs 1961 Act</h2>
@@ -4144,68 +3519,16 @@
                     </table>
                 </div>
             </section>
-
-            <!-- Page Navigation Footer -->
-            <footer class="page-footer">
-                <div>
-                    <a href="clubbing.html" class="footer-nav-btn">
-                        <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
-                            </path>
-                        </svg>
-                        <span>Previous: Chapter 6 &mdash; Clubbing of Income</span>
-                    </a>
-                </div>
-                <div>
-                    <span style="font-weight: 600; color: var(--slate-700);">Calcium DT Notes &bull; CA Final</span>
-                </div>
-                <div>
-                    <a href="deductions_via.html" class="footer-nav-btn">
-                        <span>Next: Chapter 8 &mdash; Deductions from Gross Total Income</span>
-                        <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
-                            </path>
-                        </svg>
-                    </a>
-                </div>
-            </footer>
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 14 of 14</span>
+        </div>
     </div>
-
-    <!-- Client-Side Search & Filter Script -->
-    <script>
-        function filterSidebarLinks() {
-            var input = document.getElementById('sidebarSearchInput');
-            var filter = input.value.toLowerCase();
-            var links = document.querySelectorAll('.sidebar-nav li');
-
-            links.forEach(function (item) {
-                var text = item.textContent || item.innerText;
-                if (text.toLowerCase().indexOf(filter) > -1) {
-                    item.style.display = "";
-                } else {
-                    item.style.display = "none";
-                }
-            });
-        }
-    </script>
-    <!-- ═══ SCROLL PROGRESS BAR SCRIPT ═══ -->
-    <script>
-        (function () {
-            const bar = document.getElementById('scroll-progress-bar');
-            if (!bar) return;
-            function updateProgress() {
-                const scrollTop = window.scrollY || document.documentElement.scrollTop;
-                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-                const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-                bar.style.width = Math.min(pct, 100) + '%';
-            }
-            window.addEventListener('scroll', updateProgress, { passive: true });
-            window.addEventListener('resize', updateProgress, { passive: true });
-            updateProgress();
-        })();
-    </script>
-
+    <div class="chapter-nav-row">
+        <a href="clubbing.html" class="chapter-nav-btn">&larr; Prev: Ch 6 &bull; Clubbing of Income</a>
+        <a href="deductions_via.html" class="chapter-nav-btn">Next: Ch 8 &bull; Chapter VI-A Deductions &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
 
 </html>

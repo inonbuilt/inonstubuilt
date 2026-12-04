@@ -4,1197 +4,164 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chapter 20: Tax Audit &amp; Ethical Compliances | CA Final DT Notes | Calcium Notes</title>
-
-    <!-- Meta tags for SEO -->
     <meta name="description"
         content="Comprehensive CA Final Direct Tax notes on Chapter 20: Tax Audit under Section 63, Form No. 26 clause-by-clause reporting, MSME payments, mandatory administrative fees u/s 428(c), and ethical compliances under the Chartered Accountants Act, 1949.">
     <meta name="keywords"
         content="Tax Audit, Section 63, Form 26, Form 3CD, Section 44AB, Clause 33 MSME, CA Ethics, Second Schedule CA Act, Section 428(c), AY 2025-26, AY 2026-27">
     <meta name="author" content="Calcium Notes">
+    <title>Chapter 20: Tax Audit &amp; Ethical Compliances | CA Final DT Notes | Calcium Notes</title>
     <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/DT/tax_audit.html">
-
-    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
-    <!-- MathJax for KaTeX math formatting -->
+    <link rel="stylesheet" href="dt_book.css">
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-light: #3b82f6;
-            --primary-dark: #0f172a;
-            --accent: #d97706;
-            --accent-light: #fef3c7;
-            --danger: #dc2626;
-            --danger-light: #fee2e2;
-            --success: #16a34a;
-            --success-light: #dcfce7;
-            --info: #0284c7;
-            --info-light: #e0f2fe;
-            --warning: #ca8a04;
-            --warning-light: #fef9c3;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-500: #64748b;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --border-color: #e2e8f0;
-            --card-bg: #ffffff;
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-            --heading-one-color: #1e3a8a;
-            --subheading-one-color: #0284c7;
-            --text-black: #000000;
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: var(--font-sans);
-            background-color: var(--slate-50);
-            color: var(--slate-800);
-            line-height: 1.75;
-            font-size: 17px;
-            overflow-x: hidden;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-        #scroll-progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: rgba(226, 232, 240, 0.6);
-            z-index: 9999;
-            backdrop-filter: blur(2px);
-        }
-
-        #scroll-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-            border-radius: 0 2px 2px 0;
-            transition: width 0.1s linear;
-            box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-        }
-
-        /* Layout Structure */
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sidebar Styling */
-        .sidebar {
-            width: 320px;
-            background-color: #ffffff;
-            border-right: 1px solid var(--slate-200);
-            position: sticky;
-            top: 0;
-            height: 100vh;
-            overflow-y: auto;
-            display: flex;
-            flex-direction: column;
-            z-index: 100;
-            box-shadow: 2px 0 8px rgba(0, 0, 0, 0.02);
-        }
-
-        .sidebar-header {
-            padding: 20px;
-            border-bottom: 1px solid var(--slate-200);
-            background: #ffffff;
-        }
-
-        .sidebar-brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: var(--primary-dark);
-            margin-bottom: 15px;
-        }
-
-        .sidebar-logo {
-            width: 36px;
-            height: 36px;
-            background: linear-gradient(135deg, var(--primary), var(--primary-light));
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-weight: 700;
-            font-size: 18px;
-        }
-
-        .sidebar-title-box h3 {
-            font-family: var(--font-heading);
-            font-size: 16px;
-            font-weight: 700;
-            color: var(--primary-dark);
-            margin: 0;
-        }
-
-        .sidebar-title-box p {
-            font-size: 12px;
-            color: var(--slate-500);
-            margin: 0;
-        }
-
-        .sidebar-search {
-            position: relative;
-        }
-
-        .sidebar-search input {
-            width: 100%;
-            padding: 8px 12px 8px 34px;
-            border-radius: 6px;
-            border: 1px solid var(--slate-300);
-            font-size: 13px;
-            outline: none;
-            transition: all 0.2s;
-        }
-
-        .sidebar-search input:focus {
-            border-color: var(--primary-light);
-            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
-        }
-
-        .sidebar-search i {
-            position: absolute;
-            left: 11px;
-            top: 10px;
-            color: var(--slate-400);
-            font-size: 13px;
-        }
-
-        .sidebar-nav {
-            padding: 15px 12px;
-            list-style: none;
-            flex-grow: 1;
-        }
-
-        .sidebar-section-title {
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--slate-400);
-            padding: 10px 10px 4px 10px;
-        }
-
-        .sidebar-item {
-            margin-bottom: 2px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 8px 12px;
-            border-radius: 6px;
-            color: var(--slate-700);
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 500;
-            transition: all 0.15s ease;
-        }
-
-        .sidebar-link:hover {
-            background-color: var(--slate-100);
-            color: var(--primary);
-        }
-
-        .sidebar-link.active {
-            background-color: #eff6ff;
-            color: var(--primary);
-            font-weight: 600;
-        }
-
-        .sidebar-badge {
-            font-size: 10px;
-            font-weight: 600;
-            padding: 2px 6px;
-            border-radius: 4px;
-            background: var(--slate-200);
-            color: var(--slate-700);
-        }
-
-        .sidebar-link.active .sidebar-badge {
-            background: #bfdbfe;
-            color: #1e40af;
-        }
-
-        .sidebar-footer {
-            padding: 16px;
-            border-top: 1px solid var(--slate-200);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            font-size: 12px;
-            color: var(--slate-500);
-        }
-
-        .sidebar-footer a {
-            color: var(--primary-light);
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        /* Main Content Container */
-        .main-content {
-            flex-grow: 1;
-            padding: 40px 60px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        /* Chapter Header Banner */
-        .chapter-header {
-            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
-            border-radius: 16px;
-            padding: 40px;
-            color: #ffffff;
-            margin-bottom: 40px;
-            box-shadow: 0 10px 25px -5px rgba(30, 58, 138, 0.25);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .chapter-header::before {
-            content: '';
-            position: absolute;
-            top: -50px;
-            right: -50px;
-            width: 200px;
-            height: 200px;
-            border-radius: 50%;
-            background: radial-gradient(circle, rgba(217, 119, 6, 0.2) 0%, transparent 70%);
-        }
-
-        .chapter-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 12px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            background: rgba(255, 255, 255, 0.12);
-            padding: 6px 12px;
-            border-radius: 20px;
-            margin-bottom: 16px;
-            color: #93c5fd;
-            backdrop-filter: blur(4px);
-        }
-
-        .chapter-title {
-            font-family: var(--font-heading);
-            font-size: 32px;
-            font-weight: 800;
-            line-height: 1.25;
-            margin-bottom: 12px;
-            color: #ffffff;
-        }
-
-        .chapter-desc {
-            font-size: 15px;
-            color: #cbd5e1;
-            max-width: 850px;
-            line-height: 1.6;
-            margin-bottom: 24px;
-        }
-
-        .chapter-meta-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            padding-top: 16px;
-            border-top: 1px solid rgba(255, 255, 255, 0.15);
-            font-size: 13px;
-        }
-
-        .meta-pill {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            color: #e2e8f0;
-        }
-
-        .meta-pill i {
-            color: #fbbf24;
-        }
-
-        /* Typography & Content Sections */
-        .content-section {
-            margin-bottom: 50px;
-            scroll-margin-top: 30px;
-        }
-
-        .section-header {
-            margin-bottom: 24px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid var(--slate-200);
-        }
-
-        .section-tag {
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--primary-light);
-            display: block;
-            margin-bottom: 4px;
-        }
-
-        .section-header h2 {
-            font-family: var(--font-heading);
-            font-size: 24px;
-            font-weight: 700;
-            color: var(--slate-900);
-        }
-
-        .lead-text {
-            font-size: 16px;
-            color: var(--slate-600);
-            margin-bottom: 20px;
-            line-height: 1.7;
-        }
-
-        /* Cards & Containers */
-        .card {
-            background: #ffffff;
-            border-radius: 12px;
-            border: 1px solid var(--border-color);
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-            margin-bottom: 24px;
-            overflow: hidden;
-        }
-
-        .card-header {
-            padding: 16px 20px;
-            border-bottom: 1px solid var(--border-color);
-            background: var(--slate-50);
-            font-family: var(--font-heading);
-            font-weight: 600;
-        }
-
-        .card-body {
-            padding: 24px;
-        }
-
-        .border-primary {
-            border-color: #bfdbfe !important;
-        }
-
-        .border-warning {
-            border-color: #fde68a !important;
-        }
-
-        .border-danger {
-            border-color: #fecaca !important;
-        }
-
-        .border-success {
-            border-color: #bbf7d0 !important;
-        }
-
-        .border-info {
-            border-color: #bae6fd !important;
-        }
-
-        .bg-primary {
-            background-color: var(--primary) !important;
-            color: white !important;
-        }
-
-        .bg-dark {
-            background-color: var(--slate-900) !important;
-            color: white !important;
-        }
-
-        .bg-info {
-            background-color: var(--info) !important;
-            color: white !important;
-        }
-
-        .bg-warning {
-            background-color: #fef3c7 !important;
-            color: #92400e !important;
-        }
-
-        .bg-danger {
-            background-color: var(--danger) !important;
-            color: white !important;
-        }
-
-        .bg-success {
-            background-color: var(--success) !important;
-            color: white !important;
-        }
-
-        .bg-light {
-            background-color: var(--slate-50) !important;
-        }
-
-        /* Callout Boxes */
-        .callout {
-            padding: 18px 20px;
-            border-radius: 8px;
-            margin: 20px 0;
-            border-left: 4px solid var(--primary-light);
-            background: #eff6ff;
-            font-size: 14.5px;
-        }
-
-        .callout-info {
-            background-color: #f0f9ff;
-            border-left-color: #0284c7;
-            color: #0369a1;
-        }
-
-        .callout-warning {
-            background-color: #fefce8;
-            border-left-color: #ca8a04;
-            color: #854d0e;
-        }
-
-        .callout-danger {
-            background-color: #fef2f2;
-            border-left-color: #dc2626;
-            color: #991b1b;
-        }
-
-        .callout-success {
-            background-color: #f0fdf4;
-            border-left-color: #16a34a;
-            color: #166534;
-        }
-
-        /* Judicial & Case Law Boxes */
-        .judicial-box {
-            background: #f8fafc;
-            border: 1px solid #cbd5e1;
-            border-left: 4px solid #475569;
-            padding: 16px 20px;
-            border-radius: 8px;
-            margin: 18px 0;
-        }
-
-        .judicial-title {
-            font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 15px;
-            color: var(--slate-900);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 8px;
-        }
-
-        .judicial-text {
-            font-size: 14px;
-            color: var(--slate-700);
-            line-height: 1.6;
-        }
-
-        /* Formulas & Ratios */
-        .formula-box {
-            background: #ffffff;
-            border: 1px solid #e2e8f0;
-            padding: 18px;
-            border-radius: 10px;
-            margin: 16px 0;
-            text-align: center;
-            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
-        }
-
-        /* Tables */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 20px 0;
-            border-radius: 8px;
-            border: 1px solid var(--slate-200);
-        }
-
-        .table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 14px;
-            background: white;
-            text-align: left;
-        }
-
-        .table th,
-        .table td {
-            padding: 12px 14px;
-            border: 1px solid var(--slate-200);
-            vertical-align: top;
-        }
-
-        .table thead th {
-            background-color: var(--slate-800);
-            color: #ffffff;
-            font-weight: 600;
-            font-size: 13px;
-            letter-spacing: 0.02em;
-        }
-
-        .table-striped tbody tr:nth-of-type(odd) {
-            background-color: #f8fafc;
-        }
-
-        .table-hover tbody tr:hover {
-            background-color: #f1f5f9;
-        }
-
-        /* Badges */
-        .badge {
-            display: inline-block;
-            padding: 3px 8px;
-            font-size: 11px;
-            font-weight: 600;
-            border-radius: 4px;
-            text-transform: uppercase;
-            letter-spacing: 0.03em;
-        }
-
-        .badge-primary {
-            background: #dbeafe;
-            color: #1e40af;
-        }
-
-        .badge-danger {
-            background: #fee2e2;
-            color: #b91c1c;
-        }
-
-        .badge-warning {
-            background: #fef3c7;
-            color: #92400e;
-        }
-
-        .badge-success {
-            background: #dcfce7;
-            color: #15803d;
-        }
-
-        .badge-info {
-            background: #e0f2fe;
-            color: #0369a1;
-        }
-
-        .badge-secondary {
-            background: #f1f5f9;
-            color: #475569;
-        }
-
-        /* Lists */
-        .styled-list {
-            padding-left: 20px;
-            margin: 12px 0;
-        }
-
-        .styled-list li {
-            margin-bottom: 8px;
-            position: relative;
-        }
-
-        .styled-ol {
-            padding-left: 20px;
-            margin: 12px 0;
-        }
-
-        .styled-ol li {
-            margin-bottom: 8px;
-        }
-
-        /* Buttons & Solutions */
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 8px 16px;
-            border-radius: 6px;
-            font-size: 13px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.2s;
-            text-decoration: none;
-            border: none;
-        }
-
-        .btn-outline-primary {
-            background: transparent;
-            color: var(--primary-light);
-            border: 1px solid var(--primary-light);
-        }
-
-        .btn-outline-primary:hover {
-            background: var(--primary-light);
-            color: #ffffff;
-        }
-
-        .solution-box {
-            transition: all 0.3s ease;
-        }
-
-        /* Grid */
-        .row {
-            display: flex;
-            flex-wrap: wrap;
-            margin: 0 -12px;
-        }
-
-        .col-md-4,
-        .col-md-6,
-        .col-md-12,
-        .col-lg-4,
-        .col-lg-6 {
-            padding: 0 12px;
-            width: 100%;
-        }
-
-        @media (min-width: 768px) {
-            .col-md-4 {
-                width: 33.333333%;
-            }
-
-            .col-md-6 {
-                width: 50%;
-            }
-
-            .col-md-12 {
-                width: 100%;
-            }
-        }
-
-        @media (min-width: 992px) {
-            .col-lg-4 {
-                width: 33.333333%;
-            }
-
-            .col-lg-6 {
-                width: 50%;
-            }
-        }
-
-        /* Utilities */
-        .mb-0 {
-            margin-bottom: 0 !important;
-        }
-
-        .mb-1 {
-            margin-bottom: 4px !important;
-        }
-
-        .mb-2 {
-            margin-bottom: 8px !important;
-        }
-
-        .mb-3 {
-            margin-bottom: 12px !important;
-        }
-
-        .mb-4 {
-            margin-bottom: 20px !important;
-        }
-
-        .mt-2 {
-            margin-top: 8px !important;
-        }
-
-        .mt-3 {
-            margin-top: 12px !important;
-        }
-
-        .mt-4 {
-            margin-top: 20px !important;
-        }
-
-        .p-2 {
-            padding: 8px !important;
-        }
-
-        .p-3 {
-            padding: 16px !important;
-        }
-
-        .text-right {
-            text-align: right !important;
-        }
-
-        .text-center {
-            text-align: center !important;
-        }
-
-        .text-danger {
-            color: var(--danger) !important;
-        }
-
-        .text-success {
-            color: var(--success) !important;
-        }
-
-        .text-primary {
-            color: var(--primary-light) !important;
-        }
-
-        .text-dark {
-            color: var(--slate-900) !important;
-        }
-
-        .text-muted {
-            color: var(--slate-500) !important;
-        }
-
-        .font-weight-bold {
-            font-weight: 700 !important;
-        }
-
-        .small {
-            font-size: 13px !important;
-        }
-
-        /* Bottom Nav */
-        .bottom-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 24px 0;
-            margin-top: 50px;
-            border-top: 2px solid var(--slate-200);
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        .nav-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 12px 20px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            text-decoration: none;
-            transition: all 0.2s;
-        }
-
-        .nav-btn.prev {
-            background-color: var(--slate-200);
-            color: var(--slate-800);
-        }
-
-        .nav-btn.prev:hover {
-            background-color: var(--slate-300);
-            transform: translateX(-3px);
-        }
-
-        .nav-btn.next {
-            background-color: #1e3a8a;
-            color: #ffffff;
-        }
-
-        .nav-btn.next:hover {
-            background-color: #1e40af;
-            transform: translateX(3px);
-        }
-
-        /* Responsive */
-        @media (max-width: 992px) {
-            .page-wrapper {
-                flex-direction: column;
-            }
-
-            .sidebar {
-                width: 100%;
-                height: auto;
-                position: relative;
-            }
-
-            .main-content {
-                padding: 24px 20px;
-            }
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
 </head>
 
 <body>
-    <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <a href="../../notes/dtnotes.html" class="sidebar-brand">
-                    <div class="sidebar-logo">CN</div>
-                    <div class="sidebar-title-box">
-                        <h3>Calcium Notes</h3>
-                        <p>CA Final Direct Tax Laws</p>
-                    </div>
-                </a>
-                <div class="sidebar-search">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="sidebar-search-input" placeholder="Search Chapter 20 (Ctrl+K)...">
-                </div>
-            </div>
-
-            <ul class="sidebar-nav">
-                <li class="sidebar-section-title">1. Statutory Framework &amp; Audits</li>
-                <li class="sidebar-item">
-                    <a href="#sec-overview" class="sidebar-link active">
-                        <span>Overview &amp; Audit Reports</span>
-                        <span class="sidebar-badge">Sec 63, 348</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-tax-audit-63" class="sidebar-link">
-                        <span>Tax Audit u/s 63 &amp; Thresholds</span>
-                        <span class="sidebar-badge">₹1 Cr / ₹50L</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-cash-threshold" class="sidebar-link">
-                        <span>Safe Harbour (&le; 5% Cash)</span>
-                        <span class="sidebar-badge">₹10 Crore</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">2. Form No. 26 Architecture</li>
-                <li class="sidebar-item">
-                    <a href="#sec-form26-structure" class="sidebar-link">
-                        <span>Parts A, B &amp; C (Auditor Opinions)</span>
-                        <span class="sidebar-badge">Form 26</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-form26-part-d1" class="sidebar-link">
-                        <span>Part D: Clauses 9 to 25</span>
-                        <span class="sidebar-badge">Cl 9-25</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-form26-part-d2" class="sidebar-link">
-                        <span>Part D: Clauses 26 to 40</span>
-                        <span class="sidebar-badge">Cl 26-40</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-msme-reporting" class="sidebar-link">
-                        <span>MSME Delayed Payments [Cl 33]</span>
-                        <span class="sidebar-badge">Sec 43B(h)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-form26-part-d3" class="sidebar-link">
-                        <span>Part D: Clauses 41 to 53</span>
-                        <span class="sidebar-badge">Cl 41-53</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">3. Penalties &amp; Ethical Code</li>
-                <li class="sidebar-item">
-                    <a href="#sec-fees-audit" class="sidebar-link">
-                        <span>Late Filing Fee [Sec 428(c)]</span>
-                        <span class="sidebar-badge">₹75k / ₹1.5L</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-ca-ethics" class="sidebar-link">
-                        <span>Ethical Compliances &amp; CA Misconduct</span>
-                        <span class="sidebar-badge">2nd Schedule</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">4. Practical Application</li>
-                <li class="sidebar-item">
-                    <a href="#sec-tyk" class="sidebar-link">
-                        <span>ICAI Test Your Knowledge (Q1 to Q7)</span>
-                        <span class="sidebar-badge">TYK 1-7</span>
-                    </a>
-                </li>
-            </ul>
-
-            <div class="sidebar-footer">
-                <span>AY 2025-26 &amp; AY 2026-27</span>
-                <a href="../../notes/dtnotes.html"><i class="fa-solid fa-list-check"></i> Index</a>
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="main-content">
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="tax_audit_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="tax_audit.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-            <!-- Header Hero Banner -->
-            <div class="chapter-header">
-                <div class="chapter-tag">
-                    <i class="fa-solid fa-file-signature"></i> CA Final Direct Tax Laws &bull; Paper 4 / 7
-                </div>
-                <h1 class="chapter-title">Chapter 20: Tax Audit &amp; Ethical Compliances</h1>
-                <p class="chapter-desc">
-                    Exhaustive study notes covering mandatory tax audit under Section 63 of the Income-tax Act, 2025
-                    (formerly Section 44AB), the ₹10 Crore safe harbour scheme for non-cash businesses, complete
-                    clause-by-clause reporting requirements in Form No. 26 (Parts A, B, C &amp; D, Clauses 1 to 53),
-                    MSME delayed payment disallowance under Section 43B(h) / Clause 33, mandatory administrative late
-                    fees under Section 428(c), and ethical responsibilities and disciplinary liabilities of Chartered
-                    Accountants under the Chartered Accountants Act, 1949.
-                </p>
-                <div class="chapter-meta-bar">
-                    <div class="meta-pill"><i class="fa-solid fa-book-bookmark"></i> Section 63 &amp; Form 26 Fully
-                        Mapped</div>
-                    <div class="meta-pill"><i class="fa-solid fa-calendar-days"></i> Applicable for AY 2025-26 &amp; AY
-                        2026-27</div>
-                    <div class="meta-pill"><i class="fa-solid fa-handshake-angle"></i> CA Code of Ethics &amp; 2nd
-                        Schedule Misconduct</div>
-                    <div class="meta-pill"><i class="fa-solid fa-graduation-cap"></i> 7 ICAI TYK Questions +
-                        Disciplinary Case Studies</div>
-                </div>
-            </div>
-
-
-            <!-- ========================================== -->
-            <!-- SECTION 1: OVERVIEW & OTHER AUDIT REPORTS -->
-            <!-- ========================================== -->
-            <section id="sec-overview" class="content-section">
+        <h1 class="chapter-title">Chapter 20: Tax Audit &amp; Ethical Compliances</h1>
+        <div class="chapter-subtitle-book">Module 2 &bull; Entities &amp; Procedures &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">Exhaustive study notes covering mandatory tax audit under Section 63 of the Income-tax Act, 2025 (formerly Section 44AB), the ₹10 Crore safe harbour scheme for non-cash businesses, complete clause-by-clause reporting requirements in Form No. 26 (Parts A, B, C &amp; D, Clauses 1 to 53), MSME delayed payment disallowance under Section 43B(h) / Clause 33, mandatory administrative late fees under Section 428(c), and ethical responsibilities and disciplinary liabilities of Chartered Accountants under the Chartered Accountants Act, 1949.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Section 44AB Tax Audit Mandatory Trigger Flowchart</strong> <span class="sec-pill">Rs.1 Cr vs Rs.10 Cr Digital!</span></li><li><strong>High-Yield Form 3CD Reporting Clauses Check Pipeline</strong> <span class="sec-pill">ICAI CA Final Favorites!</span></li><li><strong>Form 3CA/3CB-3CD Filing &amp; Sec 271B Failure Penalty Flow</strong> <span class="sec-pill">1 Month Prior to 139(1)!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (11 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-overview" class="index-link">
+                    <span>1. Overview, Legislative Objectives &amp; Other Audit Reports under the 2025 Act</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tax-audit-63" class="index-link">
+                    <span>2. Tax Audit under Section 63 &amp; Statutory Threshold Limits</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-cash-threshold" class="index-link">
+                    <span>3. The ₹ 10 Crore Safe Harbour Scheme for Non-Cash Businesses [&le; 5% Cash]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-form26-structure" class="index-link">
+                    <span>4. Form No. 26 Structure: Part A, Part B &amp; Part C [Auditor Opinions]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-form26-part-d1" class="index-link">
+                    <span>5. Form 26 Part D: Detailed Reporting Requirements [Clauses 9 to 25]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-form26-part-d2" class="index-link">
+                    <span>6. Form 26 Part D: Detailed Reporting Requirements [Clauses 26 to 40]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-msme-reporting" class="index-link">
+                    <span>7. Deep-Dive on MSME Delayed Payments Reporting [Clause 33 &amp; Section 43B(h)]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-form26-part-d3" class="index-link">
+                    <span>8. Form 26 Part D: Detailed Reporting Requirements [Clauses 41 to 53]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-fees-audit" class="index-link">
+                    <span>9. Mandatory Administrative Fees for Tax Audit Failure [Section 428(c)]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-ca-ethics" class="index-link">
+                    <span>10. Ethical Compliances &amp; Professional Misconduct of Chartered Accountants</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>11. ICAI Test Your Knowledge (TYK Questions 1 to 7)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>1. Overview, Legislative Objectives &amp; Other Audit Reports ...</span>
+            <span>Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</span>
+        </div>
+        <section id="sec-overview" class="content-section">
                 <div class="section-header">
                     <span class="section-tag">Statutory Foundation &amp; Audit Landscape</span>
                     <h2>1. Overview, Legislative Objectives &amp; Other Audit Reports under the 2025 Act</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Form 3CA/3CB-3CD Filing &amp; Sec 271B Failure Penalty Flow</span><span class="fc-sec-badge">1 Month Prior to 139(1)!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">Form 3CA vs Form 3CB<small><strong>3CA:</strong> Company/Statutory Audit entity | <strong>3CB:</strong> Prop/Firm/LLP</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">Due Date: 1 Month Before 139(1)<small><strong>30th September</strong> (Non-TP) / <strong>31st October</strong> (TP)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">Delay Penalty [Sec 271B]<small><strong>LOWER OF:</strong> <strong>0.5% of Turnover/GR</strong> OR <strong>Rs. 1,50,000</strong>! (Excused u/s 273B on reasonable cause)</small></div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">High-Yield Form 3CD Reporting Clauses Check Pipeline</span><span class="fc-sec-badge">ICAI CA Final Favorites!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">Cl. 16 &amp; 21: Incomes &amp; Disallowances<small>40(a) TDS default, 40A(3) cash, Personal, Prior-Period</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">Cl. 22 &amp; 26: MSME 43B(h) &amp; 43B Dues<small>Delayed interest u/s 23 MSMED + Sec 43B breakup</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-warn">Cl. 30C (GAAR) &amp; Cl. 31 (Cash Loans)<small>269SS/ST/T cash check + Cl. 34 TDS compliance</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">Cl. 44: Total Expenditure GST Breakup<small>Regd GST (Composition/Exempt/Other) vs Unregd entities!</small></div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Section 44AB Tax Audit Mandatory Trigger Flowchart</span><span class="fc-sec-badge">Rs.1 Cr vs Rs.10 Cr Digital!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Check Assessee Category &amp; Aggregate Cash Receipts/Payments Percentage:</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">BUSINESS (44AB(a)): 1 Cr OR 10 Cr!</span><br>Threshold jumps from <strong>Rs. 1 Cr to Rs. 10 Cr</strong> IF BOTH <strong>Cash Receipts &lt;= 5%</strong> AND <strong>Cash Payments &lt;= 5%</strong>! (Wait: Bearer cheques count as cash!).</div>
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">PROFESSION (44AB(b)) &amp; PRESUMPTIVE EXIT</span><br>&bull; Profession: Gross Receipts <strong>&gt; Rs. 50 Lakh</strong> (Note: 44ADA limit raised to 75L!).<br>&bull; Opting out of 44AD(4) 5-yr lock-in + Total Income &gt; Basic Exemption!</div>
+    </div>
+  </div>
+</div>
+
                 </div>
 
                 <p class="lead-text">
@@ -1353,11 +320,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 10</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 2: TAX AUDIT UNDER SECTION 63 -->
-            <!-- ========================================== -->
-            <section id="sec-tax-audit-63" class="content-section">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>2. Tax Audit under Section 63 &amp; Statutory Threshold Limits</span>
+            <span>Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</span>
+        </div>
+        <section id="sec-tax-audit-63" class="content-section">
                 <span id="sec-63"></span>
                 <span id="sec-tax-audit"></span>
                 <div class="section-header">
@@ -1533,11 +507,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 10</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 3: SAFE HARBOUR SCHEME (<= 5% CASH) -->
-            <!-- ========================================== -->
-            <section id="sec-cash-threshold" class="content-section">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>3. The ₹ 10 Crore Safe Harbour Scheme for Non-Cash Businesses ...</span>
+            <span>Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</span>
+        </div>
+        <section id="sec-cash-threshold" class="content-section">
                 <div class="section-header">
                     <span class="section-tag">Cashless Economy Incentive</span>
                     <h2>3. The ₹ 10 Crore Safe Harbour Scheme for Non-Cash Businesses [&le; 5% Cash]</h2>
@@ -1562,8 +543,8 @@
                                     <h5 class="h6 font-weight-bold text-primary">Condition 1: Aggregate Cash Receipts
                                         &le; 5%</h5>
                                     <div class="formula-box my-2">
-                                        $$rac{ ext{Aggregate of All Receipts in Cash}}{ ext{Aggregate of All Receipts
-                                        (Cash + Non-Cash)}} \le 5\%$$
+                                        <div class="formula-box">rac{ Aggregate of All Receipts in Cash}{ Aggregate of All Receipts
+                                        (Cash + Non-Cash)} &le; 5%</div>
                                     </div>
                                     <p class="small text-muted mb-0">
                                         <strong>Crucial Scope:</strong> "Aggregate of all receipts" is NOT restricted to
@@ -1579,8 +560,8 @@
                                     <h5 class="h6 font-weight-bold text-primary">Condition 2: Aggregate Cash Payments
                                         &le; 5%</h5>
                                     <div class="formula-box my-2">
-                                        $$rac{ ext{Aggregate of All Payments in Cash}}{ ext{Aggregate of All Payments
-                                        (Cash + Non-Cash)}} \le 5\%$$
+                                        <div class="formula-box">rac{ Aggregate of All Payments in Cash}{ Aggregate of All Payments
+                                        (Cash + Non-Cash)} &le; 5%</div>
                                     </div>
                                     <p class="small text-muted mb-0">
                                         <strong>Crucial Scope:</strong> "Aggregate of all payments" encompasses
@@ -1615,12 +596,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 10</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 4: FORM NO. 26 STRUCTURE & OPINIONS -->
-            <!-- ========================================== -->
-            <section id="sec-form26-structure" class="content-section">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>4. Form No. 26 Structure: Part A, Part B &amp; Part C [Auditor...</span>
+            <span>Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</span>
+        </div>
+        <section id="sec-form26-structure" class="content-section">
                 <div class="section-header">
                     <span class="section-tag">Audit Reporting Framework</span>
                     <h2>4. Form No. 26 Structure: Part A, Part B &amp; Part C [Auditor Opinions]</h2>
@@ -1835,11 +822,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 10</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 5: FORM 26 PART D: CLAUSES 9 TO 25 -->
-            <!-- ========================================== -->
-            <section id="sec-form26-part-d1" class="content-section">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>5. Form 26 Part D: Detailed Reporting Requirements [Clauses 9 ...</span>
+            <span>Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</span>
+        </div>
+        <section id="sec-form26-part-d1" class="content-section">
                 <div class="section-header">
                     <span class="section-tag">Statement of Particulars</span>
                     <h2>5. Form 26 Part D: Detailed Reporting Requirements [Clauses 9 to 25]</h2>
@@ -2071,12 +1065,18 @@
                     </table>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 10</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 6: FORM 26 PART D: CLAUSES 26 TO 40 -->
-            <!-- ========================================== -->
-            <section id="sec-form26-part-d2" class="content-section">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>6. Form 26 Part D: Detailed Reporting Requirements [Clauses 26...</span>
+            <span>Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</span>
+        </div>
+        <section id="sec-form26-part-d2" class="content-section">
                 <div class="section-header">
                     <span class="section-tag">Statutory Disallowances &amp; Deductions</span>
                     <h2>6. Form 26 Part D: Detailed Reporting Requirements [Clauses 26 to 40]</h2>
@@ -2344,11 +1344,18 @@
                     </table>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 10</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 7: MSME DELAYED PAYMENTS [CLAUSE 33] -->
-            <!-- ========================================== -->
-            <section id="sec-msme-reporting" class="content-section">
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>7. Deep-Dive on MSME Delayed Payments Reporting [Clause 33 &am...</span>
+            <span>Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</span>
+        </div>
+        <section id="sec-msme-reporting" class="content-section">
                 <div class="section-header">
                     <span class="section-tag">High-Yield Statutory Compliance</span>
                     <h2>7. Deep-Dive on MSME Delayed Payments Reporting [Clause 33 &amp; Section 43B(h)]</h2>
@@ -2511,12 +1518,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 7 of 10</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 8: FORM 26 PART D: CLAUSES 41 TO 53 -->
-            <!-- ========================================== -->
-            <section id="sec-form26-part-d3" class="content-section">
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>8. Form 26 Part D: Detailed Reporting Requirements [Clauses 41...</span>
+            <span>Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</span>
+        </div>
+        <section id="sec-form26-part-d3" class="content-section">
                 <div class="section-header">
                     <span class="section-tag">Special Tax Compliances</span>
                     <h2>8. Form 26 Part D: Detailed Reporting Requirements [Clauses 41 to 53]</h2>
@@ -2728,11 +1741,18 @@
                     </table>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 8 of 10</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 9: MANDATORY FEES [SECTION 428(c)] -->
-            <!-- ========================================== -->
-            <section id="sec-fees-audit" class="content-section">
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>9. Mandatory Administrative Fees for Tax Audit Failure [Sectio...</span>
+            <span>Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</span>
+        </div>
+        <section id="sec-fees-audit" class="content-section">
                 <div class="section-header">
                     <span class="section-tag">Decriminalized Administrative Charges</span>
                     <h2>9. Mandatory Administrative Fees for Tax Audit Failure [Section 428(c)]</h2>
@@ -2788,11 +1808,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ========================================== -->
-            <!-- SECTION 10: ETHICAL COMPLIANCES & CA MISCONDUCT -->
-            <!-- ========================================== -->
-            <section id="sec-ca-ethics" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-ca-ethics" class="content-section">
                 <div class="section-header">
                     <span class="section-tag">Professional Standards &amp; Disciplinary Code</span>
                     <h2>10. Ethical Compliances &amp; Professional Misconduct of Chartered Accountants</h2>
@@ -2971,12 +1988,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 9 of 10</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 11: TEST YOUR KNOWLEDGE (TYK 1 TO 7) -->
-            <!-- ========================================== -->
-            <section id="sec-tyk" class="content-section">
+    <div class="book-page" id="page-10">
+        <div class="book-header">
+            <span>11. ICAI Test Your Knowledge (TYK Questions 1 to 7)</span>
+            <span>Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</span>
+        </div>
+        <section id="sec-tyk" class="content-section">
                 <div class="section-header">
                     <span class="section-tag">ICAI Test Your Knowledge</span>
                     <h2>11. ICAI Test Your Knowledge (TYK Questions 1 to 7)</h2>
@@ -3541,122 +2564,16 @@
                     </div>
                 </div>
             </section>
-
-
-            <!-- Bottom Navigation Bar -->
-            <div class="bottom-nav">
-                <a href="unethical_tax_practices.html" class="nav-btn prev">
-                    <i class="fa-solid fa-arrow-left"></i> Previous Chapter: Unethical Tax Practices &amp; Black Money
-                    (Ch 19)
-                </a>
-                <a href="../../notes/dtnotes.html" class="nav-btn"
-                    style="background-color: var(--slate-100); color: var(--slate-700); border: 1px solid var(--slate-300);">
-                    <i class="fa-solid fa-table-cells"></i> DT Notes Hub
-                </a>
-                <a href="non_resident_taxation.html" class="nav-btn next">
-                    Next Chapter: Non-Resident Taxation &amp; Special Regimes (Ch 21) <i
-                        class="fa-solid fa-arrow-right"></i>
-                </a>
-            </div>
-        </main>
-    </div> <!-- end .page-wrapper -->
-
-    <!-- Interactive Scripts -->
-    <script>
-        (function () {
-            // 1. Reading Progress Bar
-            const progressBar = document.getElementById('scroll-progress-bar');
-            window.addEventListener('scroll', () => {
-                const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
-                if (totalHeight > 0) {
-                    const progress = (window.scrollY / totalHeight) * 100;
-                    progressBar.style.width = Math.min(100, Math.max(0, progress)) + '%';
-                }
-            });
-
-            // 2. Sidebar Search & Filter
-            const searchInput = document.getElementById('sidebar-search-input');
-            const menuLinks = document.querySelectorAll('.sidebar-link');
-            const sectionTitles = document.querySelectorAll('.sidebar-section-title');
-
-            if (searchInput) {
-                searchInput.addEventListener('input', (e) => {
-                    const query = e.target.value.toLowerCase().trim();
-                    menuLinks.forEach(link => {
-                        const text = link.textContent.toLowerCase();
-                        const parent = link.closest('.sidebar-item');
-                        if (text.includes(query)) {
-                            parent.style.display = 'block';
-                        } else {
-                            parent.style.display = 'none';
-                        }
-                    });
-
-                    // Show section title if any child link is visible
-                    sectionTitles.forEach(title => {
-                        let nextEl = title.nextElementSibling;
-                        let hasVisible = false;
-                        while (nextEl && nextEl.classList.contains('sidebar-item')) {
-                            if (nextEl.style.display !== 'none') {
-                                hasVisible = true;
-                                break;
-                            }
-                            nextEl = nextEl.nextElementSibling;
-                        }
-                        title.style.display = (!query || hasVisible) ? 'block' : 'none';
-                    });
-                });
-            }
-
-            // Keyboard shortcut Ctrl+K to search
-            window.addEventListener('keydown', (e) => {
-                if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
-                    e.preventDefault();
-                    if (searchInput) {
-                        searchInput.focus();
-                        searchInput.select();
-                    }
-                }
-            });
-
-            // 3. Active Link Highlighting on Scroll (Scrollspy)
-            const sections = document.querySelectorAll('.content-section, [id^="sec-"]');
-            window.addEventListener('scroll', () => {
-                let current = '';
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop - 130;
-                    if (window.scrollY >= sectionTop) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                menuLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (current && link.getAttribute('href') === '#' + current) {
-                        link.classList.add('active');
-                    }
-                });
-            });
-        })();
-
-        // 4. Toggle TYK Solution Function
-        function toggleSolution(id) {
-            const sol = document.getElementById(id);
-            if (!sol) return;
-            const btn = sol.previousElementSibling;
-            if (sol.style.display === 'none' || sol.style.display === '') {
-                sol.style.display = 'block';
-                if (btn) {
-                    btn.innerHTML = '<i class="fa-solid fa-eye-slash"></i> Hide Solution';
-                }
-            } else {
-                sol.style.display = 'none';
-                if (btn) {
-                    btn.innerHTML = '<i class="fa-solid fa-eye"></i> Show / Hide Solution';
-                }
-            }
-        }
-    </script>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 10 of 10</span>
+        </div>
+    </div>
+    <div class="chapter-nav-row">
+        <a href="unethical_tax_practices.html" class="chapter-nav-btn">&larr; Prev: Ch 19 &bull; Penalties &amp; Prosecution</a>
+        <a href="non_resident_taxation.html" class="chapter-nav-btn">Next: Ch 21 &bull; Non-Resident Taxation &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
 
 </html>

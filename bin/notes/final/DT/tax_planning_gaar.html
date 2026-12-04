@@ -1,864 +1,188 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chapter 11: Tax Planning, Tax Avoidance, Tax Evasion & GAAR | CA Final Direct Tax Laws | AY 2025-26 & AY 2026-27</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-light: #eff6ff;
-            --secondary: #0d9488;
-            --secondary-light: #f0fdfa;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-500: #64748b;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --emerald-600: #059669;
-            --emerald-50: #ecfdf5;
-            --rose-600: #e11d48;
-            --rose-50: #fff1f2;
-            --amber-600: #d97706;
-            --amber-50: #fffbeb;
-            --indigo-600: #4f46e5;
-            --indigo-50: #eef2ff;
-            --purple-600: #9333ea;
-            --purple-50: #faf5ff;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            color: var(--slate-800);
-            background-color: var(--slate-50);
-            line-height: 1.6;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-#scroll-progress-container {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: rgba(226, 232, 240, 0.6);
-    z-index: 9999;
-    backdrop-filter: blur(2px);
-}
-#scroll-progress-bar {
-    height: 100%;
-    width: 0%;
-    background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-    border-radius: 0 2px 2px 0;
-    transition: width 0.1s linear;
-    box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-}/* Layout Container */
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sticky Sidebar */
-        .sidebar {
-            width: 320px;
-            flex-shrink: 0;
-            background: #ffffff;
-            border-right: 1px solid var(--slate-200);
-            position: sticky;
-            top: 0;
-            height: 100vh;
-            overflow-y: auto;
-            display: flex;
-            flex-direction: column;
-            z-index: 100;
-        }
-
-        .sidebar-header {
-            padding: 20px 24px;
-            border-bottom: 1px solid var(--slate-200);
-            background: #ffffff;
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
-
-        .sidebar-brand {
-            font-size: 13px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--primary);
-            margin-bottom: 4px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .sidebar-title {
-            font-size: 16px;
-            font-weight: 800;
-            color: var(--slate-900);
-            line-height: 1.3;
-        }
-
-        .sidebar-search-container {
-            padding: 12px 24px;
-            background: var(--slate-50);
-            border-bottom: 1px solid var(--slate-200);
-        }
-
-        .sidebar-search {
-            width: 100%;
-            padding: 8px 12px 8px 32px;
-            font-size: 13px;
-            border: 1px solid var(--slate-300);
-            border-radius: 6px;
-            outline: none;
-            background: #ffffff url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="%2394a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>') no-repeat 10px center;
-            transition: border-color 0.15s ease;
-        }
-
-        .sidebar-search:focus {
-            border-color: var(--primary);
-        }
-
-        .sidebar-nav {
-            padding: 16px 12px 40px 12px;
-            flex-grow: 1;
-        }
-
-        .sidebar-section-title {
-            font-size: 11px;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            color: var(--slate-400);
-            padding: 12px 12px 6px 12px;
-        }
-
-        .sidebar-menu {
-            list-style: none;
-            margin-bottom: 8px;
-        }
-
-        .sidebar-item {
-            margin-bottom: 2px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            padding: 7px 12px;
-            font-size: 13px;
-            color: var(--slate-600);
-            text-decoration: none;
-            border-radius: 6px;
-            transition: all 0.15s ease;
-            line-height: 1.4;
-        }
-
-        .sidebar-link:hover {
-            color: var(--primary);
-            background: var(--primary-light);
-        }
-
-        .sidebar-link.active {
-            color: var(--primary);
-            background: var(--primary-light);
-            font-weight: 700;
-        }
-
-        .sidebar-link i {
-            width: 18px;
-            margin-right: 8px;
-            font-size: 13px;
-            color: var(--slate-400);
-            text-align: center;
-        }
-
-        .sidebar-link.active i {
-            color: var(--primary);
-        }
-
-        /* Main Content Container */
-        .content-area {
-            flex-grow: 1;
-            max-width: calc(100% - 320px);
-            padding: 32px 48px 80px 48px;
-        }
-
-        .reading-container {
-            max-width: 980px;
-            margin: 0 auto;
-        }
-
-        /* Breadcrumbs and Top Navigation */
-        .breadcrumb-bar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 24px;
-            font-size: 13px;
-        }
-
-        .breadcrumbs {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--slate-500);
-        }
-
-        .breadcrumbs a {
-            color: var(--slate-600);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .breadcrumbs a:hover {
-            color: var(--primary);
-        }
-
-        /* Chapter Banner */
-        .chapter-header {
-            background: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-radius: 12px;
-            padding: 32px 36px;
-            margin-bottom: 36px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.02);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .chapter-header::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 6px;
-            height: 100%;
-            background: linear-gradient(180deg, var(--primary) 0%, var(--secondary) 100%);
-        }
-
-        .chapter-meta {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 12px;
-            flex-wrap: wrap;
-        }
-
-        .chapter-badge {
-            background: var(--primary-light);
-            color: var(--primary);
-            font-size: 12px;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 6px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .law-badge {
-            background: var(--secondary-light);
-            color: var(--secondary);
-            font-size: 12px;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 6px;
-        }
-
-        .chapter-title {
-            font-size: 28px;
-            font-weight: 900;
-            color: var(--slate-900);
-            line-height: 1.25;
-            margin-bottom: 12px;
-        }
-
-        .chapter-subtitle {
-            font-size: 15px;
-            color: var(--slate-600);
-            line-height: 1.5;
-        }
-
-        /* Section Headings */
-        .section-heading {
-            font-size: 22px;
-            font-weight: 800;
-            color: var(--slate-900);
-            margin: 48px 0 20px 0;
-            padding-bottom: 10px;
-            border-bottom: 2px solid var(--slate-200);
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            scroll-margin-top: 24px;
-        }
-
-        .heading-num {
-            background: var(--primary);
-            color: #ffffff;
-            width: 32px;
-            height: 32px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 8px;
-            font-size: 14px;
-            font-weight: 800;
-            flex-shrink: 0;
-        }
-
-        .sub-heading {
-            font-size: 17px;
-            font-weight: 700;
-            color: var(--slate-800);
-            margin: 28px 0 14px 0;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        /* Statutory Provision Boxes */
-        .provision-box {
-            background: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-radius: 10px;
-            padding: 22px 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 1px 2px rgba(0,0,0,0.02);
-        }
-
-        .provision-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 14px;
-            padding-bottom: 10px;
-            border-bottom: 1px solid var(--slate-100);
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        .provision-title {
-            font-size: 16px;
-            font-weight: 700;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .statute-badge {
-            background: var(--slate-100);
-            color: var(--slate-700);
-            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-            font-size: 12px;
-            font-weight: 700;
-            padding: 3px 8px;
-            border-radius: 4px;
-            border: 1px solid var(--slate-200);
-        }
-
-        /* Callouts */
-        .callout {
-            border-radius: 8px;
-            padding: 16px 20px;
-            margin: 18px 0;
-            display: flex;
-            gap: 14px;
-            font-size: 14px;
-            line-height: 1.55;
-        }
-
-        .callout-icon {
-            font-size: 18px;
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-
-        .callout-info {
-            background: var(--primary-light);
-            border-left: 4px solid var(--primary);
-            color: #1e40af;
-        }
-
-        .callout-success {
-            background: var(--emerald-50);
-            border-left: 4px solid var(--emerald-600);
-            color: #065f46;
-        }
-
-        .callout-warning {
-            background: var(--amber-50);
-            border-left: 4px solid var(--amber-600);
-            color: #92400e;
-        }
-
-        .callout-danger {
-            background: var(--rose-50);
-            border-left: 4px solid var(--rose-600);
-            color: #9f1239;
-        }
-
-        .callout-purple {
-            background: var(--purple-50);
-            border-left: 4px solid var(--purple-600);
-            color: #6b21a8;
-        }
-
-        /* Comparative & Statutory Tables */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 20px 0;
-            border-radius: 8px;
-            border: 1px solid var(--slate-200);
-            background: #ffffff;
-        }
-
-        .statutory-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 13.5px;
-            text-align: left;
-        }
-
-        .statutory-table th {
-            background: var(--slate-100);
-            color: var(--slate-800);
-            font-weight: 700;
-            padding: 12px 14px;
-            border-bottom: 2px solid var(--slate-200);
-            white-space: nowrap;
-        }
-
-        .statutory-table td {
-            padding: 12px 14px;
-            border-bottom: 1px solid var(--slate-200);
-            vertical-align: top;
-            color: var(--slate-700);
-        }
-
-        .statutory-table tr:last-child td {
-            border-bottom: none;
-        }
-
-        .statutory-table tr:hover td {
-            background: var(--slate-50);
-        }
-
-        /* Illustration and Example Cards */
-        .example-box {
-            background: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-radius: 10px;
-            padding: 22px 24px;
-            margin: 24px 0;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.03);
-            scroll-margin-top: 24px;
-        }
-
-        .example-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 14px;
-            padding-bottom: 10px;
-            border-bottom: 1px solid var(--slate-100);
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        .example-title {
-            font-size: 15.5px;
-            font-weight: 700;
-            color: var(--indigo-600);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .solution-box {
-            background: var(--slate-50);
-            border: 1px solid var(--slate-200);
-            border-radius: 8px;
-            padding: 18px 20px;
-            margin-top: 14px;
-        }
-
-        .solution-header {
-            font-weight: 700;
-            color: var(--emerald-600);
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 14px;
-        }
-
-        /* Step Process Cards */
-        .process-flow {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 16px;
-            margin: 20px 0;
-        }
-
-        .process-card {
-            background: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-radius: 8px;
-            padding: 18px;
-            position: relative;
-        }
-
-        .step-num-badge {
-            position: absolute;
-            top: -10px;
-            right: 14px;
-            background: var(--primary);
-            color: #ffffff;
-            font-size: 11px;
-            font-weight: 800;
-            padding: 2px 8px;
-            border-radius: 10px;
-        }
-
-        @media (max-width: 1024px) {
-            .sidebar {
-                display: none;
-            }
-            .content-area {
-                max-width: 100%;
-                padding: 24px 20px;
-            }
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dt_book.css">
 </head>
+
 <body>
-        <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- STICKY SIDEBAR -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <div class="sidebar-brand">
-                    <i class="fa-solid fa-scale-balanced"></i> Direct Tax Portal
-                </div>
-                <div class="sidebar-title">CA Final Direct Tax Notes</div>
-            </div>
-
-            <div class="sidebar-search-container">
-                <input type="text" id="sidebar-search" class="sidebar-search" placeholder="Search Chapter 11..." autocomplete="off">
-            </div>
-
-            <nav class="sidebar-nav">
-                <div class="sidebar-section-title">Foundations</div>
-                <ul class="sidebar-menu">
-                    <li class="sidebar-item"><a href="#sec-overview" class="sidebar-link"><i class="fa-solid fa-compass"></i> Chapter Overview</a></li>
-                    <li class="sidebar-item"><a href="#sec-tax-planning-concepts" class="sidebar-link"><i class="fa-solid fa-lightbulb"></i> Planning vs Avoidance vs Evasion</a></li>
-                    <li class="sidebar-item"><a href="#sec-form-vs-substance" class="sidebar-link"><i class="fa-solid fa-gem"></i> Doctrine of Form vs Substance</a></li>
-                    <li class="sidebar-item"><a href="#sec-tiger-global-ruling" class="sidebar-link"><i class="fa-solid fa-gavel"></i> Tiger Global [2026] SC Ruling</a></li>
-                    <li class="sidebar-item"><a href="#sec-doctrine-precedence" class="sidebar-link"><i class="fa-solid fa-sitemap"></i> Doctrine of Precedence</a></li>
-                </ul>
-
-                <div class="sidebar-section-title">Anti-Avoidance Rules</div>
-                <ul class="sidebar-menu">
-                    <li class="sidebar-item"><a href="#sec-saar-overview" class="sidebar-link"><i class="fa-solid fa-shield-virus"></i> Specific Anti-Avoidance (SAAR)</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec175-securities-stripping" class="sidebar-link"><i class="fa-solid fa-money-bill-transfer"></i> Sec 175: Dividend/Bonus Stripping</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec178-gaar-applicability" class="sidebar-link"><i class="fa-solid fa-shield-halved"></i> Sec 178: GAAR Applicability</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec179-iaa-tainted-tests" class="sidebar-link"><i class="fa-solid fa-triangle-exclamation"></i> Sec 179: IAA & Tainted Tests</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec180-commercial-substance" class="sidebar-link"><i class="fa-solid fa-cubes"></i> Sec 180: Commercial Substance</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec181-consequences-iaa" class="sidebar-link"><i class="fa-solid fa-arrows-split-up-and-left"></i> Sec 181: Consequences of IAA</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec182-connected-accommodating" class="sidebar-link"><i class="fa-solid fa-users-gear"></i> Sec 182: Accommodating Parties</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec183-safe-harbours" class="sidebar-link"><i class="fa-solid fa-anchor"></i> Sec 183: Safe Harbours (₹3 Cr)</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec274-gaar-procedure" class="sidebar-link"><i class="fa-solid fa-landmark"></i> Sec 274: Approving Panel Procedure</a></li>
-                </ul>
-
-                <div class="sidebar-section-title">Practical Guidance</div>
-                <ul class="sidebar-menu">
-                    <li class="sidebar-item"><a href="#sec-cbdt-circular-7-2017" class="sidebar-link"><i class="fa-solid fa-file-invoice"></i> CBDT Circular No. 7/2017 (15 Q&As)</a></li>
-                    <li class="sidebar-item"><a href="#sec-practical-case-scenarios" class="sidebar-link"><i class="fa-solid fa-diagram-project"></i> ICAI Landmark Case Scenarios</a></li>
-                    <li class="sidebar-item"><a href="#sec-tyk" class="sidebar-link"><i class="fa-solid fa-graduation-cap"></i> Test Your Knowledge (Q1 to Q6)</a></li>
-                </ul>
-
-                <div class="sidebar-section-title">Navigation</div>
-                <ul class="sidebar-menu">
-                    <li class="sidebar-item"><a href="../../notes/dtnotes.html" class="sidebar-link"><i class="fa-solid fa-book-open"></i> All Chapters Index</a></li>
-                    <li class="sidebar-item"><a href="../../notes/dtsections.html" class="sidebar-link"><i class="fa-solid fa-list-ol"></i> Master Section Index</a></li>
-                    <li class="sidebar-item"><a href="trusts_special_entities.html" class="sidebar-link"><i class="fa-solid fa-arrow-left"></i> Previous: Chapter 10</a></li>
-                </ul>
-            </nav>
-        </aside>
-
-        <!-- MAIN CONTENT AREA -->
-        <main class="content-area">
-            <div class="reading-container">
-
-                <!-- Breadcrumb Bar -->
-                <div class="breadcrumb-bar">
-                    <div class="breadcrumbs">
-                        <a href="../../notes/dtnotes.html"><i class="fa-solid fa-house"></i> DT Hub</a>
-                        <span>/</span>
-                        <a href="../../notes/dtnotes.html">Module 2</a>
-                        <span>/</span>
-                        <span style="color: var(--slate-900); font-weight: 700;">Chapter 11: GAAR</span>
-                    </div>
-                    <div style="font-size: 12px; font-weight: 700; color: var(--slate-500);">
-                        Updated for Finance Act, 2026 & ITA 2025
-                    </div>
-                </div>
-
-                <!-- Chapter Banner -->
-                <header class="chapter-header">
-                    <div class="chapter-meta">
-                        <span class="chapter-badge">Chapter 11</span>
-                        <span class="law-badge"><i class="fa-solid fa-scale-balanced"></i> Income-tax Act, 2025</span>
-                        <span class="law-badge"><i class="fa-solid fa-landmark"></i> Chapter X-A / Sections 178 to 184</span>
-                        <span class="law-badge" style="background: var(--purple-50); color: var(--purple-600);"><i class="fa-solid fa-certificate"></i> FA 2026 Updated</span>
-                    </div>
-                    <h1 class="chapter-title">Tax Planning, Tax Avoidance, Tax Evasion & General Anti-Avoidance Rules (GAAR)</h1>
-                    <p class="chapter-subtitle">
-                        A rigorous CA Final compendium mastering the conceptual boundaries of tax minimization, the judicial evolution of Form vs. Substance (*Westminster*, *McDowell*, *Azadi Bachao*, *Vodafone*, and the landmark *Tiger Global* [2026] SC ruling), Specific Anti-Avoidance Rules (Section 175 dividend & bonus stripping), Impermissible Avoidance Arrangements (IAA), and the complete statutory architecture of GAAR under Sections 178 to 184 read with Approving Panel procedure u/s 274 and CBDT Circular No. 7/2017.
-                    </p>
-                </header>
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="tax_planning_gaar_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="tax_planning_gaar.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 11 &bull; Tax Planning &amp; GAAR</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-
-                <!-- SECTION 1: CHAPTER OVERVIEW & ARCHITECTURE -->
-                <section id="sec-overview">
+        <h1 class="chapter-title">Tax Planning, Tax Avoidance, Tax Evasion & General Anti-Avoidance Rules (GAAR)</h1>
+        <div class="chapter-subtitle-book">Module 2 &bull; Entities &amp; Procedures &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">A rigorous CA Final compendium mastering the conceptual boundaries of tax minimization, the judicial evolution of Form vs. Substance (*Westminster*, *McDowell*, *Azadi Bachao*, *Vodafone*, and the landmark *Tiger Global* [2026] SC ruling), Specific Anti-Avoidance Rules (Section 175 dividend & bonus stripping), Impermissible Avoidance Arrangements (IAA), and the complete statutory architecture of GAAR under Sections 178 to 184 read with Approving Panel procedure u/s 274 and CBDT Circular No. 7/2017.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>GAAR Impermissible Avoidance Arrangement (IAA) Gate [Sec 95-102]</strong> <span class="sec-pill">Tax Benefit > Rs.3 Crore</span></li><li><strong>GAAR Approval Procedural Safeguards Pipeline [Section 144BA]</strong> <span class="sec-pill">PCIT/CIT -> Approving Panel!</span></li><li><strong>Four Tainted Elements Gate [Sec 96(1)(a)-(d)]</strong> <span class="sec-pill">AT LEAST ONE Tainted Element Required!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (17 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-overview" class="index-link">
+                    <span>1 Statutory Architecture of Tax Planning & Anti-Avoidance</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tax-planning-concepts" class="index-link">
+                    <span>2 Conceptual Boundaries: Tax Planning, Tax Management, Tax Avoidance &amp; Tax Evasion</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-form-vs-substance" class="index-link">
+                    <span>3 The Doctrine of Form vs. Substance &amp; Judicial Evolution</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tiger-global-ruling" class="index-link">
+                    <span>4 Landmark 2026 Ruling: AAR v. Tiger Global International II Holdings</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-doctrine-precedence" class="index-link">
+                    <span>5 The Doctrine of Precedence in Direct Tax Jurisprudence</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-saar-overview" class="index-link">
+                    <span>6 Specific Anti-Avoidance Rules (SAAR) in Income-tax Act, 2025</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec175-securities-stripping" class="index-link">
+                    <span>7 Section 175: Avoidance of Tax by Transactions in Securities</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec178-gaar-applicability" class="index-link">
+                    <span>8 Section 178: Applicability &amp; Statutory Scope of GAAR</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec179-iaa-tainted-tests" class="index-link">
+                    <span>9 Section 179: Meaning of IAA &amp; The Dual Statutory Tests</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec180-commercial-substance" class="index-link">
+                    <span>10 Section 180: Arrangements Deemed to Lack Commercial Substance</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec181-consequences-iaa" class="index-link">
+                    <span>11 Section 181: Consequences &amp; Tax Adjustments of an IAA</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec182-connected-accommodating" class="index-link">
+                    <span>12 Section 182: Treatment of Connected Persons &amp; Accommodating Parties</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec183-safe-harbours" class="index-link">
+                    <span>13 Section 183 &amp; Safe Harbours: The ₹3 Crore Monetary Threshold</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec274-gaar-procedure" class="index-link">
+                    <span>14 Section 274: Approving Panel Procedure for Invoking GAAR</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-cbdt-circular-7-2017" class="index-link">
+                    <span>15 CBDT Clarifications on GAAR: Circular No. 7/2017</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-practical-case-scenarios" class="index-link">
+                    <span>16 ICAI Landmark Case Scenarios on GAAR in Action</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>17 Test Your Knowledge (TYK) &bull; Practical Examination Bank</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>1 Statutory Architecture of Tax Planning & Anti-Avoidance</span>
+            <span>Ch 11 &bull; Tax Planning &amp; GAAR</span>
+        </div>
+        <section id="sec-overview">
                     <h2 class="section-heading">
                         <span class="heading-num">1</span>
                         Statutory Architecture of Tax Planning & Anti-Avoidance
                     </h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Four Tainted Elements Gate [Sec 96(1)(a)-(d)]</span><span class="fc-sec-badge">AT LEAST ONE Tainted Element Required!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Which Tainted Element Exists Alongside 'Main Purpose = Tax Benefit'?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">(a) NON-ARM'S LENGTH OR (b) MISUSE/ABUSE</span><br>Rights/obligations NOT ordinarily created at arm's length, OR direct/indirect misuse/abuse of Income-tax Act provisions.</div>
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">(c) LACKS COMMERCIAL SUBSTANCE OR (d) NON-BONAFIDE</span><br>Covered u/s 97 (Round-trip financing, accommodating party, tax-indifferent elements, disguised form vs substance)!</div>
+    </div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">GAAR Impermissible Avoidance Arrangement (IAA) Gate [Sec 95-102]</span><span class="fc-sec-badge">Tax Benefit > Rs.3 Crore</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Does Arrangement Have Aggregate Tax Benefit > Rs. 3 Crore in Relevant AY AND Main Purpose to Obtain Tax Benefit?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">BENEFIT <= Rs. 3 Cr OR FII/P-NOTE SAFE HARBOR</span><br><strong>GAAR DOES NOT APPLY!</strong> Also safe: Pre-01.04.2017 investments &amp; cases covered by Specific Treaty LOB clause?</div>
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">> Rs. 3 Cr + MAIN PURPOSE TAX BENEFIT -> TEST 4 TAINTED</span><br>IAA triggered ONLY if at least <strong>ONE of 4 Tainted Elements [Sec 96(1)]</strong> exists (Non-arm's length, Misuse/Abuse of Act, Lacks Commercial Substance Sec 97, Bona-fide absence). <strong>Burden: Revenue proves!</strong></div>
+    </div>
+  </div>
+</div>
+
 
                     <div class="provision-box">
                         <div class="provision-header">
@@ -883,9 +207,8 @@
                         </div>
                     </div>
                 </section>
-
-                <!-- SECTION 2: TAX PLANNING VS AVOIDANCE VS EVASION -->
-                <section id="sec-tax-planning-concepts">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-tax-planning-concepts">
                     <h2 class="section-heading">
                         <span class="heading-num">2</span>
                         Conceptual Boundaries: Tax Planning, Tax Management, Tax Avoidance &amp; Tax Evasion
@@ -991,9 +314,18 @@
                         </div>
                     </div>
                 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 9</span>
+        </div>
+    </div>
 
-                <!-- SECTION 3: DOCTRINE OF FORM VS SUBSTANCE -->
-                <section id="sec-form-vs-substance">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>3 The Doctrine of Form vs. Substance &amp; Judicial Evolution</span>
+            <span>Ch 11 &bull; Tax Planning &amp; GAAR</span>
+        </div>
+        <section id="sec-form-vs-substance">
                     <h2 class="section-heading">
                         <span class="heading-num">3</span>
                         The Doctrine of Form vs. Substance &amp; Judicial Evolution
@@ -1067,9 +399,8 @@
                         </div>
                     </div>
                 </section>
-
-                <!-- SECTION 4: TIGER GLOBAL [2026] LANDMARK SC RULING -->
-                <section id="sec-tiger-global-ruling">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-tiger-global-ruling">
                     <h2 class="section-heading">
                         <span class="heading-num">4</span>
                         Landmark 2026 Ruling: AAR v. Tiger Global International II Holdings
@@ -1132,9 +463,18 @@
                         </div>
                     </div>
                 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 9</span>
+        </div>
+    </div>
 
-                <!-- SECTION 5: DOCTRINE OF PRECEDENCE -->
-                <section id="sec-doctrine-precedence">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>5 The Doctrine of Precedence in Direct Tax Jurisprudence</span>
+            <span>Ch 11 &bull; Tax Planning &amp; GAAR</span>
+        </div>
+        <section id="sec-doctrine-precedence">
                     <h2 class="section-heading">
                         <span class="heading-num">5</span>
                         The Doctrine of Precedence in Direct Tax Jurisprudence
@@ -1216,9 +556,8 @@
                         </div>
                     </div>
                 </section>
-
-                <!-- SECTION 6: SPECIFIC ANTI-AVOIDANCE RULES (SAAR) -->
-                <section id="sec-saar-overview">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-saar-overview">
                     <h2 class="section-heading">
                         <span class="heading-num">6</span>
                         Specific Anti-Avoidance Rules (SAAR) in Income-tax Act, 2025
@@ -1289,9 +628,18 @@
                         </div>
                     </div>
                 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 9</span>
+        </div>
+    </div>
 
-                <!-- SECTION 7: SECTION 175 SECURITIES TRANSACTIONS -->
-                <section id="sec-sec175-securities-stripping">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>7 Section 175: Avoidance of Tax by Transactions in Securities</span>
+            <span>Ch 11 &bull; Tax Planning &amp; GAAR</span>
+        </div>
+        <section id="sec-sec175-securities-stripping">
                     <span id="sec-175"></span>
                     <h2 class="section-heading">
                         <span class="heading-num">7</span>
@@ -1373,9 +721,8 @@
                         </div>
                     </div>
                 </section>
-
-                <!-- SECTION 8: GAAR APPLICABILITY & CORE PROVISIONS -->
-                <section id="sec-sec178-gaar-applicability">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec178-gaar-applicability">
                     <span id="sec-178"></span>
                     <h2 class="section-heading">
                         <span class="heading-num">8</span>
@@ -1399,9 +746,18 @@
                         </div>
                     </div>
                 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 9</span>
+        </div>
+    </div>
 
-                <!-- SECTION 9: IMPERMISSIBLE AVOIDANCE ARRANGEMENT (IAA) -->
-                <section id="sec-sec179-iaa-tainted-tests">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>9 Section 179: Meaning of IAA &amp; The Dual Statutory Tests</span>
+            <span>Ch 11 &bull; Tax Planning &amp; GAAR</span>
+        </div>
+        <section id="sec-sec179-iaa-tainted-tests">
                     <span id="sec-179"></span>
                     <h2 class="section-heading">
                         <span class="heading-num">9</span>
@@ -1492,14 +848,26 @@
                         </div>
                     </div>
                 </section>
-
-                <!-- SECTION 10: ARRANGEMENTS LACKING COMMERCIAL SUBSTANCE -->
-                <section id="sec-sec180-commercial-substance">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec180-commercial-substance">
                     <span id="sec-180"></span>
                     <h2 class="section-heading">
                         <span class="heading-num">10</span>
                         Section 180: Arrangements Deemed to Lack Commercial Substance
                     </h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">GAAR Approval Procedural Safeguards Pipeline [Section 144BA]</span><span class="fc-sec-badge">PCIT/CIT -> Approving Panel!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">AO Refers to PCIT/CIT<small>During assessment if IAA suspected</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">CIT Issues Notice to Assessee<small>Assessee files objections; Hearing given</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-warn">If CIT Still Dissatisfied -> Panel<small>Refers to <strong>3-Member Approving Panel</strong> (HC Judge Chair)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">Panel Binding Directions in 6 Months<small>Binding on BOTH Assessee &amp; Dept! (Direct ITAT Appeal!)</small></div>
+  </div>
+</div>
+
 
                     <div class="provision-box">
                         <div class="provision-header">
@@ -1553,9 +921,18 @@
                         </div>
                     </div>
                 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 9</span>
+        </div>
+    </div>
 
-                <!-- SECTION 11: CONSEQUENCES OF IAA -->
-                <section id="sec-sec181-consequences-iaa">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>11 Section 181: Consequences &amp; Tax Adjustments of an IAA</span>
+            <span>Ch 11 &bull; Tax Planning &amp; GAAR</span>
+        </div>
+        <section id="sec-sec181-consequences-iaa">
                     <span id="sec-181"></span>
                     <h2 class="section-heading">
                         <span class="heading-num">11</span>
@@ -1628,9 +1005,8 @@
                         </div>
                     </div>
                 </section>
-
-                <!-- SECTION 12: CONNECTED PERSONS & ACCOMMODATING PARTIES -->
-                <section id="sec-sec182-connected-accommodating">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec182-connected-accommodating">
                     <span id="sec-182"></span>
                     <h2 class="section-heading">
                         <span class="heading-num">12</span>
@@ -1674,9 +1050,8 @@
                         </div>
                     </div>
                 </section>
-
-                <!-- SECTION 13: SAFE HARBOURS & RULE 10U / RULE 128 -->
-                <section id="sec-sec183-safe-harbours">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-sec183-safe-harbours">
                     <span id="sec-183"></span>
                     <h2 class="section-heading">
                         <span class="heading-num">13</span>
@@ -1721,9 +1096,18 @@
                         </div>
                     </div>
                 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 9</span>
+        </div>
+    </div>
 
-                <!-- SECTION 14: PROCEDURE FOR DECLARING GAAR & APPROVING PANEL -->
-                <section id="sec-sec274-gaar-procedure">
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>14 Section 274: Approving Panel Procedure for Invoking GAAR</span>
+            <span>Ch 11 &bull; Tax Planning &amp; GAAR</span>
+        </div>
+        <section id="sec-sec274-gaar-procedure">
                     <span id="sec-274"></span>
                     <h2 class="section-heading">
                         <span class="heading-num">14</span>
@@ -1777,9 +1161,8 @@
                         </div>
                     </div>
                 </section>
-
-                <!-- SECTION 15: CBDT CIRCULAR NO. 7/2017 (ALL 15 Q&As) -->
-                <section id="sec-cbdt-circular-7-2017">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-cbdt-circular-7-2017">
                     <h2 class="section-heading">
                         <span class="heading-num">15</span>
                         CBDT Clarifications on GAAR: Circular No. 7/2017
@@ -1912,9 +1295,18 @@
                         </div>
                     </div>
                 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 7 of 9</span>
+        </div>
+    </div>
 
-                <!-- SECTION 16: ICAI LANDMARK PRACTICAL CASE SCENARIOS -->
-                <section id="sec-practical-case-scenarios">
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>16 ICAI Landmark Case Scenarios on GAAR in Action</span>
+            <span>Ch 11 &bull; Tax Planning &amp; GAAR</span>
+        </div>
+        <section id="sec-practical-case-scenarios">
                     <h2 class="section-heading">
                         <span class="heading-num">16</span>
                         ICAI Landmark Case Scenarios on GAAR in Action
@@ -1974,9 +1366,18 @@
                         </div>
                     </div>
                 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 8 of 9</span>
+        </div>
+    </div>
 
-                <!-- SECTION 17: TEST YOUR KNOWLEDGE PRACTICAL QUESTIONS -->
-                <section id="sec-tyk">
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>17 Test Your Knowledge (TYK) &bull; Practical Examination Bank</span>
+            <span>Ch 11 &bull; Tax Planning &amp; GAAR</span>
+        </div>
+        <section id="sec-tyk">
                     <h2 class="section-heading">
                         <span class="heading-num">17</span>
                         Test Your Knowledge (TYK) &bull; Practical Examination Bank
@@ -2167,111 +1568,16 @@
                         </div>
                     </div>
                 </section>
-
-                <!-- CHAPTER FOOTER & NAVIGATION -->
-                <footer style="margin-top: 64px; padding-top: 32px; border-top: 2px solid var(--slate-100);">
-                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
-                        <div>
-                            <a href="trusts_special_entities.html" style="display: inline-flex; align-items: center; gap: 8px; color: var(--primary); text-decoration: none; font-weight: 700; font-size: 14px;">
-                                <i class="fa-solid fa-arrow-left"></i> Previous: Chapter 10 - RNPOs, Political Parties &amp; Special Entities
-                            </a>
-                        </div>
-                        <div>
-                            <a href="../../notes/dtnotes.html" style="display: inline-flex; align-items: center; gap: 8px; color: var(--primary); text-decoration: none; font-weight: 700; font-size: 14px;">
-                                Chapter Index: Direct Tax Master Portal <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div style="text-align: center; margin-top: 40px; color: var(--slate-400); font-size: 13px;">
-                        <p>&copy; 2026 Calcium Notes &bull; CA Final Direct Tax Master Portal &bull; Updated for Finance Act, 2026 &amp; Income-tax Act, 2025.</p>
-                        <p style="font-size: 11.5px; margin-top: 4px;">Strictly for educational review and exam preparation based on the ICAI Study Material.</p>
-                    </div>
-                </footer>
-
-            </div> <!-- End reading-container -->
-        </main>
-    </div> <!-- End page-wrapper -->
-
-    <!-- Interactive JavaScript -->
-    <script>
-        (function() {
-            // 1. Reading Progress Bar
-            const progressBar = document.getElementById('scroll-progress-bar');
-            window.addEventListener('scroll', () => {
-                const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
-                const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
-                progressBar.style.width = progress + '%';
-            });
-
-            // 2. Sidebar Search Filter
-            const searchInput = document.getElementById('sidebar-search');
-            const menuLinks = document.querySelectorAll('.sidebar-link');
-            const sectionTitles = document.querySelectorAll('.sidebar-section-title');
-
-            if (searchInput) {
-                searchInput.addEventListener('input', function() {
-                    const query = this.value.toLowerCase().trim();
-                    menuLinks.forEach(link => {
-                        const text = link.textContent.toLowerCase();
-                        const href = link.getAttribute('href').toLowerCase();
-                        const match = text.includes(query) || href.includes(query);
-                        link.parentElement.style.display = match ? 'block' : 'none';
-                    });
-
-                    sectionTitles.forEach(title => {
-                        let next = title.nextElementSibling;
-                        let anyVisible = false;
-                        while (next && !next.classList.contains('sidebar-section-title')) {
-                            if (next.style.display !== 'none') {
-                                anyVisible = true;
-                                break;
-                            }
-                            next = next.nextElementSibling;
-                        }
-                        title.style.display = anyVisible || query === '' ? 'block' : 'none';
-                    });
-                });
-            }
-
-            // 3. Active Link Highlighting on Scroll
-            const sections = document.querySelectorAll('section[id], div[id^="tyk-"]');
-            const observerOptions = {
-                root: null,
-                rootMargin: '-80px 0px -70% 0px',
-                threshold: 0
-            };
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const id = entry.target.getAttribute('id');
-                        menuLinks.forEach(link => {
-                            if (link.getAttribute('href') === '#' + id) {
-                                menuLinks.forEach(l => l.classList.remove('active'));
-                                link.classList.add('active');
-                            }
-                        });
-                    }
-                });
-            }, observerOptions);
-
-            sections.forEach(sec => observer.observe(sec));
-
-            // 4. Keyboard Shortcuts
-            document.addEventListener('keydown', (e) => {
-                if (e.key === '/' && document.activeElement !== searchInput) {
-                    e.preventDefault();
-                    if (searchInput) {
-                        searchInput.focus();
-                    }
-                } else if (e.key === 'Escape' && document.activeElement === searchInput) {
-                    searchInput.value = '';
-                    searchInput.dispatchEvent(new Event('input'));
-                    searchInput.blur();
-                }
-            });
-        })();
-    </script>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 9 of 9</span>
+        </div>
+    </div>
+    <div class="chapter-nav-row">
+        <a href="trusts_special_entities.html" class="chapter-nav-btn">&larr; Prev: Ch 10 &bull; Trusts &amp; Special Entities</a>
+        <a href="digital_transactions_vda.html" class="chapter-nav-btn">Next: Ch 12 &bull; VDA &amp; Digital Tax &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
+
 </html>

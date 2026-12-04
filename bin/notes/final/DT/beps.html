@@ -4,1183 +4,190 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chapter 25: Fundamentals of Base Erosion and Profit Shifting (BEPS) | CA Final DT Notes | Calcium Notes
-    </title>
-
-    <!-- Meta tags for SEO -->
     <meta name="description"
         content="Master CA Final Direct Tax Chapter 25: Fundamentals of Base Erosion and Profit Shifting (BEPS). Exhaustive coverage of OECD/G20 BEPS 15 Action Plans, 3 Pillars, 4 Minimum Standards, Two-Pillar Digital Solution, DEMPE, MLI (Action 15), and Indian tax implementations (SEP, Section 177 Thin Cap, Section 194(1) Patent Box, CbCR).">
     <meta name="keywords"
         content="BEPS, Base Erosion and Profit Shifting, OECD, G20, Action Plans 1-15, Minimum Standards, Action 1 Digital Economy, Significant Economic Presence, SEP, Action 4 Thin Capitalization, Section 94B, Section 177, Action 5 Nexus Approach, Patent Box, Section 115BBF, Action 6 PPT, Action 7 PE Avoidance, Action 13 CbCR, Action 14 MAP, Action 15 MLI, CA Final DT Notes AY 2025-26, AY 2026-27">
     <meta name="author" content="Calcium Notes">
+    <title>Chapter 25: Fundamentals of Base Erosion and Profit Shifting (BEPS) | CA Final DT Notes | Calcium Notes</title>
     <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/DT/beps.html">
-
-    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
-    <!-- MathJax for KaTeX math formatting -->
+    <link rel="stylesheet" href="dt_book.css">
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-light: #3b82f6;
-            --primary-dark: #0f172a;
-            --accent: #d97706;
-            --accent-light: #fef3c7;
-            --danger: #dc2626;
-            --danger-light: #fee2e2;
-            --success: #16a34a;
-            --success-light: #dcfce7;
-            --info: #0284c7;
-            --info-light: #e0f2fe;
-            --warning: #ca8a04;
-            --warning-light: #fef9c3;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-500: #64748b;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --border-color: #e2e8f0;
-            --card-bg: #ffffff;
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-            --heading-one-color: #1e3a8a;
-            --subheading-one-color: #0284c7;
-            --text-black: #000000;
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: var(--font-sans);
-            background-color: var(--slate-50);
-            color: var(--slate-800);
-            line-height: 1.75;
-            font-size: 17px;
-            overflow-x: hidden;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-        #scroll-progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: rgba(226, 232, 240, 0.6);
-            z-index: 9999;
-            backdrop-filter: blur(2px);
-        }
-
-        #scroll-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-            border-radius: 0 2px 2px 0;
-            transition: width 0.1s linear;
-            box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-        }
-
-        /* Layout Structure */
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sidebar Navigation */
-        .sidebar {
-            width: 320px;
-            background-color: #ffffff;
-            border-right: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
-            height: 100vh;
-            overflow-y: auto;
-            flex-shrink: 0;
-            display: flex;
-            flex-direction: column;
-            z-index: 100;
-        }
-
-        .sidebar-header {
-            padding: 24px 20px 16px 20px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .sidebar-brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: var(--primary);
-            text-decoration: none;
-        }
-
-        .sidebar-brand i {
-            font-size: 1.4rem;
-            color: var(--primary-light);
-        }
-
-        .sidebar-brand span {
-            color: var(--accent);
-        }
-
-        .sidebar-search {
-            padding: 14px 20px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .sidebar-search-box {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            background-color: var(--slate-100);
-            padding: 8px 14px;
-            border-radius: 8px;
-            border: 1px solid var(--slate-200);
-        }
-
-        .sidebar-search-box i {
-            color: var(--slate-400);
-            font-size: 13px;
-        }
-
-        .sidebar-search-box input {
-            border: none;
-            background: transparent;
-            font-size: 13px;
-            width: 100%;
-            color: var(--slate-700);
-            outline: none;
-            font-family: var(--font-sans);
-        }
-
-        .sidebar-nav {
-            list-style: none;
-            padding: 14px 12px;
-            overflow-y: auto;
-            flex-grow: 1;
-        }
-
-        .sidebar-section-title {
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--slate-400);
-            padding: 12px 10px 6px 10px;
-        }
-
-        .sidebar-item {
-            margin-bottom: 3px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 8px 12px;
-            border-radius: 6px;
-            color: var(--slate-600);
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 500;
-            transition: all 0.2s ease;
-        }
-
-        .sidebar-link:hover {
-            background-color: var(--slate-100);
-            color: var(--primary);
-        }
-
-        .sidebar-link.active {
-            background-color: #eff6ff;
-            color: var(--primary);
-            font-weight: 600;
-        }
-
-        .sidebar-badge {
-            font-size: 10.5px;
-            font-weight: 600;
-            padding: 2px 6px;
-            border-radius: 4px;
-            background-color: var(--slate-200);
-            color: var(--slate-600);
-            font-family: var(--font-mono);
-        }
-
-        .sidebar-link.active .sidebar-badge {
-            background-color: var(--primary);
-            color: #ffffff;
-        }
-
-        .sidebar-footer {
-            padding: 14px 20px;
-            border-top: 1px solid var(--border-color);
-            font-size: 12px;
-            color: var(--slate-400);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .sidebar-footer a {
-            color: var(--primary-light);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        /* Main Content */
-        .main-content {
-            flex-grow: 1;
-            padding: 40px 48px 80px 48px;
-            max-width: 1120px;
-        }
-
-        @media (max-width: 1024px) {
-            .page-wrapper {
-                flex-direction: column;
-            }
-
-            .sidebar {
-                width: 100%;
-                height: auto;
-                position: relative;
-            }
-
-            .main-content {
-                padding: 24px 20px;
-            }
-        }
-
-        /* Chapter Header Banner */
-        .chapter-header {
-            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
-            border-radius: 14px;
-            padding: 36px 40px;
-            color: #ffffff;
-            margin-bottom: 36px;
-            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.15);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .chapter-header::after {
-            content: "";
-            position: absolute;
-            top: -50px;
-            right: -50px;
-            width: 200px;
-            height: 200px;
-            background: radial-gradient(circle, rgba(59, 130, 246, 0.25) 0%, rgba(255, 255, 255, 0) 70%);
-            border-radius: 50%;
-        }
-
-        .chapter-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: rgba(255, 255, 255, 0.12);
-            backdrop-filter: blur(8px);
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 12px;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: #93c5fd;
-            margin-bottom: 14px;
-        }
-
-        .chapter-title {
-            font-family: var(--font-heading);
-            font-size: 2.2rem;
-            font-weight: 800;
-            line-height: 1.25;
-            margin-bottom: 14px;
-            letter-spacing: -0.02em;
-        }
-
-        .chapter-desc {
-            font-size: 15px;
-            line-height: 1.6;
-            color: #cbd5e1;
-            max-width: 900px;
-            margin-bottom: 22px;
-        }
-
-        .chapter-meta-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            border-top: 1px solid rgba(255, 255, 255, 0.15);
-            padding-top: 18px;
-            font-size: 13px;
-            color: #94a3b8;
-        }
-
-        .meta-pill {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            color: #e2e8f0;
-        }
-
-        .meta-pill i {
-            color: #38bdf8;
-        }
-
-        /* Section Cards */
-        .section-card {
-            margin-bottom: 40px;
-            scroll-margin-top: 30px;
-        }
-
-        .section-header {
-            display: flex;
-            align-items: flex-start;
-            gap: 16px;
-            margin-bottom: 20px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid var(--slate-200);
-        }
-
-        .section-number {
-            font-family: var(--font-mono);
-            font-size: 14px;
-            font-weight: 700;
-            color: #ffffff;
-            background: var(--primary);
-            padding: 4px 10px;
-            border-radius: 6px;
-            white-space: nowrap;
-        }
-
-        .section-title-wrap {
-            flex-grow: 1;
-        }
-
-        .section-title {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--slate-900);
-            line-height: 1.3;
-        }
-
-        .section-subtitle {
-            font-size: 13.5px;
-            color: var(--slate-500);
-            margin-top: 4px;
-        }
-
-        /* Statutory Boxes */
-        .statutory-box {
-            background-color: #ffffff;
-            border: 1px solid var(--border-color);
-            border-left: 5px solid var(--primary);
-            border-radius: 10px;
-            padding: 22px;
-            margin-bottom: 22px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-        }
-
-        .statutory-box-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 1.05rem;
-            color: var(--primary);
-            margin-bottom: 12px;
-            border-bottom: 1px dashed var(--slate-200);
-            padding-bottom: 8px;
-        }
-
-        .statutory-box-body {
-            font-size: 14.5px;
-            line-height: 1.65;
-            color: var(--slate-700);
-        }
-
-        .statutory-box-body p {
-            margin-bottom: 10px;
-        }
-
-        .statutory-box-body p:last-child {
-            margin-bottom: 0;
-        }
-
-        .theory-card {
-            background-color: #ffffff;
-            border: 1px solid var(--border-color);
-            border-radius: 10px;
-            padding: 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-        }
-
-        .theory-title {
-            font-family: var(--font-heading);
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--slate-900);
-            margin-bottom: 14px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .theory-title i {
-            color: var(--primary-light);
-        }
-
-        /* Callouts */
-        .callout {
-            border-radius: 8px;
-            padding: 16px 20px;
-            margin: 18px 0;
-            font-size: 14.5px;
-            line-height: 1.6;
-        }
-
-        .callout-header {
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 6px;
-        }
-
-        .callout-info {
-            background-color: var(--info-light);
-            border-left: 4px solid var(--info);
-            color: #0369a1;
-        }
-
-        .callout-warning {
-            background-color: var(--warning-light);
-            border-left: 4px solid var(--warning);
-            color: #854d0e;
-        }
-
-        .callout-danger {
-            background-color: var(--danger-light);
-            border-left: 4px solid var(--danger);
-            color: #991b1b;
-        }
-
-        .callout-success {
-            background-color: var(--success-light);
-            border-left: 4px solid var(--success);
-            color: #166534;
-        }
-
-        /* Tables */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 18px 0;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: #fff;
-        }
-
-        .tax-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 13.5px;
-            text-align: left;
-        }
-
-        .tax-table th {
-            background-color: var(--slate-100);
-            color: var(--slate-700);
-            font-weight: 600;
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .tax-table td {
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--slate-100);
-            color: var(--slate-700);
-            vertical-align: top;
-        }
-
-        .tax-table tbody tr:last-child td {
-            border-bottom: none;
-        }
-
-        .tax-table tbody tr:hover {
-            background-color: var(--slate-50);
-        }
-
-        .badge-tag {
-            display: inline-block;
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-size: 11px;
-            font-weight: 600;
-        }
-
-        .tag-success {
-            background: var(--success-light);
-            color: var(--success);
-        }
-
-        .tag-danger {
-            background: var(--danger-light);
-            color: var(--danger);
-        }
-
-        .tag-warning {
-            background: var(--warning-light);
-            color: var(--warning);
-        }
-
-        .tag-info {
-            background: var(--info-light);
-            color: var(--info);
-        }
-
-        .tag-primary {
-            background: #dbeafe;
-            color: var(--primary);
-        }
-
-        /* Formula Box */
-        .formula-box {
-            background-color: var(--slate-900);
-            color: #ffffff;
-            border-radius: 8px;
-            padding: 18px 24px;
-            margin: 18px 0;
-        }
-
-        .formula-title {
-            font-family: var(--font-mono);
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--slate-400);
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .formula-content {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            color: #38bdf8;
-            text-align: center;
-        }
-
-        /* Examples & Solutions */
-        .example-box {
-            background-color: #ffffff;
-            border: 1px solid #e0e7ff;
-            border-radius: 10px;
-            padding: 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-            scroll-margin-top: 30px;
-        }
-
-        .example-title {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: #3730a3;
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .btn-solution {
-            background-color: #eff6ff;
-            color: var(--primary);
-            border: 1px solid #bfdbfe;
-            padding: 8px 16px;
-            border-radius: 6px;
-            font-size: 13px;
-            font-weight: 600;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            margin: 14px 0 6px 0;
-            transition: all 0.2s ease;
-        }
-
-        .btn-solution:hover {
-            background-color: var(--primary);
-            color: #ffffff;
-            border-color: var(--primary);
-        }
-
-        .solution-card {
-            display: none;
-            background-color: var(--slate-50);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 20px;
-            margin-top: 14px;
-        }
-
-        /* Lists */
-        .styled-list {
-            list-style: none;
-            padding-left: 0;
-            margin: 10px 0;
-        }
-
-        .styled-list li {
-            position: relative;
-            padding-left: 24px;
-            margin-bottom: 8px;
-            color: var(--slate-700);
-        }
-
-        .styled-list li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: var(--success);
-            font-weight: 700;
-        }
-
-        /* Grids */
-        .grid-2 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 18px;
-            margin: 16px 0;
-        }
-
-        .grid-3 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-            margin: 16px 0;
-        }
-
-        .grid-4 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 14px;
-            margin: 16px 0;
-        }
-
-        /* Bottom Nav */
-        .bottom-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding-top: 30px;
-            margin-top: 40px;
-            border-top: 1px solid var(--border-color);
-        }
-
-        .nav-btn {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-            color: var(--slate-700);
-            padding: 10px 18px;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: #fff;
-            font-size: 14px;
-            font-weight: 600;
-            transition: all 0.2s ease;
-        }
-
-        .nav-btn:hover {
-            background-color: var(--slate-50);
-            border-color: var(--primary-light);
-            color: var(--primary);
-        }
-
-        .nav-label {
-            font-size: 11px;
-            color: var(--slate-400);
-            text-transform: uppercase;
-        }
-
-        .nav-title {
-            font-size: 14px;
-            font-weight: 700;
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
 </head>
 
 <body>
-    <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <a href="../../notes/dtnotes.html" class="sidebar-brand">
-                    <i class="fa-solid fa-scale-unbalanced-flip"></i>
-                    <div>Calcium <span>DT Notes</span></div>
-                </a>
-            </div>
-
-            <div class="sidebar-search">
-                <div class="sidebar-search-box">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="sidebar-search-input" placeholder="Quick find Action Plan/topic...">
-                </div>
-            </div>
-
-            <ul class="sidebar-nav">
-                <li class="sidebar-section-title">1. BEPS Framework &amp; Pillars</li>
-                <li class="sidebar-item">
-                    <a href="#sec-intro" class="sidebar-link">
-                        <span>Background &amp; Concept</span>
-                        <span class="sidebar-badge">25.1</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-pillars" class="sidebar-link">
-                        <span>The 3 Pillars of BEPS</span>
-                        <span class="sidebar-badge">25.2</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-min-standards" class="sidebar-link">
-                        <span>4 Minimum Standards</span>
-                        <span class="sidebar-badge">Mandatory</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">2. Action Plans 1 to 7</li>
-                <li class="sidebar-item">
-                    <a href="#action-1" class="sidebar-link">
-                        <span>Action 1: Digital Economy</span>
-                        <span class="sidebar-badge">SEP &bull; Eq Levy</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#action-2" class="sidebar-link">
-                        <span>Action 2: Hybrid Mismatches</span>
-                        <span class="sidebar-badge">D/NI &bull; DD</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#action-3" class="sidebar-link">
-                        <span>Action 3: CFC Rules</span>
-                        <span class="sidebar-badge">POEM</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#action-4" class="sidebar-link">
-                        <span>Action 4: Interest Capping</span>
-                        <span class="sidebar-badge">Sec 177</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#action-5" class="sidebar-link">
-                        <span>Action 5: Harmful Practices</span>
-                        <span class="sidebar-badge">Patent Box</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#action-6" class="sidebar-link">
-                        <span>Action 6: Treaty Abuse</span>
-                        <span class="sidebar-badge">PPT &bull; LOB</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#action-7" class="sidebar-link">
-                        <span>Action 7: PE Avoidance</span>
-                        <span class="sidebar-badge">Art 5</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">3. Action Plans 8 to 15 &amp; MLI</li>
-                <li class="sidebar-item">
-                    <a href="#action-8-10" class="sidebar-link">
-                        <span>Actions 8-10: Value Creation</span>
-                        <span class="sidebar-badge">DEMPE</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#action-11" class="sidebar-link">
-                        <span>Action 11: Data Analysis</span>
-                        <span class="sidebar-badge">Monitoring</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#action-12" class="sidebar-link">
-                        <span>Action 12: Mandatory Disclosure</span>
-                        <span class="sidebar-badge">MDR</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#action-13" class="sidebar-link">
-                        <span>Action 13: 3-Tier TP &amp; CbCR</span>
-                        <span class="sidebar-badge">Sec 511</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#action-14" class="sidebar-link">
-                        <span>Action 14: Dispute Resolution</span>
-                        <span class="sidebar-badge">MAP</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#action-15" class="sidebar-link">
-                        <span>Action 15: Multilateral Inst.</span>
-                        <span class="sidebar-badge">MLI &bull; CTAs</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-india-map" class="sidebar-link">
-                        <span>Indian Laws vs BEPS</span>
-                        <span class="sidebar-badge">Master Map</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">4. Practical Application &amp; TYK</li>
-                <li class="sidebar-item">
-                    <a href="#sec-illustrations" class="sidebar-link">
-                        <span>Illustrations 1 &amp; 2 (MLI)</span>
-                        <span class="sidebar-badge">Case Studies</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-tyk" class="sidebar-link">
-                        <span>ICAI TYK (Q1 to Q6)</span>
-                        <span class="sidebar-badge">TYK 1-6</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-1" class="sidebar-link">
-                        <span>TYK 1: BEPS Adverse Effects</span>
-                        <span class="sidebar-badge">Concept</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-2" class="sidebar-link">
-                        <span>TYK 2: Digital Economy Options</span>
-                        <span class="sidebar-badge">Action 1</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-3" class="sidebar-link">
-                        <span>TYK 3: Thin Cap u/s 177</span>
-                        <span class="sidebar-badge">Action 4</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-4" class="sidebar-link">
-                        <span>TYK 4: 3-Tier TP Structure</span>
-                        <span class="sidebar-badge">Action 13</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-5" class="sidebar-link">
-                        <span>TYK 5: Nexus Approach &amp; IP</span>
-                        <span class="sidebar-badge">Action 5</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-6" class="sidebar-link">
-                        <span>TYK 6: Hybrid Mismatches</span>
-                        <span class="sidebar-badge">Action 2</span>
-                    </a>
-                </li>
-            </ul>
-
-            <div class="sidebar-footer">
-                <span>AY 2025-26 &amp; AY 2026-27</span>
-                <a href="../../notes/dtnotes.html"><i class="fa-solid fa-list-check"></i> Index</a>
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="main-content">
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="beps_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="beps.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 25 &bull; BEPS &amp; MLI</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-            <!-- Header Hero Banner -->
-            <div class="chapter-header">
-                <div class="chapter-tag">
-                    <i class="fa-solid fa-globe"></i> CA Final Direct Tax Laws &bull; Module 4: International Taxation
-                    &amp; Anti-Avoidance
-                </div>
-                <h1 class="chapter-title">Chapter 25: Fundamentals of Base Erosion and Profit Shifting (BEPS)</h1>
-                <p class="chapter-desc">
-                    Comprehensive study notes on the OECD/G20 Base Erosion and Profit Shifting (BEPS) Project and its
-                    profound impact on Indian tax laws under the Income-tax Act, 2025 and Finance Act, 2026. Covers the
-                    3 Fundamental Pillars (Coherence, Substance, Transparency), the 4 Minimum Standards, exhaustive
-                    analysis of all 15 Action Plans, DEMPE functions, the Multilateral Instrument (MLI / Action 15),
-                    Covered Tax Agreements (CTAs), and domestic implementations including Significant Economic Presence
-                    (SEP), Section 177 Thin Capitalization, Section 194(1) Patent Box, and Section 511
-                    Country-by-Country Reporting (CbCR).
-                </p>
-                <div class="chapter-meta-bar">
-                    <div class="meta-pill"><i class="fa-solid fa-layer-group"></i> All 15 Action Plans Fully Analyzed
-                    </div>
-                    <div class="meta-pill"><i class="fa-solid fa-shield-halved"></i> 4 Minimum Standards Detailed</div>
-                    <div class="meta-pill"><i class="fa-solid fa-file-contract"></i> Multilateral Instrument (MLI)
-                        Mechanics</div>
-                    <div class="meta-pill"><i class="fa-solid fa-graduation-cap"></i> 2 In-Text Illustrations + 6 ICAI
-                        TYK Questions</div>
-                </div>
-            </div>
-
-            <!-- ========================================================================= -->
-            <!-- MODULE 1: BEPS BACKGROUND, 3 PILLARS & 4 MINIMUM STANDARDS                -->
-            <!-- ========================================================================= -->
-
-            <!-- 25.1 BACKGROUND & GENESIS OF BEPS -->
-            <section id="sec-intro" class="section-card">
+        <h1 class="chapter-title">Chapter 25: Fundamentals of Base Erosion and Profit Shifting (BEPS)</h1>
+        <div class="chapter-subtitle-book">Module 3 &bull; International Tax &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">Comprehensive study notes on the OECD/G20 Base Erosion and Profit Shifting (BEPS) Project and its profound impact on Indian tax laws under the Income-tax Act, 2025 and Finance Act, 2026. Covers the 3 Fundamental Pillars (Coherence, Substance, Transparency), the 4 Minimum Standards, exhaustive analysis of all 15 Action Plans, DEMPE functions, the Multilateral Instrument (MLI / Action 15), Covered Tax Agreements (CTAs), and domestic implementations including Significant Economic Presence (SEP), Section 177 Thin Capitalization, Section 194(1) Patent Box, and Section 511 Country-by-Country Reporting (CbCR).</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>OECD Multilateral Instrument (MLI) Treaty Modification Engine [BEPS Action 15]</strong> <span class="sec-pill">CTA Matching Test!</span></li><li><strong>BEPS Action 6 Principal Purpose Test (PPT) Decision Gate</strong> <span class="sec-pill">Mandatory MLI Minimum Standard</span></li><li><strong>BEPS Action 7 Anti-Fragmentation &amp; Commissionaire PE Plugs</strong> <span class="sec-pill">Plugging Art 5 Loopholes</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (18 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-intro" class="index-link">
+                    <span>Background, Genesis &amp; Economic Impact of BEPS</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-pillars" class="index-link">
+                    <span>Overview of the BEPS Architecture &amp; The 3 Fundamental Pillars</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-min-standards" class="index-link">
+                    <span>The 4 BEPS Minimum Standards &amp; Peer Reviews</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-1" class="index-link">
+                    <span>Action 1: Tax Challenges Arising from Digitalisation</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-2" class="index-link">
+                    <span>Action 2: Neutralise the Effects of Hybrid Mismatch Arrangements</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-3" class="index-link">
+                    <span>Action 3: Strengthen Controlled Foreign Corporation (CFC) Rules</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-4" class="index-link">
+                    <span>Action 4: Limit Interest Deductions (Thin Capitalization)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-5" class="index-link">
+                    <span>Action 5: Counter Harmful Tax Practices More Effectively</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-6" class="index-link">
+                    <span>Action 6: Prevent Treaty Abuse (Treaty Shopping)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-7" class="index-link">
+                    <span>Action 7: Prevent Artificial Avoidance of Permanent Establishment (PE) Status</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-8-10" class="index-link">
+                    <span>Actions 8–10: Aligning Transfer Pricing Outcomes with Value Creation</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-11" class="index-link">
+                    <span>Action 11 &amp; Action 12: Measuring BEPS &amp; Mandatory Disclosure Rules</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-13" class="index-link">
+                    <span>Action 13: 3-Tier Transfer Pricing Documentation &amp; CbCR</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-14" class="index-link">
+                    <span>Action 14: Making Dispute Resolution Mechanisms More Effective</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#action-15" class="index-link">
+                    <span>Action 15: Developing a Multilateral Instrument (MLI)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-india-map" class="index-link">
+                    <span>Master Map: Provisions Incorporated in Indian Tax Laws in Line with BEPS</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-illustrations" class="index-link">
+                    <span>In-Text Board Illustrations &mdash; Practical Application of the MLI</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>ICAI Test Your Knowledge (TYK) &mdash; Fully Solved Board Questions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>Background, Genesis &amp; Economic Impact of BEPS</span>
+            <span>Ch 25 &bull; BEPS &amp; MLI</span>
+        </div>
+        <section id="sec-intro" class="section-card">
                 <div class="section-header">
                     <div class="section-number">25.1</div>
                     <div class="section-title-wrap">
                         <h2 class="section-title">Background, Genesis &amp; Economic Impact of BEPS</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">BEPS Action 7 Anti-Fragmentation &amp; Commissionaire PE Plugs</span><span class="fc-sec-badge">Plugging Art 5 Loopholes</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Did MNE Split Contracts (< 6m/12m) OR Fragment Preparatory Functions Across Closely Related Entities?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">SPLITTING / FRAGMENTATION -> COMBINED PE!</span><br>Combine periods &amp; aggregate cohesive business operations of closely related enterprises &mdash; specific-activity exemptions (warehouse/display) LOST if complementary!</div>
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">INDEPENDENT AGENT RE-DEFINED</span><br>Agent acting <strong>exclusively or almost exclusively</strong> for one or more closely related enterprises is NOT Independent (creates Dependent Agent PE)!</div>
+    </div>
+  </div>
+</div>
+
                         <div class="section-subtitle">From Double Taxation (1920s League of Nations) to Double
                             Non-Taxation in Globalized Digital Commerce</div>
                     </div>
@@ -1281,9 +288,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- 25.2 OVERVIEW OF BEPS ARCHITECTURE & 3 PILLARS -->
-            <section id="sec-pillars" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-pillars" class="section-card">
                 <div class="section-header">
                     <div class="section-number">25.2</div>
                     <div class="section-title-wrap">
@@ -1371,13 +377,34 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 9</span>
+        </div>
+    </div>
 
-            <!-- THE 4 MINIMUM STANDARDS -->
-            <section id="sec-min-standards" class="section-card">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>The 4 BEPS Minimum Standards &amp; Peer Reviews</span>
+            <span>Ch 25 &bull; BEPS &amp; MLI</span>
+        </div>
+        <section id="sec-min-standards" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Minimum Standards</div>
                     <div class="section-title-wrap">
                         <h2 class="section-title">The 4 BEPS Minimum Standards &amp; Peer Reviews</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">BEPS Action 6 Principal Purpose Test (PPT) Decision Gate</span><span class="fc-sec-badge">Mandatory MLI Minimum Standard</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Is It Reasonable to Conclude That Obtaining a Treaty Benefit Was 'One of the Principal Purposes' of the Arrangement?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">YES (PRINCIPAL PURPOSE) -> DENY BENEFIT!</span><br>Treaty benefit denied EVEN IF arrangement has other commercial goals &mdash; UNLESS granting benefit aligns with <strong>Object &amp; Purpose</strong> of DTAA!</div>
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">GENUINE COMMERCIAL / OBJECT &amp; PURPOSE MET</span><br>Concessional WHT / Capital Gains treaty relief granted! (Pairs with Preamble disowning Treaty Shopping!).</div>
+    </div>
+  </div>
+</div>
+
                         <div class="section-subtitle">Mandatory Commitments for Inclusive Framework Jurisdictions &amp;
                             Global Monitoring</div>
                     </div>
@@ -1461,13 +488,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 9</span>
+        </div>
+    </div>
 
-            <!-- ========================================================================= -->
-            <!-- MODULE 2: BEPS ACTION PLANS 1 TO 7 (DIGITAL, HYBRIDS, CFC, THIN CAP, ETC) -->
-            <!-- ========================================================================= -->
-
-            <!-- ACTION 1: DIGITAL ECONOMY -->
-            <section id="action-1" class="section-card">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>Action 1: Tax Challenges Arising from Digitalisation</span>
+            <span>Ch 25 &bull; BEPS &amp; MLI</span>
+        </div>
+        <section id="action-1" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Action 1</div>
                     <div class="section-title-wrap">
@@ -1636,9 +668,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 9</span>
+        </div>
+    </div>
 
-            <!-- ACTION 2: HYBRID MISMATCH ARRANGEMENTS -->
-            <section id="action-2" class="section-card">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>Action 2: Neutralise the Effects of Hybrid Mismatch Arrangements</span>
+            <span>Ch 25 &bull; BEPS &amp; MLI</span>
+        </div>
+        <section id="action-2" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Action 2</div>
                     <div class="section-title-wrap">
@@ -1719,9 +760,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ACTION 3: CFC RULES -->
-            <section id="action-3" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="action-3" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Action 3</div>
                     <div class="section-title-wrap">
@@ -1768,9 +808,8 @@
                     </ul>
                 </div>
             </section>
-
-            <!-- ACTION 4: LIMIT INTEREST DEDUCTIONS (THIN CAPITALIZATION) -->
-            <section id="action-4" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="action-4" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Action 4</div>
                     <div class="section-title-wrap">
@@ -1819,9 +858,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 9</span>
+        </div>
+    </div>
 
-            <!-- ACTION 5: COUNTER HARMFUL TAX PRACTICES -->
-            <section id="action-5" class="section-card">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>Action 5: Counter Harmful Tax Practices More Effectively</span>
+            <span>Ch 25 &bull; BEPS &amp; MLI</span>
+        </div>
+        <section id="action-5" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Action 5</div>
                     <div class="section-title-wrap">
@@ -1851,9 +899,9 @@
                         <div class="formula-title"><i class="fa-solid fa-square-root-variable"></i> OECD Nexus Formula
                             for Eligible IP Profits</div>
                         <div class="formula-content">
-                            $$\text{Income Eligible for Concessional Rate} = \frac{\text{Qualifying R&D Expenditure
-                            Incurred by Taxpayer}}{\text{Total R&D Expenditure Incurred to Develop IP}} \times
-                            \text{Overall IP Income}$$
+                            <div class="formula-box">Income Eligible for Concessional Rate = <span class="formula-frac"><span class="formula-num">Qualifying R&D Expenditure
+                            Incurred by Taxpayer</span><span class="formula-den">Total R&D Expenditure Incurred to Develop IP</span></span> &times;
+                            Overall IP Income</div>
                         </div>
                     </div>
                 </div>
@@ -1881,9 +929,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ACTION 6: PREVENT TREATY ABUSE -->
-            <section id="action-6" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="action-6" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Action 6</div>
                     <div class="section-title-wrap">
@@ -1944,9 +991,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ACTION 7: PREVENT ARTIFICIAL AVOIDANCE OF PE STATUS -->
-            <section id="action-7" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="action-7" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Action 7</div>
                     <div class="section-title-wrap">
@@ -1995,13 +1041,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 9</span>
+        </div>
+    </div>
 
-            <!-- ========================================================================= -->
-            <!-- MODULE 3: BEPS ACTION PLANS 8 TO 15, DEMPE, MLI & ILLUSTRATIONS           -->
-            <!-- ========================================================================= -->
-
-            <!-- ACTIONS 8-10: ALIGNING TRANSFER PRICING OUTCOMES WITH VALUE CREATION -->
-            <section id="action-8-10" class="section-card">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>Actions 8–10: Aligning Transfer Pricing Outcomes with Value Cr...</span>
+            <span>Ch 25 &bull; BEPS &amp; MLI</span>
+        </div>
+        <section id="action-8-10" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Actions 8 - 10</div>
                     <div class="section-title-wrap">
@@ -2117,9 +1168,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ACTIONS 11 & 12: DATA & MANDATORY DISCLOSURE -->
-            <section id="action-11" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="action-11" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Actions 11 &amp; 12</div>
                     <div class="section-title-wrap">
@@ -2162,9 +1212,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ACTION 13: 3-TIER TP DOCUMENTATION & CBCR -->
-            <section id="action-13" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="action-13" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Action 13</div>
                     <div class="section-title-wrap">
@@ -2233,9 +1282,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 9</span>
+        </div>
+    </div>
 
-            <!-- ACTION 14: DISPUTE RESOLUTION -->
-            <section id="action-14" class="section-card">
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>Action 14: Making Dispute Resolution Mechanisms More Effective</span>
+            <span>Ch 25 &bull; BEPS &amp; MLI</span>
+        </div>
+        <section id="action-14" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Action 14</div>
                     <div class="section-title-wrap">
@@ -2269,13 +1327,25 @@
                     </ul>
                 </div>
             </section>
-
-            <!-- ACTION 15: MULTILATERAL INSTRUMENT (MLI) -->
-            <section id="action-15" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="action-15" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Action 15</div>
                     <div class="section-title-wrap">
                         <h2 class="section-title">Action 15: Developing a Multilateral Instrument (MLI)</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">OECD Multilateral Instrument (MLI) Treaty Modification Engine [BEPS Action 15]</span><span class="fc-sec-badge">CTA Matching Test!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">1. Covered Tax Agreement (CTA)?<small>BOTH countries must notify the DTAA under MLI</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">2. Apply Mandatory Minimum Standards<small>Action 6 (PPT Anti-Abuse) + Action 14 (MAP)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-warn">3. Check Optional Provisions &amp; Reservations<small>Reservation by EITHER state blocks Article; BOTH must align options!</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">Synthesized MLI + Bilateral Text<small>Wait: MLI co-exists &amp; overrides conflicting clauses without replacing treaty!</small></div>
+  </div>
+</div>
+
                         <div class="section-subtitle">Multilateral Convention to Implement Tax Treaty Related Measures,
                             Covered Tax Agreements &amp; Ratification</div>
                     </div>
@@ -2352,9 +1422,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- MASTER INDIAN IMPLEMENTATION TABLE -->
-            <section id="sec-india-map" class="section-card">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-india-map" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Master Map</div>
                     <div class="section-title-wrap">
@@ -2468,9 +1537,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 7 of 9</span>
+        </div>
+    </div>
 
-            <!-- IN-TEXT ILLUSTRATIONS 1 & 2 -->
-            <section id="sec-illustrations" class="section-card">
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>In-Text Board Illustrations &mdash; Practical Application of t...</span>
+            <span>Ch 25 &bull; BEPS &amp; MLI</span>
+        </div>
+        <section id="sec-illustrations" class="section-card">
                 <div class="section-header">
                     <div class="section-number">Illustrations</div>
                     <div class="section-title-wrap">
@@ -2579,12 +1657,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 8 of 9</span>
+        </div>
+    </div>
 
-            <!-- ========================================================================= -->
-            <!-- MODULE 4: ICAI TEST YOUR KNOWLEDGE (TYK QUESTIONS 1 TO 6)                 -->
-            <!-- ========================================================================= -->
-
-            <section id="sec-tyk" class="section-card">
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>ICAI Test Your Knowledge (TYK) &mdash; Fully Solved Board Ques...</span>
+            <span>Ch 25 &bull; BEPS &amp; MLI</span>
+        </div>
+        <section id="sec-tyk" class="section-card">
                 <div class="section-header">
                     <div class="section-number">TYK 1 - 6</div>
                     <div class="section-title-wrap">
@@ -2745,8 +1829,8 @@
                                 incurs any expenditure by way of interest in respect of any debt issued by a
                                 non-resident Associated Enterprise (AE), the interest deductible under PGBP is capped
                                 at:
-                                $$\text{Maximum Deduction} = \min(\text{Actual Interest Paid to AE}, 30\% \text{ of
-                                EBITDA})$$
+                                <div class="formula-box">Maximum Deduction = min(Actual Interest Paid to AE, 30% of
+                                EBITDA)</div>
                                 Total interest paid/payable in excess of <strong>30% of EBITDA</strong> is
                                 <strong>disallowed</strong>.
                             </li>
@@ -2931,112 +2015,16 @@
                     </div>
                 </div>
             </section>
-
-            <!-- Bottom Navigation Bar -->
-            <nav class="bottom-nav">
-                <a href="transfer_pricing.html" class="nav-btn">
-                    <i class="fa-solid fa-arrow-left"></i>
-                    <div>
-                        <div class="nav-label">Previous Chapter</div>
-                        <div class="nav-title">Chapter 24: Transfer Pricing</div>
-                    </div>
-                </a>
-
-                <a href="../../notes/dtnotes.html" class="nav-btn" style="text-align: center;">
-                    <i class="fa-solid fa-list-check"></i>
-                    <div>
-                        <div class="nav-label">Master Index</div>
-                        <div class="nav-title">All Chapters</div>
-                    </div>
-                </a>
-
-                <a href="tax_treaties_interpretation.html" class="nav-btn" style="text-align: right;">
-                    <div>
-                        <div class="nav-label">Next Chapter</div>
-                        <div class="nav-title">Chapter 26: Tax Treaties &amp; MLI &rarr;</div>
-                    </div>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </nav>
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 9 of 9</span>
+        </div>
     </div>
-
-    <!-- Interactive Scripts -->
-    <script>
-        // Reading Progress Bar
-        window.addEventListener('scroll', function () {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            const progressBar = document.getElementById('scroll-progress-bar');
-            if (progressBar) {
-                progressBar.style.width = scrolled + '%';
-            }
-        });
-
-        // Toggle Solution Cards
-        function toggleSolution(id) {
-            const card = document.getElementById(id);
-            if (!card) return;
-            const btn = card.previousElementSibling;
-            if (card.style.display === 'block') {
-                card.style.display = 'none';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = '<i class="fa-solid fa-eye"></i> View Comprehensive Solution';
-                }
-            } else {
-                card.style.display = 'block';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = '<i class="fa-solid fa-eye-slash"></i> Hide Solution';
-                }
-            }
-        }
-
-        // Sidebar Search / Quick Find
-        const searchInput = document.getElementById('sidebar-search-input');
-        if (searchInput) {
-            searchInput.addEventListener('input', function (e) {
-                const term = e.target.value.toLowerCase().trim();
-                const items = document.querySelectorAll('.sidebar-nav .sidebar-item');
-                items.forEach(function (item) {
-                    const text = item.textContent.toLowerCase();
-                    if (text.includes(term)) {
-                        item.style.display = 'block';
-                    } else {
-                        item.style.display = 'none';
-                    }
-                });
-            });
-        }
-
-        // Scrollspy to Highlight Active Sidebar Link
-        window.addEventListener('DOMContentLoaded', function () {
-            const sections = document.querySelectorAll('section[id], div[id^="tyk-"]');
-            const navLinks = document.querySelectorAll('.sidebar-link');
-
-            window.addEventListener('scroll', function () {
-                let current = '';
-                const scrollPos = window.pageYOffset || document.documentElement.scrollTop;
-
-                sections.forEach(function (section) {
-                    const sectionTop = section.offsetTop - 120;
-                    const sectionHeight = section.offsetHeight;
-                    if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                if (current) {
-                    navLinks.forEach(function (link) {
-                        link.classList.remove('active');
-                        if (link.getAttribute('href') === '#' + current) {
-                            link.classList.add('active');
-                        }
-                    });
-                }
-            });
-        });
-    </script>
+    <div class="chapter-nav-row">
+        <a href="transfer_pricing.html" class="chapter-nav-btn">&larr; Prev: Ch 24 &bull; Transfer Pricing</a>
+        <a href="tax_treaties_interpretation.html" class="chapter-nav-btn">Next: Ch 26 &bull; Tax Treaty Interpretation &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
 
 </html>

@@ -4,1331 +4,146 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chapter 21: Non-Resident Taxation &amp; Special Regimes | CA Final DT Notes | Calcium Notes</title>
-
-    <!-- Meta tags for SEO -->
     <meta name="description"
         content="Master CA Final Direct Tax Chapter 21: Non-Resident Taxation, Residential Status under Section 6, Deemed Accrual under Section 9, Presumptive Taxation u/s 61, Special Regimes under Chapter XII (Sections 210, 211, 214, 215), Branch Conversion u/s 219, and TDS u/s 195.">
     <meta name="keywords"
         content="Non-Resident Taxation, Section 6, Residential Status, POEM, Significant Economic Presence, SEP, Section 9, Royalty, FTS, Section 61, Section 115A, Section 115AD, Section 115BBA, Section 195, AY 2025-26, AY 2026-27">
     <meta name="author" content="Calcium Notes">
+    <title>Chapter 21: Non-Resident Taxation &amp; Special Regimes | CA Final DT Notes | Calcium Notes</title>
     <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/DT/non_resident_taxation.html">
-
-    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
-    <!-- MathJax for KaTeX math formatting -->
+    <link rel="stylesheet" href="dt_book.css">
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-light: #3b82f6;
-            --primary-dark: #0f172a;
-            --accent: #d97706;
-            --accent-light: #fef3c7;
-            --danger: #dc2626;
-            --danger-light: #fee2e2;
-            --success: #16a34a;
-            --success-light: #dcfce7;
-            --info: #0284c7;
-            --info-light: #e0f2fe;
-            --warning: #ca8a04;
-            --warning-light: #fef9c3;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-500: #64748b;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --border-color: #e2e8f0;
-            --card-bg: #ffffff;
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-            --heading-one-color: #1e3a8a;
-            --subheading-one-color: #0284c7;
-            --text-black: #000000;
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: var(--font-sans);
-            background-color: var(--slate-50);
-            color: var(--slate-800);
-            line-height: 1.75;
-            font-size: 17px;
-            overflow-x: hidden;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-        #scroll-progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: rgba(226, 232, 240, 0.6);
-            z-index: 9999;
-            backdrop-filter: blur(2px);
-        }
-
-        #scroll-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-            border-radius: 0 2px 2px 0;
-            transition: width 0.1s linear;
-            box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-        }
-
-        /* Layout Structure */
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sidebar Styling */
-        .sidebar {
-            width: 330px;
-            background-color: #ffffff;
-            border-right: 1px solid var(--slate-200);
-            position: sticky;
-            top: 0;
-            height: 100vh;
-            overflow-y: auto;
-            display: flex;
-            flex-direction: column;
-            z-index: 100;
-            box-shadow: 2px 0 8px rgba(0, 0, 0, 0.02);
-        }
-
-        .sidebar-header {
-            padding: 20px;
-            border-bottom: 1px solid var(--slate-200);
-            background: #ffffff;
-        }
-
-        .sidebar-brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: var(--primary-dark);
-            margin-bottom: 15px;
-        }
-
-        .sidebar-logo {
-            width: 36px;
-            height: 36px;
-            background: linear-gradient(135deg, #1e3a8a, #0284c7);
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-weight: 700;
-            font-size: 18px;
-        }
-
-        .sidebar-title-box h3 {
-            font-family: var(--font-heading);
-            font-size: 16px;
-            font-weight: 700;
-            color: var(--primary-dark);
-            margin: 0;
-        }
-
-        .sidebar-title-box p {
-            font-size: 12px;
-            color: var(--slate-500);
-            margin: 0;
-        }
-
-        .sidebar-search {
-            position: relative;
-        }
-
-        .sidebar-search input {
-            width: 100%;
-            padding: 8px 12px 8px 34px;
-            border-radius: 6px;
-            border: 1px solid var(--slate-300);
-            font-size: 13px;
-            outline: none;
-            transition: all 0.2s;
-        }
-
-        .sidebar-search input:focus {
-            border-color: var(--primary-light);
-            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
-        }
-
-        .sidebar-search i {
-            position: absolute;
-            left: 11px;
-            top: 10px;
-            color: var(--slate-400);
-            font-size: 13px;
-        }
-
-        .sidebar-nav {
-            padding: 15px 12px;
-            list-style: none;
-            flex-grow: 1;
-        }
-
-        .sidebar-section-title {
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--slate-400);
-            padding: 10px 10px 4px 10px;
-        }
-
-        .sidebar-item {
-            margin-bottom: 2px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 8px 12px;
-            border-radius: 6px;
-            color: var(--slate-700);
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 500;
-            transition: all 0.15s ease;
-        }
-
-        .sidebar-link:hover {
-            background-color: var(--slate-100);
-            color: var(--primary);
-        }
-
-        .sidebar-link.active {
-            background-color: #eff6ff;
-            color: var(--primary);
-            font-weight: 600;
-        }
-
-        .sidebar-badge {
-            font-size: 10px;
-            font-weight: 600;
-            padding: 2px 6px;
-            border-radius: 4px;
-            background: var(--slate-200);
-            color: var(--slate-700);
-        }
-
-        .sidebar-link.active .sidebar-badge {
-            background: #bfdbfe;
-            color: #1e40af;
-        }
-
-        .sidebar-footer {
-            padding: 16px;
-            border-top: 1px solid var(--slate-200);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            font-size: 12px;
-            color: var(--slate-500);
-        }
-
-        .sidebar-footer a {
-            color: var(--primary-light);
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        /* Main Content Container */
-        .main-content {
-            flex-grow: 1;
-            padding: 40px 60px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        /* Chapter Header Banner */
-        .chapter-header {
-            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0369a1 100%);
-            border-radius: 16px;
-            padding: 40px;
-            color: #ffffff;
-            margin-bottom: 40px;
-            box-shadow: 0 10px 25px -5px rgba(3, 105, 161, 0.25);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .chapter-header::before {
-            content: '';
-            position: absolute;
-            top: -60px;
-            right: -60px;
-            width: 220px;
-            height: 220px;
-            border-radius: 50%;
-            background: radial-gradient(circle, rgba(56, 189, 248, 0.2) 0%, transparent 70%);
-        }
-
-        .chapter-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 12px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            background: rgba(255, 255, 255, 0.12);
-            padding: 6px 12px;
-            border-radius: 20px;
-            margin-bottom: 16px;
-            color: #7dd3fc;
-            backdrop-filter: blur(4px);
-        }
-
-        .chapter-title {
-            font-family: var(--font-heading);
-            font-size: 32px;
-            font-weight: 800;
-            line-height: 1.25;
-            margin-bottom: 12px;
-            color: #ffffff;
-        }
-
-        .chapter-desc {
-            font-size: 15px;
-            color: #cbd5e1;
-            max-width: 850px;
-            line-height: 1.6;
-            margin-bottom: 24px;
-        }
-
-        .chapter-meta-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            padding-top: 16px;
-            border-top: 1px solid rgba(255, 255, 255, 0.15);
-            font-size: 13px;
-        }
-
-        .meta-pill {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            color: #e2e8f0;
-        }
-
-        .meta-pill i {
-            color: #38bdf8;
-        }
-
-        /* Typography & Content Sections */
-        .content-section {
-            margin-bottom: 50px;
-            scroll-margin-top: 30px;
-        }
-
-        .section-header {
-            margin-bottom: 24px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid var(--slate-200);
-        }
-
-        .section-tag {
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--info);
-            display: block;
-            margin-bottom: 4px;
-        }
-
-        .section-header h2 {
-            font-family: var(--font-heading);
-            font-size: 24px;
-            font-weight: 700;
-            color: var(--slate-900);
-        }
-
-        .lead-text {
-            font-size: 16px;
-            color: var(--slate-600);
-            margin-bottom: 20px;
-            line-height: 1.7;
-        }
-
-        /* Cards & Containers */
-        .card {
-            background: #ffffff;
-            border-radius: 12px;
-            border: 1px solid var(--border-color);
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-            margin-bottom: 24px;
-            overflow: hidden;
-        }
-
-        .card-header {
-            padding: 16px 20px;
-            border-bottom: 1px solid var(--border-color);
-            background: var(--slate-50);
-            font-family: var(--font-heading);
-            font-weight: 600;
-        }
-
-        .card-body {
-            padding: 24px;
-        }
-
-        .border-primary {
-            border-color: #bfdbfe !important;
-        }
-
-        .border-warning {
-            border-color: #fde68a !important;
-        }
-
-        .border-danger {
-            border-color: #fecaca !important;
-        }
-
-        .border-success {
-            border-color: #bbf7d0 !important;
-        }
-
-        .border-info {
-            border-color: #bae6fd !important;
-        }
-
-        .bg-primary {
-            background-color: var(--primary) !important;
-            color: white !important;
-        }
-
-        .bg-dark {
-            background-color: var(--slate-900) !important;
-            color: white !important;
-        }
-
-        .bg-info {
-            background-color: var(--info) !important;
-            color: white !important;
-        }
-
-        .bg-warning {
-            background-color: #fef3c7 !important;
-            color: #92400e !important;
-        }
-
-        .bg-danger {
-            background-color: var(--danger) !important;
-            color: white !important;
-        }
-
-        .bg-success {
-            background-color: var(--success) !important;
-            color: white !important;
-        }
-
-        .bg-light {
-            background-color: var(--slate-50) !important;
-        }
-
-        /* Callout Boxes */
-        .callout {
-            padding: 18px 20px;
-            border-radius: 8px;
-            margin: 20px 0;
-            border-left: 4px solid var(--primary-light);
-            background: #eff6ff;
-            font-size: 14.5px;
-        }
-
-        .callout-info {
-            background-color: #f0f9ff;
-            border-left-color: #0284c7;
-            color: #0369a1;
-        }
-
-        .callout-warning {
-            background-color: #fefce8;
-            border-left-color: #ca8a04;
-            color: #854d0e;
-        }
-
-        .callout-danger {
-            background-color: #fef2f2;
-            border-left-color: #dc2626;
-            color: #991b1b;
-        }
-
-        .callout-success {
-            background-color: #f0fdf4;
-            border-left-color: #16a34a;
-            color: #166534;
-        }
-
-        /* Judicial & Case Law Boxes */
-        .judicial-box {
-            background: #f8fafc;
-            border: 1px solid #cbd5e1;
-            border-left: 4px solid #0369a1;
-            padding: 16px 20px;
-            border-radius: 8px;
-            margin: 18px 0;
-        }
-
-        .judicial-title {
-            font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 15px;
-            color: var(--slate-900);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 8px;
-        }
-
-        .judicial-text {
-            font-size: 14px;
-            color: var(--slate-700);
-            line-height: 1.6;
-        }
-
-        /* Formulas & Ratios */
-        .formula-box {
-            background: #ffffff;
-            border: 1px solid #e2e8f0;
-            padding: 18px;
-            border-radius: 10px;
-            margin: 16px 0;
-            text-align: center;
-            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
-        }
-
-        /* Tables */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 20px 0;
-            border-radius: 8px;
-            border: 1px solid var(--slate-200);
-        }
-
-        .table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 14px;
-            background: white;
-            text-align: left;
-        }
-
-        .table th,
-        .table td {
-            padding: 12px 14px;
-            border: 1px solid var(--slate-200);
-            vertical-align: top;
-        }
-
-        .table thead th {
-            background-color: var(--slate-800);
-            color: #ffffff;
-            font-weight: 600;
-            font-size: 13px;
-            letter-spacing: 0.02em;
-        }
-
-        .table-striped tbody tr:nth-of-type(odd) {
-            background-color: #f8fafc;
-        }
-
-        .table-hover tbody tr:hover {
-            background-color: #f1f5f9;
-        }
-
-        /* Badges */
-        .badge {
-            display: inline-block;
-            padding: 3px 8px;
-            font-size: 11px;
-            font-weight: 600;
-            border-radius: 4px;
-            text-transform: uppercase;
-            letter-spacing: 0.03em;
-        }
-
-        .badge-primary {
-            background: #dbeafe;
-            color: #1e40af;
-        }
-
-        .badge-danger {
-            background: #fee2e2;
-            color: #b91c1c;
-        }
-
-        .badge-warning {
-            background: #fef3c7;
-            color: #92400e;
-        }
-
-        .badge-success {
-            background: #dcfce7;
-            color: #15803d;
-        }
-
-        .badge-info {
-            background: #e0f2fe;
-            color: #0369a1;
-        }
-
-        .badge-secondary {
-            background: #f1f5f9;
-            color: #475569;
-        }
-
-        /* Lists */
-        .styled-list {
-            padding-left: 20px;
-            margin: 12px 0;
-        }
-
-        .styled-list li {
-            margin-bottom: 8px;
-            position: relative;
-        }
-
-        .styled-ol {
-            padding-left: 20px;
-            margin: 12px 0;
-        }
-
-        .styled-ol li {
-            margin-bottom: 8px;
-        }
-
-        /* Buttons & Solutions */
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 8px 16px;
-            border-radius: 6px;
-            font-size: 13px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.2s;
-            text-decoration: none;
-            border: none;
-        }
-
-        .btn-outline-primary {
-            background: transparent;
-            color: var(--primary-light);
-            border: 1px solid var(--primary-light);
-        }
-
-        .btn-outline-primary:hover {
-            background: var(--primary-light);
-            color: #ffffff;
-        }
-
-        .solution-box {
-            transition: all 0.3s ease;
-        }
-
-        /* Grid */
-        .row {
-            display: flex;
-            flex-wrap: wrap;
-            margin: 0 -12px;
-        }
-
-        .col-md-4,
-        .col-md-6,
-        .col-md-12,
-        .col-lg-4,
-        .col-lg-6 {
-            padding: 0 12px;
-            width: 100%;
-        }
-
-        @media (min-width: 768px) {
-            .col-md-4 {
-                width: 33.333333%;
-            }
-
-            .col-md-6 {
-                width: 50%;
-            }
-
-            .col-md-12 {
-                width: 100%;
-            }
-        }
-
-        @media (min-width: 992px) {
-            .col-lg-4 {
-                width: 33.333333%;
-            }
-
-            .col-lg-6 {
-                width: 50%;
-            }
-        }
-
-        /* Utilities */
-        .mb-0 {
-            margin-bottom: 0 !important;
-        }
-
-        .mb-1 {
-            margin-bottom: 4px !important;
-        }
-
-        .mb-2 {
-            margin-bottom: 8px !important;
-        }
-
-        .mb-3 {
-            margin-bottom: 12px !important;
-        }
-
-        .mb-4 {
-            margin-bottom: 20px !important;
-        }
-
-        .mt-2 {
-            margin-top: 8px !important;
-        }
-
-        .mt-3 {
-            margin-top: 12px !important;
-        }
-
-        .mt-4 {
-            margin-top: 20px !important;
-        }
-
-        .p-2 {
-            padding: 8px !important;
-        }
-
-        .p-3 {
-            padding: 16px !important;
-        }
-
-        .text-right {
-            text-align: right !important;
-        }
-
-        .text-center {
-            text-align: center !important;
-        }
-
-        .text-danger {
-            color: var(--danger) !important;
-        }
-
-        .text-success {
-            color: var(--success) !important;
-        }
-
-        .text-primary {
-            color: var(--primary-light) !important;
-        }
-
-        .text-dark {
-            color: var(--slate-900) !important;
-        }
-
-        .text-muted {
-            color: var(--slate-500) !important;
-        }
-
-        .font-weight-bold {
-            font-weight: 700 !important;
-        }
-
-        .small {
-            font-size: 13px !important;
-        }
-
-        /* Bottom Nav */
-        .bottom-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 24px 0;
-            margin-top: 50px;
-            border-top: 2px solid var(--slate-200);
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        .nav-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 12px 20px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 0.9rem;
-            text-decoration: none;
-            transition: all 0.2s;
-        }
-
-        .nav-btn.prev {
-            background-color: var(--slate-200);
-            color: var(--slate-800);
-        }
-
-        .nav-btn.prev:hover {
-            background-color: var(--slate-300);
-            transform: translateX(-3px);
-        }
-
-        .nav-btn.next {
-            background-color: #1e3a8a;
-            color: #ffffff;
-        }
-
-        .nav-btn.next:hover {
-            background-color: #1e40af;
-            transform: translateX(3px);
-        }
-
-        /* Responsive */
-        @media (max-width: 992px) {
-            .page-wrapper {
-                flex-direction: column;
-            }
-
-            .sidebar {
-                width: 100%;
-                height: auto;
-                position: relative;
-            }
-
-            .main-content {
-                padding: 24px 20px;
-            }
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
 </head>
 
 <body>
-    <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <a href="../../notes/dtnotes.html" class="sidebar-brand">
-                    <div class="sidebar-logo">CN</div>
-                    <div class="sidebar-title-box">
-                        <h3>Calcium Notes</h3>
-                        <p>CA Final Direct Tax Laws</p>
-                    </div>
-                </a>
-                <div class="sidebar-search">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="sidebar-search-input" placeholder="Search Chapter 21 (Ctrl+K)...">
-                </div>
-            </div>
-
-            <ul class="sidebar-nav">
-                <li class="sidebar-section-title">1. Residential Status &amp; Scope</li>
-                <li class="sidebar-item">
-                    <a href="#sec-2-72" class="sidebar-link active">
-                        <span>Non-Resident Definition</span>
-                        <span class="sidebar-badge">Sec 2(72)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-6" class="sidebar-link">
-                        <span>Residential Status Framework</span>
-                        <span class="sidebar-badge">Sec 6</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-6-1" class="sidebar-link">
-                        <span>Individuals: Basic Conditions</span>
-                        <span class="sidebar-badge">Sec 6(1)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-6-3" class="sidebar-link">
-                        <span>Indian Ship Crew &amp; Employment</span>
-                        <span class="sidebar-badge">Sec 6(3)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-6-5" class="sidebar-link">
-                        <span>120-Day Rule (Visiting Citizens/PIOs)</span>
-                        <span class="sidebar-badge">Sec 6(5)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-6-9" class="sidebar-link">
-                        <span>Status of HUF, Firms &amp; AOPs</span>
-                        <span class="sidebar-badge">Sec 6(9)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-6-10" class="sidebar-link">
-                        <span>Company Status &amp; POEM Rules</span>
-                        <span class="sidebar-badge">Sec 6(10)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-6-13" class="sidebar-link">
-                        <span>RNOR Status Conditions</span>
-                        <span class="sidebar-badge">Sec 6(13)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-5" class="sidebar-link">
-                        <span>Scope of Total Income</span>
-                        <span class="sidebar-badge">Sec 5</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-7" class="sidebar-link">
-                        <span>Deemed Receipts &amp; Dividends</span>
-                        <span class="sidebar-badge">Sec 7</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">2. Deemed Accrual &amp; Nexus</li>
-                <li class="sidebar-item">
-                    <a href="#sec-9" class="sidebar-link">
-                        <span>Deemed Accrual in India</span>
-                        <span class="sidebar-badge">Sec 9</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-9-2" class="sidebar-link">
-                        <span>Income Accruing Outside India</span>
-                        <span class="sidebar-badge">Sec 9(2)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-9-3" class="sidebar-link">
-                        <span>Salaries Deemed in India</span>
-                        <span class="sidebar-badge">Sec 9(3)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-9-4" class="sidebar-link">
-                        <span>Dividends Paid Outside India</span>
-                        <span class="sidebar-badge">Sec 9(4)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-9-5" class="sidebar-link">
-                        <span>Interest Income Nexus</span>
-                        <span class="sidebar-badge">Sec 9(5)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-9-6" class="sidebar-link">
-                        <span>Royalty Income &amp; Software</span>
-                        <span class="sidebar-badge">Sec 9(6)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-9-8" class="sidebar-link">
-                        <span>Gifts to Non-Residents</span>
-                        <span class="sidebar-badge">Sec 9(8)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-9-11" class="sidebar-link">
-                        <span>Royalty/FTS Territorial Nexus</span>
-                        <span class="sidebar-badge">Sec 9(11)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-exempt-nr" class="sidebar-link">
-                        <span>Exempt Income of Non-Residents</span>
-                        <span class="sidebar-badge">Sec 10-13</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">3. Presumptive &amp; Special Regimes</li>
-                <li class="sidebar-item">
-                    <a href="#sec-59" class="sidebar-link">
-                        <span>Royalty &amp; FTS with Indian PE</span>
-                        <span class="sidebar-badge">Sec 59</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-60" class="sidebar-link">
-                        <span>Head Office Expenditure (5% Cap)</span>
-                        <span class="sidebar-badge">Sec 60</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-61" class="sidebar-link">
-                        <span>Presumptive Taxation (Shipping/Air/Oil)</span>
-                        <span class="sidebar-badge">Sec 61</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-210" class="sidebar-link">
-                        <span>Taxation of FIIs / FPIs</span>
-                        <span class="sidebar-badge">Sec 210</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-211" class="sidebar-link">
-                        <span>Foreign Sportsmen &amp; Entertainers</span>
-                        <span class="sidebar-badge">Sec 211</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-214" class="sidebar-link">
-                        <span>NRI Investment Income &amp; LTCG</span>
-                        <span class="sidebar-badge">Sec 214</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-215" class="sidebar-link">
-                        <span>NRI Capital Gain Reinvestment</span>
-                        <span class="sidebar-badge">Sec 215</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-219" class="sidebar-link">
-                        <span>Branch Conversion to Subsidiary</span>
-                        <span class="sidebar-badge">Sec 219</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-220" class="sidebar-link">
-                        <span>First-Time Assessment Transition</span>
-                        <span class="sidebar-badge">Sec 220</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">4. Compliance &amp; Administration</li>
-                <li class="sidebar-item">
-                    <a href="#sec-306" class="sidebar-link">
-                        <span>Statutory Agent &amp; Rep. Assessee</span>
-                        <span class="sidebar-badge">Sec 306</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-434" class="sidebar-link">
-                        <span>Appeal on Non-Resident TDS</span>
-                        <span class="sidebar-badge">Sec 434</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-505" class="sidebar-link">
-                        <span>Liaison Office Annual Statements</span>
-                        <span class="sidebar-badge">Sec 505</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-506" class="sidebar-link">
-                        <span>Foreign Shareholding Information</span>
-                        <span class="sidebar-badge">Sec 506</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">5. Practical Application</li>
-                <li class="sidebar-item">
-                    <a href="#sec-tyk" class="sidebar-link">
-                        <span>ICAI TYK Questions (Q1 to Q10)</span>
-                        <span class="sidebar-badge">TYK 1-10</span>
-                    </a>
-                </li>
-            </ul>
-
-            <div class="sidebar-footer">
-                <span>AY 2025-26 &amp; AY 2026-27</span>
-                <a href="../../notes/dtnotes.html"><i class="fa-solid fa-list-check"></i> Index</a>
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="main-content">
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="non_resident_taxation_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="non_resident_taxation.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-            <!-- Header Hero Banner -->
-            <div class="chapter-header">
-                <div class="chapter-tag">
-                    <i class="fa-solid fa-globe"></i> CA Final Direct Tax Laws &bull; Module 4: International Taxation
-                </div>
-                <h1 class="chapter-title">Chapter 21: Non-Resident Taxation &amp; Special Regimes</h1>
-                <p class="chapter-desc">
-                    Exhaustive study notes covering residential status determination under Section 6 (basic conditions,
-                    continuous discharge certificate for ship crew, 120-day rule for visiting citizens/PIOs, deemed
-                    residency, and Place of Effective Management / POEM for foreign companies), scope of total income
-                    under Section 5, deemed accrual in India under Section 9 (Business Connection, Significant Economic
-                    Presence / SEP, software royalties, FTS territorial nexus), non-resident presumptive taxation under
-                    Section 61 (shipping, aircraft, oil exploration, turnkey power projects), special tax regimes under
-                    Chapter XII (FIIs/FPIs u/s 210, sportsmen/entertainers u/s 211, NRIs Chapter XII-A u/s 214-215),
-                    branch conversion u/s 219, withholding tax u/s 195, and liaison office reporting u/s 505 under the
-                    Income-tax Act, 2025 and Finance Act, 2026.
-                </p>
-                <div class="chapter-meta-bar">
-                    <div class="meta-pill"><i class="fa-solid fa-book-bookmark"></i> All 30 Cataloged Sections Fully
-                        Mapped</div>
-                    <div class="meta-pill"><i class="fa-solid fa-calendar-days"></i> Applicable for AY 2025-26 &amp; AY
-                        2026-27</div>
-                    <div class="meta-pill"><i class="fa-solid fa-scale-balanced"></i> Landmark Judicial Precedents
-                        (POEM, Software Royalty, Engineering Analysis)</div>
-                    <div class="meta-pill"><i class="fa-solid fa-graduation-cap"></i> 13 In-Text Illustrations + 10 ICAI
-                        TYK Questions</div>
-                </div>
-            </div>
-
-
-            <!-- ========================================== -->
-            <!-- SECTION 1: OVERVIEW & DEFINITION OF NON-RESIDENT -->
-            <!-- ========================================== -->
-            <section id="sec-2-72" class="content-section">
+        <h1 class="chapter-title">Chapter 21: Non-Resident Taxation &amp; Special Regimes</h1>
+        <div class="chapter-subtitle-book">Module 3 &bull; International Tax &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">Exhaustive study notes covering residential status determination under Section 6 (basic conditions, continuous discharge certificate for ship crew, 120-day rule for visiting citizens/PIOs, deemed residency, and Place of Effective Management / POEM for foreign companies), scope of total income under Section 5, deemed accrual in India under Section 9 (Business Connection, Significant Economic Presence / SEP, software royalties, FTS territorial nexus), non-resident presumptive taxation under Section 61 (shipping, aircraft, oil exploration, turnkey power projects), special tax regimes under Chapter XII (FIIs/FPIs u/s 210, sportsmen/entertainers u/s 211, NRIs Chapter XII-A u/s 214-215), branch conversion u/s 219, withholding tax u/s 195, and liaison office reporting u/s 505 under the Income-tax Act, 2025 and Finance Act, 2026.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Individual Residential Status Decision Ladder [Sec 6(1) &amp; Sec 6(1A)]</strong> <span class="sec-pill">182 / 60 / 120 Days & ROR/RNOR</span></li><li><strong>Non-Resident Presumptive Schemes Quick Matrix [44B / 44BB / 44BBA / 44BBB]</strong> <span class="sec-pill">7.5% | 10% | 5% | 10% Gross</span></li><li><strong>Non-Resident Dividend / Royalty / FTS Tax Rates [Sec 115A]</strong> <span class="sec-pill">20% Royalty/FTS (Amended!)</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (14 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-2-72" class="index-link">
+                    <span>Definition of Non-Resident &amp; Jurisdictional Principles</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-6" class="index-link">
+                    <span>Residential Status Determination Framework</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-7" class="index-link">
+                    <span>Scope of Total Income &amp; Deemed Receipts</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-9" class="index-link">
+                    <span>Income Deemed to Accrue or Arise in India &amp; Economic Nexus</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-exempt-nr" class="index-link">
+                    <span>Exempted Income of Non-Residents &amp; IFSC Concessions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-59" class="index-link">
+                    <span>Royalty &amp; FTS with Indian Permanent Establishment (PE)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-60" class="index-link">
+                    <span>Head Office Expenditure Deduction &bull; The 5% Cap</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-61" class="index-link">
+                    <span>Presumptive Taxation for Non-Residents (Shipping, Aircraft, Oil &amp; Turnkey)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-210" class="index-link">
+                    <span>Taxation of Foreign Institutional Investors (FII / FPI)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-211" class="index-link">
+                    <span>Taxation of Foreign Sportsmen, Sports Associations &amp; Entertainers</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-214" class="index-link">
+                    <span>Special Provisions for Non-Resident Indians (NRIs &bull; Chapter XII-A)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-219" class="index-link">
+                    <span>Branch Conversion into Indian Subsidiary &amp; First-Time Transition</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-306" class="index-link">
+                    <span>Withholding Tax, Statutory Agents &amp; Reporting Compliance</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>ICAI Test Your Knowledge (TYK Questions 1 to 10)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 11</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>Definition of Non-Resident &amp; Jurisdictional Principles</span>
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+        </div>
+        <section id="sec-2-72" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 2(72)</span>
@@ -1393,15 +208,34 @@
                     </ul>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 11</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 2: RESIDENTIAL STATUS [SECTION 6] -->
-            <!-- ========================================== -->
-            <section id="sec-6" class="content-section">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>Residential Status Determination Framework</span>
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+        </div>
+        <section id="sec-6" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 6</span>
                         <h2 class="section-title">Residential Status Determination Framework</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Individual Residential Status Decision Ladder [Sec 6(1) &amp; Sec 6(1A)]</span><span class="fc-sec-badge">182 / 60 / 120 Days & ROR/RNOR</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Did Individual Spend >= 182 Days in India (OR >= 60 Days + >= 365 Days in Prior 4 PYs)?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">BASIC CONDITION MET -> RESIDENT</span><br>Exc. Indian Citizen leaving for employment / Crew / Indian Origin visiting India (&gt;15L India-source income triggers <strong>120-day rule = RNOR</strong>!).<br><strong>Deemed Resident 6(1A):</strong> Indian Citizen (&gt;15L India income + Not liable to tax anywhere) = <strong>RNOR</strong>!</div>
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">ROR vs RNOR ADDITIONAL TESTS [6(6)]</span><br><strong>Resident in &lt; 2/10 PYs</strong> OR Stay <strong>&lt;= 729 days in 7 PYs</strong> &rarr; <strong>RNOR</strong>! (ROR taxed on Global Income; RNOR/NR taxed on Indian Income + Business controlled in India!).</div>
+    </div>
+  </div>
+</div>
+
                     </div>
                 </div>
 
@@ -1467,14 +301,14 @@
                         <div class="formula-title"><i class="fa-solid fa-calculator"></i> Statutory Basic Conditions
                             under Section 6(1)</div>
                         <div class="formula-content">
-                            $$\mathbf{Condition\ [A]:}\quad ext{Physical presence in India for } \ge \mathbf{182\ days}
-                            ext{ during the relevant tax year.}$$
+                            <div class="formula-box"><strong>Condition [A]:</strong> &nbsp;  Physical presence in India for &ge; <strong>182 days</strong>
+                            during the relevant tax year.</div>
                             <div
                                 style="text-align:center; font-weight:700; margin:8px 0; color:var(--accent); font-size:1.1rem;">
                                 — OR —</div>
-                            $$\mathbf{Condition\ [B]:}\quad ext{Physical presence in India for } \ge \mathbf{60\ days}
-                            ext{ in relevant tax year } \mathbf{AND} \ge \mathbf{365\ days} ext{ during 4 preceding tax
-                            years.}$$
+                            <div class="formula-box"><strong>Condition [B]:</strong> &nbsp;  Physical presence in India for &ge; <strong>60 days</strong>
+                            in relevant tax year <strong>AND</strong> &ge; <strong>365 days</strong> during 4 preceding tax
+                            years.</div>
                         </div>
                     </div>
 
@@ -1525,9 +359,9 @@
                                 to be <strong>EXCLUDED</strong> from his stay in India is:</p>
                             <div class="formula-box" style="margin:10px 0;">
                                 <div class="formula-content" style="font-size:0.95rem;">
-                                    $$\mathbf{Excluded\ Period} = ext{Date entered in Continuous Discharge Certificate
-                                    (CDC) for joining the ship}$$
-                                    $$ ext{through to the Date entered in the CDC for signing off from the ship.}$$
+                                    <div class="formula-box"><strong>Excluded Period</strong> = Date entered in Continuous Discharge Certificate
+                                    (CDC) for joining the ship</div>
+                                    <div class="formula-box">through to the Date entered in the CDC for signing off from the ship.</div>
                                 </div>
                             </div>
                             <p>Both the joining date and the sign-off date recorded in the Continuous Discharge
@@ -1559,18 +393,18 @@
                                 <tr>
                                     <td><strong>Up to ₹15,00,000</strong></td>
                                     <td>The 60-day limit in Condition [B] is extended to <strong>182 days</strong>.</td>
-                                    <td>Resident only if stay $\ge$ 182 days. (Ordinary Resident if conditions met).
+                                    <td>Resident only if stay &ge; 182 days. (Ordinary Resident if conditions met).
                                     </td>
                                 </tr>
                                 <tr>
                                     <td><strong>Exceeding ₹15,00,000</strong> (&gt; ₹15 Lakhs)</td>
                                     <td>The 60-day limit in Condition [B] is modified to <strong>120 days</strong>
-                                        (provided 4-year stay $\ge$ 365 days).</td>
+                                        (provided 4-year stay &ge; 365 days).</td>
                                     <td>
                                         <ul>
-                                            <li>If stay $\ge$ 182 days $
+                                            <li>If stay &ge; 182 days $
                                                 ightarrow$ Normal Resident (ROR/RNOR).</li>
-                                            <li>If stay $\ge$ 120 days but &lt; 182 days $
+                                            <li>If stay &ge; 120 days but &lt; 182 days $
                                                 ightarrow$ <strong>Deemed RNOR automatically</strong> under Section
                                                 6(13)(c).</li>
                                         </ul>
@@ -1643,7 +477,7 @@
                                     <td>If control and management is situated <strong>wholly outside India</strong>.
                                     </td>
                                     <td>HUF is <strong>RNOR</strong> if the Karta is a non-resident in 9 out of 10 prior
-                                        years OR stay of Karta $\le$ 729 days in 7 prior years.</td>
+                                        years OR stay of Karta &le; 729 days in 7 prior years.</td>
                                 </tr>
                                 <tr>
                                     <td><strong>Partnership Firm / LLP / AOP / BOI</strong></td>
@@ -1700,13 +534,13 @@
                         <div class="formula-title"><i class="fa-solid fa-check-double"></i> Four Mandatory Criteria for
                             ABOI Test</div>
                         <div class="formula-content" style="font-size:0.95rem; text-align:left;">
-                            $$\mathbf{1.\ Passive\ Income\ Test:}\quad ext{Passive income is } \le \mathbf{50\%} ext{ of
-                            total income.}$$
-                            $$\mathbf{2.\ Assets\ Test:}\quad ext{Value of assets situated in India is } < \mathbf{50\%}
-                                ext{ of total assets.}$$ $$\mathbf{3.\ Employees\ Test:}\quad ext{Number of employees
-                                situated/resident in India is } < \mathbf{50\%} ext{ of total employees.}$$
-                                $$\mathbf{4.\ Payroll\ Expense\ Test:}\quad ext{Payroll expense incurred on Indian
-                                employees is } < \mathbf{50\%} ext{ of total payroll expense.}$$ </div>
+                            <div class="formula-box"><strong>1. Passive Income Test:</strong> &nbsp;  Passive income is &le; <strong>50%</strong> of
+                            total income.</div>
+                            <div class="formula-box"><strong>2. Assets Test:</strong> &nbsp;  Value of assets situated in India is < <strong>50%</strong>
+                                of total assets.</div> <div class="formula-box"><strong>3. Employees Test:</strong> &nbsp;  Number of employees
+                                situated/resident in India is < <strong>50%</strong> of total employees.</div>
+                                <div class="formula-box"><strong>4. Payroll Expense Test:</strong> &nbsp;  Payroll expense incurred on Indian
+                                employees is < <strong>50%</strong> of total payroll expense.</div> </div>
                         </div>
 
                         <div class="grid-2" style="margin-top:1rem;">
@@ -1771,13 +605,13 @@
                                     </tr>
                                     <tr>
                                         <td><strong>Clause (b)</strong></td>
-                                        <td>Stay in India for $\le$ <strong>729 days</strong> during the <strong>7
+                                        <td>Stay in India for &le; <strong>729 days</strong> during the <strong>7
                                                 preceding tax years</strong>.</td>
                                     </tr>
                                     <tr>
                                         <td><strong>Clause (c)</strong></td>
                                         <td>Indian citizen / PIO visiting India whose total income (excl. foreign
-                                            sources) &gt; ₹15 Lakhs and stay is $\ge$ <strong>120 days but &lt; 182
+                                            sources) &gt; ₹15 Lakhs and stay is &ge; <strong>120 days but &lt; 182
                                                 days</strong>.</td>
                                     </tr>
                                     <tr>
@@ -1808,9 +642,8 @@
                                     &lt; 182 days. (Condition [A] NOT satisfied).</li>
                                 <li><strong>Condition [B] (60 days + 365 days):</strong>
                                     <ul>
-                                        <li>Stay in PY 2025-26 = 100 days ($\ge$ 60 days).</li>
-                                        <li>Stay in 4 preceding years (2021-22 to 2024-25) = $100 imes 4 = 400 ext{
-                                            days}$ ($\ge$ 365 days).</li>
+                                        <li>Stay in PY 2025-26 = 100 days (&ge; 60 days).</li>
+                                        <li>Stay in 4 preceding years (2021-22 to 2024-25) = 100 &times; 4 = 400 days (&ge; 365 days).</li>
                                         <li>KM is NOT an Indian citizen leaving for employment or crew of an Indian
                                             ship. Hence Condition [B] applies!</li>
                                         <li>Therefore, KM is a <strong>Resident</strong> under Section 6(1).</li>
@@ -1818,9 +651,9 @@
                                 </li>
                                 <li><strong>Ordinary Residence Test under Section 6(13):</strong>
                                     <ul>
-                                        <li>Preceding 7 years stay (2018-19 to 2024-25) = $100 imes 7 = 700 ext{ days}$.
+                                        <li>Preceding 7 years stay (2018-19 to 2024-25) = 100 &times; 7 = 700 days.
                                         </li>
-                                        <li>Since stay in 7 preceding years is 700 days (which is $\le$ 729 days), KM
+                                        <li>Since stay in 7 preceding years is 700 days (which is &le; 729 days), KM
                                             satisfies the condition in Section 6(13)(b).</li>
                                     </ul>
                                 </li>
@@ -1891,13 +724,13 @@
                             <p><strong>Step 1: Evaluation of Active Business Outside India (ABOI) Test:</strong></p>
                             <ul class="styled-list">
                                 <li><strong>Passive Income Criterion:</strong> Passive income = ₹25 Crores / ₹60 Crores
-                                    = $41.67\% \le 50\%$. <span class="badge-tag tag-success">Satisfied</span></li>
+                                    = 41.67% &le; 50%. <span class="badge-tag tag-success">Satisfied</span></li>
                                 <li><strong>Assets Criterion:</strong> Indian assets = ₹40 Crores / ₹120 Crores =
-                                    $33.33\% < 50\%$. <span class="badge-tag tag-success">Satisfied</span></li>
-                                <li><strong>Employees Criterion:</strong> Indian employees = 30 / 100 = $30\% < 50\%$.
+                                    33.33% < 50%. <span class="badge-tag tag-success">Satisfied</span></li>
+                                <li><strong>Employees Criterion:</strong> Indian employees = 30 / 100 = 30% < 50%.
                                         <span class="badge-tag tag-success">Satisfied</span></li>
-                                <li><strong>Payroll Criterion:</strong> Indian payroll = ₹4 Crores / ₹20 Crores = $20\%
-                                    < 50\%$. <span class="badge-tag tag-success">Satisfied</span>
+                                <li><strong>Payroll Criterion:</strong> Indian payroll = ₹4 Crores / ₹20 Crores = 20%
+                                    < 50%. <span class="badge-tag tag-success">Satisfied</span>
                                 </li>
                             </ul>
                             <p>Since all 4 criteria are satisfied, ABC Inc. is engaged in <strong>Active Business
@@ -1910,11 +743,18 @@
                         </div>
                     </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 11</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 3: SCOPE OF TOTAL INCOME & SECTION 7 -->
-            <!-- ========================================== -->
-            <section id="sec-7" class="content-section">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>Scope of Total Income &amp; Deemed Receipts</span>
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+        </div>
+        <section id="sec-7" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Sections 5 &amp; 7</span>
@@ -1998,12 +838,18 @@
                     </ul>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 11</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 4: INCOME DEEMED TO ACCRUE OR ARISE IN INDIA [SECTION 9] -->
-            <!-- ========================================== -->
-            <section id="sec-9" class="content-section">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>Income Deemed to Accrue or Arise in India &amp; Economic Nexus</span>
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+        </div>
+        <section id="sec-9" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 9</span>
@@ -2065,7 +911,7 @@
                             <div class="formula-title"><i class="fa-solid fa-receipt"></i> Condition [A]: Revenue
                                 Threshold</div>
                             <div class="formula-content" style="font-size:0.95rem; text-align:left;">
-                                $$\mathbf{Aggregate\ Payments} \ge \mathbf{₹2\ Crores}$$
+                                <div class="formula-box"><strong>Aggregate Payments</strong> &ge; <strong>₹2 Crores</strong></div>
                                 <p style="font-size:0.85rem; margin-top:8px; color:var(--slate-700);">Any transaction in
                                     goods, services, or property carried out by a non-resident with any person in India,
                                     including provision of download of data or software in India, where aggregate
@@ -2076,7 +922,7 @@
                             <div class="formula-title"><i class="fa-solid fa-users-viewfinder"></i> Condition [B]: User
                                 Base Threshold</div>
                             <div class="formula-content" style="font-size:0.95rem; text-align:left;">
-                                $$\mathbf{Indian\ Users} \ge \mathbf{3,00,000\ (3\ Lakhs)}$$
+                                <div class="formula-box"><strong>Indian Users</strong> &ge; <strong>3,00,000 (3 Lakhs)</strong></div>
                                 <p style="font-size:0.85rem; margin-top:8px; color:var(--slate-700);">Systematic and
                                     continuous soliciting of business activities or engaging in interaction with 3 lakh
                                     or more users in India through digital platforms, websites, apps, or social media
@@ -2582,22 +1428,22 @@
                                 <tbody>
                                     <tr>
                                         <td>Tax on Dividend (₹15,00,000 @ 20%)</td>
-                                        <td>$15,00,000 \times 20\%$</td>
+                                        <td>15,00,000 &times; 20%</td>
                                         <td style="text-align:right;">3,00,000</td>
                                     </tr>
                                     <tr>
                                         <td>Tax on Interest (₹8,00,000 @ 20%)</td>
-                                        <td>$8,00,000 \times 20\%$</td>
+                                        <td>8,00,000 &times; 20%</td>
                                         <td style="text-align:right;">1,60,000</td>
                                     </tr>
                                     <tr>
                                         <td>Tax on Royalty (₹25,00,000 @ 20%)</td>
-                                        <td>$25,00,000 \times 20\%$</td>
+                                        <td>25,00,000 &times; 20%</td>
                                         <td style="text-align:right;">5,00,000</td>
                                     </tr>
                                     <tr>
                                         <td>Tax on LTCG (₹10,00,000 @ 10%)</td>
-                                        <td>$10,00,000 \times 10\%$</td>
+                                        <td>10,00,000 &times; 10%</td>
                                         <td style="text-align:right;">1,00,000</td>
                                     </tr>
                                     <tr style="font-weight:600;">
@@ -2608,12 +1454,12 @@
                                     <tr>
                                         <td>Add: Surcharge (Foreign Co Total Income ₹58 Lakhs &gt; ₹1 Cr: NIL; Surcharge
                                             applies &gt; ₹1 Cr)</td>
-                                        <td>Income &le; ₹1 Crore $\rightarrow$ NIL Surcharge</td>
+                                        <td>Income &le; ₹1 Crore &rarr; NIL Surcharge</td>
                                         <td style="text-align:right;">NIL</td>
                                     </tr>
                                     <tr>
                                         <td>Add: Health and Education Cess @ 4%</td>
-                                        <td>$10,60,000 \times 4\%$</td>
+                                        <td>10,60,000 &times; 4%</td>
                                         <td style="text-align:right;">42,400</td>
                                     </tr>
                                     <tr style="background:#f1f5f9; font-weight:700;">
@@ -2629,11 +1475,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 11</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 5: EXEMPTED INCOME OF NON-RESIDENTS -->
-            <!-- ========================================== -->
-            <section id="sec-exempt-nr" class="content-section">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>Exempted Income of Non-Residents &amp; IFSC Concessions</span>
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+        </div>
+        <section id="sec-exempt-nr" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 10 / 11-13</span>
@@ -2701,16 +1554,24 @@
                     </div>
                 </div>
             </section>
-
-
-            <!-- ========================================== -->
-            <!-- SECTION 6: ROYALTY & FTS WITH INDIAN PE [SECTION 59] -->
-            <!-- ========================================== -->
-            <section id="sec-59" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-59" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 59</span>
                         <h2 class="section-title">Royalty &amp; FTS with Indian Permanent Establishment (PE)</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Non-Resident Dividend / Royalty / FTS Tax Rates [Sec 115A]</span><span class="fc-sec-badge">20% Royalty/FTS (Amended!)</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">What Category of Passive/Technical Income Did Non-Resident Earn From India?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">ROYALTY / FTS -> 20% (+SC+HEC)</span><br><strong>20% Flat</strong> (unless effectively connected to Indian PE &rarr; Taxed u/s 44DA net basis! Check Treaty Sec 90(2) lower rate 10%/15%!).</div>
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">DIVIDEND / INTEREST / 115BBA</span><br>&bull; Dividend: <strong>20%</strong> (IFSC: 10%)<br>&bull; Interest Forex loan: <strong>20%</strong> (5% / 4% / 9% IFSC bonds)<br>&bull; <strong>115BBA Foreign Sportsman/Entertainer:</strong> <strong>20%</strong> (No ITR u/s 115A/115BBA if TDS fully deducted!).</div>
+    </div>
+  </div>
+</div>
+
                     </div>
                 </div>
 
@@ -2760,11 +1621,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 11</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 7: HEAD OFFICE EXPENDITURE [SECTION 60] -->
-            <!-- ========================================== -->
-            <section id="sec-60" class="content-section">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>Head Office Expenditure Deduction &bull; The 5% Cap</span>
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+        </div>
+        <section id="sec-60" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 60</span>
@@ -2783,10 +1651,10 @@
                             at the <strong>LEAST</strong> of the following:</p>
                         <div class="formula-box" style="margin:12px 0;">
                             <div class="formula-content" style="font-size:1rem; text-align:left;">
-                                $$\mathbf{Allowable\ HO\ Expenditure} = \mathbf{MINIMUM}\ \text{of}:$$
-                                $$\text{(a) Actual Head Office Expenditure attributable to the Indian business; OR}$$
-                                $$\text{(b) An amount equal to } \mathbf{5\%} \text{ of the } \mathbf{Adjusted\ Total\
-                                Income}.$$
+                                <div class="formula-box"><strong>Allowable HO Expenditure</strong> = <strong>MINIMUM</strong> of:</div>
+                                <div class="formula-box">(a) Actual Head Office Expenditure attributable to the Indian business; OR</div>
+                                <div class="formula-box">(b) An amount equal to <strong>5%</strong> of the <strong>Adjusted Total\
+                                Income</strong>.</div>
                             </div>
                         </div>
                     </div>
@@ -2866,10 +1734,10 @@
                         <p>Lower of:</p>
                         <ol class="styled-list">
                             <li>Actual HO expenses attributable to Indian business = ₹25,00,000</li>
-                            <li>5% of Adjusted Total Income ($1,05,00,000 \times 5\%$) = <strong>₹5,25,000</strong></li>
+                            <li>5% of Adjusted Total Income (1,05,00,000 &times; 5%) = <strong>₹5,25,000</strong></li>
                         </ol>
                         <p>Therefore, allowable Head Office Expenditure = <strong>₹5,25,000</strong>. (Disallowed HO
-                            expenses = $25,00,000 - 5,25,000 = ₹19,75,000$).</p>
+                            expenses = 25,00,000 - 5,25,000 = ₹19,75,000).</p>
 
                         <p style="margin-top:1rem;"><strong>Step 3: Computation of Total Income:</strong></p>
                         <div class="table-responsive">
@@ -2921,16 +1789,36 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 11</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 8: PRESUMPTIVE TAXATION SCHEMES [SECTION 61] -->
-            <!-- ========================================== -->
-            <section id="sec-61" class="content-section">
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>Presumptive Taxation for Non-Residents (Shipping, Aircraft, Oi...</span>
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+        </div>
+        <section id="sec-61" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 61</span>
                         <h2 class="section-title">Presumptive Taxation for Non-Residents (Shipping, Aircraft, Oil &amp;
                             Turnkey)</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Non-Resident Presumptive Schemes Quick Matrix [44B / 44BB / 44BBA / 44BBB]</span><span class="fc-sec-badge">7.5% | 10% | 5% | 10% Gross</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">Sec 44B Shipping: 7.5%<small>Note Sec 172 Ad-hoc summary ship tax!</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">Sec 44BB Oil Exploration: 10%<small>Plant/machinery hire &amp; services</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">Sec 44BBA Aircraft: 5%<small>Carriage of passengers/cargo</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">Sec 44BBB Turnkey Power: 10%<small>Foreign Co only; can claim lower books w/ audit!</small></div>
+  </div>
+</div>
+
                     </div>
                 </div>
 
@@ -3082,7 +1970,7 @@
                                     </tr>
                                     <tr style="background:#f1f5f9; font-weight:700;">
                                         <td><strong>Deemed Profit u/s 61(1) @ 7.5%</strong></td>
-                                        <td>$2,75,00,000 \times 7.5\%$</td>
+                                        <td>2,75,00,000 &times; 7.5%</td>
                                         <td style="text-align:right; color:var(--success); font-size:1.05rem;">
                                             <strong>₹20,62,500</strong>
                                         </td>
@@ -3127,18 +2015,25 @@
                                 freight received in India) = ₹1,50,00,000.</li>
                             <li>Frankfurt to Paris flights collected in Paris = Excluded (no Indian nexus).</li>
                         </ul>
-                        <p><strong>Total Qualifying Receipts:</strong> $3,00,00,000 + 2,00,00,000 + 1,50,00,000 =
-                            \mathbf{₹6,50,00,000}$.</p>
-                        <p><strong>Deemed Business Profit u/s 61(2) @ 5%:</strong> $6,50,00,000 \times 5\% =
-                            \mathbf{₹32,50,000}$.</p>
+                        <p><strong>Total Qualifying Receipts:</strong> 3,00,00,000 + 2,00,00,000 + 1,50,00,000 =
+                            <strong>₹6,50,00,000</strong>.</p>
+                        <p><strong>Deemed Business Profit u/s 61(2) @ 5%:</strong> 6,50,00,000 &times; 5% =
+                            <strong>₹32,50,000</strong>.</p>
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 7 of 11</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 9: SPECIAL CHAPTER XII REGIMES -->
-            <!-- ========================================== -->
-            <section id="sec-210" class="content-section">
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>Taxation of Foreign Institutional Investors (FII / FPI)</span>
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+        </div>
+        <section id="sec-210" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 210</span>
@@ -3207,9 +2102,8 @@
                         (indexation benefit) are <strong>NOT APPLICABLE</strong>.</p>
                 </div>
             </section>
-
-            <!-- Section 211: Foreign Sportsmen & Entertainers -->
-            <section id="sec-211" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-211" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 211</span>
@@ -3305,14 +2199,14 @@
                         <ol class="styled-list">
                             <li>All 3 receipts (participation ₹25L, advertisement ₹15L, newspaper article ₹2L) fall
                                 squarely under Section 211.</li>
-                            <li><strong>Total Gross Income:</strong> $25,00,000 + 15,00,000 + 2,00,000 =
-                                \mathbf{₹42,00,000}$.</li>
+                            <li><strong>Total Gross Income:</strong> 25,00,000 + 15,00,000 + 2,00,000 =
+                                <strong>₹42,00,000</strong>.</li>
                             <li><strong>Deductions:</strong> Under Section 211(2), no deduction is allowable for
                                 travelling/coaching expenses of ₹6,00,000.</li>
                             <li><strong>Tax Rate:</strong> 20% on ₹42,00,000 = ₹8,40,000.</li>
                             <li><strong>Surcharge:</strong> Nil (income &le; ₹50 Lakhs).</li>
-                            <li><strong>Health and Education Cess @ 4%:</strong> $8,40,000 \times 4\% = ₹33,600$.</li>
-                            <li><strong>Total Tax Payable:</strong> $\mathbf{₹8,73,600}$.</li>
+                            <li><strong>Health and Education Cess @ 4%:</strong> 8,40,000 &times; 4% = ₹33,600.</li>
+                            <li><strong>Total Tax Payable:</strong> <strong>₹8,73,600</strong>.</li>
                         </ol>
                         <p><strong>Filing Requirement:</strong> Since all income is covered u/s 211 and if tax has been
                             deducted at source under Section 194E @ 20.8%, he is <strong>NOT required to furnish a
@@ -3335,17 +2229,17 @@
                         <p><strong>Statutory Analysis:</strong></p>
                         <ul class="styled-list">
                             <li>Match fees (₹30 Lakhs) and advertisement income (₹20 Lakhs) are taxable under
-                                <strong>Section 211 @ 20%</strong> ($50,00,000 \times 20\% = ₹10,00,000$).
+                                <strong>Section 211 @ 20%</strong> (50,00,000 &times; 20% = ₹10,00,000).
                             </li>
                             <li>Horse racing winning (₹5 Lakhs) is NOT covered by Section 211 (statutorily excluded). It
-                                is taxable under <strong>Section 115BB @ 30%</strong> ($5,00,000 \times 30\% =
-                                ₹1,50,000$).</li>
-                            <li><strong>Base Tax:</strong> $10,00,000 + 1,50,000 = ₹11,50,000$.</li>
+                                is taxable under <strong>Section 115BB @ 30%</strong> (5,00,000 &times; 30% =
+                                ₹1,50,000).</li>
+                            <li><strong>Base Tax:</strong> 10,00,000 + 1,50,000 = ₹11,50,000.</li>
                             <li><strong>Add: Surcharge:</strong> Total income = ₹55 Lakhs (&gt; ₹50 Lakhs but &le; ₹1
-                                Crore) $\rightarrow$ Surcharge @ 10% = ₹1,15,000.</li>
+                                Crore) &rarr; Surcharge @ 10% = ₹1,15,000.</li>
                             <li><strong>Tax + Surcharge:</strong> ₹12,65,000.</li>
-                            <li><strong>Add: HEC @ 4%:</strong> $12,65,000 \times 4\% = ₹50,600$.</li>
-                            <li><strong>Total Tax Liability:</strong> $\mathbf{₹13,15,600}$.</li>
+                            <li><strong>Add: HEC @ 4%:</strong> 12,65,000 &times; 4% = ₹50,600.</li>
+                            <li><strong>Total Tax Liability:</strong> <strong>₹13,15,600</strong>.</li>
                             <li><strong>Return Filing:</strong> Because he has horse racing income, he CANNOT avail
                                 exemption from filing return and <strong>MUST file ITR under Section 139(1)</strong>.
                             </li>
@@ -3353,9 +2247,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 8 of 11</span>
+        </div>
+    </div>
 
-            <!-- Sections 214 & 215: NRI Chapter XII-A -->
-            <section id="sec-214" class="content-section">
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>Special Provisions for Non-Resident Indians (NRIs &bull; Chapt...</span>
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+        </div>
+        <section id="sec-214" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Sections 214 &amp; 215</span>
@@ -3412,8 +2315,8 @@
                         <div class="formula-title"><i class="fa-solid fa-scale-balanced"></i> Reinvestment Exemption
                             Formula u/s 215</div>
                         <div class="formula-content">
-                            $$\mathbf{Exemption\ Amount} = \mathbf{Capital\ Gain} \times \frac{\mathbf{Cost\ of\ New\
-                            Specified\ Asset}}{\mathbf{Net\ Consideration}}$$
+                            <div class="formula-box"><strong>Exemption Amount</strong> = <strong>Capital Gain</strong> &times; <span class="formula-frac"><span class="formula-num"><strong>Cost of New\
+                            Specified Asset</strong></span><span class="formula-den"><strong>Net Consideration</strong></span></span></div>
                         </div>
                     </div>
 
@@ -3516,10 +2419,10 @@
                         Formula</button>
                     <div id="sol-ill-12" class="solution-card">
                         <p><strong>Application of Section 215 (Sec 115F):</strong></p>
-                        $$\mathbf{Exemption} = \text{LTCG} \times \frac{\text{Cost of New Asset}}{\text{Net
-                        Consideration}} = 20,00,000 \times \frac{30,00,000}{50,00,000} = \mathbf{₹12,00,000}$$
-                        <p><strong>Taxable Long-Term Capital Gains:</strong> $20,00,000 - 12,00,000 =
-                            \mathbf{₹8,00,000}$. Taxable @ 12.5% u/s 214.</p>
+                        <div class="formula-box"><strong>Exemption</strong> = LTCG &times; <span class="formula-frac"><span class="formula-num">Cost of New Asset</span><span class="formula-den">Net
+                        Consideration</span></span> = 20,00,000 &times; <span class="formula-frac"><span class="formula-num">30,00,000</span><span class="formula-den">50,00,000</span></span> = <strong>₹12,00,000</strong></div>
+                        <p><strong>Taxable Long-Term Capital Gains:</strong> 20,00,000 - 12,00,000 =
+                            <strong>₹8,00,000</strong>. Taxable @ 12.5% u/s 214.</p>
                     </div>
                 </div>
 
@@ -3544,9 +2447,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- Sections 219 & 220: Branch Conversion & Transition -->
-            <section id="sec-219" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-219" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Sections 219 &amp; 220</span>
@@ -3590,11 +2492,18 @@
                     </ol>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 9 of 11</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 10: ADMINISTRATION, WITHHOLDING & REPORTING -->
-            <!-- ========================================== -->
-            <section id="sec-306" class="content-section">
+    <div class="book-page" id="page-10">
+        <div class="book-header">
+            <span>Withholding Tax, Statutory Agents &amp; Reporting Compliance</span>
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+        </div>
+        <section id="sec-306" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Sections 306, 434, 505 &amp; 506</span>
@@ -3681,12 +2590,18 @@
                         Failure to furnish information attracts stringent financial penalties under Section 271GA.</p>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 10 of 11</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 11: TEST YOUR KNOWLEDGE (TYK 1 TO 10) -->
-            <!-- ========================================== -->
-            <section id="sec-tyk" class="content-section">
+    <div class="book-page" id="page-11">
+        <div class="book-header">
+            <span>ICAI Test Your Knowledge (TYK Questions 1 to 10)</span>
+            <span>Ch 21 &bull; Non-Resident Taxation</span>
+        </div>
+        <section id="sec-tyk" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Practical Application</span>
@@ -3738,7 +2653,7 @@
                             <li><strong>Stay in India:</strong> 12th June 2026 to 31st March 2027 = 19 (June) + 31
                                 (July) + 31 (Aug) + 30 (Sept) + 31 (Oct) + 30 (Nov) + 31 (Dec) + 31 (Jan) + 28 (Feb) +
                                 31 (March) = <strong>293 days</strong>.</li>
-                            <li>Since his stay in India is $\ge$ 182 days, he is a <strong>Resident in India</strong>
+                            <li>Since his stay in India is &ge; 182 days, he is a <strong>Resident in India</strong>
                                 under Section 6(1).</li>
                             <li><strong>Ordinary Residence Test u/s 6(13):</strong> Peeyush was a non-resident in all
                                 the 10 preceding tax years (having lived in UK for 20 years). Under Section 6(13)(a), an
@@ -3934,7 +2849,7 @@
                                 dividend or capital gains and does <strong>NOT constitute a business or profession
                                     carried on by Mr. A in India</strong>.</li>
                         </ol>
-                        <p><strong>Conclusion:</strong> The interest of ₹1,00,000 ($10,00,000 \times 10\%$) received by
+                        <p><strong>Conclusion:</strong> The interest of ₹1,00,000 (10,00,000 &times; 10%) received by
                             Mr. B in New York is <strong>NOT deemed to accrue or arise in India</strong> and is
                             therefore <strong>NOT taxable in India in the hands of Mr. B</strong>.</p>
                     </div>
@@ -4076,16 +2991,16 @@
                             <li>July 2026: 31 days</li>
                             <li>August 2026: 31 days</li>
                             <li>September 2026: 29 days (1st Sept to 29th Sept)</li>
-                            <li><strong>Total Stay:</strong> $14 + 31 + 31 + 29 = \mathbf{105\ days}$.</li>
+                            <li><strong>Total Stay:</strong> 14 + 31 + 31 + 29 = <strong>105 days</strong>.</li>
                         </ul>
                         <p><strong>Application of Basic Conditions u/s 6(1):</strong></p>
                         <ol class="styled-list">
-                            <li>Condition [A] requires $\ge$ 182 days. (105 days &lt; 182 days $\rightarrow$ NOT
+                            <li>Condition [A] requires &ge; 182 days. (105 days &lt; 182 days &rarr; NOT
                                 satisfied).</li>
-                            <li>Condition [B] requires $\ge$ 60 days in current year AND $\ge$ 365 days in 4 preceding
-                                years. While stay in current year is 105 days ($\ge$ 60 days), he came to India
+                            <li>Condition [B] requires &ge; 60 days in current year AND &ge; 365 days in 4 preceding
+                                years. While stay in current year is 105 days (&ge; 60 days), he came to India
                                 <strong>for the first time</strong>, so stay in 4 preceding years is 0 days (&lt; 365
-                                days $\rightarrow$ NOT satisfied).
+                                days &rarr; NOT satisfied).
                             </li>
                         </ol>
                         <p><strong>Conclusion:</strong> Mr. Z is a <strong>Non-Resident</strong> in India for the tax
@@ -4147,11 +3062,11 @@
                                 ₹1,20,00,000 + Item 2: ₹1,50,00,000) = ₹2,70,00,000.</li>
                             <li>Amounts received in India for carriage embarking outside India (Item 3: ₹80,00,000 +
                                 Item 4: ₹40,00,000) = ₹1,20,00,000.</li>
-                            <li><strong>Total Gross Receipts Base:</strong> $2,70,00,000 + 1,20,00,000 =
-                                \mathbf{₹3,90,00,000}$.</li>
+                            <li><strong>Total Gross Receipts Base:</strong> 2,70,00,000 + 1,20,00,000 =
+                                <strong>₹3,90,00,000</strong>.</li>
                         </ul>
                         <p><strong>Deemed Business Profits u/s 61(2) @ 5%:</strong></p>
-                        $$\mathbf{Taxable\ Income} = 3,90,00,000 \times 5\% = \mathbf{₹19,50,000}$$
+                        <div class="formula-box"><strong>Taxable Income</strong> = 3,90,00,000 &times; 5% = <strong>₹19,50,000</strong></div>
                         <p><em>(Actual expenses of ₹45,00,000 are completely ignored under presumptive taxation).</em>
                         </p>
                     </div>
@@ -4266,7 +3181,7 @@
                         <p><strong>Evaluation of Active Business Outside India (ABOI) Criteria:</strong></p>
                         <ol class="styled-list">
                             <li><strong>Passive Income Criterion:</strong> Passive income (₹32 Cr) / Total income (₹80
-                                Cr) = <strong>40%</strong> ($\le$ 50%). <span class="badge-tag tag-success">Condition 1
+                                Cr) = <strong>40%</strong> (&le; 50%). <span class="badge-tag tag-success">Condition 1
                                     Satisfied</span></li>
                             <li><strong>Assets Criterion:</strong> Indian assets (₹18 Cr) / Total assets (₹60 Cr) =
                                 <strong>30%</strong> (&lt; 50%). <span class="badge-tag tag-success">Condition 2
@@ -4382,22 +3297,22 @@
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td>Tax on Dividend &amp; Interest ($23,52,000 \times 20\%$)</td>
+                                        <td>Tax on Dividend &amp; Interest (23,52,000 &times; 20%)</td>
                                         <td>20%</td>
                                         <td style="text-align:right;">4,70,400</td>
                                     </tr>
                                     <tr>
-                                        <td>Tax on LTCG on Bonds ($15,00,000 \times 12.5\%$)</td>
+                                        <td>Tax on LTCG on Bonds (15,00,000 &times; 12.5%)</td>
                                         <td>12.5%</td>
                                         <td style="text-align:right;">1,87,500</td>
                                     </tr>
                                     <tr>
-                                        <td>Tax on STT-paid STCG of E Ltd. ($4,60,000 \times 20\%$)</td>
+                                        <td>Tax on STT-paid STCG of E Ltd. (4,60,000 &times; 20%)</td>
                                         <td>20%</td>
                                         <td style="text-align:right;">92,000</td>
                                     </tr>
                                     <tr>
-                                        <td>Tax on Unlisted STCG of M Ltd. ($4,68,000 \times 30\%$)</td>
+                                        <td>Tax on Unlisted STCG of M Ltd. (4,68,000 &times; 30%)</td>
                                         <td>30%</td>
                                         <td style="text-align:right;">1,40,400</td>
                                     </tr>
@@ -4411,7 +3326,7 @@
                                         <td style="text-align:right;">NIL</td>
                                     </tr>
                                     <tr>
-                                        <td colspan="2">Add: Health and Education Cess @ 4% ($8,90,300 \times 4\%$)</td>
+                                        <td colspan="2">Add: Health and Education Cess @ 4% (8,90,300 &times; 4%)</td>
                                         <td style="text-align:right;">35,612</td>
                                     </tr>
                                     <tr style="font-weight:600;">
@@ -4430,128 +3345,16 @@
                     </div>
                 </div>
             </section>
-
-
-            <!-- ========================================== -->
-            <!-- CHAPTER BOTTOM NAVIGATION -->
-            <!-- ========================================== -->
-            <div class="bottom-nav">
-                <a href="tax_audit.html" class="nav-btn prev-btn">
-                    <i class="fa-solid fa-arrow-left"></i>
-                    <div>
-                        <div class="nav-label">Previous Chapter</div>
-                        <div class="nav-title">Chapter 20: Tax Audit &amp; Ethical Compliances</div>
-                    </div>
-                </a>
-                <a href="../../notes/dtnotes.html" class="nav-btn index-btn">
-                    <i class="fa-solid fa-list"></i>
-                    <div>
-                        <div class="nav-label">Master Index</div>
-                        <div class="nav-title">All DT Chapters</div>
-                    </div>
-                </a>
-                <a href="double_taxation_relief.html" class="nav-btn next-btn">
-                    <div>
-                        <div class="nav-label">Next Chapter</div>
-                        <div class="nav-title">Chapter 22: Double Taxation Relief (DTAA)</div>
-                    </div>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </div>
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 11 of 11</span>
+        </div>
     </div>
-
-    <!-- Back to Top Floating Button -->
-    <button id="back-to-top" title="Go to top"
-        style="display:none; position:fixed; bottom:30px; right:30px; width:45px; height:45px; border-radius:50%; background:var(--primary); color:#fff; border:none; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,0.2); z-index:999; align-items:center; justify-content:center; font-size:1.1rem;">
-        <i class="fa-solid fa-arrow-up"></i>
-    </button>
-
-    <!-- JavaScript Interactions -->
-    <script>
-        // Reading Progress Bar
-        window.addEventListener('scroll', function () {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            const progressBar = document.getElementById('scroll-progress-bar');
-            if (progressBar) {
-                progressBar.style.width = scrolled + '%';
-            }
-
-            // Back to top visibility
-            const backToTop = document.getElementById('back-to-top');
-            if (backToTop) {
-                if (winScroll > 300) {
-                    backToTop.style.display = 'flex';
-                } else {
-                    backToTop.style.display = 'none';
-                }
-            }
-        });
-
-        // Back to top click
-        document.getElementById('back-to-top')?.addEventListener('click', function () {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-
-        // Solution Toggle Function
-        function toggleSolution(id) {
-            const el = document.getElementById(id);
-            if (!el) return;
-            const btn = el.previousElementSibling;
-            if (el.style.display === 'block') {
-                el.style.display = 'none';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = btn.innerHTML.replace('Hide', 'View');
-                }
-            } else {
-                el.style.display = 'block';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = btn.innerHTML.replace('View', 'Hide');
-                }
-            }
-        }
-
-        // Live Sidebar Search Filter
-        const searchInput = document.getElementById('sidebar-search-input');
-        if (searchInput) {
-            searchInput.addEventListener('input', function () {
-                const term = this.value.toLowerCase().trim();
-                const items = document.querySelectorAll('.sidebar-nav .sidebar-item');
-                items.forEach(item => {
-                    const text = item.textContent.toLowerCase();
-                    if (text.includes(term)) {
-                        item.style.display = 'block';
-                    } else {
-                        item.style.display = 'none';
-                    }
-                });
-            });
-        }
-
-        // Scrollspy for active link
-        window.addEventListener('DOMContentLoaded', () => {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const id = entry.target.getAttribute('id');
-                        document.querySelectorAll('.sidebar-link').forEach(link => {
-                            if (link.getAttribute('href') === '#' + id) {
-                                link.classList.add('active');
-                            } else {
-                                link.classList.remove('active');
-                            }
-                        });
-                    }
-                });
-            }, { rootMargin: '-20% 0px -70% 0px' });
-
-            document.querySelectorAll('section[id], div[id^="sec-"]').forEach(section => {
-                observer.observe(section);
-            });
-        });
-    </script>
+    <div class="chapter-nav-row">
+        <a href="tax_audit.html" class="chapter-nav-btn">&larr; Prev: Ch 20 &bull; Tax Audit (44AB &amp; 3CD)</a>
+        <a href="double_taxation_relief.html" class="chapter-nav-btn">Next: Ch 22 &bull; Double Taxation Relief &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
 
 </html>

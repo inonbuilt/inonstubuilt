@@ -4,1164 +4,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chapter 23: Board for Advance Rulings (BAR) | CA Final DT Notes | Calcium Notes</title>
-
-    <!-- Meta tags for SEO -->
     <meta name="description"
         content="Master CA Final Direct Tax Chapter 23: Board for Advance Rulings (BAR) under Sections 380 to 389 of Income-tax Act, 2025. Covers constitution of BAR, eligible applicants, fees, grounds of rejection, fraud/misrepresentation, powers under CPC, and appeals to High Court.">
     <meta name="keywords"
         content="Board for Advance Rulings, BAR, Advance Ruling, Section 380, Section 381, Section 383, Section 384, Section 386, Section 389, High Court Appeal, AY 2025-26, AY 2026-27">
     <meta name="author" content="Calcium Notes">
+    <title>Chapter 23: Board for Advance Rulings (BAR) | CA Final DT Notes | Calcium Notes</title>
     <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/DT/advance_rulings.html">
-
-    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
-    <!-- MathJax for KaTeX math formatting -->
+    <link rel="stylesheet" href="dt_book.css">
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-light: #3b82f6;
-            --primary-dark: #0f172a;
-            --accent: #d97706;
-            --accent-light: #fef3c7;
-            --danger: #dc2626;
-            --danger-light: #fee2e2;
-            --success: #16a34a;
-            --success-light: #dcfce7;
-            --info: #0284c7;
-            --info-light: #e0f2fe;
-            --warning: #ca8a04;
-            --warning-light: #fef9c3;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-500: #64748b;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --border-color: #e2e8f0;
-            --card-bg: #ffffff;
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-            --heading-one-color: #1e3a8a;
-            --subheading-one-color: #0284c7;
-            --text-black: #000000;
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: var(--font-sans);
-            background-color: var(--slate-50);
-            color: var(--slate-800);
-            line-height: 1.68;
-            font-size: 15.5px;
-            overflow-x: hidden;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-        #scroll-progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: rgba(226, 232, 240, 0.6);
-            z-index: 9999;
-            backdrop-filter: blur(2px);
-        }
-
-        #scroll-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-            border-radius: 0 2px 2px 0;
-            transition: width 0.1s linear;
-            box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-        }
-
-        /* Layout Structure */
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sidebar Styling */
-        .sidebar {
-            width: 310px;
-            background-color: #ffffff;
-            border-right: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
-            height: 100vh;
-            overflow-y: auto;
-            flex-shrink: 0;
-            display: flex;
-            flex-direction: column;
-            z-index: 50;
-        }
-
-        .sidebar-header {
-            padding: 20px;
-            border-bottom: 1px solid var(--border-color);
-            background: linear-gradient(180deg, #ffffff 0%, var(--slate-50) 100%);
-        }
-
-        .sidebar-brand {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 800;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-        }
-
-        .sidebar-brand span {
-            color: var(--accent);
-        }
-
-        .sidebar-search {
-            padding: 12px 20px;
-            border-bottom: 1px solid var(--border-color);
-            background-color: var(--slate-50);
-        }
-
-        .sidebar-search-box {
-            position: relative;
-        }
-
-        .sidebar-search-box input {
-            width: 100%;
-            padding: 8px 12px 8px 34px;
-            border: 1px solid var(--slate-200);
-            border-radius: 6px;
-            font-size: 13px;
-            outline: none;
-            transition: border-color 0.2s, box-shadow 0.2s;
-            background: #fff;
-        }
-
-        .sidebar-search-box input:focus {
-            border-color: var(--primary-light);
-            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
-        }
-
-        .sidebar-search-box i {
-            position: absolute;
-            left: 11px;
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--slate-400);
-            font-size: 13px;
-        }
-
-        .sidebar-nav {
-            list-style: none;
-            padding: 12px 0;
-            flex-grow: 1;
-        }
-
-        .sidebar-section-title {
-            padding: 12px 20px 6px 20px;
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--slate-400);
-        }
-
-        .sidebar-item {
-            margin-bottom: 2px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 8px 20px;
-            color: var(--slate-600);
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 500;
-            transition: all 0.15s ease;
-            border-left: 3px solid transparent;
-        }
-
-        .sidebar-link:hover {
-            color: var(--primary);
-            background-color: var(--slate-50);
-        }
-
-        .sidebar-link.active {
-            color: var(--primary);
-            background-color: #eff6ff;
-            border-left-color: var(--primary);
-            font-weight: 600;
-        }
-
-        .sidebar-badge {
-            font-size: 10.5px;
-            padding: 2px 7px;
-            border-radius: 10px;
-            background-color: var(--slate-100);
-            color: var(--slate-500);
-            font-weight: 600;
-        }
-
-        .sidebar-link.active .sidebar-badge {
-            background-color: #dbeafe;
-            color: var(--primary);
-        }
-
-        .sidebar-footer {
-            padding: 16px 20px;
-            border-top: 1px solid var(--border-color);
-            background-color: var(--slate-50);
-            font-size: 12px;
-            color: var(--slate-500);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .sidebar-footer a {
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        /* Main Content Area */
-        .main-content {
-            flex-grow: 1;
-            padding: 40px;
-            max-width: 1080px;
-            margin: 0 auto;
-        }
-
-        /* Hero Banner */
-        .chapter-header {
-            margin-bottom: 35px;
-            padding-bottom: 25px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .chapter-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 12px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--primary);
-            background-color: #eff6ff;
-            padding: 5px 12px;
-            border-radius: 20px;
-            margin-bottom: 12px;
-        }
-
-        .chapter-title {
-            font-family: var(--font-heading);
-            font-size: 2.25rem;
-            font-weight: 800;
-            color: var(--slate-900);
-            line-height: 1.25;
-            margin-bottom: 12px;
-        }
-
-        .chapter-desc {
-            font-size: 16px;
-            color: var(--slate-600);
-            max-width: 860px;
-            line-height: 1.6;
-        }
-
-        .chapter-meta-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            margin-top: 18px;
-            padding-top: 16px;
-            border-top: 1px dashed var(--slate-200);
-            font-size: 13px;
-            color: var(--slate-500);
-        }
-
-        .meta-pill {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            background: #fff;
-            padding: 4px 10px;
-            border-radius: 6px;
-            border: 1px solid var(--slate-200);
-        }
-
-        .meta-pill i {
-            color: var(--primary-light);
-        }
-
-        /* Content Sections */
-        .content-section {
-            margin-bottom: 50px;
-            scroll-margin-top: 30px;
-        }
-
-        .section-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 20px;
-            padding-bottom: 12px;
-            border-bottom: 2px solid var(--slate-200);
-        }
-
-        .section-title-wrap {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .section-badge {
-            font-family: var(--font-mono);
-            font-size: 13px;
-            font-weight: 600;
-            background-color: var(--primary);
-            color: #ffffff;
-            padding: 4px 10px;
-            border-radius: 6px;
-            letter-spacing: 0.02em;
-        }
-
-        .section-title {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--slate-900);
-        }
-
-        .section-nav-pills {
-            display: flex;
-            gap: 8px;
-        }
-
-        .nav-pill {
-            font-size: 12px;
-            padding: 4px 10px;
-            border-radius: 20px;
-            background: var(--slate-100);
-            color: var(--slate-600);
-            font-weight: 500;
-        }
-
-        .nav-pill.active {
-            background: var(--primary-light);
-            color: #fff;
-        }
-
-        /* Statutory & Theory Cards */
-        .statutory-box {
-            background-color: #ffffff;
-            border: 1px solid #bfdbfe;
-            border-left: 5px solid var(--primary-light);
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 24px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-        }
-
-        .statutory-box-header {
-            font-family: var(--font-heading);
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 12px;
-        }
-
-        .statutory-box-body p {
-            color: var(--slate-700);
-            margin-bottom: 10px;
-        }
-
-        .statutory-box-body p:last-child {
-            margin-bottom: 0;
-        }
-
-        .theory-card {
-            background-color: #ffffff;
-            border: 1px solid var(--border-color);
-            border-radius: 10px;
-            padding: 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-        }
-
-        .theory-title {
-            font-family: var(--font-heading);
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--slate-900);
-            margin-bottom: 14px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .theory-title i {
-            color: var(--primary-light);
-        }
-
-        /* Callouts */
-        .callout {
-            border-radius: 8px;
-            padding: 16px 20px;
-            margin: 18px 0;
-            font-size: 14.5px;
-            line-height: 1.6;
-        }
-
-        .callout-header {
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 6px;
-        }
-
-        .callout-info {
-            background-color: var(--info-light);
-            border-left: 4px solid var(--info);
-            color: #0369a1;
-        }
-
-        .callout-warning {
-            background-color: var(--warning-light);
-            border-left: 4px solid var(--warning);
-            color: #854d0e;
-        }
-
-        .callout-danger {
-            background-color: var(--danger-light);
-            border-left: 4px solid var(--danger);
-            color: #991b1b;
-        }
-
-        .callout-success {
-            background-color: var(--success-light);
-            border-left: 4px solid var(--success);
-            color: #166534;
-        }
-
-        /* Tables */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 18px 0;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: #fff;
-        }
-
-        .tax-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 13.5px;
-            text-align: left;
-        }
-
-        .tax-table th {
-            background-color: var(--slate-100);
-            color: var(--slate-700);
-            font-weight: 600;
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .tax-table td {
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--slate-100);
-            color: var(--slate-700);
-            vertical-align: top;
-        }
-
-        .tax-table tbody tr:last-child td {
-            border-bottom: none;
-        }
-
-        .tax-table tbody tr:hover {
-            background-color: var(--slate-50);
-        }
-
-        .badge-tag {
-            display: inline-block;
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-size: 11px;
-            font-weight: 600;
-        }
-
-        .tag-success {
-            background: var(--success-light);
-            color: var(--success);
-        }
-
-        .tag-danger {
-            background: var(--danger-light);
-            color: var(--danger);
-        }
-
-        .tag-warning {
-            background: var(--warning-light);
-            color: var(--warning);
-        }
-
-        .tag-info {
-            background: var(--info-light);
-            color: var(--info);
-        }
-
-        /* Formula Box */
-        .formula-box {
-            background-color: var(--slate-900);
-            color: #ffffff;
-            border-radius: 8px;
-            padding: 18px 24px;
-            margin: 18px 0;
-        }
-
-        .formula-title {
-            font-family: var(--font-mono);
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--slate-400);
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .formula-content {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            color: #38bdf8;
-            text-align: center;
-        }
-
-        /* Examples & Solutions */
-        .example-box {
-            background-color: #ffffff;
-            border: 1px solid #e0e7ff;
-            border-radius: 10px;
-            padding: 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-        }
-
-        .example-title {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: #3730a3;
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .btn-solution {
-            background-color: #eff6ff;
-            color: var(--primary);
-            border: 1px solid #bfdbfe;
-            padding: 8px 16px;
-            border-radius: 6px;
-            font-size: 13px;
-            font-weight: 600;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            margin: 14px 0 6px 0;
-            transition: all 0.2s ease;
-        }
-
-        .btn-solution:hover {
-            background-color: var(--primary);
-            color: #ffffff;
-            border-color: var(--primary);
-        }
-
-        .solution-card {
-            display: none;
-            background-color: var(--slate-50);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 20px;
-            margin-top: 14px;
-        }
-
-        /* Lists */
-        .styled-list {
-            list-style: none;
-            padding-left: 0;
-            margin: 10px 0;
-        }
-
-        .styled-list li {
-            position: relative;
-            padding-left: 24px;
-            margin-bottom: 8px;
-            color: var(--slate-700);
-        }
-
-        .styled-list li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: var(--success);
-            font-weight: 700;
-        }
-
-        /* Grids */
-        .grid-2 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 18px;
-            margin: 16px 0;
-        }
-
-        /* Bottom Nav */
-        .bottom-nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding-top: 30px;
-            margin-top: 40px;
-            border-top: 1px solid var(--border-color);
-        }
-
-        .nav-btn {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-            color: var(--slate-700);
-            padding: 10px 18px;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background: #fff;
-            font-size: 14px;
-            font-weight: 600;
-            transition: all 0.2s ease;
-        }
-
-        .nav-btn:hover {
-            background-color: var(--slate-50);
-            border-color: var(--primary-light);
-            color: var(--primary);
-        }
-
-        .nav-label {
-            font-size: 11px;
-            color: var(--slate-400);
-            text-transform: uppercase;
-        }
-
-        .nav-title {
-            font-size: 14px;
-            font-weight: 700;
-        }
-    
-        /* Enhanced Semantic Headings & Subheadings */
-        h2.section-title {
-            font-size: 1.55rem;
-            font-weight: 800;
-            color: var(--slate-900);
-            letter-spacing: -0.02em;
-        }
-
-        h3.theory-title {
-            font-family: var(--font-heading);
-            font-size: 1.18rem;
-            font-weight: 700;
-            color: var(--slate-900);
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            letter-spacing: -0.01em;
-        }
-
-        h3.statutory-box-header {
-            font-family: var(--font-heading);
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 12px;
-        }
-
-        h3.example-title {
-            font-family: var(--font-heading);
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: #312e81;
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .tyk-subheading {
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: var(--slate-800);
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-            margin: 14px 0 6px 0;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .exam-trap-box {
-            background-color: #fffbeb;
-            border: 1px solid #fde68a;
-            border-left: 4px solid #d97706;
-            border-radius: 8px;
-            padding: 14px 18px;
-            margin: 16px 0;
-            font-size: 14.5px;
-        }
-
-        .exam-trap-header {
-            font-weight: 800;
-            color: #92400e;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 4px;
-        }
-
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
 </head>
 
 <body>
-    <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <a href="../../notes/dtnotes.html" class="sidebar-brand">
-                    <i class="fa-solid fa-scale-unbalanced-flip"></i>
-                    <div>Calcium <span>DT Notes</span></div>
-                </a>
-            </div>
-
-            <div class="sidebar-search">
-                <div class="sidebar-search-box">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="sidebar-search-input" placeholder="Quick find section/topic...">
-                </div>
-            </div>
-
-            <ul class="sidebar-nav">
-                <li class="sidebar-section-title">1. Constitution &amp; Application</li>
-                <li class="sidebar-item">
-                    <a href="#sec-380" class="sidebar-link">
-                        <span>Definitions &amp; Scope</span>
-                        <span class="sidebar-badge">Sec 380</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-381" class="sidebar-link">
-                        <span>Constitution of BAR</span>
-                        <span class="sidebar-badge">Sec 381</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-382" class="sidebar-link">
-                        <span>Vacancies Not to Invalidate</span>
-                        <span class="sidebar-badge">Sec 382</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-383" class="sidebar-link">
-                        <span>Application, Forms &amp; Fees</span>
-                        <span class="sidebar-badge">Sec 383</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">2. Procedure, Powers &amp; Appeals</li>
-                <li class="sidebar-item">
-                    <a href="#sec-384" class="sidebar-link">
-                        <span>Procedure &amp; Rejection Grounds</span>
-                        <span class="sidebar-badge">Sec 384</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-385" class="sidebar-link">
-                        <span>Bar on Appellate Authority</span>
-                        <span class="sidebar-badge">Sec 385</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-386" class="sidebar-link">
-                        <span>Ruling Void for Fraud</span>
-                        <span class="sidebar-badge">Sec 386</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-387" class="sidebar-link">
-                        <span>Powers of Civil Court (CPC)</span>
-                        <span class="sidebar-badge">Sec 387</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-388" class="sidebar-link">
-                        <span>Procedure &amp; Rectification</span>
-                        <span class="sidebar-badge">Sec 388</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#sec-389" class="sidebar-link">
-                        <span>Appeal to High Court</span>
-                        <span class="sidebar-badge">Sec 389</span>
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">3. Practical Application (TYK)</li>
-                <li class="sidebar-item">
-                    <a href="#sec-tyk" class="sidebar-link">
-                        <span>ICAI TYK (Q1 to Q6)</span>
-                        <span class="sidebar-badge">TYK 1-6</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-1" class="sidebar-link">
-                        <span>TYK 1: Withdrawal of Application</span>
-                        <span class="sidebar-badge">Sec 383(3)</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-2" class="sidebar-link">
-                        <span>TYK 2: Void Ab Initio for Fraud</span>
-                        <span class="sidebar-badge">Sec 386</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-3" class="sidebar-link">
-                        <span>TYK 3: Compelling Books Production</span>
-                        <span class="sidebar-badge">Sec 387</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-4" class="sidebar-link">
-                        <span>TYK 4: Scope of Advance Ruling</span>
-                        <span class="sidebar-badge">Sec 380</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-5" class="sidebar-link">
-                        <span>TYK 5: High Court Appeal</span>
-                        <span class="sidebar-badge">Sec 389</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#tyk-6" class="sidebar-link">
-                        <span>TYK 6: Rectification of Mistake</span>
-                        <span class="sidebar-badge">Rule 15</span>
-                    </a>
-                </li>
-            </ul>
-
-            <div class="sidebar-footer">
-                <span>AY 2025-26 &amp; AY 2026-27</span>
-                <a href="../../notes/dtnotes.html"><i class="fa-solid fa-list-check"></i> Index</a>
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="main-content">
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="advance_rulings_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="advance_rulings.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 23 &bull; Board for Advance Rulings</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-            <!-- Header Hero Banner -->
-            <div class="chapter-header">
-                <div class="chapter-tag">
-                    <i class="fa-solid fa-scale-balanced"></i> CA Final Direct Tax Laws &bull; Module 4: International
-                    Taxation &amp; Dispute Resolution
-                </div>
-                <h1 class="chapter-title">Chapter 23: Board for Advance Rulings (BAR) Proceedings &amp; Orders</h1>
-                <p class="chapter-desc">
-                    Exhaustive study notes on the Board for Advance Rulings (BAR) under Chapter XVIII of the Income-tax
-                    Act, 2025 (Sections 380 to 389) and the e-Advance Rulings Scheme, 2022. Covers definition and scope
-                    of advance rulings, eligible categories of non-resident and resident applicants, prescribed forms
-                    and sliding fee structure, statutory grounds of rejection, fraud and misrepresentation consequences,
-                    Civil Court powers under CPC, mistake rectification, and the statutory appellate mechanism before
-                    the High Court.
-                </p>
-                <div class="chapter-meta-bar">
-                    <div class="meta-pill"><i class="fa-solid fa-book-bookmark"></i> All 6 Statutory Sections (Sec 381
-                        to 389) Mapped</div>
-                    <div class="meta-pill"><i class="fa-solid fa-calendar-days"></i> Applicable for AY 2025-26 &amp; AY
-                        2026-27</div>
-                    <div class="meta-pill"><i class="fa-solid fa-landmark"></i> BNSS, 2023 &amp; BNS, 2023
-                        Cross-References</div>
-                    <div class="meta-pill"><i class="fa-solid fa-graduation-cap"></i> All 6 ICAI TYK Questions with
-                        Complete Solutions</div>
-                </div>
-            </div>
-
-
-            <!-- ========================================== -->
-            <!-- SECTION 1: DEFINITIONS & SCOPE [SECTION 380] -->
-            <!-- ========================================== -->
-            <section id="sec-380" class="content-section">
+        <h1 class="chapter-title">Chapter 23: Board for Advance Rulings (BAR) Proceedings &amp; Orders</h1>
+        <div class="chapter-subtitle-book">Module 3 &bull; International Tax &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">Exhaustive study notes on the Board for Advance Rulings (BAR) under Chapter XVIII of the Income-tax Act, 2025 (Sections 380 to 389) and the e-Advance Rulings Scheme, 2022. Covers definition and scope of advance rulings, eligible categories of non-resident and resident applicants, prescribed forms and sliding fee structure, statutory grounds of rejection, fraud and misrepresentation consequences, Civil Court powers under CPC, mistake rectification, and the statutory appellate mechanism before the High Court.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (2):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Board for Advance Rulings (BAR) Lifecycle &amp; High Court Appeal [Secs 245N-245W]</strong> <span class="sec-pill">6 Months Ruling | 60 Days HC Appeal!</span></li><li><strong>Section 245R(2) Three Mandatory Rejection Bars Before BAR</strong> <span class="sec-pill">Pending / FMV / Tax Avoidance!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (11 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-380" class="index-link">
+                    <span>Definitions &amp; Scope of Advance Ruling</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-381" class="index-link">
+                    <span>Constitution of Board for Advance Rulings (BAR)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-382" class="index-link">
+                    <span>Vacancies Not to Invalidate Proceedings</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-383" class="index-link">
+                    <span>Application for Advance Ruling, Forms &amp; Fee Schedule</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-384" class="index-link">
+                    <span>Procedure on Receipt of Application &amp; Rejection Grounds</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-385" class="index-link">
+                    <span>Bar on Appellate Authority Proceedings</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-386" class="index-link">
+                    <span>Advance Ruling Void Ab Initio for Fraud or Misrepresentation</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-387" class="index-link">
+                    <span>Powers of Civil Court under Code of Civil Procedure, 1908</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-388" class="index-link">
+                    <span>Procedure of the Board &amp; Rectification of Mistakes</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-389" class="index-link">
+                    <span>Appeal against Ruling of BAR to the High Court</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>ICAI Test Your Knowledge (TYK Questions 1 to 6)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>Definitions &amp; Scope of Advance Ruling</span>
+            <span>Ch 23 &bull; Board for Advance Rulings</span>
+        </div>
+        <section id="sec-380" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 380</span>
                         <h2 class="section-title">Definitions &amp; Scope of Advance Ruling</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Board for Advance Rulings (BAR) Lifecycle &amp; High Court Appeal [Secs 245N-245W]</span><span class="fc-sec-badge">6 Months Ruling | 60 Days HC Appeal!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">Eligible Applicant Files Before BAR<small>NR (Form 34C), Resident w/ NR (34D), Specified Res. &gt;= Rs.100Cr (34DA), GAAR (34E)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">Statutory Bar Check [Sec 245R(2)]<small>Reject if ALREADY pending, FMV determination, OR Prima Facie Tax Avoidance (except PSU/GAAR!)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-warn">BAR Pronounces Ruling [6 Months]<small>Note: Unlike old AAR, <strong>BAR rulings are NOT binding!</strong></small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">Appeal to High Court [Sec 245W]<small>Both Assessee AND Dept can appeal within <strong>60 Days (+30d)</strong>!</small></div>
+  </div>
+</div>
+
                     </div>
                     <div class="section-nav-pills">
                         <span class="nav-pill active"><i class="fa-solid fa-gavel"></i> Statutory Scope</span>
@@ -1260,11 +238,8 @@
                     </ul>
                 </div>
             </section>
-
-            <!-- ========================================== -->
-            <!-- SECTION 2: CONSTITUTION OF BAR [SECTION 381] -->
-            <!-- ========================================== -->
-            <section id="sec-381" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-381" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 381</span>
@@ -1312,11 +287,8 @@
                         389.</p>
                 </div>
             </section>
-
-            <!-- ========================================== -->
-            <!-- SECTION 3: VACANCIES NOT TO INVALIDATE [SECTION 382] -->
-            <!-- ========================================== -->
-            <section id="sec-382" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-382" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 382</span>
@@ -1333,11 +305,18 @@
                     </p>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 5</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 4: APPLICATION, FORMS & FEES [SECTION 383] -->
-            <!-- ========================================== -->
-            <section id="sec-383" class="content-section">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>Application for Advance Ruling, Forms &amp; Fee Schedule</span>
+            <span>Ch 23 &bull; Board for Advance Rulings</span>
+        </div>
+        <section id="sec-383" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 383</span>
@@ -1441,8 +420,8 @@
                         <div class="formula-title"><i class="fa-solid fa-clock"></i> Statutory Time Limit for Withdrawal
                         </div>
                         <div class="formula-content">
-                            $$\mathbf{Statutory\ Window\ for\ Withdrawal} = \mathbf{Within\ 30\ Days}\ \text{from the
-                            date of application}$$
+                            <div class="formula-box"><strong>Statutory Window for Withdrawal</strong> = <strong>Within 30 Days</strong> from the
+                            date of application</div>
                         </div>
                     </div>
                     <p>Under <strong>Section 383(3)</strong>, an applicant may withdraw an application within <strong>30
@@ -1457,12 +436,8 @@
                     </div>
                 </div>
             </section>
-
-
-            <!-- ========================================== -->
-            <!-- SECTION 5: PROCEDURE & REJECTION GROUNDS [SECTION 384] -->
-            <!-- ========================================== -->
-            <section id="sec-384" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-384" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 384</span>
@@ -1551,11 +526,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ========================================== -->
-            <!-- SECTION 6: BAR ON APPELLATE PROCEEDINGS [SECTION 385] -->
-            <!-- ========================================== -->
-            <section id="sec-385" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-385" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 385</span>
@@ -1575,11 +547,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 5</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 7: RULING VOID FOR FRAUD [SECTION 386] -->
-            <!-- ========================================== -->
-            <section id="sec-386" class="content-section">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>Advance Ruling Void Ab Initio for Fraud or Misrepresentation</span>
+            <span>Ch 23 &bull; Board for Advance Rulings</span>
+        </div>
+        <section id="sec-386" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 386</span>
@@ -1615,11 +594,8 @@
                     </ul>
                 </div>
             </section>
-
-            <!-- ========================================== -->
-            <!-- SECTION 8: POWERS OF THE BOARD [SECTION 387] -->
-            <!-- ========================================== -->
-            <section id="sec-387" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-387" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 387</span>
@@ -1676,11 +652,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- ========================================== -->
-            <!-- SECTION 9: PROCEDURE & RECTIFICATION [SECTION 388] -->
-            <!-- ========================================== -->
-            <section id="sec-388" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-388" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 388</span>
@@ -1717,11 +690,18 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 5</span>
+        </div>
+    </div>
 
-            <!-- ========================================== -->
-            <!-- SECTION 10: APPEAL TO HIGH COURT [SECTION 389] -->
-            <!-- ========================================== -->
-            <section id="sec-389" class="content-section">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>Appeal against Ruling of BAR to the High Court</span>
+            <span>Ch 23 &bull; Board for Advance Rulings</span>
+        </div>
+        <section id="sec-389" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Section 389</span>
@@ -1741,12 +721,12 @@
                             <div class="formula-title"><i class="fa-solid fa-calendar-days"></i> Statutory Time Limits
                                 for Filing Appeal u/s 389</div>
                             <div class="formula-content" style="font-size:1rem; text-align:left;">
-                                $$\mathbf{Normal\ Limitation\ Period} = \mathbf{Within\ 60\ Days}\ \text{from date of
-                                communication of ruling or order}$$
+                                <div class="formula-box"><strong>Normal Limitation Period</strong> = <strong>Within 60 Days</strong> from date of
+                                communication of ruling or order</div>
                                 <div style="text-align:center; font-weight:700; margin:6px 0; color:var(--accent);">+
                                 </div>
-                                $$\mathbf{Condonation\ Window\ (Sufficient\ Cause)} = \mathbf{Further\ period\ up\ to\
-                                30\ Days}\ \text{(Total 90 Days)}$$
+                                <div class="formula-box"><strong>Condonation Window (Sufficient Cause)</strong> = <strong>Further period up to\
+                                30 Days</strong> (Total 90 Days)</div>
                             </div>
                         </div>
                     </div>
@@ -1776,16 +756,34 @@
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 5</span>
+        </div>
+    </div>
 
-
-            <!-- ========================================== -->
-            <!-- SECTION 11: TEST YOUR KNOWLEDGE (TYK 1 TO 6) -->
-            <!-- ========================================== -->
-            <section id="sec-tyk" class="content-section">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>ICAI Test Your Knowledge (TYK Questions 1 to 6)</span>
+            <span>Ch 23 &bull; Board for Advance Rulings</span>
+        </div>
+        <section id="sec-tyk" class="content-section">
                 <div class="section-header">
                     <div class="section-title-wrap">
                         <span class="section-badge">Practical Application</span>
                         <h2 class="section-title">ICAI Test Your Knowledge (TYK Questions 1 to 6)</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Section 245R(2) Three Mandatory Rejection Bars Before BAR</span><span class="fc-sec-badge">Pending / FMV / Tax Avoidance!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">When Must BAR Compulsorily Reject an Advance Ruling Application?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">PROVISO BARS (APPLICABLE TO ALL)</span><br>1. Question is <strong>ALREADY PENDING</strong> before IT Authority, ITAT, or any Court (Exc: Sec 245N(a)(iia) PSU cases!).<br>2. Involves determination of <strong>Fair Market Value</strong> of property.<br>3. Designed prima facie for <strong>Tax Avoidance</strong> (Exc: Resident &gt;=100Cr / PSU / GAAR!).</div>
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">ADMITTED -> PRONOUNCED IN 6 MONTHS</span><br>Reasonable opportunity of being heard mandatory before rejection or final ruling! Notice: Assessee may withdraw within <strong>30 days</strong> of application!</div>
+    </div>
+  </div>
+</div>
+
                     </div>
                 </div>
 
@@ -2039,128 +1037,16 @@
                     </div>
                 </div>
             </section>
-
-
-            <!-- ========================================== -->
-            <!-- CHAPTER BOTTOM NAVIGATION -->
-            <!-- ========================================== -->
-            <div class="bottom-nav">
-                <a href="double_taxation_relief.html" class="nav-btn prev-btn">
-                    <i class="fa-solid fa-arrow-left"></i>
-                    <div>
-                        <div class="nav-label">Previous Chapter</div>
-                        <div class="nav-title">Chapter 22: Double Taxation Relief (DTAA)</div>
-                    </div>
-                </a>
-                <a href="../../notes/dtnotes.html" class="nav-btn index-btn">
-                    <i class="fa-solid fa-list"></i>
-                    <div>
-                        <div class="nav-label">Master Index</div>
-                        <div class="nav-title">All DT Chapters</div>
-                    </div>
-                </a>
-                <a href="transfer_pricing.html" class="nav-btn next-btn">
-                    <div>
-                        <div class="nav-label">Next Chapter</div>
-                        <div class="nav-title">Chapter 24: Transfer Pricing &amp; Base Erosion</div>
-                    </div>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </div>
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 5</span>
+        </div>
     </div>
-
-    <!-- Back to Top Floating Button -->
-    <button id="back-to-top" title="Go to top"
-        style="display:none; position:fixed; bottom:30px; right:30px; width:45px; height:45px; border-radius:50%; background:var(--primary); color:#fff; border:none; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,0.2); z-index:999; align-items:center; justify-content:center; font-size:1.1rem;">
-        <i class="fa-solid fa-arrow-up"></i>
-    </button>
-
-    <!-- JavaScript Interactions -->
-    <script>
-        // Reading Progress Bar
-        window.addEventListener('scroll', function () {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            const progressBar = document.getElementById('scroll-progress-bar');
-            if (progressBar) {
-                progressBar.style.width = scrolled + '%';
-            }
-
-            // Back to top visibility
-            const backToTop = document.getElementById('back-to-top');
-            if (backToTop) {
-                if (winScroll > 300) {
-                    backToTop.style.display = 'flex';
-                } else {
-                    backToTop.style.display = 'none';
-                }
-            }
-        });
-
-        // Back to top click
-        document.getElementById('back-to-top')?.addEventListener('click', function () {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-
-        // Solution Toggle Function
-        function toggleSolution(id) {
-            const el = document.getElementById(id);
-            if (!el) return;
-            const btn = el.previousElementSibling;
-            if (el.style.display === 'block') {
-                el.style.display = 'none';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = btn.innerHTML.replace('Hide', 'View');
-                }
-            } else {
-                el.style.display = 'block';
-                if (btn && btn.classList.contains('btn-solution')) {
-                    btn.innerHTML = btn.innerHTML.replace('View', 'Hide');
-                }
-            }
-        }
-
-        // Live Sidebar Search Filter
-        const searchInput = document.getElementById('sidebar-search-input');
-        if (searchInput) {
-            searchInput.addEventListener('input', function () {
-                const term = this.value.toLowerCase().trim();
-                const items = document.querySelectorAll('.sidebar-nav .sidebar-item');
-                items.forEach(item => {
-                    const text = item.textContent.toLowerCase();
-                    if (text.includes(term)) {
-                        item.style.display = 'block';
-                    } else {
-                        item.style.display = 'none';
-                    }
-                });
-            });
-        }
-
-        // Scrollspy for active link
-        window.addEventListener('DOMContentLoaded', () => {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const id = entry.target.getAttribute('id');
-                        document.querySelectorAll('.sidebar-link').forEach(link => {
-                            if (link.getAttribute('href') === '#' + id) {
-                                link.classList.add('active');
-                            } else {
-                                link.classList.remove('active');
-                            }
-                        });
-                    }
-                });
-            }, { rootMargin: '-20% 0px -70% 0px' });
-
-            document.querySelectorAll('section[id], div[id^="sec-"]').forEach(section => {
-                observer.observe(section);
-            });
-        });
-    </script>
+    <div class="chapter-nav-row">
+        <a href="double_taxation_relief.html" class="chapter-nav-btn">&larr; Prev: Ch 22 &bull; Double Taxation Relief</a>
+        <a href="transfer_pricing.html" class="chapter-nav-btn">Next: Ch 24 &bull; Transfer Pricing &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
 
 </html>

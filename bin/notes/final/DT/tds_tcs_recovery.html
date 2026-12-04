@@ -1,885 +1,221 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chapter 13: Deduction, Collection & Recovery of Tax (TDS, TCS, Advance Tax & Refunds) | CA Final Direct Tax Laws | AY 2025-26 & AY 2026-27</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-light: #eff6ff;
-            --secondary: #0d9488;
-            --secondary-light: #f0fdfa;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-500: #64748b;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --emerald-600: #059669;
-            --emerald-50: #ecfdf5;
-            --rose-600: #e11d48;
-            --rose-50: #fff1f2;
-            --amber-600: #d97706;
-            --amber-50: #fffbeb;
-            --indigo-600: #4f46e5;
-            --indigo-50: #eef2ff;
-            --purple-600: #9333ea;
-            --purple-50: #faf5ff;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            color: var(--slate-800);
-            background-color: var(--slate-50);
-            line-height: 1.6;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-#scroll-progress-container {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: rgba(226, 232, 240, 0.6);
-    z-index: 9999;
-    backdrop-filter: blur(2px);
-}
-#scroll-progress-bar {
-    height: 100%;
-    width: 0%;
-    background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-    border-radius: 0 2px 2px 0;
-    transition: width 0.1s linear;
-    box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-}/* Layout Container */
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sticky Sidebar */
-        .sidebar {
-            width: 320px;
-            flex-shrink: 0;
-            background: #ffffff;
-            border-right: 1px solid var(--slate-200);
-            position: sticky;
-            top: 0;
-            height: 100vh;
-            overflow-y: auto;
-            display: flex;
-            flex-direction: column;
-            z-index: 100;
-        }
-
-        .sidebar-header {
-            padding: 20px 24px;
-            border-bottom: 1px solid var(--slate-200);
-            background: #ffffff;
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
-
-        .sidebar-brand {
-            font-size: 13px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--primary);
-            margin-bottom: 4px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .sidebar-title {
-            font-size: 16px;
-            font-weight: 800;
-            color: var(--slate-900);
-            line-height: 1.3;
-        }
-
-        .sidebar-search-container {
-            padding: 12px 24px;
-            background: var(--slate-50);
-            border-bottom: 1px solid var(--slate-200);
-        }
-
-        .sidebar-search {
-            width: 100%;
-            padding: 8px 12px 8px 32px;
-            font-size: 13px;
-            border: 1px solid var(--slate-300);
-            border-radius: 6px;
-            outline: none;
-            background: #ffffff url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="%2394a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>') no-repeat 10px center;
-            transition: border-color 0.15s ease;
-        }
-
-        .sidebar-search:focus {
-            border-color: var(--primary);
-        }
-
-        .sidebar-nav {
-            padding: 16px 12px 40px 12px;
-            flex-grow: 1;
-        }
-
-        .sidebar-section-title {
-            font-size: 11px;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            color: var(--slate-400);
-            padding: 12px 12px 6px 12px;
-        }
-
-        .sidebar-menu {
-            list-style: none;
-            margin-bottom: 8px;
-        }
-
-        .sidebar-item {
-            margin-bottom: 2px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            padding: 7px 12px;
-            font-size: 13px;
-            color: var(--slate-600);
-            text-decoration: none;
-            border-radius: 6px;
-            transition: all 0.15s ease;
-            line-height: 1.4;
-        }
-
-        .sidebar-link:hover {
-            color: var(--primary);
-            background: var(--primary-light);
-        }
-
-        .sidebar-link.active {
-            color: var(--primary);
-            background: var(--primary-light);
-            font-weight: 700;
-        }
-
-        .sidebar-link i {
-            width: 18px;
-            margin-right: 8px;
-            font-size: 13px;
-            color: var(--slate-400);
-            text-align: center;
-        }
-
-        .sidebar-link.active i {
-            color: var(--primary);
-        }
-
-        /* Main Content Container */
-        .content-area {
-            flex-grow: 1;
-            max-width: calc(100% - 320px);
-            padding: 32px 48px 80px 48px;
-        }
-
-        .reading-container {
-            max-width: 980px;
-            margin: 0 auto;
-        }
-
-        /* Breadcrumbs and Top Navigation */
-        .breadcrumb-bar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 24px;
-            font-size: 13px;
-        }
-
-        .breadcrumbs {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--slate-500);
-        }
-
-        .breadcrumbs a {
-            color: var(--slate-600);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .breadcrumbs a:hover {
-            color: var(--primary);
-        }
-
-        /* Chapter Banner */
-        .chapter-header {
-            background: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-radius: 12px;
-            padding: 32px 36px;
-            margin-bottom: 36px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.02);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .chapter-header::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 6px;
-            height: 100%;
-            background: linear-gradient(180deg, var(--primary) 0%, var(--secondary) 100%);
-        }
-
-        .chapter-meta {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 12px;
-            flex-wrap: wrap;
-        }
-
-        .chapter-badge {
-            background: var(--primary-light);
-            color: var(--primary);
-            font-size: 12px;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 6px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .law-badge {
-            background: var(--secondary-light);
-            color: var(--secondary);
-            font-size: 12px;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 6px;
-        }
-
-        .chapter-title {
-            font-size: 28px;
-            font-weight: 900;
-            color: var(--slate-900);
-            line-height: 1.25;
-            margin-bottom: 12px;
-        }
-
-        .chapter-subtitle {
-            font-size: 15px;
-            color: var(--slate-600);
-            line-height: 1.5;
-        }
-
-        /* Section Headings */
-        .section-heading {
-            font-size: 22px;
-            font-weight: 800;
-            color: var(--slate-900);
-            margin: 48px 0 20px 0;
-            padding-bottom: 10px;
-            border-bottom: 2px solid var(--slate-200);
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            scroll-margin-top: 24px;
-        }
-
-        .heading-num {
-            background: var(--primary);
-            color: #ffffff;
-            width: 32px;
-            height: 32px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 8px;
-            font-size: 14px;
-            font-weight: 800;
-            flex-shrink: 0;
-        }
-
-        .sub-heading {
-            font-size: 17px;
-            font-weight: 700;
-            color: var(--slate-800);
-            margin: 28px 0 14px 0;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        /* Statutory Provision Boxes */
-        .provision-box {
-            background: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-radius: 10px;
-            padding: 22px 24px;
-            margin-bottom: 24px;
-            box-shadow: 0 1px 2px rgba(0,0,0,0.02);
-        }
-
-        .provision-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 14px;
-            padding-bottom: 10px;
-            border-bottom: 1px solid var(--slate-100);
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        .provision-title {
-            font-size: 16px;
-            font-weight: 700;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .statute-badge {
-            background: var(--slate-100);
-            color: var(--slate-700);
-            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-            font-size: 12px;
-            font-weight: 700;
-            padding: 3px 8px;
-            border-radius: 4px;
-            border: 1px solid var(--slate-200);
-        }
-
-        /* Callouts */
-        .callout {
-            border-radius: 8px;
-            padding: 16px 20px;
-            margin: 18px 0;
-            display: flex;
-            gap: 14px;
-            font-size: 14px;
-            line-height: 1.55;
-        }
-
-        .callout-icon {
-            font-size: 18px;
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-
-        .callout-info {
-            background: var(--primary-light);
-            border-left: 4px solid var(--primary);
-            color: #1e40af;
-        }
-
-        .callout-success {
-            background: var(--emerald-50);
-            border-left: 4px solid var(--emerald-600);
-            color: #065f46;
-        }
-
-        .callout-warning {
-            background: var(--amber-50);
-            border-left: 4px solid var(--amber-600);
-            color: #92400e;
-        }
-
-        .callout-danger {
-            background: var(--rose-50);
-            border-left: 4px solid var(--rose-600);
-            color: #9f1239;
-        }
-
-        .callout-purple {
-            background: var(--purple-50);
-            border-left: 4px solid var(--purple-600);
-            color: #6b21a8;
-        }
-
-        /* Comparative & Statutory Tables */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 20px 0;
-            border-radius: 8px;
-            border: 1px solid var(--slate-200);
-            background: #ffffff;
-        }
-
-        .statutory-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 13.5px;
-            text-align: left;
-        }
-
-        .statutory-table th {
-            background: var(--slate-100);
-            color: var(--slate-800);
-            font-weight: 700;
-            padding: 12px 14px;
-            border-bottom: 2px solid var(--slate-200);
-            white-space: nowrap;
-        }
-
-        .statutory-table td {
-            padding: 12px 14px;
-            border-bottom: 1px solid var(--slate-200);
-            vertical-align: top;
-            color: var(--slate-700);
-        }
-
-        .statutory-table tr:last-child td {
-            border-bottom: none;
-        }
-
-        .statutory-table tr:hover td {
-            background: var(--slate-50);
-        }
-
-        /* Illustration and Example Cards */
-        .example-box {
-            background: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-radius: 10px;
-            padding: 22px 24px;
-            margin: 24px 0;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.03);
-            scroll-margin-top: 24px;
-        }
-
-        .example-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 14px;
-            padding-bottom: 10px;
-            border-bottom: 1px solid var(--slate-100);
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        .example-title {
-            font-size: 15.5px;
-            font-weight: 700;
-            color: var(--indigo-600);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .solution-box {
-            background: var(--slate-50);
-            border: 1px solid var(--slate-200);
-            border-radius: 8px;
-            padding: 18px 20px;
-            margin-top: 14px;
-        }
-
-        .solution-header {
-            font-weight: 700;
-            color: var(--emerald-600);
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 14px;
-        }
-
-        /* Step Process Cards */
-        .process-flow {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 16px;
-            margin: 20px 0;
-        }
-
-        .process-card {
-            background: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-radius: 8px;
-            padding: 18px;
-            position: relative;
-        }
-
-        .step-num-badge {
-            position: absolute;
-            top: -10px;
-            right: 14px;
-            background: var(--primary);
-            color: #ffffff;
-            font-size: 11px;
-            font-weight: 800;
-            padding: 2px 8px;
-            border-radius: 10px;
-        }
-
-        @media (max-width: 1024px) {
-            .sidebar {
-                display: none;
-            }
-            .content-area {
-                max-width: 100%;
-                padding: 24px 20px;
-            }
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dt_book.css">
 </head>
+
 <body>
-        <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- STICKY SIDEBAR -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <div class="sidebar-brand">
-                    <i class="fa-solid fa-file-invoice-dollar"></i> Direct Tax Portal
-                </div>
-                <div class="sidebar-title">CA Final Direct Tax Notes</div>
-            </div>
-
-            <div class="sidebar-search-container">
-                <input type="text" id="sidebar-search" class="sidebar-search" placeholder="Search Chapter 13..." autocomplete="off">
-            </div>
-
-            <nav class="sidebar-nav">
-                <div class="sidebar-section-title">General Principles &amp; Salaries</div>
-                <ul class="sidebar-menu">
-                    <li class="sidebar-item"><a href="#sec-overview" class="sidebar-link"><i class="fa-solid fa-compass"></i> Chapter Overview</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec390-391-principles" class="sidebar-link"><i class="fa-solid fa-scale-balanced"></i> Sec 390 &amp; 391: Deduction &amp; Direct Pay</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec392-salary-tds" class="sidebar-link"><i class="fa-solid fa-user-tie"></i> Sec 392: TDS on Salaries</a></li>
-                    <li class="sidebar-item"><a href="#sec-tds-securities-dividends-interest" class="sidebar-link"><i class="fa-solid fa-money-bill-trend-up"></i> Securities, Dividends &amp; Interest</a></li>
-                    <li class="sidebar-item"><a href="#sec-tds-winnings-online-gaming" class="sidebar-link"><i class="fa-solid fa-trophy"></i> Lottery &amp; Online Gaming Winnings</a></li>
-                </ul>
-
-                <div class="sidebar-section-title">Commercial &amp; Property TDS</div>
-                <ul class="sidebar-menu">
-                    <li class="sidebar-item"><a href="#sec-tds-contractors-194c" class="sidebar-link"><i class="fa-solid fa-helmet-safety"></i> Contractors &amp; Sub-Contractors</a></li>
-                    <li class="sidebar-item"><a href="#sec-tds-insurance-lic" class="sidebar-link"><i class="fa-solid fa-shield-heart"></i> Insurance &amp; LIC Maturity</a></li>
-                    <li class="sidebar-item"><a href="#sec-tds-rent-immovable-property" class="sidebar-link"><i class="fa-solid fa-building"></i> Rent &amp; Property Acquisition</a></li>
-                    <li class="sidebar-item"><a href="#sec-tds-professional-technical-194j" class="sidebar-link"><i class="fa-solid fa-briefcase"></i> Professional &amp; Technical Services</a></li>
-                    <li class="sidebar-item"><a href="#sec-tds-business-trust-aif-securitisation" class="sidebar-link"><i class="fa-solid fa-city"></i> Mutual Funds, REIT, InvIT &amp; AIF</a></li>
-                </ul>
-
-                <div class="sidebar-section-title">Special Entities, Perks &amp; TCS</div>
-                <ul class="sidebar-menu">
-                    <li class="sidebar-item"><a href="#sec-tds-cash-withdrawal-194n" class="sidebar-link"><i class="fa-solid fa-money-bill-transfer"></i> Cash Withdrawals (&gt; ₹1 Cr)</a></li>
-                    <li class="sidebar-item"><a href="#sec-tds-perquisites-194r" class="sidebar-link"><i class="fa-solid fa-gift"></i> Business Benefits &amp; Perks</a></li>
-                    <li class="sidebar-item"><a href="#sec-tds-partners-remuneration-194t" class="sidebar-link"><i class="fa-solid fa-handshake"></i> Partner Remuneration &amp; Interest</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec394-non-resident-tds" class="sidebar-link"><i class="fa-solid fa-globe"></i> Non-Resident Withholding (Sec 394)</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec396-higher-rates-non-pan" class="sidebar-link"><i class="fa-solid fa-triangle-exclamation"></i> Higher Rates for Non-PAN / Non-Filers</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec398-tcs-provisions" class="sidebar-link"><i class="fa-solid fa-boxes-packing"></i> Comprehensive TCS (Sec 398)</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec395-lower-deduction" class="sidebar-link"><i class="fa-solid fa-file-circle-check"></i> Lower Deduction &amp; Form 15G/15H</a></li>
-                </ul>
-
-                <div class="sidebar-section-title">Compliance, Recovery &amp; Advance Tax</div>
-                <ul class="sidebar-menu">
-                    <li class="sidebar-item"><a href="#sec-sec397-compliance-reporting" class="sidebar-link"><i class="fa-solid fa-calendar-check"></i> Compliance, Returns &amp; TAN</a></li>
-                    <li class="sidebar-item"><a href="#sec-sec401-consequences-default" class="sidebar-link"><i class="fa-solid fa-gavel"></i> Failure Consequences, Interest &amp; Fees</a></li>
-                    <li class="sidebar-item"><a href="#sec-advance-tax-403-410" class="sidebar-link"><i class="fa-solid fa-clock"></i> Advance Tax &amp; Interest (Sec 424/425)</a></li>
-                    <li class="sidebar-item"><a href="#sec-tax-recovery-411-420" class="sidebar-link"><i class="fa-solid fa-building-shield"></i> Demand, Recovery &amp; TRO Powers</a></li>
-                    <li class="sidebar-item"><a href="#sec-refunds-interest-437" class="sidebar-link"><i class="fa-solid fa-hand-holding-dollar"></i> Refunds &amp; Interest (0.5% pm)</a></li>
-                </ul>
-
-                <div class="sidebar-section-title">Practical Question Banks</div>
-                <ul class="sidebar-menu">
-                    <li class="sidebar-item"><a href="#sec-illustrations" class="sidebar-link"><i class="fa-solid fa-calculator"></i> ICAI Illustrations (Ill 1 to 17)</a></li>
-                    <li class="sidebar-item"><a href="#sec-tyk" class="sidebar-link"><i class="fa-solid fa-graduation-cap"></i> Test Your Knowledge (Q1 to Q13)</a></li>
-                </ul>
-
-                <div class="sidebar-section-title">Navigation</div>
-                <ul class="sidebar-menu">
-                    <li class="sidebar-item"><a href="../../notes/dtnotes.html" class="sidebar-link"><i class="fa-solid fa-book-open"></i> All Chapters Index</a></li>
-                    <li class="sidebar-item"><a href="../../notes/dtsections.html" class="sidebar-link"><i class="fa-solid fa-list-ol"></i> Master Section Index</a></li>
-                    <li class="sidebar-item"><a href="digital_transactions_vda.html" class="sidebar-link"><i class="fa-solid fa-arrow-left"></i> Previous: Chapter 12</a></li>
-                </ul>
-            </nav>
-        </aside>
-
-        <!-- MAIN CONTENT AREA -->
-        <main class="content-area">
-            <div class="reading-container">
-
-                <!-- Breadcrumb Bar -->
-                <div class="breadcrumb-bar">
-                    <div class="breadcrumbs">
-                        <a href="../../notes/dtnotes.html"><i class="fa-solid fa-house"></i> DT Hub</a>
-                        <span>/</span>
-                        <a href="../../notes/dtnotes.html">Module 3</a>
-                        <span>/</span>
-                        <span style="color: var(--slate-900); font-weight: 700;">Chapter 13: TDS, TCS &amp; Recovery</span>
-                    </div>
-                    <div style="font-size: 12px; font-weight: 700; color: var(--slate-500);">
-                        Updated for Finance Act, 2026 &amp; ITA 2025
-                    </div>
-                </div>
-
-                <!-- Chapter Banner -->
-                <header class="chapter-header">
-                    <div class="chapter-meta">
-                        <span class="chapter-badge">Chapter 13</span>
-                        <span class="law-badge"><i class="fa-solid fa-scale-balanced"></i> Income-tax Act, 2025</span>
-                        <span class="law-badge"><i class="fa-solid fa-file-invoice-dollar"></i> Sections 390 to 437</span>
-                        <span class="law-badge" style="background: var(--purple-50); color: var(--purple-600);"><i class="fa-solid fa-certificate"></i> FA 2026 Updated</span>
-                    </div>
-                    <h1 class="chapter-title">Deduction, Collection and Recovery of Tax (TDS, TCS, Advance Tax, Recovery &amp; Refunds)</h1>
-                    <p class="chapter-subtitle">
-                        An encyclopedic CA Final master compendium covering the entire tax collection and withholding machinery: general principles (Sections 390 &amp; 391), comprehensive TDS tables under Section 393(1) (Salaries, EPF, Interest, Dividends, Online Gaming, Contractors, Rent, Professional Fees, Cash Withdrawals, Benefits/Perks u/s 194R, and Partner Remuneration u/s 194T), non-resident withholding u/s 394, comprehensive TCS on goods, LRS remittances, and motor vehicles u/s 398, lower deduction certificates u/s 395, quarterly compliance and penalties for default (Sections 398 &amp; 401), Advance Tax estimation and interest (Sections 403 to 425), Tax Recovery Officer (TRO) powers, and Refunds with 0.5% interest under Section 437.
-                    </p>
-                </header>
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="tds_tcs_recovery_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="tds_tcs_recovery.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-
-
-<!-- ========================================== -->
-<!-- MODULE 1: TDS PRINCIPLES & BASIC PAYMENTS  -->
-<!-- ========================================== -->
-
-<!-- Section 1: Overview & Scope -->
-<section id="sec-overview" class="content-card">
+        <h1 class="chapter-title">Deduction, Collection and Recovery of Tax (TDS, TCS, Advance Tax, Recovery &amp; Refunds)</h1>
+        <div class="chapter-subtitle-book">Module 2 &bull; Entities &amp; Procedures &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">An encyclopedic CA Final master compendium covering the entire tax collection and withholding machinery: general principles (Sections 390 &amp; 391), comprehensive TDS tables under Section 393(1) (Salaries, EPF, Interest, Dividends, Online Gaming, Contractors, Rent, Professional Fees, Cash Withdrawals, Benefits/Perks u/s 194R, and Partner Remuneration u/s 194T), non-resident withholding u/s 394, comprehensive TCS on goods, LRS remittances, and motor vehicles u/s 398, lower deduction certificates u/s 395, quarterly compliance and penalties for default (Sections 398 &amp; 401), Advance Tax estimation and interest (Sections 403 to 425), Tax Recovery Officer (TRO) powers, and Refunds with 0.5% interest under Section 437.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>High-Yield TDS Sections Cheat Router (194C / 194J / 194Q / 194R / 194T)</strong> <span class="sec-pill">Latest Rates & Thresholds!</span></li><li><strong>Advance Tax Instalment Dates &amp; Safe Harbors [Sec 211 &amp; 234C]</strong> <span class="sec-pill">15% | 45% | 75% | 100%</span></li><li><strong>Interest Computation Trilogy [Sections 234A, 234B &amp; 234C]</strong> <span class="sec-pill">1% Per Month / Part of Month!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (22 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-overview" class="index-link">
+                    <span>Overview &amp; Architecture of Tax Deduction &amp; Collection Machinery</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec390-391-principles" class="index-link">
+                    <span>General Statutory Principles: Sections 390 &amp; 391</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec392-salary-tds" class="index-link">
+                    <span>Deduction of Tax at Source from Salary &amp; Accumulated PF [Section 392]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tds-securities-dividends-interest" class="index-link">
+                    <span>TDS on Securities, Dividends, and Other Interest: Section 393(1) Master Table</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tds-winnings-online-gaming" class="index-link">
+                    <span>TDS on Winnings: Lotteries, Horse Races &amp; Online Gaming [Table Sl. 6 &amp; 7]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tds-contractors-194c" class="index-link">
+                    <span>TDS on Contractor &amp; Sub-Contractor Payments [Table Sl. 6(i) &amp; 6(ii)]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tds-insurance-lic" class="index-link">
+                    <span>TDS on Insurance Commission, Brokerage, and Life Insurance Maturity Proceeds</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tds-rent-immovable-property" class="index-link">
+                    <span>TDS on Rent, Immovable Property Transfers &amp; Joint Development Agreements (JDA)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tds-professional-technical-194j" class="index-link">
+                    <span>TDS on Professional, Technical Fees &amp; Royalty [Table Sl. 6(iii)]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tds-business-trust-aif-securitisation" class="index-link">
+                    <span>TDS on Mutual Funds, Business Trusts (REITs/InvITs), AIFs &amp; Securitisation Trusts</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tds-cash-withdrawal-194n" class="index-link">
+                    <span>TDS on Cash Withdrawals, E-Commerce Operators, Business Perks &amp; VDAs</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tds-partners-remuneration-194t" class="index-link">
+                    <span>Partner Remuneration &amp; Interest, Non-Resident TDS &amp; Deemed Income [Sections 393, 394 &amp; 396]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec398-tcs-provisions" class="index-link">
+                    <span>Comprehensive Tax Collection at Source (TCS) Architecture [Section 398 / Section 394]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec395-lower-deduction" class="index-link">
+                    <span>Lower or Nil Deduction Certificates &amp; Self-Declarations [Section 395]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec397-compliance-reporting" class="index-link">
+                    <span>Compliance &amp; Reporting: Deposit Dates, Returns &amp; TAN [Section 397]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-sec401-consequences-default" class="index-link">
+                    <span>Consequences of Default: Assessee-in-Default, Interest, Disallowances &amp; Fees [Section 401]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-summary-processing" class="index-link">
+                    <span>Summary Processing of Statements &amp; Bar against Direct Demand [Sections 399 &amp; 401(4)]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-advance-tax-403-410" class="index-link">
+                    <span>Advance Payment of Tax &amp; Interest Computations [Sections 403 to 425]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tax-recovery-411-420" class="index-link">
+                    <span>Collection &amp; Recovery Machinery: Notice of Demand &amp; TRO Powers [Sections 411 to 420]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-refunds-interest-437" class="index-link">
+                    <span>Refunds &amp; Statutory Interest on Refunds [Sections 437 &amp; 426]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-illustrations" class="index-link">
+                    <span>ICAI Master Illustrations: Comprehensive Step-by-Step Solutions (1 to 9)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>ICAI Test Your Knowledge (TYK): Comprehensive Statutory Questions &amp; Solutions (1 to 13)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 11</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>Overview &amp; Architecture of Tax Deduction &amp; Collection ...</span>
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
+        </div>
+        <section id="sec-overview" class="content-card">
     <div class="card-header">
         <h2 class="card-title">
             <span class="card-icon"><i class="fa-solid fa-compass"></i></span>
             Overview &amp; Architecture of Tax Deduction &amp; Collection Machinery
         </h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Interest Computation Trilogy [Sections 234A, 234B &amp; 234C]</span><span class="fc-sec-badge">1% Per Month / Part of Month!</span></div>
+  <div class="fc-calc">
+    <div class="fc-calc-row fc-calc-add"><span class="fc-calc-op">234A</span><span>Late Return Filing: 1% p.m. on (Assessed Tax - Adv Tax - TDS - 140A Paid) from Day after 139(1) Due Date!</span><span class="fc-calc-note">Paid Before Due Date = Zero!</span></div>
+    <div class="fc-calc-row fc-calc-add"><span class="fc-calc-op">234B</span><span>Advance Tax Default (Paid < 90% of Assessed Tax): 1% p.m. from 1st April of AY till Assessment/Self-Asmt date!</span><span class="fc-calc-note">>= 90% Paid = Zero 234B!</span></div>
+    <div class="fc-calc-row fc-calc-sub"><span class="fc-calc-op">234C</span><span>Deferment on Jun/Sep/Dec/Mar Quarters: 1% p.m. for 3 Months on Q1-Q3, and 1 Month on Q4 shortfall!</span><span class="fc-calc-note">Fixed Period</span></div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">High-Yield TDS Sections Cheat Router (194C / 194J / 194Q / 194R / 194T)</span><span class="fc-sec-badge">Latest Rates & Thresholds!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Identify the Payment Nature to Select Exact TDS Section &amp; Rate:</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">SERVICES &amp; CONTRACTS</span><br>&bull; <strong>194C Contractor:</strong> 1% Ind/HUF, 2% Other (&gt;30k single / 1L agg.).<br>&bull; <strong>194J(a) Tech / Call Ctr:</strong> <strong>2%</strong> | <strong>194J(b) Prof/Royalty:</strong> <strong>10%</strong> (&gt;30k/50k).<br>&bull; <strong>194H Comm.:</strong> <strong>2%</strong> (reduced from 5%!).</div>
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">GOODS, PERKS &amp; PARTNERS</span><br>&bull; <strong>194Q Goods Buy (TO &gt; 10Cr):</strong> <strong>0.1%</strong> on excess &gt; Rs. 50L (Overrides 206C(1H)!).<br>&bull; <strong>194R Perquisite:</strong> <strong>10%</strong> &gt; Rs. 20k.<br>&bull; <strong>194T Partner Sal/Int/Bonus:</strong> <strong>10%</strong> &gt; Rs. 20,000 (NEW!).</div>
+    </div>
+  </div>
+</div>
+
         <span class="card-badge">Chapter 13 Architecture</span>
     </div>
     <div class="card-body">
@@ -1444,9 +780,18 @@
 
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 11</span>
+        </div>
+    </div>
 
-<!-- Section 2: General Principles (Sections 390 & 391) -->
-<section id="sec-sec390-391-principles" class="content-card">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>General Statutory Principles: Sections 390 &amp; 391</span>
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
+        </div>
+        <section id="sec-sec390-391-principles" class="content-card">
     <div id="sec-390"></div>
     <div id="sec-391"></div>
     <div class="card-header">
@@ -1487,8 +832,7 @@
         </div>
     </div>
 </section>
-
-<!-- Section 3: Salary TDS & EPF (Section 392) -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-sec392-salary-tds" class="content-card">
     <div id="sec-392"></div>
     <div class="card-header">
@@ -1586,8 +930,7 @@
         </ul>
     </div>
 </section>
-
-<!-- Section 4: Securities, Dividends, EPF, and Other Interest -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-tds-securities-dividends-interest" class="content-card">
     <div id="sec-2-59"></div>
     <div id="sec-2-60"></div>
@@ -1685,14 +1028,37 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 11</span>
+        </div>
+    </div>
 
-<!-- Section 5: Winnings from Lotteries, Crosswords, Horse Races & Online Gaming -->
-<section id="sec-tds-winnings-online-gaming" class="content-card">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>TDS on Winnings: Lotteries, Horse Races &amp; Online Gaming [T...</span>
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
+        </div>
+        <section id="sec-tds-winnings-online-gaming" class="content-card">
     <div class="card-header">
         <h2 class="card-title">
             <span class="card-icon"><i class="fa-solid fa-dice"></i></span>
             TDS on Winnings: Lotteries, Horse Races &amp; Online Gaming [Table Sl. 6 &amp; 7]
         </h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Advance Tax Instalment Dates &amp; Safe Harbors [Sec 211 &amp; 234C]</span><span class="fc-sec-badge">15% | 45% | 75% | 100%</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">15th June: 15%<small>234C <strong>Exempt</strong> if paid &gt;= <strong>12%</strong>!</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">15th Sept: 45%<small>234C <strong>Exempt</strong> if paid &gt;= <strong>36%</strong>!</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">15th Dec: 75%<small>Strict 75% (NO tolerance band here)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">15th March: 100%<small>44AD/44ADA Optees pay <strong>100% in ONE shot by 15th Mar</strong>!</small></div>
+  </div>
+  <div style="margin-top:8px; font-size:12.5px; color:#475569; font-weight:600;">&#9889; Exemption [Sec 207]: Resident Senior Citizen (&gt;= 60 yrs) with <strong>NO PGBP income</strong> is EXEMPT from Advance Tax! CG/Lottery shortfall excused if full tax paid in remaining instalments / by 31st Mar!</div>
+</div>
+
         <span class="card-badge">Section 393(1) &amp; (3)</span>
     </div>
     <div class="card-body">
@@ -1747,12 +1113,7 @@
         </ul>
     </div>
 </section>
-
-<!-- ======================================================= -->
-<!-- MODULE 2: TDS ON COMMERCIAL CONTRACTS, RENT & PROPERTY  -->
-<!-- ======================================================= -->
-
-<!-- Section 6: Contractor Payments & Job Work -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-tds-contractors-194c" class="content-card">
     <div id="sec-402"></div>
     <div class="card-header">
@@ -1831,8 +1192,7 @@
         </ul>
     </div>
 </section>
-
-<!-- Section 7: Insurance & LIC Payouts -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-tds-insurance-lic" class="content-card">
     <div class="card-header">
         <h2 class="card-title">
@@ -1908,9 +1268,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 11</span>
+        </div>
+    </div>
 
-<!-- Section 8: Rent, Immovable Property & JDA -->
-<section id="sec-tds-rent-immovable-property" class="content-card">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>TDS on Rent, Immovable Property Transfers &amp; Joint Developm...</span>
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
+        </div>
+        <section id="sec-tds-rent-immovable-property" class="content-card">
     <div class="card-header">
         <h2 class="card-title">
             <span class="card-icon"><i class="fa-solid fa-building"></i></span>
@@ -1986,12 +1355,7 @@
         </ul>
     </div>
 </section>
-
-<!-- ========================================================================= -->
-<!-- MODULE 3: TDS ON PROFESSIONALS, TRUSTS, CASH, PERKS, PARTNERS & NON-RES   -->
-<!-- ========================================================================= -->
-
-<!-- Section 9: Professional & Technical Fees -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-tds-professional-technical-194j" class="content-card">
     <div class="card-header">
         <h2 class="card-title">
@@ -2056,8 +1420,7 @@
         </ul>
     </div>
 </section>
-
-<!-- Section 10: Mutual Funds, Business Trusts, AIF & Securitisation -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-tds-business-trust-aif-securitisation" class="content-card">
     <div class="card-header">
         <h2 class="card-title">
@@ -2117,9 +1480,18 @@
 </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 11</span>
+        </div>
+    </div>
 
-<!-- Section 11: Cash Withdrawal, E-Commerce, Perks & VDA -->
-<section id="sec-tds-cash-withdrawal-194n" class="content-card">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>TDS on Cash Withdrawals, E-Commerce Operators, Business Perks ...</span>
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
+        </div>
+        <section id="sec-tds-cash-withdrawal-194n" class="content-card">
     <div id="sec-tds-perquisites-194r"></div>
     <div class="card-header">
         <h2 class="card-title">
@@ -2202,8 +1574,7 @@
         </ul>
     </div>
 </section>
-
-<!-- Section 12: Partner Remuneration, Non-Resident TDS & Section 396 -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-tds-partners-remuneration-194t" class="content-card">
     <div id="sec-sec394-non-resident-tds"></div>
     <div id="sec-sec396-higher-rates-non-pan"></div>
@@ -2271,13 +1642,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 11</span>
+        </div>
+    </div>
 
-<!-- ========================================================================= -->
-<!-- MODULE 4: TCS PROVISIONS & LOWER / NIL DEDUCTION CERTIFICATES             -->
-<!-- ========================================================================= -->
-
-<!-- Section 13: Comprehensive Tax Collection at Source (TCS) -->
-<section id="sec-sec398-tcs-provisions" class="content-card">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>Comprehensive Tax Collection at Source (TCS) Architecture [Sec...</span>
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
+        </div>
+        <section id="sec-sec398-tcs-provisions" class="content-card">
     <div id="sec-398"></div>
     <div class="card-header">
         <h2 class="card-title">
@@ -2423,9 +1799,18 @@
         </ul>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 11</span>
+        </div>
+    </div>
 
-<!-- Section 14: Lower / Nil Deduction Certificates -->
-<section id="sec-sec395-lower-deduction" class="content-card">
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>Lower or Nil Deduction Certificates &amp; Self-Declarations [S...</span>
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
+        </div>
+        <section id="sec-sec395-lower-deduction" class="content-card">
     <div id="sec-395"></div>
     <div class="card-header">
         <h2 class="card-title">
@@ -2562,12 +1947,7 @@
         </div>
     </div>
 </section>
-
-<!-- ========================================================================= -->
-<!-- MODULE 5: COMPLIANCE, REPORTING, FAILURE & SUMMARY PROCESSING            -->
-<!-- ========================================================================= -->
-
-<!-- Section 15: Compliance and Reporting -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-sec397-compliance-reporting" class="content-card">
     <div id="sec-397"></div>
     <div class="card-header">
@@ -2660,9 +2040,18 @@
         </p>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 7 of 11</span>
+        </div>
+    </div>
 
-<!-- Section 16: Consequences of Failure to Deduct or Pay -->
-<section id="sec-sec401-consequences-default" class="content-card">
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>Consequences of Default: Assessee-in-Default, Interest, Disall...</span>
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
+        </div>
+        <section id="sec-sec401-consequences-default" class="content-card">
     <div id="sec-401"></div>
     <div class="card-header">
         <h2 class="card-title">
@@ -2747,8 +2136,7 @@
         </ul>
     </div>
 </section>
-
-<!-- Section 17: Summary Processing & Bar on Direct Demand -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-summary-processing" class="content-card">
     <div id="sec-399"></div>
     <div id="sec-400"></div>
@@ -2797,12 +2185,7 @@
         </div>
     </div>
 </section>
-
-<!-- ========================================================================= -->
-<!-- MODULE 6: ADVANCE TAX, TAX RECOVERY, TRO POWERS & REFUNDS                 -->
-<!-- ========================================================================= -->
-
-<!-- Section 18: Advance Payment of Tax -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-advance-tax-403-410" class="content-card">
     <div id="sec-403"></div>
     <div id="sec-406"></div>
@@ -2920,9 +2303,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 8 of 11</span>
+        </div>
+    </div>
 
-<!-- Section 19: Collection and Recovery of Tax -->
-<section id="sec-tax-recovery-411-420" class="content-card">
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>Collection &amp; Recovery Machinery: Notice of Demand &amp; TR...</span>
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
+        </div>
+        <section id="sec-tax-recovery-411-420" class="content-card">
     <div id="sec-411"></div>
     <div id="sec-412"></div>
     <div id="sec-413"></div>
@@ -3007,8 +2399,7 @@
         </div>
     </div>
 </section>
-
-<!-- Section 20: Refunds and Interest -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-refunds-interest-437" class="content-card">
     <div id="sec-426"></div>
     <div id="sec-437"></div>
@@ -3079,12 +2470,18 @@
         </p>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 9 of 11</span>
+        </div>
+    </div>
 
-<!-- ========================================================================= -->
-<!-- MODULE 7: ICAI PRACTICAL ILLUSTRATIONS (PART 1: ILL 1 TO 9)              -->
-<!-- ========================================================================= -->
-
-<section id="sec-illustrations" class="content-card">
+    <div class="book-page" id="page-10">
+        <div class="book-header">
+            <span>ICAI Master Illustrations: Comprehensive Step-by-Step Solution...</span>
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
+        </div>
+        <section id="sec-illustrations" class="content-card">
     <div class="card-header">
         <h2 class="card-title">
             <span class="card-icon"><i class="fa-solid fa-graduation-cap"></i></span>
@@ -3373,299 +2770,18 @@
         </div>
     </div>
 </section>
-
-<!-- ========================================================================= -->
-<!-- MODULE 8: ICAI PRACTICAL ILLUSTRATIONS (PART 2: ILL 10 TO 17)             -->
-<!-- ========================================================================= -->
-
-<div class="illustrations-part-2">
-    <!-- Illustration 10 -->
-    <div id="ill-10" class="example-box my-4">
-        <h4 class="example-title"><i class="fa-solid fa-pen-to-square"></i> Illustration 10: Television Programme Production vs. Telecasting Rights [194C vs. 194J]</h4>
-        <p><strong>Problem Statement:</strong></p>
-        <p>
-            Moon TV, a television channel, made payment of ₹50 lakhs to a production house for the production of a programme for telecasting as per specifications given by the channel. The copyright of the programme is also transferred to Moon TV. Would such payment be liable for tax deduction at source under Section 393(1) [Table: Sl. No. 6(i)]? Discuss.
-            <br>Also, examine whether TDS under Sl. 6(i) would be attracted if the payment was made by Moon TV for the acquisition of telecasting rights of content already produced by the production house.
-        </p>
-        <div class="callout callout-info mt-2">
-            <h4 class="callout-title"><i class="fa-solid fa-scale-balanced"></i> Statutory Analysis &amp; Solution</h4>
-            <ol style="margin-left: 20px; line-height: 1.7;">
-                <li><strong>Programme Produced as per Channel's Specifications with Copyright Transfer:</strong>
-                    <br>As per Section 402(47) read with CBDT Circular No. 22/2016, where content is produced according to the specifications provided by the broadcaster and the copyright also gets transferred to the broadcaster, the contract falls within the statutory definition of <strong>"Work"</strong>.
-                    <br><strong>Applicable Section:</strong> Section 393(1) [Table: Sl. No. 6(i)] (Contractor).
-                    <br><strong>Rate of TDS:</strong> <strong>2%</strong> (since production house is a company/firm).
-                    <br><strong>TDS Amount:</strong> ₹50,00,000 &times; 2% = <strong>₹1,00,000</strong>.
-                </li>
-                <li><strong>Acquisition of Telecasting Rights of Pre-existing Content:</strong>
-                    <br>Where the content has already been produced by the production house and the television channel merely acquires the broadcasting/telecasting rights, the contract is <strong>NOT a contract for work</strong>.
-                    <br>Such payment constitutes <strong>Royalty</strong> under Section 393(1) [Table: Sl. No. 6(iii)] (replaces Section 194J) and is subject to TDS @ <strong>2%</strong> (royalty for cinematographic film rights). Sl. 6(i) does NOT apply.
-                </li>
-            </ol>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 10 of 11</span>
         </div>
     </div>
 
-    <!-- Illustration 11 -->
-    <div id="ill-11" class="example-box my-4">
-        <h4 class="example-title"><i class="fa-solid fa-pen-to-square"></i> Illustration 11: Audit Payers, Personal Expenditure &amp; Sl. 6(ii) Thresholds</h4>
-        <p><strong>Problem Statement:</strong></p>
-        <p>
-            Examine whether TDS provisions would be attracted in the following cases, and if so, specify the section and rate of TDS:
-            <br>1. Mr. Ganesh, an individual carrying on retail business with turnover of ₹2.5 crores in T.Y. 2025-26:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp;(a) Contract payment for repair of residential house: ₹5 lakhs.
-            <br>&nbsp;&nbsp;&nbsp;&nbsp;(b) Payment of commission to Mr. Vallish for business purposes: ₹80,000 in November 2026.
-            <br>2. Mr. Rajesh, a wholesale trader whose turnover was ₹95 lakhs in T.Y. 2025-26, made contract payment for reconstruction of residential house of ₹55 lakhs.
-        </p>
-        <div class="callout callout-info mt-2">
-            <h4 class="callout-title"><i class="fa-solid fa-scale-balanced"></i> Statutory Analysis &amp; Solution</h4>
-            <ol style="margin-left: 20px; line-height: 1.7;">
-                <li><strong>Mr. Ganesh (Business Turnover ₹2.5 Cr &gt; ₹1 Cr - Specified Person):</strong>
-                    <br><strong>(a) Residential House Repair (₹5 Lakhs):</strong> Although Mr. Ganesh is subject to tax audit, contract payments made by an individual exclusively for personal purposes (repair of own residence) are <strong>exempt from Sl. 6(i)</strong>. Such personal payments fall under <strong>Sl. 6(ii)</strong> only if they exceed ₹50 Lakhs. Since payment is ₹5 Lakhs (&le; ₹50L), <strong>NO TDS is deductible</strong>.
-                    <br><strong>(b) Business Commission to Mr. Vallish (₹80,000):</strong> Mr. Ganesh is a specified person and commission is for business purposes exceeding ₹20,000. <strong>TDS @ 2%</strong> is deductible under Section 393(1) [Table: Sl. No. 1(ii)].
-                    <br><strong>TDS Amount:</strong> ₹80,000 &times; 2% = <strong>₹1,600</strong>.
-                </li>
-                <li><strong>Mr. Rajesh (Turnover ₹95 Lakhs &le; ₹1 Cr - Non-Audit Individual):</strong>
-                    <br>Mr. Rajesh is not a specified person under Section 402(37). Hence, Sl. 6(i) does not apply.
-                    <br>However, under <strong>Section 393(1) [Table: Sl. No. 6(ii)]</strong> (Old Sec 194M), an individual paying any sum to a resident contractor exceeding <strong>₹50,00,000</strong> during the year must deduct TDS @ <strong>2%</strong>.
-                    <br>Since payment is ₹55,00,000 (exceeds ₹50L):
-                    <br><strong>TDS @ 2%:</strong> ₹55,00,000 &times; 2% = <strong>₹1,10,000</strong>.
-                </li>
-            </ol>
+    <div class="book-page" id="page-11">
+        <div class="book-header">
+            <span>ICAI Test Your Knowledge (TYK): Comprehensive Statutory Questi...</span>
+            <span>Ch 13 &bull; TDS, TCS &amp; Recovery</span>
         </div>
-    </div>
-
-    <!-- Illustration 12 -->
-    <div id="ill-12" class="example-box my-4">
-        <h4 class="example-title"><i class="fa-solid fa-pen-to-square"></i> Illustration 12: Sports Coach Remuneration [Notified Professional Services u/s 194J]</h4>
-        <p><strong>Problem Statement:</strong></p>
-        <p>
-            East Bengal Club, a renowned football club, has engaged Raghu, a resident in India, as its coach at a remuneration of ₹6 lakhs per annum. The club wants to know from you whether it is liable to deduct tax at source from such remuneration.
-        </p>
-        <div class="callout callout-info mt-2">
-            <h4 class="callout-title"><i class="fa-solid fa-scale-balanced"></i> Statutory Analysis &amp; Solution</h4>
-            <p>
-                <strong>Notified Professions under Section 402(28):</strong> Under CBDT Notification No. 88/2008, the Central Board of Direct Taxes has notified <em>sports persons, umpires and referees, coaches and trainers, team physicians and physiotherapists, event managers, commentators, anchors, and sports columnists</em> as authorized professions for the purposes of withholding tax on professional services.
-            </p>
-            <p>
-                Under <strong>Section 393(1) [Table: Sl. No. 6(iii)]</strong>, any person paying fees for professional services to a resident exceeding ₹30,000 must deduct tax @ <strong>10%</strong>.
-            </p>
-            <ul style="margin-left: 20px; line-height: 1.6;">
-                <li>Annual coaching fee paid to Raghu: ₹6,00,000 (Exceeds ₹30,000 threshold).</li>
-                <li><strong>TDS @ 10%:</strong> ₹6,00,000 &times; 10% = <strong>₹60,000</strong>.</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- Illustration 13 -->
-    <div id="ill-13" class="example-box my-4">
-        <h4 class="example-title"><i class="fa-solid fa-pen-to-square"></i> Illustration 13: Life Insurance Policy Maturity Proceeds [Table Sl. 8(iii)]</h4>
-        <p><strong>Problem Statement:</strong></p>
-        <p>
-            Examine the applicability of TDS under Section 393(1) [Table: Sl. No. 8(iii)] in the following cases:
-            <br>(i) Mr. X, a resident, is due to receive ₹4.50 lakhs on 30.6.2026 towards maturity proceeds of an LIC policy taken on 1.7.2023 (Sum assured ₹4 lakhs, annual premium ₹1,25,000). He has not claimed any deduction for premiums.
-            <br>(ii) Mr. Y, a resident, is due to receive ₹3.95 lakhs on 31.12.2026 on an LIC policy taken on 1.1.2012 (Sum assured ₹3.50 lakhs, annual premium ₹26,100).
-            <br>(iii) Mr. Z, a resident, is due to receive ₹95,000 on 1.8.2026 towards maturity of an LIC policy taken on 31.7.2018 (Sum assured ₹90,000, annual premium ₹20,000).
-        </p>
-        <div class="callout callout-info mt-2">
-            <h4 class="callout-title"><i class="fa-solid fa-scale-balanced"></i> Statutory Analysis &amp; Solution</h4>
-            <ol style="margin-left: 20px; line-height: 1.7;">
-                <li><strong>Mr. X:</strong> Policy issued on 1.7.2023. Annual premium (₹1,25,000) exceeds 10% of sum assured (₹40,000). Hence, maturity proceeds are <strong>not exempt</strong> under Schedule III (Sl. 9) / Section 10(10D).
-                    <br>Total premiums paid over 3 years = ₹1,25,000 &times; 3 = ₹3,75,000.
-                    <br><strong>Income Component:</strong> ₹4,50,000 &minus; ₹3,75,000 = <strong>₹75,000</strong>.
-                    <br>Since aggregate maturity proceeds (₹4,50,000) exceed ₹1,00,000, TDS is deductible @ <strong>5% on the income component</strong>:
-                    <br><strong>TDS Amount:</strong> ₹75,000 &times; 5% = <strong>₹3,750</strong>.
-                </li>
-                <li><strong>Mr. Y:</strong> Policy issued on 1.1.2012 (prior to 1.4.2012). Annual premium (₹26,100) is well within 20% of sum assured (₹70,000). The maturity proceeds are <strong>completely exempt</strong> under Schedule III.
-                    <br><strong>TDS Liability: NIL</strong>.
-                </li>
-                <li><strong>Mr. Z:</strong> Annual premium (₹20,000) exceeds 10% of sum assured (₹9,000). Maturity is taxable.
-                    <br>However, under Section 393(1) [Table: Sl. No. 8(iii)], TDS applies only if the aggregate maturity proceeds equal or exceed <strong>₹1,00,000</strong>.
-                    <br>Since gross maturity is ₹95,000 (less than ₹1,00,000 threshold), <strong>NO TDS is deductible</strong>.
-                </li>
-            </ol>
-        </div>
-    </div>
-
-    <!-- Illustration 14 -->
-    <div id="ill-14" class="example-box my-4">
-        <h4 class="example-title"><i class="fa-solid fa-pen-to-square"></i> Illustration 14: Senior Citizen Exemption from Return Filing [Section 395(4) / Form 121]</h4>
-        <p><strong>Problem Statement:</strong></p>
-        <p>
-            Mr. Sharma, a resident Indian aged 77 years, gets pension of ₹82,000 per month from UP State Government credited to his SBI savings account. He also earns interest @ 8% on fixed deposits of ₹40 lakhs with SBI (out of which ₹2 lakh represents a 5-year tax-saving deposit). Savings account interest is ₹9,500.
-            <br>(I) Compute total income and tax liability of Mr. Sharma for T.Y. 2026-27 under the normal provisions (opted out of default regime).
-            <br>(II) What is the tax deductible by SBI? Is Mr. Sharma required to file his Return of Income?
-        </p>
-        <div class="callout callout-info mt-2">
-            <h4 class="callout-title"><i class="fa-solid fa-scale-balanced"></i> Statutory Analysis &amp; Solution</h4>
-            <p><strong>(I) Computation of Total Income &amp; Tax Liability of Mr. Sharma (A.Y. 2027-28):</strong></p>
-            <table class="table-custom my-2">
-                <thead>
-                    <tr>
-                        <th>Particulars</th>
-                        <th>Amount (₹)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Gross Pension (₹82,000 &times; 12)</td>
-                        <td>9,84,000</td>
-                    </tr>
-                    <tr>
-                        <td><em>Less:</em> Standard Deduction u/s 16(ia) / Section 33</td>
-                        <td>(50,000)</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Income under the head 'Salaries'</strong></td>
-                        <td><strong>9,34,000</strong></td>
-                    </tr>
-                    <tr>
-                        <td>Interest on Fixed Deposits (₹40,00,000 &times; 8%)</td>
-                        <td>3,20,000</td>
-                    </tr>
-                    <tr>
-                        <td>Interest on Savings Account</td>
-                        <td>9,500</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Gross Total Income</strong></td>
-                        <td><strong>12,63,500</strong></td>
-                    </tr>
-                    <tr>
-                        <td><em>Less:</em> Deduction under Section 80C (5-year term deposit - capped)</td>
-                        <td>(1,50,000)</td>
-                    </tr>
-                    <tr>
-                        <td><em>Less:</em> Deduction under Section 80TTB (Interest for Senior Citizen - max)</td>
-                        <td>(50,000)</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Total Income (Rounded off)</strong></td>
-                        <td><strong>10,63,500</strong></td>
-                    </tr>
-                    <tr>
-                        <td>Tax on ₹10,63,500 (Senior Citizen Slabs: Nil up to ₹3L, 5% next ₹2L, 20% next ₹5L, 30% balance ₹63,500)</td>
-                        <td>1,29,050</td>
-                    </tr>
-                    <tr>
-                        <td><em>Add:</em> Health and Education Cess @ 4%</td>
-                        <td>5,162</td>
-                    </tr>
-                    <tr>
-                        <td><strong>Total Tax Liability (Rounded off u/s 288B)</strong></td>
-                        <td><strong>₹1,34,210</strong></td>
-                    </tr>
-                </tbody>
-            </table>
-            <p><strong>(II) Bank Obligation &amp; Return Exemption:</strong></p>
-            <p>
-                Since Mr. Sharma is aged <strong>77 years (&ge; 75 years)</strong> and receives pension and interest only from the specified bank (SBI), upon furnishing declaration in <strong>Form 121</strong>:
-                <br>• SBI will deduct tax of <strong>₹1,34,210</strong> under Section 395(4).
-                <br>• Mr. Sharma is <strong>completely exempt from the requirement of filing a Return of Income</strong> for T.Y. 2026-27 under Section 139(1).
-            </p>
-        </div>
-    </div>
-
-    <!-- Illustration 15 -->
-    <div id="ill-15" class="example-box my-4">
-        <h4 class="example-title"><i class="fa-solid fa-pen-to-square"></i> Illustration 15: Lottery Prize in Kind (Luxury Car) [Section 393(3) Sl. 1]</h4>
-        <p><strong>Problem Statement:</strong></p>
-        <p>
-            Mr. Govind won the first prize in a lottery ticket, and the prize was a Maruti car worth ₹5 lakhs. What is the procedure to be adopted before handing over the Maruti car to Mr. Govind?
-        </p>
-        <div class="callout callout-info mt-2">
-            <h4 class="callout-title"><i class="fa-solid fa-scale-balanced"></i> Statutory Analysis &amp; Solution</h4>
-            <p>
-                <strong>Section 393(3) [Table: Sl. No. 1]</strong> mandates tax deduction at source @ <strong>30%</strong> on winnings from lotteries exceeding ₹10,000.
-            </p>
-            <p>
-                <strong>Proviso for Prizes Wholly in Kind:</strong> Where the winning is wholly in kind, the person responsible for paying the prize <strong>shall not release the winning</strong> until they ensure that the tax has been paid in respect of such winning.
-            </p>
-            <ul style="margin-left: 20px; line-height: 1.7;">
-                <li>The market value of the Maruti car is ₹5,00,000.</li>
-                <li>Tax payable @ 30%: ₹5,00,000 &times; 30% = <strong>₹1,50,000</strong>.</li>
-                <li><strong>Procedure:</strong> The lottery distributor/organizer must either collect ₹1,50,000 in cash or demand draft from Mr. Govind and deposit it into the Government treasury, OR obtain from Mr. Govind an advance tax payment challan verifying that ₹1,50,000 has been remitted to the Central Government under the appropriate tax challan. Only thereafter can the car be released.</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- Illustration 16 -->
-    <div id="ill-16" class="example-box my-4">
-        <h4 class="example-title"><i class="fa-solid fa-pen-to-square"></i> Illustration 16: Computation of Interest for Non-Deduction &amp; Late Payment [Section 401(1)]</h4>
-        <p><strong>Problem Statement:</strong></p>
-        <p>
-            An amount of ₹60,000 was paid to Mr. X on 1.7.2026 towards fees for professional services without deduction of tax at source. Subsequently, another payment of ₹50,000 was due to Mr. X on 28.2.2027, from which tax @ 10% (amounting to ₹11,000) on the entire aggregate amount of ₹1,10,000 was deducted. However, this tax of ₹11,000 was deposited only on 22.6.2027. Compute the interest chargeable under Section 401(1) (replaces Section 201(1A)).
-        </p>
-        <div class="callout callout-info mt-2">
-            <h4 class="callout-title"><i class="fa-solid fa-scale-balanced"></i> Statutory Analysis &amp; Solution</h4>
-            <p>Interest under Section 401(1) is bifurcated into two separate statutory periods:</p>
-            <table class="table-custom my-2">
-                <thead>
-                    <tr>
-                        <th>Default Head</th>
-                        <th>Applicable Period</th>
-                        <th>Tax Base</th>
-                        <th>Rate &amp; Calculation</th>
-                        <th>Interest (₹)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>1. Default in Deduction [Sec 401(1)(i)]</strong></td>
-                        <td>From 1.7.2026 to 28.2.2027 (8 calendar months: Jul, Aug, Sep, Oct, Nov, Dec, Jan, Feb)</td>
-                        <td>₹6,000 (10% of ₹60k)</td>
-                        <td>1% per month &times; 8 months</td>
-                        <td><strong>480</strong></td>
-                    </tr>
-                    <tr>
-                        <td><strong>2. Default in Payment [Sec 401(1)(ii)]</strong></td>
-                        <td>From 28.2.2027 to 22.6.2027 (5 calendar months: Feb, Mar, Apr, May, Jun - part of month counts as full)</td>
-                        <td>₹11,000 (Full TDS)</td>
-                        <td>1.5% per month &times; 5 months</td>
-                        <td><strong>825</strong></td>
-                    </tr>
-                    <tr>
-                        <td colspan="4" style="text-align: right; font-weight: 700;">Total Statutory Interest Chargeable:</td>
-                        <td><strong>₹1,305</strong></td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </div>
-
-    <!-- Illustration 17 -->
-    <div id="ill-17" class="example-box my-4">
-        <h4 class="example-title"><i class="fa-solid fa-pen-to-square"></i> Illustration 17: Notice of Demand, Appellate Modifications &amp; Interest [Sections 411 &amp; 412]</h4>
-        <p><strong>Problem Statement:</strong></p>
-        <p>
-            The Assessing Officer issued a notice of demand under Section 411 to Mr. X on 1.10.2028 for payment of ₹15 lakhs towards tax liability for T.Y. 2026-27, requiring payment within 30 days.
-            <br>(a) Is he required to issue fresh notice of demand, and for what amount, in the following two independent cases:
-            <br>&nbsp;&nbsp;&nbsp;&nbsp;(i) If tax demand is reduced to ₹12 lakhs by CIT(A)?
-            <br>&nbsp;&nbsp;&nbsp;&nbsp;(ii) If tax demand is increased to ₹20 lakhs by ITAT?
-            <br>(b) How would interest liability under Section 411(3) / 220(2) be calculated if demand is reduced to ₹12 lakhs?
-        </p>
-        <div class="callout callout-info mt-2">
-            <h4 class="callout-title"><i class="fa-solid fa-scale-balanced"></i> Statutory Analysis &amp; Solution</h4>
-            <ol style="margin-left: 20px; line-height: 1.7;">
-                <li><strong>(a)(i) Demand Reduced to ₹12 Lakhs by CIT(A):</strong>
-                    <br>Under the Taxation Laws (Continuation and Validation of Recovery Proceedings) Act, where a tax demand is reduced in appeal, the Assessing Officer is <strong>NOT required to issue a fresh notice of demand</strong>.
-                    <br>The AO merely issues an intimation of reduction to the assessee and TRO. Recovery proceedings continue for the reduced amount of ₹12 lakhs without invalidating the original notice.
-                </li>
-                <li><strong>(a)(ii) Demand Increased to ₹20 Lakhs by ITAT:</strong>
-                    <br>Where the demand is enhanced in appeal, the original notice of demand remains valid for the original ₹15 lakhs.
-                    <br>The Assessing Officer is statutorily required to <strong>issue a fresh notice of demand ONLY for the enhanced amount of ₹5 lakhs</strong> (₹20L &minus; ₹15L).
-                </li>
-                <li><strong>(b) Computation of Interest on Reduced Demand:</strong>
-                    <br>Interest @ 1% per month under Section 411(3) will be calculated strictly on the <strong>reduced demand of ₹12 lakhs</strong>, starting from the expiry of 30 days from the date of service of the original notice of demand (i.e., from 1.11.2028).
-                </li>
-            </ol>
-        </div>
-    </div>
-</div>
-
-<!-- ========================================================================= -->
-<!-- MODULE 9: ICAI TEST YOUR KNOWLEDGE (TYK) PRACTICAL QUESTIONS (1 TO 13)    -->
-<!-- ========================================================================= -->
-
-<section id="sec-tyk" class="content-card">
+        <section id="sec-tyk" class="content-card">
     <div class="card-header">
         <h2 class="card-title">
             <span class="card-icon"><i class="fa-solid fa-clipboard-question"></i></span>
@@ -4252,114 +3368,16 @@
         </div>
     </div>
 </section>
-
-<!-- CHAPTER FOOTER & NAVIGATION -->
-                <footer style="margin-top: 64px; padding-top: 32px; border-top: 2px solid var(--slate-100);">
-                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
-                        <div>
-                            <a href="digital_transactions_vda.html" style="display: inline-flex; align-items: center; gap: 8px; color: var(--primary); text-decoration: none; font-weight: 700; font-size: 14px;">
-                                <i class="fa-solid fa-arrow-left"></i> Previous: Chapter 12 - Digital Transactions &amp; VDAs
-                            </a>
-                        </div>
-                        <div>
-                            <a href="../../notes/dtnotes.html" style="display: inline-flex; align-items: center; gap: 8px; color: var(--primary); text-decoration: none; font-weight: 700; font-size: 14px;">
-                                Chapter Index: Direct Tax Master Portal <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div style="text-align: center; margin-top: 40px; color: var(--slate-400); font-size: 13px;">
-                        <p>&copy; 2026 Calcium Notes &bull; CA Final Direct Tax Master Portal &bull; Updated for Finance Act, 2026 &amp; Income-tax Act, 2025.</p>
-                        <p style="font-size: 11.5px; margin-top: 4px;">Strictly for educational review and exam preparation based on the ICAI Study Material.</p>
-                    </div>
-                </footer>
-
-            </div> <!-- End reading-container -->
-        </main>
-    </div> <!-- End page-wrapper -->
-
-    <!-- Interactive JavaScript -->
-    <script>
-        (function() {
-            // 1. Reading Progress Bar
-            const progressBar = document.getElementById('scroll-progress-bar');
-            window.addEventListener('scroll', () => {
-                const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
-                const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
-                if (progressBar) {
-                    progressBar.style.width = progress + '%';
-                }
-            });
-
-            // 2. Sidebar Search Filter
-            const searchInput = document.getElementById('sidebar-search');
-            const menuLinks = document.querySelectorAll('.sidebar-link');
-            const sectionTitles = document.querySelectorAll('.sidebar-section-title');
-
-            if (searchInput) {
-                searchInput.addEventListener('input', function() {
-                    const query = this.value.toLowerCase().trim();
-                    menuLinks.forEach(link => {
-                        const text = link.textContent.toLowerCase();
-                        const href = link.getAttribute('href').toLowerCase();
-                        const match = text.includes(query) || href.includes(query);
-                        link.parentElement.style.display = match ? 'block' : 'none';
-                    });
-
-                    sectionTitles.forEach(title => {
-                        let next = title.nextElementSibling;
-                        let anyVisible = false;
-                        while (next && !next.classList.contains('sidebar-section-title')) {
-                            if (next.style.display !== 'none') {
-                                anyVisible = true;
-                                break;
-                            }
-                            next = next.nextElementSibling;
-                        }
-                        title.style.display = anyVisible || query === '' ? 'block' : 'none';
-                    });
-                });
-            }
-
-            // 3. Active Link Highlighting on Scroll
-            const sections = document.querySelectorAll('section[id], div[id^="ill-"], div[id^="tyk-"]');
-            const observerOptions = {
-                root: null,
-                rootMargin: '-80px 0px -70% 0px',
-                threshold: 0
-            };
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const id = entry.target.getAttribute('id');
-                        menuLinks.forEach(link => {
-                            if (link.getAttribute('href') === '#' + id) {
-                                menuLinks.forEach(l => l.classList.remove('active'));
-                                link.classList.add('active');
-                            }
-                        });
-                    }
-                });
-            }, observerOptions);
-
-            sections.forEach(sec => observer.observe(sec));
-
-            // 4. Keyboard Shortcuts
-            document.addEventListener('keydown', (e) => {
-                if (e.key === '/' && document.activeElement !== searchInput) {
-                    e.preventDefault();
-                    if (searchInput) {
-                        searchInput.focus();
-                    }
-                } else if (e.key === 'Escape' && document.activeElement === searchInput) {
-                    searchInput.value = '';
-                    searchInput.dispatchEvent(new Event('input'));
-                    searchInput.blur();
-                }
-            });
-        })();
-    </script>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 11 of 11</span>
+        </div>
+    </div>
+    <div class="chapter-nav-row">
+        <a href="digital_transactions_vda.html" class="chapter-nav-btn">&larr; Prev: Ch 12 &bull; VDA &amp; Digital Tax</a>
+        <a href="it_authorities_search_seizure.html" class="chapter-nav-btn">Next: Ch 14 &bull; Search &amp; Survey &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
-</html>
 
+</html>

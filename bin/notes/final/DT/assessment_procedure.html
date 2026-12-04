@@ -1,894 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chapter 15: Assessment Procedure, Faceless Assessment &amp; Reassessment (Sections 262 to 296) | CA Final Direct Tax Laws | AY 2025-26 &amp; AY 2026-27</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-light: #eff6ff;
-            --secondary: #0d9488;
-            --secondary-light: #f0fdfa;
-            --slate-50: #f8fafc;
-            --slate-100: #f1f5f9;
-            --slate-200: #e2e8f0;
-            --slate-300: #cbd5e1;
-            --slate-400: #94a3b8;
-            --slate-500: #64748b;
-            --slate-600: #475569;
-            --slate-700: #334155;
-            --slate-800: #1e293b;
-            --slate-900: #0f172a;
-            --emerald-50: #ecfdf5;
-            --emerald-600: #059669;
-            --rose-50: #fff1f2;
-            --rose-600: #e11d48;
-            --amber-50: #fffbeb;
-            --amber-500: #f59e0b;
-            --amber-600: #d97706;
-            --purple-50: #faf5ff;
-            --purple-600: #9333ea;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            background-color: var(--slate-50);
-            color: var(--slate-800);
-            line-height: 1.65;
-            font-size: 14.5px;
-        }
-
-        /* ═══════════════════════════════════════
-   SCROLL PROGRESS BAR
-═══════════════════════════════════════ */
-#scroll-progress-container {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: rgba(226, 232, 240, 0.6);
-    z-index: 9999;
-    backdrop-filter: blur(2px);
-}
-#scroll-progress-bar {
-    height: 100%;
-    width: 0%;
-    background: linear-gradient(90deg, #2563eb 0%, #7c3aed 50%, #0ea5e9 100%);
-    border-radius: 0 2px 2px 0;
-    transition: width 0.1s linear;
-    box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
-}/* Layout Structure */
-        .page-wrapper {
-            display: flex;
-            min-height: 100vh;
-        }
-
-        /* Sidebar Styling */
-        .sidebar {
-            width: 310px;
-            background-color: #ffffff;
-            border-right: 1px solid var(--slate-200);
-            position: fixed;
-            top: 0;
-            bottom: 0;
-            left: 0;
-            overflow-y: auto;
-            z-index: 900;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .sidebar-header {
-            padding: 24px 20px 16px;
-            border-bottom: 1px solid var(--slate-100);
-            background: #ffffff;
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
-
-        .sidebar-brand {
-            font-size: 11px;
-            font-weight: 800;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--primary);
-            margin-bottom: 4px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .sidebar-title {
-            font-size: 15px;
-            font-weight: 800;
-            color: var(--slate-900);
-            line-height: 1.3;
-        }
-
-        .sidebar-search-box {
-            margin-top: 14px;
-            position: relative;
-        }
-
-        .sidebar-search-box input {
-            width: 100%;
-            padding: 7px 10px 7px 32px;
-            font-size: 12.5px;
-            border: 1px solid var(--slate-200);
-            border-radius: 6px;
-            background-color: var(--slate-50);
-            color: var(--slate-800);
-            outline: none;
-            transition: all 0.2s;
-        }
-
-        .sidebar-search-box input:focus {
-            border-color: var(--primary);
-            background-color: #ffffff;
-            box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
-        }
-
-        .sidebar-search-box i {
-            position: absolute;
-            left: 10px;
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--slate-400);
-            font-size: 12px;
-        }
-
-        .sidebar-nav {
-            padding: 16px 12px 32px;
-            list-style: none;
-            flex: 1;
-        }
-
-        .sidebar-section-title {
-            font-size: 10px;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--slate-400);
-            padding: 14px 10px 6px;
-        }
-
-        .sidebar-item {
-            margin-bottom: 2px;
-        }
-
-        .sidebar-link {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            padding: 8px 12px;
-            font-size: 12.5px;
-            font-weight: 600;
-            color: var(--slate-600);
-            text-decoration: none;
-            border-radius: 6px;
-            transition: all 0.15s;
-        }
-
-        .sidebar-link:hover {
-            background-color: var(--slate-100);
-            color: var(--primary);
-        }
-
-        .sidebar-link.active {
-            background-color: var(--primary-light);
-            color: var(--primary);
-            font-weight: 700;
-        }
-
-        .sidebar-link i {
-            font-size: 13px;
-            width: 16px;
-            text-align: center;
-            color: var(--slate-400);
-        }
-
-        .sidebar-link.active i {
-            color: var(--primary);
-        }
-
-        /* Main Content Container */
-        .main-content {
-            margin-left: 310px;
-            flex: 1;
-            padding: 32px 40px 80px;
-            max-width: 1140px;
-        }
-
-        .reading-container {
-            margin: 0 auto;
-        }
-
-        /* Breadcrumb */
-        .breadcrumb-nav {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 12px;
-            color: var(--slate-400);
-            margin-bottom: 24px;
-        }
-
-        .breadcrumb-nav a {
-            color: var(--slate-500);
-            text-decoration: none;
-            font-weight: 600;
-            transition: color 0.15s;
-        }
-
-        .breadcrumb-nav a:hover {
-            color: var(--primary);
-        }
-
-        /* Chapter Banner */
-        .chapter-header {
-            background: linear-gradient(135deg, #ffffff 0%, var(--slate-50) 100%);
-            border: 1px solid var(--slate-200);
-            border-left: 6px solid var(--primary);
-            padding: 28px 32px;
-            border-radius: 12px;
-            margin-bottom: 32px;
-            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
-        }
-
-        .chapter-meta {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-bottom: 12px;
-            flex-wrap: wrap;
-        }
-
-        .chapter-badge {
-            background-color: var(--primary);
-            color: #ffffff;
-            font-size: 11px;
-            font-weight: 800;
-            padding: 4px 10px;
-            border-radius: 9999px;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
-
-        .law-badge {
-            background-color: var(--secondary-light);
-            color: var(--secondary);
-            font-size: 11px;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 9999px;
-            display: flex;
-            align-items: center;
-            gap: 5px;
-        }
-
-        .chapter-title {
-            font-size: 26px;
-            font-weight: 800;
-            color: var(--slate-900);
-            line-height: 1.25;
-            margin-bottom: 10px;
-        }
-
-        .chapter-subtitle {
-            font-size: 14px;
-            color: var(--slate-600);
-            line-height: 1.6;
-        }
-
-        /* Content Cards & Sections */
-        .content-card {
-            background-color: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-radius: 12px;
-            margin-bottom: 36px;
-            overflow: hidden;
-            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.02);
-        }
-
-        .card-header {
-            padding: 18px 24px;
-            background-color: #ffffff;
-            border-bottom: 1px solid var(--slate-100);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-        }
-
-        .card-title {
-            font-size: 18px;
-            font-weight: 800;
-            color: var(--slate-900);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .card-icon {
-            width: 32px;
-            height: 32px;
-            border-radius: 8px;
-            background-color: var(--primary-light);
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 14px;
-        }
-
-        .card-badge {
-            font-size: 11px;
-            font-weight: 700;
-            padding: 3px 8px;
-            border-radius: 6px;
-            background-color: var(--slate-100);
-            color: var(--slate-600);
-        }
-
-        .card-body {
-            padding: 24px;
-        }
-
-        /* Typography & Components */
-        p {
-            margin-bottom: 14px;
-            color: var(--slate-700);
-            font-size: 14px;
-        }
-
-        /* Stat / Metric Grid */
-        .grid {
-            display: grid;
-            gap: 16px;
-        }
-
-        .grid-2 { grid-template-columns: repeat(2, 1fr); }
-        .grid-3 { grid-template-columns: repeat(3, 1fr); }
-        .grid-4 { grid-template-columns: repeat(4, 1fr); }
-
-        .stat-box {
-            background: var(--slate-50);
-            border: 1px solid var(--slate-200);
-            border-top: 4px solid var(--primary);
-            border-radius: 8px;
-            padding: 16px;
-            text-align: center;
-        }
-
-        .stat-number {
-            font-size: 20px;
-            font-weight: 800;
-            color: var(--primary);
-            line-height: 1.2;
-        }
-
-        .stat-label {
-            font-size: 11.5px;
-            font-weight: 700;
-            color: var(--slate-600);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-top: 4px;
-        }
-
-        /* Tables */
-        .table-custom {
-            width: 100%;
-            border-collapse: separate;
-            border-spacing: 0;
-            margin: 16px 0;
-            font-size: 13px;
-            border: 1px solid var(--slate-200);
-            border-radius: 8px;
-            overflow: hidden;
-        }
-
-        .table-custom th {
-            background-color: var(--slate-100);
-            color: var(--slate-800);
-            font-weight: 700;
-            text-align: left;
-            padding: 10px 14px;
-            border-bottom: 1px solid var(--slate-200);
-            border-right: 1px solid var(--slate-200);
-        }
-
-        .table-custom th:last-child {
-            border-right: none;
-        }
-
-        .table-custom td {
-            padding: 10px 14px;
-            border-bottom: 1px solid var(--slate-100);
-            border-right: 1px solid var(--slate-100);
-            color: var(--slate-700);
-            vertical-align: top;
-        }
-
-        .table-custom td:last-child {
-            border-right: none;
-        }
-
-        .table-custom tr:last-child td {
-            border-bottom: none;
-        }
-
-        .table-custom tr:hover td {
-            background-color: var(--slate-50);
-        }
-
-        /* Alerts & Callouts */
-        .callout {
-            border-radius: 8px;
-            padding: 14px 18px;
-            margin: 18px 0;
-            font-size: 13px;
-            border-left: 4px solid transparent;
-        }
-
-        .callout-info {
-            background-color: var(--primary-light);
-            border-left-color: var(--primary);
-            color: var(--slate-800);
-        }
-
-        .callout-warning {
-            background-color: var(--amber-50);
-            border-left-color: var(--amber-500);
-            color: var(--slate-800);
-        }
-
-        .callout-danger {
-            background-color: var(--rose-50);
-            border-left-color: var(--rose-600);
-            color: var(--slate-800);
-        }
-
-        .callout-success {
-            background-color: var(--emerald-50);
-            border-left-color: var(--emerald-600);
-            color: var(--slate-800);
-        }
-
-        .callout-title {
-            font-weight: 800;
-            font-size: 13.5px;
-            margin-bottom: 6px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        /* Example / Illustration Box */
-        .example-box {
-            background-color: #ffffff;
-            border: 1px solid var(--slate-200);
-            border-left: 4px solid var(--secondary);
-            border-radius: 8px;
-            padding: 20px;
-            margin: 20px 0;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
-        }
-
-        .example-title {
-            font-size: 15px;
-            font-weight: 800;
-            color: var(--slate-900);
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        /* Timeline / Procedure Steps */
-        .timeline-step {
-            position: relative;
-            padding-left: 32px;
-            margin-bottom: 20px;
-        }
-
-        .timeline-step:last-child {
-            margin-bottom: 0;
-        }
-
-        .timeline-dot {
-            position: absolute;
-            left: 0;
-            top: 2px;
-            width: 20px;
-            height: 20px;
-            border-radius: 50%;
-            background-color: var(--primary);
-            color: #ffffff;
-            font-size: 10px;
-            font-weight: 800;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        /* Responsive Breakpoints */
-        @media (max-width: 992px) {
-            .sidebar {
-                transform: translateX(-100%);
-                transition: transform 0.3s ease;
-            }
-            .sidebar.open {
-                transform: translateX(0);
-            }
-            .main-content {
-                margin-left: 0;
-                padding: 24px 20px;
-            }
-            .grid-3, .grid-4 {
-                grid-template-columns: 1fr;
-            }
-        }
-    
-        /* ═══════════════════════════════════════════════════════════
-           CALCIUM NOTES DT - PREMIUM HANDWRITTEN VISUAL IDENTITY
-           ═══════════════════════════════════════════════════════════ */
-        :root {
-            --notes-body: 'Kalam', cursive;
-            --notes-heading: 'Patrick Hand', cursive;
-            --notes-highlight: 'Caveat', cursive;
-            --notes-table: Arial, sans-serif;
-
-            /* Heading Colors: Heading One Color & Subheading One Color */
-            --heading-one-color: #1e3a8a;      /* Heading One Color: Deep Navy Blue */
-            --subheading-one-color: #0284c7;   /* Subheading One Color: Vibrant Sapphire Blue */
-            --text-black: #000000;             /* All Data in Pure Black */
-
-            --font-sans: var(--notes-body);
-            --font-heading: var(--notes-heading);
-            --font-highlight: var(--notes-highlight);
-            --font-mono: var(--notes-table);
-        }
-
-        /* Base Body Typography & Background */
-        body {
-            font-family: var(--notes-body) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-            color: var(--text-black) !important;
-            background-color: #fdfbf7 !important;
-            overflow-x: hidden;
-        }
-
-        /* 1. All Main Headings - ONE Color (Deep Navy Blue #1e3a8a) + Patrick Hand */
-        h1, h2,
-        .chapter-title,
-        .hero-title,
-        .section-heading,
-        .section-title,
-        .section-card-title,
-        .section-header-title,
-        .card-title,
-        .sec-name,
-        .content-section > h2,
-        .chapter-content-section h2 {
-            font-family: var(--notes-heading) !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.3px !important;
-        }
-
-        h1, .chapter-title, .hero-title {
-            font-size: 2.25rem !important;
-            line-height: 1.25 !important;
-            margin-bottom: 14px !important;
-        }
-
-        h2, .section-heading, .section-title, .section-card-title, .content-section > h2 {
-            font-size: 1.6rem !important;
-            line-height: 1.3 !important;
-            margin-bottom: 16px !important;
-            border-bottom: 2px solid #e2e8f0;
-            padding-bottom: 8px;
-        }
-
-        /* 2. All Subheadings - ONE Color (Vibrant Sapphire Blue #0284c7) + Patrick Hand */
-        h3, h4,
-        .sub-heading,
-        .subtopic-title,
-        .provision-title,
-        .rules-title,
-        .theory-title,
-        .subsection-title,
-        .statutory-box-header,
-        .example-title,
-        .tyk-title,
-        .sub-sub-heading,
-        .card-header-sub,
-        .callout-title,
-        .step-title,
-        .tyk-subheading,
-        .sub-subheading {
-            font-family: var(--notes-heading) !important;
-            color: var(--subheading-one-color) !important;
-            font-weight: 400 !important;
-            letter-spacing: 0.2px !important;
-        }
-
-        h3, .subtopic-title, .provision-title, .rules-title, .theory-title, .statutory-box-header {
-            font-size: 1.28rem !important;
-            line-height: 1.35 !important;
-            margin-top: 18px !important;
-            margin-bottom: 10px !important;
-        }
-
-        h4, .example-title, .callout-title, .step-title, .tyk-title {
-            font-size: 1.1rem !important;
-            line-height: 1.4 !important;
-            margin-top: 14px !important;
-            margin-bottom: 8px !important;
-        }
-
-        /* 3. All Data & Content Text in PURE BLACK (#000000) */
-        p, li, dd, dt,
-        .concept-body,
-        .provision-body,
-        .card-body,
-        .analysis-text,
-        .explanation-text,
-        .chapter-desc,
-        .content-card p,
-        .theory-box p,
-        .law-box p,
-        .tyk-question,
-        .tyk-solution,
-        .step-desc,
-        .lead-text,
-        .notes-content {
-            font-family: var(--notes-body) !important;
-            color: var(--text-black) !important;
-            font-size: 17.5px !important;
-            line-height: 1.68 !important;
-        }
-
-        li {
-            margin-bottom: 6px;
-        }
-
-        /* 4. Highlights, Important Points & Traps in Caveat */
-        .important,
-        .important-point,
-        .highlight,
-        .key-takeaway,
-        .exam-trap-header {
-            font-family: var(--notes-highlight) !important;
-            font-weight: 700 !important;
-            font-size: 1.3em !important;
-        }
-
-        .exam-trap-box, .callout-trap {
-            background-color: #fffbeb !important;
-            border: 1px solid #fde68a !important;
-            border-left: 5px solid #d97706 !important;
-            border-radius: 8px !important;
-            padding: 14px 18px !important;
-            margin: 16px 0 !important;
-        }
-
-        .exam-trap-box p, .callout-trap p {
-            color: #78350f !important;
-        }
-
-        /* 5. Tables, Computations, Rates & Formulas strictly in Arial */
-        table,
-        .tax-table,
-        .data-table,
-        .summary-table,
-        .styled-table {
-            font-family: var(--notes-table) !important;
-            font-size: 14.5px !important;
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            background: #ffffff;
-        }
-
-        th {
-            font-family: var(--notes-table) !important;
-            background-color: #f1f5f9 !important;
-            color: var(--heading-one-color) !important;
-            font-weight: 700 !important;
-            padding: 10px 14px;
-            border: 1px solid #cbd5e1;
-            font-size: 14px !important;
-        }
-
-        td {
-            font-family: var(--notes-table) !important;
-            color: var(--text-black) !important;
-            padding: 9px 14px;
-            border: 1px solid #e2e8f0;
-            font-size: 14px !important;
-        }
-
-        .statutory-box,
-        .statutory-pill,
-        .limit-pill,
-        .meta-pill,
-        .tax-rate,
-        .calc,
-        .formula,
-        code, pre {
-            font-family: var(--notes-table) !important;
-        }
-
-        code, pre, .statute-code, .section-badge, .sidebar-badge {
-            font-family: var(--notes-table) !important;
-        }
-
-        /* 6. Sidebar Navigation UI remains clean Sans-Serif */
-        .sidebar, .sidebar * {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
-        }
-    </style>
-    <!-- High-Legibility Fonts for CA Final Revision: Plus Jakarta Sans & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dt_book.css">
 </head>
+
 <body>
-        <!-- ═══ SCROLL PROGRESS BAR ═══ -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
-    </div>
-
-    <div class="page-wrapper">
-        <!-- Persistent Sidebar -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <div class="sidebar-brand">
-                    <i class="fa-solid fa-graduation-cap"></i> Calcium Notes &bull; CA Final
-                </div>
-                <div class="sidebar-title">
-                    Chapter 15: Assessment Procedure
-                </div>
-                <div class="sidebar-search-box">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="sidebar-search" placeholder="Quick find section or topic... (Press '/' to focus)">
-                </div>
-            </div>
-
-            <ul class="sidebar-nav">
-                <li class="sidebar-section-title">Returns &amp; Compliance</li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-overview">
-                        <i class="fa-solid fa-compass"></i> Chapter Architecture &amp; Overview
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-pan-mandatory-quoting">
-                        <i class="fa-solid fa-id-card"></i> PAN Allotment &amp; Quoting [Sec 262]
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-return-filing-mandates">
-                        <i class="fa-solid fa-file-invoice"></i> Mandatory Filing &amp; 7th Proviso [Sec 263]
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-types-of-returns">
-                        <i class="fa-solid fa-clock-rotate-left"></i> Belated, Revised &amp; Defective [Sec 263]
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-updated-return-tax">
-                        <i class="fa-solid fa-pen-to-square"></i> Updated Return &amp; Additional Tax [Sec 263(6), 267]
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-verification-self-assessment">
-                        <i class="fa-solid fa-signature"></i> Verification, TRP &amp; Self-Tax [Sec 264-266]
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">Inquiry &amp; Assessment</li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-inquiry-valuation-special-audit">
-                        <i class="fa-solid fa-magnifying-glass"></i> Inquiry &amp; Special Audit [Sec 268-269]
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-summary-processing-scrutiny">
-                        <i class="fa-solid fa-microchip"></i> Summary &amp; Scrutiny Assessment [Sec 270]
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-best-judgment-directions">
-                        <i class="fa-solid fa-gavel"></i> Best Judgment Assessment [Sec 271-272]
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-faceless-assessment-drp">
-                        <i class="fa-solid fa-shield-halved"></i> Faceless Scheme &amp; DRP [Sec 273, 275]
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">Reassessment &amp; Special Cases</li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-reassessment-time-limits">
-                        <i class="fa-solid fa-arrows-rotate"></i> Reassessment (Escaped Income) [Sec 279-286]
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-rectification-demand-block">
-                        <i class="fa-solid fa-box-archive"></i> Rectification, Demand &amp; Block [Sec 287-296]
-                    </a>
-                </li>
-
-                <li class="sidebar-section-title">ICAI Practice Question Bank</li>
-                <li class="sidebar-item">
-                    <a class="sidebar-link" href="#sec-tyk">
-                        <i class="fa-solid fa-clipboard-question"></i> Test Your Knowledge (TYK 1-16)
-                    </a>
-                </li>
-            </ul>
-        </aside>
-
-        <!-- Main Reading Area -->
-        <main class="main-content">
-            <div class="reading-container">
-                <!-- Breadcrumbs -->
-                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; flex-wrap: wrap; gap: 8px;">
-                    <div class="breadcrumb-nav" style="margin-bottom: 0;">
-                        <a href="../../notes/dtnotes.html">Direct Tax Hub</a>
-                        <span>/</span>
-                        <a href="../../notes/dtsections.html">Section Index</a>
-                        <span>/</span>
-                        <span style="color: var(--slate-900); font-weight: 700;">Chapter 15: Assessment Procedure</span>
-                    </div>
-                    <div style="font-size: 12px; font-weight: 700; color: var(--slate-500);">
-                        Updated for Finance Act, 2026 &amp; ITA 2025
-                    </div>
-                </div>
-
-                <!-- Chapter Banner -->
-                <header class="chapter-header">
-                    <div class="chapter-meta">
-                        <span class="chapter-badge">Chapter 15</span>
-                        <span class="law-badge"><i class="fa-solid fa-scale-balanced"></i> Income-tax Act, 2025</span>
-                        <span class="law-badge"><i class="fa-solid fa-file-invoice"></i> Sections 262 to 296 &amp; 314</span>
-                        <span class="law-badge" style="background: var(--purple-50); color: var(--purple-600);"><i class="fa-solid fa-certificate"></i> FA 2026 Updated</span>
-                    </div>
-                    <h1 class="chapter-title">Assessment Procedure, Faceless Assessment, Reassessment &amp; Search Block Assessment</h1>
-                    <p class="chapter-subtitle">
-                        An encyclopedic CA Final master compendium covering the entire assessment lifecycle under the Income-tax Act, 2025: mandatory PAN quoting and linking rules (Section 262), Return of Income deadlines and high-value 7th Proviso triggers (Section 263(1)), Belated, Revised, and Defective returns, Updated Return (ITR-U) with additional tax (Sections 263(6) &amp; 267), Modified returns in corporate reorganisations (Section 314), Self-assessment tax (Section 266), Inquiry before assessment &amp; Special Audit (Section 268), Valuation Officer references (Section 269), Summary processing u/s 270(1) and Scrutiny notice time limits (Section 270(9)), Best Judgment Assessment (Section 271), National Faceless Assessment Centre (NaFAC) architecture (Section 273), Dispute Resolution Panel (DRP) collegium (Section 275), Income Escaping Assessment / Reassessment code (Sections 279 to 285) with pre-notice inquiries u/s 281 and 3-year/5-year limitation rules u/s 282, Time limits for completion (Section 286), Rectification of mistakes (Section 287), Demand notices (Section 289), Search Block Assessment (Sections 293 to 296), and all 16 ICAI Test Your Knowledge practical questions.
-                    </p>
-                </header>
-
-        <!-- Mode Switcher Bar -->
-        <div class="mode-bar" style="display: flex; gap: 10px; margin: 20px 0 28px 0; background: #f1f5f9; padding: 6px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">
-            <a href="assessment_procedure_quick.html" class="mode-btn" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; color: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">⚡ Fast-Track Quick Notes</a>
-            <a href="assessment_procedure.html" class="mode-btn active" style="flex: 1; text-align: center; padding: 10px 16px; font-size: 13.5px; font-weight: 700; border-radius: 8px; text-decoration: none; background: #ffffff; color: #1e3a8a; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); border: 1px solid #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;">📖 Full In-Depth Notes (Theory + TYKs)</a>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 15 &bull; Assessment Procedure</span>
+            <span>CA Final &bull; Paper 4 (DT)</span>
         </div>
-        
-
-<!-- ========================================================================= -->
-<!-- SECTION 0: OVERVIEW & ARCHITECTURE OF ASSESSMENT PROCEDURE                -->
-<!-- ========================================================================= -->
-<section id="sec-overview" class="chapter-content-section">
+        <h1 class="chapter-title">Assessment Procedure, Faceless Assessment, Reassessment &amp; Search Block Assessment</h1>
+        <div class="chapter-subtitle-book">Module 2 &bull; Entities &amp; Procedures &bull; Income-tax Act, 2025 &amp; FA 2026 &bull; Full Topics, Tables, Illustrations &amp; Flowcharts</div>
+        <div class="chapter-summary-lead">An encyclopedic CA Final master compendium covering the entire assessment lifecycle under the Income-tax Act, 2025: mandatory PAN quoting and linking rules (Section 262), Return of Income deadlines and high-value 7th Proviso triggers (Section 263(1)), Belated, Revised, and Defective returns, Updated Return (ITR-U) with additional tax (Sections 263(6) &amp; 267), Modified returns in corporate reorganisations (Section 314), Self-assessment tax (Section 266), Inquiry before assessment &amp; Special Audit (Section 268), Valuation Officer references (Section 269), Summary processing u/s 270(1) and Scrutiny notice time limits (Section 270(9)), Best Judgment Assessment (Section 271), National Faceless Assessment Centre (NaFAC) architecture (Section 273), Dispute Resolution Panel (DRP) collegium (Section 275), Income Escaping Assessment / Reassessment code (Sections 279 to 285) with pre-notice inquiries u/s 281 and 3-year/5-year limitation rules u/s 282, Time limits for completion (Section 286), Rectification of mistakes (Section 287), Demand notices (Section 289), Search Block Assessment (Sections 293 to 296), and all 16 ICAI Test Your Knowledge practical questions.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees Added (3):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Income Tax Return Filing Due Dates [Section 139(1)]</strong> <span class="sec-pill">31st July | 31st Oct | 30th Nov!</span></li><li><strong>Return Rectification Windows: Belated, Revised &amp; Updated Return [139(8A)]</strong> <span class="sec-pill">31st Dec vs 48 Months Updated!</span></li><li><strong>Income Escaping Reassessment Timelines [Sec 147 to Sec 151]</strong> <span class="sec-pill">FA 2024 Rationalized!</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents (14 Topics)</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-overview" class="index-link">
+                    <span>1. Assessment Procedure Architecture &amp; Statutory Scheme</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-pan-mandatory-quoting" class="index-link">
+                    <span>2. Permanent Account Number (PAN): Allotment, Quoting &amp; Penalties</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-return-filing-mandates" class="index-link">
+                    <span>3. Return Filing Mandates, Seventh Proviso Criteria &amp; Statutory Deadlines</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-types-of-returns" class="index-link">
+                    <span>4. Belated, Revised, Defective &amp; Reorganisation Returns</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-updated-return-tax" class="index-link">
+                    <span>5. Updated Return (ITR-U) &amp; Additional Tax Computation</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-verification-self-assessment" class="index-link">
+                    <span>6. Tax Return Preparers, Verification &amp; Self-Assessment Tax</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-inquiry-valuation-special-audit" class="index-link">
+                    <span>7. Inquiry Before Assessment, Special Audit &amp; Valuation References</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-summary-processing-scrutiny" class="index-link">
+                    <span>8. Summary Processing, Scrutiny Notice &amp; Assessment Orders</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-best-judgment-directions" class="index-link">
+                    <span>9. Best Judgment Assessment &amp; Directions of Joint Commissioner</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-faceless-assessment-drp" class="index-link">
+                    <span>10. Faceless Assessment (NaFAC) &amp; Dispute Resolution Panel (DRP)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-reassessment-time-limits" class="index-link">
+                    <span>11. Income Escaping Assessment, Mandatory Inquiries &amp; Time Limits</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-rectification-demand-block" class="index-link">
+                    <span>12. Rectification, Notice of Demand, Loss Intimation &amp; Search Block Assessments</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>13. ICAI Test Your Knowledge: Comprehensive Practical Solutions (Part 1)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 11</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-14" class="index-link">
+                    <span>14. ICAI Test Your Knowledge: Comprehensive Practical Solutions (Part 2)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 12</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>1. Assessment Procedure Architecture &amp; Statutory Scheme</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section id="sec-overview" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-scale-balanced"></i> Statutory Framework</span>
         <h2>1. Assessment Procedure Architecture &amp; Statutory Scheme</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Income Escaping Reassessment Timelines [Sec 147 to Sec 151]</span><span class="fc-sec-badge">FA 2024 Rationalized!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">What Is the Quantum of Income Escaping Assessment Represented by Asset / Expenditure / Entry?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">< Rs. 50 LAKH -> 3 YEARS (+3m) WINDOW!</span><br>Sec 148A Notice can be issued only up to <strong>3 Years</strong> from end of AY (148 notice max <strong>3 Years 3 Months</strong>!). Prior nod u/s 151: Addl/JCIT/PCIT.</div>
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">>= Rs. 50 LAKH -> 5 YEARS (+3m) WINDOW!</span><br>Reduced from 10 yrs to <strong>5 Years</strong> (148 notice max <strong>5 Years 3 Months</strong> from end of AY!). Exempted from 148A in Search cases!</div>
+    </div>
+  </div>
+</div>
+
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Income Tax Return Filing Due Dates [Section 139(1)]</span><span class="fc-sec-badge">31st July | 31st Oct | 30th Nov!</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Which Category Does the Assessee Fall Into?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">INDIVIDUAL / NON-AUDIT -> 31st JULY</span><br>Non-audit taxpayers &amp; non-working partners.</div>
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">COMPANIES / AUDIT CASES -> 31st OCT</span><br>All Companies (unless TP!), Audit u/s 44AB/any law + Working Partners (1 Month PRIOR Form 3CD due!).</div>
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">TRANSFER PRICING (Form 3CEB) -> 30th NOV</span><br>Assessees (incl. Partners!) entering International / Specified Domestic Transactions u/s 92E!</div>
+    </div>
+  </div>
+</div>
+
         <div class="section-meta">
             <span class="badge"><i class="fa-solid fa-book"></i> Income-tax Act, 2025 &amp; Finance Act, 2026</span>
             <span class="badge"><i class="fa-solid fa-code-compare"></i> Cross-Reference: Sections 139 to 158BE (1961 Act)</span>
@@ -1041,11 +314,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 1 of 12</span>
+        </div>
+    </div>
 
-<!-- ========================================================================= -->
-<!-- SECTION 1: PAN ALLOTMENT & MANDATORY QUOTING (RULE 159 / SEC 262)        -->
-<!-- ========================================================================= -->
-<section id="sec-pan-mandatory-quoting" class="chapter-content-section">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>2. Permanent Account Number (PAN): Allotment, Quoting &amp; Pe...</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section id="sec-pan-mandatory-quoting" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-id-card"></i> Section 262 &amp; Rule 159</span>
         <h2>2. Permanent Account Number (PAN): Allotment, Quoting &amp; Penalties</h2>
@@ -1273,11 +553,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 2 of 12</span>
+        </div>
+    </div>
 
-<!-- ========================================================================= -->
-<!-- SECTION 2: MANDATORY RETURN FILING & DUE DATES (SEC 263(1))               -->
-<!-- ========================================================================= -->
-<section id="sec-return-filing-mandates" class="chapter-content-section">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>3. Return Filing Mandates, Seventh Proviso Criteria &amp; Stat...</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section id="sec-return-filing-mandates" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-file-lines"></i> Section 263(1)</span>
         <h2>3. Return Filing Mandates, Seventh Proviso Criteria &amp; Statutory Deadlines</h2>
@@ -1421,14 +708,34 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 3 of 12</span>
+        </div>
+    </div>
 
-<!-- ========================================================================= -->
-<!-- SECTION 3: TYPES OF RETURNS (BELATED, REVISED, DEFECTIVE, MODIFIED)       -->
-<!-- ========================================================================= -->
-<section id="sec-types-of-returns" class="chapter-content-section">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>4. Belated, Revised, Defective &amp; Reorganisation Returns</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section id="sec-types-of-returns" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-code-fork"></i> Return Variants</span>
         <h2>4. Belated, Revised, Defective &amp; Reorganisation Returns</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Return Rectification Windows: Belated, Revised &amp; Updated Return [139(8A)]</span><span class="fc-sec-badge">31st Dec vs 48 Months Updated!</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">Belated 139(4) &amp; Revised 139(5)<small>Both expire 3 months before AY end = <strong>31st December</strong> of AY! (Late fee 234F: Rs.5k / 1k)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">143(1) Intimation<small>Issued within <strong>9 Months</strong> from end of FY of filing</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-warn">ITR-U Updated Return [139(8A)]<small>Up to <strong>48 Months (4 Years!)</strong> from end of AY (FA 2025 extended from 24m!)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">ITR-U Additional Tax Cost<small>25% (Y1), 50% (Y2), <strong>60% (Y3), 70% (Y4)</strong>! NEVER for Refund/Loss!</small></div>
+  </div>
+</div>
+
         <div class="section-meta">
             <span class="badge"><i class="fa-solid fa-clock-rotate-left"></i> Belated: Sec 263(4)</span>
             <span class="badge"><i class="fa-solid fa-pen-to-square"></i> Revised: Sec 263(5)</span>
@@ -1593,12 +900,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 4 of 12</span>
+        </div>
+    </div>
 
-
-<!-- ========================================================================= -->
-<!-- SECTION 4: UPDATED RETURN (ITR-U) & ADDITIONAL TAX (SECS 263(6) & 267)    -->
-<!-- ========================================================================= -->
-<section id="sec-updated-return-tax" class="chapter-content-section">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>5. Updated Return (ITR-U) &amp; Additional Tax Computation</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section id="sec-updated-return-tax" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-arrows-rotate"></i> Voluntary Compliance Window</span>
         <h2>5. Updated Return (ITR-U) &amp; Additional Tax Computation</h2>
@@ -1746,11 +1059,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 5 of 12</span>
+        </div>
+    </div>
 
-<!-- ========================================================================= -->
-<!-- SECTION 5: TRP, VERIFICATION & SELF-ASSESSMENT (SECS 264, 265, 266)       -->
-<!-- ========================================================================= -->
-<section id="sec-verification-self-assessment" class="chapter-content-section">
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>6. Tax Return Preparers, Verification &amp; Self-Assessment Tax</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section id="sec-verification-self-assessment" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-user-pen"></i> Return Execution &amp; Taxes</span>
         <h2>6. Tax Return Preparers, Verification &amp; Self-Assessment Tax</h2>
@@ -1940,12 +1260,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 6 of 12</span>
+        </div>
+    </div>
 
-
-<!-- ========================================================================= -->
-<!-- SECTION 6: INQUIRY BEFORE ASSESSMENT & SPECIAL AUDIT (SECS 268 & 269)    -->
-<!-- ========================================================================= -->
-<section id="sec-inquiry-valuation-special-audit" class="chapter-content-section">
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>7. Inquiry Before Assessment, Special Audit &amp; Valuation Re...</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section id="sec-inquiry-valuation-special-audit" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-magnifying-glass-chart"></i> Pre-Assessment Adjudication</span>
         <h2>7. Inquiry Before Assessment, Special Audit &amp; Valuation References</h2>
@@ -2046,10 +1372,7 @@
         </div>
     </div>
 </section>
-
-<!-- ========================================================================= -->
-<!-- SECTION 7: SUMMARY PROCESSING & SCRUTINY ASSESSMENT (SEC 270)             -->
-<!-- ========================================================================= -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-summary-processing-scrutiny" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-laptop-code"></i> Processing &amp; Scrutiny</span>
@@ -2164,12 +1487,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 7 of 12</span>
+        </div>
+    </div>
 
-
-<!-- ========================================================================= -->
-<!-- SECTION 8: BEST JUDGMENT & JCIT DIRECTIONS (SECS 271 & 272)              -->
-<!-- ========================================================================= -->
-<section id="sec-best-judgment-directions" class="chapter-content-section">
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>9. Best Judgment Assessment &amp; Directions of Joint Commissi...</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section id="sec-best-judgment-directions" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-gavel"></i> Adjudication Defaults</span>
         <h2>9. Best Judgment Assessment &amp; Directions of Joint Commissioner</h2>
@@ -2262,10 +1591,7 @@
         </div>
     </div>
 </section>
-
-<!-- ========================================================================= -->
-<!-- SECTION 9: FACELESS ASSESSMENT (SEC 273) & DRP (SEC 275)                  -->
-<!-- ========================================================================= -->
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
 <section id="sec-faceless-assessment-drp" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-network-wired"></i> Modern Dispute &amp; Assessment Architecture</span>
@@ -2415,12 +1741,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 8 of 12</span>
+        </div>
+    </div>
 
-
-<!-- ========================================================================= -->
-<!-- SECTION 10: REASSESSMENT & TIME LIMITS (SECS 279-286)                     -->
-<!-- ========================================================================= -->
-<section id="sec-reassessment-time-limits" class="chapter-content-section">
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>11. Income Escaping Assessment, Mandatory Inquiries &amp; Time...</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section id="sec-reassessment-time-limits" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-clock-rotate-left"></i> Reassessment Machinery</span>
         <h2>11. Income Escaping Assessment, Mandatory Inquiries &amp; Time Limits</h2>
@@ -2598,11 +1930,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 9 of 12</span>
+        </div>
+    </div>
 
-<!-- ========================================================================= -->
-<!-- SECTION 11: RECTIFICATION, DEMAND & SEARCH BLOCK (SECS 287-296)          -->
-<!-- ========================================================================= -->
-<section id="sec-rectification-demand-block" class="chapter-content-section">
+    <div class="book-page" id="page-10">
+        <div class="book-header">
+            <span>12. Rectification, Notice of Demand, Loss Intimation &amp; Sea...</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section id="sec-rectification-demand-block" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-vault"></i> Final Orders &amp; Special Procedures</span>
         <h2>12. Rectification, Notice of Demand, Loss Intimation &amp; Search Block Assessments</h2>
@@ -2732,12 +2071,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 10 of 12</span>
+        </div>
+    </div>
 
-
-<!-- ========================================================================= -->
-<!-- SECTION 13: TEST YOUR KNOWLEDGE - PRACTICAL QUESTIONS 1 TO 8              -->
-<!-- ========================================================================= -->
-<section id="sec-tyk" class="chapter-content-section">
+    <div class="book-page" id="page-11">
+        <div class="book-header">
+            <span>13. ICAI Test Your Knowledge: Comprehensive Practical Solution...</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section id="sec-tyk" class="chapter-content-section">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Practical Case Studies</span>
         <h2>13. ICAI Test Your Knowledge: Comprehensive Practical Solutions (Part 1)</h2>
@@ -3015,12 +2360,18 @@
         </div>
     </div>
 </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 11 of 12</span>
+        </div>
+    </div>
 
-
-<!-- ========================================================================= -->
-<!-- SECTION 14: TEST YOUR KNOWLEDGE - PRACTICAL QUESTIONS 9 TO 16             -->
-<!-- ========================================================================= -->
-<section class="chapter-content-section" style="padding-top: 0;">
+    <div class="book-page" id="page-12">
+        <div class="book-header">
+            <span>14. ICAI Test Your Knowledge: Comprehensive Practical Solution...</span>
+            <span>Ch 15 &bull; Assessment Procedure</span>
+        </div>
+        <section class="chapter-content-section" style="padding-top: 0;">
     <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Practical Case Studies</span>
         <h2>14. ICAI Test Your Knowledge: Comprehensive Practical Solutions (Part 2)</h2>
@@ -3260,113 +2611,16 @@
         </div>
     </div>
 </section>
-
-<!-- CHAPTER FOOTER & NAVIGATION -->
-                <footer style="margin-top: 64px; padding-top: 32px; border-top: 2px solid var(--slate-100);">
-                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
-                        <div>
-                            <a href="it_authorities_search_seizure.html" style="display: inline-flex; align-items: center; gap: 8px; color: var(--primary); text-decoration: none; font-weight: 700; font-size: 14px;">
-                                <i class="fa-solid fa-arrow-left"></i> Previous: Chapter 14 - Income-tax Authorities, Search &amp; Seizure
-                            </a>
-                        </div>
-                        <div>
-                            <a href="../../notes/dtnotes.html" style="display: inline-flex; align-items: center; gap: 8px; color: var(--primary); text-decoration: none; font-weight: 700; font-size: 14px;">
-                                Chapter Index: Direct Tax Master Portal <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div style="text-align: center; margin-top: 40px; color: var(--slate-400); font-size: 13px;">
-                        <p>&copy; 2026 Calcium Notes &bull; CA Final Direct Tax Master Portal &bull; Updated for Finance Act, 2026 &amp; Income-tax Act, 2025.</p>
-                        <p style="font-size: 11.5px; margin-top: 4px;">Strictly for educational review and exam preparation based on the ICAI Study Material.</p>
-                    </div>
-                </footer>
-
-            </div> <!-- End reading-container -->
-        </main>
-    </div> <!-- End page-wrapper -->
-
-    <!-- Interactive JavaScript -->
-    <script>
-        (function() {
-            // 1. Reading Progress Bar
-            const progressBar = document.getElementById('scroll-progress-bar');
-            window.addEventListener('scroll', () => {
-                const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
-                const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
-                if (progressBar) {
-                    progressBar.style.width = progress + '%';
-                }
-            });
-
-            // 2. Sidebar Search Filter
-            const searchInput = document.getElementById('sidebar-search');
-            const menuLinks = document.querySelectorAll('.sidebar-link');
-            const sectionTitles = document.querySelectorAll('.sidebar-section-title');
-
-            if (searchInput) {
-                searchInput.addEventListener('input', function() {
-                    const query = this.value.toLowerCase().trim();
-                    menuLinks.forEach(link => {
-                        const text = link.textContent.toLowerCase();
-                        const href = link.getAttribute('href').toLowerCase();
-                        const match = text.includes(query) || href.includes(query);
-                        link.parentElement.style.display = match ? 'block' : 'none';
-                    });
-
-                    sectionTitles.forEach(title => {
-                        let next = title.nextElementSibling;
-                        let anyVisible = false;
-                        while (next && !next.classList.contains('sidebar-section-title')) {
-                            if (next.style.display !== 'none') {
-                                anyVisible = true;
-                                break;
-                            }
-                            next = next.nextElementSibling;
-                        }
-                        title.style.display = anyVisible || query === '' ? 'block' : 'none';
-                    });
-                });
-            }
-
-            // 3. Active Link Highlighting on Scroll
-            const sections = document.querySelectorAll('section[id], div[id^="ill-"], div[id^="tyk-"]');
-            const observerOptions = {
-                root: null,
-                rootMargin: '-80px 0px -70% 0px',
-                threshold: 0
-            };
-
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const id = entry.target.getAttribute('id');
-                        menuLinks.forEach(link => {
-                            if (link.getAttribute('href') === '#' + id) {
-                                menuLinks.forEach(l => l.classList.remove('active'));
-                                link.classList.add('active');
-                            }
-                        });
-                    }
-                });
-            }, observerOptions);
-
-            sections.forEach(sec => observer.observe(sec));
-
-            // 4. Keyboard Shortcuts
-            document.addEventListener('keydown', (e) => {
-                if (e.key === '/' && document.activeElement !== searchInput) {
-                    e.preventDefault();
-                    if (searchInput) {
-                        searchInput.focus();
-                    }
-                } else if (e.key === 'Escape' && document.activeElement === searchInput) {
-                    searchInput.value = '';
-                    searchInput.dispatchEvent(new Event('input'));
-                    searchInput.blur();
-                }
-            });
-        })();
-    </script>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 4: Direct Tax Laws</span>
+            <span>Page 12 of 12</span>
+        </div>
+    </div>
+    <div class="chapter-nav-row">
+        <a href="it_authorities_search_seizure.html" class="chapter-nav-btn">&larr; Prev: Ch 14 &bull; Search &amp; Survey</a>
+        <a href="appeals_revision.html" class="chapter-nav-btn">Next: Ch 16 &bull; Appeals &amp; Revision &rarr;</a>
+    </div>
+    <script src="dt_book.js"></script>
 </body>
+
 </html>
