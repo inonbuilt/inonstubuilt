@@ -1,14 +1,15 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chapter 13: Returns under GST (Sec 37 to 48, GSTR-1, GSTR-3B, QRMP & GSTR-9) | CA Final IDT</title>
-    <link rel="stylesheet" href="../../assets/template.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="idt_book.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -24,61 +25,115 @@
     }
     </script>
 </head>
-<body class="chapter-page">
-    <!-- Breadcrumb Bar -->
-    <nav class="breadcrumb-nav">
-        <div class="breadcrumb-container">
-            <a href="../../notes/idtnotes.html" class="crumb-link"><i class="fas fa-home"></i> IDT Portal</a>
-            <span class="crumb-sep">/</span>
-            <span class="crumb-item">Module 2: GST Procedures & Special Regimes</span>
-            <span class="crumb-sep">/</span>
-            <span class="crumb-current">Chapter 13: Returns under GST</span>
+
+<body>
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Ch 13 &bull; Returns</span>
+            <span>CA Final &bull; Paper 5 (IDT)</span>
         </div>
-    </nav>
-
-    <!-- Main Container Layout -->
-    <div class="content-wrapper">
-        <!-- Sticky Sidebar Navigation -->
-        <aside class="sidebar-wrapper">
-            <div class="sidebar-header">
-                <span class="sec-pill">CHAPTER 13</span>
-                <h3 class="sidebar-title">Returns under GST</h3>
-            </div>
-            <nav class="sidebar-menu">
-                <a href="#sec-overview" class="sidebar-link active"><i class="fas fa-compass"></i> Chapter Architecture</a>
-                <a href="#sec-gstr1-outward" class="sidebar-link"><i class="fas fa-file-export"></i> Outward Supplies (GSTR-1 & IFF)</a>
-                <a href="#sec-gstr1a" class="sidebar-link"><i class="fas fa-edit"></i> New Form GSTR-1A (Same-Month Window)</a>
-                <a href="#sec-rule59-6" class="sidebar-link"><i class="fas fa-ban"></i> Debarment / Blocking (Rule 59(6))</a>
-                <a href="#sec-gstr2b" class="sidebar-link"><i class="fas fa-sync-alt"></i> Inward Supplies & GSTR-2B (Sec 38)</a>
-                <a href="#sec-gstr3b" class="sidebar-link"><i class="fas fa-receipt"></i> Monthly Returns (GSTR-3B Sec 39)</a>
-                <a href="#sec-qrmp" class="sidebar-link"><i class="fas fa-calendar-alt"></i> QRMP Scheme (FSM vs SAM)</a>
-                <a href="#sec-special-returns" class="sidebar-link"><i class="fas fa-table"></i> GSTR-4, 5, 6, 7, 8, 10 & 11</a>
-                <a href="#sec-annual-returns" class="sidebar-link"><i class="fas fa-book"></i> Annual Return (GSTR-9 & 9C)</a>
-                <a href="#sec-late-fees" class="sidebar-link"><i class="fas fa-hourglass-half"></i> Late Fees & Defaults (Sec 46 & 47)</a>
-                <a href="#sec-gstp-info" class="sidebar-link"><i class="fas fa-user-tie"></i> GST Practitioners & Info Returns</a>
-                <a href="#sec-tyk" class="sidebar-link"><i class="fas fa-clipboard-check"></i> ICAI Solved TYK Problems</a>
-            </nav>
-            <div class="sidebar-footer">
-                <a href="../../notes/idtnotes.html" class="back-index"><i class="fas fa-th-list"></i> Full 32 Chapters Index</a>
-            </div>
-        </aside>
-
-        <!-- Main Content Area -->
-        <main class="article-content">
-            <!-- Chapter Header Box -->
-            <header class="chapter-header">
-                <div class="header-badges">
-                    <span class="badge badge-accent">CA Final Paper 5</span>
-                    <span class="badge badge-primary">Indirect Tax Laws</span>
-                    <span class="badge badge-green">Amended for May 2027 / Nov 2026</span>
-                    <span class="badge badge-gold">New Form GSTR-1A & Cir 246/03/2025</span>
-                </div>
-                <h1 class="chapter-title">Returns under GST</h1>
-                <p class="chapter-subtitle">Comprehensive Master Notes: Sections 37 to 48, Outward Supplies (Form GSTR-1, IFF & Form GSTR-1A), Inward Credit Statements (Form GSTR-2B), Summary Returns (Form GSTR-3B), QRMP Fixed Sum & Self-Assessment Methods, Annual Return (Form GSTR-9) and Self-Certified Reconciliation (Form GSTR-9C), Information Returns (Sec 150), and Step-by-Step Solved ICAI Test Your Knowledge Problems.</p>
-            </header>
-
-            <!-- SECTION 1: CHAPTER ARCHITECTURE & PURPOSE -->
-            <section id="sec-overview" class="content-section">
+        <h1 class="chapter-title">Returns under GST</h1>
+        <div class="chapter-subtitle-book">GST Module 2 &bull; Statutory Notes, Practical Flowcharts &amp; ICAI TYK Problems</div>
+        <div class="chapter-summary-lead">Comprehensive Master Notes: Sections 37 to 48, Outward Supplies (Form GSTR-1, IFF & Form GSTR-1A), Inward Credit Statements (Form GSTR-2B), Summary Returns (Form GSTR-3B), QRMP Fixed Sum & Self-Assessment Methods, Annual Return (Form GSTR-9) and Self-Certified Reconciliation (Form GSTR-9C), Information Returns (Sec 150), and Step-by-Step Solved ICAI Test Your Knowledge Problems.</div>
+        <div class="highlight-box" style="margin-bottom:18px;"><strong>&#128202; Visual Flowcharts &amp; Decision Trees in This Chapter (3 Added):</strong><ul style="margin:6px 0 0 18px; line-height:1.55;"><li><strong>Monthly Return Cycle &amp; Same-Month GSTR-1A Fix Flow [Secs 37-39]</strong> <span class="tag-sec">GSTR-1 -> 1A -> 2B -> 3B</span></li><li><strong>QRMP Scheme Eligibility &amp; Monthly Payment Method [Rule 61]</strong> <span class="tag-sec">AATO <= Rs. 5 Crore</span></li><li><strong>GSTR-9 Annual Return &amp; GSTR-9C Self-Certified Reconciliation Limits</strong> <span class="tag-sec">31st December Due Date</span></li></ul></div>
+        <h3 style="margin-top:10px; border:none;">Table of Contents</h3>
+        <ul class="index-list">
+            <li class="index-item">
+                <a href="#sec-overview" class="index-link">
+                    <span>1. Statutory Architecture & Filing Ecosystem</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-gstr1-outward" class="index-link">
+                    <span>2. Furnishing Details of Outward Supplies [Section 37 & Rule 59]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-gstr1a" class="index-link">
+                    <span>3. New Form GSTR-1A: Same-Month Correction Window [Proviso to Rule 59(1)]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-rule59-6" class="index-link">
+                    <span>4. Debarment from Furnishing GSTR-1 / IFF [Rule 59(6)]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-gstr2b" class="index-link">
+                    <span>5. Inward Supplies & Form GSTR-2B [Section 38 & Rule 60]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-gstr3b" class="index-link">
+                    <span>6. Monthly Summary Return [Section 39 & Rule 61]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-qrmp" class="index-link">
+                    <span>7. Quarterly Return Monthly Payment (QRMP) Scheme</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-special-returns" class="index-link">
+                    <span>8. Special Category GST Returns Master Table</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-annual-returns" class="index-link">
+                    <span>9. Annual Return & Self-Certified Reconciliation (Sec 44, GSTR-9 & 9C)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-late-fees" class="index-link">
+                    <span>10. Defaults, Notices & Rationalized Late Fees [Sec 46 & 47]</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-gstp-info" class="index-link">
+                    <span>11. GST Practitioners (Sec 48) & Information Return (Sec 150)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item">
+                <a href="#sec-tyk" class="index-link">
+                    <span>12. ICAI Test Your Knowledge (TYK) - Complete Solved Problems</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+        </ul>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 5: Indirect Tax Laws</span>
+            <span>Index</span>
+        </div>
+    </div>
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>1. Statutory Architecture & Filing Ecosystem</span>
+            <span>Ch 13 &bull; Returns</span>
+        </div>
+        <section id="sec-overview" class="content-section">
                 <h2 class="section-title"><i class="fas fa-compass"></i> 1. Statutory Architecture & Filing Ecosystem</h2>
                 <p>In any tax legislation, return filing forms the operational fulcrum of tax compliance and verification. Under GST, return filing operates on a <strong>self-assessment mechanism [Section 59]</strong> and acts as a bidirectional compliance validation between the supplier and recipient.</p>
 
@@ -104,9 +159,8 @@
                     </div>
                 </div>
             </section>
-
-            <!-- SECTION 2: GSTR-1 & IFF -->
-            <section id="sec-gstr1-outward" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-gstr1-outward" class="content-section">
                 <h2 class="section-title"><i class="fas fa-file-export"></i> 2. Furnishing Details of Outward Supplies [Section 37 & Rule 59]</h2>
                 <p>Section 37 mandates every registered person (other than ISD, NRTP, composition supplier, person deducting TDS u/s 51, or collecting TCS u/s 52) to furnish electronically the details of outward supplies of goods and/or services in <strong>Form GSTR-1</strong>.</p>
 
@@ -122,13 +176,13 @@
                         </thead>
                         <tbody>
                             <tr>
-                                <td><strong>Monthly Filers</strong><br>(Aggregate Turnover &gt; â‚¹5 Cr or not opted for QRMP)</td>
+                                <td><strong>Monthly Filers</strong><br>(Aggregate Turnover &gt; ₹5 Cr or not opted for QRMP)</td>
                                 <td>Monthly</td>
                                 <td><strong>11th of the month</strong> succeeding the tax period</td>
-                                <td>Mandatory invoice-level details for all B2B supplies, inter-State B2C &gt; â‚¹1 Lakh, debit/credit notes, exports, and Nil-rated/exempt supplies.</td>
+                                <td>Mandatory invoice-level details for all B2B supplies, inter-State B2C &gt; ₹1 Lakh, debit/credit notes, exports, and Nil-rated/exempt supplies.</td>
                             </tr>
                             <tr>
-                                <td><strong>Quarterly Filers (QRMP Scheme)</strong><br>(Aggregate Turnover &le; â‚¹5 Cr)</td>
+                                <td><strong>Quarterly Filers (QRMP Scheme)</strong><br>(Aggregate Turnover &le; ₹5 Cr)</td>
                                 <td>Quarterly</td>
                                 <td><strong>13th of the month</strong> following the end of the quarter</td>
                                 <td>Covers supplies of the entire quarter. Can use <strong>Invoice Furnishing Facility (IFF)</strong> for first two months (M1 & M2).</td>
@@ -142,7 +196,7 @@
                     <li><strong>Optional Facility:</strong> Available to taxpayers under the QRMP scheme for the 1st and 2nd month of the quarter.</li>
                     <li><strong>Timeline:</strong> From <strong>1st day till 13th day</strong> of the month succeeding the respective month (M1 & M2).</li>
                     <li><strong>Scope:</strong> Only for <strong>B2B taxable outward supplies</strong> (intra-State & inter-State) and debit/credit notes.</li>
-                    <li><strong>Cumulative Cap:</strong> Maximum invoice value allowed to be uploaded per month is <strong>â‚¹50 Lakhs</strong>.</li>
+                    <li><strong>Cumulative Cap:</strong> Maximum invoice value allowed to be uploaded per month is <strong>₹50 Lakhs</strong>.</li>
                     <li><strong>Advantage:</strong> Invoices uploaded in IFF reflect directly in the buyer's Form GSTR-2B, enabling seamless ITC claim without waiting for the quarter-end.</li>
                     <li><strong>No Duplication:</strong> Invoices uploaded via IFF need NOT be re-uploaded in the quarterly Form GSTR-1.</li>
                 </ul>
@@ -151,16 +205,29 @@
                     <strong><i class="fas fa-list-ol"></i> B2B vs B2C Uploading Thresholds in Form GSTR-1:</strong>
                     <ul>
                         <li><strong>B2B Supplies:</strong> Invoice-wise details mandatory for ALL supplies (both intra-State and inter-State), irrespective of value, because the recipient claims ITC.</li>
-                        <li><strong>Inter-State B2C Supplies (Large):</strong> Invoice-wise details mandatory for invoices where value is <strong>MORE than â‚¹1,00,000</strong> <em>(amended from â‚¹2,50,000)</em>.</li>
-                        <li><strong>Inter-State B2C Supplies (Small):</strong> Consolidated State-wise summary sufficient where invoice value is <strong>up to â‚¹1,00,000</strong>.</li>
+                        <li><strong>Inter-State B2C Supplies (Large):</strong> Invoice-wise details mandatory for invoices where value is <strong>MORE than ₹1,00,000</strong> <em>(amended from ₹2,50,000)</em>.</li>
+                        <li><strong>Inter-State B2C Supplies (Small):</strong> Consolidated State-wise summary sufficient where invoice value is <strong>up to ₹1,00,000</strong>.</li>
                         <li><strong>Intra-State B2C Supplies:</strong> Consolidated rate-wise summary for all supplies irrespective of value.</li>
                     </ul>
                 </div>
             </section>
-
-            <!-- SECTION 3: NEW FORM GSTR-1A -->
-            <section id="sec-gstr1a" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-gstr1a" class="content-section">
                 <h2 class="section-title"><i class="fas fa-edit"></i> 3. New Form GSTR-1A: Same-Month Correction Window [Proviso to Rule 59(1)]</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">Monthly Return Cycle &amp; Same-Month GSTR-1A Fix Flow [Secs 37-39]</span><span class="fc-sec-badge">GSTR-1 -> 1A -> 2B -> 3B</span></div>
+  <div class="fc-seq">
+    <div class="fc-step fc-start">11th Next Month: GSTR-1<small>Upload B2B Invoices &amp; CDN (QRMP IFF by 13th)</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-alt">GSTR-1A Correction Window<small>Amend/Add missed outward before GSTR-3B</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step">14th Next Month: GSTR-2B<small>Static Auto-drafted ITC Statement to Recipient</small></div>
+    <div class="fc-arrow">&rarr;</div>
+    <div class="fc-step fc-end">20th Next Month: GSTR-3B<small>Offset Tax via Cash/Credit; Late fee triggers u/s 47</small></div>
+  </div>
+  <div style="margin-top:8px; font-size:12.5px; color:#475569; font-weight:600;">&#9889; Rule 59(6) Block: Fail to file preceding month's GSTR-3B (or Qtrly GSTR-3B for QRMP) &rarr; Portal BLOCKS next GSTR-1/IFF!</div>
+</div>
+
                 <p>One of the most consequential procedural amendments in GST return filing is the introduction of <strong>Form GSTR-1A</strong>. It provides an optional facility to amend or declare additional outward supplies for the <em>current tax period</em> after filing Form GSTR-1, but before filing Form GSTR-3B.</p>
 
                 <div class="card-grid-2">
@@ -205,9 +272,18 @@
                     </table>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 5: Indirect Tax Laws</span>
+            <span>Page 1 of 5</span>
+        </div>
+    </div>
 
-            <!-- SECTION 4: RULE 59(6) BLOCKING -->
-            <section id="sec-rule59-6" class="content-section">
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>4. Debarment from Furnishing GSTR-1 / IFF [Rule 59(6)]</span>
+            <span>Ch 13 &bull; Returns</span>
+        </div>
+        <section id="sec-rule59-6" class="content-section">
                 <h2 class="section-title"><i class="fas fa-ban"></i> 4. Debarment from Furnishing GSTR-1 / IFF [Rule 59(6)]</h2>
                 <p>To enforce strict tax compliance and prevent circular trading, Rule 59(6) bars a registered person from furnishing Form GSTR-1 or utilizing IFF under the following circumstances:</p>
 
@@ -222,9 +298,8 @@
                     </ol>
                 </div>
             </section>
-
-            <!-- SECTION 5: SECTION 38 & GSTR-2B -->
-            <section id="sec-gstr2b" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-gstr2b" class="content-section">
                 <h2 class="section-title"><i class="fas fa-sync-alt"></i> 5. Inward Supplies & Form GSTR-2B [Section 38 & Rule 60]</h2>
                 <p>Section 38 provides for an auto-generated statement communicating details of inward supplies and input tax credit available to the recipient. Under Rule 60(7), this statement is generated in <strong>Form GSTR-2B</strong>.</p>
 
@@ -271,9 +346,8 @@
                     </table>
                 </div>
             </section>
-
-            <!-- SECTION 6: SECTION 39 & GSTR-3B -->
-            <section id="sec-gstr3b" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-gstr3b" class="content-section">
                 <h2 class="section-title"><i class="fas fa-receipt"></i> 6. Monthly Summary Return [Section 39 & Rule 61]</h2>
                 <p>Form GSTR-3B is the statutory summary return for declaring monthly/quarterly tax liabilities, input tax credits, exempt/non-GST inward supplies, and payment of taxes.</p>
 
@@ -325,17 +399,38 @@
                     <em>Bar on Rectification:</em> Rectification is strictly <strong>PROHIBITED</strong> if the error or omission was discovered as a result of scrutiny, audit, inspection, or enforcement activities by tax authorities!
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 5: Indirect Tax Laws</span>
+            <span>Page 2 of 5</span>
+        </div>
+    </div>
 
-            <!-- SECTION 7: QRMP SCHEME -->
-            <section id="sec-qrmp" class="content-section">
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>7. Quarterly Return Monthly Payment (QRMP) Scheme</span>
+            <span>Ch 13 &bull; Returns</span>
+        </div>
+        <section id="sec-qrmp" class="content-section">
                 <h2 class="section-title"><i class="fas fa-calendar-alt"></i> 7. Quarterly Return Monthly Payment (QRMP) Scheme</h2>
-                <p>The QRMP scheme enables registered taxpayers with an aggregate turnover of <strong>up to â‚¹5 Crore</strong> in the preceding financial year to file Form GSTR-1 and Form GSTR-3B on a quarterly basis while depositing tax monthly.</p>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">QRMP Scheme Eligibility &amp; Monthly Payment Method [Rule 61]</span><span class="fc-sec-badge">AATO <= Rs. 5 Crore</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">Is Preceding FY Aggregate Turnover <= Rs. 5 Crore &amp; Preceding Return Filed?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag">ELIGIBLE -> FILE QUARTERLY 1 &amp; 3B</span><br>Pay tax monthly by <strong>25th</strong> via PMT-06 using:<br>1. <strong>Fixed Sum Method (FSM):</strong> 35% of last Qtr cash tax (if quarterly) OR 100% of last month cash (if monthly).<br>2. <strong>Self-Assessment Method (SAM):</strong> Actual Outward minus 2B ITC.</div>
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">AATO > Rs. 5 Crore -> MANDATORY MONTHLY</span><br>Must file Monthly GSTR-1 (by 11th) &amp; Monthly GSTR-3B (by 20th).</div>
+    </div>
+  </div>
+</div>
+
+                <p>The QRMP scheme enables registered taxpayers with an aggregate turnover of <strong>up to ₹5 Crore</strong> in the preceding financial year to file Form GSTR-1 and Form GSTR-3B on a quarterly basis while depositing tax monthly.</p>
 
                 <div class="card-grid-2">
                     <div class="card">
                         <div class="card-badge bg-primary">Option Window</div>
                         <h3>Exercising QRMP Option</h3>
-                        <p>A taxpayer can opt into QRMP from the <strong>1st day of the 2nd month of the preceding quarter</strong> till the <strong>last day of the 1st month of the quarter</strong> for which the option is exercised (e.g., for Julyâ€“September, window is 1st May to 31st July). Once opted, it continues perpetually until aggregate turnover crosses â‚¹5 Cr or the taxpayer opts out.</p>
+                        <p>A taxpayer can opt into QRMP from the <strong>1st day of the 2nd month of the preceding quarter</strong> till the <strong>last day of the 1st month of the quarter</strong> for which the option is exercised (e.g., for July–September, window is 1st May to 31st July). Once opted, it continues perpetually until aggregate turnover crosses ₹5 Cr or the taxpayer opts out.</p>
                     </div>
                     <div class="card">
                         <div class="card-badge bg-gold">Payment of Tax (M1 & M2)</div>
@@ -381,9 +476,8 @@
                     </table>
                 </div>
             </section>
-
-            <!-- SECTION 8: SPECIAL RETURNS MASTER TABLE -->
-            <section id="sec-special-returns" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-special-returns" class="content-section">
                 <h2 class="section-title"><i class="fas fa-table"></i> 8. Special Category GST Returns Master Table</h2>
                 <div class="comp-table-wrapper">
                     <table class="comp-table">
@@ -454,22 +548,34 @@
                     </table>
                 </div>
             </section>
-
-            <!-- SECTION 9: ANNUAL RETURN GSTR-9 & 9C -->
-            <section id="sec-annual-returns" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-annual-returns" class="content-section">
                 <h2 class="section-title"><i class="fas fa-book"></i> 9. Annual Return & Self-Certified Reconciliation (Sec 44, GSTR-9 & 9C)</h2>
+<div class="fc-card">
+  <div class="fc-header"><span class="fc-title">GSTR-9 Annual Return &amp; GSTR-9C Self-Certified Reconciliation Limits</span><span class="fc-sec-badge">31st December Due Date</span></div>
+  <div class="fc-tree">
+    <div class="fc-q">What is the Aggregate Turnover (PAN-India) for the Financial Year?</div>
+    <div class="fc-down-arrow">&darr;</div>
+    <div class="fc-branches">
+      <div class="fc-branch fc-branch-yes"><span class="fc-branch-tag"><= Rs. 2 Crore</span><br><strong>GSTR-9 Exempted (Optional)</strong> via annual notification; <strong>GSTR-9C Not Required</strong>.</div>
+      <div class="fc-branch fc-branch-alt"><span class="fc-branch-tag">> Rs. 2 Cr to <= Rs. 5 Cr</span><br><strong>GSTR-9 Mandatory!</strong> (GSTR-9C NOT required).</div>
+      <div class="fc-branch fc-branch-no"><span class="fc-branch-tag">> Rs. 5 Crore</span><br><strong>BOTH GSTR-9 AND GSTR-9C (Self-Certified) Mandatory</strong> by 31st Dec next FY (Max 3 yrs expiry u/s 44(2)!).</div>
+    </div>
+  </div>
+</div>
+
                 <p>Section 44 mandates every registered person (other than ISD, casual taxable person, NRTP, and persons deducting/collecting tax u/s 51/52) to furnish an annual return electronically for every financial year.</p>
 
                 <div class="card-grid-2">
                     <div class="card">
                         <div class="card-badge bg-primary">Form GSTR-9</div>
                         <h3>Annual Return (Due: 31st Dec)</h3>
-                        <p>Covers all 12 months' outward supplies, ITC availed/reversed, taxes paid, and demands/refunds. <strong>Exemption:</strong> Registered persons having aggregate turnover <strong>up to â‚¹2 Crore</strong> in a financial year are exempt from filing Form GSTR-9.</p>
+                        <p>Covers all 12 months' outward supplies, ITC availed/reversed, taxes paid, and demands/refunds. <strong>Exemption:</strong> Registered persons having aggregate turnover <strong>up to ₹2 Crore</strong> in a financial year are exempt from filing Form GSTR-9.</p>
                     </div>
                     <div class="card">
                         <div class="card-badge bg-secondary">Form GSTR-9C</div>
-                        <h3>Reconciliation Statement (Threshold: &gt; â‚¹5 Cr)</h3>
-                        <p>Mandatory only for taxpayers having aggregate turnover <strong>exceeding â‚¹5 Crore</strong>. It is a <strong>self-certified reconciliation</strong> reconciling audited financial statements with GSTR-9. CA/CMA certification is no longer required; it is self-certified by the taxpayer!</p>
+                        <h3>Reconciliation Statement (Threshold: &gt; ₹5 Cr)</h3>
+                        <p>Mandatory only for taxpayers having aggregate turnover <strong>exceeding ₹5 Crore</strong>. It is a <strong>self-certified reconciliation</strong> reconciling audited financial statements with GSTR-9. CA/CMA certification is no longer required; it is self-certified by the taxpayer!</p>
                     </div>
                 </div>
 
@@ -487,9 +593,18 @@
                     A registered person cannot furnish an annual return after the expiry of a period of <strong>3 years from the statutory due date</strong> of furnishing the said annual return.
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 5: Indirect Tax Laws</span>
+            <span>Page 3 of 5</span>
+        </div>
+    </div>
 
-            <!-- SECTION 10: DEFAULTS & LATE FEES -->
-            <section id="sec-late-fees" class="content-section">
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>10. Defaults, Notices & Rationalized Late Fees [Sec 46 & 47]</span>
+            <span>Ch 13 &bull; Returns</span>
+        </div>
+        <section id="sec-late-fees" class="content-section">
                 <h2 class="section-title"><i class="fas fa-hourglass-half"></i> 10. Defaults, Notices & Rationalized Late Fees [Sec 46 & 47]</h2>
 
                 <h3>Notice to Return Defaulters [Section 46 read with Rule 68]:</h3>
@@ -508,61 +623,60 @@
                         <tbody>
                             <tr>
                                 <td><strong>GSTR-1 / GSTR-3B (Nil Tax Liability)</strong></td>
-                                <td>â‚¹20/day (â‚¹10 CGST + â‚¹10 SGST)</td>
-                                <td><strong>â‚¹500</strong> (â‚¹250 CGST + â‚¹250 SGST)</td>
+                                <td>₹20/day (₹10 CGST + ₹10 SGST)</td>
+                                <td><strong>₹500</strong> (₹250 CGST + ₹250 SGST)</td>
                             </tr>
                             <tr>
-                                <td><strong>GSTR-1 / GSTR-3B (Turnover &le; â‚¹1.5 Crore)</strong></td>
-                                <td>â‚¹50/day (â‚¹25 CGST + â‚¹25 SGST)</td>
-                                <td><strong>â‚¹2,000</strong> (â‚¹1,000 CGST + â‚¹1,000 SGST)</td>
+                                <td><strong>GSTR-1 / GSTR-3B (Turnover &le; ₹1.5 Crore)</strong></td>
+                                <td>₹50/day (₹25 CGST + ₹25 SGST)</td>
+                                <td><strong>₹2,000</strong> (₹1,000 CGST + ₹1,000 SGST)</td>
                             </tr>
                             <tr>
-                                <td><strong>GSTR-1 / GSTR-3B (Turnover &gt; â‚¹1.5 Cr to &le; â‚¹5 Crore)</strong></td>
-                                <td>â‚¹50/day (â‚¹25 CGST + â‚¹25 SGST)</td>
-                                <td><strong>â‚¹5,000</strong> (â‚¹2,500 CGST + â‚¹2,500 SGST)</td>
+                                <td><strong>GSTR-1 / GSTR-3B (Turnover &gt; ₹1.5 Cr to &le; ₹5 Crore)</strong></td>
+                                <td>₹50/day (₹25 CGST + ₹25 SGST)</td>
+                                <td><strong>₹5,000</strong> (₹2,500 CGST + ₹2,500 SGST)</td>
                             </tr>
                             <tr>
-                                <td><strong>GSTR-1 / GSTR-3B (Turnover &gt; â‚¹5 Crore)</strong></td>
-                                <td>â‚¹100/day (â‚¹50 CGST + â‚¹50 SGST)</td>
-                                <td><strong>â‚¹10,000</strong> (â‚¹5,000 CGST + â‚¹5,000 SGST)</td>
+                                <td><strong>GSTR-1 / GSTR-3B (Turnover &gt; ₹5 Crore)</strong></td>
+                                <td>₹100/day (₹50 CGST + ₹50 SGST)</td>
+                                <td><strong>₹10,000</strong> (₹5,000 CGST + ₹5,000 SGST)</td>
                             </tr>
                             <tr>
                                 <td><strong>GSTR-4 (Composition - Nil Tax)</strong></td>
-                                <td>â‚¹20/day (â‚¹10 CGST + â‚¹10 SGST)</td>
-                                <td><strong>â‚¹500</strong> (â‚¹250 CGST + â‚¹250 SGST)</td>
+                                <td>₹20/day (₹10 CGST + ₹10 SGST)</td>
+                                <td><strong>₹500</strong> (₹250 CGST + ₹250 SGST)</td>
                             </tr>
                             <tr>
                                 <td><strong>GSTR-4 (Composition - Others)</strong></td>
-                                <td>â‚¹50/day (â‚¹25 CGST + â‚¹25 SGST)</td>
-                                <td><strong>â‚¹2,000</strong> (â‚¹1,000 CGST + â‚¹1,000 SGST)</td>
+                                <td>₹50/day (₹25 CGST + ₹25 SGST)</td>
+                                <td><strong>₹2,000</strong> (₹1,000 CGST + ₹1,000 SGST)</td>
                             </tr>
                             <tr>
                                 <td><strong>GSTR-7 (TDS Return)</strong></td>
-                                <td>â‚¹50/day (â‚¹25 CGST + â‚¹25 SGST)</td>
-                                <td><strong>â‚¹1,000</strong> (Waived if TDS deducted is Nil).</td>
+                                <td>₹50/day (₹25 CGST + ₹25 SGST)</td>
+                                <td><strong>₹1,000</strong> (Waived if TDS deducted is Nil).</td>
                             </tr>
                             <tr>
-                                <td><strong>GSTR-9 (Turnover &le; â‚¹5 Crore)</strong></td>
-                                <td>â‚¹50/day (â‚¹25 CGST + â‚¹25 SGST)</td>
+                                <td><strong>GSTR-9 (Turnover &le; ₹5 Crore)</strong></td>
+                                <td>₹50/day (₹25 CGST + ₹25 SGST)</td>
                                 <td><strong>0.04% of Turnover</strong> in State/UT (0.02% CGST + 0.02% SGST).</td>
                             </tr>
                             <tr>
-                                <td><strong>GSTR-9 (Turnover &gt; â‚¹5 Cr to &le; â‚¹20 Crore)</strong></td>
-                                <td>â‚¹100/day (â‚¹50 CGST + â‚¹50 SGST)</td>
+                                <td><strong>GSTR-9 (Turnover &gt; ₹5 Cr to &le; ₹20 Crore)</strong></td>
+                                <td>₹100/day (₹50 CGST + ₹50 SGST)</td>
                                 <td><strong>0.04% of Turnover</strong> in State/UT (0.02% CGST + 0.02% SGST).</td>
                             </tr>
                             <tr>
-                                <td><strong>GSTR-9 (Turnover &gt; â‚¹20 Crore)</strong></td>
-                                <td>â‚¹200/day (â‚¹100 CGST + â‚¹100 SGST)</td>
+                                <td><strong>GSTR-9 (Turnover &gt; ₹20 Crore)</strong></td>
+                                <td>₹200/day (₹100 CGST + ₹100 SGST)</td>
                                 <td><strong>0.50% of Turnover</strong> in State/UT (0.25% CGST + 0.25% SGST).</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
             </section>
-
-            <!-- SECTION 11: GST PRACTITIONERS & INFO RETURNS -->
-            <section id="sec-gstp-info" class="content-section">
+<hr style="border:0; border-top:1px dashed #cbd5e1; margin:20px 0;">
+<section id="sec-gstp-info" class="content-section">
                 <h2 class="section-title"><i class="fas fa-user-tie"></i> 11. GST Practitioners (Sec 48) & Information Return (Sec 150)</h2>
 
                 <div class="card-grid-2">
@@ -583,14 +697,23 @@
                             <li>Certain designated authorities (Income Tax, Banking companies, Electricity Boards, Registrar of Companies, Motor Vehicle Registering Authorities) must file Information Returns.</li>
                             <li><strong>Defective Return:</strong> Proper officer intimates defect; must rectify within <strong>30 days</strong>.</li>
                             <li><strong>Notice for Non-Filing:</strong> Notice requires filing within <strong>up to 90 days</strong>.</li>
-                            <li><strong>Penalties u/s 123:</strong> â‚¹100/day up to â‚¹5,000 for initial delay; â‚¹50,000 for failure to furnish after 180 days.</li>
+                            <li><strong>Penalties u/s 123:</strong> ₹100/day up to ₹5,000 for initial delay; ₹50,000 for failure to furnish after 180 days.</li>
                         </ul>
                     </div>
                 </div>
             </section>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 5: Indirect Tax Laws</span>
+            <span>Page 4 of 5</span>
+        </div>
+    </div>
 
-            <!-- SECTION 12: ICAI SOLVED TEST YOUR KNOWLEDGE -->
-            <section id="sec-tyk" class="content-section">
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>12. ICAI Test Your Knowledge (TYK) - Complete Solved Problems</span>
+            <span>Ch 13 &bull; Returns</span>
+        </div>
+        <section id="sec-tyk" class="content-section">
                 <h2 class="section-title"><i class="fas fa-clipboard-check"></i> 12. ICAI Test Your Knowledge (TYK) - Complete Solved Problems</h2>
 
                 <!-- Question 1 -->
@@ -610,7 +733,7 @@
                         <li>A non-resident taxable person.</li>
                     </ol>
                     <p><strong>Statutory Exemption:</strong> Any department of the Central Government or a State Government or a local authority, whose books of account are subject to audit by the Comptroller and Auditor-General of India (CAG) or an auditor appointed for auditing the accounts of local authorities, are exempt from furnishing the annual return.</p>
-                    <p><em>Turnover Exemption:</em> In terms of notification issued under Section 44, registered persons whose aggregate turnover in the relevant financial year is <strong>up to â‚¹2 Crore</strong> are also exempted from filing Form GSTR-9.</p>
+                    <p><em>Turnover Exemption:</em> In terms of notification issued under Section 44, registered persons whose aggregate turnover in the relevant financial year is <strong>up to ₹2 Crore</strong> are also exempted from filing Form GSTR-9.</p>
                 </div>
 
                 <!-- Question 2 -->
@@ -678,7 +801,7 @@
                     <h4>Answer:</h4>
                     <p><strong>The view taken by B Ltd. is incorrect.</strong></p>
                     <p>GST is a dual tax system where the Central Government and State Governments concurrently levy tax under the CGST Act and the respective SGST/UTGST Act. Section 47 of the CGST Act provides for late fees for delay in filing returns, and an identical mirror provision exists under Section 47 of the respective SGST/UTGST Act.</p>
-                    <p>Although a common electronic portal and a common return (Form GSTR-3B) are used, late fees must be paid <strong>separately under both the CGST Act and the SGST/UTGST Act</strong>. For instance, if the rationalized late fee is â‚¹50 per day, â‚¹25 is payable under CGST and â‚¹25 under SGST.</p>
+                    <p>Although a common electronic portal and a common return (Form GSTR-3B) are used, late fees must be paid <strong>separately under both the CGST Act and the SGST/UTGST Act</strong>. For instance, if the rationalized late fee is ₹50 per day, ₹25 is payable under CGST and ₹25 under SGST.</p>
                 </div>
 
                 <!-- Question 7 -->
@@ -732,43 +855,16 @@
                     <p>However, the GST law <strong>does not prescribe any separate return or periodic disclosure</strong> to be furnished by the GST Practitioner detailing the activities or services rendered to various clients. The returns filed by the GSTP on behalf of taxpayers are treated as returns of the taxpayers themselves.</p>
                 </div>
             </section>
-
-            <!-- Bottom Navigation Bar -->
-            <nav class="chapter-bottom-nav">
-                <a href="electronic_commerce_transactions.html" class="nav-card">
-                    <span class="nav-sub">â† Previous Chapter</span>
-                    <span class="nav-title">Chapter 12: E-Commerce</span>
-                </a>
-                <a href="../../notes/idtnotes.html" class="nav-card" style="text-align: center;">
-                    <span class="nav-sub">Portal Index</span>
-                    <span class="nav-title">All 32 Chapters</span>
-                </a>
-                <a href="import_export_under_gst.html" class="nav-card" style="text-align: right;">
-                    <span class="nav-sub">Next Chapter â†’</span>
-                    <span class="nav-title">Chapter 14: Import & Export</span>
-                </a>
-            </nav>
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 5: Indirect Tax Laws</span>
+            <span>Page 5 of 5</span>
+        </div>
     </div>
-
-    <!-- Script for Scrollspy and Smooth Navigation -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const links = document.querySelectorAll('.sidebar-link');
-            const sections = document.querySelectorAll('.content-section');
-
-            function changeActiveLink() {
-                let index = sections.length;
-                while (--index && window.scrollY + 100 < sections[index].offsetTop) {}
-                links.forEach((link) => link.classList.remove('active'));
-                if (links[index]) {
-                    links[index].classList.add('active');
-                }
-            }
-
-            changeActiveLink();
-            window.addEventListener('scroll', changeActiveLink);
-        });
-    </script>
+    <div class="chapter-nav-row">
+        <a href="electronic_commerce_transactions.html" class="chapter-nav-btn">&larr; Prev: Ch 12: E-Commerce (ECO &amp; TCS)</a>
+        <a href="import_export_under_gst.html" class="chapter-nav-btn">Next: Ch 14: Import &amp; Export (GST) &rarr;</a>
+    </div>
+    <script src="idt_book.js"></script>
 </body>
+
 </html>
