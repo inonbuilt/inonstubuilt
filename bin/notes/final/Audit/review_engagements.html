@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chapter 10: Review of Financial Information (SRE 2400 &amp; SRE 2410) | CA Final Paper 3 Smart Book | Calcium Notes</title>
 
@@ -14,13 +13,6 @@
     <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/Audit/review_engagements.html">
 
     <link rel="icon" href="../../../../fevicol.png" type="image/png">
-    <link rel="stylesheet" href="../../assets/template.css">
-
-    <!-- High-Legibility Handwritten Fonts: Kalam, Patrick Hand, Caveat + Arial for Tables -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
-
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YYJ8R39EXM"></script>
     <script>
@@ -31,9 +23,10 @@
     </script>
     <!-- AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7657462226177124" crossorigin="anonymous"></script>
+    <meta name="theme-color" content="#0d47a1">
 
     <style>
-        :root {
+:root {
             /* Calcium Notes Handwritten Typography */
             --notes-body: 'Kalam', cursive;
             --notes-heading: 'Patrick Hand', cursive;
@@ -70,26 +63,11 @@
             --purple-200: #ddd6fe;
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        
 
-        html, body {
-            height: auto !important;
-            min-height: 100%;
-            overflow-y: visible !important;
-            overflow-x: clip !important;
-        }
+        
 
-        body {
-            font-family: var(--notes-body);
-            font-size: 1.15rem;
-            line-height: 1.7;
-            color: var(--text-black);
-            background-color: #f1f5f9;
-        }
+        
 
         section[id], div[id^="section-"] {
             scroll-margin-top: 84px;
@@ -102,24 +80,9 @@
         }
 
         /* Top Bar */
-        .topbar {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            background: #ffffff;
-            border-bottom: 2px solid #e2e8f0;
-            padding: 0.75rem 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-        }
+        
 
-        .topbar-left {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
+        
 
         .btn-icon {
             background: none;
@@ -149,11 +112,7 @@
             font-weight: 600;
         }
 
-        .topbar-right {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
+        
 
         .badge-chapter {
             background: #eff6ff;
@@ -166,109 +125,36 @@
         }
 
         /* Progress Bar */
-        .reading-progress-container {
-            position: fixed;
-            top: 57px;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: transparent;
-            z-index: 999;
-        }
+        
 
-        .reading-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, #1e40af, #0284c7, #059669);
-            transition: width 0.1s ease;
-        }
+        
 
         /* Container Layout */
-        .layout-wrapper {
-            display: flex;
-            min-height: calc(100vh - 61px);
-        }
+        
 
         /* Sidebar */
-        .sidebar {
-            width: 320px;
-            background: #ffffff;
-            border-right: 1px solid #e2e8f0;
-            position: sticky;
-            top: 61px;
-            height: calc(100vh - 61px);
-            overflow-y: auto;
-            padding: 1.5rem 1rem;
-            flex-shrink: 0;
-            transition: transform 0.3s ease;
-        }
+        
 
-        .sidebar.hidden {
-            display: none;
-        }
+        
 
-        .sidebar-header {
-            font-family: var(--notes-heading);
-            font-size: 1.4rem;
-            color: #1e3a8a;
-            margin-bottom: 0.8rem;
-            padding-bottom: 0.4rem;
-            border-bottom: 2px solid #bfdbfe;
-        }
+        
 
-        .sidebar-menu {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 0.25rem;
-        }
+        
 
-        .sidebar-item a {
-            display: block;
-            padding: 0.45rem 0.75rem;
-            color: #334155;
-            text-decoration: none;
-            border-radius: 6px;
-            font-size: 0.92rem;
-            font-weight: 600;
-            transition: all 0.2s;
-            line-height: 1.35;
-        }
+        
 
-        .sidebar-item a:hover {
-            background: #eff6ff;
-            color: #1e40af;
-            padding-left: 1rem;
-        }
+        
 
-        .sidebar-item.active a {
-            background: #1e40af;
-            color: #ffffff;
-            font-weight: 700;
-        }
+        
 
-        .sidebar-sub-badge {
-            display: inline-block;
-            font-size: 0.72rem;
-            padding: 0.12rem 0.35rem;
-            border-radius: 4px;
-            margin-right: 0.35rem;
-            font-weight: 700;
-            text-transform: uppercase;
-        }
+        
 
         .badge-sre { background: #dbeafe; color: #1e40af; }
         .badge-case { background: #fef3c7; color: #92400e; }
         .badge-tyk { background: #ede9fe; color: #5b21b6; }
 
         /* Main Content */
-        .main-content {
-            flex: 1;
-            padding: 2rem 2.5rem;
-            max-width: 1210px;
-            background: #ffffff;
-            min-height: 100vh;
-        }
+        
 
         /* Hero Banner */
         .hero-banner {
@@ -590,60 +476,21 @@
         }
 
         /* Bottom Chapter Navigation */
-        .bottom-nav-container {
-            display: flex;
-            justify-content: space-between;
-            gap: 1.2rem;
-            margin-top: 3.5rem;
-            padding-top: 2rem;
-            border-top: 2px solid #e2e8f0;
-            flex-wrap: wrap;
-        }
+        
 
-        .nav-btn {
-            display: flex;
-            flex-direction: column;
-            padding: 1.1rem 1.5rem;
-            border-radius: 10px;
-            text-decoration: none;
-            transition: all 0.2s;
-            min-width: 260px;
-            flex: 1;
-        }
+        
 
-        .prev-btn {
-            background: #eff6ff;
-            border: 1px solid #bfdbfe;
-            color: #1e40af;
-        }
+        
 
-        .prev-btn:hover {
-            background: #dbeafe;
-            transform: translateX(-4px);
-        }
+        
 
-        .hub-btn {
-            background: #f1f5f9;
-            border: 1px solid #cbd5e1;
-            color: #334155;
-            text-align: center;
-        }
+        
 
-        .hub-btn:hover {
-            background: #e2e8f0;
-        }
+        
 
-        .next-btn {
-            background: #ecfdf5;
-            border: 1px solid #a7f3d0;
-            color: #065f46;
-            text-align: right;
-        }
+        
 
-        .next-btn:hover {
-            background: #d1fae5;
-            transform: translateX(4px);
-        }
+        
 
         .nav-direction {
             font-size: 0.82rem;
@@ -681,99 +528,722 @@
         }
 
         @media (max-width: 900px) {
-            .sidebar {
-                display: none;
-            }
-            .sidebar.show-mobile {
-                display: block;
-                position: fixed;
-                left: 0;
-                top: 61px;
-                z-index: 1001;
-                width: 85%;
-                box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-            }
-            .main-content {
-                padding: 1.5rem 1rem;
-            }
+            
+            
+            
             .hero-banner h1 {
                 font-size: 2rem;
             }
         }
     </style>
+    <link rel="stylesheet" href="audit_book_preview.css">
 </head>
+<body data-chapter-slug="review_engagements" data-chapter-title="Chapter 10: Review of Financial Information">
 
-<body>
-    <!-- Top Bar -->
-    <header class="topbar">
-        <div class="topbar-left">
-            <button class="btn-icon" onclick="toggleSidebar()" title="Toggle Navigation Menu">
-                <i class="fas fa-bars"></i>
-            </button>
-            <div class="breadcrumb-trail">
-                <a href="../../../../index.html">Home</a> &gt;
-                <a href="../../notes/audnotes.html">CA Final Audit Hub</a> &gt;
-                <span>Chapter 10: Review of Financial Information</span>
+    <!-- Left macOS Preview Sidebar -->
+    <aside class="pv-sidebar" id="pvSidebar" aria-label="Preview Sidebar">
+        <div class="pv-sidebar-header">
+            <div class="pv-sidebar-tabs">
+                <button type="button" class="pv-sidebar-tab active" data-tab="thumbs" onclick="PreviewApp.setSidebarTab('thumbs')">Thumbnails</button>
+                <button type="button" class="pv-sidebar-tab" data-tab="toc" onclick="PreviewApp.setSidebarTab('toc')">Contents</button>
+                <button type="button" class="pv-sidebar-tab" data-tab="notes" onclick="PreviewApp.setSidebarTab('notes')">Notes</button>
+            </div>
+            <button type="button" class="pv-btn" onclick="PreviewApp.toggleSidebar(false)" title="Close Sidebar">&#10005;</button>
+        </div>
+        <div class="pv-sidebar-body" id="pvSidebarBody"></div>
+    </aside>
+
+    <!-- Book Header & Movable/Adjustable Excel-Style Preview Ribbon Nav -->
+    <div class="book-toolbar" id="pvToolbar">
+        <!-- Drag & Adjust Grip Bar -->
+        <div class="pv-nav-grip-bar" id="pvNavDragHandle" title="Drag anywhere to move navigation bar • Double-click to dock to top">
+            <div style="display:flex; align-items:center; gap:6px; font-weight:600;">
+                <span style="letter-spacing:1px; color:#64748b;">&#8942;&#8942;</span>
+                <span>Preview Book Nav (Drag to Move &bull; Drag Edges to Resize)</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:4px;" onpointerdown="event.stopPropagation()">
+                <button type="button" class="pv-btn pill active" id="btnNavPin" style="height:22px; font-size:11px; padding:0 7px;" onclick="PreviewApp.toggleNavPin()" title="Pin / Unpin Navigation Bar">&#128204; Pinned</button>
+                <button type="button" class="pv-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.setNavPreset('compact')" title="Narrow Floating Bar">Compact</button>
+                <button type="button" class="pv-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.setNavPreset('wide')" title="Full Width Bar">Wide</button>
+                <button type="button" class="pv-btn" id="btnNavDock" style="height:22px; font-size:11px; padding:0 6px; display:none;" onclick="PreviewApp.resetNavPosition()" title="Dock back to top">&#8679; Dock Top</button>
+                <button type="button" class="pv-btn" id="btnNavCollapse" style="height:22px; min-width:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.toggleNavCollapse()" title="Collapse / Expand Nav">&#9652;</button>
             </div>
         </div>
-        <div class="topbar-right">
-            <span class="badge-chapter">CA Final Paper 3</span>
-            <span class="badge-chapter" style="background:#ecfdf5; color:#065f46; border-color:#a7f3d0;">✓ 100% ICAI Coverage</span>
-        </div>
-    </header>
 
-    <!-- Reading Progress Bar -->
-    <div class="reading-progress-container">
-        <div class="reading-progress-bar" id="progressBar"></div>
+        <!-- Excel-Style Ribbon Tab Strip -->
+        <div class="pv-ribbon-tabs-bar" id="pvRibbonTabsBar">
+            <div class="pv-ribbon-tabs" role="tablist" aria-label="Preview Nav Tabs">
+                <button type="button" class="pv-ribbon-tab active" data-ribbon-tab="home" onclick="PreviewApp.setRibbonTab('home')">Home</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="draw" onclick="PreviewApp.setRibbonTab('draw')">Draw</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="insert" onclick="PreviewApp.setRibbonTab('insert')">Insert</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="view" onclick="PreviewApp.setRibbonTab('view')">View</button>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px; padding-bottom:4px; flex-wrap:wrap;">
+                <a href="../../notes/audnotes.html" class="site-nav-link" style="font-size:11.5px;">&larr; Hub</a>
+                <a href="related_services.html" class="site-nav-link" style="font-size:11.5px;">&larr; Ch 9</a>
+                <a href="prospective_assurance.html" class="site-nav-link" style="font-size:11.5px;">Next: Ch 11 &rarr;</a>
+                <span id="pvSaveStatus" title="All markup, notes, bookmarks, signatures & settings are saved locally in your browser" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif; font-size:11px; font-weight:600; color:#15803d; background:#dcfce7; border:1px solid #bbf7d0; border-radius:999px; padding:2px 8px; white-space:nowrap;">&#10003; Saved locally</span>
+            </div>
+        </div>
+
+        <div class="pv-toolbar-body" id="pvToolbarBody">
+
+            <!-- ================= TAB 1: HOME ================= -->
+            <div class="pv-ribbon-panel active" data-ribbon-panel="home">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-sidebar-btn" onclick="PreviewApp.toggleSidebar()" title="Thumbnails &amp; Notes Sidebar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+                            <span>Sidebar</span>
+                        </button>
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.prevPage()" title="Previous Page">&#8249;</button>
+                            <select id="pageSelect" onchange="goToPage(this.value)" style="border:none; background:transparent; font-size:12px; font-weight:600; color:#0f172a; padding:2px 4px; max-width:175px; cursor:pointer;">
+                                <option value="index">Index: Table of Contents</option>
+                                <option value="1">Page 1: Conceptual Foundation 1. Introduction:...</option>
+                                <option value="2">Page 2: SRE 2400 Framework 2. SRE 2400: Engagem...</option>
+                                <option value="3">Page 3: Preconditions for Accepting a Review En...</option>
+                                <option value="4">Page 4: SRE 2400 Fieldwork Performing the SRE 2...</option>
+                                <option value="5">Page 5: 4. Procedures Addressing Specific Circu...</option>
+                                <option value="6">Page 6: Scenario: Suspected Material Misstateme...</option>
+                                <option value="7">Page 7: SRE 2400 Reporting Forming the Conclusi...</option>
+                                <option value="8">Page 8: Audit vs. Review: Comprehensive Compara...</option>
+                                <option value="9">Page 9: The 10 Procedures to Update Understandi...</option>
+                                <option value="10">Page 10: Evaluation of Misstatements &amp; Managemen...</option>
+                                <option value="11">Page 11: Structure &amp; Elements of Interim Review...</option>
+                                <option value="12">Page 12: Scenario: Major Fire in Fabric Plant &amp;...</option>
+                                <option value="13">Page 13: SEBI LODR Case Integrated Case Scenario...</option>
+                                <option value="14">Page 14: Multiple Choice Questions (Solved with...</option>
+                                <option value="15">Page 15: Section 15</option>
+                                <option value="16">Page 16: Comprehensive TYK Test Your Knowledge (...</option>
+                                <option value="17">Page 17: TYK 4: CA Pankaj Chaturvedi — Subsequen...</option>
+                                <option value="18">Page 18: TYK 7: Primary Review Procedures &amp; Repo...</option>
+                                <option value="19">Page 19: TYK 10: Best Textiles / Prime Textiles...</option>
+                                <option value="20">Page 20: TYK 13: M/s RSP &amp; Associates / CA R — H...</option>
+                                <option value="21">Page 21: Master Matrix Master Standards Suite Ma...</option>
+                            </select>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.nextPage()" title="Next Page">&#8250;</button>
+                        </div>
+                        <span id="pageIndicatorTop" style="color: var(--heading-color); font-weight: bold; font-size: 11.5px;">Index</span>
+                    </div>
+                    <div class="pv-ribbon-group-label">Pages</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-tool="cursor" onclick="PreviewApp.setTool('cursor')" title="Read &amp; Select Text (V)">Read</button>
+                            <button type="button" class="pv-btn" data-tool="select" onclick="PreviewApp.setTool('select')" title="Select &amp; Move Objects (S)">Select</button>
+                            <button type="button" class="pv-btn" data-tool="pencil" onclick="PreviewApp.setTool('pencil')" title="Pencil (P)">Pencil</button>
+                            <button type="button" class="pv-btn" data-tool="pen" onclick="PreviewApp.setTool('pen')" title="Pen (D)">Pen</button>
+                            <button type="button" class="pv-btn" data-tool="highlighter" onclick="PreviewApp.setTool('highlighter')" title="Freehand Highlighter (H)">Highlight</button>
+                            <button type="button" class="pv-btn" data-tool="texthl" onclick="PreviewApp.setTool('texthl')" title="Text Highlighter (A)">Text HL</button>
+                            <button type="button" class="pv-btn" data-tool="eraser" onclick="PreviewApp.setTool('eraser')" title="Eraser (E)">Eraser</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Quick Markup</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:4px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#fff176" style="background:#fff176;" title="Yellow Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#f48fb1" style="background:#f48fb1;" title="Pink Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#81d4fa" style="background:#81d4fa;" title="Blue Highlighter"></button>
+                            <input type="color" class="pv-color-custom" value="#0d47a1" title="Custom Color">
+                        </div>
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn pv-undo-btn" onclick="PreviewApp.undo()" title="Undo (Ctrl/Cmd + Z)" disabled>&#8630;</button>
+                            <button type="button" class="pv-btn pv-redo-btn" onclick="PreviewApp.redo()" title="Redo (Ctrl/Cmd + Shift + Z)" disabled>&#8631;</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Color &amp; Undo</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(-0.15)" title="Zoom Out (-)">&#8722;</button>
+                            <span class="pv-zoom-label" onclick="PreviewApp.setZoom(1)" title="Reset Zoom">100%</span>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(0.15)" title="Zoom In (+)">+</button>
+                        </div>
+                        <button type="button" class="pv-btn pill pv-magnifier-btn" onclick="PreviewApp.toggleMagnifier()" title="Magnifier Glass (M)">&#128269; Loupe</button>
+                        <button type="button" class="pv-btn pv-search-btn" onclick="PreviewApp.toggleSearch()" title="Find in Book (Ctrl/Cmd + F)">Find</button>
+                        <button type="button" class="pv-btn pv-bookmark-btn" onclick="PreviewApp.toggleCurrentBookmark()" title="Bookmark Page (B)">&#128278;</button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Reader Tools</div>
+                </div>
+            </div>
+
+            <!-- ================= TAB 2: DRAW ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="draw">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-tool="cursor" onclick="PreviewApp.setTool('cursor')" title="Read &amp; Text Select (V)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3l14 9-7 1.5L9 20z"/></svg>
+                                <span>Read</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="select" onclick="PreviewApp.setTool('select')" title="Select, Move &amp; Resize (S)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" stroke-dasharray="3 3"/><circle cx="4" cy="4" r="2" fill="currentColor"/><circle cx="20" cy="20" r="2" fill="currentColor"/></svg>
+                                <span>Select</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="pencil" onclick="PreviewApp.setTool('pencil')" title="Pencil - Fine Sketching (P)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>
+                                <span>Pencil</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="pen" onclick="PreviewApp.setTool('pen')" title="Pen - Smooth Ink Writing (D)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><circle cx="11" cy="11" r="2"/></svg>
+                                <span>Pen</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="highlighter" onclick="PreviewApp.setTool('highlighter')" title="Freehand Highlighter (H)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l-6 6v3h9l3-3"/><path d="M22 12l-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/></svg>
+                                <span>Highlight</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="texthl" onclick="PreviewApp.setTool('texthl')" title="Text Highlighter - Drag over words (A)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h16"/><path d="M7 16l5-12 5 12"/><path d="M9 12h6"/></svg>
+                                <span>Text HL</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="eraser" onclick="PreviewApp.setTool('eraser')" title="Eraser (E)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20H7L3 16c-.8-.8-.8-2 0-2.8L13.4 2.8c.8-.8 2-.8 2.8 0l5 5c.8.8.8 2 0 2.8L12 20"/><path d="M6 11l7 7"/></svg>
+                                <span>Eraser</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Pens &amp; Highlighters</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:5px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Ink Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="Audit Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red Ink"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green Ink"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#fff176" style="background:#fff176;" title="Yellow Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#a5d6a7" style="background:#a5d6a7;" title="Mint Green Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#f48fb1" style="background:#f48fb1;" title="Pink Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#81d4fa" style="background:#81d4fa;" title="Sky Blue Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#ce93d8" style="background:#ce93d8;" title="Purple Highlighter"></button>
+                            <input type="color" class="pv-color-custom" value="#0d47a1" title="Custom Color Picker">
+                        </div>
+                        <div class="pv-prop-group" title="Stroke Thickness / Tip Size">
+                            <span>Size</span>
+                            <input type="range" class="pv-stroke-slider" min="1" max="32" value="3">
+                            <span class="pv-stroke-val" style="min-width:24px; font-weight:700;">3px</span>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Ink Colors &amp; Size</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn pv-undo-btn" onclick="PreviewApp.undo()" title="Undo (Ctrl/Cmd + Z)" disabled>&#8630; Undo</button>
+                            <button type="button" class="pv-btn pv-redo-btn" onclick="PreviewApp.redo()" title="Redo (Ctrl/Cmd + Shift + Z)" disabled>Redo &#8631;</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">History</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn danger" onclick="PreviewApp.clearCurrentPage()">&#128465;&#65039; Clear Page</button>
+                        <button type="button" class="pv-btn danger" onclick="PreviewApp.clearAllAnnotations()">&#9888;&#65039; Clear All</button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Reset</div>
+                </div>
+            </div>
+
+            <!-- ================= TAB 3: INSERT ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="insert">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" data-shape="rect" onclick="PreviewApp.setShape('rect')" title="Rectangle">&#9645; Rect</button>
+                            <button type="button" class="pv-btn" data-shape="roundrect" onclick="PreviewApp.setShape('roundrect')" title="Rounded Box">&#9634; Box</button>
+                            <button type="button" class="pv-btn" data-shape="ellipse" onclick="PreviewApp.setShape('ellipse')" title="Circle / Oval">&#9711; Circle</button>
+                            <button type="button" class="pv-btn" data-shape="line" onclick="PreviewApp.setShape('line')" title="Straight Line">&#9585; Line</button>
+                            <button type="button" class="pv-btn" data-shape="arrow" onclick="PreviewApp.setShape('arrow')" title="Arrow">&#8599; Arrow</button>
+                            <button type="button" class="pv-btn" data-shape="callout" onclick="PreviewApp.setShape('callout')" title="Speech Callout">&#128172; Callout</button>
+                        </div>
+                        <div class="pv-prop-group" title="Shape Fill Style">
+                            <span>Fill</span>
+                            <select class="pv-fill-select" onchange="PreviewApp.setFillMode(this.value)">
+                                <option value="none">None</option>
+                                <option value="tint">Tint</option>
+                                <option value="white">White</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Shapes &amp; Callouts (R)</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" data-tool="text" onclick="PreviewApp.setTool('text')" title="Add Text Box (T)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+                                <span>Text Box</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="note" onclick="PreviewApp.setTool('note')" title="Add Sticky Note (N)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+                                <span>Sticky Note</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="signature" onclick="PreviewApp.openSignatureModal()" title="Signatures (G)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 19c2-4 4-8 6-8s1 6 3 6 3-5 5-5 2 4 4 4"/><line x1="3" y1="21" x2="21" y2="21"/></svg>
+                                <span>Signature</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Text, Notes &amp; Sign</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-bookmark-btn" onclick="PreviewApp.toggleCurrentBookmark()" title="Bookmark Current Page (B)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                            <span>Bookmark</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Page Mark</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:4px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green"></button>
+                            <input type="color" class="pv-color-custom" value="#c62828" title="Custom Color">
+                        </div>
+                        <div class="pv-prop-group">
+                            <span>Size</span>
+                            <input type="range" class="pv-stroke-slider" min="1" max="32" value="3">
+                            <span class="pv-stroke-val" style="min-width:24px; font-weight:700;">3px</span>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Shape Style</div>
+                </div>
+            </div>
+
+            <!-- ================= TAB 4: VIEW ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="view">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group" title="Page Layout Mode">
+                            <button type="button" class="pv-btn active" id="viewContinuousBtn" onclick="PreviewApp.setViewMode('continuous')" title="Continuous Scroll">Scroll</button>
+                            <button type="button" class="pv-btn" id="viewSingleBtn" onclick="PreviewApp.setViewMode('single')" title="Single Page">1-Page</button>
+                            <button type="button" class="pv-btn" id="viewTwoUpBtn" onclick="PreviewApp.setViewMode('two-up')" title="Two-Page Book Spread">2-Page</button>
+                        </div>
+                        <button type="button" class="pv-btn pv-sidebar-btn" onclick="PreviewApp.toggleSidebar()" title="Thumbnails, Contents &amp; Notes Sidebar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+                            <span>Sidebar</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Book Views</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(-0.15)" title="Zoom Out (-)">&#8722;</button>
+                            <span class="pv-zoom-label" onclick="PreviewApp.setZoom(1)" title="Click to reset to 100%">100%</span>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(0.15)" title="Zoom In (+)">+</button>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.fitWidth()" title="Zoom to Fit Width">Fit</button>
+                        </div>
+                        <button type="button" class="pv-btn pill pv-magnifier-btn" onclick="PreviewApp.toggleMagnifier()" title="Magnifier Glass / Loupe (M)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                            <span>Magnifier Glass</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Zoom &amp; Loupe</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-theme-btn="white" onclick="PreviewApp.setTheme('white')">&#9728;&#65039; Crisp White</button>
+                            <button type="button" class="pv-btn" data-theme-btn="sepia" onclick="PreviewApp.setTheme('sepia')">&#128220; Warm Sepia</button>
+                            <button type="button" class="pv-btn" data-theme-btn="night" onclick="PreviewApp.setTheme('night')">&#127769; Night Reader</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Paper Theme</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-search-btn" onclick="PreviewApp.toggleSearch()" title="Find in Book (Ctrl/Cmd + F)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            <span>Find in Book</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Search</div>
+                </div>
+            </div>
+
+            <!-- Find / Search Bar -->
+            <div class="pv-search-bar" id="pvSearchBar">
+                <input type="text" class="pv-search-input" id="pvSearchInput" placeholder="Find in Ch 10 (e.g. SRE 2400, SRE 2410, Interim Review, Negative Assurance)..." oninput="PreviewApp.runSearch(this.value)">
+                <span class="pv-search-count" id="pvSearchCount">0 / 0</span>
+                <button type="button" class="pv-btn" onclick="PreviewApp.stepSearch(-1)" title="Previous Match">&#9650;</button>
+                <button type="button" class="pv-btn" onclick="PreviewApp.stepSearch(1)" title="Next Match">&#9660;</button>
+                <button type="button" class="pv-btn" onclick="PreviewApp.toggleSearch(false)" title="Close Search">&#10005;</button>
+            </div>
+        </div>
+
+        <!-- Nav Edge & Corner Resizers -->
+        <div class="pv-nav-resizer pv-nav-resizer-l" id="pvNavResizeL" title="Drag to adjust nav width"></div>
+        <div class="pv-nav-resizer pv-nav-resizer-r" id="pvNavResizeR" title="Drag to adjust nav width"></div>
+        <div class="pv-nav-resizer pv-nav-resizer-br" id="pvNavResizeBR" title="Drag to adjust nav width & height">&#9698;</div>
     </div>
 
-    <!-- Layout Wrapper -->
-    <div class="layout-wrapper">
+    <!-- Book Stage (populated cleanly on load) -->
+    <main id="pvBookStage"></main>
 
-        <!-- Sticky Sidebar Navigation -->
-        <aside class="sidebar" id="sidebar">
-            <div class="sidebar-header">
-                <i class="fas fa-search"></i> Chapter 10 Navigator
+    <!-- Single Page Mode Pager -->
+    <div class="pv-single-pager" id="pvSinglePager">
+        <button type="button" class="pv-btn pill" onclick="PreviewApp.prevPage()">&larr; Prev Page</button>
+        <span id="pvSinglePageLabel" style="font-weight:700; color:#0f172a;">Index</span>
+        <button type="button" class="pv-btn pill" onclick="PreviewApp.nextPage()">Next Page &rarr;</button>
+    </div>
+
+    <!-- Floating Text Selection Markup Popover -->
+    <div class="pv-sel-popover" id="pvSelPopover">
+        <span style="font-size:11px; color:#cbd5e1; margin-right:2px;">Mark:</span>
+        <button type="button" class="pv-sel-dot" style="background:#fff176;" onclick="PreviewApp.highlightSelection('#fff176','highlight')" title="Yellow Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#a5d6a7;" onclick="PreviewApp.highlightSelection('#a5d6a7','highlight')" title="Green Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#f48fb1;" onclick="PreviewApp.highlightSelection('#f48fb1','highlight')" title="Pink Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#81d4fa;" onclick="PreviewApp.highlightSelection('#81d4fa','highlight')" title="Blue Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#ce93d8;" onclick="PreviewApp.highlightSelection('#ce93d8','highlight')" title="Purple Highlight"></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.highlightSelection('#c62828','underline')" title="Underline"><u>U</u></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.highlightSelection('#c62828','strike')" title="Strikethrough"><s>S</s></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.addNoteForSelection()" title="Attach Sticky Note">Note</button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.copySelection()" title="Copy Text">Copy</button>
+    </div>
+
+    <!-- Floating Sticky Note Editor -->
+    <div class="pv-note-editor" id="pvNoteEditor">
+        <div class="pv-note-editor-head">
+            <span id="pvNoteTitle">Sticky Note</span>
+            <div style="display:flex; align-items:center; gap:5px;">
+                <button type="button" class="pv-sel-dot" style="background:#fef08a; border-color:#ca8a04; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#fef08a','#eab308')" title="Yellow"></button>
+                <button type="button" class="pv-sel-dot" style="background:#bfdbfe; border-color:#2563eb; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#bfdbfe','#3b82f6')" title="Blue"></button>
+                <button type="button" class="pv-sel-dot" style="background:#bbf7d0; border-color:#16a34a; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#bbf7d0','#22c55e')" title="Green"></button>
+                <button type="button" class="pv-sel-dot" style="background:#fbcfe8; border-color:#db2777; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#fbcfe8','#ec4899')" title="Pink"></button>
+                <button type="button" class="pv-btn" style="height:20px; min-width:20px; padding:0 4px; color:#b91c1c;" onclick="PreviewApp.deleteActiveNote()" title="Delete Note">&#128465;</button>
+                <button type="button" class="pv-btn" style="height:20px; min-width:20px; padding:0 4px;" onclick="PreviewApp.closeNoteEditor()" title="Close">&#10005;</button>
             </div>
-            <ul class="sidebar-menu">
-                <li class="sidebar-item"><a href="#sec-intro"><span class="sidebar-sub-badge badge-sre">Intro</span>Meaning of Review &amp; Limited Assurance</a></li>
-                <li class="sidebar-item"><a href="#sec-opening-case"><span class="sidebar-sub-badge badge-case">Story</span>Madhulika's Dilemma (Track Data Ltd)</a></li>
-                <li class="sidebar-item"><a href="#sec-sre-suite"><span class="sidebar-sub-badge badge-sre">Suite</span>Standards on Review Engagements (SREs)</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2400-core"><span class="sidebar-sub-badge badge-sre">SRE 2400</span>Overview, Scope &amp; Non-Auditor Review</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2400-obj"><span class="sidebar-sub-badge badge-sre">SRE 2400</span>Objectives &amp; Ethical/QC Principles</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2400-preconditions"><span class="sidebar-sub-badge badge-sre">SRE 2400</span>Preconditions &amp; Engagement Acceptance</a></li>
-                <li class="sidebar-item"><a href="#sec-tyu1"><span class="sidebar-sub-badge badge-tyk">TYU 1</span>Roma Ltd (Special Purpose Framework Review)</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2400-terms"><span class="sidebar-sub-badge badge-sre">SRE 2400</span>Terms of Engagement &amp; Recurring Reviews</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2400-fieldwork"><span class="sidebar-sub-badge badge-sre">SRE 2400</span>Materiality, Inquiry &amp; Analytical Procedures</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2400-specific"><span class="sidebar-sub-badge badge-sre">SRE 2400</span>Specific Circumstances: RP, Fraud, Going Concern</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2400-additional"><span class="sidebar-sub-badge badge-sre">SRE 2400</span>Additional Procedures when Misstated</a></li>
-                <li class="sidebar-item"><a href="#sec-tyu2"><span class="sidebar-sub-badge badge-tyk">TYU 2</span>Suspected Misstatements in SRE 2400 Review</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2400-rep"><span class="sidebar-sub-badge badge-sre">SRE 2400</span>Written Representations &amp; Events up to Date</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2400-conclusion"><span class="sidebar-sub-badge badge-sre">SRE 2400</span>Forming Conclusion: Unmodified vs Modified</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2400-report"><span class="sidebar-sub-badge badge-sre">SRE 2400</span>Report Elements, EOM, OM &amp; Documentation</a></li>
-                <li class="sidebar-item"><a href="#sec-audit-vs-review"><span class="sidebar-sub-badge badge-sre">Matrix</span>Audit vs Review Comprehensive Comparison</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2410-core"><span class="sidebar-sub-badge badge-sre">SRE 2410</span>Interim Review by Statutory Auditor</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2410-obj"><span class="sidebar-sub-badge badge-sre">SRE 2410</span>Objective, Terms &amp; Scope of Interim Review</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2410-understanding"><span class="sidebar-sub-badge badge-sre">SRE 2410</span>10 Procedures to Update Understanding</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2410-procedures"><span class="sidebar-sub-badge badge-sre">SRE 2410</span>Inquiries, Analytical &amp; Other Review Procedures</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2410-misstatements"><span class="sidebar-sub-badge badge-sre">SRE 2410</span>Evaluation of Misstatements &amp; Representations</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2410-other-info"><span class="sidebar-sub-badge badge-sre">SRE 2410</span>Accompanying Other Info &amp; Inconsistencies</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2410-comm"><span class="sidebar-sub-badge badge-sre">SRE 2410</span>Communication with Management &amp; TCWG</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2410-report"><span class="sidebar-sub-badge badge-sre">SRE 2410</span>Interim Review Report: Form &amp; Elements</a></li>
-                <li class="sidebar-item"><a href="#sec-sre2410-departures"><span class="sidebar-sub-badge badge-sre">SRE 2410</span>Departures, Scope Limitations &amp; Going Concern</a></li>
-                <li class="sidebar-item"><a href="#sec-tyu3"><span class="sidebar-sub-badge badge-tyk">TYU 3</span>Major Fire Loss &amp; Uninsured Assets (EOM)</a></li>
-                <li class="sidebar-item"><a href="#sec-tyu4"><span class="sidebar-sub-badge badge-tyk">TYU 4</span>CA Seerat (Client Refuses Material Adjustment)</a></li>
-                <li class="sidebar-item"><a href="#sec-case-fast"><span class="sidebar-sub-badge badge-case">Case</span>Integrated Case: Fast Operations Ltd (SEBI LODR)</a></li>
-                <li class="sidebar-item"><a href="#sec-tyk"><span class="sidebar-sub-badge badge-tyk">TYK</span>Test Your Knowledge (TYK 1-15 Solved)</a></li>
-                <li class="sidebar-item"><a href="#sec-summary-matrix"><span class="sidebar-sub-badge badge-sre">Summary</span>Master Standards Suite Matrix &amp; Traps</a></li>
-            </ul>
-        </aside>
+        </div>
+        <textarea id="pvNoteTextarea" placeholder="Write your CA Final revision note, section reference, or mnemonic here..."></textarea>
+    </div>
 
-        <!-- Main Content Area -->
-        <main class="main-content">
+    <!-- Magnifier Glass Lens + HUD -->
+    <div class="pv-magnifier-lens" id="pvMagnifierLens">
+        <div class="pv-magnifier-stage" id="pvMagnifierStage"></div>
+        <div class="pv-magnifier-glass-glare"></div>
+        <div class="pv-magnifier-crosshair"></div>
+        <div class="pv-magnifier-badge" id="pvMagnifierBadge">2.2x</div>
+    </div>
+    <div class="pv-mag-hud" id="pvMagHud">
+        <span>&#128269; Magnifier</span>
+        <button type="button" onclick="PreviewApp.setMagPower(1.6)">1.6x</button>
+        <button type="button" class="active" onclick="PreviewApp.setMagPower(2.2)">2.2x</button>
+        <button type="button" onclick="PreviewApp.setMagPower(3.0)">3.0x</button>
+        <button type="button" onclick="PreviewApp.setMagPower(4.0)">4.0x</button>
+        <span style="opacity:0.4;">|</span>
+        <button type="button" onclick="PreviewApp.setMagSize(160)">S</button>
+        <button type="button" onclick="PreviewApp.setMagSize(220)">M</button>
+        <button type="button" onclick="PreviewApp.setMagSize(300)">L</button>
+        <button type="button" onclick="PreviewApp.toggleMagnifier(false)" style="background:#dc2626;">Close (Esc)</button>
+    </div>
 
-            <!-- Hero Banner -->
-            <div class="hero-banner">
+    <!-- Signature Studio Modal -->
+    <div class="pv-modal-backdrop" id="pvSigModal">
+        <div class="pv-modal">
+            <div class="pv-modal-header">
+                <span>&#9997;&#65039; Preview Signature Studio</span>
+                <button type="button" class="pv-btn" onclick="PreviewApp.closeSignatureModal()">&#10005;</button>
+            </div>
+            <div class="pv-modal-body">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; gap:8px; flex-wrap:wrap;">
+                    <div class="pv-btn-group">
+                        <button type="button" class="pv-btn active" id="sigTabDraw" onclick="PreviewApp.setSigTab('draw')">Trackpad / Draw</button>
+                        <button type="button" class="pv-btn" id="sigTabType" onclick="PreviewApp.setSigTab('type')">Type Name</button>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:6px;">
+                        <button type="button" class="pv-color-swatch active" style="background:#111111;" onclick="PreviewApp.setSigColor('#111111', this)"></button>
+                        <button type="button" class="pv-color-swatch" style="background:#0d47a1;" onclick="PreviewApp.setSigColor('#0d47a1', this)"></button>
+                        <button type="button" class="pv-color-swatch" style="background:#c62828;" onclick="PreviewApp.setSigColor('#c62828', this)"></button>
+                        <button type="button" class="pv-btn" onclick="PreviewApp.clearSigPad()">Clear</button>
+                    </div>
+                </div>
+
+                <div id="sigDrawWrap">
+                    <canvas id="pvSigCanvas" class="pv-sig-pad" width="440" height="170"></canvas>
+                </div>
+                <div id="sigTypeWrap" style="display:none;">
+                    <input type="text" id="pvSigTypeInput" placeholder="Type your signature name..." style="width:100%; padding:10px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:15px; margin-bottom:10px;">
+                    <div id="pvSigTypePreview" style="height:110px; border:1.5px dashed #94a3b8; border-radius:10px; background:#f8fafc; display:flex; align-items:center; justify-content:center; font-family:'Brush Script MT','Segoe Script','Apple Chancery',cursive; font-size:42px; color:#111111;">Your Signature</div>
+                </div>
+
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+                    <span style="font-size:11.5px; color:#64748b;">Saved signatures can be stamped anywhere on the book.</span>
+                    <button type="button" class="pv-btn pill active" onclick="PreviewApp.saveAndPlaceSignature()">Save &amp; Stamp</button>
+                </div>
+
+                <div id="pvSigSavedSection" style="margin-top:14px; border-top:1px solid #e2e8f0; padding-top:10px;">
+                    <div style="font-size:12px; font-weight:700; color:#334155;">Saved Signatures (click to place on page):</div>
+                    <div class="pv-sig-saved-list" id="pvSigSavedList"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <!-- ================= INDEX PAGE ================= -->
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Chapter 10: Review of Financial Information</span>
+            <span>Table of Contents &bull; Index</span>
+        </div>
+
+        <h1 class="chapter-title">Chapter 10: Review of Financial Information</h1>
+        <div class="chapter-subtitle">Chapter Index &bull; Click any topic to jump directly</div>
+
+        <ul class="index-list">
+            <li class="index-item main">
+                <a href="#sec-intro" class="index-link">
+                    <span>Intro Meaning of Review &amp; Limited Assurance</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-opening-case" class="index-link">
+                    <span>Story Madhulika&#39;s Dilemma (Track Data Ltd)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre-suite" class="index-link">
+                    <span>Suite Standards on Review Engagements (SREs)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2400-core" class="index-link">
+                    <span>SRE 2400 Overview, Scope &amp; Non-Auditor Review</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2400-obj" class="index-link">
+                    <span>SRE 2400 Objectives &amp; Ethical/QC Principles</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2400-preconditions" class="index-link">
+                    <span>SRE 2400 Preconditions &amp; Engagement Acceptance</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item sub">
+                <a href="#sec-tyu1" class="index-link">
+                    <span>TYU 1 Roma Ltd (Special Purpose Framework Review)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2400-terms" class="index-link">
+                    <span>SRE 2400 Terms of Engagement &amp; Recurring Reviews</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2400-fieldwork" class="index-link">
+                    <span>SRE 2400 Materiality, Inquiry &amp; Analytical Procedures</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2400-specific" class="index-link">
+                    <span>SRE 2400 Specific Circumstances: RP, Fraud, Going Concern</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2400-additional" class="index-link">
+                    <span>SRE 2400 Additional Procedures when Misstated</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item sub">
+                <a href="#sec-tyu2" class="index-link">
+                    <span>TYU 2 Suspected Misstatements in SRE 2400 Review</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2400-rep" class="index-link">
+                    <span>SRE 2400 Written Representations &amp; Events up to Date</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2400-conclusion" class="index-link">
+                    <span>SRE 2400 Forming Conclusion: Unmodified vs Modified</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2400-report" class="index-link">
+                    <span>SRE 2400 Report Elements, EOM, OM &amp; Documentation</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-audit-vs-review" class="index-link">
+                    <span>Matrix Audit vs Review Comprehensive Comparison</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2410-core" class="index-link">
+                    <span>SRE 2410 Interim Review by Statutory Auditor</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2410-obj" class="index-link">
+                    <span>SRE 2410 Objective, Terms &amp; Scope of Interim Review</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2410-understanding" class="index-link">
+                    <span>SRE 2410 10 Procedures to Update Understanding</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2410-procedures" class="index-link">
+                    <span>SRE 2410 Inquiries, Analytical &amp; Other Review Procedures</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2410-misstatements" class="index-link">
+                    <span>SRE 2410 Evaluation of Misstatements &amp; Representations</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2410-other-info" class="index-link">
+                    <span>SRE 2410 Accompanying Other Info &amp; Inconsistencies</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2410-comm" class="index-link">
+                    <span>SRE 2410 Communication with Management &amp; TCWG</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2410-report" class="index-link">
+                    <span>SRE 2410 Interim Review Report: Form &amp; Elements</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 11</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sre2410-departures" class="index-link">
+                    <span>SRE 2410 Departures, Scope Limitations &amp; Going Concern</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 11</span>
+                </a>
+            </li>
+            <li class="index-item sub">
+                <a href="#sec-tyu3" class="index-link">
+                    <span>TYU 3 Major Fire Loss &amp; Uninsured Assets (EOM)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 12</span>
+                </a>
+            </li>
+            <li class="index-item sub">
+                <a href="#sec-tyu4" class="index-link">
+                    <span>TYU 4 CA Seerat (Client Refuses Material Adjustment)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 12</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-case-fast" class="index-link">
+                    <span>Case Integrated Case: Fast Operations Ltd (SEBI LODR)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 13</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-tyk" class="index-link">
+                    <span>TYK Test Your Knowledge (TYK 1-15 Solved)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 16</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-summary-matrix" class="index-link">
+                    <span>Summary Master Standards Suite Matrix &amp; Traps</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 21</span>
+                </a>
+            </li>
+        </ul>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Index</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 1 ================= -->
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>Chapter 10: Review of Financial Information</span>
+            <span>Calcium Notes Series</span>
+        </div>
+        <h1 class="chapter-title">Review of Financial Information</h1>
+        <div class="chapter-subtitle">SRE 2400 &bull; SRE 2410</div>
+<div class="hero-banner">
                 <div class="hero-badge-tag"><i class="fas fa-graduation-cap"></i> CA Final Paper 3: Advanced Auditing &amp; Professional Ethics</div>
                 <h1>Chapter 10: Review of Financial Information</h1>
                 <p>
@@ -786,11 +1256,7 @@
                     <div class="stat-pill"><i class="fas fa-check-circle"></i> 100% Balanced Divs &amp; Zero Teacher Names</div>
                 </div>
             </div>
-
-            <!-- ==========================================
-                 SECTION 1: INTRODUCTION & MEANING OF REVIEW
-                 ========================================== -->
-            <section id="sec-intro" class="note-section">
+<section id="sec-intro" class="note-section">
                 <div class="section-header">
                     <span class="section-tag-badge badge-sre">Conceptual Foundation</span>
                     <h2>1. Introduction: What is a "Review" Engagement?</h2>
@@ -884,10 +1350,19 @@
                 </div>
             </section>
 
-            <!-- ==========================================
-                 SECTION 2: SRE 2400 ENGAGEMENTS TO REVIEW HISTORICAL FINANCIAL STATEMENTS
-                 ========================================== -->
-            <section id="sec-sre2400-core" class="note-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 1</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 2 ================= -->
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>SRE 2400 Framework 2. SRE 2400: Engagem...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section id="sec-sre2400-core" class="note-section">
                 <div class="section-header">
                     <span class="section-tag-badge badge-sre">SRE 2400 Framework</span>
                     <h2>2. SRE 2400: Engagements to Review Historical Financial Statements</h2>
@@ -976,7 +1451,21 @@
                             <strong class="hl-red">Scope Limitation Imposed Upfront:</strong> Management imposes a limitation on scope such that the practitioner believes it will result in <strong class="hl-red">disclaiming a conclusion</strong> on the financial statements.
                         </li>
                     </ol>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 2</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 3 ================= -->
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>Preconditions for Accepting a Review En...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-sre2400-core">
 
                 <!-- 2.3 Preconditions for Accepting a Review -->
                 <div class="card card-green mb-4" id="sec-sre2400-preconditions">
@@ -1081,11 +1570,19 @@
                 </div>
             </section>
 
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 3</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 2.1: PERFORMING SRE 2400 REVIEW
-                 ========================================== -->
-            <section id="sec-sre2400-fieldwork" class="note-section">
+    <!-- ================= PAGE 4 ================= -->
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>SRE 2400 Fieldwork Performing the SRE 2...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section id="sec-sre2400-fieldwork" class="note-section">
                 <div class="section-header">
                     <span class="section-tag-badge badge-sre">SRE 2400 Fieldwork</span>
                     <h2>Performing the SRE 2400 Review: Materiality, Inquiry &amp; Analytical Procedures</h2>
@@ -1154,7 +1651,21 @@
                             </ul>
                         </div>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 4</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 5 ================= -->
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>4. Procedures Addressing Specific Circu...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-sre2400-fieldwork">
 
                 <!-- Specific Circumstances -->
                 <div class="card mb-4" id="sec-sre2400-specific" style="border-left: 5px solid #059669;">
@@ -1240,7 +1751,21 @@
                             <strong>The Past-Due Debtors Scenario (ICAI Text):</strong> Analysis of receivables shows material past-due balances without allowance for bad debts $implies$ Inquire of management regarding impairment $implies$ If management explanation is insufficient, perform additional procedures (e.g. examine subsequent collections after balance sheet date) $implies$ If still unable to conclude whether misstated or not, a <strong class="hl-red">scope limitation exists</strong>, precluding an unmodified conclusion!
                         </p>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 5</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 6 ================= -->
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>Scenario: Suspected Material Misstateme...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-sre2400-fieldwork">
 
                 <!-- Test Your Understanding 2 -->
                 <div class="card mb-4" id="sec-tyu2" style="border-left: 5px solid #d97706;">
@@ -1323,10 +1848,19 @@
                 </div>
             </section>
 
-            <!-- ==========================================
-                 SECTION 2.2: SRE 2400 CONCLUSION & REPORTING
-                 ========================================== -->
-            <section id="sec-sre2400-conclusion" class="note-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 6</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 7 ================= -->
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>SRE 2400 Reporting Forming the Conclusi...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section id="sec-sre2400-conclusion" class="note-section">
                 <div class="section-header">
                     <span class="section-tag-badge badge-sre">SRE 2400 Reporting</span>
                     <h2>Forming the Conclusion &amp; The Practitioner's Review Report</h2>
@@ -1448,7 +1982,21 @@
                         <li>Discussions with management and TCWG; and</li>
                         <li>How any <strong class="hl-red">inconsistencies</strong> identified with significant matters were addressed.</li>
                     </ul>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 7</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 8 ================= -->
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>Audit vs. Review: Comprehensive Compara...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-sre2400-conclusion">
 
                 <!-- Audit vs Review Comprehensive Comparison -->
                 <div class="card card-accent mb-4" id="sec-audit-vs-review">
@@ -1498,12 +2046,7 @@
                     </div>
                 </div>
             </section>
-
-
-            <!-- ==========================================
-                 SECTION 3: SRE 2410 INTERIM REVIEW BY AUDITOR
-                 ========================================== -->
-            <section id="sec-sre2410-core" class="note-section">
+<section id="sec-sre2410-core" class="note-section">
                 <div class="section-header">
                     <span class="section-tag-badge badge-sre">SRE 2410 Master Standard</span>
                     <h2>3. SRE 2410: Review of Interim Financial Information Performed by the Independent Auditor of the Entity</h2>
@@ -1567,7 +2110,21 @@
                     <p class="mb-0 text-muted">
                         <strong>Agreeing Terms of Engagement (Para 3.2):</strong> The auditor and client agree on the terms of the engagement, ordinarily recorded in a separate <strong class="hl-blue">engagement letter</strong> covering the objective and scope, management’s responsibilities, auditor’s responsibilities, the assurance obtained, and the expected form and content of the report.
                     </p>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 8</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 9 ================= -->
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>The 10 Procedures to Update Understandi...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-sre2410-core">
 
                 <!-- 3.3 10 Procedures to Update Understanding -->
                 <div class="card card-purple mb-4" id="sec-sre2410-understanding">
@@ -1681,7 +2238,21 @@
                             When a matter comes to attention questioning whether a material adjustment is needed (e.g. a significant revenue transaction recorded at quarter-end), the auditor <strong class="hl-blue">performs additional procedures</strong> sufficient to resolve the doubt — such as discussing contract terms with senior marketing and accounting personnel, or reading the sales contract.
                         </p>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 9</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 10 ================= -->
+    <div class="book-page" id="page-10">
+        <div class="book-header">
+            <span>Evaluation of Misstatements &amp; Managemen...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-sre2410-core">
 
                 <!-- 3.5 Misstatements & 3.6 Representations -->
                 <div class="card card-slate mb-4" id="sec-sre2410-misstatements">
@@ -1776,7 +2347,21 @@
                             <li><strong class="hl-red">Option (c):</strong> The possibility of <strong class="hl-red">RESIGNING FROM THE APPOINTMENT TO AUDIT THE ANNUAL FINANCIAL STATEMENTS</strong>!</li>
                         </ol>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 10</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 11 ================= -->
+    <div class="book-page" id="page-11">
+        <div class="book-header">
+            <span>Structure &amp; Elements of Interim Review...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-sre2410-core">
 
                 <!-- 3.9 Review Report Elements & UDIN -->
                 <div class="card card-accent mb-4" id="sec-sre2410-report">
@@ -1897,7 +2482,21 @@
                             </tbody>
                         </table>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 11</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 12 ================= -->
+    <div class="book-page" id="page-12">
+        <div class="book-header">
+            <span>Scenario: Major Fire in Fabric Plant &amp;...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-sre2410-core">
 
                 <!-- Test Your Understanding 3 -->
                 <div class="card mb-4" id="sec-tyu3" style="border-left: 5px solid #d97706;">
@@ -1980,11 +2579,19 @@
                 </div>
             </section>
 
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 12</span>
+        </div>
+    </div>
 
-            <!-- ==========================================
-                 SECTION 4: INTEGRATED CASE SCENARIO
-                 ========================================== -->
-            <section id="sec-case-fast" class="note-section">
+    <!-- ================= PAGE 13 ================= -->
+    <div class="book-page" id="page-13">
+        <div class="book-header">
+            <span>SEBI LODR Case Integrated Case Scenario...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section id="sec-case-fast" class="note-section">
                 <div class="section-header">
                     <span class="section-tag-badge badge-case">SEBI LODR Case</span>
                     <h2>Integrated Case Scenario: Fast Operations Limited (SEBI Regulation 33 Review)</h2>
@@ -2018,7 +2625,21 @@
                             </p>
                         </div>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 13</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 14 ================= -->
+    <div class="book-page" id="page-14">
+        <div class="book-header">
+            <span>Multiple Choice Questions (Solved with...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-case-fast">
 
                 <!-- MCQs Grid -->
                 <div class="mb-4">
@@ -2114,7 +2735,21 @@
                             <strong><i class="fas fa-check"></i> Correct Answer: (d)</strong>
                             <br><strong>ICAI Rationale:</strong> SRE 2410 prescribes the precise wording: <strong class="hl-green">"A review is substantially less in scope than an audit conducted in accordance with Standards on Auditing... and consequently does not enable us to obtain assurance that we would become aware of all significant matters that might be identified in an audit. Accordingly, we do not express an audit opinion."</strong>
                         </div>
-                    </div>
+                    </div></div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 14</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 15 ================= -->
+    <div class="book-page" id="page-15">
+        <div class="book-header">
+            <span>Section 15</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-case-fast"><div class="mb-4">
 
                     <!-- MCQ 5 -->
                     <div class="card card-slate mb-0">
@@ -2137,13 +2772,23 @@
                             <br><strong>ICAI Rationale:</strong> SRE 2410 requires negative assurance formulation: <strong class="hl-green">"Nothing has come to our attention that causes us to believe that the accompanying Statement... has not disclosed the information required to be disclosed... or that it contains any material misstatement."</strong>
                         </div>
                     </div>
-                </div>
+                </div></section>
+<section class="note-section" data-continued-from="sec-case-fast">
             </section>
 
-            <!-- ==========================================
-                 SECTION 5: TEST YOUR KNOWLEDGE (TYK 1-15)
-                 ========================================== -->
-            <section id="sec-tyk" class="note-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 15</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 16 ================= -->
+    <div class="book-page" id="page-16">
+        <div class="book-header">
+            <span>Comprehensive TYK Test Your Knowledge (...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section id="sec-tyk" class="note-section">
                 <div class="section-header">
                     <span class="section-tag-badge badge-tyk">Comprehensive TYK</span>
                     <h2>Test Your Knowledge (All 15 ICAI Questions Fully Solved)</h2>
@@ -2220,7 +2865,21 @@
                             <li><strong class="hl-red">Management Responsibility Acknowledged:</strong> The report cannot be dated before the date on which management or TCWG has approved the financial statements and asserted that they have taken responsibility for them.</li>
                         </ul>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 16</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 17 ================= -->
+    <div class="book-page" id="page-17">
+        <div class="book-header">
+            <span>TYK 4: CA Pankaj Chaturvedi — Subsequen...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-tyk">
 
                 <!-- TYK 4 -->
                 <div class="card mb-4" style="border-left: 4px solid #d97706;">
@@ -2291,7 +2950,21 @@
                             <br>CA Reena <strong class="hl-amber">CANNOT give a clean, unmodified report without modification</strong>! When adequate disclosure is made, the auditor modifies the review report by <strong class="hl-blue">ADDING AN EMPHASIS OF MATTER (EOM) PARAGRAPH</strong> to highlight the material uncertainty relating to going concern.
                         </p>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 17</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 18 ================= -->
+    <div class="book-page" id="page-18">
+        <div class="book-header">
+            <span>TYK 7: Primary Review Procedures &amp; Repo...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-tyk">
 
                 <!-- TYK 7 -->
                 <div class="card mb-4" style="border-left: 4px solid #059669;">
@@ -2368,7 +3041,21 @@
                             <li><strong class="hl-red">Upfront Scope Limitation:</strong> Management imposes scope limitation that would result in disclaiming a conclusion.</li>
                         </ol>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 18</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 19 ================= -->
+    <div class="book-page" id="page-19">
+        <div class="book-header">
+            <span>TYK 10: Best Textiles / Prime Textiles...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-tyk">
 
                 <!-- TYK 10 -->
                 <div class="card mb-4" style="border-left: 4px solid #b91c1c;">
@@ -2438,7 +3125,21 @@
                             <li><strong class="hl-red">Not an Audit:</strong> The review does not provide reasonable assurance and does not provide a basis for expressing an audit opinion on true and fair view.</li>
                         </ul>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 19</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 20 ================= -->
+    <div class="book-page" id="page-20">
+        <div class="book-header">
+            <span>TYK 13: M/s RSP &amp; Associates / CA R — H...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section class="note-section" data-continued-from="sec-tyk">
 
                 <!-- TYK 13 -->
                 <div class="card mb-4" style="border-left: 4px solid #7c3aed;">
@@ -2516,10 +3217,19 @@
                 </div>
             </section>
 
-            <!-- ==========================================
-                 SECTION 6: MASTER STANDARDS SUITE MATRIX
-                 ========================================== -->
-            <section id="sec-summary-matrix" class="note-section">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 20</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 21 ================= -->
+    <div class="book-page" id="page-21">
+        <div class="book-header">
+            <span>Master Matrix Master Standards Suite Ma...</span>
+            <span>Chapter 10: Review of Financial Information</span>
+        </div>
+<section id="sec-summary-matrix" class="note-section">
                 <div class="section-header">
                     <span class="section-tag-badge badge-sre">Master Matrix</span>
                     <h2>Master Standards Suite Matrix: SAs vs SREs vs SAEs vs SRSs</h2>
@@ -2604,71 +3314,19 @@
                 </div>
             </section>
 
-            <!-- Bottom Two-Way Chapter Navigation -->
-            <div class="bottom-nav-container mt-5 mb-4">
-                <a href="related_services.html" class="nav-btn prev-btn">
-                    <div class="nav-direction">&larr; Previous Chapter</div>
-                    <div class="nav-title">Chapter 9: Related Services (SRS 4400 &amp; 4410)</div>
-                </a>
-                <a href="../../notes/audnotes.html" class="nav-btn hub-btn">
-                    <div class="nav-direction">&uarr; Index Hub</div>
-                    <div class="nav-title">CA Final Paper 3 Audit Hub</div>
-                </a>
-                <a href="prospective_assurance.html" class="nav-btn next-btn">
-                    <div class="nav-direction">Next Chapter &rarr;</div>
-                    <div class="nav-title">Chapter 11: Prospective Financial Info &amp; Other Assurance</div>
-                </a>
-            </div>
-
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 21</span>
+        </div>
     </div>
 
-    <!-- Scripts -->
-    <script>
-        // Reading Progress Bar
-        window.addEventListener('scroll', () => {
-            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            const bar = document.getElementById('progressBar');
-            if (bar) bar.style.width = scrolled + '%';
-        });
+    <!-- Bottom Chapter Navigation Links -->
+    <div class="chapter-nav-row">
+        <a href="related_services.html" class="chapter-nav-btn">&larr; Prev: Ch 9 Related Services</a>
+        <a href="../../notes/audnotes.html" class="chapter-nav-btn">Audit Chapters Index</a>
+        <a href="prospective_assurance.html" class="chapter-nav-btn">Next: Ch 11 Prospective Info &amp; Assurance &rarr;</a>
+    </div>
 
-        // Sidebar Toggle
-        function toggleSidebar() {
-            const sidebar = document.getElementById('sidebar');
-            if (sidebar) sidebar.classList.toggle('hidden');
-        }
-
-        // Accordion Toggle
-        function toggleAccordion(btn) {
-            const item = btn.parentElement;
-            if (item) {
-                item.classList.toggle('active');
-            }
-        }
-
-        // ScrollSpy for Active Sidebar Items
-        window.addEventListener('scroll', () => {
-            const sections = document.querySelectorAll('.note-section');
-            const navItems = document.querySelectorAll('.sidebar-item');
-            let current = '';
-
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop;
-                if (pageYOffset >= sectionTop - 140) {
-                    current = section.getAttribute('id');
-                }
-            });
-
-            navItems.forEach(item => {
-                item.classList.remove('active');
-                const link = item.querySelector('a');
-                if (link && link.getAttribute('href') === '#' + current) {
-                    item.classList.add('active');
-                }
-            });
-        });
-    </script>
+    <script src="audit_book_preview.js"></script>
 </body>
 </html>

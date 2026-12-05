@@ -1,14 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+<meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chapter 15: Audit of Public Sector Undertakings (PSUs) &ndash; CA Final Audit Revision Notes</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Patrick+Hand+SC&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
+    <meta name="theme-color" content="#0d47a1">
+
+    <style>
+:root {
       --primary-blue: #1e3a8a;
       --accent-blue: #0284c7;
       --primary-green: #047857;
@@ -22,106 +21,27 @@
       --text-muted: #334155;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    
 
-    body {
-      font-family: 'Kalam', cursive;
-      font-size: 18px;
-      line-height: 1.7;
-      color: var(--text-main);
-      background-color: var(--bg-canvas);
-      background-image: 
-        radial-gradient(#e2e8f0 1.5px, transparent 1.5px),
-        radial-gradient(#f1f5f9 1.5px, #f8fafc 1.5px);
-      background-size: 30px 30px;
-      background-position: 0 0, 15px 15px;
-      padding-top: 56px;
-    }
+    
 
     /* Top Reading Progress Bar */
-    .reading-progress-bar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 4px;
-      background: linear-gradient(90deg, #1e3a8a, #0284c7, #047857, #7c3aed);
-      width: 0%;
-      z-index: 1000;
-      transition: width 0.1s ease;
-    }
+    
 
     /* Sticky Topbar */
-    .topbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 56px;
-      background: #ffffff;
-      border-bottom: 2px solid var(--border-color);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 20px;
-      z-index: 900;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.04);
-    }
+    
 
-    .topbar-left {
-      display: flex;
-      align-items: center;
-      gap: 15px;
-    }
+    
 
-    .sidebar-toggle-btn {
-      background: #f1f5f9;
-      border: 1px solid #cbd5e1;
-      border-radius: 6px;
-      padding: 6px 12px;
-      font-family: 'Patrick Hand', cursive;
-      font-size: 16px;
-      cursor: pointer;
-      color: var(--primary-blue);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.2s ease;
-    }
+    
 
-    .sidebar-toggle-btn:hover {
-      background: #e2e8f0;
-    }
+    
 
-    .topbar-brand {
-      font-family: 'Patrick Hand', cursive;
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--primary-blue);
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+    
 
-    .topbar-right {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
+    
 
-    .topbar-pill {
-      background: #eff6ff;
-      color: var(--primary-blue);
-      border: 1px solid #bfdbfe;
-      padding: 4px 10px;
-      border-radius: 9999px;
-      font-size: 14px;
-      font-weight: 700;
-    }
+    
 
     .hub-link-btn {
       background: #047857;
@@ -140,39 +60,12 @@
     }
 
     /* Layout structure */
-    .app-layout {
-      display: flex;
-      min-height: calc(100vh - 56px);
-      max-width: 1560px;
-      margin: 0 auto;
-    }
+    
 
     /* Left Sidebar Navigation */
-    .sidebar {
-      width: 310px;
-      background: #ffffff;
-      border-right: 2px solid var(--border-color);
-      position: sticky;
-      top: 56px;
-      height: calc(100vh - 56px);
-      overflow-y: auto;
-      padding: 20px 14px;
-      flex-shrink: 0;
-      box-shadow: 2px 0 6px rgba(0,0,0,0.02);
-    }
+    
 
-    .sidebar-title {
-      font-family: 'Patrick Hand', cursive;
-      font-size: 22px;
-      font-weight: 700;
-      color: var(--primary-blue);
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 2px dashed #cbd5e1;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
+    
 
     .nav-list {
       list-style: none;
@@ -211,11 +104,7 @@
     }
 
     /* Main Content Area */
-    .main-content {
-      flex: 1;
-      padding: 30px 40px;
-      min-width: 0;
-    }
+    
 
     /* Hero Banner */
     .chapter-hero {
@@ -536,58 +425,21 @@
     }
 
     /* Bottom Navigation Bar */
-    .bottom-nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 15px;
-      margin-top: 40px;
-      padding: 24px;
-      background: #ffffff;
-      border: 2px solid var(--border-color);
-      border-radius: 12px;
-    }
+    
 
-    .nav-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 12px 24px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-family: 'Patrick Hand', cursive;
-      font-size: 18px;
-      font-weight: 700;
-      transition: all 0.2s ease;
-    }
+    
 
-    .prev-btn {
-      background: #f1f5f9;
-      color: var(--text-main);
-      border: 1px solid #cbd5e1;
-    }
+    
 
-    .prev-btn:hover {
-      background: #e2e8f0;
-    }
+    
 
-    .next-btn {
-      background: #1e3a8a;
-      color: #ffffff;
-    }
+    
 
-    .next-btn:hover {
-      background: #172554;
-    }
+    
 
-    .hub-btn {
-      background: #047857;
-      color: #ffffff;
-    }
+    
 
-    .hub-btn:hover {
-      background: #065f46;
-    }
+    
 
     .nav-text {
       display: flex;
@@ -606,85 +458,641 @@
       font-size: 18px;
       font-weight: 700;
     }
-
-    @media (max-width: 1024px) {
-      .app-layout {
-        flex-direction: column;
-      }
-      .sidebar {
-        position: fixed;
-        left: -320px;
-        top: 56px;
-        bottom: 0;
-        z-index: 950;
-        transition: left 0.3s ease;
-      }
-      .sidebar.active {
-        left: 0;
-      }
-      .main-content {
-        padding: 20px;
-      }
-    }
-  </style>
+    </style>
+    <link rel="stylesheet" href="audit_book_preview.css">
 </head>
-<body>
+<body data-chapter-slug="psu_audit" data-chapter-title="Chapter 15: Audit of PSUs">
 
-<!-- Reading Progress Bar -->
-<div class="reading-progress-bar" id="readingProgress"></div>
+    <!-- Left macOS Preview Sidebar -->
+    <aside class="pv-sidebar" id="pvSidebar" aria-label="Preview Sidebar">
+        <div class="pv-sidebar-header">
+            <div class="pv-sidebar-tabs">
+                <button type="button" class="pv-sidebar-tab active" data-tab="thumbs" onclick="PreviewApp.setSidebarTab('thumbs')">Thumbnails</button>
+                <button type="button" class="pv-sidebar-tab" data-tab="toc" onclick="PreviewApp.setSidebarTab('toc')">Contents</button>
+                <button type="button" class="pv-sidebar-tab" data-tab="notes" onclick="PreviewApp.setSidebarTab('notes')">Notes</button>
+            </div>
+            <button type="button" class="pv-btn" onclick="PreviewApp.toggleSidebar(false)" title="Close Sidebar">&#10005;</button>
+        </div>
+        <div class="pv-sidebar-body" id="pvSidebarBody"></div>
+    </aside>
 
-<!-- Sticky Topbar -->
-<header class="topbar">
-  <div class="topbar-left">
-    <button class="sidebar-toggle-btn" id="sidebarToggle" aria-label="Toggle Navigation">&#9776; Index</button>
-    <a href="../../notes/audnotes.html" class="topbar-brand">
-      <span>CA Final &bull; Advanced Auditing</span>
-    </a>
-  </div>
-  <div class="topbar-right">
-    <span class="topbar-pill">Ch 15: Audit of PSUs (C&amp;AG)</span>
-    <a href="../../notes/audnotes.html" class="hub-link-btn">Back to Hub &rarr;</a>
-  </div>
-</header>
+    <!-- Book Header & Movable/Adjustable Excel-Style Preview Ribbon Nav -->
+    <div class="book-toolbar" id="pvToolbar">
+        <!-- Drag & Adjust Grip Bar -->
+        <div class="pv-nav-grip-bar" id="pvNavDragHandle" title="Drag anywhere to move navigation bar • Double-click to dock to top">
+            <div style="display:flex; align-items:center; gap:6px; font-weight:600;">
+                <span style="letter-spacing:1px; color:#64748b;">&#8942;&#8942;</span>
+                <span>Preview Book Nav (Drag to Move &bull; Drag Edges to Resize)</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:4px;" onpointerdown="event.stopPropagation()">
+                <button type="button" class="pv-btn pill active" id="btnNavPin" style="height:22px; font-size:11px; padding:0 7px;" onclick="PreviewApp.toggleNavPin()" title="Pin / Unpin Navigation Bar">&#128204; Pinned</button>
+                <button type="button" class="pv-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.setNavPreset('compact')" title="Narrow Floating Bar">Compact</button>
+                <button type="button" class="pv-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.setNavPreset('wide')" title="Full Width Bar">Wide</button>
+                <button type="button" class="pv-btn" id="btnNavDock" style="height:22px; font-size:11px; padding:0 6px; display:none;" onclick="PreviewApp.resetNavPosition()" title="Dock back to top">&#8679; Dock Top</button>
+                <button type="button" class="pv-btn" id="btnNavCollapse" style="height:22px; min-width:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.toggleNavCollapse()" title="Collapse / Expand Nav">&#9652;</button>
+            </div>
+        </div>
 
-<!-- Application Layout -->
-<div class="app-layout">
+        <!-- Excel-Style Ribbon Tab Strip -->
+        <div class="pv-ribbon-tabs-bar" id="pvRibbonTabsBar">
+            <div class="pv-ribbon-tabs" role="tablist" aria-label="Preview Nav Tabs">
+                <button type="button" class="pv-ribbon-tab active" data-ribbon-tab="home" onclick="PreviewApp.setRibbonTab('home')">Home</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="draw" onclick="PreviewApp.setRibbonTab('draw')">Draw</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="insert" onclick="PreviewApp.setRibbonTab('insert')">Insert</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="view" onclick="PreviewApp.setRibbonTab('view')">View</button>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px; padding-bottom:4px; flex-wrap:wrap;">
+                <a href="../../notes/audnotes.html" class="site-nav-link" style="font-size:11.5px;">&larr; Hub</a>
+                <a href="nbfc_audit.html" class="site-nav-link" style="font-size:11.5px;">&larr; Ch 14(U2)</a>
+                <a href="internal_audit.html" class="site-nav-link" style="font-size:11.5px;">Next: Ch 16 &rarr;</a>
+                <span id="pvSaveStatus" title="All markup, notes, bookmarks, signatures & settings are saved locally in your browser" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif; font-size:11px; font-weight:600; color:#15803d; background:#dcfce7; border:1px solid #bbf7d0; border-radius:999px; padding:2px 8px; white-space:nowrap;">&#10003; Saved locally</span>
+            </div>
+        </div>
 
-  <!-- Left Sidebar Navigation -->
-  <aside class="sidebar" id="sidebar">
-    <div class="sidebar-title">
-      <span>Chapter Directory</span>
-      <span style="font-size: 14px; color:#64748b;">Ch 15 Index</span>
+        <div class="pv-toolbar-body" id="pvToolbarBody">
+
+            <!-- ================= TAB 1: HOME ================= -->
+            <div class="pv-ribbon-panel active" data-ribbon-panel="home">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-sidebar-btn" onclick="PreviewApp.toggleSidebar()" title="Thumbnails &amp; Notes Sidebar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+                            <span>Sidebar</span>
+                        </button>
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.prevPage()" title="Previous Page">&#8249;</button>
+                            <select id="pageSelect" onchange="goToPage(this.value)" style="border:none; background:transparent; font-size:12px; font-weight:600; color:#0f172a; padding:2px 4px; max-width:175px; cursor:pointer;">
+                                <option value="index">Index: Table of Contents</option>
+                                <option value="1">Page 1: ️ 1. Introduction &amp; 3 Organizational Ca...</option>
+                                <option value="2">Page 2: 2. Framework for Government Audit &amp; Con...</option>
+                                <option value="3">Page 3: 4. Commercial Audit of Government Compa...</option>
+                                <option value="4">Page 4: 5. Audit Board Setup &amp; Parliamentary Ov...</option>
+                                <option value="5">Page 5: 7. Objective, Scope &amp; Basic Elements of...</option>
+                                <option value="6">Page 6: 8. Principles of PSU Audits (General &amp;...</option>
+                                <option value="7">Page 7: 10. Compliance Audit (Regularity &amp; Prop...</option>
+                                <option value="8">Page 8: 11. Interactive Test Your Understanding...</option>
+                                <option value="9">Page 9: 12. Performance Audit &amp; The 3Es (Econom...</option>
+                                <option value="10">Page 10: 13. Planning for Performance Audit &amp; Au...</option>
+                                <option value="11">Page 11: ️ 14. Comprehensive Audit (The 10 Focus...</option>
+                                <option value="12">Page 12: ️ 15. Propriety Audit &amp; Canons of Finan...</option>
+                                <option value="13">Page 13: 16. Audit Reports of the Comptroller &amp;...</option>
+                                <option value="14">Page 14: Q3: Comprehensive Audit of a Solar Powe...</option>
+                                <option value="15">Page 15: 18. Test Your Knowledge (TYK Questions...</option>
+                                <option value="16">Page 16: Q10: Performance Audit of Direct Benefi...</option>
+                                <option value="17">Page 17: Q14: LNG Corporation Compliance with Sa...</option>
+                            </select>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.nextPage()" title="Next Page">&#8250;</button>
+                        </div>
+                        <span id="pageIndicatorTop" style="color: var(--heading-color); font-weight: bold; font-size: 11.5px;">Index</span>
+                    </div>
+                    <div class="pv-ribbon-group-label">Pages</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-tool="cursor" onclick="PreviewApp.setTool('cursor')" title="Read &amp; Select Text (V)">Read</button>
+                            <button type="button" class="pv-btn" data-tool="select" onclick="PreviewApp.setTool('select')" title="Select &amp; Move Objects (S)">Select</button>
+                            <button type="button" class="pv-btn" data-tool="pencil" onclick="PreviewApp.setTool('pencil')" title="Pencil (P)">Pencil</button>
+                            <button type="button" class="pv-btn" data-tool="pen" onclick="PreviewApp.setTool('pen')" title="Pen (D)">Pen</button>
+                            <button type="button" class="pv-btn" data-tool="highlighter" onclick="PreviewApp.setTool('highlighter')" title="Freehand Highlighter (H)">Highlight</button>
+                            <button type="button" class="pv-btn" data-tool="texthl" onclick="PreviewApp.setTool('texthl')" title="Text Highlighter (A)">Text HL</button>
+                            <button type="button" class="pv-btn" data-tool="eraser" onclick="PreviewApp.setTool('eraser')" title="Eraser (E)">Eraser</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Quick Markup</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:4px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#fff176" style="background:#fff176;" title="Yellow Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#f48fb1" style="background:#f48fb1;" title="Pink Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#81d4fa" style="background:#81d4fa;" title="Blue Highlighter"></button>
+                            <input type="color" class="pv-color-custom" value="#0d47a1" title="Custom Color">
+                        </div>
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn pv-undo-btn" onclick="PreviewApp.undo()" title="Undo (Ctrl/Cmd + Z)" disabled>&#8630;</button>
+                            <button type="button" class="pv-btn pv-redo-btn" onclick="PreviewApp.redo()" title="Redo (Ctrl/Cmd + Shift + Z)" disabled>&#8631;</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Color &amp; Undo</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(-0.15)" title="Zoom Out (-)">&#8722;</button>
+                            <span class="pv-zoom-label" onclick="PreviewApp.setZoom(1)" title="Reset Zoom">100%</span>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(0.15)" title="Zoom In (+)">+</button>
+                        </div>
+                        <button type="button" class="pv-btn pill pv-magnifier-btn" onclick="PreviewApp.toggleMagnifier()" title="Magnifier Glass (M)">&#128269; Loupe</button>
+                        <button type="button" class="pv-btn pv-search-btn" onclick="PreviewApp.toggleSearch()" title="Find in Book (Ctrl/Cmd + F)">Find</button>
+                        <button type="button" class="pv-btn pv-bookmark-btn" onclick="PreviewApp.toggleCurrentBookmark()" title="Bookmark Page (B)">&#128278;</button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Reader Tools</div>
+                </div>
+            </div>
+
+            <!-- ================= TAB 2: DRAW ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="draw">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-tool="cursor" onclick="PreviewApp.setTool('cursor')" title="Read &amp; Text Select (V)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3l14 9-7 1.5L9 20z"/></svg>
+                                <span>Read</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="select" onclick="PreviewApp.setTool('select')" title="Select, Move &amp; Resize (S)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" stroke-dasharray="3 3"/><circle cx="4" cy="4" r="2" fill="currentColor"/><circle cx="20" cy="20" r="2" fill="currentColor"/></svg>
+                                <span>Select</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="pencil" onclick="PreviewApp.setTool('pencil')" title="Pencil - Fine Sketching (P)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>
+                                <span>Pencil</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="pen" onclick="PreviewApp.setTool('pen')" title="Pen - Smooth Ink Writing (D)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><circle cx="11" cy="11" r="2"/></svg>
+                                <span>Pen</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="highlighter" onclick="PreviewApp.setTool('highlighter')" title="Freehand Highlighter (H)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l-6 6v3h9l3-3"/><path d="M22 12l-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/></svg>
+                                <span>Highlight</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="texthl" onclick="PreviewApp.setTool('texthl')" title="Text Highlighter - Drag over words (A)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h16"/><path d="M7 16l5-12 5 12"/><path d="M9 12h6"/></svg>
+                                <span>Text HL</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="eraser" onclick="PreviewApp.setTool('eraser')" title="Eraser (E)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20H7L3 16c-.8-.8-.8-2 0-2.8L13.4 2.8c.8-.8 2-.8 2.8 0l5 5c.8.8.8 2 0 2.8L12 20"/><path d="M6 11l7 7"/></svg>
+                                <span>Eraser</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Pens &amp; Highlighters</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:5px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Ink Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="Audit Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red Ink"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green Ink"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#fff176" style="background:#fff176;" title="Yellow Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#a5d6a7" style="background:#a5d6a7;" title="Mint Green Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#f48fb1" style="background:#f48fb1;" title="Pink Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#81d4fa" style="background:#81d4fa;" title="Sky Blue Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#ce93d8" style="background:#ce93d8;" title="Purple Highlighter"></button>
+                            <input type="color" class="pv-color-custom" value="#0d47a1" title="Custom Color Picker">
+                        </div>
+                        <div class="pv-prop-group" title="Stroke Thickness / Tip Size">
+                            <span>Size</span>
+                            <input type="range" class="pv-stroke-slider" min="1" max="32" value="3">
+                            <span class="pv-stroke-val" style="min-width:24px; font-weight:700;">3px</span>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Ink Colors &amp; Size</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn pv-undo-btn" onclick="PreviewApp.undo()" title="Undo (Ctrl/Cmd + Z)" disabled>&#8630; Undo</button>
+                            <button type="button" class="pv-btn pv-redo-btn" onclick="PreviewApp.redo()" title="Redo (Ctrl/Cmd + Shift + Z)" disabled>Redo &#8631;</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">History</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn danger" onclick="PreviewApp.clearCurrentPage()">&#128465;&#65039; Clear Page</button>
+                        <button type="button" class="pv-btn danger" onclick="PreviewApp.clearAllAnnotations()">&#9888;&#65039; Clear All</button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Reset</div>
+                </div>
+            </div>
+
+            <!-- ================= TAB 3: INSERT ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="insert">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" data-shape="rect" onclick="PreviewApp.setShape('rect')" title="Rectangle">&#9645; Rect</button>
+                            <button type="button" class="pv-btn" data-shape="roundrect" onclick="PreviewApp.setShape('roundrect')" title="Rounded Box">&#9634; Box</button>
+                            <button type="button" class="pv-btn" data-shape="ellipse" onclick="PreviewApp.setShape('ellipse')" title="Circle / Oval">&#9711; Circle</button>
+                            <button type="button" class="pv-btn" data-shape="line" onclick="PreviewApp.setShape('line')" title="Straight Line">&#9585; Line</button>
+                            <button type="button" class="pv-btn" data-shape="arrow" onclick="PreviewApp.setShape('arrow')" title="Arrow">&#8599; Arrow</button>
+                            <button type="button" class="pv-btn" data-shape="callout" onclick="PreviewApp.setShape('callout')" title="Speech Callout">&#128172; Callout</button>
+                        </div>
+                        <div class="pv-prop-group" title="Shape Fill Style">
+                            <span>Fill</span>
+                            <select class="pv-fill-select" onchange="PreviewApp.setFillMode(this.value)">
+                                <option value="none">None</option>
+                                <option value="tint">Tint</option>
+                                <option value="white">White</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Shapes &amp; Callouts (R)</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" data-tool="text" onclick="PreviewApp.setTool('text')" title="Add Text Box (T)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+                                <span>Text Box</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="note" onclick="PreviewApp.setTool('note')" title="Add Sticky Note (N)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+                                <span>Sticky Note</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="signature" onclick="PreviewApp.openSignatureModal()" title="Signatures (G)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 19c2-4 4-8 6-8s1 6 3 6 3-5 5-5 2 4 4 4"/><line x1="3" y1="21" x2="21" y2="21"/></svg>
+                                <span>Signature</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Text, Notes &amp; Sign</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-bookmark-btn" onclick="PreviewApp.toggleCurrentBookmark()" title="Bookmark Current Page (B)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                            <span>Bookmark</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Page Mark</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:4px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green"></button>
+                            <input type="color" class="pv-color-custom" value="#c62828" title="Custom Color">
+                        </div>
+                        <div class="pv-prop-group">
+                            <span>Size</span>
+                            <input type="range" class="pv-stroke-slider" min="1" max="32" value="3">
+                            <span class="pv-stroke-val" style="min-width:24px; font-weight:700;">3px</span>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Shape Style</div>
+                </div>
+            </div>
+
+            <!-- ================= TAB 4: VIEW ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="view">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group" title="Page Layout Mode">
+                            <button type="button" class="pv-btn active" id="viewContinuousBtn" onclick="PreviewApp.setViewMode('continuous')" title="Continuous Scroll">Scroll</button>
+                            <button type="button" class="pv-btn" id="viewSingleBtn" onclick="PreviewApp.setViewMode('single')" title="Single Page">1-Page</button>
+                            <button type="button" class="pv-btn" id="viewTwoUpBtn" onclick="PreviewApp.setViewMode('two-up')" title="Two-Page Book Spread">2-Page</button>
+                        </div>
+                        <button type="button" class="pv-btn pv-sidebar-btn" onclick="PreviewApp.toggleSidebar()" title="Thumbnails, Contents &amp; Notes Sidebar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+                            <span>Sidebar</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Book Views</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(-0.15)" title="Zoom Out (-)">&#8722;</button>
+                            <span class="pv-zoom-label" onclick="PreviewApp.setZoom(1)" title="Click to reset to 100%">100%</span>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(0.15)" title="Zoom In (+)">+</button>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.fitWidth()" title="Zoom to Fit Width">Fit</button>
+                        </div>
+                        <button type="button" class="pv-btn pill pv-magnifier-btn" onclick="PreviewApp.toggleMagnifier()" title="Magnifier Glass / Loupe (M)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                            <span>Magnifier Glass</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Zoom &amp; Loupe</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-theme-btn="white" onclick="PreviewApp.setTheme('white')">&#9728;&#65039; Crisp White</button>
+                            <button type="button" class="pv-btn" data-theme-btn="sepia" onclick="PreviewApp.setTheme('sepia')">&#128220; Warm Sepia</button>
+                            <button type="button" class="pv-btn" data-theme-btn="night" onclick="PreviewApp.setTheme('night')">&#127769; Night Reader</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Paper Theme</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-search-btn" onclick="PreviewApp.toggleSearch()" title="Find in Book (Ctrl/Cmd + F)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            <span>Find in Book</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Search</div>
+                </div>
+            </div>
+
+            <!-- Find / Search Bar -->
+            <div class="pv-search-bar" id="pvSearchBar">
+                <input type="text" class="pv-search-input" id="pvSearchInput" placeholder="Find in Ch 15 (e.g. C&amp;AG, Sec 143(5), Propriety Audit, Performance Audit, 3Es)..." oninput="PreviewApp.runSearch(this.value)">
+                <span class="pv-search-count" id="pvSearchCount">0 / 0</span>
+                <button type="button" class="pv-btn" onclick="PreviewApp.stepSearch(-1)" title="Previous Match">&#9650;</button>
+                <button type="button" class="pv-btn" onclick="PreviewApp.stepSearch(1)" title="Next Match">&#9660;</button>
+                <button type="button" class="pv-btn" onclick="PreviewApp.toggleSearch(false)" title="Close Search">&#10005;</button>
+            </div>
+        </div>
+
+        <!-- Nav Edge & Corner Resizers -->
+        <div class="pv-nav-resizer pv-nav-resizer-l" id="pvNavResizeL" title="Drag to adjust nav width"></div>
+        <div class="pv-nav-resizer pv-nav-resizer-r" id="pvNavResizeR" title="Drag to adjust nav width"></div>
+        <div class="pv-nav-resizer pv-nav-resizer-br" id="pvNavResizeBR" title="Drag to adjust nav width & height">&#9698;</div>
     </div>
-    <ul class="nav-list">
-      <li class="nav-item"><a href="#sec-intro-psu" class="nav-link active">1. Intro &amp; 3 Categories of PSUs</a></li>
-      <li class="nav-item"><a href="#sec-constitutional-cag" class="nav-link">2. C&amp;AG Constitutional Mandate (Art 148-151)</a></li>
-      <li class="nav-item"><a href="#sec-dpc-act-1971" class="nav-link">3. C&amp;AG (DPC) Act, 1971</a></li>
-      <li class="nav-item"><a href="#sec-commercial-audit-143" class="nav-link">4. Commercial Audit &amp; Sec 143(5)-(7)</a></li>
-      <li class="nav-item"><a href="#sec-audit-board-copu" class="nav-link">5. Audit Boards &amp; Parliamentary Committees</a></li>
-      <li class="nav-item"><a href="#sec-tyu-1-copu" class="nav-link">6. Interactive TYU 1: COPU Functions</a></li>
-      <li class="nav-item"><a href="#sec-scope-elements-psu" class="nav-link">7. Scope &amp; Basic Elements of PSU Audit</a></li>
-      <li class="nav-item"><a href="#sec-principles-psu-audit" class="nav-link">8. Principles of PSU Audits (General &amp; Process)</a></li>
-      <li class="nav-item"><a href="#sec-financial-audit" class="nav-link">9. Financial Audit in PSUs</a></li>
-      <li class="nav-item"><a href="#sec-compliance-audit" class="nav-link">10. Compliance Audit (Regularity &amp; Propriety)</a></li>
-      <li class="nav-item"><a href="#sec-tyu-2-directions" class="nav-link">11. Interactive TYU 2: C&amp;AG Sec 143(5) Directions</a></li>
-      <li class="nav-item"><a href="#sec-performance-audit-3es" class="nav-link">12. Performance Audit &amp; The 3Es</a></li>
-      <li class="nav-item"><a href="#sec-planning-performance-audit" class="nav-link">13. Performance Audit Planning &amp; ADM</a></li>
-      <li class="nav-item"><a href="#sec-comprehensive-audit" class="nav-link">14. Comprehensive Audit (10 Focus Areas)</a></li>
-      <li class="nav-item"><a href="#sec-propriety-audit" class="nav-link">15. Propriety Audit &amp; Canons of Prudence</a></li>
-      <li class="nav-item"><a href="#sec-cag-audit-reports" class="nav-link">16. C&amp;AG Audit Reports to Parliament</a></li>
-      <li class="nav-item"><a href="#sec-tyk-q1-to-q5" class="nav-link">17. TYK Questions 1 to 5</a></li>
-      <li class="nav-item"><a href="#sec-tyk-q6-to-q10" class="nav-link">18. TYK Questions 6 to 10</a></li>
-      <li class="nav-item"><a href="#sec-tyk-q11-to-q16" class="nav-link">19. TYK Questions 11 to 16</a></li>
-      <li class="nav-item"><a href="#sec-master-synthesis" class="nav-link">20. Master Comparative Matrix (5 Audits)</a></li>
-    </ul>
-  </aside>
 
-  <!-- Main Content Area -->
-  <main class="main-content">
+    <!-- Book Stage (populated cleanly on load) -->
+    <main id="pvBookStage"></main>
 
-    <!-- Hero Banner -->
-    <div class="chapter-hero">
+    <!-- Single Page Mode Pager -->
+    <div class="pv-single-pager" id="pvSinglePager">
+        <button type="button" class="pv-btn pill" onclick="PreviewApp.prevPage()">&larr; Prev Page</button>
+        <span id="pvSinglePageLabel" style="font-weight:700; color:#0f172a;">Index</span>
+        <button type="button" class="pv-btn pill" onclick="PreviewApp.nextPage()">Next Page &rarr;</button>
+    </div>
+
+    <!-- Floating Text Selection Markup Popover -->
+    <div class="pv-sel-popover" id="pvSelPopover">
+        <span style="font-size:11px; color:#cbd5e1; margin-right:2px;">Mark:</span>
+        <button type="button" class="pv-sel-dot" style="background:#fff176;" onclick="PreviewApp.highlightSelection('#fff176','highlight')" title="Yellow Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#a5d6a7;" onclick="PreviewApp.highlightSelection('#a5d6a7','highlight')" title="Green Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#f48fb1;" onclick="PreviewApp.highlightSelection('#f48fb1','highlight')" title="Pink Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#81d4fa;" onclick="PreviewApp.highlightSelection('#81d4fa','highlight')" title="Blue Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#ce93d8;" onclick="PreviewApp.highlightSelection('#ce93d8','highlight')" title="Purple Highlight"></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.highlightSelection('#c62828','underline')" title="Underline"><u>U</u></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.highlightSelection('#c62828','strike')" title="Strikethrough"><s>S</s></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.addNoteForSelection()" title="Attach Sticky Note">Note</button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.copySelection()" title="Copy Text">Copy</button>
+    </div>
+
+    <!-- Floating Sticky Note Editor -->
+    <div class="pv-note-editor" id="pvNoteEditor">
+        <div class="pv-note-editor-head">
+            <span id="pvNoteTitle">Sticky Note</span>
+            <div style="display:flex; align-items:center; gap:5px;">
+                <button type="button" class="pv-sel-dot" style="background:#fef08a; border-color:#ca8a04; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#fef08a','#eab308')" title="Yellow"></button>
+                <button type="button" class="pv-sel-dot" style="background:#bfdbfe; border-color:#2563eb; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#bfdbfe','#3b82f6')" title="Blue"></button>
+                <button type="button" class="pv-sel-dot" style="background:#bbf7d0; border-color:#16a34a; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#bbf7d0','#22c55e')" title="Green"></button>
+                <button type="button" class="pv-sel-dot" style="background:#fbcfe8; border-color:#db2777; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#fbcfe8','#ec4899')" title="Pink"></button>
+                <button type="button" class="pv-btn" style="height:20px; min-width:20px; padding:0 4px; color:#b91c1c;" onclick="PreviewApp.deleteActiveNote()" title="Delete Note">&#128465;</button>
+                <button type="button" class="pv-btn" style="height:20px; min-width:20px; padding:0 4px;" onclick="PreviewApp.closeNoteEditor()" title="Close">&#10005;</button>
+            </div>
+        </div>
+        <textarea id="pvNoteTextarea" placeholder="Write your CA Final revision note, section reference, or mnemonic here..."></textarea>
+    </div>
+
+    <!-- Magnifier Glass Lens + HUD -->
+    <div class="pv-magnifier-lens" id="pvMagnifierLens">
+        <div class="pv-magnifier-stage" id="pvMagnifierStage"></div>
+        <div class="pv-magnifier-glass-glare"></div>
+        <div class="pv-magnifier-crosshair"></div>
+        <div class="pv-magnifier-badge" id="pvMagnifierBadge">2.2x</div>
+    </div>
+    <div class="pv-mag-hud" id="pvMagHud">
+        <span>&#128269; Magnifier</span>
+        <button type="button" onclick="PreviewApp.setMagPower(1.6)">1.6x</button>
+        <button type="button" class="active" onclick="PreviewApp.setMagPower(2.2)">2.2x</button>
+        <button type="button" onclick="PreviewApp.setMagPower(3.0)">3.0x</button>
+        <button type="button" onclick="PreviewApp.setMagPower(4.0)">4.0x</button>
+        <span style="opacity:0.4;">|</span>
+        <button type="button" onclick="PreviewApp.setMagSize(160)">S</button>
+        <button type="button" onclick="PreviewApp.setMagSize(220)">M</button>
+        <button type="button" onclick="PreviewApp.setMagSize(300)">L</button>
+        <button type="button" onclick="PreviewApp.toggleMagnifier(false)" style="background:#dc2626;">Close (Esc)</button>
+    </div>
+
+    <!-- Signature Studio Modal -->
+    <div class="pv-modal-backdrop" id="pvSigModal">
+        <div class="pv-modal">
+            <div class="pv-modal-header">
+                <span>&#9997;&#65039; Preview Signature Studio</span>
+                <button type="button" class="pv-btn" onclick="PreviewApp.closeSignatureModal()">&#10005;</button>
+            </div>
+            <div class="pv-modal-body">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; gap:8px; flex-wrap:wrap;">
+                    <div class="pv-btn-group">
+                        <button type="button" class="pv-btn active" id="sigTabDraw" onclick="PreviewApp.setSigTab('draw')">Trackpad / Draw</button>
+                        <button type="button" class="pv-btn" id="sigTabType" onclick="PreviewApp.setSigTab('type')">Type Name</button>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:6px;">
+                        <button type="button" class="pv-color-swatch active" style="background:#111111;" onclick="PreviewApp.setSigColor('#111111', this)"></button>
+                        <button type="button" class="pv-color-swatch" style="background:#0d47a1;" onclick="PreviewApp.setSigColor('#0d47a1', this)"></button>
+                        <button type="button" class="pv-color-swatch" style="background:#c62828;" onclick="PreviewApp.setSigColor('#c62828', this)"></button>
+                        <button type="button" class="pv-btn" onclick="PreviewApp.clearSigPad()">Clear</button>
+                    </div>
+                </div>
+
+                <div id="sigDrawWrap">
+                    <canvas id="pvSigCanvas" class="pv-sig-pad" width="440" height="170"></canvas>
+                </div>
+                <div id="sigTypeWrap" style="display:none;">
+                    <input type="text" id="pvSigTypeInput" placeholder="Type your signature name..." style="width:100%; padding:10px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:15px; margin-bottom:10px;">
+                    <div id="pvSigTypePreview" style="height:110px; border:1.5px dashed #94a3b8; border-radius:10px; background:#f8fafc; display:flex; align-items:center; justify-content:center; font-family:'Brush Script MT','Segoe Script','Apple Chancery',cursive; font-size:42px; color:#111111;">Your Signature</div>
+                </div>
+
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+                    <span style="font-size:11.5px; color:#64748b;">Saved signatures can be stamped anywhere on the book.</span>
+                    <button type="button" class="pv-btn pill active" onclick="PreviewApp.saveAndPlaceSignature()">Save &amp; Stamp</button>
+                </div>
+
+                <div id="pvSigSavedSection" style="margin-top:14px; border-top:1px solid #e2e8f0; padding-top:10px;">
+                    <div style="font-size:12px; font-weight:700; color:#334155;">Saved Signatures (click to place on page):</div>
+                    <div class="pv-sig-saved-list" id="pvSigSavedList"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <!-- ================= INDEX PAGE ================= -->
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Chapter 15: Audit of PSUs</span>
+            <span>Table of Contents &bull; Index</span>
+        </div>
+
+        <h1 class="chapter-title">Chapter 15: Audit of PSUs</h1>
+        <div class="chapter-subtitle">Chapter Index &bull; Click any topic to jump directly</div>
+
+        <ul class="index-list">
+            <li class="index-item main">
+                <a href="#sec-intro-psu" class="index-link">
+                    <span>1. Intro &amp; 3 Categories of PSUs</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-constitutional-cag" class="index-link">
+                    <span>2. C&amp;AG Constitutional Mandate (Art 148-151)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-dpc-act-1971" class="index-link">
+                    <span>3. C&amp;AG (DPC) Act, 1971</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-commercial-audit-143" class="index-link">
+                    <span>4. Commercial Audit &amp; Sec 143(5)-(7)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-audit-board-copu" class="index-link">
+                    <span>5. Audit Boards &amp; Parliamentary Committees</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-tyu-1-copu" class="index-link">
+                    <span>6. Interactive TYU 1: COPU Functions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-scope-elements-psu" class="index-link">
+                    <span>7. Scope &amp; Basic Elements of PSU Audit</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-principles-psu-audit" class="index-link">
+                    <span>8. Principles of PSU Audits (General &amp; Process)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-financial-audit" class="index-link">
+                    <span>9. Financial Audit in PSUs</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-compliance-audit" class="index-link">
+                    <span>10. Compliance Audit (Regularity &amp; Propriety)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-tyu-2-directions" class="index-link">
+                    <span>11. Interactive TYU 2: C&amp;AG Sec 143(5) Directions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-performance-audit-3es" class="index-link">
+                    <span>12. Performance Audit &amp; The 3Es</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-planning-performance-audit" class="index-link">
+                    <span>13. Performance Audit Planning &amp; ADM</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-comprehensive-audit" class="index-link">
+                    <span>14. Comprehensive Audit (10 Focus Areas)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 11</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-propriety-audit" class="index-link">
+                    <span>15. Propriety Audit &amp; Canons of Prudence</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 12</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-cag-audit-reports" class="index-link">
+                    <span>16. C&amp;AG Audit Reports to Parliament</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 13</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-tyk-q1-to-q5" class="index-link">
+                    <span>17. TYK Questions 1 to 5</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 13</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-tyk-q6-to-q10" class="index-link">
+                    <span>18. TYK Questions 6 to 10</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 15</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-tyk-q11-to-q16" class="index-link">
+                    <span>19. TYK Questions 11 to 16</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 16</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-master-synthesis" class="index-link">
+                    <span>20. Master Comparative Matrix (5 Audits)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 17</span>
+                </a>
+            </li>
+        </ul>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Index</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 1 ================= -->
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>Chapter 15: Audit of PSUs</span>
+            <span>Calcium Notes Series</span>
+        </div>
+        <h1 class="chapter-title">Audit of Public Sector Undertakings (PSUs)</h1>
+        <div class="chapter-subtitle">Articles 148–151 &bull; C&amp;AG (DPC) Act &bull; Sec 143(5)-(7) &bull; 3Es Performance Audit</div>
+<div class="chapter-hero">
       <div class="hero-badge-row">
         <span class="hero-badge">ICAI Study Material 2026</span>
         <span class="hero-badge">CA Final Paper 3: Audit</span>
@@ -695,9 +1103,7 @@
         Master the constitutional mandate of the <strong style="color:#ffffff; text-decoration: underline;">Comptroller &amp; Auditor General of India (C&amp;AG)</strong> under Articles 148&ndash;151, the C&amp;AG (DPC) Act 1971, statutory audits under Companies Act 2013 (Sections 139 &amp; 143), Audit Boards, Parliamentary Committees (COPU, PAC), and the five pillar audits: <strong style="color:#ffffff;">Financial Audit, Compliance Audit, Performance Audit (The 3Es), Comprehensive Audit, and Propriety Audit</strong> with all TYU &amp; TYK solutions!
       </p>
     </div>
-
-    <!-- SECTION 1: INTRO & 3 CATEGORIES OF PSUs -->
-    <section id="sec-intro-psu">
+<section id="sec-intro-psu">
       <div class="section-header">
         <div class="section-title">
           <span>🏛️ 1. Introduction &amp; 3 Organizational Categories of PSUs</span>
@@ -763,8 +1169,19 @@
       </div>
     </section>
 
-    <!-- SECTION 2: CONSTITUTIONAL FRAMEWORK ART 148-151 -->
-    <section id="sec-constitutional-cag">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 1</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 2 ================= -->
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>2. Framework for Government Audit &amp; Con...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-constitutional-cag">
       <div class="section-header">
         <div class="section-title">
           <span>📜 2. Framework for Government Audit &amp; Constitutional Mandate (Articles 148&ndash;151)</span>
@@ -824,9 +1241,7 @@
         </table>
       </div>
     </section>
-
-    <!-- SECTION 3: C&AG DPC ACT 1971 -->
-    <section id="sec-dpc-act-1971">
+<section id="sec-dpc-act-1971">
       <div class="section-header">
         <div class="section-title">
           <span>⚖️ 3. The C&amp;AG (Duties, Powers and Conditions of Service) Act, 1971</span>
@@ -862,8 +1277,19 @@
       </div>
     </section>
 
-    <!-- SECTION 4: COMMERCIAL AUDIT & SECTION 143(5)-(7) -->
-    <section id="sec-commercial-audit-143">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 2</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 3 ================= -->
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>4. Commercial Audit of Government Compa...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-commercial-audit-143">
       <div class="section-header">
         <div class="section-title">
           <span>🏢 4. Commercial Audit of Government Companies under Companies Act, 2013</span>
@@ -933,8 +1359,19 @@
       </div>
     </section>
 
-    <!-- SECTION 5: AUDIT BOARDS & PARLIAMENTARY COMMITTEES -->
-    <section id="sec-audit-board-copu">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 3</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 4 ================= -->
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>5. Audit Board Setup &amp; Parliamentary Ov...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-audit-board-copu">
       <div class="section-header">
         <div class="section-title">
           <span>👥 5. Audit Board Setup &amp; Parliamentary Oversight Committees (COPU &amp; PAC)</span>
@@ -991,9 +1428,7 @@
         </div>
       </div>
     </section>
-
-    <!-- SECTION 6: INTERACTIVE TYU 1 (COPU) -->
-    <section id="sec-tyu-1-copu">
+<section id="sec-tyu-1-copu">
       <div class="section-header">
         <div class="section-title">
           <span>🧠 6. Interactive Test Your Understanding 1 (COPU Functions)</span>
@@ -1034,9 +1469,19 @@
       </div>
     </section>
 
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 4</span>
+        </div>
+    </div>
 
-    <!-- SECTION 7: SCOPE & BASIC ELEMENTS OF PSU AUDIT -->
-    <section id="sec-scope-elements-psu">
+    <!-- ================= PAGE 5 ================= -->
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>7. Objective, Scope &amp; Basic Elements of...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-scope-elements-psu">
       <div class="section-header">
         <div class="section-title">
           <span>🎯 7. Objective, Scope &amp; Basic Elements of Public Enterprises Audit</span>
@@ -1134,8 +1579,19 @@
       </div>
     </section>
 
-    <!-- SECTION 8: PRINCIPLES OF PSU AUDITS -->
-    <section id="sec-principles-psu-audit">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 5</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 6 ================= -->
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>8. Principles of PSU Audits (General &amp;...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-principles-psu-audit">
       <div class="section-header">
         <div class="section-title">
           <span>📐 8. Principles of PSU Audits (General &amp; Process Principles)</span>
@@ -1190,9 +1646,7 @@
         </div>
       </div>
     </section>
-
-    <!-- SECTION 9: FINANCIAL AUDIT IN PSUs -->
-    <section id="sec-financial-audit">
+<section id="sec-financial-audit">
       <div class="section-header">
         <div class="section-title">
           <span>📊 9. Financial Audit in Public Sector Undertakings</span>
@@ -1216,8 +1670,19 @@
       </div>
     </section>
 
-    <!-- SECTION 10: COMPLIANCE AUDIT -->
-    <section id="sec-compliance-audit">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 6</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 7 ================= -->
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>10. Compliance Audit (Regularity &amp; Prop...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-compliance-audit">
       <div class="section-header">
         <div class="section-title">
           <span>🔍 10. Compliance Audit (Regularity &amp; Propriety Dimensions)</span>
@@ -1279,8 +1744,19 @@
       </div>
     </section>
 
-    <!-- SECTION 11: INTERACTIVE TYU 2 (C&AG DIRECTIONS UNDER SEC 143(5)) -->
-    <section id="sec-tyu-2-directions">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 7</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 8 ================= -->
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>11. Interactive Test Your Understanding...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-tyu-2-directions">
       <div class="section-header">
         <div class="section-title">
           <span>🧠 11. Interactive Test Your Understanding 2 (C&amp;AG Directions under Sec 143(5))</span>
@@ -1333,9 +1809,19 @@
       </div>
     </section>
 
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 8</span>
+        </div>
+    </div>
 
-    <!-- SECTION 12: PERFORMANCE AUDIT & THE 3Es -->
-    <section id="sec-performance-audit-3es">
+    <!-- ================= PAGE 9 ================= -->
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>12. Performance Audit &amp; The 3Es (Econom...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-performance-audit-3es">
       <div class="section-header">
         <div class="section-title">
           <span>⚡ 12. Performance Audit &amp; The 3Es (Economy, Efficiency, Effectiveness)</span>
@@ -1404,8 +1890,19 @@
       </div>
     </section>
 
-    <!-- SECTION 13: PLANNING PERFORMANCE AUDIT & ADM -->
-    <section id="sec-planning-performance-audit">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 9</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 10 ================= -->
+    <div class="book-page" id="page-10">
+        <div class="book-header">
+            <span>13. Planning for Performance Audit &amp; Au...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-planning-performance-audit">
       <div class="section-header">
         <div class="section-title">
           <span>📐 13. Planning for Performance Audit &amp; Audit Design Matrix (ADM)</span>
@@ -1467,8 +1964,19 @@
       </div>
     </section>
 
-    <!-- SECTION 14: COMPREHENSIVE AUDIT -->
-    <section id="sec-comprehensive-audit">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 10</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 11 ================= -->
+    <div class="book-page" id="page-11">
+        <div class="book-header">
+            <span>️ 14. Comprehensive Audit (The 10 Focus...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-comprehensive-audit">
       <div class="section-header">
         <div class="section-title">
           <span>🏗️ 14. Comprehensive Audit (The 10 Focus Areas of Audit Boards)</span>
@@ -1497,8 +2005,19 @@
       </div>
     </section>
 
-    <!-- SECTION 15: PROPRIETY AUDIT -->
-    <section id="sec-propriety-audit">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 11</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 12 ================= -->
+    <div class="book-page" id="page-12">
+        <div class="book-header">
+            <span>️ 15. Propriety Audit &amp; Canons of Finan...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-propriety-audit">
       <div class="section-header">
         <div class="section-title">
           <span>⚖️ 15. Propriety Audit &amp; Canons of Financial Prudence</span>
@@ -1595,8 +2114,19 @@
       </div>
     </section>
 
-    <!-- SECTION 16: C&AG AUDIT REPORTS TO PARLIAMENT -->
-    <section id="sec-cag-audit-reports">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 12</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 13 ================= -->
+    <div class="book-page" id="page-13">
+        <div class="book-header">
+            <span>16. Audit Reports of the Comptroller &amp;...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-cag-audit-reports">
       <div class="section-header">
         <div class="section-title">
           <span>📑 16. Audit Reports of the Comptroller &amp; Auditor General</span>
@@ -1654,10 +2184,7 @@
         <em>State Audit Reports:</em> For specified states, a separate Commercial Audit Report is presented to the State Legislature; for others, a dedicated commercial chapter is included in the State Civil Audit Report.
       </p>
     </section>
-
-
-    <!-- SECTION 17: TYK QUESTIONS 1 TO 5 -->
-    <section id="sec-tyk-q1-to-q5">
+<section id="sec-tyk-q1-to-q5">
       <div class="section-header">
         <div class="section-title">
           <span>📝 17. Test Your Knowledge (TYK Questions 1 to 5)</span>
@@ -1708,7 +2235,21 @@
             </ul>
           </div>
         </div>
-      </div>
+      </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 13</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 14 ================= -->
+    <div class="book-page" id="page-14">
+        <div class="book-header">
+            <span>Q3: Comprehensive Audit of a Solar Powe...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section data-continued-from="sec-tyk-q1-to-q5">
 
       <!-- TYK 3 -->
       <div class="accordion-item">
@@ -1777,8 +2318,19 @@
       </div>
     </section>
 
-    <!-- SECTION 18: TYK QUESTIONS 6 TO 10 -->
-    <section id="sec-tyk-q6-to-q10">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 14</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 15 ================= -->
+    <div class="book-page" id="page-15">
+        <div class="book-header">
+            <span>18. Test Your Knowledge (TYK Questions...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section id="sec-tyk-q6-to-q10">
       <div class="section-header">
         <div class="section-title">
           <span>📝 18. Test Your Knowledge (TYK Questions 6 to 10)</span>
@@ -1863,7 +2415,21 @@
             </p>
           </div>
         </div>
-      </div>
+      </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 15</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 16 ================= -->
+    <div class="book-page" id="page-16">
+        <div class="book-header">
+            <span>Q10: Performance Audit of Direct Benefi...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section data-continued-from="sec-tyk-q6-to-q10">
 
       <!-- TYK 10 -->
       <div class="accordion-item">
@@ -1886,9 +2452,7 @@
         </div>
       </div>
     </section>
-
-    <!-- SECTION 19: TYK QUESTIONS 11 TO 16 -->
-    <section id="sec-tyk-q11-to-q16">
+<section id="sec-tyk-q11-to-q16">
       <div class="section-header">
         <div class="section-title">
           <span>📝 19. Test Your Knowledge (TYK Questions 11 to 16)</span>
@@ -1966,7 +2530,21 @@
             </ul>
           </div>
         </div>
-      </div>
+      </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 16</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 17 ================= -->
+    <div class="book-page" id="page-17">
+        <div class="book-header">
+            <span>Q14: LNG Corporation Compliance with Sa...</span>
+            <span>Chapter 15: Audit of PSUs</span>
+        </div>
+<section data-continued-from="sec-tyk-q11-to-q16">
 
       <!-- TYK 14 -->
       <div class="accordion-item">
@@ -2022,9 +2600,7 @@
         </div>
       </div>
     </section>
-
-    <!-- SECTION 20: MASTER COMPARATIVE SYNTHESIS MATRIX -->
-    <section id="sec-master-synthesis">
+<section id="sec-master-synthesis">
       <div class="section-header">
         <div class="section-title">
           <span>📊 20. Master Comparative Synthesis: The 5 PSU Audits at a Glance</span>
@@ -2090,93 +2666,19 @@
       </div>
     </section>
 
-<!-- ========================================== -->
-<!-- BOTTOM NAVIGATION                          -->
-<!-- ========================================== -->
-<div class="bottom-nav">
-  <a href="nbfc_audit.html" class="nav-btn prev-btn">
-    <span class="nav-arrow">&larr;</span>
-    <span class="nav-text">
-      <span class="nav-sub">Previous Chapter</span>
-      <span class="nav-title">Ch 14 (U2): Audit of NBFCs</span>
-    </span>
-  </a>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 17</span>
+        </div>
+    </div>
 
-  <a href="../../notes/audnotes.html" class="nav-btn hub-btn">
-    <span class="nav-text">
-      <span class="nav-sub">CA Final Audit</span>
-      <span class="nav-title">Master Hub &amp; Index</span>
-    </span>
-  </a>
+    <!-- Bottom Chapter Navigation Links -->
+    <div class="chapter-nav-row">
+        <a href="nbfc_audit.html" class="chapter-nav-btn">&larr; Prev: Ch 14 (Unit 2) Audit of NBFCs</a>
+        <a href="../../notes/audnotes.html" class="chapter-nav-btn">Audit Chapters Index</a>
+        <a href="internal_audit.html" class="chapter-nav-btn">Next: Ch 16 Internal Audit &rarr;</a>
+    </div>
 
-  <a href="../../notes/audnotes.html" class="nav-btn next-btn">
-    <span class="nav-text">
-      <span class="nav-sub">Next Module</span>
-      <span class="nav-title">Module 3 Chapters Hub</span>
-    </span>
-    <span class="nav-arrow">&rarr;</span>
-  </a>
-</div>
-
-</main>
-</div>
-
-<!-- ========================================== -->
-<!-- SCRIPTS & INTERACTIVITY                   -->
-<!-- ========================================== -->
-<script>
-  // 1. Reading Progress Bar
-  window.addEventListener('scroll', () => {
-    const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-    const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-    const scrolled = (winScroll / height) * 100;
-    const progressBar = document.getElementById('readingProgress');
-    if (progressBar) {
-      progressBar.style.width = scrolled + '%';
-    }
-  });
-
-  // 2. Mobile Sidebar Toggle
-  const sidebarToggle = document.getElementById('sidebarToggle');
-  const sidebar = document.getElementById('sidebar');
-  if (sidebarToggle && sidebar) {
-    sidebarToggle.addEventListener('click', () => {
-      sidebar.classList.toggle('active');
-    });
-  }
-
-  // 3. Interactive Accordion Toggle
-  document.querySelectorAll('.accordion-header').forEach(header => {
-    header.addEventListener('click', () => {
-      const item = header.parentElement;
-      item.classList.toggle('open');
-      const icon = header.querySelector('.accordion-icon');
-      if (icon) {
-        icon.textContent = item.classList.contains('open') ? '−' : '+';
-      }
-    });
-  });
-
-  // 4. Scrollspy for Active Sidebar Links
-  window.addEventListener('scroll', () => {
-    const sections = document.querySelectorAll('section');
-    const navLinks = document.querySelectorAll('.nav-link');
-    let current = '';
-
-    sections.forEach(section => {
-      const sectionTop = section.offsetTop - 120;
-      if (window.pageYOffset >= sectionTop) {
-        current = section.getAttribute('id');
-      }
-    });
-
-    navLinks.forEach(link => {
-      link.classList.remove('active');
-      if (link.getAttribute('href') === '#' + current) {
-        link.classList.add('active');
-      }
-    });
-  });
-</script>
+    <script src="audit_book_preview.js"></script>
 </body>
 </html>

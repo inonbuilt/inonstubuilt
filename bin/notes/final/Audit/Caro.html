@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chapter 7: Audit Reporting &amp; CARO 2020 (SA 700 Series, Sec 143 &amp; CARO 2020) | CA Final Paper 3 Smart Book | Calcium Notes</title>
 
@@ -14,13 +13,6 @@
     <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/Audit/Caro.html">
 
     <link rel="icon" href="../../../../fevicol.png" type="image/png">
-    <link rel="stylesheet" href="../../assets/template.css">
-
-    <!-- High-Legibility Handwritten Fonts: Kalam, Patrick Hand, Caveat + Arial for Tables -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
-
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YYJ8R39EXM"></script>
     <script>
@@ -31,9 +23,10 @@
     </script>
     <!-- AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7657462226177124" crossorigin="anonymous"></script>
+    <meta name="theme-color" content="#0d47a1">
 
     <style>
-        :root {
+:root {
             /* Calcium Notes Handwritten Typography */
             --notes-body: 'Kalam', cursive;
             --notes-heading: 'Patrick Hand', cursive;
@@ -70,199 +63,57 @@
             --purple-200: #ddd6fe;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        
 
         /* Reading Progress Bar */
-        #scroll-progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: transparent;
-            z-index: 1000;
-        }
+        
 
-        #scroll-progress-bar {
-            height: 100%;
-            background: linear-gradient(90deg, #1e40af, #0284c7, #059669);
-            width: 0%;
-            transition: width 0.1s ease-out;
-        }
+        
 
-        html, body {
-            height: auto !important;
-            min-height: 100%;
-            overflow-y: visible !important;
-            overflow-x: clip !important;
-        }
+        
 
-        body {
-            font-family: var(--notes-body);
-            background-color: #f8fafc;
-            color: var(--text-black);
-            line-height: 1.8;
-            font-size: 18px;
-            letter-spacing: 0.2px;
-        }
+        
 
         section[id], div[id^="section-"] {
             scroll-margin-top: 84px;
         }
 
         /* Sticky Top Bar */
-        .topbar {
-            position: sticky;
-            top: 0;
-            background: rgba(255, 255, 255, 0.96);
-            backdrop-filter: blur(8px);
-            border-bottom: 2px solid #e2e8f0;
-            padding: 0.8rem 1.5rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            z-index: 999;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-        }
+        
 
-        .topbar-left {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
+        
 
-        .back-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            color: #1e40af;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 1.1rem;
-            padding: 0.4rem 0.8rem;
-            border-radius: 8px;
-            background: #eff6ff;
-            border: 1px solid #bfdbfe;
-            transition: all 0.2s;
-        }
+        
 
-        .back-btn:hover {
-            background: #dbeafe;
-            transform: translateX(-2px);
-        }
+        
 
-        .topbar-title {
-            font-family: var(--notes-heading);
-            font-size: 1.6rem;
-            color: #1e3a8a;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-        }
+        
 
-        .topbar-right {
-            display: flex;
-            align-items: center;
-            gap: 0.8rem;
-        }
+        
 
-        .sidebar-toggle-btn {
-            background: #eff6ff;
-            border: 1px solid #bfdbfe;
-            color: #1e40af;
-            padding: 0.5rem 0.9rem;
-            border-radius: 8px;
-            font-family: var(--notes-body);
-            font-weight: 700;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 0.4rem;
-            font-size: 0.95rem;
-        }
+        
 
-        .sidebar-toggle-btn:hover {
-            background: #dbeafe;
-        }
+        
 
         /* Layout Container */
-        .page-container {
-            display: flex;
-            max-width: 1540px;
-            margin: 0 auto;
-            position: relative;
-        }
+        
 
         /* Sidebar Navigation */
-        .sidebar {
-            width: 330px;
-            background: #ffffff;
-            border-right: 2px solid #e2e8f0;
-            height: calc(100vh - 65px);
-            position: sticky;
-            top: 65px;
-            overflow-y: auto;
-            padding: 1.2rem;
-            flex-shrink: 0;
-            transition: transform 0.3s ease;
-        }
+        
 
-        .sidebar.hidden {
-            display: none;
-        }
+        
 
-        .sidebar-header {
-            font-family: var(--notes-heading);
-            font-size: 1.4rem;
-            color: #1e3a8a;
-            margin-bottom: 0.8rem;
-            padding-bottom: 0.4rem;
-            border-bottom: 2px solid #bfdbfe;
-        }
+        
 
-        .sidebar-menu {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 0.25rem;
-        }
+        
 
-        .sidebar-item a {
-            display: block;
-            padding: 0.45rem 0.75rem;
-            color: #334155;
-            text-decoration: none;
-            border-radius: 6px;
-            font-size: 0.92rem;
-            font-weight: 600;
-            transition: all 0.2s;
-            line-height: 1.35;
-        }
+        
 
-        .sidebar-item a:hover {
-            background: #eff6ff;
-            color: #1e40af;
-            padding-left: 1rem;
-        }
+        
 
-        .sidebar-item.active a {
-            background: #1e40af;
-            color: #ffffff;
-            font-weight: 700;
-        }
+        
 
-        .sidebar-sub-badge {
-            display: inline-block;
-            font-size: 0.72rem;
-            padding: 0.12rem 0.35rem;
-            border-radius: 4px;
-            margin-right: 0.35rem;
-            font-weight: 700;
-            text-transform: uppercase;
-        }
+        
 
         .badge-sa { background: #dbeafe; color: #1e40af; }
         .badge-law { background: #d1fae5; color: #065f46; }
@@ -270,13 +121,7 @@
         .badge-tyk { background: #ede9fe; color: #5b21b6; }
 
         /* Main Content */
-        .main-content {
-            flex: 1;
-            padding: 2rem 2.5rem;
-            max-width: 1210px;
-            background: #ffffff;
-            min-height: 100vh;
-        }
+        
 
         /* Hero Banner */
         .hero-banner {
@@ -576,134 +421,696 @@
         }
 
         /* Bottom Chapter Navigation */
-        .chapter-nav-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-top: 3.5rem;
-            padding-top: 2rem;
-            border-top: 3px solid #e2e8f0;
-            gap: 1.5rem;
-            flex-wrap: wrap;
-        }
+        
 
-        .chapter-nav-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            padding: 0.9rem 1.6rem;
-            border-radius: 10px;
-            font-weight: 700;
-            text-decoration: none;
-            font-size: 1.05rem;
-            transition: all 0.25s;
-        }
+        
 
-        .chapter-nav-prev {
-            background: #eff6ff;
-            color: #1e40af;
-            border: 2px solid #bfdbfe;
-        }
+        
 
-        .chapter-nav-prev:hover {
-            background: #dbeafe;
-            transform: translateX(-4px);
-        }
+        
 
-        .chapter-nav-next {
-            background: #1e40af;
-            color: #ffffff;
-            border: 2px solid #1e40af;
-            box-shadow: 0 4px 10px rgba(30, 64, 175, 0.25);
-        }
+        
 
-        .chapter-nav-next:hover {
-            background: #1d4ed8;
-            transform: translateX(4px);
-        }
+        
 
         /* Responsive Breakpoints */
-        @media (max-width: 1024px) {
-            .sidebar {
-                position: fixed;
-                left: 0;
-                top: 65px;
-                z-index: 998;
-                box-shadow: 4px 0 15px rgba(0,0,0,0.1);
-            }
-            .sidebar.hidden {
-                display: none;
-            }
-            .main-content {
-                padding: 1.5rem;
-            }
-        }
     </style>
+    <link rel="stylesheet" href="audit_book_preview.css">
 </head>
+<body data-chapter-slug="caro_2020" data-chapter-title="Chapter 7: Audit Reporting &amp; CARO 2020">
 
-<body>
+    <!-- Left macOS Preview Sidebar -->
+    <aside class="pv-sidebar" id="pvSidebar" aria-label="Preview Sidebar">
+        <div class="pv-sidebar-header">
+            <div class="pv-sidebar-tabs">
+                <button type="button" class="pv-sidebar-tab active" data-tab="thumbs" onclick="PreviewApp.setSidebarTab('thumbs')">Thumbnails</button>
+                <button type="button" class="pv-sidebar-tab" data-tab="toc" onclick="PreviewApp.setSidebarTab('toc')">Contents</button>
+                <button type="button" class="pv-sidebar-tab" data-tab="notes" onclick="PreviewApp.setSidebarTab('notes')">Notes</button>
+            </div>
+            <button type="button" class="pv-btn" onclick="PreviewApp.toggleSidebar(false)" title="Close Sidebar">&#10005;</button>
+        </div>
+        <div class="pv-sidebar-body" id="pvSidebarBody"></div>
+    </aside>
 
-    <!-- Reading Progress Bar -->
-    <div id="scroll-progress-container">
-        <div id="scroll-progress-bar"></div>
+    <!-- Book Header & Movable/Adjustable Excel-Style Preview Ribbon Nav -->
+    <div class="book-toolbar" id="pvToolbar">
+        <!-- Drag & Adjust Grip Bar -->
+        <div class="pv-nav-grip-bar" id="pvNavDragHandle" title="Drag anywhere to move navigation bar • Double-click to dock to top">
+            <div style="display:flex; align-items:center; gap:6px; font-weight:600;">
+                <span style="letter-spacing:1px; color:#64748b;">&#8942;&#8942;</span>
+                <span>Preview Book Nav (Drag to Move &bull; Drag Edges to Resize)</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:4px;" onpointerdown="event.stopPropagation()">
+                <button type="button" class="pv-btn pill active" id="btnNavPin" style="height:22px; font-size:11px; padding:0 7px;" onclick="PreviewApp.toggleNavPin()" title="Pin / Unpin Navigation Bar">&#128204; Pinned</button>
+                <button type="button" class="pv-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.setNavPreset('compact')" title="Narrow Floating Bar">Compact</button>
+                <button type="button" class="pv-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.setNavPreset('wide')" title="Full Width Bar">Wide</button>
+                <button type="button" class="pv-btn" id="btnNavDock" style="height:22px; font-size:11px; padding:0 6px; display:none;" onclick="PreviewApp.resetNavPosition()" title="Dock back to top">&#8679; Dock Top</button>
+                <button type="button" class="pv-btn" id="btnNavCollapse" style="height:22px; min-width:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.toggleNavCollapse()" title="Collapse / Expand Nav">&#9652;</button>
+            </div>
+        </div>
+
+        <!-- Excel-Style Ribbon Tab Strip -->
+        <div class="pv-ribbon-tabs-bar" id="pvRibbonTabsBar">
+            <div class="pv-ribbon-tabs" role="tablist" aria-label="Preview Nav Tabs">
+                <button type="button" class="pv-ribbon-tab active" data-ribbon-tab="home" onclick="PreviewApp.setRibbonTab('home')">Home</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="draw" onclick="PreviewApp.setRibbonTab('draw')">Draw</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="insert" onclick="PreviewApp.setRibbonTab('insert')">Insert</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="view" onclick="PreviewApp.setRibbonTab('view')">View</button>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px; padding-bottom:4px; flex-wrap:wrap;">
+                <a href="../../notes/audnotes.html" class="site-nav-link" style="font-size:11.5px;">&larr; Hub</a>
+                <a href="completion_review.html" class="site-nav-link" style="font-size:11.5px;">&larr; Ch 6</a>
+                <a href="specialised_areas.html" class="site-nav-link" style="font-size:11.5px;">Next: Ch 8 &rarr;</a>
+                <span id="pvSaveStatus" title="All markup, notes, bookmarks, signatures & settings are saved locally in your browser" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif; font-size:11px; font-weight:600; color:#15803d; background:#dcfce7; border:1px solid #bbf7d0; border-radius:999px; padding:2px 8px; white-space:nowrap;">&#10003; Saved locally</span>
+            </div>
+        </div>
+
+        <div class="pv-toolbar-body" id="pvToolbarBody">
+
+            <!-- ================= TAB 1: HOME ================= -->
+            <div class="pv-ribbon-panel active" data-ribbon-panel="home">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-sidebar-btn" onclick="PreviewApp.toggleSidebar()" title="Thumbnails &amp; Notes Sidebar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+                            <span>Sidebar</span>
+                        </button>
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.prevPage()" title="Previous Page">&#8249;</button>
+                            <select id="pageSelect" onchange="goToPage(this.value)" style="border:none; background:transparent; font-size:12px; font-weight:600; color:#0f172a; padding:2px 4px; max-width:175px; cursor:pointer;">
+                                <option value="index">Index: Table of Contents</option>
+                                <option value="1">Page 1: Phase 01 Overview, Learning Outcomes &amp;...</option>
+                                <option value="2">Page 2: SA 700 (Revised) SA 700 (Revised): Form...</option>
+                                <option value="3">Page 3: TEST YOUR UNDERSTANDING 1: Inclusion of...</option>
+                                <option value="4">Page 4: TEST YOUR UNDERSTANDING 2: Ind AS 115 C...</option>
+                                <option value="5">Page 5: SA 705 (Revised) SA 705 (Revised): Modi...</option>
+                                <option value="6">Page 6: Inability to Obtain SAAE Due to Managem...</option>
+                                <option value="7">Page 7: TEST YOUR UNDERSTANDING 3: PTD Ltd Cons...</option>
+                                <option value="8">Page 8: Core Concepts Distinctions: Notes on Ac...</option>
+                                <option value="9">Page 9: SA 710 &amp; SA 720 SA 710 (Comparative Inf...</option>
+                                <option value="10">Page 10: Companies Act, 2013 Duties of Auditors...</option>
+                                <option value="11">Page 11: Section 143(12) &amp; Rule 13: Reporting on...</option>
+                                <option value="12">Page 12: CARO, 2020 Companies (Auditor’s Report)...</option>
+                                <option value="13">Page 13: Audit Formats Illustrative Audit Report...</option>
+                                <option value="14">Page 14: TYK Master Suite Test Your Knowledge (T...</option>
+                                <option value="15">Page 15: TYK 7: KPI Ltd / KPI Inc. (Supplementar...</option>
+                                <option value="16">Page 16: TYK 17: BPMR &amp; Associates (Related Part...</option>
+                                <option value="17">Page 17: TYK 27: Hortiko Ltd (Cold-Storage Techn...</option>
+                            </select>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.nextPage()" title="Next Page">&#8250;</button>
+                        </div>
+                        <span id="pageIndicatorTop" style="color: var(--heading-color); font-weight: bold; font-size: 11.5px;">Index</span>
+                    </div>
+                    <div class="pv-ribbon-group-label">Pages</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-tool="cursor" onclick="PreviewApp.setTool('cursor')" title="Read &amp; Select Text (V)">Read</button>
+                            <button type="button" class="pv-btn" data-tool="select" onclick="PreviewApp.setTool('select')" title="Select &amp; Move Objects (S)">Select</button>
+                            <button type="button" class="pv-btn" data-tool="pencil" onclick="PreviewApp.setTool('pencil')" title="Pencil (P)">Pencil</button>
+                            <button type="button" class="pv-btn" data-tool="pen" onclick="PreviewApp.setTool('pen')" title="Pen (D)">Pen</button>
+                            <button type="button" class="pv-btn" data-tool="highlighter" onclick="PreviewApp.setTool('highlighter')" title="Freehand Highlighter (H)">Highlight</button>
+                            <button type="button" class="pv-btn" data-tool="texthl" onclick="PreviewApp.setTool('texthl')" title="Text Highlighter (A)">Text HL</button>
+                            <button type="button" class="pv-btn" data-tool="eraser" onclick="PreviewApp.setTool('eraser')" title="Eraser (E)">Eraser</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Quick Markup</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:4px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#fff176" style="background:#fff176;" title="Yellow Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#f48fb1" style="background:#f48fb1;" title="Pink Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#81d4fa" style="background:#81d4fa;" title="Blue Highlighter"></button>
+                            <input type="color" class="pv-color-custom" value="#0d47a1" title="Custom Color">
+                        </div>
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn pv-undo-btn" onclick="PreviewApp.undo()" title="Undo (Ctrl/Cmd + Z)" disabled>&#8630;</button>
+                            <button type="button" class="pv-btn pv-redo-btn" onclick="PreviewApp.redo()" title="Redo (Ctrl/Cmd + Shift + Z)" disabled>&#8631;</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Color &amp; Undo</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(-0.15)" title="Zoom Out (-)">&#8722;</button>
+                            <span class="pv-zoom-label" onclick="PreviewApp.setZoom(1)" title="Reset Zoom">100%</span>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(0.15)" title="Zoom In (+)">+</button>
+                        </div>
+                        <button type="button" class="pv-btn pill pv-magnifier-btn" onclick="PreviewApp.toggleMagnifier()" title="Magnifier Glass (M)">&#128269; Loupe</button>
+                        <button type="button" class="pv-btn pv-search-btn" onclick="PreviewApp.toggleSearch()" title="Find in Book (Ctrl/Cmd + F)">Find</button>
+                        <button type="button" class="pv-btn pv-bookmark-btn" onclick="PreviewApp.toggleCurrentBookmark()" title="Bookmark Page (B)">&#128278;</button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Reader Tools</div>
+                </div>
+            </div>
+
+            <!-- ================= TAB 2: DRAW ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="draw">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-tool="cursor" onclick="PreviewApp.setTool('cursor')" title="Read &amp; Text Select (V)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3l14 9-7 1.5L9 20z"/></svg>
+                                <span>Read</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="select" onclick="PreviewApp.setTool('select')" title="Select, Move &amp; Resize (S)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" stroke-dasharray="3 3"/><circle cx="4" cy="4" r="2" fill="currentColor"/><circle cx="20" cy="20" r="2" fill="currentColor"/></svg>
+                                <span>Select</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="pencil" onclick="PreviewApp.setTool('pencil')" title="Pencil - Fine Sketching (P)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>
+                                <span>Pencil</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="pen" onclick="PreviewApp.setTool('pen')" title="Pen - Smooth Ink Writing (D)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><circle cx="11" cy="11" r="2"/></svg>
+                                <span>Pen</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="highlighter" onclick="PreviewApp.setTool('highlighter')" title="Freehand Highlighter (H)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l-6 6v3h9l3-3"/><path d="M22 12l-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/></svg>
+                                <span>Highlight</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="texthl" onclick="PreviewApp.setTool('texthl')" title="Text Highlighter - Drag over words (A)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h16"/><path d="M7 16l5-12 5 12"/><path d="M9 12h6"/></svg>
+                                <span>Text HL</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="eraser" onclick="PreviewApp.setTool('eraser')" title="Eraser (E)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20H7L3 16c-.8-.8-.8-2 0-2.8L13.4 2.8c.8-.8 2-.8 2.8 0l5 5c.8.8.8 2 0 2.8L12 20"/><path d="M6 11l7 7"/></svg>
+                                <span>Eraser</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Pens &amp; Highlighters</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:5px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Ink Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="Audit Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red Ink"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green Ink"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#fff176" style="background:#fff176;" title="Yellow Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#a5d6a7" style="background:#a5d6a7;" title="Mint Green Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#f48fb1" style="background:#f48fb1;" title="Pink Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#81d4fa" style="background:#81d4fa;" title="Sky Blue Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#ce93d8" style="background:#ce93d8;" title="Purple Highlighter"></button>
+                            <input type="color" class="pv-color-custom" value="#0d47a1" title="Custom Color Picker">
+                        </div>
+                        <div class="pv-prop-group" title="Stroke Thickness / Tip Size">
+                            <span>Size</span>
+                            <input type="range" class="pv-stroke-slider" min="1" max="32" value="3">
+                            <span class="pv-stroke-val" style="min-width:24px; font-weight:700;">3px</span>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Ink Colors &amp; Size</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn pv-undo-btn" onclick="PreviewApp.undo()" title="Undo (Ctrl/Cmd + Z)" disabled>&#8630; Undo</button>
+                            <button type="button" class="pv-btn pv-redo-btn" onclick="PreviewApp.redo()" title="Redo (Ctrl/Cmd + Shift + Z)" disabled>Redo &#8631;</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">History</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn danger" onclick="PreviewApp.clearCurrentPage()">&#128465;&#65039; Clear Page</button>
+                        <button type="button" class="pv-btn danger" onclick="PreviewApp.clearAllAnnotations()">&#9888;&#65039; Clear All</button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Reset</div>
+                </div>
+            </div>
+
+            <!-- ================= TAB 3: INSERT ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="insert">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" data-shape="rect" onclick="PreviewApp.setShape('rect')" title="Rectangle">&#9645; Rect</button>
+                            <button type="button" class="pv-btn" data-shape="roundrect" onclick="PreviewApp.setShape('roundrect')" title="Rounded Box">&#9634; Box</button>
+                            <button type="button" class="pv-btn" data-shape="ellipse" onclick="PreviewApp.setShape('ellipse')" title="Circle / Oval">&#9711; Circle</button>
+                            <button type="button" class="pv-btn" data-shape="line" onclick="PreviewApp.setShape('line')" title="Straight Line">&#9585; Line</button>
+                            <button type="button" class="pv-btn" data-shape="arrow" onclick="PreviewApp.setShape('arrow')" title="Arrow">&#8599; Arrow</button>
+                            <button type="button" class="pv-btn" data-shape="callout" onclick="PreviewApp.setShape('callout')" title="Speech Callout">&#128172; Callout</button>
+                        </div>
+                        <div class="pv-prop-group" title="Shape Fill Style">
+                            <span>Fill</span>
+                            <select class="pv-fill-select" onchange="PreviewApp.setFillMode(this.value)">
+                                <option value="none">None</option>
+                                <option value="tint">Tint</option>
+                                <option value="white">White</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Shapes &amp; Callouts (R)</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" data-tool="text" onclick="PreviewApp.setTool('text')" title="Add Text Box (T)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+                                <span>Text Box</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="note" onclick="PreviewApp.setTool('note')" title="Add Sticky Note (N)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+                                <span>Sticky Note</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="signature" onclick="PreviewApp.openSignatureModal()" title="Signatures (G)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 19c2-4 4-8 6-8s1 6 3 6 3-5 5-5 2 4 4 4"/><line x1="3" y1="21" x2="21" y2="21"/></svg>
+                                <span>Signature</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Text, Notes &amp; Sign</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-bookmark-btn" onclick="PreviewApp.toggleCurrentBookmark()" title="Bookmark Current Page (B)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                            <span>Bookmark</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Page Mark</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:4px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green"></button>
+                            <input type="color" class="pv-color-custom" value="#c62828" title="Custom Color">
+                        </div>
+                        <div class="pv-prop-group">
+                            <span>Size</span>
+                            <input type="range" class="pv-stroke-slider" min="1" max="32" value="3">
+                            <span class="pv-stroke-val" style="min-width:24px; font-weight:700;">3px</span>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Shape Style</div>
+                </div>
+            </div>
+
+            <!-- ================= TAB 4: VIEW ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="view">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group" title="Page Layout Mode">
+                            <button type="button" class="pv-btn active" id="viewContinuousBtn" onclick="PreviewApp.setViewMode('continuous')" title="Continuous Scroll">Scroll</button>
+                            <button type="button" class="pv-btn" id="viewSingleBtn" onclick="PreviewApp.setViewMode('single')" title="Single Page">1-Page</button>
+                            <button type="button" class="pv-btn" id="viewTwoUpBtn" onclick="PreviewApp.setViewMode('two-up')" title="Two-Page Book Spread">2-Page</button>
+                        </div>
+                        <button type="button" class="pv-btn pv-sidebar-btn" onclick="PreviewApp.toggleSidebar()" title="Thumbnails, Contents &amp; Notes Sidebar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+                            <span>Sidebar</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Book Views</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(-0.15)" title="Zoom Out (-)">&#8722;</button>
+                            <span class="pv-zoom-label" onclick="PreviewApp.setZoom(1)" title="Click to reset to 100%">100%</span>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(0.15)" title="Zoom In (+)">+</button>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.fitWidth()" title="Zoom to Fit Width">Fit</button>
+                        </div>
+                        <button type="button" class="pv-btn pill pv-magnifier-btn" onclick="PreviewApp.toggleMagnifier()" title="Magnifier Glass / Loupe (M)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                            <span>Magnifier Glass</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Zoom &amp; Loupe</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-theme-btn="white" onclick="PreviewApp.setTheme('white')">&#9728;&#65039; Crisp White</button>
+                            <button type="button" class="pv-btn" data-theme-btn="sepia" onclick="PreviewApp.setTheme('sepia')">&#128220; Warm Sepia</button>
+                            <button type="button" class="pv-btn" data-theme-btn="night" onclick="PreviewApp.setTheme('night')">&#127769; Night Reader</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Paper Theme</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-search-btn" onclick="PreviewApp.toggleSearch()" title="Find in Book (Ctrl/Cmd + F)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            <span>Find in Book</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Search</div>
+                </div>
+            </div>
+
+            <!-- Find / Search Bar -->
+            <div class="pv-search-bar" id="pvSearchBar">
+                <input type="text" class="pv-search-input" id="pvSearchInput" placeholder="Find in Ch 7 (e.g. SA 700, SA 701 KAM, SA 705, Sec 143, CARO 2020)..." oninput="PreviewApp.runSearch(this.value)">
+                <span class="pv-search-count" id="pvSearchCount">0 / 0</span>
+                <button type="button" class="pv-btn" onclick="PreviewApp.stepSearch(-1)" title="Previous Match">&#9650;</button>
+                <button type="button" class="pv-btn" onclick="PreviewApp.stepSearch(1)" title="Next Match">&#9660;</button>
+                <button type="button" class="pv-btn" onclick="PreviewApp.toggleSearch(false)" title="Close Search">&#10005;</button>
+            </div>
+        </div>
+
+        <!-- Nav Edge & Corner Resizers -->
+        <div class="pv-nav-resizer pv-nav-resizer-l" id="pvNavResizeL" title="Drag to adjust nav width"></div>
+        <div class="pv-nav-resizer pv-nav-resizer-r" id="pvNavResizeR" title="Drag to adjust nav width"></div>
+        <div class="pv-nav-resizer pv-nav-resizer-br" id="pvNavResizeBR" title="Drag to adjust nav width & height">&#9698;</div>
     </div>
 
-    <!-- Sticky Topbar -->
-    <header class="topbar">
-        <div class="topbar-left">
-            <a href="../../notes/audnotes.html" class="back-btn">
-                ← Audit Notes Hub
-            </a>
-            <div class="topbar-title">Chapter 7: Audit Reporting &amp; CARO, 2020</div>
+    <!-- Book Stage (populated cleanly on load) -->
+    <main id="pvBookStage"></main>
+
+    <!-- Single Page Mode Pager -->
+    <div class="pv-single-pager" id="pvSinglePager">
+        <button type="button" class="pv-btn pill" onclick="PreviewApp.prevPage()">&larr; Prev Page</button>
+        <span id="pvSinglePageLabel" style="font-weight:700; color:#0f172a;">Index</span>
+        <button type="button" class="pv-btn pill" onclick="PreviewApp.nextPage()">Next Page &rarr;</button>
+    </div>
+
+    <!-- Floating Text Selection Markup Popover -->
+    <div class="pv-sel-popover" id="pvSelPopover">
+        <span style="font-size:11px; color:#cbd5e1; margin-right:2px;">Mark:</span>
+        <button type="button" class="pv-sel-dot" style="background:#fff176;" onclick="PreviewApp.highlightSelection('#fff176','highlight')" title="Yellow Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#a5d6a7;" onclick="PreviewApp.highlightSelection('#a5d6a7','highlight')" title="Green Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#f48fb1;" onclick="PreviewApp.highlightSelection('#f48fb1','highlight')" title="Pink Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#81d4fa;" onclick="PreviewApp.highlightSelection('#81d4fa','highlight')" title="Blue Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#ce93d8;" onclick="PreviewApp.highlightSelection('#ce93d8','highlight')" title="Purple Highlight"></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.highlightSelection('#c62828','underline')" title="Underline"><u>U</u></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.highlightSelection('#c62828','strike')" title="Strikethrough"><s>S</s></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.addNoteForSelection()" title="Attach Sticky Note">Note</button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.copySelection()" title="Copy Text">Copy</button>
+    </div>
+
+    <!-- Floating Sticky Note Editor -->
+    <div class="pv-note-editor" id="pvNoteEditor">
+        <div class="pv-note-editor-head">
+            <span id="pvNoteTitle">Sticky Note</span>
+            <div style="display:flex; align-items:center; gap:5px;">
+                <button type="button" class="pv-sel-dot" style="background:#fef08a; border-color:#ca8a04; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#fef08a','#eab308')" title="Yellow"></button>
+                <button type="button" class="pv-sel-dot" style="background:#bfdbfe; border-color:#2563eb; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#bfdbfe','#3b82f6')" title="Blue"></button>
+                <button type="button" class="pv-sel-dot" style="background:#bbf7d0; border-color:#16a34a; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#bbf7d0','#22c55e')" title="Green"></button>
+                <button type="button" class="pv-sel-dot" style="background:#fbcfe8; border-color:#db2777; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#fbcfe8','#ec4899')" title="Pink"></button>
+                <button type="button" class="pv-btn" style="height:20px; min-width:20px; padding:0 4px; color:#b91c1c;" onclick="PreviewApp.deleteActiveNote()" title="Delete Note">&#128465;</button>
+                <button type="button" class="pv-btn" style="height:20px; min-width:20px; padding:0 4px;" onclick="PreviewApp.closeNoteEditor()" title="Close">&#10005;</button>
+            </div>
         </div>
-        <div class="topbar-right">
-            <button class="sidebar-toggle-btn" onclick="toggleSidebar()">
-                📑 Index / Jump
-            </button>
+        <textarea id="pvNoteTextarea" placeholder="Write your CA Final revision note, section reference, or mnemonic here..."></textarea>
+    </div>
+
+    <!-- Magnifier Glass Lens + HUD -->
+    <div class="pv-magnifier-lens" id="pvMagnifierLens">
+        <div class="pv-magnifier-stage" id="pvMagnifierStage"></div>
+        <div class="pv-magnifier-glass-glare"></div>
+        <div class="pv-magnifier-crosshair"></div>
+        <div class="pv-magnifier-badge" id="pvMagnifierBadge">2.2x</div>
+    </div>
+    <div class="pv-mag-hud" id="pvMagHud">
+        <span>&#128269; Magnifier</span>
+        <button type="button" onclick="PreviewApp.setMagPower(1.6)">1.6x</button>
+        <button type="button" class="active" onclick="PreviewApp.setMagPower(2.2)">2.2x</button>
+        <button type="button" onclick="PreviewApp.setMagPower(3.0)">3.0x</button>
+        <button type="button" onclick="PreviewApp.setMagPower(4.0)">4.0x</button>
+        <span style="opacity:0.4;">|</span>
+        <button type="button" onclick="PreviewApp.setMagSize(160)">S</button>
+        <button type="button" onclick="PreviewApp.setMagSize(220)">M</button>
+        <button type="button" onclick="PreviewApp.setMagSize(300)">L</button>
+        <button type="button" onclick="PreviewApp.toggleMagnifier(false)" style="background:#dc2626;">Close (Esc)</button>
+    </div>
+
+    <!-- Signature Studio Modal -->
+    <div class="pv-modal-backdrop" id="pvSigModal">
+        <div class="pv-modal">
+            <div class="pv-modal-header">
+                <span>&#9997;&#65039; Preview Signature Studio</span>
+                <button type="button" class="pv-btn" onclick="PreviewApp.closeSignatureModal()">&#10005;</button>
+            </div>
+            <div class="pv-modal-body">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; gap:8px; flex-wrap:wrap;">
+                    <div class="pv-btn-group">
+                        <button type="button" class="pv-btn active" id="sigTabDraw" onclick="PreviewApp.setSigTab('draw')">Trackpad / Draw</button>
+                        <button type="button" class="pv-btn" id="sigTabType" onclick="PreviewApp.setSigTab('type')">Type Name</button>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:6px;">
+                        <button type="button" class="pv-color-swatch active" style="background:#111111;" onclick="PreviewApp.setSigColor('#111111', this)"></button>
+                        <button type="button" class="pv-color-swatch" style="background:#0d47a1;" onclick="PreviewApp.setSigColor('#0d47a1', this)"></button>
+                        <button type="button" class="pv-color-swatch" style="background:#c62828;" onclick="PreviewApp.setSigColor('#c62828', this)"></button>
+                        <button type="button" class="pv-btn" onclick="PreviewApp.clearSigPad()">Clear</button>
+                    </div>
+                </div>
+
+                <div id="sigDrawWrap">
+                    <canvas id="pvSigCanvas" class="pv-sig-pad" width="440" height="170"></canvas>
+                </div>
+                <div id="sigTypeWrap" style="display:none;">
+                    <input type="text" id="pvSigTypeInput" placeholder="Type your signature name..." style="width:100%; padding:10px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:15px; margin-bottom:10px;">
+                    <div id="pvSigTypePreview" style="height:110px; border:1.5px dashed #94a3b8; border-radius:10px; background:#f8fafc; display:flex; align-items:center; justify-content:center; font-family:'Brush Script MT','Segoe Script','Apple Chancery',cursive; font-size:42px; color:#111111;">Your Signature</div>
+                </div>
+
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+                    <span style="font-size:11.5px; color:#64748b;">Saved signatures can be stamped anywhere on the book.</span>
+                    <button type="button" class="pv-btn pill active" onclick="PreviewApp.saveAndPlaceSignature()">Save &amp; Stamp</button>
+                </div>
+
+                <div id="pvSigSavedSection" style="margin-top:14px; border-top:1px solid #e2e8f0; padding-top:10px;">
+                    <div style="font-size:12px; font-weight:700; color:#334155;">Saved Signatures (click to place on page):</div>
+                    <div class="pv-sig-saved-list" id="pvSigSavedList"></div>
+                </div>
+            </div>
         </div>
-    </header>
+    </div>
 
-    <!-- Page Container -->
-    <div class="page-container">
+    
+    <!-- ================= INDEX PAGE ================= -->
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+            <span>Table of Contents &bull; Index</span>
+        </div>
 
-        <!-- Sidebar Navigation -->
-        <aside class="sidebar" id="sidebar">
-            <div class="sidebar-header">Chapter 7 Outline</div>
-            <ul class="sidebar-menu">
-                <li class="sidebar-item"><a href="#sec-overview"><span class="sidebar-sub-badge badge-sa">Intro</span>Overview &amp; Learning Outcomes</a></li>
-                <li class="sidebar-item"><a href="#sec-opening-case"><span class="sidebar-sub-badge badge-sa">Seminar</span>Opening Scenario: CA A at WIRC Seminar</a></li>
-                <li class="sidebar-item"><a href="#sec-sa700"><span class="sidebar-sub-badge badge-sa">SA 700</span>Forming an Opinion &amp; Report Elements</a></li>
-                <li class="sidebar-item"><a href="#sec-sa700-elements"><span class="sidebar-sub-badge badge-sa">SA 700</span>All 12 Basic Elements of Audit Report</a></li>
-                <li class="sidebar-item"><a href="#sec-tyu1"><span class="sidebar-sub-badge badge-tyk">TYU 1</span>Internal Control Findings Communication</a></li>
-                <li class="sidebar-item"><a href="#sec-sa701"><span class="sidebar-sub-badge badge-sa">SA 701</span>Key Audit Matters (KAM) In-Depth</a></li>
-                <li class="sidebar-item"><a href="#sec-sa701-determination"><span class="sidebar-sub-badge badge-sa">SA 701</span>Determining &amp; Communicating KAM</a></li>
-                <li class="sidebar-item"><a href="#sec-tyu2"><span class="sidebar-sub-badge badge-tyk">TYU 2</span>Ind AS 115 Revenue Recognition &amp; KAM</a></li>
-                <li class="sidebar-item"><a href="#sec-sa705"><span class="sidebar-sub-badge badge-sa">SA 705</span>Modified Opinions &amp; Pervasiveness Matrix</a></li>
-                <li class="sidebar-item"><a href="#sec-sa705-formats"><span class="sidebar-sub-badge badge-sa">SA 705</span>Form &amp; Content of Modified Reports</a></li>
-                <li class="sidebar-item"><a href="#sec-sa706"><span class="sidebar-sub-badge badge-sa">SA 706</span>Emphasis of Matter (EOM) &amp; OM Paras</a></li>
-                <li class="sidebar-item"><a href="#sec-tyu3"><span class="sidebar-sub-badge badge-tyk">TYU 3</span>PTD Ltd Construction Claims &amp; EOM</a></li>
-                <li class="sidebar-item"><a href="#sec-diff-notes"><span class="sidebar-sub-badge badge-sa">Diff</span>Notes on Accounts vs Qualifications</a></li>
-                <li class="sidebar-item"><a href="#sec-diff-cert"><span class="sidebar-sub-badge badge-sa">Diff</span>Audit Report vs Certificate</a></li>
-                <li class="sidebar-item"><a href="#sec-sa260"><span class="sidebar-sub-badge badge-sa">SA 260</span>Communication to Management &amp; TCWG</a></li>
-                <li class="sidebar-item"><a href="#sec-sa710"><span class="sidebar-sub-badge badge-sa">SA 710</span>Comparative Information (SA 710)</a></li>
-                <li class="sidebar-item"><a href="#sec-sa720"><span class="sidebar-sub-badge badge-sa">SA 720</span>Other Information in Annual Reports</a></li>
-                <li class="sidebar-item"><a href="#sec-sec143"><span class="sidebar-sub-badge badge-law">Law</span>Duties of Auditors Under Sec 143</a></li>
-                <li class="sidebar-item"><a href="#sec-sec143-inquiry"><span class="sidebar-sub-badge badge-law">Sec 143(1)</span>Duty of Inquiry (6 Matters)</a></li>
-                <li class="sidebar-item"><a href="#sec-sec143-state"><span class="sidebar-sub-badge badge-law">Sec 143(3)</span>Matters to State &amp; Rule 11 (Audit Trail)</a></li>
-                <li class="sidebar-item"><a href="#sec-fraud14312"><span class="sidebar-sub-badge badge-law">Sec 143(12)</span>Fraud Reporting &amp; Form ADT-4</a></li>
-                <li class="sidebar-item"><a href="#sec-caro-app"><span class="sidebar-sub-badge badge-caro">CARO</span>CARO 2020 Applicability &amp; Exemptions</a></li>
-                <li class="sidebar-item"><a href="#sec-caro-clauses"><span class="sidebar-sub-badge badge-caro">CARO</span>All 21 Clauses Comprehensive Breakdown</a></li>
-                <li class="sidebar-item"><a href="#sec-illustrative"><span class="sidebar-sub-badge badge-sa">Formats</span>Illustrative Audit Report Formats</a></li>
-                <li class="sidebar-item"><a href="#sec-tyk"><span class="sidebar-sub-badge badge-tyk">TYK</span>Test Your Knowledge (TYK 1-38 Solved)</a></li>
-                <li class="sidebar-item"><a href="#sec-summary"><span class="sidebar-sub-badge badge-sa">Matrix</span>Master Reporting Standards Matrix</a></li>
-            </ul>
-        </aside>
+        <h1 class="chapter-title">Chapter 7: Audit Reporting &amp; CARO 2020</h1>
+        <div class="chapter-subtitle">Chapter Index &bull; Click any topic to jump directly</div>
 
-        <!-- Main Content Area -->
-        <main class="main-content">
+        <ul class="index-list">
+            <li class="index-item main">
+                <a href="#sec-overview" class="index-link">
+                    <span>Intro Overview &amp; Learning Outcomes</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-opening-case" class="index-link">
+                    <span>Seminar Opening Scenario: CA A at WIRC Seminar</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sa700" class="index-link">
+                    <span>SA 700 Forming an Opinion &amp; Report Elements</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sa700-elements" class="index-link">
+                    <span>SA 700 All 12 Basic Elements of Audit Report</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item sub">
+                <a href="#sec-tyu1" class="index-link">
+                    <span>TYU 1 Internal Control Findings Communication</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sa701" class="index-link">
+                    <span>SA 701 Key Audit Matters (KAM) In-Depth</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sa701-determination" class="index-link">
+                    <span>SA 701 Determining &amp; Communicating KAM</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item sub">
+                <a href="#sec-tyu2" class="index-link">
+                    <span>TYU 2 Ind AS 115 Revenue Recognition &amp; KAM</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sa705" class="index-link">
+                    <span>SA 705 Modified Opinions &amp; Pervasiveness Matrix</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sa705-formats" class="index-link">
+                    <span>SA 705 Form &amp; Content of Modified Reports</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sa706" class="index-link">
+                    <span>SA 706 Emphasis of Matter (EOM) &amp; OM Paras</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+            <li class="index-item sub">
+                <a href="#sec-tyu3" class="index-link">
+                    <span>TYU 3 PTD Ltd Construction Claims &amp; EOM</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 7</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-diff-notes" class="index-link">
+                    <span>Diff Notes on Accounts vs Qualifications</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-diff-cert" class="index-link">
+                    <span>Diff Audit Report vs Certificate</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sa260" class="index-link">
+                    <span>SA 260 Communication to Management &amp; TCWG</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 8</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sa710" class="index-link">
+                    <span>SA 710 Comparative Information (SA 710)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sa720" class="index-link">
+                    <span>SA 720 Other Information in Annual Reports</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 9</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sec143" class="index-link">
+                    <span>Law Duties of Auditors Under Sec 143</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sec143-inquiry" class="index-link">
+                    <span>Sec 143(1) Duty of Inquiry (6 Matters)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-sec143-state" class="index-link">
+                    <span>Sec 143(3) Matters to State &amp; Rule 11 (Audit Trail)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 10</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-fraud14312" class="index-link">
+                    <span>Sec 143(12) Fraud Reporting &amp; Form ADT-4</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 11</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-caro-app" class="index-link">
+                    <span>CARO CARO 2020 Applicability &amp; Exemptions</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 12</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-caro-clauses" class="index-link">
+                    <span>CARO All 21 Clauses Comprehensive Breakdown</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 12</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-illustrative" class="index-link">
+                    <span>Formats Illustrative Audit Report Formats</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 13</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-tyk" class="index-link">
+                    <span>TYK Test Your Knowledge (TYK 1-38 Solved)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 14</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#sec-summary" class="index-link">
+                    <span>Matrix Master Reporting Standards Matrix</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 17</span>
+                </a>
+            </li>
+        </ul>
 
-            <!-- Hero Banner -->
-            <div class="hero-banner">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Index</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 1 ================= -->
+    <div class="book-page" id="page-1">
+        <div class="book-header">
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+            <span>Calcium Notes Series</span>
+        </div>
+        <h1 class="chapter-title">Audit Reporting &amp; CARO, 2020</h1>
+        <div class="chapter-subtitle">SA 700 Series &bull; Section 143 &bull; Form ADT-4 &bull; CARO 2020 (21 Clauses)</div>
+<div class="hero-banner">
                 <span class="hero-badge-tag">CA Final Paper 3 • Advanced Auditing &amp; Professional Ethics</span>
                 <h1>Chapter 7: Audit Reporting &amp; CARO, 2020</h1>
                 <p>100% Comprehensive Master Notes based strictly on the ICAI Study Material. Master the entire SA 700 Series (SA 700, 701, 705, 706, 710, 720), SA 260/265, Section 143 Auditor Duties, Section 143(12) Fraud Reporting (Form ADT-4), Rule 11(g) Audit Trail, and all 21 Clauses of CARO 2020, complete with all 3 TYUs and all 38 ICAI Exam TYK Solved Questions.</p>
@@ -715,9 +1122,7 @@
                     <span class="stat-pill">🎯 3 TYUs + 38 TYK Solved Questions</span>
                 </div>
             </div>
-
-            <!-- SECTION 1: OVERVIEW & OPENING SCENARIO -->
-            <section class="notes-section" id="sec-overview">
+<section class="notes-section" id="sec-overview">
                 <div class="section-header">
                     <span class="section-tag">Phase 01</span>
                     <h2>Overview, Learning Outcomes &amp; Opening Seminar Scenario</h2>
@@ -748,8 +1153,19 @@
                 </div>
             </section>
 
-            <!-- SECTION 2: SA 700 (REVISED) FORMING AN OPINION -->
-            <section class="notes-section" id="sec-sa700">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 1</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 2 ================= -->
+    <div class="book-page" id="page-2">
+        <div class="book-header">
+            <span>SA 700 (Revised) SA 700 (Revised): Form...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" id="sec-sa700">
                 <div class="section-header">
                     <span class="section-tag">SA 700 (Revised)</span>
                     <h2>SA 700 (Revised): Forming an Opinion &amp; Reporting on Financial Statements</h2>
@@ -770,7 +1186,8 @@
                     📋 Basic Elements of the Independent Auditor's Report (All 12 Elements)
                 </div>
 
-                <p>SA 700 (Revised) mandates a standardized structure for the independent auditor's report to promote consistency and user understanding across global and domestic markets:</p>
+                <p>SA 700 (Revised) mandates a standardized structure for the independent auditor's report to promote consistency and user understanding across global and domestic markets:</p></section>
+<section class="notes-section" data-continued-from="sec-sa700">
 
                 <div class="notes-table-wrapper">
                     <table class="notes-table">
@@ -871,7 +1288,21 @@
                             </tr>
                         </tbody>
                     </table>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 2</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 3 ================= -->
+    <div class="book-page" id="page-3">
+        <div class="book-header">
+            <span>TEST YOUR UNDERSTANDING 1: Inclusion of...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" data-continued-from="sec-sa700">
 
                 <!-- TYU 1 -->
                 <div class="accordion-item" id="sec-tyu1">
@@ -900,9 +1331,7 @@
                 </div>
 
             </section>
-
-            <!-- SECTION 3: SA 701 KEY AUDIT MATTERS -->
-            <section class="notes-section" id="sec-sa701">
+<section class="notes-section" id="sec-sa701">
                 <div class="section-header">
                     <span class="section-tag">SA 701</span>
                     <h2>SA 701: Communicating Key Audit Matters in the Independent Auditor's Report</h2>
@@ -962,7 +1391,21 @@
                         <li>A <span class="kw-purple">separate opinion</span> on individual matters!</li>
                     </ol>
                     <p><span class="kw-red">Absolute Prohibition:</span> When the auditor disclaims an opinion on the financial statements in accordance with SA 705, the auditor’s report <span class="kw-red">SHALL NOT include a Key Audit Matters section</span> unless required by law or regulation!</p>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 3</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 4 ================= -->
+    <div class="book-page" id="page-4">
+        <div class="book-header">
+            <span>TEST YOUR UNDERSTANDING 2: Ind AS 115 C...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" data-continued-from="sec-sa701">
 
                 <!-- TYU 2 -->
                 <div class="accordion-item" id="sec-tyu2">
@@ -992,8 +1435,19 @@
 
             </section>
 
-            <!-- SECTION 4: SA 705 (REVISED) MODIFICATIONS TO OPINION -->
-            <section class="notes-section" id="sec-sa705">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 4</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 5 ================= -->
+    <div class="book-page" id="page-5">
+        <div class="book-header">
+            <span>SA 705 (Revised) SA 705 (Revised): Modi...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" id="sec-sa705">
                 <div class="section-header">
                     <span class="section-tag">SA 705 (Revised)</span>
                     <h2>SA 705 (Revised): Modifications to the Opinion in the Independent Auditor's Report</h2>
@@ -1097,7 +1551,21 @@
                             </ul>
                         </li>
                     </ul>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 5</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 6 ================= -->
+    <div class="book-page" id="page-6">
+        <div class="book-header">
+            <span>Inability to Obtain SAAE Due to Managem...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" data-continued-from="sec-sa705">
 
                 <div class="subsection-header">
                     🚪 Inability to Obtain SAAE Due to Management Restriction &amp; Resignation
@@ -1118,9 +1586,7 @@
                     </ol>
                 </div>
             </section>
-
-            <!-- SECTION 5: SA 706 (REVISED) EOM & OM PARAGRAPHS -->
-            <section class="notes-section" id="sec-sa706">
+<section class="notes-section" id="sec-sa706">
                 <div class="section-header">
                     <span class="section-tag">SA 706 (Revised)</span>
                     <h2>SA 706 (Revised): Emphasis of Matter (EOM) &amp; Other Matter (OM) Paragraphs</h2>
@@ -1179,7 +1645,21 @@
                         <li>Include within a separate section with the heading <strong>"Other Matter"</strong>.</li>
                         <li>Common uses: Predecessor auditor audited prior period figures (SA 710), prior period un-audited, reporting on multiple financial reporting frameworks, restrictions on report distribution.</li>
                     </ul>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 6</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 7 ================= -->
+    <div class="book-page" id="page-7">
+        <div class="book-header">
+            <span>TEST YOUR UNDERSTANDING 3: PTD Ltd Cons...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" data-continued-from="sec-sa706">
 
                 <!-- TYU 3 -->
                 <div class="accordion-item" id="sec-tyu3">
@@ -1206,8 +1686,19 @@
 
             </section>
 
-            <!-- SECTION 6: DISTINCTIONS & SA 260 / 265 -->
-            <section class="notes-section" id="sec-diff-notes">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 7</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 8 ================= -->
+    <div class="book-page" id="page-8">
+        <div class="book-header">
+            <span>Core Concepts Distinctions: Notes on Ac...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" id="sec-diff-notes">
                 <div class="section-header">
                     <span class="section-tag">Core Concepts</span>
                     <h2>Distinctions: Notes on Accounts vs Qualifications &amp; Report vs Certificate</h2>
@@ -1316,8 +1807,19 @@
                 </div>
             </section>
 
-            <!-- SECTION 7: SA 710 & SA 720 -->
-            <section class="notes-section" id="sec-sa710">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 8</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 9 ================= -->
+    <div class="book-page" id="page-9">
+        <div class="book-header">
+            <span>SA 710 &amp; SA 720 SA 710 (Comparative Inf...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" id="sec-sa710">
                 <div class="section-header">
                     <span class="section-tag">SA 710 &amp; SA 720</span>
                     <h2>SA 710 (Comparative Information) &amp; SA 720 (Other Information)</h2>
@@ -1395,7 +1897,21 @@
                             </ul>
                         </li>
                     </ol>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 9</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 10 ================= -->
+    <div class="book-page" id="page-10">
+        <div class="book-header">
+            <span>Companies Act, 2013 Duties of Auditors...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" data-continued-from="sec-sa710">
 
                 <div class="smart-card warning-box">
                     <span class="card-header-badge badge-warn-title">Responding to Uncorrected Material Misstatements in Other Information</span>
@@ -1407,9 +1923,7 @@
                 </div>
 
             </section>
-
-            <!-- SECTION 8: STATUTORY DUTIES UNDER SECTION 143 -->
-            <section class="notes-section" id="sec-sec143">
+<section class="notes-section" id="sec-sec143">
                 <div class="section-header">
                     <span class="section-tag">Companies Act, 2013</span>
                     <h2>Duties of Auditors Under Section 143 &amp; Rules</h2>
@@ -1486,7 +2000,21 @@
                         <li><span class="kw-green">(i) Internal Financial Controls (IFC):</span> Whether the company has adequate internal financial controls with reference to financial statements in place and the operating effectiveness of such controls.
                             <br><small style="color: #64748b;">(Exemptions for Private Companies: OPC, Small Company, or Private company having Turnover &lt; ₹ 50 Cr AND Aggregate Borrowings from banks/FIs/body corporate &lt; ₹ 25 Cr at any time during the financial year).</small></li>
                     </ul>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 10</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 11 ================= -->
+    <div class="book-page" id="page-11">
+        <div class="book-header">
+            <span>Section 143(12) &amp; Rule 13: Reporting on...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" data-continued-from="sec-sec143">
 
                 <div class="smart-card flow-box">
                     <span class="card-header-badge badge-flow-title">Rule 11 Prescribed Reporting Matters (Including Audit Trail)</span>
@@ -1549,8 +2077,19 @@
                 <p>The auditor of a <span class="kw-blue">public company</span> must make a statement in his report under Section 197(16) whether the managerial remuneration paid by the company to its directors is in accordance with the provisions of Section 197, whether remuneration paid to any director is in excess of the limits laid down, and give other details as prescribed.</p>
             </section>
 
-            <!-- SECTION 9: CARO, 2020 DEEP DIVE -->
-            <section class="notes-section" id="sec-caro-app">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 11</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 12 ================= -->
+    <div class="book-page" id="page-12">
+        <div class="book-header">
+            <span>CARO, 2020 Companies (Auditor’s Report)...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" id="sec-caro-app">
                 <div class="section-header">
                     <span class="section-tag">CARO, 2020</span>
                     <h2>Companies (Auditor’s Report) Order, 2020: Applicability &amp; All 21 Clauses</h2>
@@ -1579,7 +2118,8 @@
                         </li>
                     </ol>
                     <p><span class="kw-red">Crucial Rule:</span> If a private company breaches EVEN ONE of these three cumulative conditions, CARO 2020 becomes instantly applicable!</p>
-                </div>
+                </div></section>
+<section class="notes-section" data-continued-from="sec-caro-app">
 
                 <div class="subsection-header" id="sec-caro-clauses">
                     📋 In-Depth Master Breakdown of All 21 Clauses of CARO, 2020
@@ -1755,8 +2295,19 @@
 
             </section>
 
-            <!-- SECTION 10: ILLUSTRATIVE AUDIT REPORTS & FORMATS -->
-            <section class="notes-section" id="sec-illustrative">
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 12</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 13 ================= -->
+    <div class="book-page" id="page-13">
+        <div class="book-header">
+            <span>Audit Formats Illustrative Audit Report...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" id="sec-illustrative">
                 <div class="section-header">
                     <span class="section-tag">Audit Formats</span>
                     <h2>Illustrative Audit Reports &amp; Modified Opinions Formats</h2>
@@ -1794,7 +2345,21 @@
                         <p>1. As required by the Companies (Auditor’s Report) Order, 2020 (“CARO 2020”), we give in Annexure A a statement on matters specified in paragraphs 3 and 4 of the Order.<br>
                         2. As required by Section 143(3) of the Act, we report that: [Clauses a to j, Rule 11, Rule 11(g) Audit Trail, Section 197(16)].</p>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 13</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 14 ================= -->
+    <div class="book-page" id="page-14">
+        <div class="book-header">
+            <span>TYK Master Suite Test Your Knowledge (T...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" data-continued-from="sec-illustrative">
 
                 <div class="smart-card warning-box">
                     <span class="card-header-badge badge-warn-title">Format Comparisons: Modified Opinions Wording Extracts</span>
@@ -1805,9 +2370,7 @@
                     </ul>
                 </div>
             </section>
-
-            <!-- SECTION 11: TEST YOUR KNOWLEDGE (TYK 1 TO 38 SOLVED) -->
-            <section class="notes-section" id="sec-tyk">
+<section class="notes-section" id="sec-tyk">
                 <div class="section-header">
                     <span class="section-tag">TYK Master Suite</span>
                     <h2>Test Your Knowledge (TYK 1 to 38 — Comprehensive Exam-Standard Solutions)</h2>
@@ -1925,7 +2488,21 @@
                             <p>The overstatement of inventory by ₹ 2.5 crores is material (constitutes 12.5% of profit before tax). However, the misstatement is confined solely to inventory and does not render the entire financial statements misleading (not pervasive). Therefore, under SA 705, ADKS &amp; Co. LLP shall express a <span class="kw-amber">Qualified Opinion</span> using the phrase <em>"except for the effects of the matter described in the Basis for Qualified Opinion section..."</em>.</p>
                         </div>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 14</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 15 ================= -->
+    <div class="book-page" id="page-15">
+        <div class="book-header">
+            <span>TYK 7: KPI Ltd / KPI Inc. (Supplementar...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" data-continued-from="sec-tyk">
 
                 <!-- TYK 7 -->
                 <div class="accordion-item">
@@ -2090,7 +2667,21 @@
                             <p>Receipt of closure notice by State Pollution Control Board for illegal chemical effluent discharge threatens business continuity (SA 570). The auditor must evaluate legal compliance (SA 250), fines, remediation costs, and assess whether going concern assumption is appropriate or requires modification under SA 705.</p>
                         </div>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 15</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 16 ================= -->
+    <div class="book-page" id="page-16">
+        <div class="book-header">
+            <span>TYK 17: BPMR &amp; Associates (Related Part...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" data-continued-from="sec-tyk">
 
                 <!-- TYK 17 -->
                 <div class="accordion-item">
@@ -2257,7 +2848,21 @@
                             <p><strong>Conclusion:</strong> Because the capital and reserves limit of ₹ 1 Crore has been breached, KYM Pvt. Ltd. is <span class="kw-red">NOT exempt</span>. <span class="kw-blue">CARO, 2020 is strictly applicable!</span></p>
                         </div>
                     </div>
-                </div>
+                </div></section>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 16</span>
+        </div>
+    </div>
+
+    <!-- ================= PAGE 17 ================= -->
+    <div class="book-page" id="page-17">
+        <div class="book-header">
+            <span>TYK 27: Hortiko Ltd (Cold-Storage Techn...</span>
+            <span>Chapter 7: Audit Reporting &amp; CARO 2020</span>
+        </div>
+<section class="notes-section" data-continued-from="sec-tyk">
 
                 <!-- TYK 27 -->
                 <div class="accordion-item">
@@ -2452,9 +3057,7 @@
                 </div>
 
             </section>
-
-            <!-- SECTION 12: MASTER COMPARISON MATRIX -->
-            <section class="notes-section" id="sec-summary">
+<section class="notes-section" id="sec-summary">
                 <div class="section-header">
                     <span class="section-tag">Master Matrix</span>
                     <h2>Master Reporting Standards Matrix: SA 700 vs 701 vs 705 vs 706</h2>
@@ -2500,61 +3103,19 @@
                 </div>
             </section>
 
-            <!-- Bottom Chapter Navigation -->
-            <div class="chapter-nav-row">
-                <a href="completion_review.html" class="chapter-nav-btn chapter-nav-prev">
-                    ← Previous: Chapter 6 Completion and Review
-                </a>
-                <a href="specialised_areas.html" class="chapter-nav-btn chapter-nav-next">
-                    Next: Chapter 8 Specialised Areas (SA 800 Series) →
-                </a>
-            </div>
-
-        </main>
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 3: Advanced Auditing</span>
+            <span>Page 17</span>
+        </div>
     </div>
 
-    <!-- Scripts for Progress, Sidebar, Accordion & Active Jump Tracking -->
-    <script>
-        // Reading Progress Bar
-        window.addEventListener('scroll', () => {
-            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.getElementById('scroll-progress-bar').style.width = scrolled + '%';
-        });
+    <!-- Bottom Chapter Navigation Links -->
+    <div class="chapter-nav-row">
+        <a href="completion_review.html" class="chapter-nav-btn">&larr; Prev: Ch 6 Completion &amp; Review</a>
+        <a href="../../notes/audnotes.html" class="chapter-nav-btn">Audit Chapters Index</a>
+        <a href="specialised_areas.html" class="chapter-nav-btn">Next: Ch 8 Specialised Areas (SA 800/805/810) &rarr;</a>
+    </div>
 
-        // Toggle Sidebar
-        function toggleSidebar() {
-            const sidebar = document.getElementById('sidebar');
-            sidebar.classList.toggle('hidden');
-        }
-
-        // Accordion for TYU and TYK Questions
-        function toggleAccordion(header) {
-            header.classList.toggle('active');
-            const body = header.nextElementSibling;
-            body.classList.toggle('open');
-        }
-
-        // Auto-highlight active sidebar item on scroll
-        const sections = document.querySelectorAll('section[id], div[id^="sec-"]');
-        window.addEventListener('scroll', () => {
-            let current = '';
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop - 120;
-                if (pageYOffset >= sectionTop) {
-                    current = section.getAttribute('id');
-                }
-            });
-
-            document.querySelectorAll('.sidebar a').forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href') === '#' + current) {
-                    link.classList.add('active');
-                }
-            });
-        });
-    </script>
-
+    <script src="audit_book_preview.js"></script>
 </body>
 </html>
