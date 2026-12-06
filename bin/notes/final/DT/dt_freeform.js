@@ -80,6 +80,15 @@
     var panStart = { x: 0, y: 0, ox: 0, oy: 0 };
     var drawingStroke = null;
     var drawingEl = null;
+    var drawStartedAt = 0;
+    var selectedItemId = null;
+    var isErasing = false;
+    var eraserUndoPushed = false;
+    var activePointers = new Map();
+    var pinchState = null;
+    var justPinchedUntil = 0;
+    var activeNodeDragCancel = null;
+    var lastTapInfo = null;
     var searchMatches = [];
     var searchIdx = 0;
     var sigPadDrawing = false;
@@ -115,8 +124,8 @@
                     '</div>' +
                     '<div style="display:flex; align-items:center; gap:4px;" onpointerdown="event.stopPropagation()">' +
                         '<button type="button" class="pv-btn pill active" id="btnNavPin" style="height:22px; font-size:11px; padding:0 7px;" onclick="FreeformApp.toggleNavPin()">&#128204; Pinned</button>' +
-                        '<button type="button" class="pv-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="FreeformApp.setNavPreset(\'compact\')">Compact</button>' +
-                        '<button type="button" class="pv-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="FreeformApp.setNavPreset(\'wide\')">Wide</button>' +
+                        '<button type="button" class="pv-btn pv-nav-preset-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="FreeformApp.setNavPreset(\'compact\')">Compact</button>' +
+                        '<button type="button" class="pv-btn pv-nav-preset-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="FreeformApp.setNavPreset(\'wide\')">Wide</button>' +
                         '<button type="button" class="pv-btn" id="btnNavDock" style="height:22px; font-size:11px; padding:0 6px; display:none;" onclick="FreeformApp.resetNavPosition()">&#8679; Dock Top</button>' +
                         '<button type="button" class="pv-btn" id="btnNavCollapse" style="height:22px; min-width:22px; font-size:11px; padding:0 6px;" onclick="FreeformApp.toggleNavCollapse()">&#9652;</button>' +
                     '</div>' +
@@ -129,7 +138,7 @@
                         '<button type="button" class="pv-ribbon-tab" data-ribbon-tab="insert" onclick="FreeformApp.setRibbonTab(\'insert\')">Insert (Freeform)</button>' +
                         '<button type="button" class="pv-ribbon-tab" data-ribbon-tab="view" onclick="FreeformApp.setRibbonTab(\'view\')">View &amp; Board</button>' +
                     '</div>' +
-                    '<div style="display:flex; align-items:center; gap:7px; padding-bottom:4px; flex-wrap:wrap;">' +
+                    '<div class="pv-ribbon-nav-links" style="display:flex; align-items:center; gap:7px; padding-bottom:4px; flex-wrap:wrap;">' +
                         (prevChap ? '<a href="' + prevChap.file + '" class="site-nav-link">&larr; ' + prevChap.title + '</a>' : '') +
                         (nextChap ? '<a href="' + nextChap.file + '" class="site-nav-link">' + nextChap.title + ' &rarr;</a>' : '') +
                         '<span id="pvSaveStatus" style="font-size:11px; font-weight:700; color:#15803d; background:#dcfce7; border:1px solid #bbf7d0; border-radius:999px; padding:2px 8px;">&#10003; Saved locally</span>' +
@@ -319,9 +328,15 @@
             '</div>' +
 
             '<div class="ff-bottom-hud">' +
-                '<span>&#9995; Drag canvas or Space+Drag to pan &bull; Scroll to zoom</span>' +
-                '<button type="button" onclick="FreeformApp.fitChart()">Fit Whole Chart</button>' +
-                '<button type="button" onclick="FreeformApp.setZoom(1)">100%</button>' +
+                '<div class="ff-hud-zoom-group">' +
+                    '<button type="button" onclick="FreeformApp.stepZoom(-0.15)" title="Zoom Out">&minus;</button>' +
+                    '<span class="ff-hud-zoom-pct" id="ffHudZoomPct" onclick="FreeformApp.setZoom(1)" title="Reset 100%">72%</span>' +
+                    '<button type="button" onclick="FreeformApp.stepZoom(0.15)" title="Zoom In">+</button>' +
+                '</div>' +
+                '<button type="button" onclick="FreeformApp.fitChart()" title="Fit Whole Chapter Chart">Fit</button>' +
+                '<button type="button" id="ffHudModeBtn" onclick="FreeformApp.toggleTouchReadPan()" title="Toggle Pan / Read Mode">Read</button>' +
+                '<button type="button" id="ffHudDeleteSel" class="ff-hud-danger" style="display:none;" onclick="FreeformApp.deleteSelectedInk()" title="Delete Selected Stroke/Shape">&#128465; Del</button>' +
+                '<span class="ff-hud-hint" id="ffHudHint">&#9995; Drag to pan &bull; Pinch or Scroll to zoom</span>' +
             '</div>' +
 
             '<div class="pv-magnifier-lens" id="pvMagnifierLens"><div class="pv-magnifier-stage" id="pvMagnifierStage"></div><div class="pv-magnifier-badge">2.0x</div></div>' +
@@ -475,6 +490,8 @@
         var pct = Math.round(state.zoom * 100) + '%';
         var zLbl = document.getElementById('ffZoomLabel');
         if (zLbl) zLbl.textContent = pct;
+        var hLbl = document.getElementById('ffHudZoomPct');
+        if (hLbl) hLbl.textContent = pct;
         var mLbl = document.getElementById('ffMiniPct');
         if (mLbl) mLbl.textContent = pct;
         updateMinimapViewbox();
@@ -500,18 +517,18 @@
             minX = Math.min(minX, x); minY = Math.min(minY, y);
             maxX = Math.max(maxX, x + el.offsetWidth); maxY = Math.max(maxY, y + el.offsetHeight);
         });
-        var cw = Math.max(400, maxX - minX + 120), ch = Math.max(300, maxY - minY + 120);
+        var cw = Math.max(400, maxX - minX + 100), ch = Math.max(300, maxY - minY + 100);
         var vw = vp.clientWidth || window.innerWidth, vh = vp.clientHeight || (window.innerHeight - 120);
-        var z = Math.max(0.20, Math.round(Math.min(vw / cw, vh / ch, 0.92) * 100) / 100);
+        var z = Math.max(0.12, Math.round(Math.min(vw / cw, vh / ch, 0.96) * 100) / 100);
         state.zoom = z;
         state.panX = Math.round((vw - (maxX - minX) * z) / 2 - minX * z);
-        state.panY = Math.round(24 - minY * z);
+        state.panY = Math.round(20 - minY * z);
         applyViewportTransform();
         scheduleSave();
     }
 
     function setZoom(z, pivotClientX, pivotClientY) {
-        z = Math.max(0.18, Math.min(2.4, z));
+        z = Math.max(0.12, Math.min(3.0, z));
         var vp = document.getElementById('ffViewport');
         if (!vp) return;
         var rect = vp.getBoundingClientRect();
@@ -531,14 +548,22 @@
         var el = nodeId === 'root' ? document.getElementById('ffRootNode') : document.getElementById(nodeId);
         var vp = document.getElementById('ffViewport');
         if (!el || !vp) return;
-        var tz = nodeId === 'root' ? 0.90 : 1.0;
+        var vw = vp.clientWidth || window.innerWidth;
+        var vh = vp.clientHeight || (window.innerHeight - 100);
+        var desired = nodeId === 'root' ? 0.90 : 1.0;
+        var fitW = (vw - 24) / Math.max(200, el.offsetWidth || 620);
+        var tz = Math.round(Math.max(0.18, Math.min(desired, fitW)) * 100) / 100;
         var x = parseFloat(el.style.left) || 0, y = parseFloat(el.style.top) || 0;
         state.zoom = tz;
-        state.panX = Math.round((vp.clientWidth - el.offsetWidth * tz) / 2 - x * tz);
-        state.panY = Math.round(32 - y * tz);
+        state.panX = Math.round((vw - el.offsetWidth * tz) / 2 - x * tz);
+        var scaledH = el.offsetHeight * tz;
+        state.panY = scaledH < vh - 40
+            ? Math.round(Math.max(20, Math.min(36, (vh - scaledH) / 2)) - y * tz)
+            : Math.round(20 - y * tz);
         applyViewportTransform();
         el.classList.add('ff-search-hit');
         setTimeout(function () { el.classList.remove('ff-search-hit'); }, 950);
+        if (window.innerWidth <= 900 && state.sidebarOpen) toggleSidebar(false);
     }
 
     function syncViewportTop() {
@@ -552,22 +577,39 @@
     function wireNodeDragging() {
         document.querySelectorAll('#ffRootNode, #ffFlowBanner, .ff-chart-node').forEach(function (box) {
             var handle = box.querySelector('.ff-node-header') || box;
+            var isWholeCard = (box.id === 'ffRootNode' || box.id === 'ffFlowBanner');
             handle.addEventListener('pointerdown', function (e) {
-                if (!state.nodesUnlocked || isInkTool(state.tool) || state.tool === 'read' || e.target.closest('button, a, select, input')) return;
+                if (!state.nodesUnlocked || isInkTool(state.tool) || state.tool === 'read' || state.tool === 'eraser' || e.target.closest('button, a, select, input')) return;
+                if (isWholeCard && state.tool !== 'select' && !e.altKey) return;
                 if (state.tool !== 'pan' && state.tool !== 'select') return;
+                if (activePointers.size > 1 || pinchState || Date.now() < justPinchedUntil) return;
                 e.stopPropagation();
+                var dragPid = e.pointerId;
                 var sx = e.clientX, sy = e.clientY, ox = parseFloat(box.style.left) || 0, oy = parseFloat(box.style.top) || 0, moved = false;
+                function cleanup() {
+                    window.removeEventListener('pointermove', onMove);
+                    window.removeEventListener('pointerup', onUp);
+                    window.removeEventListener('pointercancel', onUp);
+                    if (activeNodeDragCancel === cancelDrag) activeNodeDragCancel = null;
+                }
+                function cancelDrag() {
+                    cleanup();
+                    if (moved) { box.style.left = ox + 'px'; box.style.top = oy + 'px'; drawConnectors(); }
+                }
+                activeNodeDragCancel = cancelDrag;
                 function onMove(ev) {
+                    if (ev.pointerId !== dragPid) return;
+                    if (activePointers.size > 1 || pinchState) { cancelDrag(); return; }
                     var dx = (ev.clientX - sx) / state.zoom, dy = (ev.clientY - sy) / state.zoom;
-                    if (!moved && Math.hypot(dx, dy) < 4) return;
+                    if (!moved && Math.hypot(ev.clientX - sx, ev.clientY - sy) < 6) return;
                     moved = true;
                     box.style.left = Math.max(20, snapVal(ox + dx)) + 'px';
                     box.style.top = Math.max(20, snapVal(oy + dy)) + 'px';
                     drawConnectors();
                 }
-                function onUp() {
-                    window.removeEventListener('pointermove', onMove);
-                    window.removeEventListener('pointerup', onUp);
+                function onUp(ev) {
+                    if (ev && ev.pointerId !== undefined && ev.pointerId !== dragPid) return;
+                    cleanup();
                     if (moved) {
                         state.nodePos[box.id] = { x: parseFloat(box.style.left), y: parseFloat(box.style.top) };
                         updateWorldBounds(); drawConnectors(); scheduleSave();
@@ -575,6 +617,7 @@
                 }
                 window.addEventListener('pointermove', onMove);
                 window.addEventListener('pointerup', onUp);
+                window.addEventListener('pointercancel', onUp);
             });
         });
     }
@@ -628,22 +671,64 @@
         }
         if (el) {
             el.setAttribute('data-item-id', item.id);
+            el.style.cursor = state.tool === 'eraser' || state.tool === 'select' ? 'pointer' : 'inherit';
+            if (selectedItemId === item.id) el.classList.add('ff-selected-ink');
             el.addEventListener('pointerdown', function (ev) {
+                if (activePointers.size > 1 || pinchState) return;
                 if (state.tool === 'eraser') {
-                    ev.stopPropagation(); pushUndo();
+                    ev.stopPropagation(); pushUndo(); eraserUndoPushed = true; isErasing = true;
                     state.items = state.items.filter(function (x) { return x.id !== item.id; });
                     renderAllInkItems(); scheduleSave();
+                } else if (state.tool === 'select') {
+                    ev.stopPropagation();
+                    selectedItemId = (selectedItemId === item.id) ? null : item.id;
+                    renderAllInkItems(); updateSelectionUI();
                 }
             });
             el.addEventListener('dblclick', function (ev) {
                 if (state.tool === 'select') {
                     ev.stopPropagation(); pushUndo();
                     state.items = state.items.filter(function (x) { return x.id !== item.id; });
-                    renderAllInkItems(); scheduleSave();
+                    if (selectedItemId === item.id) selectedItemId = null;
+                    renderAllInkItems(); updateSelectionUI(); scheduleSave();
                 }
             });
         }
         return el;
+    }
+
+    function updateSelectionUI() {
+        var delBtn = document.getElementById('ffHudDeleteSel');
+        if (delBtn) delBtn.style.display = (selectedItemId && state.tool === 'select') ? 'inline-flex' : 'none';
+    }
+    function deleteSelectedInk() {
+        if (!selectedItemId) return;
+        pushUndo();
+        state.items = state.items.filter(function (x) { return x.id !== selectedItemId; });
+        selectedItemId = null;
+        renderAllInkItems(); updateSelectionUI(); scheduleSave();
+    }
+    function eraseAtPoint(clientX, clientY) {
+        var svg = document.getElementById('ffSvgInkLayer');
+        if (!svg) return false;
+        var hitId = null;
+        var el = document.elementFromPoint(clientX, clientY);
+        if (el && el.getAttribute) hitId = el.getAttribute('data-item-id');
+        if (!hitId) {
+            var tol = 14, children = svg.querySelectorAll('[data-item-id]');
+            for (var i = children.length - 1; i >= 0; i--) {
+                var r = children[i].getBoundingClientRect();
+                if (clientX >= r.left - tol && clientX <= r.right + tol && clientY >= r.top - tol && clientY <= r.bottom + tol) {
+                    hitId = children[i].getAttribute('data-item-id'); break;
+                }
+            }
+        }
+        if (!hitId) return false;
+        if (!eraserUndoPushed) { pushUndo(); eraserUndoPushed = true; }
+        state.items = state.items.filter(function (x) { return x.id !== hitId; });
+        if (selectedItemId === hitId) { selectedItemId = null; updateSelectionUI(); }
+        renderAllInkItems(); scheduleSave();
+        return true;
     }
 
     function renderWidgets() {
@@ -659,11 +744,13 @@
                 el.style.width = (w.w || 220) + 'px'; el.style.height = (w.h || 160) + 'px';
                 el.style.background = w.color || '#fef08a';
                 el.innerHTML = '<div class="ff-sticky-head"><span>&#128221; Note</span><button type="button" class="ff-sticky-del">&times;</button></div>' +
-                    '<textarea class="ff-sticky-body" placeholder="Type reminder...">' + escHtml(w.text || '') + '</textarea>';
+                    '<textarea class="ff-sticky-body" placeholder="Type reminder...">' + escHtml(w.text || '') + '</textarea>' +
+                    '<div class="ff-sticky-resize" title="Drag corner to resize"></div>';
                 var ta = el.querySelector('textarea');
                 ta.addEventListener('input', function () { w.text = ta.value; scheduleSave(); refreshNotesSidebar(); });
                 el.querySelector('.ff-sticky-del').addEventListener('click', function () { deleteWidget(w.id); });
                 makeWidgetDraggable(el, el.querySelector('.ff-sticky-head'), w);
+                makeStickyResizable(el, el.querySelector('.ff-sticky-resize'), w);
                 el.addEventListener('mouseup', function () { w.w = el.offsetWidth; w.h = el.offsetHeight; scheduleSave(); });
             } else if (w.kind === 'textbox') {
                 el = document.createElement('div');
@@ -694,18 +781,54 @@
         refreshNotesSidebar();
     }
 
+    function makeStickyResizable(el, grip, w) {
+        if (!grip) return;
+        grip.addEventListener('pointerdown', function (e) {
+            if (activePointers.size > 1 || pinchState) return;
+            e.stopPropagation(); e.preventDefault();
+            var rPid = e.pointerId, sx = e.clientX, sy = e.clientY, sw = el.offsetWidth || w.w || 220, sh = el.offsetHeight || w.h || 165;
+            try { grip.setPointerCapture(rPid); } catch (err) {}
+            function onMove(ev) {
+                if (ev.pointerId !== rPid) return;
+                w.w = Math.max(170, Math.round(sw + (ev.clientX - sx) / state.zoom));
+                w.h = Math.max(130, Math.round(sh + (ev.clientY - sy) / state.zoom));
+                el.style.width = w.w + 'px'; el.style.height = w.h + 'px';
+            }
+            function onUp(ev) {
+                if (ev && ev.pointerId !== rPid) return;
+                grip.removeEventListener('pointermove', onMove); grip.removeEventListener('pointerup', onUp); grip.removeEventListener('pointercancel', onUp);
+                scheduleSave();
+            }
+            grip.addEventListener('pointermove', onMove); grip.addEventListener('pointerup', onUp); grip.addEventListener('pointercancel', onUp);
+        });
+    }
+
     function makeWidgetDraggable(el, handle, w) {
         handle.addEventListener('pointerdown', function (e) {
-            if (e.target.tagName === 'BUTTON' || e.target.tagName === 'TEXTAREA') return;
+            if (e.target.tagName === 'BUTTON' || e.target.tagName === 'TEXTAREA' || e.target.classList.contains('ff-sticky-resize')) return;
+            if (activePointers.size > 1 || pinchState || Date.now() < justPinchedUntil) return;
             e.stopPropagation();
-            var sx = e.clientX, sy = e.clientY, ox = w.x, oy = w.y;
+            var dPid = e.pointerId, sx = e.clientX, sy = e.clientY, ox = w.x, oy = w.y, moved = false, tapStartAt = Date.now();
             function onMove(ev) {
+                if (ev.pointerId !== dPid) return;
+                if (activePointers.size > 1 || pinchState) { onUp(ev); return; }
+                if (!moved && Math.hypot(ev.clientX - sx, ev.clientY - sy) < 4) return;
+                moved = true;
                 w.x = snapVal(ox + (ev.clientX - sx) / state.zoom);
                 w.y = snapVal(oy + (ev.clientY - sy) / state.zoom);
                 el.style.left = w.x + 'px'; el.style.top = w.y + 'px';
             }
-            function onUp() { window.removeEventListener('pointermove', onMove); window.removeEventListener('pointerup', onUp); scheduleSave(); }
-            window.addEventListener('pointermove', onMove); window.addEventListener('pointerup', onUp);
+            function onUp(ev) {
+                if (ev && ev.pointerId !== dPid) return;
+                window.removeEventListener('pointermove', onMove); window.removeEventListener('pointerup', onUp); window.removeEventListener('pointercancel', onUp);
+                if (moved) scheduleSave();
+                else if ((w.kind === 'stamp' || w.kind === 'signature') && Date.now() - tapStartAt < 260) {
+                    if (state.tool === 'eraser') deleteWidget(w.id);
+                    else if (handle._lastTapAt && Date.now() - handle._lastTapAt < 320) { handle._lastTapAt = 0; deleteWidget(w.id); }
+                    else handle._lastTapAt = Date.now();
+                }
+            }
+            window.addEventListener('pointermove', onMove); window.addEventListener('pointerup', onUp); window.addEventListener('pointercancel', onUp);
         });
     }
 
@@ -724,23 +847,115 @@
     function redo() { if (!state.redoStack.length) return; state.undoStack.push(snapshot()); var n = JSON.parse(state.redoStack.pop()); state.items = n.items || []; state.widgets = n.widgets || []; renderAllInkItems(); renderWidgets(); scheduleSave(); }
     function updateUndoRedoBtns() { var u = document.getElementById('btnUndo'), r = document.getElementById('btnRedo'); if (u) u.disabled = !state.undoStack.length; if (r) r.disabled = !state.redoStack.length; }
 
+    function getPinchMetrics() {
+        var pts = []; activePointers.forEach(function (v) { pts.push(v); });
+        if (pts.length < 2) return null;
+        var a = pts[0], b = pts[1];
+        return { dist: Math.max(12, Math.hypot(b.x - a.x, b.y - a.y)), midX: (a.x + b.x) / 2, midY: (a.y + b.y) / 2 };
+    }
+    function cancelOngoingSingleInteractionsForPinch() {
+        var vp = document.getElementById('ffViewport');
+        isPanning = false; isErasing = false; eraserUndoPushed = false;
+        if (vp) vp.classList.remove('is-panning');
+        if (activeNodeDragCancel) activeNodeDragCancel();
+        if (drawingStroke) {
+            if (drawingEl && drawingEl.parentNode) drawingEl.parentNode.removeChild(drawingEl);
+            if ((!drawingStroke.pts || drawingStroke.pts.length < 6 || Date.now() - drawStartedAt < 280) && state.undoStack.length) {
+                state.undoStack.pop(); updateUndoRedoBtns();
+            } else {
+                delete drawingStroke.pts; delete drawingStroke.sx; delete drawingStroke.sy;
+                state.items.push(drawingStroke); renderAllInkItems(); scheduleSave();
+            }
+            drawingStroke = null; drawingEl = null;
+        }
+    }
+
     function wireViewportEvents() {
         var vp = document.getElementById('ffViewport'), svg = document.getElementById('ffSvgInkLayer');
         if (!vp || !svg) return;
         vp.addEventListener('wheel', function (e) {
             e.preventDefault();
-            if (e.ctrlKey || e.metaKey || Math.abs(e.deltaY) >= 4) setZoom(Math.round(state.zoom * (e.deltaY < 0 ? 1.09 : 0.92) * 100) / 100, e.clientX, e.clientY);
+            if (e.ctrlKey || e.metaKey || Math.abs(e.deltaY) >= 2) setZoom(Math.round(state.zoom * (e.deltaY < 0 ? 1.09 : 0.92) * 100) / 100, e.clientX, e.clientY);
         }, { passive: false });
 
+        ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (evtName) {
+            vp.addEventListener(evtName, function (e) { e.preventDefault(); }, { passive: false });
+        });
+
         vp.addEventListener('pointerdown', function (e) {
+            if (e.button === 2) return;
+            activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY, startX: e.clientX, startY: e.clientY, startAt: Date.now(), type: e.pointerType });
+            if (activePointers.size >= 2) {
+                cancelOngoingSingleInteractionsForPinch();
+                pinchState = getPinchMetrics();
+            }
+        }, true);
+
+        window.addEventListener('pointermove', function (e) {
+            if (!activePointers.has(e.pointerId)) return;
+            var prev = activePointers.get(e.pointerId);
+            prev.x = e.clientX; prev.y = e.clientY;
+            if (activePointers.size >= 2 && pinchState) {
+                var m = getPinchMetrics(); if (!m) return;
+                var rect = vp.getBoundingClientRect(), oldZoom = state.zoom;
+                var newZoom = Math.max(0.12, Math.min(3.0, oldZoom * (m.dist / pinchState.dist)));
+                var wx = (pinchState.midX - rect.left - state.panX) / oldZoom;
+                var wy = (pinchState.midY - rect.top - state.panY) / oldZoom;
+                state.zoom = newZoom;
+                state.panX = (m.midX - rect.left) - wx * newZoom;
+                state.panY = (m.midY - rect.top) - wy * newZoom;
+                pinchState = m; applyViewportTransform();
+            }
+        }, true);
+
+        function onCapturePointerEnd(e) {
+            var info = activePointers.get(e.pointerId);
+            activePointers.delete(e.pointerId);
+            if (pinchState && activePointers.size < 2) {
+                pinchState = null; justPinchedUntil = Date.now() + 200;
+                state.zoom = Math.round(state.zoom * 100) / 100;
+                applyViewportTransform(); scheduleSave();
+                if (activePointers.size === 1 && state.tool === 'pan') {
+                    var rem = activePointers.values().next().value;
+                    if (rem) { isPanning = true; vp.classList.add('is-panning'); panStart = { x: rem.x, y: rem.y, ox: state.panX, oy: state.panY }; }
+                }
+                return;
+            }
+            if (info && e.type === 'pointerup' && activePointers.size === 0 && Date.now() >= justPinchedUntil &&
+                (state.tool === 'pan' || state.tool === 'read') && Date.now() - info.startAt < 280 &&
+                Math.hypot(e.clientX - info.startX, e.clientY - info.startY) < 12 &&
+                !e.target.closest('button, a, select, input, textarea, [contenteditable], .ff-sticky-item, .ff-textbox-item, .ff-stamp-item')) {
+                var now = Date.now();
+                if (lastTapInfo && (now - lastTapInfo.time) < 320 && Math.hypot(e.clientX - lastTapInfo.x, e.clientY - lastTapInfo.y) < 34) {
+                    lastTapInfo = null;
+                    var hitNode = e.target.closest('.ff-chart-node'), hitRoot = e.target.closest('#ffRootNode');
+                    if (hitNode) {
+                        var vw = vp.clientWidth || window.innerWidth;
+                        var targetZ = Math.max(0.18, Math.min(1.0, (vw - 24) / Math.max(200, hitNode.offsetWidth || 620)));
+                        if (Math.abs(state.zoom - targetZ) < 0.12 && state.zoom > 0.45) fitChart(); else focusNode(hitNode.id);
+                    } else if (hitRoot) focusNode('root');
+                    else { if (state.zoom < 0.72) setZoom(1.0, e.clientX, e.clientY); else fitChart(); }
+                } else lastTapInfo = { time: now, x: e.clientX, y: e.clientY };
+            }
+        }
+        window.addEventListener('pointerup', onCapturePointerEnd, true);
+        window.addEventListener('pointercancel', onCapturePointerEnd, true);
+
+        vp.addEventListener('pointerdown', function (e) {
+            if (e.button === 2 || activePointers.size >= 2 || pinchState || Date.now() < justPinchedUntil) return;
+            if (magActive && e.pointerType === 'touch') updateMagnifierAt(e.clientX, e.clientY);
+            if (state.tool === 'eraser') {
+                isErasing = true; eraserUndoPushed = false; eraseAtPoint(e.clientX, e.clientY);
+                try { vp.setPointerCapture(e.pointerId); } catch (err) {} return;
+            }
             var wantPan = (e.button === 1 || spaceHeld || (state.tool === 'pan' && !e.target.closest('.ff-sticky-item, .ff-textbox-item, .ff-stamp-item')));
             if (wantPan) {
                 isPanning = true; vp.classList.add('is-panning');
                 panStart = { x: e.clientX, y: e.clientY, ox: state.panX, oy: state.panY };
-                vp.setPointerCapture(e.pointerId); return;
+                try { vp.setPointerCapture(e.pointerId); } catch (err) {} return;
             }
             if (isInkTool(state.tool)) {
-                var pt = clientToWorld(e.clientX, e.clientY); pushUndo();
+                var pt = clientToWorld(e.clientX, e.clientY); drawStartedAt = Date.now(); pushUndo();
                 var w = state.tool === 'highlighter' ? 16 : (state.tool === 'pencil' ? 2 : Number(state.strokeWidth || 3));
                 var op = state.tool === 'highlighter' ? 0.38 : Number(state.opacity || 1);
                 var col = state.tool === 'highlighter' && state.color === '#111111' ? '#fde047' : state.color;
@@ -755,15 +970,17 @@
                     drawingStroke = { id: uid(), type: state.tool, sx: pt.x, sy: pt.y, x: pt.x, y: pt.y, w: 1, h: 1, color: col, width: Math.max(2, w), opacity: op };
                     drawingEl = createSvgEl('rect', { x: pt.x, y: pt.y, width: 1, height: 1, stroke: col, 'stroke-width': drawingStroke.width, fill: col, 'fill-opacity': 0.12 });
                 }
-                svg.appendChild(drawingEl); vp.setPointerCapture(e.pointerId);
+                svg.appendChild(drawingEl); try { vp.setPointerCapture(e.pointerId); } catch (err) {}
             }
         });
 
         vp.addEventListener('pointermove', function (e) {
+            if (activePointers.size >= 2 || pinchState) return;
+            if (isErasing && state.tool === 'eraser') { eraseAtPoint(e.clientX, e.clientY); return; }
             if (isPanning) { state.panX = panStart.ox + (e.clientX - panStart.x); state.panY = panStart.oy + (e.clientY - panStart.y); applyViewportTransform(); return; }
             if (!drawingStroke || !drawingEl) return;
             var pt = clientToWorld(e.clientX, e.clientY);
-            if (drawingStroke.type === 'path') { drawingStroke.d += ' L ' + pt.x.toFixed(1) + ' ' + pt.y.toFixed(1); drawingEl.setAttribute('d', drawingStroke.d); }
+            if (drawingStroke.type === 'path') { drawingStroke.pts.push([pt.x, pt.y]); drawingStroke.d += ' L ' + pt.x.toFixed(1) + ' ' + pt.y.toFixed(1); drawingEl.setAttribute('d', drawingStroke.d); }
             else if (drawingStroke.type === 'arrow' || drawingStroke.type === 'line') { drawingStroke.x2 = pt.x; drawingStroke.y2 = pt.y; drawingEl.setAttribute('x2', pt.x.toFixed(1)); drawingEl.setAttribute('y2', pt.y.toFixed(1)); }
             else {
                 drawingStroke.x = Math.min(drawingStroke.sx, pt.x); drawingStroke.y = Math.min(drawingStroke.sy, pt.y);
@@ -774,6 +991,7 @@
         });
 
         function finishPointer() {
+            if (isErasing) { isErasing = false; eraserUndoPushed = false; }
             if (isPanning) { isPanning = false; vp.classList.remove('is-panning'); scheduleSave(); }
             if (drawingStroke) {
                 if (drawingEl && drawingEl.parentNode) drawingEl.parentNode.removeChild(drawingEl);
@@ -810,13 +1028,18 @@
         updateMinimapViewbox();
         if (!stage.dataset.wired) {
             stage.dataset.wired = '1';
-            stage.addEventListener('click', function (e) {
-                var r = stage.getBoundingClientRect(), vp = document.getElementById('ffViewport');
-                var wx = ((e.clientX - r.left) / (stage.clientWidth || 210)) * state.worldW;
-                var wy = ((e.clientY - r.top) / (stage.clientHeight || 145)) * state.worldH;
+            var scrubbing = false, scrubPid = null;
+            function panFromMiniEvent(e) {
+                var r = stage.getBoundingClientRect(), vp = document.getElementById('ffViewport'); if (!vp) return;
+                var wx = Math.max(0, Math.min(state.worldW, ((e.clientX - r.left) / (stage.clientWidth || 210)) * state.worldW));
+                var wy = Math.max(0, Math.min(state.worldH, ((e.clientY - r.top) / (stage.clientHeight || 145)) * state.worldH));
                 state.panX = (vp.clientWidth / 2) - wx * state.zoom; state.panY = (vp.clientHeight / 2) - wy * state.zoom;
                 applyViewportTransform();
-            });
+            }
+            stage.addEventListener('pointerdown', function (e) { e.stopPropagation(); scrubbing = true; scrubPid = e.pointerId; try { stage.setPointerCapture(e.pointerId); } catch (err) {} panFromMiniEvent(e); });
+            stage.addEventListener('pointermove', function (e) { if (scrubbing && e.pointerId === scrubPid) panFromMiniEvent(e); });
+            function endScrub(e) { if (!scrubbing || (e && e.pointerId !== scrubPid)) return; scrubbing = false; scrubPid = null; scheduleSave(); }
+            stage.addEventListener('pointerup', endScrub); stage.addEventListener('pointercancel', endScrub);
         }
     }
 
@@ -840,9 +1063,22 @@
 
     function setTool(t) {
         state.tool = t;
+        if (t !== 'select') selectedItemId = null;
         document.querySelectorAll('#pvToolbar [data-tool]').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-tool') === t); });
-        updateViewportModeClass();
+        var modeBtn = document.getElementById('ffHudModeBtn'), hintEl = document.getElementById('ffHudHint');
+        if (modeBtn) {
+            if (t === 'read') { modeBtn.textContent = 'Pan Mode'; modeBtn.classList.add('ff-hud-active'); }
+            else { modeBtn.textContent = 'Read'; modeBtn.classList.remove('ff-hud-active'); }
+        }
+        if (hintEl) {
+            if (t === 'read') hintEl.innerHTML = 'Read Mode &bull; 2-finger Pinch/Pan &bull; Long-press text to copy';
+            else if (isInkTool(t)) hintEl.innerHTML = 'Draw with 1 finger/stylus &bull; 2-finger Pinch/Pan';
+            else if (t === 'eraser') hintEl.innerHTML = 'Swipe across ink to erase &bull; 2-finger Pinch/Pan';
+            else hintEl.innerHTML = '&#9995; Drag to pan &bull; Pinch or Scroll to zoom';
+        }
+        updateViewportModeClass(); renderAllInkItems(); updateSelectionUI();
     }
+    function toggleTouchReadPan() { setTool(state.tool === 'read' ? 'pan' : 'read'); }
     function setRibbonTab(tab) {
         state.ribbonTab = tab;
         document.querySelectorAll('.pv-ribbon-tab').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-ribbon-tab') === tab); });
@@ -916,11 +1152,12 @@
         if (!tb || !grip) return;
         grip.addEventListener('pointerdown', function (e) {
             if (e.target.closest('button')) return;
-            var r = tb.getBoundingClientRect(), sx = e.clientX, sy = e.clientY;
+            if (window.innerWidth <= 680 && !state.navFloating) return;
+            var r = tb.getBoundingClientRect(), sx = e.clientX, sy = e.clientY, gPid = e.pointerId;
             state.navFloating = true; state.navRect = { left: r.left, top: r.top, width: r.width }; applyNavUI();
-            function onMove(ev) { state.navRect.left = Math.max(4, Math.min(window.innerWidth - 180, r.left + (ev.clientX - sx))); state.navRect.top = Math.max(4, Math.min(window.innerHeight - 60, r.top + (ev.clientY - sy))); applyNavUI(); }
-            function onUp() { window.removeEventListener('pointermove', onMove); window.removeEventListener('pointerup', onUp); scheduleSave(); }
-            window.addEventListener('pointermove', onMove); window.addEventListener('pointerup', onUp);
+            function onMove(ev) { if (ev.pointerId !== gPid) return; state.navRect.left = Math.max(4, Math.min(window.innerWidth - 180, r.left + (ev.clientX - sx))); state.navRect.top = Math.max(4, Math.min(window.innerHeight - 60, r.top + (ev.clientY - sy))); applyNavUI(); }
+            function onUp(ev) { if (ev && ev.pointerId !== gPid) return; window.removeEventListener('pointermove', onMove); window.removeEventListener('pointerup', onUp); window.removeEventListener('pointercancel', onUp); scheduleSave(); }
+            window.addEventListener('pointermove', onMove); window.addEventListener('pointerup', onUp); window.addEventListener('pointercancel', onUp);
         });
         grip.addEventListener('dblclick', function () { resetNavPosition(); });
         tb.querySelectorAll('.pv-nav-resize-handle').forEach(function (h) {
@@ -950,13 +1187,16 @@
             if (stage && world) { stage.innerHTML = ''; var clone = world.cloneNode(true); clone.id = 'ffWorldMag'; clone.style.transform = 'none'; stage.appendChild(clone); }
         }
     }
-    window.addEventListener('pointermove', function (e) {
-        if (!magActive) return;
+    function updateMagnifierAt(clientX, clientY) {
         var lens = document.getElementById('pvMagnifierLens'), stage = document.getElementById('pvMagnifierStage');
         if (!lens || !stage) return;
-        var r = 105; lens.style.left = (e.clientX - r) + 'px'; lens.style.top = (e.clientY - r) + 'px';
-        var pt = clientToWorld(e.clientX, e.clientY);
+        var r = (lens.offsetWidth || 210) / 2; lens.style.left = (clientX - r) + 'px'; lens.style.top = (clientY - r) + 'px';
+        var pt = clientToWorld(clientX, clientY);
         stage.style.transform = 'scale(2) translate(' + (r / 2 - pt.x) + 'px, ' + (r / 2 - pt.y) + 'px)';
+    }
+    window.addEventListener('pointermove', function (e) {
+        if (!magActive) return;
+        updateMagnifierAt(e.clientX, e.clientY);
     });
 
     function openSignatureModal() { document.getElementById('pvSigModal').classList.add('open'); wireSigPad(); renderSavedSigs(); }
@@ -965,9 +1205,14 @@
         var pad = document.getElementById('pvSigPad'); if (!pad || pad.dataset.wired) return;
         pad.dataset.wired = '1'; var ctx = pad.getContext('2d');
         ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 2.6; ctx.lineCap = 'round';
-        pad.addEventListener('pointerdown', function (e) { sigPadDrawing = true; sigPadEmpty = false; var r = pad.getBoundingClientRect(); ctx.beginPath(); ctx.moveTo(e.clientX - r.left, e.clientY - r.top); });
-        pad.addEventListener('pointermove', function (e) { if (!sigPadDrawing) return; var r = pad.getBoundingClientRect(); ctx.lineTo(e.clientX - r.left, e.clientY - r.top); ctx.stroke(); });
-        pad.addEventListener('pointerup', function () { sigPadDrawing = false; });
+        function sigPt(e) {
+            var r = pad.getBoundingClientRect();
+            return { x: (e.clientX - r.left) * (pad.width / Math.max(1, r.width)), y: (e.clientY - r.top) * (pad.height / Math.max(1, r.height)) };
+        }
+        pad.addEventListener('pointerdown', function (e) { sigPadDrawing = true; sigPadEmpty = false; try { pad.setPointerCapture(e.pointerId); } catch (err) {} var p = sigPt(e); ctx.beginPath(); ctx.moveTo(p.x, p.y); });
+        pad.addEventListener('pointermove', function (e) { if (!sigPadDrawing) return; var p = sigPt(e); ctx.lineTo(p.x, p.y); ctx.stroke(); });
+        function endSig() { sigPadDrawing = false; }
+        pad.addEventListener('pointerup', endSig); pad.addEventListener('pointercancel', endSig);
     }
     function clearSigPad() { var pad = document.getElementById('pvSigPad'); pad.getContext('2d').clearRect(0, 0, pad.width, pad.height); sigPadEmpty = true; }
     function saveAndInsertSig() {
@@ -1047,12 +1292,15 @@
             applyNavUI(); setBgMode(state.bgMode); layoutDefaultNodes(false);
             wireNodeDragging(); wireViewportEvents(); renderAllInkItems(); renderWidgets();
             if (hadSaved) applyViewportTransform(); else fitChart();
-            window.addEventListener('resize', function () { syncViewportTop(); updateMinimapViewbox(); });
+            function onViewportChange() { syncViewportTop(); updateMinimapViewbox(); }
+            window.addEventListener('resize', onViewportChange);
+            window.addEventListener('orientationchange', function () { setTimeout(onViewportChange, 120); });
+            if (window.visualViewport) window.visualViewport.addEventListener('resize', onViewportChange);
         });
     }
 
     window.FreeformApp = {
-        setRibbonTab: setRibbonTab, setTool: setTool, setBgMode: setBgMode,
+        setRibbonTab: setRibbonTab, setTool: setTool, toggleTouchReadPan: toggleTouchReadPan, deleteSelectedInk: deleteSelectedInk, setBgMode: setBgMode,
         setStrokeWidth: function (v) { state.strokeWidth = Number(v); },
         setOpacity: function (v) { state.opacity = Number(v) / 100; },
         stepZoom: stepZoom, setZoom: setZoom, fitChart: fitChart, focusNode: focusNode, panToPoint: panToPoint,
