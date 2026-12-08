@@ -975,7 +975,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     generateExamData();
     renderBookPages();
-    window.addEventListener('resize', debounce(() => { renderBookPages(); }, 300));
+    window.addEventListener('resize', debounce(() => { if (!examCompleted) renderBookPages(); }, 300));
 });
 
 function calculateMcqScore() {
@@ -1300,9 +1300,9 @@ function selectOption(el) {
     userAnswersMap[qid] = optIdx;
 }
 
-function finishExam() {
+function finishExam(skipConfirm = false) {
     if (examCompleted) return;
-    if (!confirm("Are you sure you want to conclude the exam? Once submitted, your answers will be locked and complete solutions will be revealed.")) {
+    if (!skipConfirm && !confirm("Are you sure you want to conclude the exam? Once submitted, your answers will be locked and complete solutions will be revealed.")) {
         return;
     }
     examCompleted = true;
@@ -1312,6 +1312,34 @@ function finishExam() {
         timerDiv.innerText = "SUBMITTED";
         timerDiv.classList.remove("timer-warning");
     }
+
+    const totalPoolMarks = selectedDescriptive.reduce(
+        (sum, group) => sum + (group.parts || []).reduce((s, p) => s + Number(p.assignedMarks || p.marks || 0), 0),
+        0
+    );
+
+    if (typeof renderAfmReviewMode === 'function') {
+        renderAfmReviewMode({
+            examTitle: `Custom Mock Examination (${activeChapters.length} Chapters)`,
+            examSubtitle: "CA Final Paper 2: Advanced Financial Management",
+            examDate: getCurrentExamDate(),
+            totalPaperAttemptMarks: 100,
+            part1TotalMarks: 30,
+            part2AttemptMarks: 70,
+            part2PoolMarks: totalPoolMarks || 84,
+            selectedMCQs: selectedMCQs,
+            selectedDescriptive: selectedDescriptive,
+            userAnswersMap: userAnswersMap,
+            activeChapters: activeChapters,
+            actions: [
+                { label: "Print / Save PDF", variant: "outline", onClick: () => window.print() },
+                { label: "Configure Another Custom Exam", variant: "primary", href: "./customexam.html" },
+                { label: "Return to AFM Home", variant: "secondary", href: "./eafm.html" }
+            ]
+        });
+        return;
+    }
+
     const homeBtn = document.getElementById("home-btn");
     if (homeBtn) homeBtn.style.display = "block";
 
@@ -1344,7 +1372,7 @@ function startExamTimer() {
             clearInterval(timerInterval);
             timerDiv.innerText = "TIME UP";
             alert("Time is up! Automatically submitting your paper.");
-            finishExam(); 
+            finishExam(true); 
         }
     }, 1000);
 }
@@ -1539,6 +1567,7 @@ function initBookPhysics() {
 
     // Keyboard shortcuts
     window.addEventListener('keydown', (e) => {
+        if (examCompleted) return;
         if (e.target.closest('input, textarea, select')) return;
         if (e.key === 'ArrowRight' || e.key === 'PageDown') {
             const nextBtn = document.getElementById('next-btn');

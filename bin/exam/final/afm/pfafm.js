@@ -3,6 +3,7 @@
 // ==========================================
 let rawExamElements = [];
 let selectedOptions = new Set(); 
+let userAnswersMap = {};
 let examCompleted = false;
 let physicsBound = false;
 let selectedMCQs = []; 
@@ -871,7 +872,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     generateExamData(); 
     renderBookPages();  
-    window.addEventListener('resize', debounce(() => { renderBookPages(); }, 300));
+    window.addEventListener('resize', debounce(() => { if (!examCompleted) renderBookPages(); }, 300));
 });
 
 function generateExamData() {
@@ -910,7 +911,7 @@ function generateExamData() {
                 rawExamElements.push(`<div style="display:block; height:8px; width:100%;"></div>`);
                 q.options.forEach((opt, i) => {
                     const isCorrect = examCompleted && (i === q.answer) ? "correct-ans" : "";
-                    const optionHtml = `<div class="mcq-option no-split ${isCorrect}" data-qid="${q.question_id}" onclick="selectOption(this)" id="q-${bIdx}-${qIdx}-${i}">${sanitizeInsertedMathHtml(opt)}</div>`;
+                    const optionHtml = `<div class="mcq-option no-split ${isCorrect}" data-qid="${q.question_id}" data-optidx="${i}" onclick="selectOption(this)" id="q-${bIdx}-${qIdx}-${i}">${sanitizeInsertedMathHtml(opt)}</div>`;
                     rawExamElements.push(optionHtml);
                 });
                 if (examCompleted) {
@@ -1243,6 +1244,7 @@ let timerInterval;
 function selectOption(el) {
     if (examCompleted) return; 
     const qid = el.dataset.qid;
+    const optIdx = parseInt(el.dataset.optidx, 10);
     const options = qid 
         ? Array.from(document.querySelectorAll('.mcq-option')).filter(opt => opt.dataset.qid === qid)
         : Array.from(el.parentElement.querySelectorAll('.mcq-option'));
@@ -1253,6 +1255,10 @@ function selectOption(el) {
     });
     el.style.borderColor = '#2563eb';
     selectedOptions.add(el.id); 
+
+    if (qid && !isNaN(optIdx)) {
+        userAnswersMap[qid] = optIdx;
+    }
 }
 
 function revealAnswers() {
@@ -1263,6 +1269,33 @@ function revealAnswers() {
         timerDiv.innerText = "SUBMITTED";
         timerDiv.classList.remove("timer-warning");
     }
+
+    const totalPoolMarks = selectedDescriptive.reduce(
+        (sum, group) => sum + (group.parts || []).reduce((s, p) => s + Number(p.assignedMarks || p.marks || 0), 0),
+        0
+    );
+
+    if (typeof renderAfmReviewMode === 'function') {
+        renderAfmReviewMode({
+            examTitle: "CA Final Paper 2: Advanced Financial Management",
+            examSubtitle: "100-Mark Prefinal Mock Examination",
+            examDate: getCurrentExamDate(),
+            totalPaperAttemptMarks: 100,
+            part1TotalMarks: 30,
+            part2AttemptMarks: 70,
+            part2PoolMarks: totalPoolMarks || 84,
+            selectedMCQs: selectedMCQs,
+            selectedDescriptive: selectedDescriptive,
+            userAnswersMap: userAnswersMap,
+            actions: [
+                { label: "Print / Save PDF", variant: "outline", onClick: () => window.print() },
+                { label: "New Paper", variant: "primary", onClick: () => window.location.reload() },
+                { label: "Return to Home", variant: "secondary", href: "./eafm.html" }
+            ]
+        });
+        return;
+    }
+
     const homeBtn = document.getElementById("home-btn");
     if (homeBtn) homeBtn.style.display = "block";
     
@@ -1498,6 +1531,7 @@ function initBookPhysics() {
 
     // Keyboard shortcuts: Left/Right arrows and PageUp/PageDown flip pages
     window.addEventListener('keydown', (e) => {
+        if (examCompleted) return;
         if (e.target.closest('input, textarea, select')) return;
         if (e.key === 'ArrowRight' || e.key === 'PageDown') {
             const nextBtn = document.getElementById('next-btn');

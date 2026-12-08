@@ -761,7 +761,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     generateExamData();
     renderBookPages();
-    window.addEventListener('resize', debounce(() => { renderBookPages(); }, 300));
+    window.addEventListener('resize', debounce(() => { if (!examCompleted) renderBookPages(); }, 300));
 });
 
 function calculateMcqScore() {
@@ -1269,6 +1269,34 @@ function revealAnswers() {
         timerDiv.classList.remove("timer-warning");
     }
 
+    const totalPoolMarks = selectedDescriptive.reduce(
+        (sum, group) => sum + (group.parts || []).reduce((s, p) => s + Number(p.assignedMarks || p.marks || 0), 0),
+        0
+    );
+
+    if (typeof renderAfmReviewMode === 'function') {
+        const chapLabel = activeChapterDef ? activeChapterDef.name : "Advanced Financial Management";
+        renderAfmReviewMode({
+            examTitle: `Chapter Test: ${chapLabel}`,
+            examSubtitle: "CA Final Paper 2: Advanced Financial Management (60-Mark Chapter Mock)",
+            examDate: getCurrentExamDate(),
+            totalPaperAttemptMarks: 60,
+            part1TotalMarks: 15,
+            part2AttemptMarks: 45,
+            part2PoolMarks: totalPoolMarks || 60,
+            selectedMCQs: selectedMCQs,
+            selectedDescriptive: selectedDescriptive,
+            userAnswersMap: userAnswersMap,
+            fixedChapterDef: activeChapterDef,
+            actions: [
+                { label: "Print / Save PDF", variant: "outline", onClick: () => window.print() },
+                { label: "Select Another Chapter", variant: "primary", href: "./chapgate.html" },
+                { label: "Return to AFM Home", variant: "secondary", href: "./eafm.html" }
+            ]
+        });
+        return;
+    }
+
     const homeBtn = document.getElementById("home-btn");
     if (homeBtn) homeBtn.style.display = "block";
     const afmHomeBtn = document.getElementById("afm-home-btn");
@@ -1506,6 +1534,7 @@ function initBookPhysics() {
 
     // Keyboard navigation
     window.addEventListener('keydown', (e) => {
+        if (examCompleted) return;
         if (e.target.closest('input, textarea, select')) return;
         if (e.key === 'ArrowRight' || e.key === 'PageDown') {
             const nextBtn = document.getElementById('next-btn');
