@@ -2379,6 +2379,491 @@
                 justify-content: center;
             }
         }
+
+        /* ================= MCQ REVIEW MODAL & INTERACTIVE CHIPS ================= */
+        .history-footer-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .history-review-btn {
+            background: rgba(16, 185, 129, 0.14);
+            color: #34d399;
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .history-review-btn:hover {
+            background: rgba(16, 185, 129, 0.25);
+            border-color: rgba(16, 185, 129, 0.6);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+        }
+
+        .history-legacy-note {
+            font-size: 0.74rem;
+            color: var(--text-dim);
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 5px 12px;
+            border-radius: 999px;
+        }
+
+        .chip-stat-btn {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .chip-stat-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-1px);
+        }
+
+        .chip-stat-total {
+            color: #93c5fd;
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+
+        /* Modal Overlay */
+        .mcq-review-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 2500;
+            background: rgba(2, 6, 23, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .mcq-review-overlay.open {
+            display: flex;
+        }
+
+        .mcq-review-dialog {
+            background: #0b1120;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 24px;
+            width: 100%;
+            max-width: 960px;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65);
+            animation: searchFadeIn 0.2s ease;
+        }
+
+        .mcq-review-header {
+            padding: 20px 24px;
+            background: rgba(255, 255, 255, 0.03);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .mcq-review-title-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .mcq-review-meta-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .mcq-review-title {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: #ffffff;
+        }
+
+        .mcq-review-sub {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .mcq-review-close-btn {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: #e2e8f0;
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            font-size: 1.15rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: all 0.2s;
+        }
+
+        .mcq-review-close-btn:hover {
+            background: rgba(239, 68, 68, 0.22);
+            border-color: rgba(239, 68, 68, 0.5);
+            color: #fca5a5;
+        }
+
+        .mcq-review-controls {
+            padding: 14px 24px;
+            background: rgba(15, 23, 42, 0.85);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .mcq-filter-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .mcq-filter-pills {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .mcq-filter-pill {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-muted);
+            padding: 7px 14px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .mcq-filter-pill:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+        }
+
+        .mcq-filter-pill.active[data-rfilter="all"] {
+            background: rgba(59, 130, 246, 0.22);
+            border-color: #3b82f6;
+            color: #93c5fd;
+        }
+
+        .mcq-filter-pill.active[data-rfilter="correct"] {
+            background: rgba(16, 185, 129, 0.22);
+            border-color: #10b981;
+            color: #34d399;
+        }
+
+        .mcq-filter-pill.active[data-rfilter="wrong"] {
+            background: rgba(239, 68, 68, 0.22);
+            border-color: #ef4444;
+            color: #f87171;
+        }
+
+        .mcq-filter-pill.active[data-rfilter="unanswered"] {
+            background: rgba(245, 158, 11, 0.22);
+            border-color: #f59e0b;
+            color: #fbbf24;
+        }
+
+        .mcq-review-search-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .mcq-review-search {
+            flex: 1;
+            min-width: 220px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 8px 14px;
+            color: #ffffff;
+            font-size: 0.85rem;
+            outline: none;
+        }
+
+        .mcq-review-search:focus {
+            border-color: var(--accent-blue);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .mcq-review-showing {
+            font-size: 0.78rem;
+            color: var(--text-dim);
+            font-weight: 600;
+        }
+
+        .mcq-review-body {
+            padding: 20px 24px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .mcq-review-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-left-width: 4px;
+            border-radius: 16px;
+            padding: 18px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .mcq-review-card.status-correct {
+            border-left-color: #10b981;
+        }
+
+        .mcq-review-card.status-wrong {
+            border-left-color: #ef4444;
+        }
+
+        .mcq-review-card.status-unanswered {
+            border-left-color: #f59e0b;
+        }
+
+        .mcq-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .mcq-q-label {
+            font-size: 0.82rem;
+            font-weight: 800;
+            color: #cbd5e1;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .mcq-marks-tag {
+            background: rgba(255, 255, 255, 0.07);
+            color: var(--text-muted);
+            padding: 2px 8px;
+            border-radius: 999px;
+            font-size: 0.7rem;
+            font-weight: 600;
+        }
+
+        .mcq-status-badge {
+            padding: 4px 11px;
+            border-radius: 999px;
+            font-size: 0.74rem;
+            font-weight: 800;
+        }
+
+        .mcq-status-badge.badge-correct {
+            background: rgba(16, 185, 129, 0.16);
+            color: #34d399;
+            border: 1px solid rgba(16, 185, 129, 0.35);
+        }
+
+        .mcq-status-badge.badge-wrong {
+            background: rgba(239, 68, 68, 0.16);
+            color: #f87171;
+            border: 1px solid rgba(239, 68, 68, 0.35);
+        }
+
+        .mcq-status-badge.badge-unanswered {
+            background: rgba(245, 158, 11, 0.16);
+            color: #fbbf24;
+            border: 1px solid rgba(245, 158, 11, 0.35);
+        }
+
+        .mcq-case-details {
+            background: rgba(0, 0, 0, 0.28);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 10px 14px;
+        }
+
+        .mcq-case-details summary {
+            cursor: pointer;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--accent-blue-light);
+            user-select: none;
+        }
+
+        .mcq-case-content {
+            margin-top: 10px;
+            font-size: 0.84rem;
+            line-height: 1.6;
+            color: #cbd5e1;
+            max-height: 240px;
+            overflow-y: auto;
+        }
+
+        .mcq-case-content p {
+            margin-bottom: 8px;
+        }
+
+        .mcq-case-content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8px 0;
+            font-size: 0.8rem;
+        }
+
+        .mcq-case-content th,
+        .mcq-case-content td {
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 6px 8px;
+            text-align: left;
+        }
+
+        .mcq-q-text {
+            font-size: 0.96rem;
+            font-weight: 600;
+            line-height: 1.55;
+            color: #f8fafc;
+        }
+
+        .mcq-options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .mcq-option-row {
+            padding: 10px 14px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background: rgba(255, 255, 255, 0.02);
+            color: #cbd5e1;
+            font-size: 0.86rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .mcq-option-row.opt-correct {
+            background: rgba(16, 185, 129, 0.13);
+            border-color: rgba(16, 185, 129, 0.45);
+            color: #a7f3d0;
+        }
+
+        .mcq-option-row.opt-wrong {
+            background: rgba(239, 68, 68, 0.13);
+            border-color: rgba(239, 68, 68, 0.45);
+            color: #fecaca;
+        }
+
+        .mcq-opt-main {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        .mcq-opt-letter {
+            font-weight: 800;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+
+        .mcq-opt-tag {
+            font-size: 0.72rem;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+
+        .mcq-opt-tag.tag-correct {
+            background: rgba(16, 185, 129, 0.25);
+            color: #34d399;
+        }
+
+        .mcq-opt-tag.tag-wrong {
+            background: rgba(239, 68, 68, 0.25);
+            color: #f87171;
+        }
+
+        .mcq-solution-box {
+            background: rgba(59, 130, 246, 0.08);
+            border: 1px solid rgba(59, 130, 246, 0.22);
+            border-radius: 12px;
+            padding: 12px 14px;
+            font-size: 0.84rem;
+            line-height: 1.55;
+            color: #dbeafe;
+        }
+
+        .mcq-solution-title {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: #60a5fa;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        .mcq-empty-filter {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-muted);
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px dashed rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+        }
+
+        @media (max-width: 640px) {
+            .mcq-review-overlay {
+                padding: 10px;
+            }
+            .mcq-review-header,
+            .mcq-review-controls,
+            .mcq-review-body {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+        }
     </style>
 </head>
 
@@ -3032,6 +3517,42 @@
             <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
         </svg>
     </button>
+
+    <!-- MCQ Review Modal -->
+    <div id="mcqReviewModal" class="mcq-review-overlay" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle"
+        onclick="if(event.target === this) closeMcqReview()">
+        <div class="mcq-review-dialog">
+            <div class="mcq-review-header">
+                <div class="mcq-review-title-wrap">
+                    <div class="mcq-review-meta-row" id="reviewModalMeta"></div>
+                    <h3 class="mcq-review-title" id="reviewModalTitle">Exam MCQ Review</h3>
+                    <div class="mcq-review-sub" id="reviewModalSub"></div>
+                </div>
+                <button type="button" class="mcq-review-close-btn" onclick="closeMcqReview()" title="Close review (Esc)">✕</button>
+            </div>
+
+            <div class="mcq-review-controls">
+                <div class="mcq-filter-bar">
+                    <div class="mcq-filter-pills" id="reviewFilterPills">
+                        <button type="button" class="mcq-filter-pill active" data-rfilter="all" onclick="setMcqReviewFilter('all')">All MCQs (0)</button>
+                        <button type="button" class="mcq-filter-pill" data-rfilter="correct" onclick="setMcqReviewFilter('correct')">✔ Correct (0)</button>
+                        <button type="button" class="mcq-filter-pill" data-rfilter="wrong" onclick="setMcqReviewFilter('wrong')">✖ Wrong (0)</button>
+                        <button type="button" class="mcq-filter-pill" data-rfilter="unanswered" onclick="setMcqReviewFilter('unanswered')">⚪ Unanswered (0)</button>
+                    </div>
+                </div>
+                <div class="mcq-review-search-row">
+                    <input type="text" id="reviewSearchInput" class="mcq-review-search"
+                        placeholder="Search MCQ question, options, or explanation..."
+                        oninput="onMcqReviewSearch(this.value)">
+                    <span class="mcq-review-showing" id="reviewShowingCount">Showing 0 of 0 MCQs</span>
+                </div>
+            </div>
+
+            <div class="mcq-review-body" id="mcqReviewBody">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </div>
 
     <!-- SPOM Tracker Library -->
     <script src="./spom-tracker.js"></script>
@@ -3827,18 +4348,39 @@
                 const wrong = item.wrongCount || 0;
                 const unanswered = item.unanswered || 0;
                 const totalMarks = item.totalMarks || 100;
+                const reviewQuestions = (typeof getSpomReviewQuestions === "function") ? getSpomReviewQuestions(item) : [];
+                const hasReview = reviewQuestions.length > 0;
+                const totalMcqs = item.totalQuestions || (hasReview ? reviewQuestions.length : (correct + wrong + unanswered));
+
+                const chipsHtml = hasReview
+                    ? `
+                        ${totalMcqs > 0 ? `<span class="chip-stat-total">📝 ${totalMcqs} MCQs</span>` : ''}
+                        <button type="button" class="chip-stat-btn chip-stat-correct" onclick="openMcqReview('${item.id}', 'correct')" title="Filter and review correct MCQs">✔ ${correct} Correct</button>
+                        <button type="button" class="chip-stat-btn chip-stat-wrong" onclick="openMcqReview('${item.id}', 'wrong')" title="Filter and review wrong MCQs">✖ ${wrong} Incorrect</button>
+                        <button type="button" class="chip-stat-btn chip-stat-skipped" onclick="openMcqReview('${item.id}', 'unanswered')" title="Filter and review unanswered MCQs">⚪ ${unanswered} Unanswered</button>
+                    `
+                    : `
+                        ${totalMcqs > 0 ? `<span class="chip-stat-total">📝 ${totalMcqs} MCQs</span>` : ''}
+                        <span class="chip-stat-correct">✔ ${correct} Correct</span>
+                        <span class="chip-stat-wrong">✖ ${wrong} Incorrect</span>
+                        <span class="chip-stat-skipped">⚪ ${unanswered} Unanswered</span>
+                    `;
+
+                const reviewActionHtml = hasReview
+                    ? `<button type="button" class="history-review-btn" onclick="openMcqReview('${item.id}', 'all')">📋 Review MCQs (${reviewQuestions.length})</button>`
+                    : `<span class="history-legacy-note">MCQ review available on new tests</span>`;
 
                 return `
                     <div class="history-card" id="card_${item.id}">
                         <div class="history-card-header">
                             <div class="history-info-col">
                                 <div class="history-tag-row">
-                                    <span class="history-set-pill">${item.set || 'SPOM'}</span>
-                                    <span class="history-mode-pill">${item.mode || 'Full Mock'}</span>
+                                    <span class="history-set-pill">${escapeHtml(item.set || 'SPOM')}</span>
+                                    <span class="history-mode-pill">${escapeHtml(item.mode || 'Full Mock')}</span>
                                 </div>
-                                <h4 class="history-subject-name">${item.subject || item.title || 'SPOM Mock Exam'}</h4>
+                                <h4 class="history-subject-name">${escapeHtml(item.subject || item.title || 'SPOM Mock Exam')}</h4>
                                 <div class="history-date-row">
-                                    📅 ${item.dateStr || ''} • ⏰ ${item.timeStr || ''}
+                                    📅 ${escapeHtml(item.dateStr || '')} • ⏰ ${escapeHtml(item.timeStr || '')}
                                 </div>
                             </div>
                             <div class="status-capsule ${statusClass}">
@@ -3850,20 +4392,21 @@
                             <div class="score-headline-group">
                                 <span class="score-headline-num">${item.score} / ${totalMarks}</span>
                                 <span class="score-headline-pct">(${item.percentage}%)</span>
-                                ${item.grade ? `<span style="background: rgba(255,255,255,0.08); padding: 2px 8px; border-radius: 6px; font-size: 0.76rem; font-weight: 700;">${item.grade}</span>` : ''}
+                                ${item.grade ? `<span style="background: rgba(255,255,255,0.08); padding: 2px 8px; border-radius: 6px; font-size: 0.76rem; font-weight: 700;">${escapeHtml(item.grade)}</span>` : ''}
                             </div>
 
                             <div class="history-chips-row">
-                                <span class="chip-stat-correct">✔ ${correct} Correct</span>
-                                <span class="chip-stat-wrong">✖ ${wrong} Incorrect</span>
-                                <span class="chip-stat-skipped">⚪ ${unanswered} Skipped</span>
+                                ${chipsHtml}
                             </div>
                         </div>
 
                         <div class="history-action-footer">
-                            <a href="${retakeUrl}" class="history-retake-btn">
-                                🔄 Retake Test
-                            </a>
+                            <div class="history-footer-left">
+                                ${reviewActionHtml}
+                                <a href="${retakeUrl}" class="history-retake-btn">
+                                    🔄 Retake Test
+                                </a>
+                            </div>
                             <button class="history-delete-btn" onclick="handleDeleteResult('${item.id}')" title="Delete record">
                                 <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M5.5 5.5A.5.5 0 0 1 6 6v6a.5.5 0 0 1-1 0V6a.5.5 0 0 1 .5-.5zm2.5 0a.5.5 0 0 1 .5.5v6a.5.5 0 0 1-1 0V6a.5.5 0 0 1 .5-.5zm3 .5a.5.5 0 0 0-1 0v6a.5.5 0 0 0 1 0V6z"/><path fill-rule="evenodd" d="M14.5 3a1 1 0 0 1-1 1H13v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4h-.5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1H6a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1h3.5a1 1 0 0 1 1 1v1zM4.118 4 4 4.059V13a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V4.059L11.882 4H4.118zM2.5 3V2h11v1h-11z"/></svg>
                             </button>
@@ -3872,6 +4415,251 @@
                 `;
             }).join("");
         }
+
+        // =========================================================
+        // MCQ REVIEW MODAL & FILTER ENGINE
+        // =========================================================
+        let activeReviewEntry = null;
+        let activeReviewQuestions = [];
+        let activeReviewFilter = "all";
+        let activeReviewSearch = "";
+
+        function escapeHtml(str) {
+            return String(str || "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
+
+        function stripHtmlTags(html) {
+            const tmp = document.createElement("div");
+            tmp.innerHTML = html || "";
+            return (tmp.textContent || tmp.innerText || "").toLowerCase();
+        }
+
+        function openMcqReview(resultId, initialFilter) {
+            if (typeof getSpomResultById !== "function" || typeof getSpomReviewQuestions !== "function") return;
+            const entry = getSpomResultById(resultId);
+            if (!entry) return;
+
+            activeReviewEntry = entry;
+            activeReviewQuestions = getSpomReviewQuestions(entry);
+            activeReviewFilter = initialFilter || "all";
+            activeReviewSearch = "";
+
+            const searchInput = document.getElementById("reviewSearchInput");
+            if (searchInput) searchInput.value = "";
+
+            const modal = document.getElementById("mcqReviewModal");
+            const metaEl = document.getElementById("reviewModalMeta");
+            const titleEl = document.getElementById("reviewModalTitle");
+            const subEl = document.getElementById("reviewModalSub");
+
+            const isPass = entry.status === "PASS";
+            if (metaEl) {
+                metaEl.innerHTML = `
+                    <span class="history-set-pill">${escapeHtml(entry.set || "SPOM")}</span>
+                    <span class="history-mode-pill">${escapeHtml(entry.mode || "Full Mock")}</span>
+                    <span class="status-capsule ${isPass ? "pass-status" : "fail-status"}" style="padding: 2px 10px; font-size: 0.72rem;">
+                        ${isPass ? "PASS ✅" : "FAIL ❌"}
+                    </span>
+                `;
+            }
+            if (titleEl) {
+                titleEl.textContent = entry.subject || entry.title || "SPOM Exam MCQ Review";
+            }
+            if (subEl) {
+                subEl.innerHTML = `
+                    <span>📅 ${escapeHtml(entry.dateStr || "")} ${entry.timeStr ? "• ⏰ " + escapeHtml(entry.timeStr) : ""}</span>
+                    <span>📊 Score: <strong style="color:#fff;">${entry.score} / ${entry.totalMarks || 100}</strong> (${entry.percentage}%)</span>
+                `;
+            }
+
+            updateMcqReviewFilterCounts();
+            setMcqReviewFilter(activeReviewFilter);
+
+            if (modal) {
+                modal.classList.add("open");
+                document.body.style.overflow = "hidden";
+            }
+        }
+
+        function closeMcqReview() {
+            const modal = document.getElementById("mcqReviewModal");
+            if (modal) {
+                modal.classList.remove("open");
+                document.body.style.overflow = "";
+            }
+        }
+
+        function updateMcqReviewFilterCounts() {
+            const total = activeReviewQuestions.length;
+            const correct = activeReviewQuestions.filter(q => q.status === "correct").length;
+            const wrong = activeReviewQuestions.filter(q => q.status === "wrong").length;
+            const unanswered = activeReviewQuestions.filter(q => q.status === "unanswered").length;
+
+            const labels = {
+                all: `All MCQs (${total})`,
+                correct: `✔ Correct (${correct})`,
+                wrong: `✖ Wrong (${wrong})`,
+                unanswered: `⚪ Unanswered (${unanswered})`
+            };
+
+            document.querySelectorAll("#reviewFilterPills .mcq-filter-pill").forEach(btn => {
+                const key = btn.getAttribute("data-rfilter");
+                if (labels[key]) btn.textContent = labels[key];
+            });
+        }
+
+        function setMcqReviewFilter(filter) {
+            activeReviewFilter = filter || "all";
+            document.querySelectorAll("#reviewFilterPills .mcq-filter-pill").forEach(btn => {
+                btn.classList.toggle("active", btn.getAttribute("data-rfilter") === activeReviewFilter);
+            });
+            renderMcqReviewBody();
+        }
+
+        function onMcqReviewSearch(query) {
+            activeReviewSearch = (query || "").trim().toLowerCase();
+            renderMcqReviewBody();
+        }
+
+        function renderMcqReviewBody() {
+            const bodyEl = document.getElementById("mcqReviewBody");
+            const countEl = document.getElementById("reviewShowingCount");
+            if (!bodyEl) return;
+
+            const total = activeReviewQuestions.length;
+            let list = activeReviewQuestions;
+
+            if (activeReviewFilter !== "all") {
+                list = list.filter(q => q.status === activeReviewFilter);
+            }
+
+            if (activeReviewSearch) {
+                list = list.filter(q => {
+                    const haystack = [
+                        stripHtmlTags(q.question),
+                        ...(q.options || []).map(opt => stripHtmlTags(opt)),
+                        stripHtmlTags(q.solution),
+                        (q.sectionName || "").toLowerCase()
+                    ].join(" ");
+                    return haystack.includes(activeReviewSearch);
+                });
+            }
+
+            if (countEl) {
+                countEl.textContent = `Showing ${list.length} of ${total} MCQs`;
+            }
+
+            if (!list.length) {
+                const emptyMessages = {
+                    correct: "No correct answers matched your filter.",
+                    wrong: "🎉 No wrong answers found in this attempt!",
+                    unanswered: "✅ You answered every question in this attempt!",
+                    all: "No MCQs match your search query."
+                };
+                bodyEl.innerHTML = `
+                    <div class="mcq-empty-filter">
+                        <p style="font-size: 1rem; font-weight: 700; color: #e2e8f0; margin-bottom: 6px;">
+                            ${activeReviewSearch ? "No matching MCQs found" : (emptyMessages[activeReviewFilter] || "No MCQs to display")}
+                        </p>
+                        <p style="font-size: 0.84rem;">Try switching the filter tab or clearing the search box.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            const optLetters = ["A", "B", "C", "D", "E", "F"];
+            bodyEl.innerHTML = list.map(q => {
+                const statusClass = q.status === "correct"
+                    ? "status-correct"
+                    : (q.status === "wrong" ? "status-wrong" : "status-unanswered");
+                const statusBadge = q.status === "correct"
+                    ? `<span class="mcq-status-badge badge-correct">✔ Correct (+${q.marks}m)</span>`
+                    : (q.status === "wrong"
+                        ? `<span class="mcq-status-badge badge-wrong">✖ Wrong (0m)</span>`
+                        : `<span class="mcq-status-badge badge-unanswered">⚪ Unanswered (0m)</span>`);
+
+                const caseHtml = q.caseContent
+                    ? `
+                        <details class="mcq-case-details">
+                            <summary>📄 View Case Scenario Context</summary>
+                            <div class="mcq-case-content">${q.caseContent}</div>
+                        </details>
+                    `
+                    : "";
+
+                const optionsHtml = (q.options || []).map((optText, optIdx) => {
+                    const isCorrectOpt = optIdx === q.correct;
+                    const isUserOpt = q.userAnswer !== null && optIdx === q.userAnswer;
+
+                    let rowClass = "";
+                    let tagHtml = "";
+                    if (isCorrectOpt && isUserOpt) {
+                        rowClass = "opt-correct";
+                        tagHtml = `<span class="mcq-opt-tag tag-correct">✔ Your Answer (Correct)</span>`;
+                    } else if (isCorrectOpt) {
+                        rowClass = "opt-correct";
+                        tagHtml = `<span class="mcq-opt-tag tag-correct">✔ Correct Answer</span>`;
+                    } else if (isUserOpt) {
+                        rowClass = "opt-wrong";
+                        tagHtml = `<span class="mcq-opt-tag tag-wrong">✖ Your Answer</span>`;
+                    }
+
+                    const letter = optLetters[optIdx] || (optIdx + 1);
+                    return `
+                        <div class="mcq-option-row ${rowClass}">
+                            <div class="mcq-opt-main">
+                                <span class="mcq-opt-letter">(${letter})</span>
+                                <span>${optText}</span>
+                            </div>
+                            ${tagHtml}
+                        </div>
+                    `;
+                }).join("");
+
+                const solutionHtml = q.solution
+                    ? `
+                        <div class="mcq-solution-box">
+                            <div class="mcq-solution-title">💡 Explanation &amp; Solution</div>
+                            <div>${q.solution}</div>
+                        </div>
+                    `
+                    : "";
+
+                return `
+                    <div class="mcq-review-card ${statusClass}">
+                        <div class="mcq-card-top">
+                            <div class="mcq-q-label">
+                                <span>Q${q.index + 1} of ${total}</span>
+                                <span class="mcq-marks-tag">${q.marks} Mark${q.marks > 1 ? "s" : ""}</span>
+                                ${q.questionType ? `<span class="mcq-marks-tag">${escapeHtml(q.questionType)}</span>` : ""}
+                                ${q.sectionName ? `<span class="mcq-marks-tag">${escapeHtml(q.sectionName)}</span>` : ""}
+                            </div>
+                            ${statusBadge}
+                        </div>
+                        ${caseHtml}
+                        <div class="mcq-q-text">${q.question}</div>
+                        <div class="mcq-options-list">${optionsHtml}</div>
+                        ${solutionHtml}
+                    </div>
+                `;
+            }).join("");
+
+            bodyEl.scrollTop = 0;
+        }
+
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") {
+                const modal = document.getElementById("mcqReviewModal");
+                if (modal && modal.classList.contains("open")) {
+                    closeMcqReview();
+                }
+            }
+        });
 
         // Delete Result
         function handleDeleteResult(id) {

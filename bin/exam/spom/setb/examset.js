@@ -598,7 +598,10 @@ function submitExam() {
                 passMark: PASS_MARK,
                 correctCount: correctCount,
                 wrongCount: wrongCount,
-                unanswered: unanswered
+                unanswered: unanswered,
+                selectedQuestions: selectedQuestions,
+                userAnswers: userAnswers,
+                defaultMarks: MARK_PER_QUESTION
             });
         }
     } catch(err) {
