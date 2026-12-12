@@ -4,34 +4,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exam Instructions | Calcium Notes</title>
+    <title>Exam Instructions | CA Final IDT | Calcium Notes</title>
+
+    <link rel="stylesheet" href="./eidt.css">
+
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YYJ8R39EXM"></script>
     <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-YYJ8R39EXM');
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-YYJ8R39EXM');
     </script>
-    <!-- Added add sense -->
+    <!-- Added ad sense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7657462226177124"
-    crossorigin="anonymous"></script>
-
-    <!-- Link to your existing stylesheet for consistent background and fonts -->
-    <link rel="stylesheet" href="./eidt.css">
+        crossorigin="anonymous"></script>
 
     <style>
-        /* Specific styles for the instructions card */
-        
-        /* Centers the card vertically and horizontally */
         body {
             min-height: 100vh;
             margin: 0;
             display: flex;
             flex-direction: column;
             justify-content: center;
-            padding: 20px; /* Adds breathing room around the edges */
+            padding: 20px;
             box-sizing: border-box;
+        }
+
+        .back-nav {
+            max-width: 800px;
+            margin: 0 auto 14px auto;
+            width: 100%;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: #2563eb;
+            font-weight: 600;
+            font-size: 14.5px;
+        }
+
+        .back-nav:hover {
+            color: #1d4ed8;
+            text-decoration: underline;
         }
 
         .page-title {
@@ -43,7 +58,7 @@
         .instructions-card {
             background: #ffffff;
             border-radius: 18px;
-            padding: 28px 35px; /* Scaled up for comfort */
+            padding: 28px 35px;
             border: 1px solid #dbe4ee;
             box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
             max-width: 800px;
@@ -53,13 +68,13 @@
         }
 
         .inst-section {
-            margin-bottom: 20px; /* Restored breathing room between sections */
+            margin-bottom: 22px;
         }
 
         .inst-section h3 {
             color: #2563eb;
-            margin-bottom: 10px; 
-            font-size: 18px; /* Restored original font size */
+            margin-bottom: 10px;
+            font-size: 18px;
             border-bottom: 2px solid #f1f5f9;
             padding-bottom: 8px;
         }
@@ -68,8 +83,8 @@
             list-style-type: disc;
             padding-left: 24px;
             color: #334155;
-            line-height: 1.6; /* Balanced line height */
-            font-size: 15px; /* Restored original font size */
+            line-height: 1.6;
+            font-size: 15px;
             margin: 0;
         }
 
@@ -82,11 +97,184 @@
             color: #0f172a;
         }
 
+        /* Question Bank Composition Controls */
+        .bank-comp-wrapper {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin-top: 10px;
+        }
+
+        .bank-chips-grid {
+            display: flex;
+            gap: 14px;
+            margin-bottom: 16px;
+        }
+
+        .bank-chip {
+            flex: 1;
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 12px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            transition: all 0.2s ease;
+        }
+
+        .bank-chip.qb-chip {
+            border: 1.5px solid #bfdbfe;
+            background: #f0f7ff;
+        }
+
+        .bank-chip.ai-chip {
+            border: 1.5px solid #ddd6fe;
+            background: #f5f3ff;
+        }
+
+        .chip-label {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .qb-chip .chip-label {
+            color: #1d4ed8;
+        }
+
+        .ai-chip .chip-label {
+            color: #6d28d9;
+        }
+
+        .chip-value {
+            font-size: 26px;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+
+        .qb-chip .chip-value {
+            color: #1e40af;
+        }
+
+        .ai-chip .chip-value {
+            color: #5b21b6;
+        }
+
+        .chip-sub {
+            font-size: 11.5px;
+            color: #64748b;
+            line-height: 1.4;
+        }
+
+        .split-bar-track {
+            height: 14px;
+            border-radius: 7px;
+            background: #e2e8f0;
+            display: flex;
+            overflow: hidden;
+            margin-bottom: 14px;
+            box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.06);
+        }
+
+        .split-bar-qb {
+            background: linear-gradient(90deg, #1d4ed8, #2563eb);
+            transition: width 0.15s ease;
+        }
+
+        .split-bar-ai {
+            background: linear-gradient(90deg, #7c3aed, #8b5cf6);
+            transition: width 0.15s ease;
+        }
+
+        .slider-container {
+            margin-bottom: 16px;
+        }
+
+        .comp-slider {
+            width: 100%;
+            height: 8px;
+            border-radius: 4px;
+            background: #cbd5e1;
+            outline: none;
+            cursor: pointer;
+            -webkit-appearance: none;
+            appearance: none;
+        }
+
+        .comp-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #2563eb;
+            border: 3px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+            cursor: pointer;
+            transition: transform 0.15s ease;
+        }
+
+        .comp-slider::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+
+        .slider-ticks {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11.5px;
+            color: #64748b;
+            margin-top: 6px;
+            font-weight: 600;
+        }
+
+        .preset-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+
+        .preset-btn {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 7px 14px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #334155;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .preset-btn:hover {
+            background: #f1f5f9;
+            border-color: #94a3b8;
+        }
+
+        .preset-btn.active {
+            background: #2563eb;
+            border-color: #2563eb;
+            color: #ffffff;
+            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25);
+        }
+
+        .comp-summary-note {
+            font-size: 13.5px;
+            color: #334155;
+            line-height: 1.5;
+            padding: 10px 14px;
+            background: #ffffff;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+        }
+
         .warning-box {
             background: #fef2f2;
             border-left: 5px solid #ef4444;
-            padding: 15px 20px; /* Balanced padding */
-            margin-top: 22px; 
+            padding: 15px 20px;
+            margin-top: 22px;
             border-radius: 6px;
             color: #991b1b;
             line-height: 1.5;
@@ -102,13 +290,13 @@
 
         .start-btn-container {
             text-align: center;
-            margin-top: 28px; 
+            margin-top: 28px;
         }
 
         .start-btn {
             background: #2563eb;
             color: #ffffff;
-            padding: 14px 32px; /* Restored comfortable button size */
+            padding: 14px 32px;
             border: none;
             border-radius: 12px;
             font-size: 16px;
@@ -125,10 +313,234 @@
             transform: translateY(-2px);
             box-shadow: 0 6px 16px rgba(37, 99, 235, 0.3);
         }
+
+        /* Difficulty Distribution Controls */
+        .diff-comp-wrapper {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin-top: 10px;
+        }
+
+        .diff-chips-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .diff-chip {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 12px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            transition: all 0.2s ease;
+        }
+
+        .diff-chip.easy-chip {
+            border: 1.5px solid #bbf7d0;
+            background: #f0fdf4;
+        }
+
+        .diff-chip.med-chip {
+            border: 1.5px solid #fef08a;
+            background: #fefce8;
+        }
+
+        .diff-chip.hard-chip {
+            border: 1.5px solid #fecaca;
+            background: #fef2f2;
+        }
+
+        .diff-chip .chip-label {
+            font-size: 11.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .easy-chip .chip-label {
+            color: #15803d;
+        }
+
+        .med-chip .chip-label {
+            color: #854d0e;
+        }
+
+        .hard-chip .chip-label {
+            color: #991b1b;
+        }
+
+        .diff-chip .chip-value {
+            font-size: 24px;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+
+        .easy-chip .chip-value {
+            color: #166534;
+        }
+
+        .med-chip .chip-value {
+            color: #713f12;
+        }
+
+        .hard-chip .chip-value {
+            color: #7f1d1d;
+        }
+
+        .diff-chip .chip-sub {
+            font-size: 11px;
+            color: #64748b;
+            line-height: 1.3;
+        }
+
+        .diff-bar-track {
+            height: 14px;
+            border-radius: 7px;
+            background: #e2e8f0;
+            display: flex;
+            overflow: hidden;
+            margin-bottom: 16px;
+            box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.06);
+        }
+
+        .diff-bar-easy {
+            background: linear-gradient(90deg, #10b981, #059669);
+            transition: width 0.15s ease;
+        }
+
+        .diff-bar-med {
+            background: linear-gradient(90deg, #f59e0b, #d97706);
+            transition: width 0.15s ease;
+        }
+
+        .diff-bar-hard {
+            background: linear-gradient(90deg, #ef4444, #dc2626);
+            transition: width 0.15s ease;
+        }
+
+        .diff-slider-group {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 14px 16px;
+            margin-bottom: 14px;
+        }
+
+        .slider-row {
+            margin-bottom: 12px;
+        }
+
+        .slider-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .slider-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+            font-size: 13.5px;
+            font-weight: 600;
+        }
+
+        .slider-header .slider-val-tag {
+            font-size: 13px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 6px;
+        }
+
+        .val-tag-med {
+            background: #fef9c3;
+            color: #854d0e;
+            border: 1px solid #fef08a;
+        }
+
+        .val-tag-hard {
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
+        }
+
+        .residual-box {
+            margin-top: 10px;
+            padding: 8px 12px;
+            background: #f0fdf4;
+            border: 1px dashed #86efac;
+            border-radius: 8px;
+            font-size: 13px;
+            color: #166534;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .diff-preset-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+
+        .diff-preset-btn {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 6px 12px;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #334155;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .diff-preset-btn:hover {
+            background: #f1f5f9;
+            border-color: #94a3b8;
+        }
+
+        .diff-preset-btn.active {
+            background: #0f172a;
+            border-color: #0f172a;
+            color: #ffffff;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.2);
+        }
+
+        .diff-summary-note {
+            font-size: 13.5px;
+            color: #334155;
+            line-height: 1.5;
+            padding: 10px 14px;
+            background: #ffffff;
+            border-radius: 8px;
+            border-left: 4px solid #10b981;
+        }
+
+        @media (max-width: 600px) {
+
+            .bank-chips-grid,
+            .diff-chips-grid {
+                grid-template-columns: 1fr;
+                flex-direction: column;
+            }
+
+            .instructions-card {
+                padding: 20px 18px;
+            }
+        }
     </style>
 </head>
 
 <body>
+
+    <a href="./eidt.html" class="back-nav">
+        &larr; Back to IDT Overview
+    </a>
 
     <h1 class="page-title">Candidate Instructions</h1>
 
@@ -138,44 +550,412 @@
         <div class="inst-section">
             <h3>1. Exam Structure & Timing</h3>
             <ul>
-                <li><span class="highlight-text">Paper:</span> CA Final Paper 5 - Indirect Tax</li>
+                <li><span class="highlight-text">Paper:</span> CA Final Paper 5 - Indirect Tax Laws (GST ~80% | Customs
+                    &amp; FTP ~20%)</li>
                 <li><span class="highlight-text">Maximum Marks:</span> 100 Marks (Part I MCQ: 30 Marks | Part II
                     Descriptive: 70 Marks).</li>
-                <li><span class="highlight-text">Duration:</span> 3 Hours (180 Minutes). A strict countdown timer will
+                <li><span class="highlight-text">Duration:</span> 3 Hours (180 Minutes) + 15 Mins Reading Time. A strict
+                    countdown timer will
                     be visible at the top right of your screen.</li>
                 <li><span class="highlight-text">Submission:</span> The exam will automatically conclude, lock your
-                    inputs, and reveal the solutions the moment the timer hits zero.</li>
+                    inputs, and reveal the solutions and chapter weightage the moment you finish or when the timer hits
+                    zero.</li>
             </ul>
+        </div>
+
+        <!-- Question Bank Composition Section -->
+        <div class="inst-section">
+            <h3>2. Question Bank Composition (AI Bank vs Question Bank)</h3>
+            <p style="font-size: 14.5px; color: #475569; margin: 0 0 10px 0; line-height: 1.5;">
+                Customize the source mix of your exam paper. Slide or click a preset below to choose how much of the
+                paper comes from the <strong>Question Bank</strong> (Past ICAI Mock Test Papers) versus the <strong>AI
+                    Question Bank</strong> (when integrated).
+            </p>
+
+            <div class="bank-comp-wrapper">
+                <!-- Badges Grid -->
+                <div class="bank-chips-grid">
+                    <div class="bank-chip qb-chip">
+                        <span class="chip-label">Question Bank</span>
+                        <span class="chip-value" id="qbValDisplay">50%</span>
+                        <span class="chip-sub">ICAI Mock Test Papers &amp; Official Bank</span>
+                    </div>
+                    <div class="bank-chip ai-chip">
+                        <span class="chip-label">AI Bank</span>
+                        <span class="chip-value" id="aiValDisplay">50%</span>
+                        <span class="chip-sub">AI Case Scenarios &amp; Statutory Problems</span>
+                    </div>
+                </div>
+
+                <!-- Visual Segment Bar -->
+                <div class="split-bar-track">
+                    <div class="split-bar-qb" id="qbBar" style="width: 50%;"></div>
+                    <div class="split-bar-ai" id="aiBar" style="width: 50%;"></div>
+                </div>
+
+                <!-- Range Slider -->
+                <div class="slider-container">
+                    <input type="range" class="comp-slider" id="ratioSlider" min="0" max="100" step="5" value="50">
+                    <div class="slider-ticks">
+                        <span>0% AI (100% QB)</span>
+                        <span>25% AI</span>
+                        <span>50% Balanced</span>
+                        <span>75% AI</span>
+                        <span>100% AI (0% QB)</span>
+                    </div>
+                </div>
+
+                <!-- Preset Quick Buttons -->
+                <div class="preset-buttons">
+                    <button type="button" class="preset-btn" data-ai="0">100% Question Bank</button>
+                    <button type="button" class="preset-btn" data-ai="25">75% QB / 25% AI</button>
+                    <button type="button" class="preset-btn active" data-ai="50">50% QB / 50% AI (Balanced)</button>
+                    <button type="button" class="preset-btn" data-ai="75">25% QB / 75% AI</button>
+                    <button type="button" class="preset-btn" data-ai="100">100% AI Bank</button>
+                </div>
+
+                <!-- Dynamic Summary Note -->
+                <div class="comp-summary-note" id="compNote">
+                    <strong>Paper Composition:</strong> 50% Question Bank &amp; 50% AI Question Bank. If an AI Bank pool
+                    is not yet populated, the engine automatically fulfills the paper from the available Question Bank.
+                </div>
+            </div>
+        </div>
+
+        <!-- AI Question Bank Difficulty Configuration Section -->
+        <div class="inst-section">
+            <h3>3. AI Question Bank Difficulty Distribution</h3>
+            <p style="font-size: 14.5px; color: #475569; margin: 0 0 10px 0; line-height: 1.5;">
+                Choose how difficulty tiers are balanced across questions drawn from the <strong>AI Question
+                    Bank</strong>. Adjust <strong>Medium</strong> and <strong>Hard</strong> percentages using the
+                sliders or presets below; the remaining balance automatically forms the <strong>Easy</strong>
+                percentage.
+            </p>
+
+            <div class="diff-comp-wrapper">
+                <!-- Badges Grid -->
+                <div class="diff-chips-grid">
+                    <div class="diff-chip easy-chip">
+                        <span class="chip-label">Easy (Residual)</span>
+                        <span class="chip-value" id="diffEasyDisplay">34%</span>
+                        <span class="chip-sub">Residual balance (100% - Med - Hard)</span>
+                    </div>
+                    <div class="diff-chip med-chip">
+                        <span class="chip-label">Medium</span>
+                        <span class="chip-value" id="diffMedDisplay">33%</span>
+                        <span class="chip-sub">Standard exam application</span>
+                    </div>
+                    <div class="diff-chip hard-chip">
+                        <span class="chip-label">Hard</span>
+                        <span class="chip-value" id="diffHardDisplay">33%</span>
+                        <span class="chip-sub">Complex analytical &amp; statutory cases</span>
+                    </div>
+                </div>
+
+                <!-- 3-Segment Visual Bar -->
+                <div class="diff-bar-track">
+                    <div class="diff-bar-easy" id="diffBarEasy" style="width: 34%;"></div>
+                    <div class="diff-bar-med" id="diffBarMed" style="width: 33%;"></div>
+                    <div class="diff-bar-hard" id="diffBarHard" style="width: 33%;"></div>
+                </div>
+
+                <!-- Quick Difficulty Selection Buttons -->
+                <div class="diff-preset-buttons">
+                    <button type="button" class="diff-preset-btn" data-preset="easy">🟢 100% Easy</button>
+                    <button type="button" class="diff-preset-btn" data-preset="med">🟡 100% Medium</button>
+                    <button type="button" class="diff-preset-btn" data-preset="hard">🔴 100% Hard</button>
+                    <button type="button" class="diff-preset-btn active" data-preset="balanced">⚖️ Balanced (34% E / 33%
+                        M / 33% H)</button>
+                    <button type="button" class="diff-preset-btn" data-preset="realistic">🎯 Exam Mix (20% E / 50% M /
+                        30% H)</button>
+                </div>
+
+                <!-- Interactive Percentage Sliders -->
+                <div class="diff-slider-group">
+                    <div class="slider-row">
+                        <div class="slider-header">
+                            <label for="diffMedSlider" style="color: #713f12;">Medium Difficulty Percentage:</label>
+                            <span class="slider-val-tag val-tag-med" id="medSliderVal">33%</span>
+                        </div>
+                        <input type="range" class="comp-slider" id="diffMedSlider" min="0" max="100" step="5" value="33"
+                            style="accent-color: #f59e0b;">
+                    </div>
+
+                    <div class="slider-row" style="margin-top: 14px;">
+                        <div class="slider-header">
+                            <label for="diffHardSlider" style="color: #7f1d1d;">Hard Difficulty Percentage:</label>
+                            <span class="slider-val-tag val-tag-hard" id="hardSliderVal">33%</span>
+                        </div>
+                        <input type="range" class="comp-slider" id="diffHardSlider" min="0" max="100" step="5"
+                            value="33" style="accent-color: #ef4444;">
+                    </div>
+
+                    <div class="residual-box">
+                        <span><strong>Residual Easy Allocation:</strong> <span id="residualEasyFormula">100% &minus; 33%
+                                &minus; 33%</span></span>
+                        <strong id="residualEasyVal" style="font-size: 15px; color: #15803d;">= 34% Easy</strong>
+                    </div>
+                </div>
+
+                <!-- Dynamic Difficulty Note -->
+                <div class="diff-summary-note" id="diffNote">
+                    <strong>AI Bank Difficulty Breakdown:</strong> 34% Easy, 33% Medium, and 33% Hard. Easy questions
+                    form the residual balance of all AI cases and descriptive problems.
+                </div>
+            </div>
         </div>
 
         <!-- Computer Generation Section -->
         <div class="inst-section">
-            <h3>2. Automated System Generation</h3>
+            <h3>4. Automated System Generation</h3>
             <ul>
                 <li>This question paper is <span class="highlight-text">dynamically generated by an integrated computer
                         algorithm</span> at the exact moment you click start.</li>
                 <li>There is <span class="highlight-text">absolutely zero human intervention</span> in the selection,
                     arrangement, or combination of these questions.</li>
-                <li>The integrated CPU randomly pulls from a massive, weighted database of past papers and mock tests,
-                    ensuring an unbiased, unique, and unpredictable paper for every single session.</li>
+                <li>The integrated CPU randomly pulls from the respective databases based on your chosen composition and
+                    difficulty profile, ensuring an unbiased, unique, and unpredictable paper for every single session.
+                </li>
             </ul>
         </div>
 
         <!-- Refresh Warning Section -->
         <div class="warning-box">
             <strong>⚠️ CRITICAL WARNING: DO NOT REFRESH</strong>
-            Because this exam is generated dynamically on server, <strong>refreshing, navigating back, or reloading the
+            Because this exam is generated dynamically in your browser session, <strong>refreshing, navigating back, or
+                reloading the
                 browser will permanently erase your current progress</strong>. If you refresh the page at any point, the
-            algorithm will instantly generate a completely new, question paper, and your previous session will be lost.
+            algorithm will instantly generate a completely new question paper, and your previous session will be lost.
         </div>
 
         <!-- Action Button -->
         <div class="start-btn-container">
-            <!-- This links directly to your 3D exam page -->
-            <a href="./pidt.html" class="start-btn">I Understand, Start Exam</a>
+            <a href="./pidt.html?ai_pct=50&qb_pct=50&diff_easy=34&diff_med=33&diff_hard=33" id="startExamBtn"
+                class="start-btn">I Understand, Start Exam</a>
         </div>
 
     </div>
+
+    <script>
+        (function () {
+            var slider = document.getElementById('ratioSlider');
+            var qbDisplay = document.getElementById('qbValDisplay');
+            var aiDisplay = document.getElementById('aiValDisplay');
+            var qbBar = document.getElementById('qbBar');
+            var aiBar = document.getElementById('aiBar');
+            var compNote = document.getElementById('compNote');
+            var startBtn = document.getElementById('startExamBtn');
+            var presetBtns = document.querySelectorAll('.preset-btn');
+
+            var medSlider = document.getElementById('diffMedSlider');
+            var hardSlider = document.getElementById('diffHardSlider');
+            var diffEasyDisplay = document.getElementById('diffEasyDisplay');
+            var diffMedDisplay = document.getElementById('diffMedDisplay');
+            var diffHardDisplay = document.getElementById('diffHardDisplay');
+            var diffBarEasy = document.getElementById('diffBarEasy');
+            var diffBarMed = document.getElementById('diffBarMed');
+            var diffBarHard = document.getElementById('diffBarHard');
+            var medSliderVal = document.getElementById('medSliderVal');
+            var hardSliderVal = document.getElementById('hardSliderVal');
+            var residualEasyVal = document.getElementById('residualEasyVal');
+            var residualEasyFormula = document.getElementById('residualEasyFormula');
+            var diffNote = document.getElementById('diffNote');
+            var diffPresetBtns = document.querySelectorAll('.diff-preset-btn');
+
+            var currentAi = 50;
+            var currentMed = 33;
+            var currentHard = 33;
+            var currentEasy = 34;
+
+            var urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.has('ai_pct')) {
+                currentAi = parseInt(urlParams.get('ai_pct'), 10);
+            } else {
+                try {
+                    var saved = localStorage.getItem('idt_exam_ai_pct');
+                    if (saved !== null) currentAi = parseInt(saved, 10);
+                } catch (e) { }
+            }
+            if (isNaN(currentAi) || currentAi < 0) currentAi = 0;
+            if (currentAi > 100) currentAi = 100;
+
+            if (urlParams.has('diff_med')) {
+                currentMed = parseInt(urlParams.get('diff_med'), 10);
+            } else {
+                try {
+                    var savedMed = localStorage.getItem('idt_diff_med');
+                    if (savedMed !== null) currentMed = parseInt(savedMed, 10);
+                } catch (e) { }
+            }
+
+            if (urlParams.has('diff_hard')) {
+                currentHard = parseInt(urlParams.get('diff_hard'), 10);
+            } else {
+                try {
+                    var savedHard = localStorage.getItem('idt_diff_hard');
+                    if (savedHard !== null) currentHard = parseInt(savedHard, 10);
+                } catch (e) { }
+            }
+
+            if (urlParams.has('difficulty')) {
+                var dParam = urlParams.get('difficulty').toLowerCase();
+                if (dParam === 'easy') { currentMed = 0; currentHard = 0; }
+                else if (dParam === 'medium') { currentMed = 100; currentHard = 0; }
+                else if (dParam === 'hard') { currentMed = 0; currentHard = 100; }
+            }
+
+            if (isNaN(currentMed) || currentMed < 0) currentMed = 0;
+            if (isNaN(currentHard) || currentHard < 0) currentHard = 0;
+            if (currentMed + currentHard > 100) {
+                currentHard = 100 - currentMed;
+            }
+            currentEasy = 100 - currentMed - currentHard;
+
+            function syncStartLink() {
+                var qb = 100 - currentAi;
+                startBtn.href = './pidt.html?ai_pct=' + currentAi + '&qb_pct=' + qb +
+                    '&diff_easy=' + currentEasy + '&diff_med=' + currentMed + '&diff_hard=' + currentHard;
+            }
+
+            function updateRatioUI(aiVal) {
+                currentAi = parseInt(aiVal, 10);
+                if (isNaN(currentAi)) currentAi = 50;
+                var qb = 100 - currentAi;
+
+                slider.value = currentAi;
+                qbDisplay.textContent = qb + '%';
+                aiDisplay.textContent = currentAi + '%';
+                qbBar.style.width = qb + '%';
+                aiBar.style.width = currentAi + '%';
+
+                try {
+                    localStorage.setItem('idt_exam_ai_pct', String(currentAi));
+                    localStorage.setItem('idt_exam_qb_pct', String(qb));
+                } catch (e) { }
+
+                presetBtns.forEach(function (btn) {
+                    var btnAi = parseInt(btn.getAttribute('data-ai'), 10);
+                    btn.classList.toggle('active', btnAi === currentAi);
+                });
+
+                if (currentAi === 100) {
+                    compNote.innerHTML = '<strong>Paper Composition:</strong> 100% AI Bank target. Case Scenario MCQs (30 Marks) and Descriptive Questions (84 Marks pool) prioritize the AI Bank (with Question Bank fallback when needed).';
+                } else if (currentAi === 0) {
+                    compNote.innerHTML = '<strong>Paper Composition:</strong> 100% Question Bank. All questions will be drawn exclusively from ICAI Mock Test Papers and official Question Bank.';
+                } else {
+                    var approxAiDesc = Math.round(84 * (currentAi / 100));
+                    var approxQbDesc = 84 - approxAiDesc;
+                    var aiCases = (currentAi >= 67) ? 2 : (currentAi <= 33 ? 1 : '1-2');
+                    var qbCases = (currentAi >= 67) ? 1 : (currentAi <= 33 ? 2 : '1-2');
+                    compNote.innerHTML = '<strong>Paper Composition:</strong> ' + qb + '% Question Bank &amp; ' + currentAi + '% AI Bank.<br>' +
+                        '• MCQs: ' + qbCases + ' case(s) from Question Bank &amp; ' + aiCases + ' case(s) from AI Bank.<br>' +
+                        '• Descriptive: ~' + approxQbDesc + ' Marks from Question Bank &amp; ~' + approxAiDesc + ' Marks from AI Bank (falls back to QB if AI Bank is not loaded).';
+                }
+
+                syncStartLink();
+            }
+
+            function updateDiffUI(med, hard) {
+                med = parseInt(med, 10);
+                hard = parseInt(hard, 10);
+                if (isNaN(med) || med < 0) med = 0;
+                if (isNaN(hard) || hard < 0) hard = 0;
+                if (med + hard > 100) hard = 100 - med;
+
+                var easy = 100 - med - hard;
+
+                currentMed = med;
+                currentHard = hard;
+                currentEasy = easy;
+
+                medSlider.value = med;
+                hardSlider.value = hard;
+
+                diffEasyDisplay.textContent = easy + '%';
+                diffMedDisplay.textContent = med + '%';
+                diffHardDisplay.textContent = hard + '%';
+
+                diffBarEasy.style.width = easy + '%';
+                diffBarMed.style.width = med + '%';
+                diffBarHard.style.width = hard + '%';
+
+                medSliderVal.textContent = med + '%';
+                hardSliderVal.textContent = hard + '%';
+
+                residualEasyFormula.textContent = '100% - ' + med + '% - ' + hard + '%';
+                residualEasyVal.textContent = '= ' + easy + '% Easy';
+
+                try {
+                    localStorage.setItem('idt_diff_med', String(med));
+                    localStorage.setItem('idt_diff_hard', String(hard));
+                    localStorage.setItem('idt_diff_easy', String(easy));
+                } catch (e) { }
+
+                diffPresetBtns.forEach(function (btn) {
+                    var preset = btn.getAttribute('data-preset');
+                    var isActive = false;
+                    if (preset === 'easy' && easy === 100 && med === 0 && hard === 0) isActive = true;
+                    else if (preset === 'med' && med === 100 && easy === 0 && hard === 0) isActive = true;
+                    else if (preset === 'hard' && hard === 100 && easy === 0 && med === 0) isActive = true;
+                    else if (preset === 'balanced' && easy === 34 && med === 33 && hard === 33) isActive = true;
+                    else if (preset === 'realistic' && easy === 20 && med === 50 && hard === 30) isActive = true;
+                    btn.classList.toggle('active', isActive);
+                });
+
+                if (easy === 100) {
+                    diffNote.innerHTML = '<strong>AI Difficulty Breakdown:</strong> 100% Easy. All AI Bank case scenarios and descriptive problems will be selected from the Easy difficulty tier.';
+                } else if (med === 100) {
+                    diffNote.innerHTML = '<strong>AI Difficulty Breakdown:</strong> 100% Medium. All AI Bank case scenarios and descriptive problems will be selected from the Medium difficulty tier.';
+                } else if (hard === 100) {
+                    diffNote.innerHTML = '<strong>AI Difficulty Breakdown:</strong> 100% Hard. All AI Bank case scenarios and descriptive problems will be selected from the Hard analytical difficulty tier.';
+                } else {
+                    diffNote.innerHTML = '<strong>AI Difficulty Breakdown:</strong> ' + easy + '% Easy, ' + med + '% Medium, and ' + hard + '% Hard. Easy questions will form the ' + easy + '% residual balance.';
+                }
+
+                syncStartLink();
+            }
+
+            slider.addEventListener('input', function () {
+                updateRatioUI(slider.value);
+            });
+
+            presetBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    updateRatioUI(btn.getAttribute('data-ai'));
+                });
+            });
+
+            medSlider.addEventListener('input', function () {
+                var medVal = parseInt(medSlider.value, 10);
+                if (medVal + currentHard > 100) {
+                    currentHard = 100 - medVal;
+                }
+                updateDiffUI(medVal, currentHard);
+            });
+
+            hardSlider.addEventListener('input', function () {
+                var hardVal = parseInt(hardSlider.value, 10);
+                if (hardVal + currentMed > 100) {
+                    currentMed = 100 - hardVal;
+                }
+                updateDiffUI(currentMed, hardVal);
+            });
+
+            diffPresetBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    var preset = btn.getAttribute('data-preset');
+                    if (preset === 'easy') updateDiffUI(0, 0);
+                    else if (preset === 'med') updateDiffUI(100, 0);
+                    else if (preset === 'hard') updateDiffUI(0, 100);
+                    else if (preset === 'balanced') updateDiffUI(33, 33);
+                    else if (preset === 'realistic') updateDiffUI(50, 30);
+                });
+            });
+
+            updateRatioUI(currentAi);
+            updateDiffUI(currentMed, currentHard);
+        })();
+    </script>
 
 </body>
 

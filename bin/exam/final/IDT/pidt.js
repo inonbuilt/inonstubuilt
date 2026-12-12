@@ -1,841 +1,455 @@
 // ==========================================
-// 1. GLOBAL STATE & UTILITIES
+// CA FINAL PAPER 5 (IDT) — PREFINAL 100-MARK EXAM ENGINE
 // ==========================================
-let rawExamElements = [];
-let selectedOptions = new Set(); 
-let examCompleted = false;
-let physicsBound = false;
-let selectedMCQs = []; 
-let selectedDescriptive = []; 
 
-const TEXT_CHUNK_LIMIT = 90;
+const SESSION_MCQ_KEY = "cn_idt_seen_mcqs";
+const SESSION_DESC_KEY = "cn_idt_seen_desc";
 
-function shuffleArray(array) {
-    let shuffled = [...array];
-    for (let i = shuffled.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+const examState = {
+    rawExamElements: [],
+    selectedOptions: new Set(),
+    userAnswersMap: {},
+    examCompleted: false,
+    selectedMCQs: [],
+    selectedDescriptive: [],
+    durationSeconds: (3 * 60 * 60) + (15 * 60),
+    onTimeout: () => revealAnswers()
+};
+
+let currentExamDistribution = { aiPct: 50, qbPct: 50, diffEasy: 34, diffMed: 33, diffHard: 33 };
+
+function getMtpPlacement(q) {
+    const match = q.question_id && q.question_id.match(/_(\d)[a-c]?(?:_OR)?$/i);
+    if (match) {
+        return parseInt(match[1], 10);
     }
-    return shuffled;
+    return Number(q.placement) || 1;
 }
 
-function debounce(func, wait) {
-    let timeout;
-    return function(...args) {
-        clearTimeout(timeout);
-        timeout = setTimeout(() => func.apply(this, args), wait);
-    };
+function getQuestionWeight(q) {
+    const ch = (typeof resolveIdtChapterInfo === 'function') ? resolveIdtChapterInfo(q) : null;
+    return ch ? (ch.icaiWeight || 5) : 5;
 }
 
-function getCurrentExamDate() {
-    const today = new Date();
-    const day = String(today.getDate()).padStart(2, '0');
-    const month = String(today.getMonth() + 1).padStart(2, '0');
-    const year = today.getFullYear();
-    return `${day}-${month}-${year}`;
-}
+function pickSessionMCQs(qbPool, aiPool, count = 3, aiPct = 50, diffDist = { diffEasy: 34, diffMed: 33, diffHard: 33 }) {
+    if (!Array.isArray(qbPool)) qbPool = [];
+    if (!Array.isArray(aiPool)) aiPool = [];
 
-function readCssPx(styles, propertyName, fallbackValue) {
-    const value = parseFloat(styles.getPropertyValue(propertyName));
-    return Number.isFinite(value) ? value : fallbackValue;
-}
+    let seenMcqs = getSessionSeenSet(SESSION_MCQ_KEY);
+    const currentPaperSigs = new Set();
+    const chosenChapterIds = new Set();
 
-function splitPlainTextForPagination(text) {
-    if (/<[^>]+>/.test(text)) return [text];
-
-    const chunks = [];
-    const softParts = text
-        .replace(/([,;:])\s+/g, '$1 [SOFT_SPLIT]')
-        .split('[SOFT_SPLIT]');
-
-    softParts.forEach(part => {
-        const trimmed = part.trim();
-        if (!trimmed) return;
-
-        if (trimmed.length <= TEXT_CHUNK_LIMIT) {
-            chunks.push(trimmed);
-            return;
-        }
-
-        let current = "";
-        trimmed.split(/\s+/).forEach(word => {
-            const next = current ? `${current} ${word}` : word;
-
-            if (next.length > TEXT_CHUNK_LIMIT && current) {
-                chunks.push(current);
-                current = word;
-            } else {
-                current = next;
-            }
-        });
-
-        if (current) chunks.push(current);
-    });
-
-    return chunks.length ? chunks : [text];
-}
-
-function formatTableForDisplay(tableNode) {
-    if (!tableNode || !tableNode.querySelectorAll) return;
-
-    const allRows = Array.from(tableNode.querySelectorAll('tr'));
-    if (allRows.length === 0) return;
-
-    const isAmountContent = (text) => {
-        const clean = text.replace(/<[^>]+>/g, '').trim();
-        if (!clean || clean === '-' || clean === '–' || clean === '—' || /^nil$/i.test(clean) || /^none$/i.test(clean)) return true;
-        const lines = clean.split('\n').map(l => l.trim()).filter(Boolean);
-        if (lines.length === 0) return true;
-        let numCount = 0;
-        for (const line of lines) {
-            if (/^[₹$€£\s\(\)\d,.\-%—–/]+$/.test(line) || /^nil$/i.test(line) || /^none$/i.test(line) || line === '-') {
-                numCount++;
-            }
-        }
-        return numCount > 0 && (numCount / lines.length >= 0.6);
-    };
-
-    const amountPattern = /(\b(amount|rs|inr|usd|value|price|cost|rate|tax|total|dr|cr|lakh|crore|million|cfat|pv|bal)\b|[₹$€£%])/i;
-    const particularsPattern = /\b(particulars?|descs?|details?|narrations?|nature|reasons?|transactions?)\b/i;
-    const snoPattern = /\b(s\.?\s*no|sl\.?\s*no|sr\.?\s*no|item)\b/i;
-
-    const colRoles = {};
-    const firstRowCells = Array.from(allRows[0].children);
-
-    firstRowCells.forEach((cell, cIdx) => {
-        const cleanText = cell.textContent.trim();
-        if (particularsPattern.test(cleanText)) {
-            colRoles[cIdx] = 'particulars';
-        } else if (amountPattern.test(cleanText)) {
-            colRoles[cIdx] = 'amount';
-        } else if (snoPattern.test(cleanText)) {
-            colRoles[cIdx] = 'sno';
-        }
-    });
-
-    const dataCounts = {};
-    allRows.slice(1).forEach(row => {
-        const cells = Array.from(row.children);
-        cells.forEach((cell, cIdx) => {
-            if (cell.getAttribute('colspan') && parseInt(cell.getAttribute('colspan')) > 1) return;
-            if (!dataCounts[cIdx]) dataCounts[cIdx] = { total: 0, numeric: 0 };
-            const text = cell.textContent.trim();
-            if (text) {
-                dataCounts[cIdx].total++;
-                if (isAmountContent(text)) {
-                    dataCounts[cIdx].numeric++;
-                }
-            }
-        });
-    });
-
-    Object.keys(dataCounts).forEach(cIdx => {
-        if (!colRoles[cIdx]) {
-            const counts = dataCounts[cIdx];
-            if (counts.total > 0 && (counts.numeric / counts.total >= 0.5)) {
-                colRoles[cIdx] = 'amount';
-            }
-        }
-    });
-
-    if (firstRowCells.length === 2) {
-        if (!colRoles[0] && !colRoles[1]) {
-            colRoles[0] = 'particulars';
-            colRoles[1] = 'amount';
-        } else if (colRoles[0] === 'particulars' && !colRoles[1]) {
-            colRoles[1] = 'amount';
-        }
-    }
-
-    allRows.forEach(row => {
-        const cells = Array.from(row.children);
-        cells.forEach((cell, cIdx) => {
-            if (cell.getAttribute('colspan') && parseInt(cell.getAttribute('colspan')) > 1) return;
-            const role = colRoles[cIdx];
-            if (role === 'amount') {
-                cell.classList.add('col-amount');
-            } else if (role === 'particulars') {
-                cell.classList.add('col-particulars');
-            } else if (role === 'sno') {
-                cell.classList.add('col-sno');
-            }
-            if (isAmountContent(cell.textContent.trim()) && cell.textContent.trim().length > 0) {
-                cell.classList.add('cell-amount');
-            }
-        });
-    });
-}
-
-function splitTableIntoElements(tableNode) {
-    formatTableForDisplay(tableNode);
-    const allRows = Array.from(tableNode.querySelectorAll('tr'));
-    if (allRows.length <= 4) {
-        return [`<div class="table-wrapper">${tableNode.outerHTML}</div>`];
-    }
-
-    let headerRows = [];
-    let dataRows = [];
-
-    const thead = tableNode.querySelector('thead');
-    if (thead) {
-        headerRows = Array.from(thead.querySelectorAll('tr'));
-        const tbody = tableNode.querySelector('tbody') || tableNode;
-        dataRows = Array.from(tbody.querySelectorAll('tr')).filter(r => !headerRows.includes(r));
+    let targetAiCases = 0;
+    if (aiPool.length === 0) {
+        targetAiCases = 0;
+    } else if (qbPool.length === 0 || aiPct === 100) {
+        targetAiCases = count;
+    } else if (aiPct === 0) {
+        targetAiCases = 0;
+    } else if (aiPct >= 67) {
+        targetAiCases = 2;
+    } else if (aiPct <= 33) {
+        targetAiCases = 1;
     } else {
-        let headerDone = false;
-        for (let i = 0; i < allRows.length; i++) {
-            const row = allRows[i];
-            const thCount = row.querySelectorAll('th').length;
-            if (thCount > 0 && !headerDone) {
-                headerRows.push(row);
-            } else {
-                headerDone = true;
-                dataRows.push(row);
-            }
-        }
-        if (headerRows.length === 0 && allRows.length > 0) {
-            headerRows.push(allRows[0]);
-            dataRows = allRows.slice(1);
-        }
+        targetAiCases = (Math.random() * 100 < aiPct) ? 2 : 1;
     }
+    const targetQbCases = count - targetAiCases;
 
-    if (dataRows.length <= 4) {
-        return [`<div class="table-wrapper">${tableNode.outerHTML}</div>`];
-    }
+    function pickFromPool(sourcePool, n, sourceLabel, dist) {
+        if (!Array.isArray(sourcePool) || sourcePool.length === 0 || n <= 0) return [];
+        const taggedPool = sourcePool.map(cs => Object.assign({}, cs, {
+            _sourceBank: sourceLabel,
+            _meta: (typeof resolveIdtChapterInfo === 'function') ? resolveIdtChapterInfo(cs) : null
+        }));
+        let unseen = shuffleArray(taggedPool.filter(cs => !isItemSeen(cs, seenMcqs)));
+        const picked = [];
 
-    const headerHtml = headerRows.map(r => r.outerHTML).join('');
-    const rowHtmls = dataRows.map(r => r.outerHTML);
+        for (let k = 0; k < n; k++) {
+            const targetDiff = (sourceLabel === 'AI Bank' && dist)
+                ? sampleDifficulty(dist.diffEasy, dist.diffMed, dist.diffHard)
+                : null;
 
-    let attrs = '';
-    if (tableNode.attributes) {
-        for (let i = 0; i < tableNode.attributes.length; i++) {
-            const a = tableNode.attributes[i];
-            attrs += ` ${a.name}="${a.value}"`;
-        }
-    }
-
-    return [{
-        type: 'splittable-table',
-        attrs: attrs,
-        headerHtml: headerHtml,
-        rows: rowHtmls
-    }];
-}
-
-function splitListIntoElements(listNode) {
-    const items = Array.from(listNode.children).filter(item => item.tagName === 'LI');
-    if (items.length <= 2) return [listNode.outerHTML];
-
-    return items.map((item, index) => {
-        const list = listNode.cloneNode(false);
-        list.style.margin = "4px 0";
-        list.style.paddingLeft = "22px";
-        if (list.tagName === 'OL') list.start = index + 1;
-        list.appendChild(item.cloneNode(true));
-        return list.outerHTML;
-    });
-}
-
-function splitHtmlIntoElements(htmlString) {
-    const temp = document.createElement('div');
-    temp.innerHTML = htmlString;
-    let elements = [];
-
-    const blockTags = ['P', 'DIV', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'BLOCKQUOTE', 'PRE', 'HR', 'LI'];
-
-    Array.from(temp.childNodes).forEach(node => {
-        if (node.nodeType === 1) { 
-            const isBlock = blockTags.includes(node.tagName);
-
-            if (node.classList && node.classList.contains('no-split')) {
-                elements.push(node.outerHTML);
-                if (isBlock) elements.push(`<div style="display:block; height:10px; width:100%;"></div>`);
-            } 
-            else if (node.tagName === 'TABLE') {
-                elements = elements.concat(splitTableIntoElements(node));
-                elements.push(`<div style="display:block; height:10px; width:100%;"></div>`);
-            } 
-            else if (node.tagName === 'UL' || node.tagName === 'OL') {
-                elements = elements.concat(splitListIntoElements(node));
-                elements.push(`<div style="display:block; height:10px; width:100%;"></div>`);
-            } 
-            else if (node.querySelector('table, ul, ol')) {
-                Array.from(node.childNodes).forEach(child => {
-                    if (child.nodeType === 1) {
-                        elements = elements.concat(splitHtmlIntoElements(child.outerHTML));
-                    } else if (child.nodeType === 3 && child.textContent.trim() !== '') {
-                        splitPlainTextForPagination(child.textContent).forEach(chunk => {
-                            elements.push(`<span style="display:inline;">${chunk.trim()} </span>`);
-                        });
-                    }
+            let candidate = null;
+            if (targetDiff) {
+                candidate = unseen.find(cs => {
+                    const d = (cs.difficulty || cs.diffuculty || '').toLowerCase();
+                    const chId = cs._meta ? cs._meta.id : '';
+                    return d === targetDiff && !currentPaperSigs.has(getItemSignature(cs)) && !chosenChapterIds.has(chId);
                 });
-            } 
-            else {
-                let safeHtml = node.innerHTML
-                    .replace(/<br\s*\/?>/gi, '<br>[SPLIT]')
-                    .replace(/(\.|\?|!)\s+/g, '$1[SPLIT]');
-
-                let sentences = safeHtml.split('[SPLIT]');
-                sentences.forEach((sentence) => {
-                    splitPlainTextForPagination(sentence).forEach(chunk => {
-                        if (chunk.trim() === "") return;
-                        let clone = node.cloneNode(false);
-                        clone.innerHTML = chunk.trim() + " ";
-                        clone.style.display = "inline"; 
-                        elements.push(clone.outerHTML);
+                if (!candidate) {
+                    candidate = unseen.find(cs => {
+                        const d = (cs.difficulty || cs.diffuculty || '').toLowerCase();
+                        return d === targetDiff && !currentPaperSigs.has(getItemSignature(cs));
                     });
-                });
-
-                if (isBlock) {
-                    elements.push(`<div style="display:block; height:10px; width:100%;"></div>`);
                 }
             }
-        } else if (node.nodeType === 3 && node.textContent.trim() !== '') {
-            splitPlainTextForPagination(node.textContent).forEach(chunk => {
-                elements.push(`<span style="display:inline;">${chunk.trim()} </span>`);
-            });
-        }
-    });
-    return elements;
-}
-
-function getRandomCombinationForMarks(questions, targetMarks) {
-    let validCombinations = [];
-
-    function findCombos(startIndex, currentCombo, currentSum) {
-        if (currentSum === targetMarks) {
-            validCombinations.push([...currentCombo]);
-            return;
-        }
-        if (currentSum > targetMarks) return;
-
-        for (let i = startIndex; i < questions.length; i++) {
-            currentCombo.push(questions[i]);
-            findCombos(i + 1, currentCombo, currentSum + (Number(questions[i].marks) || 0));
-            currentCombo.pop();
-        }
-    }
-
-    findCombos(0, [], 0);
-
-    if (validCombinations.length > 0) {
-        const randomIndex = Math.floor(Math.random() * validCombinations.length);
-        return shuffleArray(validCombinations[randomIndex]); 
-    } else {
-        let greedyCombo = [];
-        let sum = 0;
-        let shuffled = shuffleArray(questions);
-        for (let q of shuffled) {
-            let m = Number(q.marks) || 0;
-            if (sum + m <= targetMarks) {
-                greedyCombo.push(q);
-                sum += m;
+            if (!candidate) {
+                candidate = unseen.find(cs => {
+                    const chId = cs._meta ? cs._meta.id : '';
+                    return !currentPaperSigs.has(getItemSignature(cs)) && !chosenChapterIds.has(chId);
+                });
+            }
+            if (!candidate) {
+                candidate = unseen.find(cs => !currentPaperSigs.has(getItemSignature(cs)));
+            }
+            if (candidate) {
+                picked.push(candidate);
+                currentPaperSigs.add(getItemSignature(candidate));
+                if (candidate._meta) chosenChapterIds.add(candidate._meta.id);
+                unseen = unseen.filter(cs => cs !== candidate);
             }
         }
-        return greedyCombo;
+
+        if (picked.length < n) {
+            const fallback = shuffleArray(taggedPool);
+            for (let i = 0; i < fallback.length; i++) {
+                const cs = fallback[i];
+                if (picked.length >= n) break;
+                const sig = getItemSignature(cs);
+                if (!currentPaperSigs.has(sig)) {
+                    picked.push(cs);
+                    currentPaperSigs.add(sig);
+                    if (cs._meta) chosenChapterIds.add(cs._meta.id);
+                }
+            }
+        }
+        return picked;
     }
+
+    const pickedAi = pickFromPool(aiPool, targetAiCases, 'AI Bank', diffDist);
+    const pickedQb = pickFromPool(qbPool, targetQbCases, 'Question Bank', null);
+    const chosen = shuffleArray(pickedAi.concat(pickedQb));
+
+    if (chosen.length < count) {
+        const combined = qbPool.map(cs => Object.assign({}, cs, { _sourceBank: 'Question Bank' }))
+            .concat(aiPool.map(cs => Object.assign({}, cs, { _sourceBank: 'AI Bank' })));
+        const fallback = shuffleArray(combined);
+        for (let i = 0; i < fallback.length; i++) {
+            const cs = fallback[i];
+            if (chosen.length >= count) break;
+            const sig = getItemSignature(cs);
+            if (!currentPaperSigs.has(sig)) {
+                chosen.push(cs);
+                currentPaperSigs.add(sig);
+            }
+        }
+    }
+
+    if (seenMcqs.size + chosen.length >= qbPool.length + aiPool.length) {
+        seenMcqs.clear();
+    }
+    chosen.forEach(cs => markItemSeen(cs, seenMcqs));
+    saveSessionSeenSet(SESSION_MCQ_KEY, seenMcqs);
+    return chosen;
+}
+
+function generateRandomPaper(aiPct = 50, diffDist = { diffEasy: 34, diffMed: 33, diffHard: 33 }) {
+    const TOTAL_DESCRIPTIVE_MARKS = 84;
+    const MARK_PATTERNS = {
+        1: [[14], [10, 4]],
+        2: [[10, 4]],
+        3: [[5, 5, 4], [6, 4, 4]],
+        4: [[5, 5, 4], [6, 4, 4]],
+        5: [[5, 5, 4], [6, 4, 4]],
+        6: [[6, 4, 4], [5, 5, 4]]
+    };
+
+    const seenDesc = getSessionSeenSet(SESSION_DESC_KEY);
+    const mtpPool = (typeof descriptiveQuestions !== 'undefined' && Array.isArray(descriptiveQuestions) ? descriptiveQuestions : [])
+        .map(q => Object.assign({}, q, {
+            _sourceBank: 'Question Bank',
+            _subSource: 'MTP',
+            _meta: (typeof resolveIdtChapterInfo === 'function') ? resolveIdtChapterInfo(q) : null
+        }));
+    const icaiPool = getOptionalIdtIcaiSmPool().map(q => Object.assign({}, q, {
+        _sourceBank: 'Question Bank',
+        _subSource: 'ICAI',
+        _meta: (typeof resolveIdtChapterInfo === 'function') ? resolveIdtChapterInfo(q) : null
+    }));
+    const aiPool = getOptionalIdtAiDescPool().map(q => Object.assign({}, q, {
+        _sourceBank: 'AI Bank',
+        _meta: (typeof resolveIdtChapterInfo === 'function') ? resolveIdtChapterInfo(q) : null
+    }));
+
+    const effectiveAiPct = aiPool.length > 0 ? aiPct : 0;
+    const targetAiMarks = Math.round(TOTAL_DESCRIPTIVE_MARKS * (effectiveAiPct / 100));
+    const allPool = aiPool.concat(mtpPool).concat(icaiPool);
+
+    for (let attempt = 0; attempt < 300; attempt++) {
+        const strictUnseenOnly = attempt < 180;
+        const usedBaseIds = new Set();
+        const usedSigs = new Set();
+        let remainingAiMarks = targetAiMarks;
+        let remainingTotalMarks = TOTAL_DESCRIPTIVE_MARKS;
+        let customsMarks = 0; // Target ~16-24 marks from Customs & FTP out of 84M
+        const questions = [];
+        let success = true;
+
+        for (let qNum = 1; qNum <= 6; qNum++) {
+            const patterns = MARK_PATTERNS[qNum] || [[5, 5, 4]];
+            const pattern = patterns[Math.floor(Math.random() * patterns.length)];
+            const chosenParts = [];
+
+            for (let i = 0; i < pattern.length; i++) {
+                const mark = pattern[i];
+                const pAi = remainingTotalMarks > 0 ? Math.max(0, Math.min(1, remainingAiMarks / remainingTotalMarks)) : 0;
+                const preferAi = (effectiveAiPct === 100) ? true : (effectiveAiPct === 0) ? false : (Math.random() < pAi);
+                const isLastSubPartOfCustomsSlot = (qNum >= 2 && qNum <= 6 && i === pattern.length - 1);
+
+                function filterPool(pool, enforcePlacement, enforceUnseen) {
+                    return pool.filter(q => {
+                        if (Number(q.marks) !== mark) return false;
+                        const baseId = getBaseQuestionId(q.question_id);
+                        if (usedBaseIds.has(baseId) || usedSigs.has(getItemSignature(q))) return false;
+                        if (enforceUnseen && isItemSeen(q, seenDesc)) return false;
+                        if (enforcePlacement && q._subSource === 'MTP' && getMtpPlacement(q) !== qNum) return false;
+
+                        const partType = q._meta ? q._meta.part : 'GST';
+                        const isCustomsOrFtp = (partType === 'Customs' || partType === 'FTP');
+                        if (qNum === 1 && isCustomsOrFtp) return false;
+                        if (isLastSubPartOfCustomsSlot && customsMarks < 20 && !isCustomsOrFtp) return false;
+                        if (!isLastSubPartOfCustomsSlot && isCustomsOrFtp) return false;
+                        return true;
+                    });
+                }
+
+                let candidates = filterPool(allPool, true, strictUnseenOnly);
+                if (candidates.length === 0) candidates = filterPool(allPool, false, strictUnseenOnly);
+                if (candidates.length === 0) candidates = filterPool(allPool, true, false);
+                if (candidates.length === 0) candidates = filterPool(allPool, false, false);
+                if (candidates.length === 0) {
+                    candidates = allPool.filter(q => {
+                        if (Number(q.marks) !== mark) return false;
+                        const baseId = getBaseQuestionId(q.question_id);
+                        return !usedBaseIds.has(baseId) && !usedSigs.has(getItemSignature(q));
+                    });
+                }
+
+                if (candidates.length === 0) { success = false; break; }
+
+                const aiMatches = candidates.filter(q => q._sourceBank === 'AI Bank');
+                const qbMatches = candidates.filter(q => q._sourceBank !== 'AI Bank');
+                let candidate = null;
+
+                if (preferAi && aiMatches.length > 0) {
+                    const targetDiff = sampleDifficulty(diffDist.diffEasy, diffDist.diffMed, diffDist.diffHard);
+                    const matchedDiff = aiMatches.filter(q => (q.difficulty || q.diffuculty || '').toLowerCase() === targetDiff);
+                    const pool = matchedDiff.length > 0 ? matchedDiff : aiMatches;
+                    candidate = pool[Math.floor(Math.random() * pool.length)];
+                } else {
+                    const pool = qbMatches.length > 0 ? qbMatches : candidates;
+                    candidate = pool[Math.floor(Math.random() * pool.length)];
+                }
+
+                if (!candidate) { success = false; break; }
+
+                usedBaseIds.add(getBaseQuestionId(candidate.question_id));
+                usedSigs.add(getItemSignature(candidate));
+                const partType = candidate._meta ? candidate._meta.part : 'GST';
+                if (partType === 'Customs' || partType === 'FTP') customsMarks += mark;
+                if (candidate._sourceBank === 'AI Bank') remainingAiMarks -= mark;
+                remainingTotalMarks -= mark;
+                chosenParts.push(candidate);
+            }
+
+            if (!success) break;
+            questions.push({ placement: qNum, parts: chosenParts });
+        }
+
+        if (success && (customsMarks >= 12 || attempt > 200)) {
+            if (!strictUnseenOnly) seenDesc.clear();
+            questions.forEach(group => group.parts.forEach(part => markItemSeen(part, seenDesc)));
+            saveSessionSeenSet(SESSION_DESC_KEY, seenDesc);
+            return questions;
+        }
+    }
+
+    // Fallback by MTP placement
+    seenDesc.clear();
+    const fallbackQuestions = [];
+    const fallbackUsedBaseIds = new Set();
+    const fallbackUsedSigs = new Set();
+    for (let qNum = 1; qNum <= 6; qNum++) {
+        const availableParts = allPool.filter(q => {
+            const baseId = getBaseQuestionId(q.question_id);
+            return getMtpPlacement(q) === qNum && !fallbackUsedBaseIds.has(baseId) && !fallbackUsedSigs.has(getItemSignature(q));
+        });
+        const shuffled = shuffleArray(availableParts);
+        const parts = [];
+        let sum = 0;
+        for (let i = 0; i < shuffled.length; i++) {
+            const q = shuffled[i];
+            const m = Number(q.marks) || 0;
+            const baseId = getBaseQuestionId(q.question_id);
+            if (!fallbackUsedBaseIds.has(baseId) && sum + m <= 14) {
+                parts.push(q);
+                fallbackUsedBaseIds.add(baseId);
+                fallbackUsedSigs.add(getItemSignature(q));
+                sum += m;
+                if (sum === 14) break;
+            }
+        }
+        fallbackQuestions.push({ placement: qNum, parts: parts });
+    }
+    fallbackQuestions.forEach(group => group.parts.forEach(part => markItemSeen(part, seenDesc)));
+    saveSessionSeenSet(SESSION_DESC_KEY, seenDesc);
+    return fallbackQuestions;
 }
 
 // ==========================================
-// 2. INITIALIZATION & GENERATION
+// INITIALIZATION & DATA RENDERING
 // ==========================================
 document.addEventListener("DOMContentLoaded", () => {
-    if (typeof mcqData !== 'undefined') {
-        selectedMCQs = shuffleArray(mcqData).slice(0, 3);
+    currentExamDistribution = readDistributionParams('idt_exam');
+
+    const qbMcqPool = (typeof mcqData !== 'undefined' && Array.isArray(mcqData)) ? mcqData : [];
+    const aiMcqPool = getOptionalIdtAiMcqPool();
+    if (qbMcqPool.length > 0 || aiMcqPool.length > 0) {
+        examState.selectedMCQs = pickSessionMCQs(qbMcqPool, aiMcqPool, 3, currentExamDistribution.aiPct, currentExamDistribution);
     }
 
-    if (typeof descriptiveQuestions !== 'undefined') {
-        const uniquePlacements = [...new Set(descriptiveQuestions.map(q => q.placement))].sort((a,b) => a-b);
-        uniquePlacements.forEach(num => {
-            let availableParts = descriptiveQuestions.filter(q => q.placement === num);
-            let selectedParts = getRandomCombinationForMarks(availableParts, 14);
-            selectedDescriptive.push({ placement: num, parts: selectedParts });
-        });
+    const qbDescPool = (typeof descriptiveQuestions !== 'undefined' && Array.isArray(descriptiveQuestions)) ? descriptiveQuestions : [];
+    if (qbDescPool.length > 0 || getOptionalIdtIcaiSmPool().length > 0 || getOptionalIdtAiDescPool().length > 0) {
+        examState.selectedDescriptive = generateRandomPaper(currentExamDistribution.aiPct, currentExamDistribution);
     }
 
-    generateExamData(); 
-    renderBookPages();  
-    
-    window.addEventListener('resize', debounce(() => {
-        renderBookPages();
-    }, 300));
+    generateExamData();
+    renderIdtBookPages(examState);
+    window.addEventListener('resize', debounce(() => { if (!examState.examCompleted) renderIdtBookPages(examState); }, 300));
 });
 
 function generateExamData() {
-    rawExamElements = []; 
-
+    examState.rawExamElements = [];
     const examDate = getCurrentExamDate();
 
-    // Changed to Paper 5: Indirect Tax Laws
-    rawExamElements.push(`
+    examState.rawExamElements.push(`
         <div class="watermark">CIDT5</div>
         <div class="header-center">FINAL EXAM<br>PAPER - 5<br>${examDate}<br>INDIRECT TAX LAWS</div>
         <div style="text-align: right; font-weight: bold; margin: 10px 0;">Maximum Marks - 100</div>
         <div class="header-center" style="margin-top: 10px; text-decoration: underline;">GENERAL INSTRUCTIONS</div>
         <ul class="instructions">
-            <li>Part I: Objective Type Questions (30 Marks).</li>
-            <li>Part II: Descriptive Answers (70 Marks). Question 1 is compulsory.</li>
-            <li>Duration of the examination is 3 hours.</li>
+            <li>Part I: Objective Type Questions (30 Marks). All Case Scenarios are compulsory.</li>
+            <li>Part II: Descriptive Answers (70 Marks). Question 1 is compulsory (14 Marks). Answer any four out of Questions 2 to 6.</li>
+            <li>Duration of the examination is 3 hours (180 Minutes).</li>
+            <li>Working notes should form part of the respective answers.</li>
+            <li>Appropriate statutory provisions and assumptions should be stated clearly.</li>
         </ul>
     `);
 
-    // --- MCQ GENERATION ---
-    if (selectedMCQs.length > 0) {
-        selectedMCQs.forEach((block, bIdx) => {
-            rawExamElements.push(`<h3 class="no-split" style="color:#2563eb; border-bottom:1px solid #ccc; padding-bottom:5px; margin-top:15px; display:block;">Case Study ${bIdx + 1}</h3>`);
-            rawExamElements = rawExamElements.concat(splitHtmlIntoElements(block.caseText));
-
-            block.questions.forEach((q, qIdx) => {
-                rawExamElements.push(`<div class="mcq-item no-split" data-qid="${q.question_id}" style="height:14px; display:block;"></div>`);
-                
-                splitPlainTextForPagination(q.question).forEach((chunk, chunkIdx) => {
-                    const label = chunkIdx === 0 ? `<strong>Q${qIdx+1}:</strong> ` : "";
-                    rawExamElements.push(`<span class="mcq-question-text" data-qid="${q.question_id}" style="display:inline; line-height:1.5; font-size:calc(15px * var(--font-scale));">${label}${chunk} </span>`);
+    if (examState.selectedMCQs.length > 0) {
+        examState.rawExamElements.push(`
+            <div class="header-center section-divider no-split" style="margin: 25px 0 15px 0; font-size: 15px; font-weight: bold; border-top: 2px solid #0f172a; padding-top: 12px; text-transform: uppercase;">
+                PART I &ndash; MULTIPLE CHOICE QUESTIONS (30 MARKS)
+            </div>
+        `);
+        examState.selectedMCQs.forEach((block, bIdx) => {
+            examState.rawExamElements.push(`<h3 class="no-split" style="color:#0f172a; border-bottom:1.5px solid #0f172a; padding-bottom:4px; margin-top:18px; margin-bottom:10px; font-size:15px; font-weight:bold; display:block; letter-spacing:0.5px;">CASE SCENARIO ${bIdx + 1}</h3>`);
+            examState.rawExamElements = examState.rawExamElements.concat(splitHtmlIntoElements(prepareCaseStudyHtml(block.caseText)));
+            (block.questions || []).forEach((q, qIdx) => {
+                examState.rawExamElements.push(`<div class="mcq-item no-split" data-qid="${q.question_id}" style="height:14px; display:block;"></div>`);
+                splitPlainTextForPagination(formatQuestionText(q.question)).forEach((chunk, chunkIdx) => {
+                    const label = chunkIdx === 0 ? `<strong>Q${qIdx + 1}:</strong> ` : "";
+                    examState.rawExamElements.push(`<span class="mcq-question-text" data-qid="${q.question_id}" style="display:inline; line-height:1.5; font-size:calc(15px * var(--font-scale));">${label}${chunk} </span>`);
                 });
-
-                rawExamElements.push(`<div style="display:block; height:8px; width:100%;"></div>`);
-
-                q.options.forEach((opt, i) => {
-                    const isCorrect = examCompleted && (i === q.answer) ? "correct-ans" : "";
-                    const optionHtml = `<div class="mcq-option no-split ${isCorrect}" data-qid="${q.question_id}" onclick="selectOption(this)" id="q-${bIdx}-${qIdx}-${i}">${opt}</div>`;
-                    rawExamElements.push(optionHtml);
+                examState.rawExamElements.push(`<div style="display:block; height:8px; width:100%;"></div>`);
+                (q.options || []).forEach((opt, i) => {
+                    const isCorrect = examState.examCompleted && (i === q.answer) ? "correct-ans" : "";
+                    examState.rawExamElements.push(`<div class="mcq-option no-split ${isCorrect}" data-qid="${q.question_id}" data-optidx="${i}" onclick="selectOption(this)" id="q-${bIdx}-${qIdx}-${i}">${sanitizeInsertedMathHtml(opt)}</div>`);
                 });
-
-                if (examCompleted) {
-                    rawExamElements.push(`<div class="solution-box no-split" style="margin-bottom:15px; display:block;">Correct Answer: ${q.options[q.answer]}</div>`);
+                if (examState.examCompleted) {
+                    const explHtml = q.explanation ? `<br><span style="font-size:13px; color:#475569; margin-top:6px; display:block; line-height:1.45;"><strong>Explanation:</strong> ${formatExplanationHtml(q.explanation)}</span>` : "";
+                    examState.rawExamElements.push(`<div class="solution-box no-split" style="margin-bottom:15px; display:block;"><strong>Correct Answer:</strong> Option ${String.fromCharCode(65 + q.answer)} &ndash; ${sanitizeInsertedMathHtml(q.options[q.answer])}${explHtml}</div>`);
                 }
             });
         });
     }
 
-    // --- DESCRIPTIVE GENERATION ---
-    if (selectedDescriptive.length > 0) {
-        selectedDescriptive.forEach(group => {
-            rawExamElements.push(`<h3 class="no-split" style="color:#2563eb; border-bottom:1px solid #ccc; padding-bottom:5px; margin-top:25px; display:block;">Question ${group.placement}</h3>`);
-            
+    if (examState.selectedDescriptive.length > 0) {
+        examState.rawExamElements.push(`
+            <div class="header-center section-divider no-split" style="margin: 30px 0 15px 0; font-size: 15px; font-weight: bold; border-top: 2px solid #0f172a; padding-top: 14px; text-transform: uppercase;">
+                PART II &ndash; DESCRIPTIVE QUESTIONS (70 MARKS)<br>
+                <span style="font-size: 13px; font-weight: normal; color: #475569;">Question 1 is compulsory. Answer any four from Questions 2 to 6.</span>
+            </div>
+        `);
+        examState.selectedDescriptive.forEach(group => {
+            const compLabel = group.placement === 1 ? " (Compulsory)" : "";
+            examState.rawExamElements.push(`<h3 class="no-split" style="color:#0f172a; border-bottom:1.5px solid #0f172a; padding-bottom:4px; margin-top:22px; margin-bottom:8px; font-size:15px; font-weight:bold; display:block;">Question ${group.placement}${compLabel}</h3>`);
             group.parts.forEach((part, index) => {
                 const label = group.parts.length > 1 ? `<strong>(${String.fromCharCode(97 + index)})</strong> ` : "";
-
-                if (!examCompleted) {
+                if (!examState.examCompleted) {
                     const marksBadge = `<div class="no-split" style="background-color: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; padding: 4px 8px; border-radius: 4px; font-weight: bold; font-size: 13px; display: inline-block; margin-bottom: 8px;">[ ${part.marks} Marks ]</div>`;
-                    
                     const wrappedHtml = `${marksBadge}<br>${label}${part.question_html}`;
-                    rawExamElements = rawExamElements.concat(splitHtmlIntoElements(wrappedHtml));
+                    examState.rawExamElements = examState.rawExamElements.concat(splitHtmlIntoElements(sanitizeInsertedMathHtml(wrappedHtml)));
                 } else {
                     const solBadge = `<div class="no-split" style="background-color: #dcfce7; color: #166534; border: 1px solid #4ade80; padding: 4px 8px; border-radius: 4px; font-weight: bold; font-size: 13px; display: inline-block; margin-bottom: 8px; margin-top: 15px;">Solution Q${group.placement} ${label}</div>`;
-                    
-                    rawExamElements.push(solBadge);
-                    rawExamElements = rawExamElements.concat(splitHtmlIntoElements(part.solution_html));
+                    examState.rawExamElements.push(solBadge);
+                    examState.rawExamElements = examState.rawExamElements.concat(splitHtmlIntoElements(sanitizeInsertedMathHtml(part.solution_html)));
                 }
             });
         });
     }
 
-    rawExamElements.push(`
-        <div class="header-center no-split" style="margin-top: 30%; color: #999; display:block;">[End of Booklet]</div>
-    `);
+    examState.rawExamElements.push(`<div class="header-center no-split" style="margin-top: 30%; color: #999; display:block;">[End of Booklet]</div>`);
 
-    if (!examCompleted) {
-        rawExamElements.push(`<button id="finish-btn" class="finish-exam-btn no-split" style="display:block;" onclick="revealAnswers()">Finish & Show Solutions</button>`);
+    if (!examState.examCompleted) {
+        examState.rawExamElements.push(`<button id="finish-btn" class="finish-exam-btn no-split" style="display:block;" onclick="revealAnswers()">Finish &amp; Show Solutions</button>`);
     } else {
-        // Points back to eidt.html
-        rawExamElements.push(`<button id="home-btn" class="finish-exam-btn no-split" style="display:block; background:#0f172a; color:white; margin-top:15px;" onclick="window.location.href='./eidt.html'">Return to Home</button>`);
+        examState.rawExamElements.push(`<button id="home-btn" class="finish-exam-btn no-split" style="display:block; background:#0f172a; color:white; margin-top:15px;" onclick="window.location.href='./eidt.html'">Return to Home</button>`);
     }
 }
-
-// ==========================================
-// 3. THE REACTIVE PAGINATION ENGINE
-// ==========================================
-function renderBookPages() {
-    const bookContainer = document.getElementById("book");
-    bookContainer.innerHTML = ""; 
-    bookContainer.style.transform = 'translateX(0px) rotateX(5deg)'; 
-
-    const rootStyles = getComputedStyle(document.documentElement);
-    const tapeWidth = rootStyles.getPropertyValue('--page-width').trim() || '450px';
-    const pageHeight = readCssPx(rootStyles, '--page-height', 636);
-    const pagePadding = readCssPx(rootStyles, '--page-padding', 35);
-    
-    const SAFE_HEIGHT = pageHeight - (pagePadding * 2) - 15; 
-
-    const tape = document.createElement('div');
-    tape.className = "front"; 
-    tape.style.visibility = "hidden";
-    tape.style.position = "absolute";
-    tape.style.top = "0"; tape.style.left = "0";
-    tape.style.width = tapeWidth; tape.style.height = "auto"; 
-    tape.style.padding = `${pagePadding}px`; 
-    document.body.appendChild(tape);
-
-    let finalizedPages = [];
-    let currentPageHtml = "";
-
-    for (let i = 0; i < rawExamElements.length; i++) {
-        let el = rawExamElements[i];
-
-        if (typeof el === 'object' && el !== null && el.type === 'splittable-table') {
-            const tableAttrs = el.attrs || '';
-            const headerHtml = el.headerHtml || '';
-            const rows = el.rows || [];
-
-            if (rows.length === 0) continue;
-
-            const buildTableHtml = (rowList, isContd) => {
-                const contdBadge = isContd
-                    ? `<div class="table-continued-badge">(Table continued from previous page)</div>`
-                    : ``;
-                const thead = headerHtml ? `<thead>${headerHtml}</thead>` : ``;
-                return `<div class="table-wrapper">${contdBadge}<table ${tableAttrs}>${thead}<tbody>${rowList.join('')}</tbody></table></div>`;
-            };
-
-            let isContd = false;
-            let currentTableRows = [];
-
-            // If current page is already significantly full, check if header + 2 rows fit
-            if (currentPageHtml.trim() !== "") {
-                const minTestRows = rows.slice(0, Math.min(2, rows.length));
-                tape.innerHTML = currentPageHtml + buildTableHtml(minTestRows, false);
-                if (tape.scrollHeight > SAFE_HEIGHT) {
-                    finalizedPages.push(currentPageHtml);
-                    currentPageHtml = "";
-                }
-            }
-
-            for (let rIdx = 0; rIdx < rows.length; rIdx++) {
-                const row = rows[rIdx];
-                const testRows = [...currentTableRows, row];
-                const testHtml = currentPageHtml + buildTableHtml(testRows, isContd);
-
-                tape.innerHTML = testHtml;
-
-                if (tape.scrollHeight > SAFE_HEIGHT && currentTableRows.length > 0) {
-                    currentPageHtml += buildTableHtml(currentTableRows, isContd);
-                    finalizedPages.push(currentPageHtml);
-                    currentPageHtml = "";
-                    isContd = true;
-                    currentTableRows = [row];
-                } else {
-                    currentTableRows.push(row);
-                }
-            }
-
-            if (currentTableRows.length > 0) {
-                currentPageHtml += buildTableHtml(currentTableRows, isContd);
-            }
-            continue;
-        }
-
-        tape.innerHTML = currentPageHtml + el;
-
-        if (tape.scrollHeight > SAFE_HEIGHT && currentPageHtml !== "") {
-            finalizedPages.push(currentPageHtml); 
-            currentPageHtml = el; 
-        } else {
-            currentPageHtml += el; 
-        }
-    }
-    if (currentPageHtml !== "") finalizedPages.push(currentPageHtml);
-    document.body.removeChild(tape); 
-
-    let pageCount = 1;
-    for (let i = 0; i < finalizedPages.length; i += 2) {
-        const frontContent = finalizedPages[i];
-        const backContent = finalizedPages[i+1] || `<div class="header-center" style="margin-top: 50%; color: #999;">[Blank Page]</div>`;
-        
-        const pageDiv = document.createElement("div");
-        pageDiv.className = "page";
-        pageDiv.innerHTML = `
-            <div class="front"><div class="page-num">(${pageCount})</div>${frontContent}</div>
-            <div class="back"><div class="page-num">(${pageCount + 1})</div><div class="watermark" style="left:20px; right:auto;">CIDT5</div>${backContent}</div>
-        `;
-        bookContainer.appendChild(pageDiv);
-        pageCount += 2;
-    }
-
-    selectedOptions.forEach(id => {
-        const el = document.getElementById(id);
-        if (el) {
-            el.style.borderColor = '#2563eb';
-            if (examCompleted && !el.classList.contains('correct-ans')) {
-                el.style.backgroundColor = '#fee2e2';
-                el.style.borderColor = '#ef4444';
-            }
-        }
-    });
-
-    initBookPhysics();
-}
-
-// ==========================================
-// 4. EXAM LOGIC & TIMER
-// ==========================================
-let timerInterval;
 
 function selectOption(el) {
-    if (examCompleted) return; 
+    if (examState.examCompleted) return;
     const qid = el.dataset.qid;
-    const options = qid 
+    const optIdx = parseInt(el.dataset.optidx, 10);
+    const options = qid
         ? Array.from(document.querySelectorAll('.mcq-option')).filter(opt => opt.dataset.qid === qid)
         : Array.from(el.parentElement.querySelectorAll('.mcq-option'));
 
     options.forEach(opt => {
         opt.style.borderColor = '#cbd5e1';
-        selectedOptions.delete(opt.id); 
+        examState.selectedOptions.delete(opt.id);
     });
     el.style.borderColor = '#2563eb';
-    selectedOptions.add(el.id); 
+    examState.selectedOptions.add(el.id);
+
+    if (qid && !isNaN(optIdx)) {
+        examState.userAnswersMap[qid] = optIdx;
+    }
 }
 
 function revealAnswers() {
-    examCompleted = true;
-    clearInterval(timerInterval);
-    const timerDiv = document.getElementById("exam-timer");
-    if (timerDiv) {
-        timerDiv.innerText = "SUBMITTED";
-        timerDiv.classList.remove("timer-warning");
+    examState.examCompleted = true;
+    stopIdtExamTimer();
+
+    const totalPoolMarks = examState.selectedDescriptive.reduce(
+        (sum, group) => sum + (group.parts || []).reduce((s, p) => s + Number(p.assignedMarks || p.marks || 0), 0),
+        0
+    );
+
+    if (typeof renderIdtReviewMode === 'function') {
+        renderIdtReviewMode({
+            examTitle: "CA Final Paper 5: Indirect Tax Laws",
+            examSubtitle: "100-Mark Prefinal Mock Examination (GST, Customs & FTP)",
+            examDate: getCurrentExamDate(),
+            totalPaperAttemptMarks: 100,
+            part1TotalMarks: 30,
+            part2AttemptMarks: 70,
+            part2PoolMarks: totalPoolMarks || 84,
+            selectedMCQs: examState.selectedMCQs,
+            selectedDescriptive: examState.selectedDescriptive,
+            userAnswersMap: examState.userAnswersMap,
+            actions: [
+                { label: "Print / Save PDF", variant: "outline", onClick: () => window.print() },
+                { label: "New Paper", variant: "primary", onClick: () => window.location.reload() },
+                { label: "Return to Home", variant: "secondary", href: "./eidt.html" }
+            ]
+        });
+        return;
     }
+
     const homeBtn = document.getElementById("home-btn");
     if (homeBtn) homeBtn.style.display = "block";
-    
-    generateExamData(); 
-    renderBookPages(); 
-    
-    document.querySelectorAll('.page.flipped').forEach(page => {
-        page.style.transform = `rotateY(0deg)`;
-        page.classList.remove('flipped');
-    });
-    updateBookPosition(); 
-    setTimeout(() => resetZIndexes(), 600);
-}
-
-function startExamTimer() {
-    if (document.getElementById("exam-timer")) return; 
-    
-    const timerDiv = document.createElement("div");
-    timerDiv.id = "exam-timer";
-    timerDiv.className = "timer-container";
-    timerDiv.innerText = "03:15:00";
-    document.body.appendChild(timerDiv);
-
-    let totalSeconds = (3 * 60 * 60) + (15 * 60); 
-
-    timerInterval = setInterval(() => {
-        totalSeconds--;
-        let h = Math.floor(totalSeconds / 3600);
-        let m = Math.floor((totalSeconds % 3600) / 60);
-        let s = totalSeconds % 60;
-
-        timerDiv.innerText = `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
-        if (totalSeconds <= 300) { timerDiv.classList.add("timer-warning"); }
-
-        if (totalSeconds <= 0) {
-            clearInterval(timerInterval);
-            timerDiv.innerText = "TIME UP";
-            alert("Time is up! Automatically submitting your paper.");
-            revealAnswers(); 
-        }
-    }, 1000);
-}
-
-// ==========================================
-// 5. 3D BOOK PHYSICS ENGINE & BALANCER
-// ==========================================
-let pages = [];
-let isDragging = false, activePage = null, currentAngle = 0;
-
-function resetZIndexes() {
-    pages.forEach((page, i) => {
-        if (page.classList.contains('flipped')) { page.style.zIndex = i + 1; } 
-        else { page.style.zIndex = pages.length - i; }
-    });
-}
-
-function updateBookPosition() {
-    const book = document.getElementById('book');
-    const flippedCount = document.querySelectorAll('.page.flipped').length;
-    const shift = getComputedStyle(document.documentElement).getPropertyValue('--book-shift').trim() || '225px';
-    
-    if (flippedCount === 0) {
-        book.style.transform = 'translateX(0px) rotateX(5deg)';
-    } else {
-        book.style.transform = `translateX(${shift}) rotateX(5deg)`;
-    }
-}
-
-function isScrollbarHit(e) {
-    let el = e.target;
-    while (el && el !== document.body && el !== document.documentElement) {
-        const rect = el.getBoundingClientRect();
-        const style = window.getComputedStyle(el);
-        
-        // Vertical scrollbar check: present when scrollHeight > clientHeight
-        if (el.scrollHeight > el.clientHeight + 1 && (style.overflowY === 'auto' || style.overflowY === 'scroll')) {
-            if (e.clientX >= rect.right - 24 && e.clientX <= rect.right + 4) {
-                return true;
-            }
-        }
-        
-        // Horizontal scrollbar check: present when scrollWidth > clientWidth
-        if (el.scrollWidth > el.clientWidth + 1 && (style.overflowX === 'auto' || style.overflowX === 'scroll')) {
-            if (e.clientY >= rect.bottom - 22 && e.clientY <= rect.bottom + 4) {
-                return true;
-            }
-        }
-        el = el.parentElement;
-    }
-    return false;
-}
-
-function initBookPhysics() {
-    const book = document.getElementById('book');
-    pages = Array.from(document.querySelectorAll('.page'));
-    resetZIndexes();
-
-    if (physicsBound) return; 
-    physicsBound = true;
-
-    startExamTimer();
-
-    let isPointerDown = false;
-    let startX = 0, startY = 0;
-    let dragCandidatePage = null;
-
-    document.addEventListener('pointerdown', (e) => {
-        if (!e.target.closest('.book')) return;
-        if (e.target.closest('button, .mcq-option, a, input, select, .table-wrapper, .katex-display, .math-block, table')) return;
-        if (isScrollbarHit(e)) return;
-
-        const spineX = book.getBoundingClientRect().left;
-
-        if (e.clientX > spineX) {
-            dragCandidatePage = pages.find(p => !p.classList.contains('flipped'));
-            currentAngle = 0;
-        } else {
-            const flippedPages = pages.filter(p => p.classList.contains('flipped'));
-            dragCandidatePage = flippedPages[flippedPages.length - 1];
-            currentAngle = -180;
-        }
-
-        if (!dragCandidatePage) return;
-
-        isPointerDown = true;
-        isDragging = false;
-        startX = e.clientX;
-        startY = e.clientY;
-    });
-
-    document.addEventListener('pointermove', (e) => {
-        if (!isPointerDown || !dragCandidatePage) return;
-
-        const deltaX = e.clientX - startX;
-        const deltaY = e.clientY - startY;
-
-        if (!isDragging) {
-            // If movement is predominantly vertical, user is trying to scroll! Cancel flip gesture
-            if (Math.abs(deltaY) > 8 && Math.abs(deltaY) >= Math.abs(deltaX)) {
-                isPointerDown = false;
-                dragCandidatePage = null;
-                return;
-            }
-
-            // Only engage 3D page flip if horizontal swipe exceeds threshold and is clearly horizontal
-            if (Math.abs(deltaX) > 12 && Math.abs(deltaX) > Math.abs(deltaY)) {
-                isDragging = true;
-                activePage = dragCandidatePage;
-                activePage.style.transition = 'none';
-                activePage.style.zIndex = pages.length + 5;
-            } else {
-                return;
-            }
-        }
-
-        const pageWidth = book.getBoundingClientRect().width;
-        let angle = ((e.clientX - book.getBoundingClientRect().left) / pageWidth) * 90 - 90;
-        angle = Math.max(-180, Math.min(0, angle));
-        activePage.style.transform = `rotateY(${angle}deg)`;
-        currentAngle = angle;
-    });
-
-    document.addEventListener('pointerup', () => {
-        if (!isPointerDown) return;
-        isPointerDown = false;
-
-        if (isDragging && activePage) {
-            isDragging = false;
-            activePage.style.transition = 'transform 0.6s cubic-bezier(0.25, 0.1, 0.25, 1)';
-            
-            if (currentAngle < -90) { 
-                activePage.style.transform = `rotateY(-180deg)`; 
-                activePage.classList.add('flipped'); 
-            } else { 
-                activePage.style.transform = `rotateY(0deg)`; 
-                activePage.classList.remove('flipped'); 
-            }
-
-            updateBookPosition(); 
-            const targetPage = activePage;
-            setTimeout(() => { targetPage.style.transform = ''; resetZIndexes(); }, 600);
-            activePage = null;
-        }
-
-        dragCandidatePage = null;
-    });
-
-    document.addEventListener('pointercancel', () => {
-        if (isDragging && activePage) {
-            activePage.style.transition = 'transform 0.6s cubic-bezier(0.25, 0.1, 0.25, 1)';
-            if (currentAngle < -90) {
-                activePage.style.transform = `rotateY(-180deg)`;
-                activePage.classList.add('flipped');
-            } else {
-                activePage.style.transform = `rotateY(0deg)`;
-                activePage.classList.remove('flipped');
-            }
-            updateBookPosition();
-            const targetPage = activePage;
-            setTimeout(() => { targetPage.style.transform = ''; resetZIndexes(); }, 600);
-        }
-        isPointerDown = false;
-        isDragging = false;
-        activePage = null;
-        dragCandidatePage = null;
-    });
-
-    const nextBtn = document.getElementById('next-btn');
-    if(nextBtn) {
-        nextBtn.addEventListener('click', () => {
-            const unflippedPages = pages.filter(p => !p.classList.contains('flipped'));
-            if (unflippedPages.length === 0) return;
-            const p = unflippedPages[0];
-            p.style.transition = 'transform 0.6s'; p.style.zIndex = pages.length + 5;
-            p.style.transform = `rotateY(-180deg)`; p.classList.add('flipped');
-            updateBookPosition(); 
-            setTimeout(() => { p.style.transform = ''; resetZIndexes(); }, 600);
-        });
-    }
-
-    const prevBtn = document.getElementById('prev-btn');
-    if(prevBtn) {
-        prevBtn.addEventListener('click', () => {
-            const flippedPages = pages.filter(p => p.classList.contains('flipped'));
-            if (flippedPages.length === 0) return;
-            const p = flippedPages[flippedPages.length - 1];
-            p.style.transition = 'transform 0.6s'; p.style.zIndex = pages.length + 5;
-            p.style.transform = `rotateY(0deg)`; p.classList.remove('flipped');
-            updateBookPosition();
-            setTimeout(() => { p.style.transform = ''; resetZIndexes(); }, 600);
-        });
-    }
-
-    // Keyboard shortcuts: Left/Right arrows and PageUp/PageDown flip pages
-    window.addEventListener('keydown', (e) => {
-        if (e.target.closest('input, textarea, select')) return;
-        if (e.key === 'ArrowRight' || e.key === 'PageDown') {
-            const nextBtn = document.getElementById('next-btn');
-            if (nextBtn) nextBtn.click();
-        } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
-            const prevBtn = document.getElementById('prev-btn');
-            if (prevBtn) prevBtn.click();
-        }
-    });
+    generateExamData();
+    renderIdtBookPages(examState);
 }
