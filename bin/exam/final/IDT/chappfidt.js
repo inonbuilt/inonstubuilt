@@ -471,7 +471,6 @@ function revealAnswers() {
             userAnswersMap: examState.userAnswersMap,
             fixedChapterDef: activeChapterDef,
             actions: [
-                { label: "Print / Save PDF", variant: "outline", onClick: () => window.print() },
                 { label: "Select Another Chapter", variant: "primary", href: "./chapgate.html" },
                 { label: "Return to IDT Home", variant: "secondary", href: "./eidt.html" }
             ]

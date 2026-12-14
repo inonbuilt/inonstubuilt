@@ -476,7 +476,6 @@ function finishExam(skipConfirm = false) {
             userAnswersMap: examState.userAnswersMap,
             activeChapters: activeChapters,
             actions: [
-                { label: "Print / Save PDF", variant: "outline", onClick: () => window.print() },
                 { label: "Configure Another Custom Exam", variant: "primary", href: "./customexam.html" },
                 { label: "Return to IDT Home", variant: "secondary", href: "./eidt.html" }
             ]

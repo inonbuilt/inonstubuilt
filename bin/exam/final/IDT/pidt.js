@@ -440,7 +440,6 @@ function revealAnswers() {
             selectedDescriptive: examState.selectedDescriptive,
             userAnswersMap: examState.userAnswersMap,
             actions: [
-                { label: "Print / Save PDF", variant: "outline", onClick: () => window.print() },
                 { label: "New Paper", variant: "primary", onClick: () => window.location.reload() },
                 { label: "Return to Home", variant: "secondary", href: "./eidt.html" }
             ]
