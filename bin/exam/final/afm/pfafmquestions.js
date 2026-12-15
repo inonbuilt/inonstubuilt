@@ -1,3 +1,9 @@
+// =========================================================================
+// VERIFIED AGAINST ICAI_BOOK_TEXT (CHAPTERS 1 - 15 | COMPLETE):
+// - Ch 1-6 Verified: Retagged MTPAPR24II_Q2B, MTPNOV24II_Q3A, MTPJUL25_Q1A, MTPJUL25_Q4B, MTPAUG25_Q6A, MTPDEC25_II_Q1B; fixed MTPDEC25_II_Q2A and MTPDEC25_II_Q5A (LaTeX & debt figure).
+// - Ch 7-15 Verified: Securitization, Mutual Funds, Derivatives Analysis, Forex Exposure, International FM, Interest Rate Risk, Business Valuation, M&A/Restructuring, Startup Finance across MTP Mar 24 - Dec 25.
+// - Ch 7-15 Fixes: Doubled remaining 9 single-backslash TeX commands in AFM_MTPDEC25_II_Q1A (\text) & Q6A (\sigma), and aligned Blockchain/Tokenization questions (MTPAPR24II_Q3C, MTPNOV24II_Q3B_OR) to Securitization per Ch 7 ICAI SM.
+// =========================================================================
 const descriptiveQuestions = [
   {
   question_id: "AFM_MTPMAR24I_Q1",
@@ -1964,7 +1970,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPAPR24II_Q2B",
     question_type: "practical",
   source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Interest Rate Risk Management",
+  chapter_name: "Security Valuation",
   placement: 2,
   marks: 4,
   question_html: `
@@ -2036,7 +2042,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPAPR24II_Q1C",
     question_type: "theory",
   source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Financial Policy and Corporate Strategy",
+  chapter_name: "Startup Finance",
   placement: 1,
   marks: 4,
   question_html: `
@@ -5282,7 +5288,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPNOV24II_Q2B",
     question_type: "practical",
   source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Capital Budgeting",
+  chapter_name: "International Financial Management",
   placement: 2,
   marks: 8,
   question_html: `
@@ -5537,7 +5543,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPNOV24II_Q3A",
     question_type: "practical",
   source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Security Analysis & Portfolio Management",
+  chapter_name: "Portfolio Management",
   placement: 3,
   marks: 10,
   question_html: `
@@ -5725,7 +5731,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPNOV24II_Q3B",
     question_type: "theory",
   source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Risk Management",
+  chapter_name: "Interest Rate Risk Management",
   placement: 3,
   marks: 4,
   question_html: `
@@ -10322,7 +10328,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPJUL25_Q1A",
     question_type: "practical",
   source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Security Analysis",
+  chapter_name: "Portfolio Management",
   placement: 1,
   marks: 6,
   question_html: `
@@ -10518,7 +10524,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPJUL25_Q2A",
     question_type: "practical",
   source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Risk Management",
+  chapter_name: "Advanced Capital Budgeting Decisions",
   placement: 2,
   marks: 6,
   question_html: `
@@ -10576,7 +10582,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPJUL25_Q2B",
     question_type: "practical",
   source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Financial Policy and Corporate Strategy",
+  chapter_name: "Security Valuation",
   placement: 2,
   marks: 4,
   question_html: `
@@ -10726,7 +10732,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPJUL25_Q3B",
     question_type: "practical",
   source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Financial Policy and Corporate Strategy",
+  chapter_name: "Security Valuation",
   placement: 3,
   marks: 4,
   question_html: `
@@ -10892,7 +10898,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPJUL25_Q4B",
     question_type: "practical",
   source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Security Analysis",
+  chapter_name: "Portfolio Management",
   placement: 4,
   marks: 6,
   question_html: `
@@ -11634,7 +11640,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPAUG25_Q2B",
     question_type: "practical",
   source: "ICAI Mock Test Paper - Series II, August 2025",
-  chapter_name: "Financial Policy and Corporate Strategy",
+  chapter_name: "Business Valuation",
   placement: 2,
   marks: 4,
 
@@ -11880,7 +11886,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPAUG25_Q3C_BLOCKCHAIN",
     question_type: "theory",
   source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Financial Policy and Corporate Strategy",
+  chapter_name: "Securitization",
   placement: 3,
   marks: 4,
   question_html: `
@@ -11900,7 +11906,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPAUG25_Q3C_INDICATORS",
     question_type: "theory",
   source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Financial Policy and Corporate Strategy",
+  chapter_name: "Security Analysis",
   placement: 3,
   marks: 4,
   question_html: `
@@ -12186,7 +12192,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPAUG25_Q6A",
     question_type: "practical",
   source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Interest Rate Risk Management",
+  chapter_name: "Security Valuation",
   placement: 6,
   marks: 8,
   question_html: `
@@ -12549,7 +12555,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPNOV25_I_Q1C",
     question_type: "theory",
   source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Financial Policy and Corporate Strategy",
+  chapter_name: "Startup Finance",
   placement: 1,
   marks: 4,
   question_html: `
@@ -12986,7 +12992,7 @@ const descriptiveQuestions = [
   question_id: "AFM_MTPNOV25_I_Q3C",
     question_type: "practical",
   source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Startup Finance",
+  chapter_name: "Startup Finance, Financial Policy and Corporate Strategy",
   placement: 3,
   marks: 4,
   question_html: `
@@ -13835,9 +13841,9 @@ const descriptiveQuestions = [
 
       <p><b>3. Recommended Steps:</b></p>
       <ol>
-        <li><b>Adjustment to Nostro Balance:</b> The bank currently has a credit balance of GBP 37,500 in the Nostro Account. To bring it down to the target credit balance of GBP 10,000, the bank must <b>sell spot TT of GBP 27,500</b> ($\text{GBP } 37,500 - \text{GBP } 10,000$).</li>
-        <li><b>Impact on Exchange Position:</b> Selling spot TT of GBP 27,500 will reduce the overbought position from GBP 52,500 to <b>GBP 25,000</b> ($\text{GBP } 52,500 - \text{GBP } 27,500$).</li>
-        <li><b>Adjustment to Overbought Position:</b> Since the required closing overbought position is GBP 32,500, the bank must <b>buy forward GBP 7,500</b> ($\text{GBP } 32,500 - \text{GBP } 25,000$).</li>
+        <li><b>Adjustment to Nostro Balance:</b> The bank currently has a credit balance of GBP 37,500 in the Nostro Account. To bring it down to the target credit balance of GBP 10,000, the bank must <b>sell spot TT of GBP 27,500</b> ($\\text{GBP } 37,500 - \\text{GBP } 10,000$).</li>
+        <li><b>Impact on Exchange Position:</b> Selling spot TT of GBP 27,500 will reduce the overbought position from GBP 52,500 to <b>GBP 25,000</b> ($\\text{GBP } 52,500 - \\text{GBP } 27,500$).</li>
+        <li><b>Adjustment to Overbought Position:</b> Since the required closing overbought position is GBP 32,500, the bank must <b>buy forward GBP 7,500</b> ($\\text{GBP } 32,500 - \\text{GBP } 25,000$).</li>
       </ol>
     `
   },
@@ -13845,7 +13851,7 @@ const descriptiveQuestions = [
     question_id: "AFM_MTPDEC25_II_Q1B",
     question_type: "practical",
     source: "ICAI AFM Mock Test Paper – Series II, December 2025",
-    chapter_name: "Fixed Income Securities",
+    chapter_name: "Security Valuation",
     placement: 1,
     marks: 4,
     question_html: `
@@ -13985,8 +13991,8 @@ const descriptiveQuestions = [
         <li>Total number of runs observed ($r$) = <b>8</b></li>
       </ul>
 
-      <p><b>2. Computation of Expected Mean ($\mu_r$) and Standard Deviation ($\sigma_r$):</b></p>
-      <p><b>Expected Mean of Runs ($\mu_r$):</b></p>
+      <p><b>2. Computation of Expected Mean ($\\mu_r$) and Standard Deviation ($\\sigma_r$):</b></p>
+      <p><b>Expected Mean of Runs ($\\mu_r$):</b></p>
       <p>$$\\mu_r = \\frac{2 n_1 n_2}{n_1 + n_2} + 1 = \\frac{2 \\times 11 \\times 8}{11 + 8} + 1 = \\frac{176}{19} + 1 = 9.263 + 1 = \\mathbf{10.26}$$</p>
 
       <p><b>Standard Deviation of Runs ($\\sigma_r$):</b></p>
@@ -14337,7 +14343,7 @@ const descriptiveQuestions = [
       <p>(ii) Estimate the discount rate for an expansion of the company’s present business if only equity is used to finance the expansion.</p>
     `,
     solution_html: `
-      <p><b>(i) Computation of Beta of the Company's Existing Portfolio of Assets ($\beta_{asset}$):</b></p>
+      <p><b>(i) Computation of Beta of the Company's Existing Portfolio of Assets ($\\beta_{asset}$):</b></p>
       <p>The beta of the company's total assets is the weighted average of the betas of its capital components:</p>
       <p>$$\\beta_{asset} = \\beta_{equity} \\times \\left(\\frac{V_E}{V_0}\\right) + \\beta_{debt} \\times \\left(\\frac{V_D}{V_0}\\right)$$</p>
       <p>Where:</p>
@@ -14349,11 +14355,11 @@ const descriptiveQuestions = [
         <li><i>Note:</i> Since $\\beta_{debt}$ is not provided, the company's debt capital is assumed to be risk-free, i.e., $\\beta_{debt} = 0$.</li>
       </ul>
       <p>Substituting the values:</p>
-      <p>$$\\beta_{asset} = 1.5 \\times \\left(\\frac{₹ 60,00,000}{₹ 1,00,00,000}\\right) + 0 \\times \\left(\\frac{₹ 40,00,00,000}{₹ 1,00,00,000}\\right)$$</p>
+      <p>$$\\beta_{asset} = 1.5 \\times \\left(\\frac{₹ 60,00,000}{₹ 1,00,00,000}\\right) + 0 \\times \\left(\\frac{₹ 40,00,000}{₹ 1,00,00,000}\\right)$$</p>
       <p>$$\\beta_{asset} = 1.5 \\times 0.60 = \\mathbf{0.90}$$</p>
 
       <p><b>(ii) Discount Rate for Expansion of the Present Business Financed Only by Equity:</b></p>
-      <p>An expansion of the existing business carries the same operating/business risk as the company's existing assets. Therefore, the relevant project beta is the <b>Asset Beta ($\beta_{asset} = 0.90$)</b>.</p>
+      <p>An expansion of the existing business carries the same operating/business risk as the company's existing assets. Therefore, the relevant project beta is the <b>Asset Beta ($\\beta_{asset} = 0.90$)</b>.</p>
       <p>If the expansion is financed entirely by equity, there is no additional financial leverage risk. The required rate of return (Cost of Capital / Discount Rate) using CAPM is computed as:</p>
       <p>$$\\text{Cost of Capital } (K_e) = R_f + \\beta_{asset} \\times (R_m - R_f)$$</p>
       <p>Where:</p>
@@ -14418,7 +14424,7 @@ const descriptiveQuestions = [
     question_id: "AFM_MTPDEC25_II_Q6A",
     question_type: "practical",
     source: "ICAI AFM Mock Test Paper – Series II, December 2025",
-    chapter_name: "Portfolio Management",
+    chapter_name: "Risk Management",
     placement: 6,
     marks: 4,
     question_html: `
@@ -14426,11 +14432,11 @@ const descriptiveQuestions = [
       <p>You are required to determine the 10-day 99% value at risk for the portfolio if 1% of a normal distribution lies more than 2.33 standard deviations below the mean.</p>
     `,
     solution_html: `
-      <p><b>1. Calculation of Daily Portfolio Standard Deviation ($\sigma_p$):</b></p>
+      <p><b>1. Calculation of Daily Portfolio Standard Deviation ($\\sigma_p$):</b></p>
       <p><b>Method 1: In Absolute Terms (Amount Basis)</b></p>
       <ul>
-        <li>Daily standard deviation of investment in share XYZ ($\sigma_1$) = $₹ 200 \\text{ lakhs} \\times 1\\% = ₹ 2.00 \\text{ lakhs}$</li>
-        <li>Daily standard deviation of investment in share ABC ($\sigma_2$) = $₹ 200 \\text{ lakhs} \\times 1\\% = ₹ 2.00 \\text{ lakhs}$</li>
+        <li>Daily standard deviation of investment in share XYZ ($\\sigma_1$) = $₹ 200 \\text{ lakhs} \\times 1\\% = ₹ 2.00 \\text{ lakhs}$</li>
+        <li>Daily standard deviation of investment in share ABC ($\\sigma_2$) = $₹ 200 \\text{ lakhs} \\times 1\\% = ₹ 2.00 \\text{ lakhs}$</li>
         <li>Coefficient of correlation ($r_{12}$) = $0.3$</li>
       </ul>
       <p>$$\\text{Variance of Daily Portfolio Change } (V_p) = \\sigma_1^2 + \\sigma_2^2 + 2 r_{12} \\sigma_1 \\sigma_2$$</p>

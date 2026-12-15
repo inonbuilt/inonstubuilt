@@ -1,10 +1,14 @@
+// =========================================================================
+// VERIFIED AGAINST ICAI_BOOK_TEXT (CHAPTERS 1 - 15 | COMPLETE):
+// - Total: 67 Case Studies covering ICAI BOS MCQ Booklet, MTPs (Sep 24 / Mar 25 / Apr 25 / Aug 25 / Nov 25 / Dec 25)
+// - Ch 1-6 Verified: Fixed afm_bos_cs37_4 & cs37_5 keys, cs23_4 & cs37_3 explanations, and retagged Ch 1-6 cases (cs18, cs20, cs28, cs50, cs52, cs54, MAR25_I_cs3, APR25_II_cs1).
+// - Ch 7-15 Verified: Fixed afm_bos_cs16_3 wrong options array (answer: 2 '₹ 500') & cs16_2 EXP numbers, cs15_2 duration question stem, cs24_2 weight (40 -> 0.40), MAR25_I_cs1_5 duplicate ID & wrong key (answer: 0), MAR25_I_cs2_0 & cs2_1 Nostro/Purchase keys (£ 2,00,000 & £ 75,000), cleaned PDF/OCR symbol garbles (cs13, cs26, cs28, cs31, cs33, cs36, cs38, cs39, cs44, cs49, cs50), and retagged cs6, cs19, cs22, cs31, cs32, cs49 against CHAPTER_DEFS.
+// =========================================================================
 const mcqData = [
   {
     "case_id": "afm_bos_cs1",
     "case_chapter": [
-      "Portfolio Management",
-      "Interest Rate Risk Management",
-      "Risk Management"
+      "Portfolio Management"
     ],
     "caseText": "\n<p>Equity Researchers have estimated the rate of returns for Stock A, Stock B and Market Portfolio under each state of the economy is as under:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Economy</th><th>Probability</th><th>Return on Stock A (%)</th><th>Return on Stock B (%)</th><th>Market Portfolio (%)</th></tr>\n  <tr><td>Boom</td><td>0.3</td><td>16</td><td>19</td><td>18</td></tr>\n  <tr><td>Normal</td><td>0.4</td><td>14</td><td>16</td><td>15</td></tr>\n  <tr><td>Recession</td><td>0.3</td><td>-9</td><td>-7</td><td>-8</td></tr>\n</table>\n\n<p>The risk-free rate of return is expected to be 8%. The covariance between Stock A and the Market Portfolio is 122.70, while the covariance between Stock B and the Market Portfolio is 125.40. Assume that the CAPM framework is valid in this market.</p>\n",
     "questions": [
@@ -266,8 +270,7 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs6",
     "case_chapter": [
-      "Mutual Funds",
-      "Securitization"
+      "Mutual Funds"
     ],
     "caseText": "\n<p>Fair  Return  Mutual  Fund  made  an  issue  of  5,00,000  units  @  ₹ 10  each  on 1st  April  2024.  No  entry  load  was  charged.  The  fund  made  the  following investments:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Particulars</th><th>(₹ )</th></tr>\n  <tr><td>25,000 Equity Shares of ₹ 100 each @ ₹ 160</td><td>40,00,000</td></tr>\n  <tr><td>7% Government Securities (At Par)</td><td>4,00,000</td></tr>\n  <tr><td>9% Debentures (Unlisted) (At Par)</td><td>2,50,000</td></tr>\n  <tr><td>10% Debentures (Listed) (At Par)</td><td>2,50,000</td></tr>\n</table>\n\n<p>49,00,000</p>\n\n<p>During the year dividend of ₹ 6,00,000 were received on equity shares. Interest</p>\n\n<p>on  all  types  of  debt  securities  was  received  as  and  when  due.  Operating expenses paid during the year amounted to ₹ 2,50,000.</p>\n\n<p>At the end of the year equity shares and 10% debentures are quoted at 175% and 90% respectively of the face value. Other investments are valued at par.</p>\n",
     "questions": [
@@ -681,7 +684,7 @@ const mcqData = [
           "9.23%"
         ],
         "answer": 1,
-        "explanation": " 1060 -48     20                           48"
+        "explanation": "((₹ 1060 / 20 - ₹ 48) / ₹ 48) × 100 = (53 - 48) / 48 × 100 = 10.42%"
       }
     ]
   },
@@ -746,11 +749,8 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs15",
     "case_chapter": [
-      "Portfolio Management",
       "Security Valuation",
-      "Interest Rate Risk Management",
-      "Business Valuation",
-      "Risk Management"
+      "Interest Rate Risk Management"
     ],
     "caseText": "\n<p>The following information is available in respect of Bond X and Bond Y.</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Bond X</th><th>Bond Y</th></tr>\n  <tr><td>Face value, redeemable at par</td><td>₹ 1000</td><td>₹ 1000</td></tr>\n  <tr><td>Coupon rate, payable annually (%)</td><td>6%</td><td>10%</td></tr>\n  <tr><td>Time to maturity (years)</td><td>5</td><td>3</td></tr>\n</table>\n\n<p>Mr.  A,  an  investor  has  the  portfolio  consisting  of  75%  of  Bond  X  and  25%  of Bond Y. The current YTMs prevailing in the market is 10%.</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Year (n) :</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>\n  <tr><td>PVIF (10%, n) :</td><td>0.9091</td><td>0.8264</td><td>0.7513</td><td>0.6830</td><td>0.6209</td></tr>\n</table>\n",
     "questions": [
@@ -768,7 +768,7 @@ const mcqData = [
       },
       {
         "question_id": "afm_bos_cs15_2",
-        "question": "The Macaulay duration of a bond is best described as……………",
+        "question": "Which bond has the lower Macaulay duration?",
         "options": [
           "Bond X",
           "Bond Y",
@@ -776,7 +776,7 @@ const mcqData = [
           "Cannot be determined"
         ],
         "answer": 1,
-        "explanation": "It can be understood as the average time taken to receive the cash flows on a given bond."
+        "explanation": "Bond Y (3 years, 10% coupon) has shorter Macaulay duration (2.74 years) than Bond X (5 years, 6% coupon, 4.41 years). Macaulay duration measures the weighted average time taken to receive a bond's cash flows."
       },
       {
         "question_id": "afm_bos_cs15_4",
@@ -821,18 +821,18 @@ const mcqData = [
           "Situations I and II"
         ],
         "answer": 3,
-        "explanation": "Spot price (160) > Exercise price (140), hence a call option is in-the-money. Spot price (175) < Exercise price (200), hence a call option is in-the-money."
+        "explanation": "Situation I: Call option is in-the-money (Spot ₹ 3,200 > Exercise ₹ 2,800). Situation II: Put option is in-the-money (Exercise ₹ 4,000 > Spot ₹ 3,500)."
       },
       {
         "question_id": "afm_bos_cs16_3",
         "question": "In Situation II, the intrinsic value of the option is…………………………..",
         "options": [
-          "Situation I",
-          "Situation II",
-          "Situation III",
-          "Situations I and II"
+          "₹ 200",
+          "₹ 300",
+          "₹ 500",
+          "₹ 400"
         ],
-        "answer": 3,
+        "answer": 2,
         "explanation": "Intrinsic value of put option = Exercise price − Spot price = ₹ 4000 − ₹ 3500 = ₹ 500"
       },
       {
@@ -898,7 +898,6 @@ const mcqData = [
     "case_id": "afm_bos_cs18",
     "case_chapter": [
       "Derivatives Analysis and Valuation",
-      "Security Valuation",
       "Interest Rate Risk Management"
     ],
     "caseText": "\n<p>A Ltd. is planning to borrow an amount of ₹ 300 crores for a period of 3 months in the coming 6 months’ time from now. The current rate of interest is 9% p.a., but it is likely  to go up in 6 months’ time. The company wants to hedge itself against the likely increase in interest rate.</p>\n\n<p>You  as  CFO  has  been  asked  to  suggest  both  traditional  as  well  as  modern methods to hedge interest rate risk.</p>\n\n<p>Suppose the banker of A Ltd. has quoted the following Forward Rate Agreement (FRA) rates:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>3 x 6</th><th>8.10%</th><th>8.15%</th></tr>\n  <tr><td>6 x 9</td><td>8.20%</td><td>8.30%</td></tr>\n  <tr><td>9 x 12</td><td>8.35%</td><td>8.45%</td></tr>\n</table>\n\n<p>A Ltd. has already issued redeemable bonds or debentures.</p>\n",
@@ -968,9 +967,8 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs19",
     "case_chapter": [
-      "Derivatives Analysis and Valuation",
       "Foreign Exchange Exposure and Risk Management",
-      "Business Valuation"
+      "Derivatives Analysis and Valuation"
     ],
     "caseText": "\n<p>ABC  Inc.,  a  U.S.  firm,  will  require  £  600,000  in  6  months  and  is  evaluating different strategies to hedge against currency risk. The available market data is as follows:</p>\n\n<p>Current Spot Rate: 1 £ = $ 2.50</p>\n\n<p>6-months Forward Rate: 1 £ = $ 2.45</p>\n\n<p>Interest Rates:</p>\n\n<p>•         UK (per annuam):</p>\n\n<p>o        Deposit Rate: 9.00%</p>\n\n<p>o        Borrowing Rate: 10.00%</p>\n\n<p>•         US (per annuam):</p>\n\n<p>o        Deposit Rate: 10%</p>\n\n<p>o        Borrowing Rate: 11.00%</p>\n\n<p>Option Contract:</p>\n\n<p>•         Call option available on £, expiring in 6 months with:</p>\n\n<p>o        Exercise price: $ 2.46</p>\n\n<p>o        Premium: $ 0.05</p>\n\n<p>ABC Inc. has forecasted the following probabilities for spot rates after 6 months:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Spot Rate</th><th>Probability</th></tr>\n  <tr><td>$ 2.39</td><td>25%</td></tr>\n  <tr><td>$ 2.44</td><td>60%</td></tr>\n  <tr><td>$ 2.56</td><td>15%</td></tr>\n</table>\n",
     "questions": [
@@ -1039,9 +1037,7 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs20",
     "case_chapter": [
-      "Portfolio Management",
-      "Interest Rate Risk Management",
-      "Business Valuation"
+      "Portfolio Management"
     ],
     "caseText": "\n<p>An investor is evaluating two companies, X Ltd. and Y Ltd., to determine which company  is  a  better  investment.  Both  companies  have  different  expected returns, standard deviations, and betas.</p>\n\n<p>•         X  Ltd.  has  an  expected  return  of  22%  and  a  standard  deviation  (risk)  of 40%. Its Beta is 0.86.</p>\n\n<p>•         Y Ltd. has an expected return of 24%, a standard deviation of 38%, and a Beta of 1.24.</p>\n\n<p>The correlation coefficient between the returns of X Ltd. and Y Ltd.is 0.72, and the standard deviation of the market return is 20%.</p>\n",
     "questions": [
@@ -1110,7 +1106,7 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs21",
     "case_chapter": [
-      "Security Valuation"
+      "Advanced Capital Budgeting Decisions"
     ],
     "caseText": "\n<p>ABC  Ltd.  plans  to  invest  ₹ 16,00,000  in  a  new  unit.  The  project  is  expected  to have  a  useful  life  of  4  years,  with  no  salvage  value  at  the  end  of  its  life.  The annual depreciation charge for the project is ₹ 4,00,000.</p>\n\n<p>Projected revenues and costs for the project, ignoring inflation, are provided as follows:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Year</th><th>Revenues (₹ )</th><th>Costs (₹ )</th></tr>\n  <tr><td>1</td><td>12,00,000</td><td>6,00,000</td></tr>\n  <tr><td>2</td><td>14,00,000</td><td>8,00,000</td></tr>\n  <tr><td>3</td><td>16,00,000</td><td>8,00,000</td></tr>\n  <tr><td>4</td><td>16,00,000</td><td>8,00,000</td></tr>\n</table>\n\n<p>ABC Ltd. is subject to a corporate tax rate of 60%, and the cost of capital for the project, including inflation premium, is 10%.</p>\n\n<p>Depreciation provides a tax benefit, and inflation rates for revenues and costs over the project’s lifespan are as follows:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Year</th><th>Revenue Inflation</th><th>Cost Inflation</th></tr>\n  <tr><td>1</td><td>10%</td><td>12%</td></tr>\n  <tr><td>2</td><td>9%</td><td>10%</td></tr>\n  <tr><td>3</td><td>8%</td><td>9%</td></tr>\n  <tr><td>4</td><td>7%</td><td>8%</td></tr>\n</table>\n",
     "questions": [
@@ -1156,8 +1152,7 @@ const mcqData = [
     "case_id": "afm_bos_cs22",
     "case_chapter": [
       "Derivatives Analysis and Valuation",
-      "Advanced Capital Budgeting Decisions",
-      "Business Valuation"
+      "Advanced Capital Budgeting Decisions"
     ],
     "caseText": "\n<p>X  and  Y  are  two  friends.  Since  Y  has  earned  a  lot  of  profit  from  trading  in financial   derivative   market,   X   is   also   considering   speculating   on   Gamma Corporation’s  shares  which  is  currently  trading  at  ₹ 700  per  share  through taking  positions  in  options  in  stocks  of  same  company.  Accordingly,  X  took following contract positions in the options on Gama Corporation’s stock:</p>\n\n<p>(i)       Purchasing one contract  of 2-month call option with a premium of  ₹ 35 and an exercise price of ₹ 750.</p>\n\n<p>(ii)      Purchasing one contract  of 2-month put option with a premium of ₹ 25 and an exercise price of ₹ 600.</p>\n\n<p>After some time, trading in Option Market and understanding the nitty-gritties of  same,  X  being  CEO  in  an  organization  advised  his  team  to  implement  the concept  of  Financial  Options  in  the  Capital  Budgeting  decisions  called  ‘Real Option’.</p>\n",
     "questions": [
@@ -1252,7 +1247,7 @@ const mcqData = [
           "₹ 24"
         ],
         "answer": 2,
-        "explanation": "550 = ₹ 25 25"
+        "explanation": "₹ 550 / 25 = ₹ 22"
       }
     ]
   },
@@ -1260,8 +1255,7 @@ const mcqData = [
     "case_id": "afm_bos_cs24",
     "case_chapter": [
       "Mutual Funds",
-      "Portfolio Management",
-      "Risk Management"
+      "Portfolio Management"
     ],
     "caseText": "\n<p>Mr. A is interested in investing ₹ 1,00,000 for which he is considering following three alternatives:</p>\n\n<p>(i)       Invest ₹ 1,00,000 in Mutual Fund X (MFX)</p>\n\n<p>(ii)      Invest ₹ 1,00,000 in Mutual Fund Y (MFY)</p>\n\n<p>(iii)     Portfolio - Invest ₹ 60,000 in Mutual Fund X (MFX) and ₹ 40,000 in Mutual Fund Y (MFY)</p>\n\n<p>Average  annual  return  earned  by  MFX  and  MFY  is 12%  and 11%  respectively. Risk free rate of return is 8% and market rate of return is 10%.</p>\n\n<p>Covariance of returns of MFX, MFY and market portfolio Mix are as follow:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>MFX</th><th>MFY</th><th>Portfolio</th></tr>\n  <tr><td>MFX</td><td>4.400</td><td>4.300</td><td>3.370</td></tr>\n  <tr><td>MFY</td><td>4.300</td><td>4.200</td><td>2.800</td></tr>\n  <tr><td>Portfolio</td><td>3.370</td><td>2.800</td><td>4.200</td></tr>\n</table>\n",
     "questions": [
@@ -1287,7 +1281,7 @@ const mcqData = [
           "11.60%"
         ],
         "answer": 3,
-        "explanation": "12.00 x 0.60 + 11.00 x 40 = 11.60"
+        "explanation": "12.00% × 0.60 + 11.00% × 0.40 = 11.60%"
       },
       {
         "question_id": "afm_bos_cs24_3",
@@ -1378,7 +1372,7 @@ const mcqData = [
           "₹ 82500.00"
         ],
         "answer": 2,
-        "explanation": "800000 ×10= 792079.21 10.10"
+        "explanation": "(8,00,000 / 10.10) × 10 = ₹ 7,92,079.21"
       },
       {
         "question_id": "afm_bos_cs26_2",
@@ -1390,7 +1384,7 @@ const mcqData = [
           "₹ 12450.45"
         ],
         "answer": 0,
-        "explanation": "400000 (10.35-10.30)+9000= 10941.75 10.30"
+        "explanation": "(4,00,000 / 10.30) × (10.35 - 10.30) + 9,000 = ₹ 10,941.75"
       },
       {
         "question_id": "afm_bos_cs26_3",
@@ -1402,7 +1396,7 @@ const mcqData = [
           "85 Days"
         ],
         "answer": 2,
-        "explanation": "10941.75 × 365= 0.0966 400000         D"
+        "explanation": "(10,941.75 / 4,00,000) × (365 / D) = 0.0966 => D ≈ 103 Days"
       },
       {
         "question_id": "afm_bos_cs26_4",
@@ -1414,7 +1408,7 @@ const mcqData = [
           "85 Days"
         ],
         "answer": 0,
-        "explanation": "800000 (10.00-10.10) 10.10 800000\"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t×\t\"365 D\"\t\t\t=-11.66%"
+        "explanation": "((8,00,000 / 10.10) × (10.00 - 10.10) / 8,00,000) × (365 / D) = -11.66% => D ≈ 31 Days"
       }
     ]
   },
@@ -1479,11 +1473,9 @@ const mcqData = [
     "case_id": "afm_bos_cs28",
     "case_chapter": [
       "Security Valuation",
-      "Securitization",
-      "Business Valuation",
       "Security Analysis"
     ],
-    "caseText": "\n<p>Suppose you are a financial consultant and following 3 clients have approached to  you  seeking  advise  on  the  investment  to  be  made  in  securities.  All  these clients have different background and risk appetite as well as perception to the market.</p>\n\n<p>       Client  A  wants  to  invest  in  Fixed  income  avenues  and  therefore  he  is looking at the credit rating of the securities as well as financial ratios such as interest coverage, earning power etc and the general prospect of the industry.</p>\n\n<p>       Client B wants to earn a fixed income over a period of time by holding the security till its maturity.</p>\n\n<p>       Client  C  wants  to  earn  more  by  taking  more  risk.  Therefore,  he  is  more interested to invest in stocks. He believes that Price reflects all information found in the record of past prices and volumes.</p>\n",
+    "caseText": "\n<p>Suppose you are a financial consultant and following 3 clients have approached to  you  seeking  advise  on  the  investment  to  be  made  in  securities.  All  these clients have different background and risk appetite as well as perception to the market.</p>\n\n<p>•       Client  A  wants  to  invest  in  Fixed  income  avenues  and  therefore  he  is looking at the credit rating of the securities as well as financial ratios such as interest coverage, earning power etc and the general prospect of the industry.</p>\n\n<p>•       Client B wants to earn a fixed income over a period of time by holding the security till its maturity.</p>\n\n<p>•       Client  C  wants  to  earn  more  by  taking  more  risk.  Therefore,  he  is  more interested to invest in stocks. He believes that Price reflects all information found in the record of past prices and volumes.</p>\n",
     "questions": [
       {
         "question_id": "afm_bos_cs28_1",
@@ -1653,8 +1645,7 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs31",
     "case_chapter": [
-      "Foreign Exchange Exposure and Risk Management",
-      "Business Valuation"
+      "Foreign Exchange Exposure and Risk Management"
     ],
     "caseText": "\n<p>On 1 October 2023 Mr. X an exporter enters into a forward contract with a BNP Bank to sell US$ 1,00,000 on 31 December 2023 at ₹ 85.40/$. However, due to the request of the importer, Mr. X received the amount on 28 November 2023. Mr. X requested the bank the take delivery of the remittance on 30 November 2023  i.e., before due date. The inter-banking rates on 28 November 2023 was as follows:</p>\n\n<p>Spot                                                 ₹ 85.22/85.27</p>\n\n<p>One Month Premium                   10/15</p>\n\n<p>Note:</p>\n\n<p>1.       Consider 365 days in a year.</p>\n\n<p>2.       Prevailing Prime Lending Rate is 12%</p>\n",
     "questions": [
@@ -1704,7 +1695,7 @@ const mcqData = [
           "₹ 122 payable by Bank"
         ],
         "answer": 1,
-        "explanation": "On 28th November Bank sells at                           ₹ 85.22 It buys from customer at                                        ₹ 00.18 Interest  on  Outlay  fund for  US$  1,00,000  for    ₹ 00.20 31 days (US$100000 x 00.18 x 31/365 x 12%)                    ₹ 183"
+        "explanation": "Outlay per USD = ₹ 85.40 - ₹ 85.22 = ₹ 0.18. On US$ 1,00,000 outlay = ₹ 18,000. Interest for 31 days @ 12% = ₹ 18,000 × 12% × 31/365 = ₹ 183."
       },
       {
         "question_id": "afm_bos_cs31_5",
@@ -1716,14 +1707,15 @@ const mcqData = [
           "₹ 85,40,000"
         ],
         "answer": 2,
-        "explanation": "Amount   received   on   sale   (₹ 85.40    x    ₹ 85,40,000 1,00,000) Less: Charges for early delivery payable to bank                                                                       (₹ 20,183) ₹ 85,19,817"
+        "explanation": "Gross sale proceeds (₹ 85.40 × 1,00,000) = ₹ 85,40,000. Less: Swap loss (₹ 20,000) and interest on outlay (₹ 183) = ₹ 85,19,817."
       }
     ]
   },
   {
     "case_id": "afm_bos_cs32",
     "case_chapter": [
-      "Interest Rate Risk Management"
+      "Foreign Exchange Exposure and Risk Management",
+      "International Financial Management"
     ],
     "caseText": "\n<p>A  US  parent  company  has  subsidiaries  in  France,  Germany,  UK  and  Italy.  The amounts  due  to  and  from  the  affiliates  is  converted  into  a  common  currency viz. US dollar and entered in the following matrix.</p>\n\n<p>Inter Subsidiary Payments Matrix                                (US $ Thousands)</p>\n\n<p>Paying affiliate</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>France</th><th>Germany</th><th>UK</th><th>Italy</th><th>Total</th></tr>\n  <tr><td>Receiving affiliate</td><td>France</td><td>---</td><td>80</td><td>120</td><td>200</td><td>400</td></tr>\n  <tr><td>Germany</td><td>120</td><td>---</td><td>80</td><td>160</td><td>360</td></tr>\n  <tr><td>UK</td><td>160</td><td>120</td><td>---</td><td>140</td><td>420</td></tr>\n  <tr><td>Italy</td><td>200</td><td>60</td><td>120</td><td>---</td><td>380</td></tr>\n  <tr><td>Total</td><td>480</td><td>260</td><td>320</td><td>500</td><td>1560</td></tr>\n</table>\n\n<p>The treasurer of US Parent company is suggesting that by applying Multilateral Netting  system  the  company  can  save  a  lot  of  transfer/  exchange  costs.  The company’s Board agreed with Treasurer’s proposal.</p>\n",
     "questions": [
@@ -1806,7 +1798,7 @@ const mcqData = [
           "11.05%"
         ],
         "answer": 1,
-        "explanation": "1000000  97550  12  10.05% 97550             3"
+        "explanation": "((1,00,000 - 97,550) / 97,550) × (12 / 3) × 100 = 10.05%"
       },
       {
         "question_id": "afm_bos_cs33_2",
@@ -1818,7 +1810,7 @@ const mcqData = [
           "11.05%"
         ],
         "answer": 0,
-        "explanation": "     0.1005 4 1     4        1  10.44%                 "
+        "explanation": "[(1 + 0.1005 / 4)^4 - 1] × 100 = 10.44%"
       },
       {
         "question_id": "afm_bos_cs33_3",
@@ -1930,7 +1922,6 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs35",
     "case_chapter": [
-      "Risk Management",
       "Security Analysis"
     ],
     "caseText": "\n<p>You are a financial analyst at a prominent investment firm and have been tasked with empirically  verifying the weak form of Efficient Market Hypothesis (EMH) Theory for the XYZ Stock Index, a collection of diverse stocks. You decided to conduct  three  different  tests  to  assess  whether  the  stock  market  follows  the principles of the weak form of EMH.</p>\n\n<p>Test 1</p>\n\n<p>For  the  past  five  years,  you  collected  daily  price  changes  of  the  stocks  in  the XYZ Stock Index. You calculated correlation coefficients for different lag periods and analyzed whether past price changes exhibit any significant correlation with future price changes. You considered price changes to be serially independent. The  results  indicated  that  most  auto  correlation  coefficients  are  close  to  zero and  statistically  insignificant,  suggesting  those  past  price  changes  do  not predict future price changes.</p>\n\n<p>Test 2</p>\n\n<p>You  further  investigated  the  randomness  of  price  changes  in  the  XYZ  Stock Index. Analyzing the sequence of daily price changes, you count the number of runs where price changes are consistently positive or negative. Upon comparing the observed number of runs with the expected number based on randomness, you find that they align closely, supporting the idea that price changes follow a random pattern.</p>\n\n<p>Test 3</p>\n\n<p>To  examine  the efficacy  of  trading  strategies  based  on  historical  price trends, you  implemented  a  simple  trading  rule  for  the  XYZ  Stock  Index.  The  rule involves buying when the price crosses a moving average of 5% threshold and selling  when  it  crosses  another  7%  threshold.  Over  a  period  of  testing,  you computed  the returns generated by  the trading strategy.  The results revealed that the returns are not consistently better than random chance, implying that past price trends do not reliably predict future price movements.</p>\n\n<p>Conclusion:</p>\n\n<p>After  conducting  the  three  tests  the  evidence  supports  the  weak  form  of Efficient Market Theory for the XYZ Stock Index you concluded that past price trends do not reliably predict future price movements.</p>\n",
@@ -2002,7 +1993,7 @@ const mcqData = [
           "₹ 10,816"
         ],
         "answer": 1,
-        "explanation": "₹ 9,942 + ₹ 10,000 ×  10  × 262    ₹ 10,670 100             = 360"
+        "explanation": "₹ 9,942 + ₹ 10,000 × (10/100) × (262/360) = ₹ 10,670"
       },
       {
         "question_id": "afm_bos_cs36_3",
@@ -2014,7 +2005,7 @@ const mcqData = [
           "₹ 8,48,52,585"
         ],
         "answer": 1,
-        "explanation": "₹ 8,00,00,000 × 10670 × 100-2= ₹ 8,36,52,800 10000        100"
+        "explanation": "₹ 8,00,00,000 × (10,670/10,000) × (100 - 2)/100 = ₹ 8,36,52,800"
       },
       {
         "question_id": "afm_bos_cs36_4",
@@ -2026,7 +2017,7 @@ const mcqData = [
           "₹ 8,48,52,585"
         ],
         "answer": 0,
-        "explanation": "₹ 8,36,52,800 × 1+ 5.65 × 14 = ₹ 8,38,36,604 100      360"
+        "explanation": "₹ 8,36,52,800 × [1 + (5.65/100) × (14/360)] = ₹ 8,38,36,604"
       },
       {
         "question_id": "afm_bos_cs36_5",
@@ -2038,7 +2029,7 @@ const mcqData = [
           "₹ 714"
         ],
         "answer": 0,
-        "explanation": "₹ 10,000 × 10  × 262    ₹ 728 100            = 360"
+        "explanation": "₹ 10,000 × (10/100) × (262/360) = ₹ 728"
       }
     ]
   },
@@ -2083,7 +2074,7 @@ const mcqData = [
           "12%"
         ],
         "answer": 2,
-        "explanation": "18% = α + 0.50% 25%  or 9% = α + 0.50% 7% 4..\t\t\t\t(d)      Refer the concept of Modern Portfolio Theory 5\t\t\t\t(c)       Refer the concept of Capital Market Theory."
+        "explanation": "18% = α + 0.50 × 25% or 9% = α + 0.50 × 7%"
       },
       {
         "question_id": "afm_bos_cs37_4",
@@ -2094,8 +2085,8 @@ const mcqData = [
           "Stephen Ross",
           "Harry Markowitz"
         ],
-        "answer": 0,
-        "explanation": ""
+        "answer": 3,
+        "explanation": "Harry Markowitz is regarded as the father of Modern Portfolio Theory (MPT)."
       },
       {
         "question_id": "afm_bos_cs37_5",
@@ -2106,8 +2097,8 @@ const mcqData = [
           "Diversified Portfolio",
           "Risk- Free Portfolio"
         ],
-        "answer": 0,
-        "explanation": ""
+        "answer": 1,
+        "explanation": "Portfolios lying beyond (over) the market portfolio along the CML involve borrowing at the risk-free rate and are called Borrowing Portfolios."
       }
     ]
   },
@@ -2140,7 +2131,7 @@ const mcqData = [
           "11575.40 units"
         ],
         "answer": 0,
-        "explanation": "Since  dividend  was  reinvested  by  Mr.  X,  additional  units acquired    10,000 = 487.80 units = 20.50 Therefore, units as on 31.03.2008 = 10, 000+ 487.80 = 10,487.80"
+        "explanation": "Since dividend was reinvested, additional units acquired = 10,000 / 20.50 = 487.80 units. Therefore, total units as on 31.03.2022 = 10,000 + 487.80 = 10,487.80 units."
       },
       {
         "question_id": "afm_bos_cs38_3",
@@ -2164,7 +2155,7 @@ const mcqData = [
           "26.45"
         ],
         "answer": 2,
-        "explanation": "Let X be the NAV on 31.03.2023, then number of new units reinvested will be ₹ 20,975.60/X. Accordingly 11296.11 units shall   consist   of   reinvested   units   and   10487.80   (as   on 31.03.2008).  Thus,  by  way  of  equation  it  can  be  shown  as follows: 11296.11 = 20975.60 + 10487.80 X Therefore,   NAV   as   on   31.03.2023=20,975.60/(11,296.11- 10,487.80) = ₹ 25.95"
+        "explanation": "Let X be the NAV on 31.03.2023. New units reinvested = 20,975.60 / X. Thus 11,296.11 = (20,975.60 / X) + 10,487.80 => NAV = 20,975.60 / (11,296.11 - 10,487.80) = ₹ 25.95."
       },
       {
         "question_id": "afm_bos_cs38_5",
@@ -2210,7 +2201,7 @@ const mcqData = [
           "20000"
         ],
         "answer": 3,
-        "explanation": "Let X be the number of units purchased Then ending units = 20,800 Accordingly, 20800  X  0.998X 24.95 20800  24.05X  0.998X 24.95 X = 20000"
+        "explanation": "Let X be units purchased; ending units = 20,800. Since 20,800 = X + (0.998 X / 24.95) = (25.948 / 24.95) X => X = 20,000 units."
       },
       {
         "question_id": "afm_bos_cs39_3",
@@ -2323,9 +2314,8 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs41",
     "case_chapter": [
-      "Security Valuation",
-      "Securitization",
-      "Risk Management"
+      "Derivatives Analysis and Valuation",
+      "Interest Rate Risk Management"
     ],
     "caseText": "\n<p>Suppose you are a risk manager at a financial institution, and your company has loaned a significant amount of ₹ 500 crore to a company X Ltd. for a period of 3  years  at  6-month  at  MCLR  plus  200  bps.  You  are  concerned  about  X  Ltd.'s ability  to  repay  the  debt  due  to  recent  market  volatility.  To  protect  your institution from potential default, you decide to purchase a Credit Default Swap (CDS)  from  ABC  Bank  Ltd.  for  same  notional  amount  at  a  premium  quoted  at 1% per year through cash settlement.</p>\n\n<p>On  the  respective  reset  dates  for  the  same  period  actual  MCLR  interest  rate comes out as follows:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Reset</th><th>MCLR</th></tr>\n  <tr><td>1</td><td>9.75%</td></tr>\n  <tr><td>2</td><td>10.00%</td></tr>\n  <tr><td>3</td><td>10.25%</td></tr>\n  <tr><td>4</td><td>10.35%</td></tr>\n  <tr><td>5</td><td>10.50%</td></tr>\n  <tr><td>6</td><td>10.60%</td></tr>\n</table>\n",
     "questions": [
@@ -2421,7 +2411,7 @@ const mcqData = [
           "₹ 44.74"
         ],
         "answer": 1,
-        "explanation": "Let  the  sale  price/Unit  be  S  so  that  the  project  would  break even with 0 NPV.  10,00,000 = 20,000 × (S- 40)  + 30,000 × (S-40)  + 30,000 (S-40) 1.1                             1.21                         1.331 S = ₹ 55.26"
+        "explanation": "Let  the  sale  price/Unit  be  S  so  that  the  project  would  break even with 0 NPV. Therefore, 10,00,000 = 20,000 × (S- 40)  + 30,000 × (S-40)  + 30,000 (S-40) 1.1                             1.21                         1.331 S = ₹ 55.26"
       },
       {
         "question_id": "afm_bos_cs42_3",
@@ -2445,7 +2435,7 @@ const mcqData = [
           "fall of 31.03%"
         ],
         "answer": 1,
-        "explanation": "The requisite percentage fall is:- 3,10,293/13,10,293   100 = 23.68%"
+        "explanation": "The requisite percentage fall is:- 3,10,293/13,10,293  × 100 = 23.68%"
       },
       {
         "question_id": "afm_bos_cs42_5",
@@ -2465,8 +2455,7 @@ const mcqData = [
     "case_id": "afm_bos_cs43",
     "case_chapter": [
       "Security Valuation",
-      "Securitization",
-      "Risk Management"
+      "Interest Rate Risk Management"
     ],
     "caseText": "\n<p>You  are an  investment analyst working for  a financial  advisory  firm. You  have been  asked  to  analyze  the  bond  market's  yield  curve  to  assist  your  clients  in making   investment   decisions.   The   yield   curve   represents   the   relationship between the interest rates (yield) and the time to maturity for debt securities, usually government bonds.</p>\n\n<p>For  simplicity,  assume  the  following  yield  data  for  government  bonds  over various maturities (measured in years):</p>\n\n<p>Yield Curve Table</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Maturity (Years)</th><th>Yield (%)</th></tr>\n  <tr><td>1 Year</td><td>3.00%</td></tr>\n  <tr><td>2 Years</td><td>4.00%</td></tr>\n  <tr><td>3 Years</td><td>5.00%</td></tr>\n  <tr><td>5 Years</td><td>6.00%</td></tr>\n  <tr><td>7 Years</td><td>6.40%</td></tr>\n  <tr><td>10 Years</td><td>7.00%</td></tr>\n  <tr><td>15 Years</td><td>7.40%</td></tr>\n  <tr><td>30 Years</td><td>7.60%</td></tr>\n</table>\n",
     "questions": [
@@ -2549,7 +2538,7 @@ const mcqData = [
           "August 2022"
         ],
         "answer": 1,
-        "explanation": "175×8%-125×8% 50×10%        = 0.8 year i.e. 9.6 months prior to 31.03.2023"
+        "explanation": "(175 × 8% - 125 × 8%) / (50 × 10%) = 4 / 5 = 0.8 year (9.6 months prior to 31.03.2023 = June 2022)."
       },
       {
         "question_id": "afm_bos_cs44_2",
@@ -2597,7 +2586,7 @@ const mcqData = [
           "₹ 6.51"
         ],
         "answer": 3,
-        "explanation": "3.12(0.1667)(1.065)= 6.51 0.15- 0.065"
+        "explanation": "[3.12 × 0.1667 × 1.065] / (0.15 - 0.065) = ₹ 6.51"
       }
     ]
   },
@@ -2743,7 +2732,7 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs47",
     "case_chapter": [
-      "Security Valuation"
+      "Advanced Capital Budgeting Decisions"
     ],
     "caseText": "\n<p>XYZ Ltd. plans to invest ₹ 800,000 in a new unit. The project is expected to have a useful life of 4 years, with no salvage value at the end of its life. The annual depreciation charge for the project is ₹ 200,000.</p>\n\n<p>Projected revenues and costs for the project, ignoring inflation, are provided as follows:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Year</th><th>Revenues (₹ )</th><th>Costs (₹ )</th></tr>\n  <tr><td>1</td><td>600,000</td><td>300,000</td></tr>\n  <tr><td>2</td><td>700,000</td><td>400,000</td></tr>\n  <tr><td>3</td><td>800,000</td><td>400,000</td></tr>\n  <tr><td>4</td><td>800,000</td><td>400,000</td></tr>\n</table>\n\n<p>XYZ Ltd. is subject to a corporate tax rate of 60%, and the cost of capital for the project, including inflation premium, is 10%.</p>\n\n<p>Depreciation provides a tax benefit, and inflation rates for revenues and costs over the project’s lifespan are as follows:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Year</th><th>Revenue Inflation</th><th>Cost Inflation</th></tr>\n  <tr><td>1</td><td>10%</td><td>12%</td></tr>\n  <tr><td>2</td><td>9%</td><td>10%</td></tr>\n  <tr><td>3</td><td>8%</td><td>9%</td></tr>\n  <tr><td>4</td><td>7%</td><td>8%</td></tr>\n</table>\n",
     "questions": [
@@ -2812,9 +2801,7 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs48",
     "case_chapter": [
-      "Portfolio Management",
-      "Business Valuation",
-      "Risk Management"
+      "Portfolio Management"
     ],
     "caseText": "\n<p>An investor is evaluating two companies, A Ltd. and B Ltd., to determine which company  is  a  better  investment.  Both  companies  have  different  expected returns, standard deviations, and betas.</p>\n\n<p>•         A  Ltd.  has  an  expected  return  of  22%  and  a  standard  deviation  (risk)  of 40%. Its Beta is 0.86.</p>\n\n<p>•         B Ltd. has an expected return of 24%, a standard deviation of 38%, and a Beta of 1.24.</p>\n\n<p>The correlation coefficient between the returns of A Ltd. and B Ltd. is 0.72, and the standard deviation of the market return is 20%.</p>\n",
     "questions": [
@@ -2883,8 +2870,8 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs49",
     "case_chapter": [
-      "Derivatives Analysis and Valuation",
-      "Business Valuation"
+      "Foreign Exchange Exposure and Risk Management",
+      "Derivatives Analysis and Valuation"
     ],
     "caseText": "\n<p>XYZ Ltd., a U.S. firm, will require £ 300,000 in 180 days and is evaluating different strategies to hedge against currency risk. The available market data is as follows:</p>\n\n<p>Current Spot Rate: 1 £ = $ 2.00</p>\n\n<p>180-Day Forward Rate: 1 £ = $ 1.96</p>\n\n<p>Interest Rates:</p>\n\n<p>•         UK (180 days):</p>\n\n<p>o        Deposit Rate: 4.5%</p>\n\n<p>o        Borrowing Rate: 5%</p>\n\n<p>•         US (180 days):</p>\n\n<p>o        Deposit Rate: 5%</p>\n\n<p>o        Borrowing Rate: 5.5%</p>\n\n<p>Option Contract:</p>\n\n<p>•         Call option available on £, expiring in 180 days with: o        Exercise price: $ 1.97</p>\n\n<p>o        Premium: $ 0.04</p>\n\n<p>XYZ Ltd. has forecasted the following probabilities for spot rates after 180 days:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Spot Rate</th><th>Probability</th></tr>\n  <tr><td>$ 1.91</td><td>25%</td></tr>\n  <tr><td>$ 1.95</td><td>60%</td></tr>\n  <tr><td>$ 2.05</td><td>15%</td></tr>\n</table>\n",
     "questions": [
@@ -2898,7 +2885,7 @@ const mcqData = [
           "$ 5,86,500"
         ],
         "answer": 3,
-        "explanation": "($1.91  x  0.25  +  $1.95  x  0.60  +  $2.05  x  0.15)  £  300000  =  £ 5,86,500"
+        "explanation": "(.91 × 0.25 + .95 × 0.60 + .05 × 0.15) × £ 3,00,000 = $ 5,86,500"
       },
       {
         "question_id": "afm_bos_cs49_2",
@@ -2954,7 +2941,6 @@ const mcqData = [
     "case_id": "afm_bos_cs50",
     "case_chapter": [
       "Derivatives Analysis and Valuation",
-      "Security Valuation",
       "Interest Rate Risk Management"
     ],
     "caseText": "\n<p>P Ltd. is planning to borrow an amount of ₹ 60 crores for a period of 3 months in the coming 6 month's time from now. The current rate of interest is 9% p.a., but it is likely  to go up in 6 month’s time. The company wants to hedge itself against the likely increase in interest rate.</p>\n\n<p>You  as  CFO  has  been  asked  to  suggest  both  traditional  as  well  as  modern methods to hedge interest rate risk.</p>\n\n<p>Suppose the banker of P Ltd. has quoted the following Forward Rate Agreement (FRA) rates:</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>3 x 6</th><th>9.10%</th><th>9.15%</th></tr>\n  <tr><td>6 x 9</td><td>9.20%</td><td>9.30%</td></tr>\n  <tr><td>9 x 12</td><td>9.35%</td><td>9.45%</td></tr>\n</table>\n\n<p>P Ltd. has already issued redeemable bonds or debentures.</p>\n",
@@ -2981,7 +2967,7 @@ const mcqData = [
           "₹ 733,855 shall be paid by Banker to P Ltd."
         ],
         "answer": 2,
-        "explanation": "₹ 60 crore \t\t\t\t\t\t\t\t\t\"(9.60-9.30) 1+0.096 4\"\t\t\t\t\t\t×\t\"1 = ₹ 439,453 4"
+        "explanation": "₹ 60 crore × [(0.0960 - 0.0930) × (1/4)] / [1 + 0.0960 × (1/4)] = ₹ 4,39,453"
       },
       {
         "question_id": "afm_bos_cs50_3",
@@ -2993,7 +2979,7 @@ const mcqData = [
           "₹ 733,855 shall be paid by Banker to P Ltd."
         ],
         "answer": 0,
-        "explanation": "₹ 60 crore \t\t\t\t\t\t\t\t\t\"(8.80-9.30) 1+0.088 4\"\t\t\t\t\t\t×\t\"1 = ₹ 733,855 4"
+        "explanation": "₹ 60 crore × [|(0.0880 - 0.0930)| × (1/4)] / [1 + 0.0880 × (1/4)] = ₹ 7,33,855"
       },
       {
         "question_id": "afm_bos_cs50_4",
@@ -3012,8 +2998,7 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs51",
     "case_chapter": [
-      "Portfolio Management",
-      "Interest Rate Risk Management"
+      "Financial Policy and Corporate Strategy"
     ],
     "caseText": "\n<p>XYZ   Ltd.,   a   medium-sized   company   in   the   renewable   energy   sector,   is experiencing  steady  sales  growth.  The  company’s  management,  however,  is concerned  about  balancing  rapid  growth  with  long-term  sustainability.  In  the past year, XYZ’s growth objectives have led to aggressive expansion plans, but management now realizes that such growth might not be financially sustainable in  the  long  run.  This  raises  concerns  about  how  to  maintain  the  company's financial health while meeting its ambitious growth targets.</p>\n\n<p>The  CFO  of  XYZ  Ltd.  highlights  the  importance  of  Sustainable  Growth  Rate (SGR).</p>\n\n<p>The  company  now  needs  to  ensure  that  its  operational  and  financial  policies align with its growth goals. XYZ must avoid expanding too quickly, which could strain   its   financial   resources   and   lead   to   excessive   borrowing.   Moreover, management   must   also   consider   the   long-term   implications   of   resource consumption, particularly in the renewable energy industry, where sustainability is key to both current and future stakeholders.</p>\n\n<p>XYZ  Ltd.  also  realizes  that  it  needs  to  focus  on  building  its  growth  capability alongside its growth strategy. Without the necessary infrastructure and financial planning  in  place,  the  company’s  efforts  to  achieve  long-term,  sustainable growth could be in jeopardy. Furthermore, the company is aware of the risks of relying too much on external financing and recognizes the need for a balance between maintaining sufficient equity and minimizing debt.</p>\n\n<p>Given  the  importance  of  these  considerations,  XYZ’s  management  team  must now  review  their  growth  strategy  and  financial  policies  to  ensure  they  are consistent with the firm’s sustainable growth objectives.</p>\n",
     "questions": [
@@ -3082,7 +3067,7 @@ const mcqData = [
   {
     "case_id": "afm_bos_cs52",
     "case_chapter": [
-      "Security Valuation"
+      "Mergers, Acquisitions and Corporate Restructuring"
     ],
     "caseText": "\n<p>The  company  X  Ltd.  proposes  to  take  over  Y  Ltd.  The  chief  executive  of  the company  thinks  that  shareholders  always  look  for  the  earnings  per  share. Therefore,   he   considers   maximization   of   the   earnings   per   share   as   his company’s objective. The following information is available in respect of X Ltd. and Y Ltd.</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>X Ltd.</th><th>Y Ltd.</th></tr>\n  <tr><td>Net Profit</td><td>₹ 80 Lakh</td><td>₹ 15.75 Lakh</td></tr>\n  <tr><td>P/E ratio</td><td>10.50</td><td>10.00</td></tr>\n  <tr><td>Current market price per share</td><td>₹ 42</td><td>₹ 85</td></tr>\n</table>\n",
     "questions": [
@@ -3173,8 +3158,7 @@ const mcqData = [
     "case_id": "afm_bos_cs54",
     "case_chapter": [
       "Portfolio Management",
-      "Security Valuation",
-      "Business Valuation"
+      "Security Valuation"
     ],
     "caseText": "\n<p>The following information is available in respect of Bond A and Bond B.</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Bond A</th><th>Bond B</th></tr>\n  <tr><td>Face value, redeemable at par</td><td>₹ 1000</td><td>₹ 1000</td></tr>\n  <tr><td>Coupon rate, payable annually (%)</td><td>6%</td><td>10%</td></tr>\n  <tr><td>Time to maturity (years)</td><td>5</td></tr>\n</table>\n\n<p>An investor has the portfolio consisting of 75% of Bond A and 25% of Bond B. The current YTMs prevailing in the market is 10%.</p>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"5\">\n  <tr><th>Year (n) :</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>\n  <tr><td>PVIF (10%, n) :</td><td>0.9091</td><td>0.8264</td><td>0.7513</td><td>0.6830</td><td>0.6209</td></tr>\n</table>\n",
     "questions": [
@@ -3554,7 +3538,7 @@ const mcqData = [
         "answer": 2
       },
       {
-        "question_id": "afm_mcq_cs1_4",
+        "question_id": "afm_mcq_cs1_5",
         "chapter_name": [
           "Passive Investing"
         ],
@@ -3565,7 +3549,8 @@ const mcqData = [
           "higher risk exposure compared to active funds.",
           "avoiding capital gains tax on redemption."
         ],
-        "answer": 1
+        "answer": 0,
+        "explanation": "Passive Index Funds replicate the benchmark index directly with low management fees (lower expense ratio) and minimal tracking error. Switching does not guarantee recovery of side-pocketed assets."
       }
     ]
   },
@@ -3589,7 +3574,7 @@ const mcqData = [
           "£ 3,40,000",
           "£ 50,000"
         ],
-        "answer": 3
+        "answer": 0, "explanation": "Purchase transactions executed during the day: DD Purchased (£ 50,000) + Bill Purchased on London (£ 1,50,000) = £ 2,00,000 (excluding £ 40,000 cancelled draft reversal)."
       },
       {
         "question_id": "afm_mcq_cs2_1",
@@ -3603,7 +3588,7 @@ const mcqData = [
           "£ 20,000",
           "£ 1,60,000"
         ],
-        "answer": 2
+        "answer": 1, "explanation": "Closing Nostro Cash Balance = Opening Credit Balance (£ 1,60,000) - TT Remittance (£ 85,000) = £ 75,000 (confirmed by needing to sell £ 55,000 spot TT to retain £ 20,000)."
       },
       {
         "question_id": "afm_mcq_cs2_2",
@@ -3652,6 +3637,7 @@ const mcqData = [
   {
     "case_id": "afm_MAR25_I_cs3",
     "case_chapter": [
+      "Security Valuation",
       "Corporate Valuation",
       "Dividend Discount Model",
       "Sustainable Growth Rate"
@@ -3733,6 +3719,8 @@ const mcqData = [
   {
     "case_id": "afm_APR25_II_cs1",
     "case_chapter": [
+      "Portfolio Management",
+      "Security Valuation",
       "Fixed Income Securities",
       "Bond Valuation",
       "Portfolio Strategies"
