@@ -4,14 +4,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Definitions & Parameters of Supply (Sec 2 & Sec 7(1)(a))",
+        "topic":  "Definitions \u0026 Parameters of Supply (Sec 2 \u0026 Sec 7(1)(a))",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Aarav Enterprises, a GST-registered sole proprietorship trading in electronic appliances in Pune (Maharashtra), enters into several transactions during April 2026:</p><p>(i) Sold an air-conditioner to a customer for ₹ 42,000, out of which ₹ 5,000 was received directly from a Maharashtra State Government energy-efficiency subsidy scheme and ₹ 37,000 from the customer.</p><p>(ii) Exchanged an old office printer (open market value ₹ 8,000) plus ₹ 12,000 cash for a new multi-function printer.</p><p>(iii) Aarav sold his personal gold chain (inherited from his grandfather, never recorded in business books) to a local jeweller for ₹ 95,000 to fund his daughter's college fees.</p><p>(iv) Collected a refundable security deposit of ₹ 20,000 for leasing a demo projector for 3 months; the deposit was returned in full at the end of the lease.</p><p>(v) Charged a customer ₹ 1,500 separately as currency conversion commission when converting foreign traveller's currency notes into Indian Rupees at its authorized counter.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Aarav Enterprises, a GST-registered sole proprietorship trading in electronic appliances in Pune (Maharashtra), enters into several transactions during April 2026:\u003c/p\u003e\u003cp\u003e(i) Sold an air-conditioner to a customer for ₹ 42,000, out of which ₹ 5,000 was received directly from a Maharashtra State Government energy-efficiency subsidy scheme and ₹ 37,000 from the customer.\u003c/p\u003e\u003cp\u003e(ii) Exchanged an old office printer (open market value ₹ 8,000) plus ₹ 12,000 cash for a new multi-function printer.\u003c/p\u003e\u003cp\u003e(iii) Aarav sold his personal gold chain (inherited from his grandfather, never recorded in business books) to a local jeweller for ₹ 95,000 to fund his daughter\u0027s college fees.\u003c/p\u003e\u003cp\u003e(iv) Collected a refundable security deposit of ₹ 20,000 for leasing a demo projector for 3 months; the deposit was returned in full at the end of the lease.\u003c/p\u003e\u003cp\u003e(v) Charged a customer ₹ 1,500 separately as currency conversion commission when converting foreign traveller\u0027s currency notes into Indian Rupees at its authorized counter.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T1_EASY_1",
                               "chapter_name":  "Supply under GST",
-                              "question":  "What amount constitutes 'consideration' under section 2(31) of the CGST Act, 2017 for the sale of the air-conditioner in transaction (i)?",
+                              "question":  "What amount constitutes \u0027consideration\u0027 under section 2(31) of the CGST Act, 2017 for the sale of the air-conditioner in transaction (i)?",
                               "options":  [
                                               "₹ 0",
                                               "₹ 37,000",
@@ -19,12 +19,12 @@ const pf1_21_130317 = [
                                               "₹ 42,000"
                                           ],
                               "answer":  1,
-                              "explanation":  "Under section 2(31) of the CGST Act, 2017, 'consideration' explicitly excludes any subsidy given by the Central Government or a State Government. Hence, only ₹ 37,000 forms consideration."
+                              "explanation":  "Under section 2(31) of the CGST Act, 2017, \u0027consideration\u0027 explicitly excludes any subsidy given by the Central Government or a State Government. Hence, only ₹ 37,000 forms consideration."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T1_EASY_2",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Does the exchange of the old printer plus ₹ 12,000 cash in transaction (ii) qualify as a 'supply' under section 7(1)(a)?",
+                              "question":  "Does the exchange of the old printer plus ₹ 12,000 cash in transaction (ii) qualify as a \u0027supply\u0027 under section 7(1)(a)?",
                               "options":  [
                                               "Only ₹ 12,000 cash component constitutes a supply",
                                               "Yes, exchange for non-monetary consideration is a valid supply",
@@ -32,12 +32,12 @@ const pf1_21_130317 = [
                                               "No, second-hand office assets are excluded"
                                           ],
                               "answer":  1,
-                              "explanation":  "Section 7(1)(a) covers 'all forms of supply of goods or services or both such as sale, transfer, barter, exchange, licence, rental, lease or disposal' made for a consideration, which under section 2(31) can be in money or otherwise."
+                              "explanation":  "Section 7(1)(a) covers \u0027all forms of supply of goods or services or both such as sale, transfer, barter, exchange, licence, rental, lease or disposal\u0027 made for a consideration, which under section 2(31) can be in money or otherwise."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T1_EASY_3",
                               "chapter_name":  "Supply under GST",
-                              "question":  "How is the sale of Aarav's personal gold chain in transaction (iii) treated under GST?",
+                              "question":  "How is the sale of Aarav\u0027s personal gold chain in transaction (iii) treated under GST?",
                               "options":  [
                                               "Deemed supply under Schedule I",
                                               "Taxable under reverse charge by jeweller",
@@ -71,7 +71,7 @@ const pf1_21_130317 = [
                                               "Actionable claim outside GST"
                                           ],
                               "answer":  1,
-                              "explanation":  "Although 'money' is excluded from both goods and services, section 2(102) specifically includes activities relating to the use of money or its conversion by cash or by any other mode, from one form, currency or denomination to another, for which a separate consideration is charged."
+                              "explanation":  "Although \u0027money\u0027 is excluded from both goods and services, section 2(102) specifically includes activities relating to the use of money or its conversion by cash or by any other mode, from one form, currency or denomination to another, for which a separate consideration is charged."
                           }
                       ]
     },
@@ -80,9 +80,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Definitions & Parameters of Supply (Sec 2 & Sec 7(1)(a))",
+        "topic":  "Definitions \u0026 Parameters of Supply (Sec 2 \u0026 Sec 7(1)(a))",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Zenith General Insurance Co. Ltd. (Mumbai) and Kalakar Art Gallery (Delhi) undertake the following transactions:</p><p>(a) Zenith Insurance offered a policy with gross annual premium of ₹ 25,000 and allowed a No Claim Bonus (NCB) deduction of ₹ 5,000, charging net ₹ 20,000 from Mr. Verma.</p><p>(b) In a motor own-damage accident claim of another insured (registered business X Ltd.), the vehicle IDV was ₹ 6,00,000. Zenith settled the claim at ₹ 4,50,000 after deducting ₹ 1,50,000 towards salvage/wreck value, leaving ownership of the wreck with X Ltd.</p><p>(c) Kalakar Art Gallery receives 10 paintings from an artist for display at a 15-day exhibition without any upfront payment or transfer of ownership. During the exhibition, a buyer purchases 2 paintings directly from the artist via the gallery.</p><p>(d) An industrialist donates ₹ 10,00,000 to a charitable trust running a free hospital; the trust places a modest marble plaque reading 'Ward supported in memory of Late Smt. K. Devi' with no brand name or business advertisement.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Zenith General Insurance Co. Ltd. (Mumbai) and Kalakar Art Gallery (Delhi) undertake the following transactions:\u003c/p\u003e\u003cp\u003e(a) Zenith Insurance offered a policy with gross annual premium of ₹ 25,000 and allowed a No Claim Bonus (NCB) deduction of ₹ 5,000, charging net ₹ 20,000 from Mr. Verma.\u003c/p\u003e\u003cp\u003e(b) In a motor own-damage accident claim of another insured (registered business X Ltd.), the vehicle IDV was ₹ 6,00,000. Zenith settled the claim at ₹ 4,50,000 after deducting ₹ 1,50,000 towards salvage/wreck value, leaving ownership of the wreck with X Ltd.\u003c/p\u003e\u003cp\u003e(c) Kalakar Art Gallery receives 10 paintings from an artist for display at a 15-day exhibition without any upfront payment or transfer of ownership. During the exhibition, a buyer purchases 2 paintings directly from the artist via the gallery.\u003c/p\u003e\u003cp\u003e(d) An industrialist donates ₹ 10,00,000 to a charitable trust running a free hospital; the trust places a modest marble plaque reading \u0027Ward supported in memory of Late Smt. K. Devi\u0027 with no brand name or business advertisement.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T1_MED_1",
@@ -91,7 +91,7 @@ const pf1_21_130317 = [
                               "options":  [
                                               "Liquidated damages payable by Zenith Insurance",
                                               "Pre-agreed deduction from gross premium, not consideration for a supply",
-                                              "Consideration for insured's service of refraining from claims",
+                                              "Consideration for insured\u0027s service of refraining from claims",
                                               "Government-linked subsidy excluded u/s 2(31)"
                                           ],
                               "answer":  1,
@@ -108,7 +108,7 @@ const pf1_21_130317 = [
                                               "Both Zenith and X Ltd. equally"
                                           ],
                               "answer":  2,
-                              "explanation":  "Circular No. 215/9/2024-GST clarifies that where the insurer settles the claim after deducting salvage value and ownership of the damaged vehicle remains with the insured, there is no supply by the insurer; any subsequent disposal by the registered insured attracts GST in the insured's hands."
+                              "explanation":  "Circular No. 215/9/2024-GST clarifies that where the insurer settles the claim after deducting salvage value and ownership of the damaged vehicle remains with the insured, there is no supply by the insurer; any subsequent disposal by the registered insured attracts GST in the insured\u0027s hands."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T1_MED_3",
@@ -121,12 +121,12 @@ const pf1_21_130317 = [
                                               "No change; salvage disposal is never taxed"
                                           ],
                               "answer":  2,
-                              "explanation":  "As clarified in Circular No. 215/9/2024-GST, where the insurer settles the full IDV without deducting salvage and takes title to the wreck, the insurer's subsequent disposal/sale of the salvage is a taxable outward supply of goods by the insurer."
+                              "explanation":  "As clarified in Circular No. 215/9/2024-GST, where the insurer settles the full IDV without deducting salvage and takes title to the wreck, the insurer\u0027s subsequent disposal/sale of the salvage is a taxable outward supply of goods by the insurer."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T1_MED_4",
                               "chapter_name":  "Supply under GST",
-                              "question":  "When does a 'supply' of the paintings occur in transaction (c)?",
+                              "question":  "When does a \u0027supply\u0027 of the paintings occur in transaction (c)?",
                               "options":  [
                                               "Upon dispatch of all 10 paintings to the gallery",
                                               "On the closing day of the 15-day exhibition",
@@ -147,7 +147,7 @@ const pf1_21_130317 = [
                                               "Yes, 50% is deemed sponsorship service"
                                           ],
                               "answer":  2,
-                              "explanation":  "Circular No. 116/35/2019-GST states that donations received by a charitable institution without any quid pro quo (where acknowledgment does not promote/advertise the donor's business) are not consideration for any supply and hence not liable to GST."
+                              "explanation":  "Circular No. 116/35/2019-GST states that donations received by a charitable institution without any quid pro quo (where acknowledgment does not promote/advertise the donor\u0027s business) are not consideration for any supply and hence not liable to GST."
                           }
                       ]
     },
@@ -156,14 +156,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Definitions & Parameters of Supply (Sec 2 & Sec 7(1)(a))",
+        "topic":  "Definitions \u0026 Parameters of Supply (Sec 2 \u0026 Sec 7(1)(a))",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Apex Energy & Financial Group undertakes multiple specialized transactions during FY 2026-27:</p><p>(1) Under a Production Sharing Contract (PSC) with the Government of India, Apex Oil Ltd. (contractor) recovers ₹ 120 crore as 'Cost Petroleum' before sharing 'Profit Petroleum' with the Government.</p><p>(2) Apex Bank Ltd. purchases Priority Sector Lending Certificates (PSLCs) worth ₹ 50,00,000 from a regional rural bank over the e-Kuber portal.</p><p>(3) Apex Treasury enters into cash-settled equity index futures contracts worth ₹ 4 crore through a stock exchange, plus physically settled commodity forward contracts in refined copper worth ₹ 80,00,000 where actual delivery takes place, while paying ₹ 35,000 as brokerage to a registered broker.</p><p>(4) Apex Gaming Pvt. Ltd. operates an online real-money rummy platform and collects ₹ 10,00,000 as deposits/entry amounts from players.</p><p>(5) A registered textile manufacturer conducts a single one-off sale of scrap machinery spares worth ₹ 1,20,000 before closing its branch.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Apex Energy \u0026 Financial Group undertakes multiple specialized transactions during FY 2026-27:\u003c/p\u003e\u003cp\u003e(1) Under a Production Sharing Contract (PSC) with the Government of India, Apex Oil Ltd. (contractor) recovers ₹ 120 crore as \u0027Cost Petroleum\u0027 before sharing \u0027Profit Petroleum\u0027 with the Government.\u003c/p\u003e\u003cp\u003e(2) Apex Bank Ltd. purchases Priority Sector Lending Certificates (PSLCs) worth ₹ 50,00,000 from a regional rural bank over the e-Kuber portal.\u003c/p\u003e\u003cp\u003e(3) Apex Treasury enters into cash-settled equity index futures contracts worth ₹ 4 crore through a stock exchange, plus physically settled commodity forward contracts in refined copper worth ₹ 80,00,000 where actual delivery takes place, while paying ₹ 35,000 as brokerage to a registered broker.\u003c/p\u003e\u003cp\u003e(4) Apex Gaming Pvt. Ltd. operates an online real-money rummy platform and collects ₹ 10,00,000 as deposits/entry amounts from players.\u003c/p\u003e\u003cp\u003e(5) A registered textile manufacturer conducts a single one-off sale of scrap machinery spares worth ₹ 1,20,000 before closing its branch.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T1_HARD_1",
                               "chapter_name":  "Supply under GST",
-                              "question":  "What is the GST status of 'Cost Petroleum' (₹ 120 crore) recovered by Apex Oil Ltd. under the Production Sharing Contract?",
+                              "question":  "What is the GST status of \u0027Cost Petroleum\u0027 (₹ 120 crore) recovered by Apex Oil Ltd. under the Production Sharing Contract?",
                               "options":  [
                                               "Taxable at 18% under reverse charge by Apex Oil",
                                               "Not consideration for any service to Government, hence not taxable",
@@ -189,7 +189,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T1_HARD_3",
                               "chapter_name":  "Supply under GST",
-                              "question":  "In transaction (3), which components constitute a 'supply' liable to GST?",
+                              "question":  "In transaction (3), which components constitute a \u0027supply\u0027 liable to GST?",
                               "options":  [
                                               "All three items totalling ₹ 4,80,35,000",
                                               "Physically settled commodity forward (₹ 80,00,000) and brokerage (₹ 35,000)",
@@ -197,7 +197,7 @@ const pf1_21_130317 = [
                                               "None of the three items"
                                           ],
                               "answer":  1,
-                              "explanation":  "Cash-settled derivatives/futures qualify as 'securities' excluded from goods and services, whereas forward/futures contracts settled by actual physical delivery of commodities are supplies of goods, and brokerage/facilitation of securities is expressly included in 'services' via the Explanation to section 2(102)."
+                              "explanation":  "Cash-settled derivatives/futures qualify as \u0027securities\u0027 excluded from goods and services, whereas forward/futures contracts settled by actual physical delivery of commodities are supplies of goods, and brokerage/facilitation of securities is expressly included in \u0027services\u0027 via the Explanation to section 2(102)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T1_HARD_4",
@@ -210,12 +210,12 @@ const pf1_21_130317 = [
                                               "Excluded under Schedule III as games of skill"
                                           ],
                               "answer":  0,
-                              "explanation":  "Section 2(102A) defines 'specified actionable claim' to cover betting, casinos, gambling, horse racing, lottery, and online money gaming; Schedule III Para 6 excludes actionable claims OTHER than specified actionable claims, making online money gaming a taxable supply of goods."
+                              "explanation":  "Section 2(102A) defines \u0027specified actionable claim\u0027 to cover betting, casinos, gambling, horse racing, lottery, and online money gaming; Schedule III Para 6 excludes actionable claims OTHER than specified actionable claims, making online money gaming a taxable supply of goods."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T1_HARD_5",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Does the one-off sale of scrap machinery spares worth ₹ 1,20,000 prior to closing the branch in (5) satisfy 'business' under section 2(17)?",
+                              "question":  "Does the one-off sale of scrap machinery spares worth ₹ 1,20,000 prior to closing the branch in (5) satisfy \u0027business\u0027 under section 2(17)?",
                               "options":  [
                                               "Yes, only if buyer is registered",
                                               "No, continuity and frequency are mandatory",
@@ -223,7 +223,7 @@ const pf1_21_130317 = [
                                               "No, unless sold at a profit"
                                           ],
                               "answer":  2,
-                              "explanation":  "Section 2(17)(b) & (d) explicitly cover any transaction whether or not there is volume, frequency, continuity or regularity, and include supply or acquisition of goods (including capital goods) in connection with the commencement or closure of business."
+                              "explanation":  "Section 2(17)(b) \u0026 (d) explicitly cover any transaction whether or not there is volume, frequency, continuity or regularity, and include supply or acquisition of goods (including capital goods) in connection with the commencement or closure of business."
                           }
                       ]
     },
@@ -232,14 +232,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Members & Associations (Sec 7(1)(aa)) and Import of Services (Sec 7(1)(b) & Sch I Para 4)",
+        "topic":  "Members \u0026 Associations (Sec 7(1)(aa)) and Import of Services (Sec 7(1)(b) \u0026 Sch I Para 4)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Green Meadows Residents Welfare Association (RWA), a society registered under the Societies Registration Act in Bengaluru, collects monthly maintenance charges and club facility fees from its flat-owning members.</p><p>Separately, Mr. Rohan, an architect based in Bengaluru (unregistered under GST), engages an interior design firm in Milan (Italy) for USD 4,000 to design his newly purchased personal residential bungalow in Bengaluru. He also receives free architectural consultation from his cousin (who is a partner in a London studio, unrelated for business control) for his personal residence.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Green Meadows Residents Welfare Association (RWA), a society registered under the Societies Registration Act in Bengaluru, collects monthly maintenance charges and club facility fees from its flat-owning members.\u003c/p\u003e\u003cp\u003eSeparately, Mr. Rohan, an architect based in Bengaluru (unregistered under GST), engages an interior design firm in Milan (Italy) for USD 4,000 to design his newly purchased personal residential bungalow in Bengaluru. He also receives free architectural consultation from his cousin (who is a partner in a London studio, unrelated for business control) for his personal residence.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_EASY_1",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Under section 7(1)(aa) of the CGST Act, 2017, why cannot Green Meadows RWA rely on the 'doctrine of mutuality' to claim that fees from its members are not a supply?",
+                              "question":  "Under section 7(1)(aa) of the CGST Act, 2017, why cannot Green Meadows RWA rely on the \u0027doctrine of mutuality\u0027 to claim that fees from its members are not a supply?",
                               "options":  [
                                               "Societies are treated as governmental authorities",
                                               "RWAs are always taxable under Schedule I",
@@ -252,7 +252,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_EASY_2",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Does Mr. Rohan's import of interior design services from Milan for USD 4,000 for his personal residential bungalow constitute a 'supply' under section 7(1)(b)?",
+                              "question":  "Does Mr. Rohan\u0027s import of interior design services from Milan for USD 4,000 for his personal residential bungalow constitute a \u0027supply\u0027 under section 7(1)(b)?",
                               "options":  [
                                               "No, because it is for personal non-business use",
                                               "Yes, only under Schedule I Para 4",
@@ -260,12 +260,12 @@ const pf1_21_130317 = [
                                               "Yes, import of service for consideration is supply even if non-business"
                                           ],
                               "answer":  3,
-                              "explanation":  "Section 7(1)(b) expressly brings 'import of services for a consideration whether or not in the course or furtherance of business' within the ambit of supply."
+                              "explanation":  "Section 7(1)(b) expressly brings \u0027import of services for a consideration whether or not in the course or furtherance of business\u0027 within the ambit of supply."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_EASY_3",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Is the free architectural consultation received by Mr. Rohan from his cousin in London for his personal residence a 'supply' under Schedule I Para 4?",
+                              "question":  "Is the free architectural consultation received by Mr. Rohan from his cousin in London for his personal residence a \u0027supply\u0027 under Schedule I Para 4?",
                               "options":  [
                                               "Yes, under section 7(1)(b)",
                                               "Yes, any import from a relative is a supply",
@@ -308,14 +308,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Members & Associations (Sec 7(1)(aa)) and Import of Services (Sec 7(1)(b) & Sch I Para 4)",
+        "topic":  "Members \u0026 Associations (Sec 7(1)(aa)) and Import of Services (Sec 7(1)(b) \u0026 Sch I Para 4)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> BlueWave Software Pvt. Ltd. (Hyderabad) is a subsidiary of BlueWave Inc. (USA). During Q1 of FY 2026-27:</p><p>(i) BlueWave Inc. (USA) provides enterprise cloud architecture support to BlueWave Software Pvt. Ltd. (India) free of cost, to be used in BlueWave India's commercial software development projects.</p><p>(ii) BlueWave India also maintains a branch office in Singapore. The Singapore branch renders technical testing services free of charge directly to BlueWave India's corporate headquarters in Hyderabad for its business operations.</p><p>(iii) Simultaneously, the Managing Director of BlueWave India (acting in his personal capacity) receives free personal tax-planning advice for his family investments from his elder brother, who is a financially independent CPA settled in Canada.</p><p>(iv) Meanwhile, the Hyderabad Tech Park Owners' Association receives ₹ 2,50,000 as annual corpus subscription from its corporate members; conversely, the association reimburses a member company ₹ 40,000 for hosting the association's annual AGM.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e BlueWave Software Pvt. Ltd. (Hyderabad) is a subsidiary of BlueWave Inc. (USA). During Q1 of FY 2026-27:\u003c/p\u003e\u003cp\u003e(i) BlueWave Inc. (USA) provides enterprise cloud architecture support to BlueWave Software Pvt. Ltd. (India) free of cost, to be used in BlueWave India\u0027s commercial software development projects.\u003c/p\u003e\u003cp\u003e(ii) BlueWave India also maintains a branch office in Singapore. The Singapore branch renders technical testing services free of charge directly to BlueWave India\u0027s corporate headquarters in Hyderabad for its business operations.\u003c/p\u003e\u003cp\u003e(iii) Simultaneously, the Managing Director of BlueWave India (acting in his personal capacity) receives free personal tax-planning advice for his family investments from his elder brother, who is a financially independent CPA settled in Canada.\u003c/p\u003e\u003cp\u003e(iv) Meanwhile, the Hyderabad Tech Park Owners\u0027 Association receives ₹ 2,50,000 as annual corpus subscription from its corporate members; conversely, the association reimburses a member company ₹ 40,000 for hosting the association\u0027s annual AGM.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_MED_1",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Is the free cloud architecture support received by BlueWave India from its US holding company in (i) a 'supply'?",
+                              "question":  "Is the free cloud architecture support received by BlueWave India from its US holding company in (i) a \u0027supply\u0027?",
                               "options":  [
                                               "No, because there is no consideration",
                                               "No, Schedule I Para 4 excludes subsidiaries",
@@ -328,7 +328,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_MED_2",
                               "chapter_name":  "Supply under GST",
-                              "question":  "How is transaction (ii) — free testing services from BlueWave India's Singapore branch to Hyderabad HO — treated?",
+                              "question":  "How is transaction (ii) — free testing services from BlueWave India\u0027s Singapore branch to Hyderabad HO — treated?",
                               "options":  [
                                               "Not a supply between same legal entity",
                                               "Taxable export u/s 16 IGST Act",
@@ -341,7 +341,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_MED_3",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Does the Managing Director's receipt of free personal tax advice from his independent brother in Canada in (iii) constitute a supply?",
+                              "question":  "Does the Managing Director\u0027s receipt of free personal tax advice from his independent brother in Canada in (iii) constitute a supply?",
                               "options":  [
                                               "No, lacks business nexus and independent brother is not family",
                                               "Yes, if part of same HUF",
@@ -349,7 +349,7 @@ const pf1_21_130317 = [
                                               "Yes, brothers are always related persons"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under section 2(49), a brother is 'family' only if wholly or mainly dependent on the person. Moreover, the service is for personal family investments (not in the course/furtherance of business), so Schedule I Para 4 does not apply."
+                              "explanation":  "Under section 2(49), a brother is \u0027family\u0027 only if wholly or mainly dependent on the person. Moreover, the service is for personal family investments (not in the course/furtherance of business), so Schedule I Para 4 does not apply."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_MED_4",
@@ -362,7 +362,7 @@ const pf1_21_130317 = [
                                               "Both member-to-association and association-to-member supplies"
                                           ],
                               "answer":  3,
-                              "explanation":  "Section 7(1)(aa) explicitly uses the words 'by a person, other than an individual, to its members or constituents or vice-versa, for cash, deferred payment or other valuable consideration'."
+                              "explanation":  "Section 7(1)(aa) explicitly uses the words \u0027by a person, other than an individual, to its members or constituents or vice-versa, for cash, deferred payment or other valuable consideration\u0027."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_MED_5",
@@ -384,9 +384,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Members & Associations (Sec 7(1)(aa)) and Import of Services (Sec 7(1)(b) & Sch I Para 4)",
+        "topic":  "Members \u0026 Associations (Sec 7(1)(aa)) and Import of Services (Sec 7(1)(b) \u0026 Sch I Para 4)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Vertex Holdings (registered in Delhi) has a wholly owned subsidiary in Dubai (Vertex ME LLC) and an overseas branch office in Frankfurt (Vertex Germany Branch). During the year:</p><p>(1) Vertex Holdings (Delhi) receives management advisory services from Vertex ME LLC (Dubai) WITHOUT consideration; 60% of the advisory relates to Vertex Delhi's domestic taxable operations and 40% is directly used by the personal household staff of Vertex's promoter (which is billed nowhere and purely private).</p><p>(2) Separately, Vertex Germany Branch renders IT support services WITH consideration of € 10,000 to Vertex Holdings (Delhi) for Delhi's business.</p><p>(3) Vertex Holdings (Delhi) sends free legal consultancy services to Vertex Germany Branch without any consideration.</p><p>(4) A consortium of 5 logistics companies (unincorporated AOP) recovers ₹ 15,00,000 pro-rata from its 5 constituent members merely to pay a common port authority fee; simultaneously it charges ₹ 3,00,000 from members as consortium administrative fee.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Vertex Holdings (registered in Delhi) has a wholly owned subsidiary in Dubai (Vertex ME LLC) and an overseas branch office in Frankfurt (Vertex Germany Branch). During the year:\u003c/p\u003e\u003cp\u003e(1) Vertex Holdings (Delhi) receives management advisory services from Vertex ME LLC (Dubai) WITHOUT consideration; 60% of the advisory relates to Vertex Delhi\u0027s domestic taxable operations and 40% is directly used by the personal household staff of Vertex\u0027s promoter (which is billed nowhere and purely private).\u003c/p\u003e\u003cp\u003e(2) Separately, Vertex Germany Branch renders IT support services WITH consideration of € 10,000 to Vertex Holdings (Delhi) for Delhi\u0027s business.\u003c/p\u003e\u003cp\u003e(3) Vertex Holdings (Delhi) sends free legal consultancy services to Vertex Germany Branch without any consideration.\u003c/p\u003e\u003cp\u003e(4) A consortium of 5 logistics companies (unincorporated AOP) recovers ₹ 15,00,000 pro-rata from its 5 constituent members merely to pay a common port authority fee; simultaneously it charges ₹ 3,00,000 from members as consortium administrative fee.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_HARD_1",
@@ -399,7 +399,7 @@ const pf1_21_130317 = [
                                               "100% of advisory value"
                                           ],
                               "answer":  0,
-                              "explanation":  "Unlike section 7(1)(b) (with consideration, where personal use is also covered), Schedule I Para 4 strictly requires the free import from a related person to be 'in the course or furtherance of business'. Hence only the 60% business-related portion is a supply under Schedule I Para 4."
+                              "explanation":  "Unlike section 7(1)(b) (with consideration, where personal use is also covered), Schedule I Para 4 strictly requires the free import from a related person to be \u0027in the course or furtherance of business\u0027. Hence only the 60% business-related portion is a supply under Schedule I Para 4."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_HARD_2",
@@ -425,7 +425,7 @@ const pf1_21_130317 = [
                                               "Not a deemed supply under Schedule I Para 4 (covers import only)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Schedule I Para 4 applies strictly to 'import of services' by a person from a related person or establishment outside India, not to outbound free services from India to an overseas branch."
+                              "explanation":  "Schedule I Para 4 applies strictly to \u0027import of services\u0027 by a person from a related person or establishment outside India, not to outbound free services from India to an overseas branch."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_HARD_4",
@@ -438,12 +438,12 @@ const pf1_21_130317 = [
                                               "Unincorporated AOPs are excluded from GST"
                                           ],
                               "answer":  1,
-                              "explanation":  "Under section 2(84), an association of persons or body of individuals, whether incorporated or not, in India or outside India, is a 'person'. Since it is a person other than an individual, section 7(1)(aa) deems the AOP and its members to be two separate persons."
+                              "explanation":  "Under section 2(84), an association of persons or body of individuals, whether incorporated or not, in India or outside India, is a \u0027person\u0027. Since it is a person other than an individual, section 7(1)(aa) deems the AOP and its members to be two separate persons."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T2_HARD_5",
                               "chapter_name":  "Supply under GST",
-                              "question":  "In transaction (4), if the consortium charges ₹ 3,00,000 administrative fee to its members, is the transaction taxable under GST even if the consortium operates on a 'no-profit, no-loss' basis?",
+                              "question":  "In transaction (4), if the consortium charges ₹ 3,00,000 administrative fee to its members, is the transaction taxable under GST even if the consortium operates on a \u0027no-profit, no-loss\u0027 basis?",
                               "options":  [
                                               "No, profit motive is essential u/s 2(17)",
                                               "Yes, only if members are individuals",
@@ -451,7 +451,7 @@ const pf1_21_130317 = [
                                               "No, administrative fees are in Schedule III"
                                           ],
                               "answer":  2,
-                              "explanation":  "Section 2(17)(a) explicitly clarifies that 'business' applies whether or not there is any pecuniary benefit, and section 7(1)(aa) creates a statutory supply between the AOP and its members."
+                              "explanation":  "Section 2(17)(a) explicitly clarifies that \u0027business\u0027 applies whether or not there is any pecuniary benefit, and section 7(1)(aa) creates a statutory supply between the AOP and its members."
                           }
                       ]
     },
@@ -460,9 +460,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Supply Without Consideration – Schedule I (Paras 1, 2 & 3)",
+        "topic":  "Supply Without Consideration – Schedule I (Paras 1, 2 \u0026 3)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Horizon Motors Pvt. Ltd. (registered in Gujarat) operates showrooms in Ahmedabad and Surat under the same PAN with separate GST registrations. During May 2026:</p><p>(i) Horizon Ahmedabad transfers 2 spare diagnostic machines (on which ITC was availed) free of cost to Horizon Surat for workshop use.</p><p>(ii) Horizon Ahmedabad permanently donates an old office laptop (on which NO ITC was availed at the time of purchase due to blocked credit/exemption) to a local municipal school without any consideration.</p><p>(iii) Horizon Motors gifts a smartwatch worth ₹ 45,000 to each of 5 top-performing employees on Diwali; to one star manager, it gifts a gold coin worth ₹ 65,000 (not part of his employment contract).</p><p>(iv) Horizon Motors supplies free demonstration brochures and branded calendars to walk-in customers as general advertising material without consideration.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Horizon Motors Pvt. Ltd. (registered in Gujarat) operates showrooms in Ahmedabad and Surat under the same PAN with separate GST registrations. During May 2026:\u003c/p\u003e\u003cp\u003e(i) Horizon Ahmedabad transfers 2 spare diagnostic machines (on which ITC was availed) free of cost to Horizon Surat for workshop use.\u003c/p\u003e\u003cp\u003e(ii) Horizon Ahmedabad permanently donates an old office laptop (on which NO ITC was availed at the time of purchase due to blocked credit/exemption) to a local municipal school without any consideration.\u003c/p\u003e\u003cp\u003e(iii) Horizon Motors gifts a smartwatch worth ₹ 45,000 to each of 5 top-performing employees on Diwali; to one star manager, it gifts a gold coin worth ₹ 65,000 (not part of his employment contract).\u003c/p\u003e\u003cp\u003e(iv) Horizon Motors supplies free demonstration brochures and branded calendars to walk-in customers as general advertising material without consideration.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T3_EASY_1",
@@ -475,7 +475,7 @@ const pf1_21_130317 = [
                                               "Supply only if consideration is charged"
                                           ],
                               "answer":  2,
-                              "explanation":  "Registrations under the same PAN in the same State (or different States) are treated as 'distinct persons' under section 25(4)/(5). Under Schedule I Para 2, supply of goods/services between distinct persons in the course or furtherance of business is a deemed supply even without consideration."
+                              "explanation":  "Registrations under the same PAN in the same State (or different States) are treated as \u0027distinct persons\u0027 under section 25(4)/(5). Under Schedule I Para 2, supply of goods/services between distinct persons in the course or furtherance of business is a deemed supply even without consideration."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T3_EASY_2",
@@ -527,7 +527,7 @@ const pf1_21_130317 = [
                                               "Not a supply and ITC is blocked u/s 17(5)(h)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Circular No. 92/11/2019-GST clearly states that free samples and gifts distributed without consideration do not fall within 'supply' (except Schedule I Para 1 where ITC is availed), and consequently ITC thereon is blocked under section 17(5)(h)."
+                              "explanation":  "Circular No. 92/11/2019-GST clearly states that free samples and gifts distributed without consideration do not fall within \u0027supply\u0027 (except Schedule I Para 1 where ITC is availed), and consequently ITC thereon is blocked under section 17(5)(h)."
                           }
                       ]
     },
@@ -536,22 +536,22 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Supply Without Consideration – Schedule I (Paras 1, 2 & 3)",
+        "topic":  "Supply Without Consideration – Schedule I (Paras 1, 2 \u0026 3)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Nova Pharma Ltd. (Manufacturer/Principal) engages MediLink Distributors as its C&F agent and StarCare Agency as its Del-Credere Agent (DCA). All three are unrelated entities registered in Maharashtra:</p><p>(a) Nova Pharma dispatches medicines worth ₹ 10,00,000 to MediLink without consideration; MediLink stores them and sells them to retailers, issuing tax invoices in the name of <strong>Nova Pharma Ltd.</strong></p><p>(b) Nova Pharma dispatches another batch of medicines worth ₹ 8,00,000 to another agent, CureFast Agencies, without consideration; CureFast sells them to retailers and issues tax invoices in its <strong>own name (CureFast Agencies)</strong>.</p><p>(c) StarCare Agency (DCA) guarantees payment on behalf of buyers and issues invoices to buyers in its <strong>own name</strong>. When a buyer delays payment for 60 days, StarCare extends temporary short-term credit and charges ₹ 12,000 as interest from the buyer.</p><p>(d) Nova Pharma also gives its employees free canteen meals worth ₹ 3,000/month per employee as a mandatory statutory obligation under the Factories Act, 1948, and launches a 'Buy One Strip, Get One Strip Free' (BOGO) scheme at ₹ 200 per two strips.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Nova Pharma Ltd. (Manufacturer/Principal) engages MediLink Distributors as its C\u0026F agent and StarCare Agency as its Del-Credere Agent (DCA). All three are unrelated entities registered in Maharashtra:\u003c/p\u003e\u003cp\u003e(a) Nova Pharma dispatches medicines worth ₹ 10,00,000 to MediLink without consideration; MediLink stores them and sells them to retailers, issuing tax invoices in the name of \u003cstrong\u003eNova Pharma Ltd.\u003c/strong\u003e\u003c/p\u003e\u003cp\u003e(b) Nova Pharma dispatches another batch of medicines worth ₹ 8,00,000 to another agent, CureFast Agencies, without consideration; CureFast sells them to retailers and issues tax invoices in its \u003cstrong\u003eown name (CureFast Agencies)\u003c/strong\u003e.\u003c/p\u003e\u003cp\u003e(c) StarCare Agency (DCA) guarantees payment on behalf of buyers and issues invoices to buyers in its \u003cstrong\u003eown name\u003c/strong\u003e. When a buyer delays payment for 60 days, StarCare extends temporary short-term credit and charges ₹ 12,000 as interest from the buyer.\u003c/p\u003e\u003cp\u003e(d) Nova Pharma also gives its employees free canteen meals worth ₹ 3,000/month per employee as a mandatory statutory obligation under the Factories Act, 1948, and launches a \u0027Buy One Strip, Get One Strip Free\u0027 (BOGO) scheme at ₹ 200 per two strips.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T3_MED_1",
                               "chapter_name":  "Supply under GST",
                               "question":  "Does the dispatch of medicines from Nova Pharma to MediLink Distributors in (a) fall within Schedule I Para 3?",
                               "options":  [
-                                              "Yes, all C&F agents fall under Para 3",
-                                              "No, because MediLink invoices in Nova Pharma's name",
+                                              "Yes, all C\u0026F agents fall under Para 3",
+                                              "No, because MediLink invoices in Nova Pharma\u0027s name",
                                               "No, medicines are excluded from Schedule I",
                                               "Yes, because MediLink holds physical stock"
                                           ],
                               "answer":  1,
-                              "explanation":  "Circular No. 57/31/2018-GST lays down the crucial invoice test: where the invoice for further supply is issued by the agent in the name of the principal, the agent does not fall within Schedule I Para 3. Only MediLink's commission service to Nova is a supply."
+                              "explanation":  "Circular No. 57/31/2018-GST lays down the crucial invoice test: where the invoice for further supply is issued by the agent in the name of the principal, the agent does not fall within Schedule I Para 3. Only MediLink\u0027s commission service to Nova is a supply."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T3_MED_2",
@@ -595,7 +595,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T3_MED_5",
                               "chapter_name":  "Supply under GST",
-                              "question":  "How is the 'Buy One, Get One Free' (BOGO) scheme at ₹ 200 in (d) treated under GST for output tax and ITC?",
+                              "question":  "How is the \u0027Buy One, Get One Free\u0027 (BOGO) scheme at ₹ 200 in (d) treated under GST for output tax and ITC?",
                               "options":  [
                                               "50% ITC must be reversed u/s 17(5)(h)",
                                               "Two goods supplied for single ₹ 200 price; ITC NOT blocked",
@@ -603,7 +603,7 @@ const pf1_21_130317 = [
                                               "One strip taxable, second strip deemed supply u/s 7(1)(c)"
                                           ],
                               "answer":  1,
-                              "explanation":  "Circular No. 92/11/2019-GST explains that BOGO is really two or more individual supplies where a single price (₹ 200) is charged for the entire supply, so neither item is 'free' and full ITC is available subject to composite/mixed supply rules."
+                              "explanation":  "Circular No. 92/11/2019-GST explains that BOGO is really two or more individual supplies where a single price (₹ 200) is charged for the entire supply, so neither item is \u0027free\u0027 and full ITC is available subject to composite/mixed supply rules."
                           }
                       ]
     },
@@ -612,14 +612,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Supply Without Consideration – Schedule I (Paras 1, 2 & 3)",
+        "topic":  "Supply Without Consideration – Schedule I (Paras 1, 2 \u0026 3)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Torque Auto OEM Ltd. (Chennai) manufactures passenger cars and enters into the following arrangements:</p><p>(1) Torque Auto supplies specialized heavy moulds and dies (owned by Torque Auto, capitalized in its books) free of cost (FOC) to an unrelated component vendor, GearTech Pvt. Ltd., strictly for manufacturing Torque's branded gears; there is no contractual requirement for GearTech to use its own moulds.</p><p>(2) In a separate contract with another component vendor, ForgeMax Ltd., the contract initially required ForgeMax to use its OWN moulds/dies to supply forged shafts at ₹ 1,200/unit, but Torque later supplied its own moulds FOC to ForgeMax so ForgeMax reduced the price.</p><p>(3) Torque Auto appoints CreditLink Ltd. as a Del-Credere Agent (DCA). However, invoices for cars sold are issued directly by <strong>Torque Auto</strong> to dealers (CreditLink does NOT issue invoices in its own name). When a dealer defaults temporarily, CreditLink pays Torque Auto on the due date and extends a 45-day loan to the dealer, charging ₹ 18,000 interest.</p><p>(4) Torque Auto's registered factory in Chennai (Tamil Nadu) transfers computer peripherals worth ₹ 2,00,000 (on which ITC was availed) free of cost to its own newly opened sales/training establishment in Puducherry, which is not yet separately registered under GST.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Torque Auto OEM Ltd. (Chennai) manufactures passenger cars and enters into the following arrangements:\u003c/p\u003e\u003cp\u003e(1) Torque Auto supplies specialized heavy moulds and dies (owned by Torque Auto, capitalized in its books) free of cost (FOC) to an unrelated component vendor, GearTech Pvt. Ltd., strictly for manufacturing Torque\u0027s branded gears; there is no contractual requirement for GearTech to use its own moulds.\u003c/p\u003e\u003cp\u003e(2) In a separate contract with another component vendor, ForgeMax Ltd., the contract initially required ForgeMax to use its OWN moulds/dies to supply forged shafts at ₹ 1,200/unit, but Torque later supplied its own moulds FOC to ForgeMax so ForgeMax reduced the price.\u003c/p\u003e\u003cp\u003e(3) Torque Auto appoints CreditLink Ltd. as a Del-Credere Agent (DCA). However, invoices for cars sold are issued directly by \u003cstrong\u003eTorque Auto\u003c/strong\u003e to dealers (CreditLink does NOT issue invoices in its own name). When a dealer defaults temporarily, CreditLink pays Torque Auto on the due date and extends a 45-day loan to the dealer, charging ₹ 18,000 interest.\u003c/p\u003e\u003cp\u003e(4) Torque Auto\u0027s registered factory in Chennai (Tamil Nadu) transfers computer peripherals worth ₹ 2,00,000 (on which ITC was availed) free of cost to its own newly opened sales/training establishment in Puducherry, which is not yet separately registered under GST.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T3_HARD_1",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Does Torque Auto's supply of FOC moulds/dies to unrelated vendor GearTech in arrangement (1) constitute a 'supply'?",
+                              "question":  "Does Torque Auto\u0027s supply of FOC moulds/dies to unrelated vendor GearTech in arrangement (1) constitute a \u0027supply\u0027?",
                               "options":  [
                                               "No, FOC OEM moulds to unrelated vendor are not a supply",
                                               "No, but Torque Auto must reverse ITC",
@@ -658,7 +658,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T3_HARD_4",
                               "chapter_name":  "Supply under GST",
-                              "question":  "In arrangement (4), is the Chennai factory required to be registered in Puducherry for the inter-State free transfer of computer peripherals to qualify as a supply between 'distinct persons'?",
+                              "question":  "In arrangement (4), is the Chennai factory required to be registered in Puducherry for the inter-State free transfer of computer peripherals to qualify as a supply between \u0027distinct persons\u0027?",
                               "options":  [
                                               "Not a supply below ₹ 10,00,000",
                                               "No, Schedule I Para 2 requires consideration",
@@ -671,7 +671,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T3_HARD_5",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Which statement correctly distinguishes Schedule I Para 3's applicability to services vs goods?",
+                              "question":  "Which statement correctly distinguishes Schedule I Para 3\u0027s applicability to services vs goods?",
                               "options":  [
                                               "Applies ONLY to supply of goods, not services",
                                               "Applies equally to goods and services",
@@ -679,7 +679,7 @@ const pf1_21_130317 = [
                                               "Applies only to Del-Credere Agents"
                                           ],
                               "answer":  0,
-                              "explanation":  "Schedule I Para 3 specifically reads: 'Supply of goods — (a) by a principal to his agent where the agent undertakes to supply such goods on behalf of the principal; or (b) by an agent to his principal where the agent undertakes to receive such goods on behalf of the principal.' It does not cover services."
+                              "explanation":  "Schedule I Para 3 specifically reads: \u0027Supply of goods — (a) by a principal to his agent where the agent undertakes to supply such goods on behalf of the principal; or (b) by an agent to his principal where the agent undertakes to receive such goods on behalf of the principal.\u0027 It does not cover services."
                           }
                       ]
     },
@@ -688,9 +688,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Classification: Supply of Goods vs Services (Sec 7(1A) & Schedule II)",
+        "topic":  "Classification: Supply of Goods vs Services (Sec 7(1A) \u0026 Schedule II)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Metro Buildcon & Tech Pvt. Ltd. enters into five routine contracts in Q2 of FY 2026-27:</p><p>(i) Sold an industrial generator under a hire-purchase agreement where title in the generator passes to the customer only after payment of the 24th monthly instalment.</p><p>(ii) Leased a commercial warehouse in Navi Mumbai to an e-commerce firm for ₹ 3,00,000 per month.</p><p>(iii) Allowed a local garment manufacturer to temporarily use Metro's registered brand logo for 6 months for a royalty of ₹ 1,50,000.</p><p>(iv) Entered into a construction contract to build an entire factory shed including supply of steel, cement, bricks, and labour on the client's land for ₹ 90,00,000.</p><p>(v) Operated a staff cafeteria open to the public supplying hot meals and cold beverages on the counter.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Metro Buildcon \u0026 Tech Pvt. Ltd. enters into five routine contracts in Q2 of FY 2026-27:\u003c/p\u003e\u003cp\u003e(i) Sold an industrial generator under a hire-purchase agreement where title in the generator passes to the customer only after payment of the 24th monthly instalment.\u003c/p\u003e\u003cp\u003e(ii) Leased a commercial warehouse in Navi Mumbai to an e-commerce firm for ₹ 3,00,000 per month.\u003c/p\u003e\u003cp\u003e(iii) Allowed a local garment manufacturer to temporarily use Metro\u0027s registered brand logo for 6 months for a royalty of ₹ 1,50,000.\u003c/p\u003e\u003cp\u003e(iv) Entered into a construction contract to build an entire factory shed including supply of steel, cement, bricks, and labour on the client\u0027s land for ₹ 90,00,000.\u003c/p\u003e\u003cp\u003e(v) Operated a staff cafeteria open to the public supplying hot meals and cold beverages on the counter.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T4_EASY_1",
@@ -729,7 +729,7 @@ const pf1_21_130317 = [
                                               "Supply of intangible goods"
                                           ],
                               "answer":  1,
-                              "explanation":  "Schedule II Para 5(c) classifies 'temporary transfer or permitting the use or enjoyment of any intellectual property right' as a supply of SERVICES. (Permanent transfer of IPR is a supply of goods/services depending on classification, but temporary use is expressly services under Para 5(c))."
+                              "explanation":  "Schedule II Para 5(c) classifies \u0027temporary transfer or permitting the use or enjoyment of any intellectual property right\u0027 as a supply of SERVICES. (Permanent transfer of IPR is a supply of goods/services depending on classification, but temporary use is expressly services under Para 5(c))."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T4_EASY_4",
@@ -742,7 +742,7 @@ const pf1_21_130317 = [
                                               "Mixed supply"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under section 2(119), 'works contract' is restricted to immovable property contracts involving transfer of property in goods; Schedule II Para 6(a) deems all works contracts under section 2(119) to be a supply of SERVICES."
+                              "explanation":  "Under section 2(119), \u0027works contract\u0027 is restricted to immovable property contracts involving transfer of property in goods; Schedule II Para 6(a) deems all works contracts under section 2(119) to be a supply of SERVICES."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T4_EASY_5",
@@ -764,9 +764,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Classification: Supply of Goods vs Services (Sec 7(1A) & Schedule II)",
+        "topic":  "Classification: Supply of Goods vs Services (Sec 7(1A) \u0026 Schedule II)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> SkyHigh Developers & Printers undertake the following transactions during FY 2026-27:</p><p>(a) SkyHigh Developers sells an under-construction residential apartment to Mr. Kapoor for ₹ 1,20,00,000 plus ₹ 6,00,000 as Preferential Location Charges (PLC) for a garden-facing corner flat. Mr. Kapoor pays ₹ 20,00,000 as booking advance before the Completion Certificate (CC) is issued by the competent authority.</p><p>(b) Another residential apartment in the same tower is sold to Ms. Meera for ₹ 1,10,00,000 AFTER the Completion Certificate is obtained, though actual possession/first occupation occurs 2 months later.</p><p>(c) In Mumbai, an outgoing tenant transfers tenancy rights of a commercial shop to an incoming tenant under the 'pagadi system' for ₹ 18,00,000 (of which ₹ 3,00,000 goes to the landlord as consent fee).</p><p>(d) SkyHigh Printers performs dyeing and bleaching job-work on raw cotton fabric belonging to a textile mill.</p><p>(e) SkyHigh Developers permits its director to take a company-owned SUV (used as a commercial passenger transport fleet asset on which ITC was validly availed) for his family's 20-day vacation without transferring ownership.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e SkyHigh Developers \u0026 Printers undertake the following transactions during FY 2026-27:\u003c/p\u003e\u003cp\u003e(a) SkyHigh Developers sells an under-construction residential apartment to Mr. Kapoor for ₹ 1,20,00,000 plus ₹ 6,00,000 as Preferential Location Charges (PLC) for a garden-facing corner flat. Mr. Kapoor pays ₹ 20,00,000 as booking advance before the Completion Certificate (CC) is issued by the competent authority.\u003c/p\u003e\u003cp\u003e(b) Another residential apartment in the same tower is sold to Ms. Meera for ₹ 1,10,00,000 AFTER the Completion Certificate is obtained, though actual possession/first occupation occurs 2 months later.\u003c/p\u003e\u003cp\u003e(c) In Mumbai, an outgoing tenant transfers tenancy rights of a commercial shop to an incoming tenant under the \u0027pagadi system\u0027 for ₹ 18,00,000 (of which ₹ 3,00,000 goes to the landlord as consent fee).\u003c/p\u003e\u003cp\u003e(d) SkyHigh Printers performs dyeing and bleaching job-work on raw cotton fabric belonging to a textile mill.\u003c/p\u003e\u003cp\u003e(e) SkyHigh Developers permits its director to take a company-owned SUV (used as a commercial passenger transport fleet asset on which ITC was validly availed) for his family\u0027s 20-day vacation without transferring ownership.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T4_MED_1",
@@ -797,7 +797,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T4_MED_3",
                               "chapter_name":  "Supply under GST",
-                              "question":  "How is the transfer of commercial tenancy rights under the 'pagadi system' in (c) taxed under GST?",
+                              "question":  "How is the transfer of commercial tenancy rights under the \u0027pagadi system\u0027 in (c) taxed under GST?",
                               "options":  [
                                               "Taxable as supply of service",
                                               "Only ₹ 3,00,000 consent fee taxable; ₹ 15,00,000 excluded",
@@ -805,12 +805,12 @@ const pf1_21_130317 = [
                                               "Non-supply as sale of immovable property"
                                           ],
                               "answer":  0,
-                              "explanation":  "Circular No. 44/18/2018-GST clarifies that transfer of tenancy rights against tenancy premium (pagadi) is a supply of service under Schedule II Para 2; for commercial premises, both the outgoing tenant's transfer and landlord's consent consideration attract GST."
+                              "explanation":  "Circular No. 44/18/2018-GST clarifies that transfer of tenancy rights against tenancy premium (pagadi) is a supply of service under Schedule II Para 2; for commercial premises, both the outgoing tenant\u0027s transfer and landlord\u0027s consent consideration attract GST."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T4_MED_4",
                               "chapter_name":  "Supply under GST",
-                              "question":  "The dyeing and bleaching job-work performed on another person's raw cotton fabric in (d) is classified as:",
+                              "question":  "The dyeing and bleaching job-work performed on another person\u0027s raw cotton fabric in (d) is classified as:",
                               "options":  [
                                               "Supply of services",
                                               "Supply of goods (dyed fabric)",
@@ -818,7 +818,7 @@ const pf1_21_130317 = [
                                               "Non-supply"
                                           ],
                               "answer":  0,
-                              "explanation":  "Schedule II Para 3 specifically states that 'any treatment or process which is applied to another person's goods is a supply of services'."
+                              "explanation":  "Schedule II Para 3 specifically states that \u0027any treatment or process which is applied to another person\u0027s goods is a supply of services\u0027."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T4_MED_5",
@@ -831,7 +831,7 @@ const pf1_21_130317 = [
                                               "Deemed supply under Schedule I Para 1"
                                           ],
                               "answer":  1,
-                              "explanation":  "Schedule II Para 4(b) classifies goods held or used for business being put to any private use or made available to any person for use, for any purpose other than a purpose of the business, whether or not for a consideration, as a supply of SERVICES. (Crucially, remember section 7(1A) requires the transaction to first be a 'supply' under section 7(1)!)"
+                              "explanation":  "Schedule II Para 4(b) classifies goods held or used for business being put to any private use or made available to any person for use, for any purpose other than a purpose of the business, whether or not for a consideration, as a supply of SERVICES. (Crucially, remember section 7(1A) requires the transaction to first be a \u0027supply\u0027 under section 7(1)!)"
                           }
                       ]
     },
@@ -840,9 +840,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Classification: Supply of Goods vs Services (Sec 7(1A) & Schedule II)",
+        "topic":  "Classification: Supply of Goods vs Services (Sec 7(1A) \u0026 Schedule II)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> TechnoCraft Systems Ltd. (Mumbai) decides to surrender its GST registration and close down its software & hardware division on 31st October 2026:</p><p>(1) On closure, TechnoCraft still holds unsold server hardware worth ₹ 15,00,000 in stock (ITC availed). Immediately before cancellation, the business is NOT transferred as a going concern, nor is it carried on by a legal representative.</p><p>(2) Prior to closure, TechnoCraft develops custom ERP software tailored to a client's proprietary workflow and delivers it electronically over the cloud.</p><p>(3) Simultaneously, TechnoCraft sells off-the-shelf shrink-wrapped antivirus software CDs packed in retail boxes.</p><p>(4) TechnoCraft had earlier transferred an old server permanently to a charity WITHOUT consideration; on that server NO ITC was availed at purchase. An officer claims it is taxable as 'supply of goods' citing Schedule II Para 4(a).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e TechnoCraft Systems Ltd. (Mumbai) decides to surrender its GST registration and close down its software \u0026 hardware division on 31st October 2026:\u003c/p\u003e\u003cp\u003e(1) On closure, TechnoCraft still holds unsold server hardware worth ₹ 15,00,000 in stock (ITC availed). Immediately before cancellation, the business is NOT transferred as a going concern, nor is it carried on by a legal representative.\u003c/p\u003e\u003cp\u003e(2) Prior to closure, TechnoCraft develops custom ERP software tailored to a client\u0027s proprietary workflow and delivers it electronically over the cloud.\u003c/p\u003e\u003cp\u003e(3) Simultaneously, TechnoCraft sells off-the-shelf shrink-wrapped antivirus software CDs packed in retail boxes.\u003c/p\u003e\u003cp\u003e(4) TechnoCraft had earlier transferred an old server permanently to a charity WITHOUT consideration; on that server NO ITC was availed at purchase. An officer claims it is taxable as \u0027supply of goods\u0027 citing Schedule II Para 4(a).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T4_HARD_1",
@@ -868,7 +868,7 @@ const pf1_21_130317 = [
                                               "Supply of services"
                                           ],
                               "answer":  3,
-                              "explanation":  "Schedule II Para 5(d) classifies 'development, design, programming, customisation, adaptation, upgradation, enhancement, implementation of information technology software' as a supply of SERVICES."
+                              "explanation":  "Schedule II Para 5(d) classifies \u0027development, design, programming, customisation, adaptation, upgradation, enhancement, implementation of information technology software\u0027 as a supply of SERVICES."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T4_HARD_3",
@@ -899,10 +899,10 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T4_HARD_5",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Which of the following is a 'supply of goods' under Schedule II, rather than a supply of services?",
+                              "question":  "Which of the following is a \u0027supply of goods\u0027 under Schedule II, rather than a supply of services?",
                               "options":  [
                                               "Works contract as defined in section 2(119) (Para 6(a))",
-                                              "Job work / treatment or process applied to another person's goods (Para 3)",
+                                              "Job work / treatment or process applied to another person\u0027s goods (Para 3)",
                                               "Transfer of right to use any goods for cash, deferred payment or other valuable consideration (Para 5(f))",
                                               "Transfer of title in goods (Para 1(a)) and transfer of title in goods under a hire-purchase agreement (Para 1(c))"
                                           ],
@@ -916,9 +916,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Schedule II Para 5(e) – Liquidated Damages, Penalties & Warranty",
+        "topic":  "Schedule II Para 5(e) – Liquidated Damages, Penalties \u0026 Warranty",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Reliable Infra Ltd. enters into commercial construction and supply contracts during FY 2026-27 that give rise to the following payments/recoveries:</p><p>(i) Due to a 20-day delay in completion of a bridge repair contract, the client deducts ₹ 2,00,000 as 'liquidated damages' strictly in terms of the breach clause of the contract.</p><p>(ii) A vendor's cheque of ₹ 1,50,000 bounces for insufficient funds, and Reliable Infra collects a cheque dishonour fine of ₹ 2,500.</p><p>(iii) Reliable Infra pays ₹ 5,00,000 to a retiring technical consultant under an express 3-year 'non-compete agreement' prohibiting him from joining any competing infrastructure firm.</p><p>(iv) A newly hired engineer resigns before completing his 2-year minimum service bond period; Reliable Infra forfeits ₹ 75,000 from his pending settlement as notice-pay/bond forfeiture.</p><p>(v) A corporate customer cancels a confirmed hotel conference room booking made with Horizon Hotels; Horizon Hotels forfeits ₹ 15,000 as pre-agreed cancellation charges.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Reliable Infra Ltd. enters into commercial construction and supply contracts during FY 2026-27 that give rise to the following payments/recoveries:\u003c/p\u003e\u003cp\u003e(i) Due to a 20-day delay in completion of a bridge repair contract, the client deducts ₹ 2,00,000 as \u0027liquidated damages\u0027 strictly in terms of the breach clause of the contract.\u003c/p\u003e\u003cp\u003e(ii) A vendor\u0027s cheque of ₹ 1,50,000 bounces for insufficient funds, and Reliable Infra collects a cheque dishonour fine of ₹ 2,500.\u003c/p\u003e\u003cp\u003e(iii) Reliable Infra pays ₹ 5,00,000 to a retiring technical consultant under an express 3-year \u0027non-compete agreement\u0027 prohibiting him from joining any competing infrastructure firm.\u003c/p\u003e\u003cp\u003e(iv) A newly hired engineer resigns before completing his 2-year minimum service bond period; Reliable Infra forfeits ₹ 75,000 from his pending settlement as notice-pay/bond forfeiture.\u003c/p\u003e\u003cp\u003e(v) A corporate customer cancels a confirmed hotel conference room booking made with Horizon Hotels; Horizon Hotels forfeits ₹ 15,000 as pre-agreed cancellation charges.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T5_EASY_1",
@@ -992,9 +992,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Schedule II Para 5(e) – Liquidated Damages, Penalties & Warranty",
+        "topic":  "Schedule II Para 5(e) – Liquidated Damages, Penalties \u0026 Warranty",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Zenith Home Appliances Ltd. (OEM) sells washing machines carrying a standard 2-year manufacturer warranty factored into the original selling price, and also partners with an authorized distributor, Spark Distributors, and an NBFC, FinTrust Ltd.:</p><p>(a) Within the 2-year standard warranty period, a customer's motor burns out. Zenith OEM replaces the defective motor free of cost out of its own spare parts stock.</p><p>(b) In another warranty case, Spark Distributors uses a spare compressor from its OWN tax-paid stock to replace a customer's faulty compressor on behalf of Zenith OEM and raises a tax invoice of ₹ 4,500 on Zenith OEM for that compressor.</p><p>(c) At the time of buying a new machine for ₹ 35,000, a buyer simultaneously opts for a 2-year 'Extended Warranty' offered by Zenith OEM for ₹ 3,000. Another buyer purchases a washing machine today, and 6 months later buys a 2-year Extended Warranty separately from Spark Distributors for ₹ 3,500.</p><p>(d) FinTrust Ltd. (an RBI-regulated NBFC) levies ₹ 1,200 as 'penal charges' (not penal interest) strictly in accordance with RBI's Fair Lending Practice instructions on a borrower who defaulted on loan covenants.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Zenith Home Appliances Ltd. (OEM) sells washing machines carrying a standard 2-year manufacturer warranty factored into the original selling price, and also partners with an authorized distributor, Spark Distributors, and an NBFC, FinTrust Ltd.:\u003c/p\u003e\u003cp\u003e(a) Within the 2-year standard warranty period, a customer\u0027s motor burns out. Zenith OEM replaces the defective motor free of cost out of its own spare parts stock.\u003c/p\u003e\u003cp\u003e(b) In another warranty case, Spark Distributors uses a spare compressor from its OWN tax-paid stock to replace a customer\u0027s faulty compressor on behalf of Zenith OEM and raises a tax invoice of ₹ 4,500 on Zenith OEM for that compressor.\u003c/p\u003e\u003cp\u003e(c) At the time of buying a new machine for ₹ 35,000, a buyer simultaneously opts for a 2-year \u0027Extended Warranty\u0027 offered by Zenith OEM for ₹ 3,000. Another buyer purchases a washing machine today, and 6 months later buys a 2-year Extended Warranty separately from Spark Distributors for ₹ 3,500.\u003c/p\u003e\u003cp\u003e(d) FinTrust Ltd. (an RBI-regulated NBFC) levies ₹ 1,200 as \u0027penal charges\u0027 (not penal interest) strictly in accordance with RBI\u0027s Fair Lending Practice instructions on a borrower who defaulted on loan covenants.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T5_MED_1",
@@ -1046,12 +1046,12 @@ const pf1_21_130317 = [
                                               "Composite supply at washing machine rate"
                                           ],
                               "answer":  2,
-                              "explanation":  "Circulars No. 195/07/2023 & 216/10/2024 clarify that where extended warranty is purchased separately after original sale (or from a person different from the original goods supplier), it is an independent supply of service taxable as a service (18%)."
+                              "explanation":  "Circulars No. 195/07/2023 \u0026 216/10/2024 clarify that where extended warranty is purchased separately after original sale (or from a person different from the original goods supplier), it is an independent supply of service taxable as a service (18%)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T5_MED_5",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Is GST payable on the ₹ 1,200 'penal charges' levied by FinTrust Ltd. (an RBI-regulated NBFC) on borrower default?",
+                              "question":  "Is GST payable on the ₹ 1,200 \u0027penal charges\u0027 levied by FinTrust Ltd. (an RBI-regulated NBFC) on borrower default?",
                               "options":  [
                                               "Taxable under reverse charge by borrower",
                                               "Yes, unless termed penal interest",
@@ -1068,14 +1068,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Schedule II Para 5(e) – Liquidated Damages, Penalties & Warranty",
+        "topic":  "Schedule II Para 5(e) – Liquidated Damages, Penalties \u0026 Warranty",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> ElectroGrid Corp. (an electricity distribution utility), Nova Cinemas, and Apex Manufacturing deal with these complex contractual recoveries:</p><p>(1) ElectroGrid charges residential consumers a fixed monthly capacity fee of ₹ 150/month even when zero units are consumed, alongside ₹ 4/unit energy charges, AND collects ₹ 500 as late payment surcharge for delayed bill payment.</p><p>(2) Apex Manufacturing enters a minimum offtake coal contract requiring minimum lifting of 1,000 MT/month, failing which ₹ 500/MT shortfall fee ('take-or-pay' charge) is payable; Apex lifts only 700 MT and pays ₹ 1,50,000 shortfall charge.</p><p>(3) Under a government tender, Apex wins an environmental clearance contract; upon environmental norm violation, the Pollution Control Board imposes a ₹ 4,00,000 statutory penalty.</p><p>(4) A steel supplier receives ₹ 10,00,000 from a competing dealer as consideration under an express contract specifically requiring the supplier NOT to participate in an upcoming state highway steel auction.</p><p>(5) In a warranty replacement, OEM provides replacement parts to its distributor free of cost from OEM's own stock via delivery challan after distributor serviced the customer; later, OEM ALSO replaces the entire defective unit (whole appliance) free under warranty.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e ElectroGrid Corp. (an electricity distribution utility), Nova Cinemas, and Apex Manufacturing deal with these complex contractual recoveries:\u003c/p\u003e\u003cp\u003e(1) ElectroGrid charges residential consumers a fixed monthly capacity fee of ₹ 150/month even when zero units are consumed, alongside ₹ 4/unit energy charges, AND collects ₹ 500 as late payment surcharge for delayed bill payment.\u003c/p\u003e\u003cp\u003e(2) Apex Manufacturing enters a minimum offtake coal contract requiring minimum lifting of 1,000 MT/month, failing which ₹ 500/MT shortfall fee (\u0027take-or-pay\u0027 charge) is payable; Apex lifts only 700 MT and pays ₹ 1,50,000 shortfall charge.\u003c/p\u003e\u003cp\u003e(3) Under a government tender, Apex wins an environmental clearance contract; upon environmental norm violation, the Pollution Control Board imposes a ₹ 4,00,000 statutory penalty.\u003c/p\u003e\u003cp\u003e(4) A steel supplier receives ₹ 10,00,000 from a competing dealer as consideration under an express contract specifically requiring the supplier NOT to participate in an upcoming state highway steel auction.\u003c/p\u003e\u003cp\u003e(5) In a warranty replacement, OEM provides replacement parts to its distributor free of cost from OEM\u0027s own stock via delivery challan after distributor serviced the customer; later, OEM ALSO replaces the entire defective unit (whole appliance) free under warranty.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T5_HARD_1",
                               "chapter_name":  "Supply under GST",
-                              "question":  "What is the taxability of ElectroGrid's ₹ 150 fixed monthly charge and ₹ 500 late payment surcharge in (1)?",
+                              "question":  "What is the taxability of ElectroGrid\u0027s ₹ 150 fixed monthly charge and ₹ 500 late payment surcharge in (1)?",
                               "options":  [
                                               "Both are taxable at 18%",
                                               "Fixed charge exempt; late surcharge taxable",
@@ -1088,7 +1088,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T5_HARD_2",
                               "chapter_name":  "Supply under GST",
-                              "question":  "In arrangement (2), when would a 'take-or-pay' / earnest money forfeiture amount NOT be taxable vs when WOULD it be taxable?",
+                              "question":  "In arrangement (2), when would a \u0027take-or-pay\u0027 / earnest money forfeiture amount NOT be taxable vs when WOULD it be taxable?",
                               "options":  [
                                               "All forfeiture/shortfall fees are non-taxable",
                                               "Shortfall fees are always taxed at 28%",
@@ -1096,7 +1096,7 @@ const pf1_21_130317 = [
                                               "Genuine breach LDs: not taxable; payment for agreed standby facility: taxable"
                                           ],
                               "answer":  3,
-                              "explanation":  "Under Circular No. 178/10/2022-GST, the 'test of agreement & desired performance' governs: mere breach damages are non-taxable, whereas consideration tied to an agreed option/reserved capacity or ancillary commercial facility is taxed as part of the principal supply, NOT as an independent Para 5(e) 'toleration' service."
+                              "explanation":  "Under Circular No. 178/10/2022-GST, the \u0027test of agreement \u0026 desired performance\u0027 governs: mere breach damages are non-taxable, whereas consideration tied to an agreed option/reserved capacity or ancillary commercial facility is taxed as part of the principal supply, NOT as an independent Para 5(e) \u0027toleration\u0027 service."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T5_HARD_3",
@@ -1127,7 +1127,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T5_HARD_5",
                               "chapter_name":  "Supply under GST",
-                              "question":  "In (5), when Zenith OEM replenishes the distributor's stock FREE OF COST (via delivery challan) OR replaces the entire defective unit free of cost under warranty:",
+                              "question":  "In (5), when Zenith OEM replenishes the distributor\u0027s stock FREE OF COST (via delivery challan) OR replaces the entire defective unit free of cost under warranty:",
                               "options":  [
                                               "Distributor pays GST on delivery challan value",
                                               "Neither attracts GST nor requires ITC reversal",
@@ -1144,9 +1144,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Non-Supplies – Schedule III, Notifications & Circulars",
+        "topic":  "Non-Supplies – Schedule III, Notifications \u0026 Circulars",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Alpha Logistics Pvt. Ltd. (Mumbai) records five items in its accounts during June 2026:</p><p>(i) Paid ₹ 48,00,000 as salaries and contractual performance bonus to its full-time warehouse employees.</p><p>(ii) Paid ₹ 5,000 as filing/court fee before the National Consumer Disputes Redressal Commission (NCDRC).</p><p>(iii) Sold an old freehold agricultural plot of land owned by the company for ₹ 1,80,00,000.</p><p>(iv) Paid ₹ 60,000 to a private crematorium & hearse van operator for funeral and transportation of the body of a deceased senior manager (company-sponsored last rites).</p><p>(v) Purchased goods worth US$ 50,000 from a supplier in Vietnam and sold them directly to a buyer in Kenya without the goods ever entering India.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Alpha Logistics Pvt. Ltd. (Mumbai) records five items in its accounts during June 2026:\u003c/p\u003e\u003cp\u003e(i) Paid ₹ 48,00,000 as salaries and contractual performance bonus to its full-time warehouse employees.\u003c/p\u003e\u003cp\u003e(ii) Paid ₹ 5,000 as filing/court fee before the National Consumer Disputes Redressal Commission (NCDRC).\u003c/p\u003e\u003cp\u003e(iii) Sold an old freehold agricultural plot of land owned by the company for ₹ 1,80,00,000.\u003c/p\u003e\u003cp\u003e(iv) Paid ₹ 60,000 to a private crematorium \u0026 hearse van operator for funeral and transportation of the body of a deceased senior manager (company-sponsored last rites).\u003c/p\u003e\u003cp\u003e(v) Purchased goods worth US$ 50,000 from a supplier in Vietnam and sold them directly to a buyer in Kenya without the goods ever entering India.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T6_EASY_1",
@@ -1185,7 +1185,7 @@ const pf1_21_130317 = [
                                               "Exempt only to agriculturists"
                                           ],
                               "answer":  1,
-                              "explanation":  "Schedule III Para 5 explicitly excludes 'sale of land' (and subject to Schedule II Para 5(b), sale of building) from the scope of supply."
+                              "explanation":  "Schedule III Para 5 explicitly excludes \u0027sale of land\u0027 (and subject to Schedule II Para 5(b), sale of building) from the scope of supply."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T6_EASY_4",
@@ -1220,14 +1220,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Non-Supplies – Schedule III, Notifications & Circulars",
+        "topic":  "Non-Supplies – Schedule III, Notifications \u0026 Circulars",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> TechVenture India Pvt. Ltd. (Bengaluru) and RealtyHub Developers encounter the following transactions:</p><p>(a) TechVenture Inc. (US holding company) grants RSUs/ESOPs directly to employees of TechVenture India. TechVenture India reimburses the exact stock-purchase cost of ₹ 25,00,000 to TechVenture Inc. on a cost-to-cost basis, PLUS pays an additional administrative handling fee/markup of ₹ 2,00,000 billed by the US parent.</p><p>(b) RealtyHub Developers acquires raw agricultural/barren land, lays internal concrete roads, installs underground water & drainage lines, demarcates residential plots, and then sells the developed plots for ₹ 5 crore.</p><p>(c) TechVenture India imports machinery from Germany; while the ship is mid-ocean (before goods reach Indian customs port / before filing Bill of Entry for home consumption), TechVenture endorses the Bill of Lading and sells the consignment on high seas to MegaFab Ltd.</p><p>(d) The Karnataka State Excise Department collects ₹ 12,00,000 from a licensed distributor towards grant of a State alcoholic liquor retail licence; simultaneously the Karnataka Transport Department collects ₹ 2,00,000 for granting commercial stage-carriage bus permits.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e TechVenture India Pvt. Ltd. (Bengaluru) and RealtyHub Developers encounter the following transactions:\u003c/p\u003e\u003cp\u003e(a) TechVenture Inc. (US holding company) grants RSUs/ESOPs directly to employees of TechVenture India. TechVenture India reimburses the exact stock-purchase cost of ₹ 25,00,000 to TechVenture Inc. on a cost-to-cost basis, PLUS pays an additional administrative handling fee/markup of ₹ 2,00,000 billed by the US parent.\u003c/p\u003e\u003cp\u003e(b) RealtyHub Developers acquires raw agricultural/barren land, lays internal concrete roads, installs underground water \u0026 drainage lines, demarcates residential plots, and then sells the developed plots for ₹ 5 crore.\u003c/p\u003e\u003cp\u003e(c) TechVenture India imports machinery from Germany; while the ship is mid-ocean (before goods reach Indian customs port / before filing Bill of Entry for home consumption), TechVenture endorses the Bill of Lading and sells the consignment on high seas to MegaFab Ltd.\u003c/p\u003e\u003cp\u003e(d) The Karnataka State Excise Department collects ₹ 12,00,000 from a licensed distributor towards grant of a State alcoholic liquor retail licence; simultaneously the Karnataka Transport Department collects ₹ 2,00,000 for granting commercial stage-carriage bus permits.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T6_MED_1",
                               "chapter_name":  "Supply under GST",
-                              "question":  "What is the GST treatment of TechVenture India's payments of ₹ 25,00,000 (share cost reimbursement) and ₹ 2,00,000 (additional markup) to its US parent in (a)?",
+                              "question":  "What is the GST treatment of TechVenture India\u0027s payments of ₹ 25,00,000 (share cost reimbursement) and ₹ 2,00,000 (additional markup) to its US parent in (a)?",
                               "options":  [
                                               "Only ₹ 25,00,000 taxable; ₹ 2,00,000 exempt",
                                               "₹ 25,00,000 non-supply; only ₹ 2,00,000 markup taxable under RCM",
@@ -1248,7 +1248,7 @@ const pf1_21_130317 = [
                                               "Yes, 33% value taxable as development service"
                                           ],
                               "answer":  0,
-                              "explanation":  "Circular No. 177/09/2022-GST confirms that land may be sold either as it is or after some development such as levelling, laying down drainage lines, water lines, electricity lines, etc., and such sale of developed land is still 'sale of land' under Schedule III Para 5."
+                              "explanation":  "Circular No. 177/09/2022-GST confirms that land may be sold either as it is or after some development such as levelling, laying down drainage lines, water lines, electricity lines, etc., and such sale of developed land is still \u0027sale of land\u0027 under Schedule III Para 5."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T6_MED_3",
@@ -1296,9 +1296,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Non-Supplies – Schedule III, Notifications & Circulars",
+        "topic":  "Non-Supplies – Schedule III, Notifications \u0026 Circulars",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Shield General Insurance Co., GiftVoucher Fintech Ltd., and Bharat Drilling Co. carry out the following specialized transactions as on FY 2026-27:</p><p>(1) Shield General Insurance acts as the <strong>lead insurer</strong> in a co-insurance agreement covering a ₹ 500 crore refinery project with two co-insurers. The insured pays the entire premium of ₹ 2 crore, on which Shield General pays full GST. Shield then apportions ₹ 80 lakh as co-insurance premium share to the two co-insurers.</p><p>(2) Shield General Insurance cedes 40% risk to ReInsure Corp. against gross reinsurance premium of ₹ 50 lakh; Shield deducts ₹ 7.5 lakh as ceding/reinsurance commission and remits net ₹ 42.5 lakh. ReInsure Corp. discharges GST on the full gross reinsurance premium of ₹ 50 lakh.</p><p>(3) GiftVoucher Fintech Ltd. issues closed/semi-closed RBI-approved prepaid vouchers (and separately brand gift vouchers) worth ₹ 10,00,000 on a principal-to-principal (P2P) basis at a discount to corporate clients. Out of ₹ 10,00,000 vouchers sold, ₹ 1,20,000 remain unredeemed upon expiry ('breakage'). Additionally, a distributor sells vouchers on Principal-to-Agent (P2A) basis earning ₹ 25,000 commission.</p><p>(4) Bharat Drilling Co. (registered in Gujarat) moves its own giant offshore oil drilling rig from Gujarat to Andhra Pradesh (another registration under same PAN) solely to execute a 4-month drilling contract for an AP oil company — NOT for sale or transfer of ownership of the rig itself.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Shield General Insurance Co., GiftVoucher Fintech Ltd., and Bharat Drilling Co. carry out the following specialized transactions as on FY 2026-27:\u003c/p\u003e\u003cp\u003e(1) Shield General Insurance acts as the \u003cstrong\u003elead insurer\u003c/strong\u003e in a co-insurance agreement covering a ₹ 500 crore refinery project with two co-insurers. The insured pays the entire premium of ₹ 2 crore, on which Shield General pays full GST. Shield then apportions ₹ 80 lakh as co-insurance premium share to the two co-insurers.\u003c/p\u003e\u003cp\u003e(2) Shield General Insurance cedes 40% risk to ReInsure Corp. against gross reinsurance premium of ₹ 50 lakh; Shield deducts ₹ 7.5 lakh as ceding/reinsurance commission and remits net ₹ 42.5 lakh. ReInsure Corp. discharges GST on the full gross reinsurance premium of ₹ 50 lakh.\u003c/p\u003e\u003cp\u003e(3) GiftVoucher Fintech Ltd. issues closed/semi-closed RBI-approved prepaid vouchers (and separately brand gift vouchers) worth ₹ 10,00,000 on a principal-to-principal (P2P) basis at a discount to corporate clients. Out of ₹ 10,00,000 vouchers sold, ₹ 1,20,000 remain unredeemed upon expiry (\u0027breakage\u0027). Additionally, a distributor sells vouchers on Principal-to-Agent (P2A) basis earning ₹ 25,000 commission.\u003c/p\u003e\u003cp\u003e(4) Bharat Drilling Co. (registered in Gujarat) moves its own giant offshore oil drilling rig from Gujarat to Andhra Pradesh (another registration under same PAN) solely to execute a 4-month drilling contract for an AP oil company — NOT for sale or transfer of ownership of the rig itself.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T6_HARD_1",
@@ -1342,7 +1342,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T6_HARD_4",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Is GST payable on the ₹ 1,20,000 unredeemed expired vouchers ('breakage') retained in (3)?",
+                              "question":  "Is GST payable on the ₹ 1,20,000 unredeemed expired vouchers (\u0027breakage\u0027) retained in (3)?",
                               "options":  [
                                               "Taxable only if cash-backed",
                                               "No, breakage is not consideration for any supply",
@@ -1355,7 +1355,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T6_HARD_5",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Is the inter-State movement of Bharat Drilling Co.'s own rig from Gujarat to Andhra Pradesh in (4) a deemed supply between distinct persons?",
+                              "question":  "Is the inter-State movement of Bharat Drilling Co.\u0027s own rig from Gujarat to Andhra Pradesh in (4) a deemed supply between distinct persons?",
                               "options":  [
                                               "Taxable leasing service between branches",
                                               "Yes, unless returned within 6 months",
@@ -1363,7 +1363,7 @@ const pf1_21_130317 = [
                                               "No, movement of rig for contract execution (not further supply) is non-supply"
                                           ],
                               "answer":  3,
-                              "explanation":  "Circulars No. 1/1/2017-IGST & 21/21/2017-GST clarify that inter-State movement of modes of conveyance and rigs/tools/spares between distinct persons (except where moved for further supply of those very rigs/conveyances) is NOT a supply, though IGST applies on subsequent repair/maintenance charges if any."
+                              "explanation":  "Circulars No. 1/1/2017-IGST \u0026 21/21/2017-GST clarify that inter-State movement of modes of conveyance and rigs/tools/spares between distinct persons (except where moved for further supply of those very rigs/conveyances) is NOT a supply, though IGST applies on subsequent repair/maintenance charges if any."
                           }
                       ]
     },
@@ -1372,9 +1372,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Composite & Mixed Supplies (Sec 8 & CBIC Circulars)",
+        "topic":  "Composite \u0026 Mixed Supplies (Sec 8 \u0026 CBIC Circulars)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Luxe Mart & Travels (GST registered) offers the following product bundles and travel packages in July 2026:</p><p>(i) A festive gift hamper containing canned sweets (GST 5%), chocolates (GST 18%), dry fruit cakes (GST 18%), and a bottle of aerated fruit drink (GST 28%) sold together in a decorative box for a single consolidated price of ₹ 2,400.</p><p>(ii) An electric kettle (GST 18%) packed with a protective warranty transit insurance & manufacturer packaging + delivery freight (GST 18% / 5% GTA) billed together for ₹ 1,800.</p><p>(iii) In another bill, a customer buys 1 kg basmati rice (0%/exempt), 1 pack of chocolates (18%), and 1 aerated drink (28%) from the supermarket shelves and each item is billed at its individual standalone price (NOT a single consolidated price).</p><p>(iv) A hotel offers a 3-night Mumbai-to-Delhi luxury stay package including breakfast naturally bundled in the room tariff of ₹ 9,000/night (accommodation GST 12%, restaurant food 5%).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Luxe Mart \u0026 Travels (GST registered) offers the following product bundles and travel packages in July 2026:\u003c/p\u003e\u003cp\u003e(i) A festive gift hamper containing canned sweets (GST 5%), chocolates (GST 18%), dry fruit cakes (GST 18%), and a bottle of aerated fruit drink (GST 28%) sold together in a decorative box for a single consolidated price of ₹ 2,400.\u003c/p\u003e\u003cp\u003e(ii) An electric kettle (GST 18%) packed with a protective warranty transit insurance \u0026 manufacturer packaging + delivery freight (GST 18% / 5% GTA) billed together for ₹ 1,800.\u003c/p\u003e\u003cp\u003e(iii) In another bill, a customer buys 1 kg basmati rice (0%/exempt), 1 pack of chocolates (18%), and 1 aerated drink (28%) from the supermarket shelves and each item is billed at its individual standalone price (NOT a single consolidated price).\u003c/p\u003e\u003cp\u003e(iv) A hotel offers a 3-night Mumbai-to-Delhi luxury stay package including breakfast naturally bundled in the room tariff of ₹ 9,000/night (accommodation GST 12%, restaurant food 5%).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T7_EASY_1",
@@ -1387,7 +1387,7 @@ const pf1_21_130317 = [
                                               "Composite supply at 5%"
                                           ],
                               "answer":  1,
-                              "explanation":  "The festive hamper contains independent food/drink items that are not naturally bundled together, sold for a single price of ₹ 2,400 — meeting the definition of 'mixed supply' under section 2(74). Under section 8(b), a mixed supply is treated as a supply of that particular item which attracts the highest rate of tax (28%)."
+                              "explanation":  "The festive hamper contains independent food/drink items that are not naturally bundled together, sold for a single price of ₹ 2,400 — meeting the definition of \u0027mixed supply\u0027 under section 2(74). Under section 8(b), a mixed supply is treated as a supply of that particular item which attracts the highest rate of tax (28%)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T7_EASY_2",
@@ -1400,12 +1400,12 @@ const pf1_21_130317 = [
                                               "Composite supply taxed at kettle rate (18%)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Under section 2(30) read with section 8(a), goods packed, insured, and transported together represent a classic naturally bundled 'composite supply' where the goods (electric kettle) constitute the principal supply, so the entire bundle takes the rate of the kettle."
+                              "explanation":  "Under section 2(30) read with section 8(a), goods packed, insured, and transported together represent a classic naturally bundled \u0027composite supply\u0027 where the goods (electric kettle) constitute the principal supply, so the entire bundle takes the rate of the kettle."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T7_EASY_3",
                               "chapter_name":  "Supply under GST",
-                              "question":  "In transaction (iii), where rice (0%), chocolates (18%), and aerated drink (28%) are purchased together and billed at SEPARATE individual prices, does 'mixed supply' apply?",
+                              "question":  "In transaction (iii), where rice (0%), chocolates (18%), and aerated drink (28%) are purchased together and billed at SEPARATE individual prices, does \u0027mixed supply\u0027 apply?",
                               "options":  [
                                               "No, separate prices trigger individual item rates",
                                               "Only chocolates and aerated drink are mixed supply",
@@ -1413,7 +1413,7 @@ const pf1_21_130317 = [
                                               "Yes, composite supply at 18%"
                                           ],
                               "answer":  0,
-                              "explanation":  "A critical condition of 'mixed supply' under section 2(74) is that two or more individual supplies are made in conjunction with each other 'for a single price'. Separate billing for independent items prevents classification as mixed supply."
+                              "explanation":  "A critical condition of \u0027mixed supply\u0027 under section 2(74) is that two or more individual supplies are made in conjunction with each other \u0027for a single price\u0027. Separate billing for independent items prevents classification as mixed supply."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T7_EASY_4",
@@ -1431,7 +1431,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T7_EASY_5",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Which statutory section defines 'principal supply' for the purpose of composite supply?",
+                              "question":  "Which statutory section defines \u0027principal supply\u0027 for the purpose of composite supply?",
                               "options":  [
                                               "Section 2(74)",
                                               "Section 2(90)",
@@ -1439,7 +1439,7 @@ const pf1_21_130317 = [
                                               "Section 2(30)"
                                           ],
                               "answer":  1,
-                              "explanation":  "Section 2(30) defines 'composite supply', section 2(74) defines 'mixed supply', and section 2(90) defines 'principal supply' as the predominant element to which other supplies are ancillary."
+                              "explanation":  "Section 2(30) defines \u0027composite supply\u0027, section 2(74) defines \u0027mixed supply\u0027, and section 2(90) defines \u0027principal supply\u0027 as the predominant element to which other supplies are ancillary."
                           }
                       ]
     },
@@ -1448,14 +1448,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Composite & Mixed Supplies (Sec 8 & CBIC Circulars)",
+        "topic":  "Composite \u0026 Mixed Supplies (Sec 8 \u0026 CBIC Circulars)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> PrintWell Press, CarePlus Hospital, and Star Multiplex engage in the following bundled supplies:</p><p>(a) PrintWell Press receives soft-copy manuscripts owned by a publisher (copyright remains with publisher) to print 5,000 textbooks using PrintWell's own paper and ink for ₹ 6,00,000.</p><p>(b) PrintWell Press ALSO manufactures and prints 10,000 cardboard corrugated packaging boxes and printed letter-envelopes carrying the corporate logo of an e-commerce client using PrintWell's paperboard for ₹ 2,50,000.</p><p>(c) CarePlus Hospital serves nutritious meals worth ₹ 1,80,000 to admitted IN-PATIENTS strictly as advised by its hospital doctors/nutritionists, AND separately operates a ground-floor food court selling meals worth ₹ 4,00,000 to attendants, outpatients, and visitors.</p><p>(d) Star Multiplex sells movie tickets (GST 18%) at its box office and separately sells popcorn/cold drinks (restaurant service 5% without ITC) at its snack counter inside the cinema hall; however, on Fridays it sells a mandatory clubbed 'Movie + Popcorn Combo Ticket' at ₹ 450.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e PrintWell Press, CarePlus Hospital, and Star Multiplex engage in the following bundled supplies:\u003c/p\u003e\u003cp\u003e(a) PrintWell Press receives soft-copy manuscripts owned by a publisher (copyright remains with publisher) to print 5,000 textbooks using PrintWell\u0027s own paper and ink for ₹ 6,00,000.\u003c/p\u003e\u003cp\u003e(b) PrintWell Press ALSO manufactures and prints 10,000 cardboard corrugated packaging boxes and printed letter-envelopes carrying the corporate logo of an e-commerce client using PrintWell\u0027s paperboard for ₹ 2,50,000.\u003c/p\u003e\u003cp\u003e(c) CarePlus Hospital serves nutritious meals worth ₹ 1,80,000 to admitted IN-PATIENTS strictly as advised by its hospital doctors/nutritionists, AND separately operates a ground-floor food court selling meals worth ₹ 4,00,000 to attendants, outpatients, and visitors.\u003c/p\u003e\u003cp\u003e(d) Star Multiplex sells movie tickets (GST 18%) at its box office and separately sells popcorn/cold drinks (restaurant service 5% without ITC) at its snack counter inside the cinema hall; however, on Fridays it sells a mandatory clubbed \u0027Movie + Popcorn Combo Ticket\u0027 at ₹ 450.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T7_MED_1",
                               "chapter_name":  "Supply under GST",
-                              "question":  "How is PrintWell's printing of textbooks where content belongs to the publisher in (a) classified?",
+                              "question":  "How is PrintWell\u0027s printing of textbooks where content belongs to the publisher in (a) classified?",
                               "options":  [
                                               "Exempt supply of printed books",
                                               "Composite supply of goods",
@@ -1481,7 +1481,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T7_MED_3",
                               "chapter_name":  "Supply under GST",
-                              "question":  "What is the GST treatment of CarePlus Hospital's meal supplies in (c): ₹ 1,80,000 to admitted in-patients vs ₹ 4,00,000 to attendants/visitors?",
+                              "question":  "What is the GST treatment of CarePlus Hospital\u0027s meal supplies in (c): ₹ 1,80,000 to admitted in-patients vs ₹ 4,00,000 to attendants/visitors?",
                               "options":  [
                                               "In-patient meals exempt; outpatient/visitor meals taxable",
                                               "Both taxable at 5%",
@@ -1494,7 +1494,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T7_MED_4",
                               "chapter_name":  "Supply under GST",
-                              "question":  "How are Star Multiplex's Friday clubbed 'Movie + Popcorn Combo Tickets' (₹ 450) taxed compared to independent snack counter sales in (d)?",
+                              "question":  "How are Star Multiplex\u0027s Friday clubbed \u0027Movie + Popcorn Combo Tickets\u0027 (₹ 450) taxed compared to independent snack counter sales in (d)?",
                               "options":  [
                                               "Independent snacks at 5%; clubbed combo at 18% cinema rate",
                                               "Both taxed at 5% restaurant rate",
@@ -1502,7 +1502,7 @@ const pf1_21_130317 = [
                                               "Clubbed combo taxed as mixed supply at 28%"
                                           ],
                               "answer":  0,
-                              "explanation":  "Circular No. 201/13/2023-GST clarifies that independent supply of food/beverages in a cinema hall is taxable as 'restaurant service'; however, where the sale of cinema ticket and supply of food and beverages are clubbed together and satisfy composite supply tests, the entire supply is taxed at the rate applicable to exhibition of cinema (principal supply)."
+                              "explanation":  "Circular No. 201/13/2023-GST clarifies that independent supply of food/beverages in a cinema hall is taxable as \u0027restaurant service\u0027; however, where the sale of cinema ticket and supply of food and beverages are clubbed together and satisfy composite supply tests, the entire supply is taxed at the rate applicable to exhibition of cinema (principal supply)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T7_MED_5",
@@ -1524,9 +1524,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Supply under GST"
                          ],
-        "topic":  "Composite & Mixed Supplies (Sec 8 & CBIC Circulars)",
+        "topic":  "Composite \u0026 Mixed Supplies (Sec 8 \u0026 CBIC Circulars)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> SpeedWay Auto & Tyre Services Ltd. (registered in Pune) conducts four technical & bundled transactions during Q3 of FY 2026-27:</p><p>(1) Retreading of worn-out commercial truck tyres sent by a fleet operator (ownership of old tyres remains with the fleet operator; SpeedWay supplies rubber tread & bonding chemicals during retreading).</p><p>(2) Outright sale of already retreaded tyres where SpeedWay buys old tyres itself, retreads them, and sells the finished retreaded tyres to buyers.</p><p>(3) Servicing of a customer's sedan where SpeedWay replaces clutch plates & engine oil (goods @ 28%/18%) and performs mechanical repair labour (service @ 18%), showing the value of spare parts and labour SEPARATELY in the invoice at agreed standalone prices.</p><p>(4) Sale of a flat residential apartment along with mandatory right to use 1 earmarked car parking space in the housing society basement and Preferential Location Charges (PLC) collected before Completion Certificate.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e SpeedWay Auto \u0026 Tyre Services Ltd. (registered in Pune) conducts four technical \u0026 bundled transactions during Q3 of FY 2026-27:\u003c/p\u003e\u003cp\u003e(1) Retreading of worn-out commercial truck tyres sent by a fleet operator (ownership of old tyres remains with the fleet operator; SpeedWay supplies rubber tread \u0026 bonding chemicals during retreading).\u003c/p\u003e\u003cp\u003e(2) Outright sale of already retreaded tyres where SpeedWay buys old tyres itself, retreads them, and sells the finished retreaded tyres to buyers.\u003c/p\u003e\u003cp\u003e(3) Servicing of a customer\u0027s sedan where SpeedWay replaces clutch plates \u0026 engine oil (goods @ 28%/18%) and performs mechanical repair labour (service @ 18%), showing the value of spare parts and labour SEPARATELY in the invoice at agreed standalone prices.\u003c/p\u003e\u003cp\u003e(4) Sale of a flat residential apartment along with mandatory right to use 1 earmarked car parking space in the housing society basement and Preferential Location Charges (PLC) collected before Completion Certificate.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T7_HARD_1",
@@ -1583,7 +1583,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH01_T7_HARD_5",
                               "chapter_name":  "Supply under GST",
-                              "question":  "Which statement accurately differentiates a 'composite supply' (Sec 2(30)) from a 'mixed supply' (Sec 2(74)) when an item in the bundle is EXEMPT?",
+                              "question":  "Which statement accurately differentiates a \u0027composite supply\u0027 (Sec 2(30)) from a \u0027mixed supply\u0027 (Sec 2(74)) when an item in the bundle is EXEMPT?",
                               "options":  [
                                               "Composite supply highest rate overrides exempt principal",
                                               "Composite supply requires separate item pricing",
@@ -1591,7 +1591,7 @@ const pf1_21_130317 = [
                                               "Mixed supply cannot contain exempt items"
                                           ],
                               "answer":  2,
-                              "explanation":  "Section 2(30) refers to 'two or more taxable supplies of goods or services or both... naturally bundled', whereas section 2(74) refers to 'two or more individual supplies... made in conjunction with each other for a single price' which is not a composite supply (so mixing an exempt item and a taxable item for a single price attracts the taxable item's highest rate under section 8(b))."
+                              "explanation":  "Section 2(30) refers to \u0027two or more taxable supplies of goods or services or both... naturally bundled\u0027, whereas section 2(74) refers to \u0027two or more individual supplies... made in conjunction with each other for a single price\u0027 which is not a composite supply (so mixing an exempt item and a taxable item for a single price attracts the taxable item\u0027s highest rate under section 8(b))."
                           }
                       ]
     },
@@ -1600,9 +1600,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Extent, Definitions & Levy of CGST/IGST (Sec 1, 2, 9 & IGST Sec 5)",
+        "topic":  "Extent, Definitions \u0026 Levy of CGST/IGST (Sec 1, 2, 9 \u0026 IGST Sec 5)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Horizon Petro-Beverage Ltd. operates across multiple States and Union Territories in India and undertakes the following transactions during May 2026:</p><p>(i) Supplies 500 cases of Indian-made foreign liquor (alcoholic liquor for human consumption) from its Jaipur distillery to a licensed wholesaler in Udaipur (Rajasthan) for ₹ 18,00,000.</p><p>(ii) Sells Aviation Turbine Fuel (ATF) worth ₹ 42,00,000 from its Mumbai depot to a domestic airline operating out of Mumbai Airport.</p><p>(iii) Supplies denatured ethyl alcohol worth ₹ 6,00,000 to a chemical paint manufacturer in Maharashtra.</p><p>(iv) Operates a retail outlet in the Union Territory of Ladakh (without Legislature) selling packaged fruit juices worth ₹ 3,50,000 intra-UT.</p><p>(v) Conducts an offshore supply of marine equipment to a drilling rig stationed at 10 nautical miles from the Indian coastline baseline.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Horizon Petro-Beverage Ltd. operates across multiple States and Union Territories in India and undertakes the following transactions during May 2026:\u003c/p\u003e\u003cp\u003e(i) Supplies 500 cases of Indian-made foreign liquor (alcoholic liquor for human consumption) from its Jaipur distillery to a licensed wholesaler in Udaipur (Rajasthan) for ₹ 18,00,000.\u003c/p\u003e\u003cp\u003e(ii) Sells Aviation Turbine Fuel (ATF) worth ₹ 42,00,000 from its Mumbai depot to a domestic airline operating out of Mumbai Airport.\u003c/p\u003e\u003cp\u003e(iii) Supplies denatured ethyl alcohol worth ₹ 6,00,000 to a chemical paint manufacturer in Maharashtra.\u003c/p\u003e\u003cp\u003e(iv) Operates a retail outlet in the Union Territory of Ladakh (without Legislature) selling packaged fruit juices worth ₹ 3,50,000 intra-UT.\u003c/p\u003e\u003cp\u003e(v) Conducts an offshore supply of marine equipment to a drilling rig stationed at 10 nautical miles from the Indian coastline baseline.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_EASY_1",
@@ -1641,20 +1641,20 @@ const pf1_21_130317 = [
                                               "No GST applies in Ladakh"
                                           ],
                               "answer":  1,
-                              "explanation":  "Under section 1 of the UTGST Act, 2017 read with section 2(114) of the CGST Act, UTGST extends to Union Territories without Legislature — namely Andaman & Nicobar Islands, Lakshadweep, Dadra & Nagar Haveli and Daman & Diu, Ladakh, Chandigarh, and other territory. Delhi, Puducherry, and J&K have Legislatures and levy SGST."
+                              "explanation":  "Under section 1 of the UTGST Act, 2017 read with section 2(114) of the CGST Act, UTGST extends to Union Territories without Legislature — namely Andaman \u0026 Nicobar Islands, Lakshadweep, Dadra \u0026 Nagar Haveli and Daman \u0026 Diu, Ladakh, Chandigarh, and other territory. Delhi, Puducherry, and J\u0026K have Legislatures and levy SGST."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_EASY_4",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Why does the drilling rig stationed at 10 nautical miles from the Indian baseline in transaction (v) fall within 'India' under section 2(56)?",
+                              "question":  "Why does the drilling rig stationed at 10 nautical miles from the Indian baseline in transaction (v) fall within \u0027India\u0027 under section 2(56)?",
                               "options":  [
-                                              "'India' includes territorial waters up to 12 nautical miles",
+                                              "\u0027India\u0027 includes territorial waters up to 12 nautical miles",
                                               "Drilling rigs are deemed located in Delhi",
                                               "Offshore limit stops at 5 nautical miles",
                                               "Territorial waters extend up to 200 nautical miles"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under section 2(56) of the CGST Act, 'India' includes the territory of India, its territorial waters (up to 12 nautical miles from baseline), seabed/sub-soil, continental shelf, exclusive economic zone (up to 200 NM), and airspace above territory and territorial waters."
+                              "explanation":  "Under section 2(56) of the CGST Act, \u0027India\u0027 includes the territory of India, its territorial waters (up to 12 nautical miles from baseline), seabed/sub-soil, continental shelf, exclusive economic zone (up to 200 NM), and airspace above territory and territorial waters."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_EASY_5",
@@ -1676,9 +1676,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Extent, Definitions & Levy of CGST/IGST (Sec 1, 2, 9 & IGST Sec 5)",
+        "topic":  "Extent, Definitions \u0026 Levy of CGST/IGST (Sec 1, 2, 9 \u0026 IGST Sec 5)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> DistilChem Industries Ltd. (registered in Uttar Pradesh) and PlaySphere Global (an overseas digital platform registered outside India) undertake the following transactions:</p><p>(a) DistilChem sells un-denatured Extra Neutral Alcohol (ENA) worth ₹ 25,00,000 to King Spirits Ltd. exclusively for manufacture of alcoholic liquor for human consumption, and sells another batch of un-denatured ENA worth ₹ 15,00,000 to a pharmaceutical sanitizer company.</p><p>(b) DistilChem imports industrial solvents from Germany (CIF value ₹ 10,00,000; Basic Customs Duty ₹ 1,00,000; Social Welfare Surcharge ₹ 10,000) and clears them for home consumption.</p><p>(c) PlaySphere Global operates an online real-money poker platform from Malta and facilitates Indian players to play against each other, receiving entry stakes in both INR and Virtual Digital Assets (crypto tokens) worth ₹ 30,00,000.</p><p>(d) Mr. Kabir, a trader whose aggregate turnover crossed the threshold limit under section 22, failed to apply for GST registration and continued making taxable supplies.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e DistilChem Industries Ltd. (registered in Uttar Pradesh) and PlaySphere Global (an overseas digital platform registered outside India) undertake the following transactions:\u003c/p\u003e\u003cp\u003e(a) DistilChem sells un-denatured Extra Neutral Alcohol (ENA) worth ₹ 25,00,000 to King Spirits Ltd. exclusively for manufacture of alcoholic liquor for human consumption, and sells another batch of un-denatured ENA worth ₹ 15,00,000 to a pharmaceutical sanitizer company.\u003c/p\u003e\u003cp\u003e(b) DistilChem imports industrial solvents from Germany (CIF value ₹ 10,00,000; Basic Customs Duty ₹ 1,00,000; Social Welfare Surcharge ₹ 10,000) and clears them for home consumption.\u003c/p\u003e\u003cp\u003e(c) PlaySphere Global operates an online real-money poker platform from Malta and facilitates Indian players to play against each other, receiving entry stakes in both INR and Virtual Digital Assets (crypto tokens) worth ₹ 30,00,000.\u003c/p\u003e\u003cp\u003e(d) Mr. Kabir, a trader whose aggregate turnover crossed the threshold limit under section 22, failed to apply for GST registration and continued making taxable supplies.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_MED_1",
@@ -1691,7 +1691,7 @@ const pf1_21_130317 = [
                                               "₹ 25,00,000 liquor batch outside GST; ₹ 15,00,000 sanitizer batch taxable"
                                           ],
                               "answer":  3,
-                              "explanation":  "Section 9(1) excludes alcoholic liquor for human consumption AND un-denatured extra neutral alcohol or rectified spirit 'used for manufacture of alcoholic liquor, for human consumption'. Un-denatured ENA supplied for non-liquor industrial/pharma use remains taxable under GST."
+                              "explanation":  "Section 9(1) excludes alcoholic liquor for human consumption AND un-denatured extra neutral alcohol or rectified spirit \u0027used for manufacture of alcoholic liquor, for human consumption\u0027. Un-denatured ENA supplied for non-liquor industrial/pharma use remains taxable under GST."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_MED_2",
@@ -1722,7 +1722,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_MED_4",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Under section 2(105) of the CGST Act, what is PlaySphere Global's status despite merely operating the digital platform and receiving Virtual Digital Assets?",
+                              "question":  "Under section 2(105) of the CGST Act, what is PlaySphere Global\u0027s status despite merely operating the digital platform and receiving Virtual Digital Assets?",
                               "options":  [
                                               "Deemed supplier liable to GST even on VDA consideration",
                                               "Pure agent exempt from registration and tax",
@@ -1730,12 +1730,12 @@ const pf1_21_130317 = [
                                               "Intermediary liable solely on platform commission"
                                           ],
                               "answer":  0,
-                              "explanation":  "The proviso to section 2(105) deems a person who organises/arranges or owns/operates/manages a digital or electronic platform for supply of specified actionable claims to be the supplier liable to pay tax, whether consideration in money or money's worth including virtual digital assets is paid to him or placed at his disposal."
+                              "explanation":  "The proviso to section 2(105) deems a person who organises/arranges or owns/operates/manages a digital or electronic platform for supply of specified actionable claims to be the supplier liable to pay tax, whether consideration in money or money\u0027s worth including virtual digital assets is paid to him or placed at his disposal."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_MED_5",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Does Mr. Kabir in transaction (d) qualify as a 'taxable person' under section 2(107) of the CGST Act despite not holding a GSTIN?",
+                              "question":  "Does Mr. Kabir in transaction (d) qualify as a \u0027taxable person\u0027 under section 2(107) of the CGST Act despite not holding a GSTIN?",
                               "options":  [
                                               "No, unless he applies for voluntary registration",
                                               "No, only a GSTIN holder is a taxable person",
@@ -1743,7 +1743,7 @@ const pf1_21_130317 = [
                                               "Yes, solely for reverse charge inward supplies"
                                           ],
                               "answer":  2,
-                              "explanation":  "Section 2(107) defines 'taxable person' to mean a person who is registered or liable to be registered u/s 22 or 24. A person liable to be registered who fails to obtain registration is still a 'taxable person' liable to pay GST u/s 9(1)."
+                              "explanation":  "Section 2(107) defines \u0027taxable person\u0027 to mean a person who is registered or liable to be registered u/s 22 or 24. A person liable to be registered who fails to obtain registration is still a \u0027taxable person\u0027 liable to pay GST u/s 9(1)."
                           }
                       ]
     },
@@ -1752,14 +1752,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Extent, Definitions & Levy of CGST/IGST (Sec 1, 2, 9 & IGST Sec 5)",
+        "topic":  "Extent, Definitions \u0026 Levy of CGST/IGST (Sec 1, 2, 9 \u0026 IGST Sec 5)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Apex Multi-Utility Corp (PAN: AABCA1234K) provides the following operational facts for FY 2026-27 across India:</p><p>(1) Its Mumbai branch makes taxable outward supplies of ₹ 80,00,000, exempt supplies of ₹ 20,00,000, and zero-rated exports of ₹ 30,00,000 (all exclusive of GST). It also received legal services worth ₹ 5,00,000 on which it paid GST under reverse charge u/s 9(3), and paid ₹ 9,00,000 total GST (CGST + SGST + IGST) on outward supplies.</p><p>(2) Its Delhi branch receives OIDAR database services from a Singapore portal; Delhi branch is NOT registered for making outward supplies, having obtained GST registration solely u/s 24(vi) for deducting TDS u/s 51 as a notified PSU establishment.</p><p>(3) Its Puducherry depot transfers goods free of charge (open market value ₹ 4,00,000) to its sister branch in Chandigarh.</p><p>(4) A supplier gifts industrial machinery spare parts (no consideration payable) directly delivered to Apex's job worker's premises on Apex's written instructions, though legal ownership was transferred to Apex.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Apex Multi-Utility Corp (PAN: AABCA1234K) provides the following operational facts for FY 2026-27 across India:\u003c/p\u003e\u003cp\u003e(1) Its Mumbai branch makes taxable outward supplies of ₹ 80,00,000, exempt supplies of ₹ 20,00,000, and zero-rated exports of ₹ 30,00,000 (all exclusive of GST). It also received legal services worth ₹ 5,00,000 on which it paid GST under reverse charge u/s 9(3), and paid ₹ 9,00,000 total GST (CGST + SGST + IGST) on outward supplies.\u003c/p\u003e\u003cp\u003e(2) Its Delhi branch receives OIDAR database services from a Singapore portal; Delhi branch is NOT registered for making outward supplies, having obtained GST registration solely u/s 24(vi) for deducting TDS u/s 51 as a notified PSU establishment.\u003c/p\u003e\u003cp\u003e(3) Its Puducherry depot transfers goods free of charge (open market value ₹ 4,00,000) to its sister branch in Chandigarh.\u003c/p\u003e\u003cp\u003e(4) A supplier gifts industrial machinery spare parts (no consideration payable) directly delivered to Apex\u0027s job worker\u0027s premises on Apex\u0027s written instructions, though legal ownership was transferred to Apex.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_HARD_1",
                               "chapter_name":  "Charge of GST",
-                              "question":  "What is the 'aggregate turnover' of Apex Multi-Utility Corp's Mumbai branch (assuming no other branches' figures) under section 2(6) of the CGST Act?",
+                              "question":  "What is the \u0027aggregate turnover\u0027 of Apex Multi-Utility Corp\u0027s Mumbai branch (assuming no other branches\u0027 figures) under section 2(6) of the CGST Act?",
                               "options":  [
                                               "₹ 1,44,00,000",
                                               "₹ 1,35,00,000",
@@ -1772,7 +1772,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_HARD_2",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Under section 2(16) of the IGST Act, 2017, what is the status of Apex's Delhi branch (registered solely u/s 24(vi) for TDS) receiving OIDAR services from Singapore?",
+                              "question":  "Under section 2(16) of the IGST Act, 2017, what is the status of Apex\u0027s Delhi branch (registered solely u/s 24(vi) for TDS) receiving OIDAR services from Singapore?",
                               "options":  [
                                               "Exempt PSU agency",
                                               "Taxable under CGST section 9(4)",
@@ -1780,7 +1780,7 @@ const pf1_21_130317 = [
                                               "Registered taxable person liable under IGST RCM"
                                           ],
                               "answer":  2,
-                              "explanation":  "The Explanation to section 2(16) of the IGST Act expressly clarifies that for 'non-taxable online recipient', the expression 'unregistered person' includes a person registered solely in terms of section 24(vi) (TDS deductor). Consequently, it is an NTOR and IGST is payable by the Singapore OIDAR supplier under forward charge, NOT by the Delhi branch under RCM."
+                              "explanation":  "The Explanation to section 2(16) of the IGST Act expressly clarifies that for \u0027non-taxable online recipient\u0027, the expression \u0027unregistered person\u0027 includes a person registered solely in terms of section 24(vi) (TDS deductor). Consequently, it is an NTOR and IGST is payable by the Singapore OIDAR supplier under forward charge, NOT by the Delhi branch under RCM."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_HARD_3",
@@ -1793,12 +1793,12 @@ const pf1_21_130317 = [
                                               "IGST in Puducherry; CGST + UTGST in Chandigarh"
                                           ],
                               "answer":  2,
-                              "explanation":  "Under section 2(103), 'State' includes a Union territory with Legislature (Delhi, Puducherry, and Jammu & Kashmir), so SGST applies in Puducherry. Chandigarh is a UT without Legislature under section 2(114), so UTGST applies."
+                              "explanation":  "Under section 2(103), \u0027State\u0027 includes a Union territory with Legislature (Delhi, Puducherry, and Jammu \u0026 Kashmir), so SGST applies in Puducherry. Chandigarh is a UT without Legislature under section 2(114), so UTGST applies."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_HARD_4",
                               "chapter_name":  "Charge of GST",
-                              "question":  "In transaction (4) where goods are supplied without consideration and delivered directly to the job worker, who is the 'recipient' under section 2(93)(b) of the CGST Act?",
+                              "question":  "In transaction (4) where goods are supplied without consideration and delivered directly to the job worker, who is the \u0027recipient\u0027 under section 2(93)(b) of the CGST Act?",
                               "options":  [
                                               "Neither Apex nor the job worker",
                                               "Apex Multi-Utility Corp only, being the owner",
@@ -1806,12 +1806,12 @@ const pf1_21_130317 = [
                                               "The job worker to whom goods are delivered"
                                           ],
                               "answer":  3,
-                              "explanation":  "Under section 2(93)(b), where no consideration is payable for the supply of goods, 'recipient' means the person to whom the goods are delivered or made available, or to whom possession or use of the goods is given or made available (whereas u/s 2(93)(a), when consideration is payable, recipient is the person liable to pay consideration)."
+                              "explanation":  "Under section 2(93)(b), where no consideration is payable for the supply of goods, \u0027recipient\u0027 means the person to whom the goods are delivered or made available, or to whom possession or use of the goods is given or made available (whereas u/s 2(93)(a), when consideration is payable, recipient is the person liable to pay consideration)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T1_HARD_5",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Which of the following entities is specifically excluded from the definition of 'Registered person' under section 2(94) of the CGST Act?",
+                              "question":  "Which of the following entities is specifically excluded from the definition of \u0027Registered person\u0027 under section 2(94) of the CGST Act?",
                               "options":  [
                                               "A person having a Unique Identity Number (UIN)",
                                               "A casual taxable person",
@@ -1819,7 +1819,7 @@ const pf1_21_130317 = [
                                               "A person who obtained voluntary registration u/s 25(3)"
                                           ],
                               "answer":  0,
-                              "explanation":  "Section 2(94) defines 'registered person' as a person who is registered under section 25, but explicitly excludes a person having a Unique Identity Number (UIN)."
+                              "explanation":  "Section 2(94) defines \u0027registered person\u0027 as a person who is registered under section 25, but explicitly excludes a person having a Unique Identity Number (UIN)."
                           }
                       ]
     },
@@ -1828,16 +1828,16 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Specified Goods (Sec 9(3) & Notification No. 4/2017-CT(R)/IT(R))",
+        "topic":  "RCM on Specified Goods (Sec 9(3) \u0026 Notification No. 4/2017-CT(R)/IT(R))",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Dakshin Agro & Metal Traders (GST registered regular dealer in Coimbatore, Tamil Nadu) procures the following goods intra-State during August 2026:</p><p>(i) Raw cashew nuts (not shelled or peeled) worth ₹ 4,00,000 directly from Mr. Murugan, a local agriculturist.</p><p>(ii) Raw cotton worth ₹ 6,50,000 from an agriculturist, Mr. Karthik.</p><p>(iii) Steel scrap (Chapter 72) worth ₹ 3,20,000 from an unregistered local scrap collector, Mr. Raju.</p><p>(iv) Shelled and roasted cashew nuts worth ₹ 2,50,000 from a registered agro-processing company, NutCo Pvt. Ltd.</p><p>(v) Priority Sector Lending Certificates (PSLCs) worth ₹ 10,00,000 purchased by Dakshin Bank Ltd. (registered) from Metro Bank Ltd. (registered) on RBI e-Kuber.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Dakshin Agro \u0026 Metal Traders (GST registered regular dealer in Coimbatore, Tamil Nadu) procures the following goods intra-State during August 2026:\u003c/p\u003e\u003cp\u003e(i) Raw cashew nuts (not shelled or peeled) worth ₹ 4,00,000 directly from Mr. Murugan, a local agriculturist.\u003c/p\u003e\u003cp\u003e(ii) Raw cotton worth ₹ 6,50,000 from an agriculturist, Mr. Karthik.\u003c/p\u003e\u003cp\u003e(iii) Steel scrap (Chapter 72) worth ₹ 3,20,000 from an unregistered local scrap collector, Mr. Raju.\u003c/p\u003e\u003cp\u003e(iv) Shelled and roasted cashew nuts worth ₹ 2,50,000 from a registered agro-processing company, NutCo Pvt. Ltd.\u003c/p\u003e\u003cp\u003e(v) Priority Sector Lending Certificates (PSLCs) worth ₹ 10,00,000 purchased by Dakshin Bank Ltd. (registered) from Metro Bank Ltd. (registered) on RBI e-Kuber.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T2_EASY_1",
                               "chapter_name":  "Charge of GST",
                               "question":  "Who is liable to pay GST on the purchase of raw cashew nuts (not shelled or peeled) in transaction (i)?",
                               "options":  [
-                                              "Dakshin Agro & Metal Traders under RCM",
+                                              "Dakshin Agro \u0026 Metal Traders under RCM",
                                               "Exempt from GST altogether",
                                               "50% Mr. Murugan and 50% Dakshin Agro",
                                               "Mr. Murugan (agriculturist) under forward charge"
@@ -1850,7 +1850,7 @@ const pf1_21_130317 = [
                               "chapter_name":  "Charge of GST",
                               "question":  "What is the GST liability treatment for the purchase of raw cotton from agriculturist Mr. Karthik in transaction (ii)?",
                               "options":  [
-                                              "Reverse charge payable by Dakshin Agro & Metal Traders under Entry 4A",
+                                              "Reverse charge payable by Dakshin Agro \u0026 Metal Traders under Entry 4A",
                                               "Outside GST as an agricultural produce",
                                               "Taxable only if Mr. Karthik is registered",
                                               "Forward charge by Mr. Karthik"
@@ -1866,7 +1866,7 @@ const pf1_21_130317 = [
                                               "Nil GST because Mr. Raju is unregistered",
                                               "Only CGST payable by Dakshin Agro",
                                               "Mr. Raju under compulsory forward charge",
-                                              "Dakshin Agro & Metal Traders under RCM"
+                                              "Dakshin Agro \u0026 Metal Traders under RCM"
                                           ],
                               "answer":  3,
                               "explanation":  "Entry 8 of the Goods RCM Notification covers metal scrap (Chapters 72, 73, 74, 75, 76, 77, 78, 79, 80, or 81) supplied by any unregistered person to any registered person, shifting GST liability to the registered recipient under RCM."
@@ -1882,7 +1882,7 @@ const pf1_21_130317 = [
                                               "Only unshelled cashew from an agriculturist is under RCM"
                                           ],
                               "answer":  3,
-                              "explanation":  "Entry 1 of Goods RCM applies strictly to 'cashew nuts, not shelled or peeled' supplied by an 'agriculturist'. Shelled/roasted cashew nuts supplied by a registered company are taxed under forward charge."
+                              "explanation":  "Entry 1 of Goods RCM applies strictly to \u0027cashew nuts, not shelled or peeled\u0027 supplied by an \u0027agriculturist\u0027. Shelled/roasted cashew nuts supplied by a registered company are taxed under forward charge."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T2_EASY_5",
@@ -1904,14 +1904,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Specified Goods (Sec 9(3) & Notification No. 4/2017-CT(R)/IT(R))",
+        "topic":  "RCM on Specified Goods (Sec 9(3) \u0026 Notification No. 4/2017-CT(R)/IT(R))",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Aroma Weaves &amp; Alloys Pvt. Ltd. (registered under regular GST scheme in Ahmedabad, Gujarat) enters into the following inward procurement transactions in September 2026:</p><p>(1) Purchases peppermint essential oil (HSN 3301 24 00) worth ₹ 3,00,000 from an unregistered farmer-distiller in Barabanki (UP), AND lemon (citrus) essential oil worth ₹ 2,00,000 from an unregistered extractors' group in Nagpur.</p><p>(2) Purchases silk yarn (HSN 5004) worth ₹ 5,00,000 from SilkReels Co-operative (which manufactures silk yarn directly from silkworm cocoons) AND silk yarn worth ₹ 2,50,000 from M/s Kashi Silk Traders (an unregistered wholesale trader who merely buys and resells silk yarn).</p><p>(3) Purchases decommissioned railway track scrap (used rails, Chapter 73) worth ₹ 12,00,000 in an auction from the Ministry of Railways (Indian Railways), AND old confiscated vehicles worth ₹ 8,00,000 in an auction from the Gujarat State Police Department.</p><p>(4) Purchases bidi wrapper (tendu) leaves worth ₹ 1,50,000 from an unregistered forest-produce trader (not an agriculturist).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Aroma Weaves \u0026amp; Alloys Pvt. Ltd. (registered under regular GST scheme in Ahmedabad, Gujarat) enters into the following inward procurement transactions in September 2026:\u003c/p\u003e\u003cp\u003e(1) Purchases peppermint essential oil (HSN 3301 24 00) worth ₹ 3,00,000 from an unregistered farmer-distiller in Barabanki (UP), AND lemon (citrus) essential oil worth ₹ 2,00,000 from an unregistered extractors\u0027 group in Nagpur.\u003c/p\u003e\u003cp\u003e(2) Purchases silk yarn (HSN 5004) worth ₹ 5,00,000 from SilkReels Co-operative (which manufactures silk yarn directly from silkworm cocoons) AND silk yarn worth ₹ 2,50,000 from M/s Kashi Silk Traders (an unregistered wholesale trader who merely buys and resells silk yarn).\u003c/p\u003e\u003cp\u003e(3) Purchases decommissioned railway track scrap (used rails, Chapter 73) worth ₹ 12,00,000 in an auction from the Ministry of Railways (Indian Railways), AND old confiscated vehicles worth ₹ 8,00,000 in an auction from the Gujarat State Police Department.\u003c/p\u003e\u003cp\u003e(4) Purchases bidi wrapper (tendu) leaves worth ₹ 1,50,000 from an unregistered forest-produce trader (not an agriculturist).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T2_MED_1",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Which essential oil purchase in (1) attracts GST under RCM in the hands of Aroma Weaves &amp; Alloys Pvt. Ltd.?",
+                              "question":  "Which essential oil purchase in (1) attracts GST under RCM in the hands of Aroma Weaves \u0026amp; Alloys Pvt. Ltd.?",
                               "options":  [
                                               "Neither, because both suppliers are unregistered",
                                               "Peppermint essential oil (₹ 3,00,000) ONLY",
@@ -1919,7 +1919,7 @@ const pf1_21_130317 = [
                                               "Lemon essential oil ONLY"
                                           ],
                               "answer":  1,
-                              "explanation":  "Entry 3A of Goods RCM covers specified essential oils 'other than those of citrus fruit' (such as peppermint and mint oils) supplied by an unregistered person to a registered person. Lemon oil is a citrus fruit oil and is excluded from Entry 3A."
+                              "explanation":  "Entry 3A of Goods RCM covers specified essential oils \u0027other than those of citrus fruit\u0027 (such as peppermint and mint oils) supplied by an unregistered person to a registered person. Lemon oil is a citrus fruit oil and is excluded from Entry 3A."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T2_MED_2",
@@ -1932,7 +1932,7 @@ const pf1_21_130317 = [
                                               "Silk yarn is exempt from GST"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 4 applies only when silk yarn (5004–5006) is supplied by 'any person who manufactures silk yarn from raw silk or silk worm cocoons for supply of silk yarn' to a registered person. A mere trader is not covered under Entry 4."
+                              "explanation":  "Entry 4 applies only when silk yarn (5004–5006) is supplied by \u0027any person who manufactures silk yarn from raw silk or silk worm cocoons for supply of silk yarn\u0027 to a registered person. A mere trader is not covered under Entry 4."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T2_MED_3",
@@ -1945,7 +1945,7 @@ const pf1_21_130317 = [
                                               "RCM applies to both government auction purchases"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 6 covers used vehicles, seized/confiscated goods, old/used goods, waste and scrap supplied by 'Central Government excluding Ministry of Railways (Indian Railways), State Government, UT or local authority' to any registered person. Thus, Indian Railways pays tax under forward charge, while Gujarat Police's sale triggers RCM."
+                              "explanation":  "Entry 6 covers used vehicles, seized/confiscated goods, old/used goods, waste and scrap supplied by \u0027Central Government excluding Ministry of Railways (Indian Railways), State Government, UT or local authority\u0027 to any registered person. Thus, Indian Railways pays tax under forward charge, while Gujarat Police\u0027s sale triggers RCM."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T2_MED_4",
@@ -1958,7 +1958,7 @@ const pf1_21_130317 = [
                                               "Tendu leaves are unconditionally exempt"
                                           ],
                               "answer":  0,
-                              "explanation":  "Entry 2 of Notification No. 4/2017 requires the supplier of bidi wrapper leaves (tendu) to be an 'agriculturist'. Supply by a non-agriculturist trader does not trigger Entry 2 RCM."
+                              "explanation":  "Entry 2 of Notification No. 4/2017 requires the supplier of bidi wrapper leaves (tendu) to be an \u0027agriculturist\u0027. Supply by a non-agriculturist trader does not trigger Entry 2 RCM."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T2_MED_5",
@@ -1971,7 +1971,7 @@ const pf1_21_130317 = [
                                               "Recipient under section 9(4) RCM"
                                           ],
                               "answer":  0,
-                              "explanation":  "Both Entry 3A (specified essential oils) and Entry 8 (metal scrap) apply under RCM ONLY when the supplier is 'any unregistered person'. A registered supplier discharges GST under forward charge."
+                              "explanation":  "Both Entry 3A (specified essential oils) and Entry 8 (metal scrap) apply under RCM ONLY when the supplier is \u0027any unregistered person\u0027. A registered supplier discharges GST under forward charge."
                           }
                       ]
     },
@@ -1980,14 +1980,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Specified Goods (Sec 9(3) & Notification No. 4/2017-CT(R)/IT(R))",
+        "topic":  "RCM on Specified Goods (Sec 9(3) \u0026 Notification No. 4/2017-CT(R)/IT(R))",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Metro Scrap &amp; Tobacco Co. (a partnership firm registered under the <strong>Composition Scheme u/s 10(1)</strong> in Pune, Maharashtra) and Zenith Foundries Ltd. (regular taxpayer in Pune) enter into the following transactions during October 2026:</p><p>(i) Metro Scrap (composition dealer) buys copper &amp; brass metal scrap (Chapter 74) worth ₹ 4,00,000 from an unregistered local kabadiwala (GST rate 18%), AND buys plastic waste scrap (Chapter 39) worth ₹ 1,50,000 from the same unregistered kabadiwala.</p><p>(ii) Metro Scrap sells copper scrap worth ₹ 6,00,000 to Zenith Foundries Ltd. (regular taxpayer).</p><p>(iii) Zenith Foundries Ltd. buys cured raw tobacco leaves (HSN 2401) worth ₹ 5,00,000 from Farmer Raghu (agriculturist), AND buys manufactured unbranded bidis (HSN 2402) worth ₹ 2,00,000 from a registered cottage manufacturer.</p><p>(iv) State Lottery Department of Maharashtra supplies lottery tickets worth ₹ 20,00,000 to Fortune Lotteries (an authorized lottery distributor/selling agent).</p><p>(v) Municipal Corporation of Pune sells obsolete office computers (old &amp; used goods) worth ₹ 1,20,000 to an unregistered private college AND worth ₹ 1,80,000 to Zenith Foundries Ltd. (registered).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Metro Scrap \u0026amp; Tobacco Co. (a partnership firm registered under the \u003cstrong\u003eComposition Scheme u/s 10(1)\u003c/strong\u003e in Pune, Maharashtra) and Zenith Foundries Ltd. (regular taxpayer in Pune) enter into the following transactions during October 2026:\u003c/p\u003e\u003cp\u003e(i) Metro Scrap (composition dealer) buys copper \u0026amp; brass metal scrap (Chapter 74) worth ₹ 4,00,000 from an unregistered local kabadiwala (GST rate 18%), AND buys plastic waste scrap (Chapter 39) worth ₹ 1,50,000 from the same unregistered kabadiwala.\u003c/p\u003e\u003cp\u003e(ii) Metro Scrap sells copper scrap worth ₹ 6,00,000 to Zenith Foundries Ltd. (regular taxpayer).\u003c/p\u003e\u003cp\u003e(iii) Zenith Foundries Ltd. buys cured raw tobacco leaves (HSN 2401) worth ₹ 5,00,000 from Farmer Raghu (agriculturist), AND buys manufactured unbranded bidis (HSN 2402) worth ₹ 2,00,000 from a registered cottage manufacturer.\u003c/p\u003e\u003cp\u003e(iv) State Lottery Department of Maharashtra supplies lottery tickets worth ₹ 20,00,000 to Fortune Lotteries (an authorized lottery distributor/selling agent).\u003c/p\u003e\u003cp\u003e(v) Municipal Corporation of Pune sells obsolete office computers (old \u0026amp; used goods) worth ₹ 1,20,000 to an unregistered private college AND worth ₹ 1,80,000 to Zenith Foundries Ltd. (registered).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T2_HARD_1",
                               "chapter_name":  "Charge of GST",
-                              "question":  "In transaction (i), what is Metro Scrap's GST liability as a composition dealer on purchasing metal scrap (₹ 4,00,000) and plastic waste (₹ 1,50,000) from an unregistered supplier?",
+                              "question":  "In transaction (i), what is Metro Scrap\u0027s GST liability as a composition dealer on purchasing metal scrap (₹ 4,00,000) and plastic waste (₹ 1,50,000) from an unregistered supplier?",
                               "options":  [
                                               "Nil on both purchases",
                                               "18% RCM on both ₹ 4,00,000 and ₹ 1,50,000",
@@ -2008,7 +2008,7 @@ const pf1_21_130317 = [
                                               "Exempt since RCM was paid on purchase"
                                           ],
                               "answer":  1,
-                              "explanation":  "Entry 8 (metal scrap) triggers RCM only when the supplier is an 'unregistered person'. Since Metro Scrap is registered (under composition scheme), Entry 8 does not apply; Metro Scrap pays composition tax @ 1% on its outward taxable supply (and cannot collect tax from Zenith)."
+                              "explanation":  "Entry 8 (metal scrap) triggers RCM only when the supplier is an \u0027unregistered person\u0027. Since Metro Scrap is registered (under composition scheme), Entry 8 does not apply; Metro Scrap pays composition tax @ 1% on its outward taxable supply (and cannot collect tax from Zenith)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T2_HARD_3",
@@ -2021,7 +2021,7 @@ const pf1_21_130317 = [
                                               "Both outside GST"
                                           ],
                               "answer":  0,
-                              "explanation":  "Entry 3 covers only 'Tobacco leaves' (Heading 2401) supplied by an agriculturist to a registered person. Manufactured bidis/tobacco products (Heading 2402/2403) are not in Entry 3 and remain under forward charge."
+                              "explanation":  "Entry 3 covers only \u0027Tobacco leaves\u0027 (Heading 2401) supplied by an agriculturist to a registered person. Manufactured bidis/tobacco products (Heading 2402/2403) are not in Entry 3 and remain under forward charge."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T2_HARD_4",
@@ -2034,7 +2034,7 @@ const pf1_21_130317 = [
                                               "Lottery is a non-supply under Schedule III"
                                           ],
                               "answer":  0,
-                              "explanation":  "Lottery is a 'specified actionable claim' (taxable supply of goods). Under Entry 5 of Notification No. 4/2017-CT(R), supply of lottery by State Government/UT/Local Authority is taxable under RCM in the hands of the lottery distributor or selling agent."
+                              "explanation":  "Lottery is a \u0027specified actionable claim\u0027 (taxable supply of goods). Under Entry 5 of Notification No. 4/2017-CT(R), supply of lottery by State Government/UT/Local Authority is taxable under RCM in the hands of the lottery distributor or selling agent."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T2_HARD_5",
@@ -2047,7 +2047,7 @@ const pf1_21_130317 = [
                                               "Zenith pays RCM on ₹ 1,80,000; PMC pays FCM on ₹ 1,20,000"
                                           ],
                               "answer":  3,
-                              "explanation":  "Entry 6 shifts tax to the recipient under RCM ONLY when the recipient is 'any registered person'. When a local authority sells old/used goods to an unregistered college, RCM does not trigger and the local authority itself is liable under forward charge (subject to registration/exemption rules)."
+                              "explanation":  "Entry 6 shifts tax to the recipient under RCM ONLY when the recipient is \u0027any registered person\u0027. When a local authority sells old/used goods to an unregistered college, RCM does not trigger and the local authority itself is liable under forward charge (subject to registration/exemption rules)."
                           }
                       ]
     },
@@ -2056,9 +2056,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Services – GTA, Legal, Arbitral Tribunal, Sponsorship & Govt/DDA (Entries 1–5)",
+        "topic":  "RCM on Services – GTA, Legal, Arbitral Tribunal, Sponsorship \u0026 Govt/DDA (Entries 1–5)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Zenith Textiles Pvt. Ltd. (a registered manufacturing company in Surat, Gujarat) availed the following services intra-State during June 2026:</p><p>(i) Freight of ₹ 80,000 paid to Swift Roadways, an unregistered Goods Transport Agency (GTA), for transporting raw yarn to Zenith's factory.</p><p>(ii) Freight of ₹ 1,20,000 paid to Apex Cargo Logistics (a registered GTA that has exercised the forward charge option and issued a tax invoice charging CGST @ 9% and SGST @ 9% with the prescribed declaration).</p><p>(iii) Legal consultation fee of ₹ 1,50,000 paid to Mr. Desai, an individual practicing advocate, for a commercial contract dispute (Zenith's preceding FY turnover was ₹ 4.5 crore).</p><p>(iv) Arbitration fee of ₹ 2,00,000 paid to a three-member Arbitral Tribunal for resolving a supplier dispute.</p><p>(v) Sponsorship fee of ₹ 3,00,000 paid by Zenith Textiles Pvt. Ltd. to 'Surat Sports Club' (an unregistered association/non-body corporate) for sponsoring an annual marathon.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Zenith Textiles Pvt. Ltd. (a registered manufacturing company in Surat, Gujarat) availed the following services intra-State during June 2026:\u003c/p\u003e\u003cp\u003e(i) Freight of ₹ 80,000 paid to Swift Roadways, an unregistered Goods Transport Agency (GTA), for transporting raw yarn to Zenith\u0027s factory.\u003c/p\u003e\u003cp\u003e(ii) Freight of ₹ 1,20,000 paid to Apex Cargo Logistics (a registered GTA that has exercised the forward charge option and issued a tax invoice charging CGST @ 9% and SGST @ 9% with the prescribed declaration).\u003c/p\u003e\u003cp\u003e(iii) Legal consultation fee of ₹ 1,50,000 paid to Mr. Desai, an individual practicing advocate, for a commercial contract dispute (Zenith\u0027s preceding FY turnover was ₹ 4.5 crore).\u003c/p\u003e\u003cp\u003e(iv) Arbitration fee of ₹ 2,00,000 paid to a three-member Arbitral Tribunal for resolving a supplier dispute.\u003c/p\u003e\u003cp\u003e(v) Sponsorship fee of ₹ 3,00,000 paid by Zenith Textiles Pvt. Ltd. to \u0027Surat Sports Club\u0027 (an unregistered association/non-body corporate) for sponsoring an annual marathon.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T3_EASY_1",
@@ -2097,7 +2097,7 @@ const pf1_21_130317 = [
                                               "Mr. Desai under forward charge"
                                           ],
                               "answer":  1,
-                              "explanation":  "Under Entry 2, legal services provided by an individual advocate (including senior advocate) or firm of advocates to any business entity located in the taxable territory are taxable under RCM in the hands of the business entity (since Zenith's preceding FY turnover exceeded the registration threshold)."
+                              "explanation":  "Under Entry 2, legal services provided by an individual advocate (including senior advocate) or firm of advocates to any business entity located in the taxable territory are taxable under RCM in the hands of the business entity (since Zenith\u0027s preceding FY turnover exceeded the registration threshold)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T3_EASY_4",
@@ -2132,9 +2132,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Services – GTA, Legal, Arbitral Tribunal, Sponsorship & Govt/DDA (Entries 1–5)",
+        "topic":  "RCM on Services – GTA, Legal, Arbitral Tribunal, Sponsorship \u0026 Govt/DDA (Entries 1–5)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine the following five distinct service transactions carried out in July 2026:</p><p>(a) <strong>EventWave Pvt. Ltd.</strong> (a corporate event organizer) receives ₹ 8,00,000 as sponsorship fee from <strong>BrightSteel Ltd.</strong> for naming a corporate summit after BrightSteel.</p><p>(b) <strong>Mr. Kapoor</strong> (a sole proprietor) receives ₹ 4,00,000 as sponsorship fee from <strong>Verma &amp; Verma LLP</strong> (a firm of chartered accountants) for sponsoring a local trade fair.</p><p>(c) <strong>SpeedCargo GTA</strong> (unregistered) transports stationery worth ₹ 90,000 for the <strong>Public Works Department (PWD) of Maharashtra</strong>, which holds GST registration ONLY for deducting TDS u/s 51 and not for making any taxable supply.</p><p>(d) <strong>Delhi Development Authority (DDA)</strong> supplies regulatory processing &amp; infrastructure services worth ₹ 6,00,000 to a registered real estate business entity in Delhi.</p><p>(e) <strong>Ministry of Railways (Indian Railways)</strong> charges ₹ 2,50,000 as parcel transportation charges and ₹ 1,50,000 as non-renting consultancy charges to a registered manufacturing company.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine the following five distinct service transactions carried out in July 2026:\u003c/p\u003e\u003cp\u003e(a) \u003cstrong\u003eEventWave Pvt. Ltd.\u003c/strong\u003e (a corporate event organizer) receives ₹ 8,00,000 as sponsorship fee from \u003cstrong\u003eBrightSteel Ltd.\u003c/strong\u003e for naming a corporate summit after BrightSteel.\u003c/p\u003e\u003cp\u003e(b) \u003cstrong\u003eMr. Kapoor\u003c/strong\u003e (a sole proprietor) receives ₹ 4,00,000 as sponsorship fee from \u003cstrong\u003eVerma \u0026amp; Verma LLP\u003c/strong\u003e (a firm of chartered accountants) for sponsoring a local trade fair.\u003c/p\u003e\u003cp\u003e(c) \u003cstrong\u003eSpeedCargo GTA\u003c/strong\u003e (unregistered) transports stationery worth ₹ 90,000 for the \u003cstrong\u003ePublic Works Department (PWD) of Maharashtra\u003c/strong\u003e, which holds GST registration ONLY for deducting TDS u/s 51 and not for making any taxable supply.\u003c/p\u003e\u003cp\u003e(d) \u003cstrong\u003eDelhi Development Authority (DDA)\u003c/strong\u003e supplies regulatory processing \u0026amp; infrastructure services worth ₹ 6,00,000 to a registered real estate business entity in Delhi.\u003c/p\u003e\u003cp\u003e(e) \u003cstrong\u003eMinistry of Railways (Indian Railways)\u003c/strong\u003e charges ₹ 2,50,000 as parcel transportation charges and ₹ 1,50,000 as non-renting consultancy charges to a registered manufacturing company.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T3_MED_1",
@@ -2147,12 +2147,12 @@ const pf1_21_130317 = [
                                               "EventWave Pvt. Ltd. under Forward Charge"
                                           ],
                               "answer":  3,
-                              "explanation":  "Entry 4 covers sponsorship services provided by 'Any person other than a body corporate'. Since EventWave Pvt. Ltd. is a body corporate, Entry 4 RCM does NOT apply and EventWave Pvt. Ltd. pays GST under forward charge."
+                              "explanation":  "Entry 4 covers sponsorship services provided by \u0027Any person other than a body corporate\u0027. Since EventWave Pvt. Ltd. is a body corporate, Entry 4 RCM does NOT apply and EventWave Pvt. Ltd. pays GST under forward charge."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T3_MED_2",
                               "chapter_name":  "Charge of GST",
-                              "question":  "In transaction (b), is Verma &amp; Verma LLP liable to pay GST under Entry 4 RCM on the ₹ 4,00,000 sponsorship fee paid to Mr. Kapoor?",
+                              "question":  "In transaction (b), is Verma \u0026amp; Verma LLP liable to pay GST under Entry 4 RCM on the ₹ 4,00,000 sponsorship fee paid to Mr. Kapoor?",
                               "options":  [
                                               "No, an LLP is not a partnership firm",
                                               "Yes, LLP is treated as partnership firm for RCM",
@@ -2160,7 +2160,7 @@ const pf1_21_130317 = [
                                               "Yes, only if Mr. Kapoor is GST-registered"
                                           ],
                               "answer":  1,
-                              "explanation":  "Explanation (e) to Notification No. 13/2017-CT(R) states that a Limited Liability Partnership (LLP) formed under the LLP Act, 2008 shall be considered as a partnership firm. As Mr. Kapoor (individual) is not a body corporate and the recipient is a partnership firm (LLP), Verma & Verma LLP pays GST under RCM."
+                              "explanation":  "Explanation (e) to Notification No. 13/2017-CT(R) states that a Limited Liability Partnership (LLP) formed under the LLP Act, 2008 shall be considered as a partnership firm. As Mr. Kapoor (individual) is not a body corporate and the recipient is a partnership firm (LLP), Verma \u0026 Verma LLP pays GST under RCM."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T3_MED_3",
@@ -2181,12 +2181,12 @@ const pf1_21_130317 = [
                               "question":  "Why does Government/Local Authority RCM NOT apply to services provided by Delhi Development Authority (DDA) in (d)?",
                               "options":  [
                                               "Real estate bodies are carved out of RCM",
-                                              "DDA is not a 'local authority' u/s 2(69)",
+                                              "DDA is not a \u0027local authority\u0027 u/s 2(69)",
                                               "DDA is a Central Government department",
                                               "DDA is exempt under Schedule III"
                                           ],
                               "answer":  1,
-                              "explanation":  "Circular No. 245/02/2025-GST clarifies that DDA cannot be treated as a 'local authority' under section 2(69) of the CGST Act as it is not akin to an elected self-governing municipal body entrusted with control/management of a municipal/local fund. Hence DDA's services are NOT covered under Entry 5 RCM."
+                              "explanation":  "Circular No. 245/02/2025-GST clarifies that DDA cannot be treated as a \u0027local authority\u0027 under section 2(69) of the CGST Act as it is not akin to an elected self-governing municipal body entrusted with control/management of a municipal/local fund. Hence DDA\u0027s services are NOT covered under Entry 5 RCM."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T3_MED_5",
@@ -2208,14 +2208,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Services – GTA, Legal, Arbitral Tribunal, Sponsorship & Govt/DDA (Entries 1–5)",
+        "topic":  "RCM on Services – GTA, Legal, Arbitral Tribunal, Sponsorship \u0026 Govt/DDA (Entries 1–5)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Alpha Manufacturing Ltd. (consignor, registered in Delhi) contracts with Beta Traders (consignee, registered in Jaipur, Rajasthan) for sale of machine parts on ex-factory terms. Beta Traders engages <strong>FastHaul GTA</strong> (registered in Delhi; opted for <strong>5% Forward Charge</strong> in the prescribed declaration for FY 2026-27 and issued a tax invoice charging IGST @ 5%) to transport the goods from Delhi to Jaipur for ₹ 1,00,000, and Beta Traders is liable to pay the freight.</p><p>Separately, Alpha Manufacturing Ltd. also uses <strong>Rural Haulers</strong> (an unregistered GTA) to send free warranty spares to an unregistered individual household customer (Mr. Sharma) in Gurugram, where Alpha pays ₹ 40,000 freight; AND hires <strong>Advocate Sen</strong> (Senior Advocate) to represent Alpha in a Supreme Court appeal, while its newly incorporated subsidiary <strong>Alpha Retail Pvt. Ltd.</strong> (commenced business in June 2026; preceding FY turnover Nil) hires <strong>M/s Lex &amp; Co.</strong> (a partnership firm of advocates, not senior advocates) for ₹ 80,000.</p><p>Finally, Alpha sponsors a college fest organized by <strong>BrightYouth Foundation</strong> (a Section 8 company registered under the Companies Act, 2013) for ₹ 2,50,000.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Alpha Manufacturing Ltd. (consignor, registered in Delhi) contracts with Beta Traders (consignee, registered in Jaipur, Rajasthan) for sale of machine parts on ex-factory terms. Beta Traders engages \u003cstrong\u003eFastHaul GTA\u003c/strong\u003e (registered in Delhi; opted for \u003cstrong\u003e5% Forward Charge\u003c/strong\u003e in the prescribed declaration for FY 2026-27 and issued a tax invoice charging IGST @ 5%) to transport the goods from Delhi to Jaipur for ₹ 1,00,000, and Beta Traders is liable to pay the freight.\u003c/p\u003e\u003cp\u003eSeparately, Alpha Manufacturing Ltd. also uses \u003cstrong\u003eRural Haulers\u003c/strong\u003e (an unregistered GTA) to send free warranty spares to an unregistered individual household customer (Mr. Sharma) in Gurugram, where Alpha pays ₹ 40,000 freight; AND hires \u003cstrong\u003eAdvocate Sen\u003c/strong\u003e (Senior Advocate) to represent Alpha in a Supreme Court appeal, while its newly incorporated subsidiary \u003cstrong\u003eAlpha Retail Pvt. Ltd.\u003c/strong\u003e (commenced business in June 2026; preceding FY turnover Nil) hires \u003cstrong\u003eM/s Lex \u0026amp; Co.\u003c/strong\u003e (a partnership firm of advocates, not senior advocates) for ₹ 80,000.\u003c/p\u003e\u003cp\u003eFinally, Alpha sponsors a college fest organized by \u003cstrong\u003eBrightYouth Foundation\u003c/strong\u003e (a Section 8 company registered under the Companies Act, 2013) for ₹ 2,50,000.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T3_HARD_1",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Who is the 'recipient' and who is liable to pay GST on the ₹ 1,00,000 freight charged by FastHaul GTA?",
+                              "question":  "Who is the \u0027recipient\u0027 and who is liable to pay GST on the ₹ 1,00,000 freight charged by FastHaul GTA?",
                               "options":  [
                                               "Recipient: Beta Traders; FastHaul GTA pays 5% FC IGST",
                                               "Recipient: Alpha Manufacturing; pays 5% under RCM",
@@ -2236,15 +2236,15 @@ const pf1_21_130317 = [
                                               "Exempt as supply to unregistered individual"
                                           ],
                               "answer":  2,
-                              "explanation":  "Do not fall for the trap of looking at the consignee (Mr. Sharma)! Under Explanation (a), the 'recipient' of GTA service is the person who pays or is liable to pay freight — here, Alpha Manufacturing Ltd. (a body corporate / registered person). Since Rural Haulers is unregistered (no FC option), Alpha pays 5% GST under RCM."
+                              "explanation":  "Do not fall for the trap of looking at the consignee (Mr. Sharma)! Under Explanation (a), the \u0027recipient\u0027 of GTA service is the person who pays or is liable to pay freight — here, Alpha Manufacturing Ltd. (a body corporate / registered person). Since Rural Haulers is unregistered (no FC option), Alpha pays 5% GST under RCM."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T3_HARD_3",
                               "chapter_name":  "Charge of GST",
-                              "question":  "What is the GST treatment of legal fees paid by Alpha Retail Pvt. Ltd. (preceding FY turnover: Nil) to M/s Lex &amp; Co. (partnership firm of advocates, not senior advocates)?",
+                              "question":  "What is the GST treatment of legal fees paid by Alpha Retail Pvt. Ltd. (preceding FY turnover: Nil) to M/s Lex \u0026amp; Co. (partnership firm of advocates, not senior advocates)?",
                               "options":  [
                                               "Exempt from GST",
-                                              "M/s Lex & Co. pays 18% under forward charge",
+                                              "M/s Lex \u0026 Co. pays 18% under forward charge",
                                               "Alpha Retail pays 18% GST under RCM",
                                               "50% RCM and 50% exempt"
                                           ],
@@ -2275,7 +2275,7 @@ const pf1_21_130317 = [
                                               "Alpha Manufacturing Ltd. under section 9(4)"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 4 RCM applies only where sponsorship service is provided by 'any person other than a body corporate'. A Section 8 company incorporated under the Companies Act, 2013 is a body corporate; hence BrightYouth Foundation pays GST under Forward Charge (assuming no specific exemption applies)."
+                              "explanation":  "Entry 4 RCM applies only where sponsorship service is provided by \u0027any person other than a body corporate\u0027. A Section 8 company incorporated under the Companies Act, 2013 is a body corporate; hence BrightYouth Foundation pays GST under Forward Charge (assuming no specific exemption applies)."
                           }
                       ]
     },
@@ -2284,9 +2284,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Immovable Property, Renting (5A/5AA/5AB), TDR/FSI & Sec 9(4) Real Estate",
+        "topic":  "RCM on Immovable Property, Renting (5A/5AA/5AB), TDR/FSI \u0026 Sec 9(4) Real Estate",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Zenith Garments Pvt. Ltd. (registered under regular GST scheme in Mumbai) and Royal Traders (registered under Composition Scheme u/s 10(1) in Pune) enter into the following property renting arrangements in August 2026:</p><p>(i) Zenith Garments takes a residential flat on rent from Mr. Kulkarni (an unregistered individual) for ₹ 45,000/month to serve as residence for Zenith's Production Manager.</p><p>(ii) Zenith Garments takes a commercial showroom on rent from Mrs. Joshi (an unregistered individual) for ₹ 1,20,000/month.</p><p>(iii) Royal Traders (composition dealer) takes a commercial shop on rent from Mr. Patwardhan (an unregistered individual) for ₹ 35,000/month.</p><p>(iv) Zenith Garments takes an office floor on rent from Brihanmumbai Municipal Corporation (BMC, a local authority) for ₹ 2,00,000/month.</p><p>(v) Zenith Garments takes a commercial warehouse on rent from WarePro Logistics Pvt. Ltd. (a GST-registered company) for ₹ 1,80,000/month.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Zenith Garments Pvt. Ltd. (registered under regular GST scheme in Mumbai) and Royal Traders (registered under Composition Scheme u/s 10(1) in Pune) enter into the following property renting arrangements in August 2026:\u003c/p\u003e\u003cp\u003e(i) Zenith Garments takes a residential flat on rent from Mr. Kulkarni (an unregistered individual) for ₹ 45,000/month to serve as residence for Zenith\u0027s Production Manager.\u003c/p\u003e\u003cp\u003e(ii) Zenith Garments takes a commercial showroom on rent from Mrs. Joshi (an unregistered individual) for ₹ 1,20,000/month.\u003c/p\u003e\u003cp\u003e(iii) Royal Traders (composition dealer) takes a commercial shop on rent from Mr. Patwardhan (an unregistered individual) for ₹ 35,000/month.\u003c/p\u003e\u003cp\u003e(iv) Zenith Garments takes an office floor on rent from Brihanmumbai Municipal Corporation (BMC, a local authority) for ₹ 2,00,000/month.\u003c/p\u003e\u003cp\u003e(v) Zenith Garments takes a commercial warehouse on rent from WarePro Logistics Pvt. Ltd. (a GST-registered company) for ₹ 1,80,000/month.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T4_EASY_1",
@@ -2296,7 +2296,7 @@ const pf1_21_130317 = [
                                               "Exempt as residential dwelling",
                                               "Zenith Garments Pvt. Ltd. (registered recipient) under RCM",
                                               "Mr. Kulkarni under forward charge",
-                                              "Not taxable because it is used for manager's residence"
+                                              "Not taxable because it is used for manager\u0027s residence"
                                           ],
                               "answer":  1,
                               "explanation":  "Under Entry 5AA of Notification No. 13/2017-CT(R), service by way of renting of a residential dwelling by any person to a registered person is taxable under RCM in the hands of the registered person (Zenith Garments Pvt. Ltd.)."
@@ -2325,7 +2325,7 @@ const pf1_21_130317 = [
                                               "Yes, at 5% without ITC"
                                           ],
                               "answer":  1,
-                              "explanation":  "Entry 5AB applies to renting of non-residential immovable property by an unregistered person to 'any registered person OTHER THAN a person who has opted to pay tax under composition levy'. Since Royal Traders is a composition dealer and Mr. Patwardhan is unregistered, no GST is payable."
+                              "explanation":  "Entry 5AB applies to renting of non-residential immovable property by an unregistered person to \u0027any registered person OTHER THAN a person who has opted to pay tax under composition levy\u0027. Since Royal Traders is a composition dealer and Mr. Patwardhan is unregistered, no GST is payable."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T4_EASY_4",
@@ -2351,7 +2351,7 @@ const pf1_21_130317 = [
                                               "Zenith Garments under Entry 5AA"
                                           ],
                               "answer":  0,
-                              "explanation":  "Entry 5AB applies ONLY when commercial/non-residential property is rented by 'any unregistered person'. Where the landlord (WarePro Logistics Pvt. Ltd.) is registered under GST, normal Forward Charge applies."
+                              "explanation":  "Entry 5AB applies ONLY when commercial/non-residential property is rented by \u0027any unregistered person\u0027. Where the landlord (WarePro Logistics Pvt. Ltd.) is registered under GST, normal Forward Charge applies."
                           }
                       ]
     },
@@ -2360,9 +2360,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Immovable Property, Renting (5A/5AA/5AB), TDR/FSI & Sec 9(4) Real Estate",
+        "topic":  "RCM on Immovable Property, Renting (5A/5AA/5AB), TDR/FSI \u0026 Sec 9(4) Real Estate",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Skyline Developers Ltd. (a GST-registered real estate promoter) is constructing a residential project 'Skyline Heights' (non-affordable housing, opting for the 5% GST without ITC scheme) in Bengaluru during FY 2026-27:</p><p>(a) Skyline acquires Transferable Development Rights (TDR) valued at ₹ 2,00,00,000 from landowner Mr. Rao for constructing 20 identical residential apartments. 15 apartments are booked and sold before issuance of Completion Certificate (CC) at ₹ 1,20,00,000 each, while 5 apartments remain unsold on the date of CC (and are sold after CC).</p><p>(b) During the financial year, Skyline's total procurements of inputs and input services (excluding TDR, long-term lease, electricity, HSD, petrol, and natural gas) amounted to ₹ 4,00,00,000. Out of this: ₹ 2,80,00,000 was purchased from GST-registered suppliers, ₹ 50,00,000 was cement purchased from an unregistered dealer, and ₹ 70,00,000 was sand/bricks/labour from unregistered suppliers.</p><p>(c) Skyline also purchased a new concrete mixer machine (capital goods, GST rate 18%) worth ₹ 12,00,000 from an unregistered manufacturer.</p><p>(d) Separately, Skyline leased a commercial railway parcel shed from Ministry of Railways (Indian Railways) for ₹ 1,00,000/month.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Skyline Developers Ltd. (a GST-registered real estate promoter) is constructing a residential project \u0027Skyline Heights\u0027 (non-affordable housing, opting for the 5% GST without ITC scheme) in Bengaluru during FY 2026-27:\u003c/p\u003e\u003cp\u003e(a) Skyline acquires Transferable Development Rights (TDR) valued at ₹ 2,00,00,000 from landowner Mr. Rao for constructing 20 identical residential apartments. 15 apartments are booked and sold before issuance of Completion Certificate (CC) at ₹ 1,20,00,000 each, while 5 apartments remain unsold on the date of CC (and are sold after CC).\u003c/p\u003e\u003cp\u003e(b) During the financial year, Skyline\u0027s total procurements of inputs and input services (excluding TDR, long-term lease, electricity, HSD, petrol, and natural gas) amounted to ₹ 4,00,00,000. Out of this: ₹ 2,80,00,000 was purchased from GST-registered suppliers, ₹ 50,00,000 was cement purchased from an unregistered dealer, and ₹ 70,00,000 was sand/bricks/labour from unregistered suppliers.\u003c/p\u003e\u003cp\u003e(c) Skyline also purchased a new concrete mixer machine (capital goods, GST rate 18%) worth ₹ 12,00,000 from an unregistered manufacturer.\u003c/p\u003e\u003cp\u003e(d) Separately, Skyline leased a commercial railway parcel shed from Ministry of Railways (Indian Railways) for ₹ 1,00,000/month.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T4_MED_1",
@@ -2427,7 +2427,7 @@ const pf1_21_130317 = [
                                               "Skyline Developers under Entry 5AB RCM"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 5A covers renting of immovable property by CG/SG/UT/LA 'excluding the Ministry of Railways (Indian Railways)' to a registered person. Hence Indian Railways pays GST under forward charge."
+                              "explanation":  "Entry 5A covers renting of immovable property by CG/SG/UT/LA \u0027excluding the Ministry of Railways (Indian Railways)\u0027 to a registered person. Hence Indian Railways pays GST under forward charge."
                           }
                       ]
     },
@@ -2436,9 +2436,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Immovable Property, Renting (5A/5AA/5AB), TDR/FSI & Sec 9(4) Real Estate",
+        "topic":  "RCM on Immovable Property, Renting (5A/5AA/5AB), TDR/FSI \u0026 Sec 9(4) Real Estate",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> UrbanNest Realty Ltd. (promoter, registered under regular GST) is developing a Residential Real Estate Project (RREP) under the 5%/1% without-ITC scheme. Examine five complex situations in Q3 of FY 2026-27:</p><p>(1) UrbanNest enters into a 35-year long-term lease of land with a private trust (unregistered) for constructing apartments, paying an upfront salami/premium of ₹ 1,50,00,000 and periodic annual lease rent of ₹ 6,00,000. All flats are eventually sold before Completion Certificate, except 10% carpet area sold after CC.</p><p>(2) During the year, UrbanNest's project procurements include: ₹ 60,00,000 for electricity &amp; high-speed diesel (HSD); ₹ 1,00,00,000 for cement (entirely from registered suppliers); ₹ 2,40,00,000 for steel/tiles/architects from registered suppliers; and ₹ 60,00,000 for labour/sand from unregistered suppliers.</p><p>(3) Meanwhile, <strong>Kaveri Traders</strong> (a proprietorship registered under regular GST) rents a residential house from an unregistered landlord for ₹ 30,000/month for use as guest house for visiting clients; and <strong>M/s Suman Sweets</strong> (registered under Composition Scheme u/s 10(1)) rents BOTH a residential flat for its manager (₹ 25,000/month) AND a commercial shop (₹ 40,000/month) from unregistered landlord Mr. Rao.</p><p>(4) UrbanNest also rents an open parking yard in Rohini from the <strong>Delhi Development Authority (DDA)</strong> for ₹ 1,50,000/month.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e UrbanNest Realty Ltd. (promoter, registered under regular GST) is developing a Residential Real Estate Project (RREP) under the 5%/1% without-ITC scheme. Examine five complex situations in Q3 of FY 2026-27:\u003c/p\u003e\u003cp\u003e(1) UrbanNest enters into a 35-year long-term lease of land with a private trust (unregistered) for constructing apartments, paying an upfront salami/premium of ₹ 1,50,00,000 and periodic annual lease rent of ₹ 6,00,000. All flats are eventually sold before Completion Certificate, except 10% carpet area sold after CC.\u003c/p\u003e\u003cp\u003e(2) During the year, UrbanNest\u0027s project procurements include: ₹ 60,00,000 for electricity \u0026amp; high-speed diesel (HSD); ₹ 1,00,00,000 for cement (entirely from registered suppliers); ₹ 2,40,00,000 for steel/tiles/architects from registered suppliers; and ₹ 60,00,000 for labour/sand from unregistered suppliers.\u003c/p\u003e\u003cp\u003e(3) Meanwhile, \u003cstrong\u003eKaveri Traders\u003c/strong\u003e (a proprietorship registered under regular GST) rents a residential house from an unregistered landlord for ₹ 30,000/month for use as guest house for visiting clients; and \u003cstrong\u003eM/s Suman Sweets\u003c/strong\u003e (registered under Composition Scheme u/s 10(1)) rents BOTH a residential flat for its manager (₹ 25,000/month) AND a commercial shop (₹ 40,000/month) from unregistered landlord Mr. Rao.\u003c/p\u003e\u003cp\u003e(4) UrbanNest also rents an open parking yard in Rohini from the \u003cstrong\u003eDelhi Development Authority (DDA)\u003c/strong\u003e for ₹ 1,50,000/month.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T4_HARD_1",
@@ -2459,9 +2459,9 @@ const pf1_21_130317 = [
                               "question":  "In (2), calculate the percentage of registered procurements for the 80% test u/s 9(4) and state whether any 18% shortfall RCM arises:",
                               "options":  [
                                               "80% rule applies only to affordable housing",
-                                              "85% registered (>= 80%) -> NO shortfall RCM",
-                                              "73.9% registered -> 6.1% shortfall RCM applies",
-                                              "60% registered -> 20% shortfall RCM applies"
+                                              "85% registered (\u003e= 80%) -\u003e NO shortfall RCM",
+                                              "73.9% registered -\u003e 6.1% shortfall RCM applies",
+                                              "60% registered -\u003e 20% shortfall RCM applies"
                                           ],
                               "answer":  1,
                               "explanation":  "Under section 9(4) real estate rules (Book p. 2.47), TDR/FSI/long-term lease, electricity, HSD, motor spirit, and natural gas are excluded from the 80% computation. Eligible total = ₹ 1 Cr + ₹ 2.40 Cr + ₹ 0.60 Cr = ₹ 4.00 Cr. Registered purchases = ₹ 3.40 Cr (85% ≥ 80%), and cement is 100% from registered suppliers — hence ZERO section 9(4) RCM!"
@@ -2469,7 +2469,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T4_HARD_3",
                               "chapter_name":  "Charge of GST",
-                              "question":  "In (3), how are M/s Suman Sweets' (Composition Dealer) two tenancies from unregistered landlord Mr. Rao treated under Entries 5AA and 5AB?",
+                              "question":  "In (3), how are M/s Suman Sweets\u0027 (Composition Dealer) two tenancies from unregistered landlord Mr. Rao treated under Entries 5AA and 5AB?",
                               "options":  [
                                               "No RCM on either tenancy",
                                               "RCM applies to both tenancies",
@@ -2477,7 +2477,7 @@ const pf1_21_130317 = [
                                               "RCM on residential flat (5AA); NO RCM on commercial shop (5AB)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Compare Entry 5AA and Entry 5AB in Notification No. 13/2017-CT(R) carefully! Entry 5AA ('renting of residential dwelling') specifies recipient as 'Any registered person' (no carve-out for composition dealers). Entry 5AB ('renting of any immovable property other than residential dwelling') specifies recipient as 'Any registered person OTHER THAN a person who has opted to pay tax under composition levy'."
+                              "explanation":  "Compare Entry 5AA and Entry 5AB in Notification No. 13/2017-CT(R) carefully! Entry 5AA (\u0027renting of residential dwelling\u0027) specifies recipient as \u0027Any registered person\u0027 (no carve-out for composition dealers). Entry 5AB (\u0027renting of any immovable property other than residential dwelling\u0027) specifies recipient as \u0027Any registered person OTHER THAN a person who has opted to pay tax under composition levy\u0027."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T4_HARD_4",
@@ -2512,9 +2512,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Directors, Agents, Copyrights, Security, Motor Vehicles, Securities Lending & Import",
+        "topic":  "RCM on Directors, Agents, Copyrights, Security, Motor Vehicles, Securities Lending \u0026 Import",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Horizon FinCorp Ltd. (a registered NBFC in Mumbai) and Melody Studios Pvt. Ltd. (a music production company in Mumbai) record the following intra-State transactions during August 2026:</p><p>(i) Horizon FinCorp Ltd. pays ₹ 60,000 as board meeting sitting fees to Mr. Menon, an independent director.</p><p>(ii) Horizon FinCorp Ltd. pays ₹ 1,20,000 as recovery commission to M/s Rapid Debt Recovery (a partnership firm acting as recovery agent) for recovering defaulted auto loans.</p><p>(iii) Horizon FinCorp Ltd. pays ₹ 90,000 as sourcing commission to Mr. Vivek, an individual Direct Selling Agent (DSA), for sourcing retail loan borrowers.</p><p>(iv) Melody Studios Pvt. Ltd. pays ₹ 2,50,000 to an independent music composer, Mr. Anand, for permanently transferring copyright of original musical compositions.</p><p>(v) Horizon FinCorp Ltd. hires security personnel for ₹ 1,10,000 from Vigilance Guards (a sole proprietorship firm) for its Mumbai head office.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Horizon FinCorp Ltd. (a registered NBFC in Mumbai) and Melody Studios Pvt. Ltd. (a music production company in Mumbai) record the following intra-State transactions during August 2026:\u003c/p\u003e\u003cp\u003e(i) Horizon FinCorp Ltd. pays ₹ 60,000 as board meeting sitting fees to Mr. Menon, an independent director.\u003c/p\u003e\u003cp\u003e(ii) Horizon FinCorp Ltd. pays ₹ 1,20,000 as recovery commission to M/s Rapid Debt Recovery (a partnership firm acting as recovery agent) for recovering defaulted auto loans.\u003c/p\u003e\u003cp\u003e(iii) Horizon FinCorp Ltd. pays ₹ 90,000 as sourcing commission to Mr. Vivek, an individual Direct Selling Agent (DSA), for sourcing retail loan borrowers.\u003c/p\u003e\u003cp\u003e(iv) Melody Studios Pvt. Ltd. pays ₹ 2,50,000 to an independent music composer, Mr. Anand, for permanently transferring copyright of original musical compositions.\u003c/p\u003e\u003cp\u003e(v) Horizon FinCorp Ltd. hires security personnel for ₹ 1,10,000 from Vigilance Guards (a sole proprietorship firm) for its Mumbai head office.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T5_EASY_1",
@@ -2588,9 +2588,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Directors, Agents, Copyrights, Security, Motor Vehicles, Securities Lending & Import",
+        "topic":  "RCM on Directors, Agents, Copyrights, Security, Motor Vehicles, Securities Lending \u0026 Import",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Vertex Tech Solutions Ltd. (a registered manufacturing company in Bengaluru) reports the following transactions in September 2026:</p><p>(a) Managing Director Mr. Rao (an employee) receives monthly salary of ₹ 4,00,000 (TDS deducted u/s 192 of Income-tax Act), PLUS ₹ 1,50,000 as technical advisory fee (accounted separately and TDS deducted u/s 194J), PLUS ₹ 80,000 as commercial rent for leasing his personal godown to Vertex Tech (Mr. Rao is unregistered under GST).</p><p>(b) Vertex Tech hires 5 passenger cabs on monthly rental basis (fuel cost included; Vertex decides routes, timings, and employee drop-off schedules) from <strong>Metro Cabs</strong> (a partnership firm charging 5% GST without issuing a 9% CGST invoice) for ₹ 2,00,000; AND hires a tourist bus for a fixed-route/fixed-schedule one-day factory picnic from <strong>City Travels</strong> (a proprietorship) for ₹ 30,000.</p><p>(c) Vertex Tech's sister concern, <strong>Aarav Publications Pvt. Ltd.</strong>, pays ₹ 3,00,000 royalty to registered author Dr. Meera for an original textbook; Dr. Meera duly filed the prescribed declaration opting for Forward Charge 3 months ago and printed the declaration on her invoice.</p><p>(d) <strong>SafeGuard Security Pvt. Ltd.</strong> (a registered company) provides security guards to Vertex Tech for ₹ 1,80,000.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Vertex Tech Solutions Ltd. (a registered manufacturing company in Bengaluru) reports the following transactions in September 2026:\u003c/p\u003e\u003cp\u003e(a) Managing Director Mr. Rao (an employee) receives monthly salary of ₹ 4,00,000 (TDS deducted u/s 192 of Income-tax Act), PLUS ₹ 1,50,000 as technical advisory fee (accounted separately and TDS deducted u/s 194J), PLUS ₹ 80,000 as commercial rent for leasing his personal godown to Vertex Tech (Mr. Rao is unregistered under GST).\u003c/p\u003e\u003cp\u003e(b) Vertex Tech hires 5 passenger cabs on monthly rental basis (fuel cost included; Vertex decides routes, timings, and employee drop-off schedules) from \u003cstrong\u003eMetro Cabs\u003c/strong\u003e (a partnership firm charging 5% GST without issuing a 9% CGST invoice) for ₹ 2,00,000; AND hires a tourist bus for a fixed-route/fixed-schedule one-day factory picnic from \u003cstrong\u003eCity Travels\u003c/strong\u003e (a proprietorship) for ₹ 30,000.\u003c/p\u003e\u003cp\u003e(c) Vertex Tech\u0027s sister concern, \u003cstrong\u003eAarav Publications Pvt. Ltd.\u003c/strong\u003e, pays ₹ 3,00,000 royalty to registered author Dr. Meera for an original textbook; Dr. Meera duly filed the prescribed declaration opting for Forward Charge 3 months ago and printed the declaration on her invoice.\u003c/p\u003e\u003cp\u003e(d) \u003cstrong\u003eSafeGuard Security Pvt. Ltd.\u003c/strong\u003e (a registered company) provides security guards to Vertex Tech for ₹ 1,80,000.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T5_MED_1",
@@ -2599,8 +2599,8 @@ const pf1_21_130317 = [
                               "options":  [
                                               "All three (₹ 6,30,000) u/e 6 RCM",
                                               "Salary: no GST; technical fee: 6-RCM; godown rent: 5AB-RCM",
-                                              "Salary & rent exempt; technical fee RCM",
-                                              "Technical fee & godown rent both u/e 6 RCM"
+                                              "Salary \u0026 rent exempt; technical fee RCM",
+                                              "Technical fee \u0026 godown rent both u/e 6 RCM"
                                           ],
                               "answer":  1,
                               "explanation":  "Per Circular No. 140/10/2020-GST, salary subject to TDS u/s 192 is Schedule III non-supply, while separate professional/technical fees subject to TDS u/s 194J fall under Entry 6 RCM. Per Circular No. 201/13/2023-GST, personal-capacity renting by a director does NOT fall under Entry 6 — instead, it is independently evaluated under Entry 5AB (taxable under RCM because landlord Mr. Rao is unregistered and Vertex is a regular registered tenant)!"
@@ -2642,7 +2642,7 @@ const pf1_21_130317 = [
                                               "Exempt for corporate security suppliers"
                                           ],
                               "answer":  1,
-                              "explanation":  "Entry 14 RCM applies only when security services are supplied by 'any person other than a body corporate'. Since SafeGuard Security Pvt. Ltd. is a company (body corporate), normal forward charge applies."
+                              "explanation":  "Entry 14 RCM applies only when security services are supplied by \u0027any person other than a body corporate\u0027. Since SafeGuard Security Pvt. Ltd. is a company (body corporate), normal forward charge applies."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T5_MED_5",
@@ -2655,7 +2655,7 @@ const pf1_21_130317 = [
                                               "Yes, using IGST credit only"
                                           ],
                               "answer":  2,
-                              "explanation":  "Under section 49(4) read with section 2(82) ('output tax' excludes tax payable on reverse charge basis), RCM liability cannot be discharged using ITC in the Electronic Credit Ledger and must be paid in cash via the Electronic Cash Ledger."
+                              "explanation":  "Under section 49(4) read with section 2(82) (\u0027output tax\u0027 excludes tax payable on reverse charge basis), RCM liability cannot be discharged using ITC in the Electronic Credit Ledger and must be paid in cash via the Electronic Cash Ledger."
                           }
                       ]
     },
@@ -2664,9 +2664,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "RCM on Directors, Agents, Copyrights, Security, Motor Vehicles, Securities Lending & Import",
+        "topic":  "RCM on Directors, Agents, Copyrights, Security, Motor Vehicles, Securities Lending \u0026 Import",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine six intricate multi-entity transactions from October 2026 involving financial intermediaries, body corporates, securities lending, and cross-border services:</p><p>(1) <strong>Apex Bank Ltd.</strong> pays ₹ 2,00,000 to <strong>GrowFast DSA LLP</strong> (a Limited Liability Partnership firm) for sourcing credit card customers, AND ₹ 1,00,000 to <strong>Mr. Sharma</strong> (a Business Facilitator) for rural account opening, AND ₹ 1,50,000 as sitting fees to <strong>Members of the Overseeing Committee (OC)</strong> constituted by RBI (paid by RBI separately for stressed asset review).</p><p>(2) <strong>Sahayak FinServe Pvt. Ltd.</strong> (appointed as Business Correspondent by Apex Bank) pays ₹ 75,000 commission to its field sub-agent <strong>Mr. Deepak</strong> (an agent of business correspondent).</p><p>(3) <strong>Bharat Steel Mfg. Ltd.</strong> (a manufacturing company, NOT a bank/NBFC) pays ₹ 90,000 to <strong>Swift Recovery Associates</strong> (a partnership firm of recovery agents) for recovering overdue trade receivables from steel dealers.</p><p>(4) <strong>Mr. Vikram</strong> lends 5,000 shares of Infosys Ltd. to <strong>Alpha Arbitrage Pvt. Ltd.</strong> through an approved SEBI intermediary under the Securities Lending Scheme, 1997 for a lending fee of ₹ 1,20,000.</p><p>(5) <strong>Alpha Arbitrage Pvt. Ltd.</strong> (registered) imports cloud software architecture consulting worth ₹ 5,00,000 from a firm in Singapore (non-taxable territory), while <strong>Dr. Nair</strong> (unregistered individual surgeon in Kochi) downloads paid online medical journal OIDAR subscription worth ₹ 30,000 from a UK portal for his personal home study.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine six intricate multi-entity transactions from October 2026 involving financial intermediaries, body corporates, securities lending, and cross-border services:\u003c/p\u003e\u003cp\u003e(1) \u003cstrong\u003eApex Bank Ltd.\u003c/strong\u003e pays ₹ 2,00,000 to \u003cstrong\u003eGrowFast DSA LLP\u003c/strong\u003e (a Limited Liability Partnership firm) for sourcing credit card customers, AND ₹ 1,00,000 to \u003cstrong\u003eMr. Sharma\u003c/strong\u003e (a Business Facilitator) for rural account opening, AND ₹ 1,50,000 as sitting fees to \u003cstrong\u003eMembers of the Overseeing Committee (OC)\u003c/strong\u003e constituted by RBI (paid by RBI separately for stressed asset review).\u003c/p\u003e\u003cp\u003e(2) \u003cstrong\u003eSahayak FinServe Pvt. Ltd.\u003c/strong\u003e (appointed as Business Correspondent by Apex Bank) pays ₹ 75,000 commission to its field sub-agent \u003cstrong\u003eMr. Deepak\u003c/strong\u003e (an agent of business correspondent).\u003c/p\u003e\u003cp\u003e(3) \u003cstrong\u003eBharat Steel Mfg. Ltd.\u003c/strong\u003e (a manufacturing company, NOT a bank/NBFC) pays ₹ 90,000 to \u003cstrong\u003eSwift Recovery Associates\u003c/strong\u003e (a partnership firm of recovery agents) for recovering overdue trade receivables from steel dealers.\u003c/p\u003e\u003cp\u003e(4) \u003cstrong\u003eMr. Vikram\u003c/strong\u003e lends 5,000 shares of Infosys Ltd. to \u003cstrong\u003eAlpha Arbitrage Pvt. Ltd.\u003c/strong\u003e through an approved SEBI intermediary under the Securities Lending Scheme, 1997 for a lending fee of ₹ 1,20,000.\u003c/p\u003e\u003cp\u003e(5) \u003cstrong\u003eAlpha Arbitrage Pvt. Ltd.\u003c/strong\u003e (registered) imports cloud software architecture consulting worth ₹ 5,00,000 from a firm in Singapore (non-taxable territory), while \u003cstrong\u003eDr. Nair\u003c/strong\u003e (unregistered individual surgeon in Kochi) downloads paid online medical journal OIDAR subscription worth ₹ 30,000 from a UK portal for his personal home study.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T5_HARD_1",
@@ -2679,7 +2679,7 @@ const pf1_21_130317 = [
                                               "GrowFast DSA LLP: FC; Mr. Sharma BF: RCM; OC members: RCM"
                                           ],
                               "answer":  3,
-                              "explanation":  "Watch the exact wording of Entry 11! Entry 11 covers 'Individual DSAs other than a body corporate, partnership or LLP firm'. Thus GrowFast DSA LLP pays under Forward Charge. Meanwhile, Entry 12 shifts Business Facilitator services to RCM by the banking company (Apex Bank), and Entry 10 shifts Overseeing Committee member services to RCM by RBI."
+                              "explanation":  "Watch the exact wording of Entry 11! Entry 11 covers \u0027Individual DSAs other than a body corporate, partnership or LLP firm\u0027. Thus GrowFast DSA LLP pays under Forward Charge. Meanwhile, Entry 12 shifts Business Facilitator services to RCM by the banking company (Apex Bank), and Entry 10 shifts Overseeing Committee member services to RCM by RBI."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T5_HARD_2",
@@ -2692,7 +2692,7 @@ const pf1_21_130317 = [
                                               "Mr. Deepak under forward charge"
                                           ],
                               "answer":  1,
-                              "explanation":  "Under Entry 13 of Notification No. 13/2017-CT(R), services provided by 'an agent of business correspondent' to a 'business correspondent' are taxable under RCM in the hands of the Business Correspondent (Sahayak FinServe Pvt. Ltd.), NOT the bank."
+                              "explanation":  "Under Entry 13 of Notification No. 13/2017-CT(R), services provided by \u0027an agent of business correspondent\u0027 to a \u0027business correspondent\u0027 are taxable under RCM in the hands of the Business Correspondent (Sahayak FinServe Pvt. Ltd.), NOT the bank."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T5_HARD_3",
@@ -2718,12 +2718,12 @@ const pf1_21_130317 = [
                                               "Exempt because shares are securities outside GST"
                                           ],
                               "answer":  1,
-                              "explanation":  "While shares themselves are securities, the lending fee for lending securities under SEBI's Securities Lending Scheme, 1997 is a taxable service. Under Entry 16, the Borrower (Alpha Arbitrage Pvt. Ltd.) pays GST under RCM."
+                              "explanation":  "While shares themselves are securities, the lending fee for lending securities under SEBI\u0027s Securities Lending Scheme, 1997 is a taxable service. Under Entry 16, the Borrower (Alpha Arbitrage Pvt. Ltd.) pays GST under RCM."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T5_HARD_5",
                               "chapter_name":  "Charge of GST",
-                              "question":  "In (5), under Notification No. 10/2017-IT(R) (IGST RCM), who pays IGST on Alpha Arbitrage's Singapore consulting import (₹ 5,00,000) vs Dr. Nair's UK OIDAR subscription (₹ 30,000)?",
+                              "question":  "In (5), under Notification No. 10/2017-IT(R) (IGST RCM), who pays IGST on Alpha Arbitrage\u0027s Singapore consulting import (₹ 5,00,000) vs Dr. Nair\u0027s UK OIDAR subscription (₹ 30,000)?",
                               "options":  [
                                               "Alpha Arbitrage pays RCM; UK OIDAR supplier pays FC",
                                               "Both overseas suppliers pay under forward charge",
@@ -2731,7 +2731,7 @@ const pf1_21_130317 = [
                                               "Both are exempt under IGST Act"
                                           ],
                               "answer":  0,
-                              "explanation":  "Additional Entry 1 of Notification No. 10/2017-IT(R) places RCM on any service supplied by a person located in a non-taxable territory to any person in taxable territory 'other than non-taxable online recipient'. Alpha Arbitrage (registered) pays IGST under RCM, whereas Dr. Nair (unregistered NTOR receiving OIDAR) does NOT pay RCM — the foreign OIDAR supplier is liable."
+                              "explanation":  "Additional Entry 1 of Notification No. 10/2017-IT(R) places RCM on any service supplied by a person located in a non-taxable territory to any person in taxable territory \u0027other than non-taxable online recipient\u0027. Alpha Arbitrage (registered) pays IGST under RCM, whereas Dr. Nair (unregistered NTOR receiving OIDAR) does NOT pay RCM — the foreign OIDAR supplier is liable."
                           }
                       ]
     },
@@ -2740,9 +2740,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Classification (HSN/SAC), GST Rates, ECO u/s 9(5) & Airport Levies (PSF/UDF)",
+        "topic":  "Classification (HSN/SAC), GST Rates, ECO u/s 9(5) \u0026 Airport Levies (PSF/UDF)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> SkyHigh Airlines Ltd. issues domestic air tickets for travel out of Indira Gandhi International Airport (operated by DIAL, the airport operator). For a passenger Mr. Verma's ticket, the total fare collected includes base economy airfare ₹ 5,000, Passenger Service Fee (PSF) ₹ 200, User Development Fee (UDF) ₹ 400, plus applicable GST on PSF/UDF. SkyHigh remits the actual PSF/UDF and its GST to DIAL and shows PSF/UDF and GST thereon separately on the ticket.</p><p>Meanwhile, SkyHigh's logistics division imports precision aircraft sensors classified under a specific Customs Tariff heading, and its hospitality partner operates a luxury casino hotel in Goa.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e SkyHigh Airlines Ltd. issues domestic air tickets for travel out of Indira Gandhi International Airport (operated by DIAL, the airport operator). For a passenger Mr. Verma\u0027s ticket, the total fare collected includes base economy airfare ₹ 5,000, Passenger Service Fee (PSF) ₹ 200, User Development Fee (UDF) ₹ 400, plus applicable GST on PSF/UDF. SkyHigh remits the actual PSF/UDF and its GST to DIAL and shows PSF/UDF and GST thereon separately on the ticket.\u003c/p\u003e\u003cp\u003eMeanwhile, SkyHigh\u0027s logistics division imports precision aircraft sensors classified under a specific Customs Tariff heading, and its hospitality partner operates a luxury casino hotel in Goa.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T6_EASY_1",
@@ -2768,7 +2768,7 @@ const pf1_21_130317 = [
                                               "Chapter 84"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under GST's modified UN Central Product Classification scheme for services, Chapter 99 is assigned to services (covering Sections 5 to 9)."
+                              "explanation":  "Under GST\u0027s modified UN Central Product Classification scheme for services, Chapter 99 is assigned to services (covering Sections 5 to 9)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T6_EASY_3",
@@ -2816,9 +2816,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Classification (HSN/SAC), GST Rates, ECO u/s 9(5) & Airport Levies (PSF/UDF)",
+        "topic":  "Classification (HSN/SAC), GST Rates, ECO u/s 9(5) \u0026 Airport Levies (PSF/UDF)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine the following tax, rate, and ECO issues during August 2026:</p><p>(a) <strong>FlyIndia Airlines</strong> collects ₹ 1,200 as PSF/UDF + ₹ 216 GST thereon from a corporate passenger <strong>Beta Corp Ltd.</strong> (GST registered), showing the exact PSF/UDF and airport operator's GST separately on the passenger invoice. FlyIndia wants to claim ITC of ₹ 216 paid over to the airport operator, while Beta Corp Ltd. also wants to claim ITC of ₹ 216.</p><p>(b) <strong>RideSwift App Ltd.</strong> operates a mobile app (ECO) connecting independent cab drivers with passengers; RideSwift collects ₹ 500 fare from passenger Rohan, retains ₹ 75 commission, and remits ₹ 425 to driver Raju (unregistered).</p><p>(c) <strong>GrandVista Developers</strong> launches a new Residential Real Estate Project (RREP) containing 85% carpet area as residential apartments (priced ₹ 70 lakh each) and 15% carpet area as commercial retail shops. It opts for the 5% without-ITC rate.</p><p>(d) <strong>SpiceBite</strong> (a standalone restaurant NOT located in specified premises) supplies dine-in restaurant service taxed at 5% without ITC, while <strong>Elite Hotel</strong> supplies accommodation at ₹ 6,500 per unit per day.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine the following tax, rate, and ECO issues during August 2026:\u003c/p\u003e\u003cp\u003e(a) \u003cstrong\u003eFlyIndia Airlines\u003c/strong\u003e collects ₹ 1,200 as PSF/UDF + ₹ 216 GST thereon from a corporate passenger \u003cstrong\u003eBeta Corp Ltd.\u003c/strong\u003e (GST registered), showing the exact PSF/UDF and airport operator\u0027s GST separately on the passenger invoice. FlyIndia wants to claim ITC of ₹ 216 paid over to the airport operator, while Beta Corp Ltd. also wants to claim ITC of ₹ 216.\u003c/p\u003e\u003cp\u003e(b) \u003cstrong\u003eRideSwift App Ltd.\u003c/strong\u003e operates a mobile app (ECO) connecting independent cab drivers with passengers; RideSwift collects ₹ 500 fare from passenger Rohan, retains ₹ 75 commission, and remits ₹ 425 to driver Raju (unregistered).\u003c/p\u003e\u003cp\u003e(c) \u003cstrong\u003eGrandVista Developers\u003c/strong\u003e launches a new Residential Real Estate Project (RREP) containing 85% carpet area as residential apartments (priced ₹ 70 lakh each) and 15% carpet area as commercial retail shops. It opts for the 5% without-ITC rate.\u003c/p\u003e\u003cp\u003e(d) \u003cstrong\u003eSpiceBite\u003c/strong\u003e (a standalone restaurant NOT located in specified premises) supplies dine-in restaurant service taxed at 5% without ITC, while \u003cstrong\u003eElite Hotel\u003c/strong\u003e supplies accommodation at ₹ 6,500 per unit per day.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T6_MED_1",
@@ -2831,7 +2831,7 @@ const pf1_21_130317 = [
                                               "FlyIndia Airlines only"
                                           ],
                               "answer":  2,
-                              "explanation":  "Circular No. 115/34/2019-GST explicitly states that the airline shall NOT take ITC of GST payable/paid on PSF and UDF. Instead, the registered passenger (ultimate recipient of airport services — here Beta Corp Ltd.) may take ITC on the basis of the pure agent's invoice issued by the airline showing PSF/UDF and GST separately."
+                              "explanation":  "Circular No. 115/34/2019-GST explicitly states that the airline shall NOT take ITC of GST payable/paid on PSF and UDF. Instead, the registered passenger (ultimate recipient of airport services — here Beta Corp Ltd.) may take ITC on the basis of the pure agent\u0027s invoice issued by the airline showing PSF/UDF and GST separately."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T6_MED_2",
@@ -2849,11 +2849,11 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T6_MED_3",
                               "chapter_name":  "Charge of GST",
-                              "question":  "In (c), does the 5% without-ITC real estate rate apply to the commercial shops in GrandVista Developers' RREP?",
+                              "question":  "In (c), does the 5% without-ITC real estate rate apply to the commercial shops in GrandVista Developers\u0027 RREP?",
                               "options":  [
                                               "1% without ITC applies",
                                               "No, commercial shops always attract 18%",
-                                              "Yes, 5% without ITC (commercial area <= 15% of RREP)",
+                                              "Yes, 5% without ITC (commercial area \u003c= 15% of RREP)",
                                               "Commercial shops are exempt"
                                           ],
                               "answer":  2,
@@ -2862,7 +2862,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T6_MED_4",
                               "chapter_name":  "Charge of GST",
-                              "question":  "What condition attaches to the concessional 5% GST rate for SpiceBite's restaurant service and Elite Hotel's ≤ ₹ 7,500/day accommodation in (d)?",
+                              "question":  "What condition attaches to the concessional 5% GST rate for SpiceBite\u0027s restaurant service and Elite Hotel\u0027s ≤ ₹ 7,500/day accommodation in (d)?",
                               "options":  [
                                               "Tax must be paid under RCM",
                                               "Full ITC on inputs and capital goods",
@@ -2875,7 +2875,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T6_MED_5",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Suppose FlyIndia Airlines fails to satisfy Rule 33 pure-agent conditions (e.g., collects a flat ₹ 1,500 'airport handling markup' without showing actual PSF/UDF separately). What is the consequence?",
+                              "question":  "Suppose FlyIndia Airlines fails to satisfy Rule 33 pure-agent conditions (e.g., collects a flat ₹ 1,500 \u0027airport handling markup\u0027 without showing actual PSF/UDF separately). What is the consequence?",
                               "options":  [
                                               "Airport operator still pays GST on ₹ 1,500",
                                               "Passenger pays under RCM",
@@ -2883,7 +2883,7 @@ const pf1_21_130317 = [
                                               "FlyIndia pays GST on ₹ 1,500 as its own supply"
                                           ],
                               "answer":  3,
-                              "explanation":  "Exclusion of PSF/UDF from the airline's supply value applies ONLY provided the airline satisfies pure agent conditions under Rule 33 (showing actual PSF/UDF and GST separately without retaining any markup). Failing Rule 33 makes the entire recovery part of the airline's taxable value."
+                              "explanation":  "Exclusion of PSF/UDF from the airline\u0027s supply value applies ONLY provided the airline satisfies pure agent conditions under Rule 33 (showing actual PSF/UDF and GST separately without retaining any markup). Failing Rule 33 makes the entire recovery part of the airline\u0027s taxable value."
                           }
                       ]
     },
@@ -2892,14 +2892,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Classification (HSN/SAC), GST Rates, ECO u/s 9(5) & Airport Levies (PSF/UDF)",
+        "topic":  "Classification (HSN/SAC), GST Rates, ECO u/s 9(5) \u0026 Airport Levies (PSF/UDF)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine four technical classification, rate, and collection situations under GST law (as on 30.04.2026):</p><p>(1) <strong>AeroServe Airport Pvt. Ltd.</strong> (airport operator) collects PSF &amp; UDF through <strong>JetAir Ltd.</strong> (airline) inclusive of GST on a Delhi–Mumbai ticket. JetAir deposits the collected PSF/UDF + GST with AeroServe, and AeroServe argues it need not pay GST separately because the amount was collected inclusive of GST by JetAir.</p><p>(2) <strong>Royal Turf Club Ltd.</strong> charges ₹ 5,000 admission ticket per visitor to its derby race-course, AND collects ₹ 10,00,000 licence fee from a bookmaker operating inside the turf club.</p><p>(3) <strong>PrimeRealty Ltd.</strong> constructs an RREP comprising 80% residential flats (40% affordable houses ≤ 60 sqm metro and ≤ ₹ 45 lakh; 40% luxury non-affordable flats) and 20% commercial office spaces (exceeding the 15% RREP threshold).</p><p>(4) A customs dispute arises on whether an automated optical sorting machine imported into India falls under Chapter 84 or Chapter 90 for determining the GST rate schedule under Notification No. 1/2017-CT(R).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine four technical classification, rate, and collection situations under GST law (as on 30.04.2026):\u003c/p\u003e\u003cp\u003e(1) \u003cstrong\u003eAeroServe Airport Pvt. Ltd.\u003c/strong\u003e (airport operator) collects PSF \u0026amp; UDF through \u003cstrong\u003eJetAir Ltd.\u003c/strong\u003e (airline) inclusive of GST on a Delhi–Mumbai ticket. JetAir deposits the collected PSF/UDF + GST with AeroServe, and AeroServe argues it need not pay GST separately because the amount was collected inclusive of GST by JetAir.\u003c/p\u003e\u003cp\u003e(2) \u003cstrong\u003eRoyal Turf Club Ltd.\u003c/strong\u003e charges ₹ 5,000 admission ticket per visitor to its derby race-course, AND collects ₹ 10,00,000 licence fee from a bookmaker operating inside the turf club.\u003c/p\u003e\u003cp\u003e(3) \u003cstrong\u003ePrimeRealty Ltd.\u003c/strong\u003e constructs an RREP comprising 80% residential flats (40% affordable houses ≤ 60 sqm metro and ≤ ₹ 45 lakh; 40% luxury non-affordable flats) and 20% commercial office spaces (exceeding the 15% RREP threshold).\u003c/p\u003e\u003cp\u003e(4) A customs dispute arises on whether an automated optical sorting machine imported into India falls under Chapter 84 or Chapter 90 for determining the GST rate schedule under Notification No. 1/2017-CT(R).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T6_HARD_1",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Is AeroServe Airport Pvt. Ltd.'s contention in (1) regarding GST on PSF/UDF valid?",
+                              "question":  "Is AeroServe Airport Pvt. Ltd.\u0027s contention in (1) regarding GST on PSF/UDF valid?",
                               "options":  [
                                               "Yes, PSF/UDF are exempt airport fees",
                                               "No; AeroServe must discharge the GST to Government",
@@ -2912,7 +2912,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T6_HARD_2",
                               "chapter_name":  "Charge of GST",
-                              "question":  "What GST rate applies to Royal Turf Club Ltd.'s admission tickets (₹ 5,000) and bookmaker licensing fee (₹ 10,00,000) in (2)?",
+                              "question":  "What GST rate applies to Royal Turf Club Ltd.\u0027s admission tickets (₹ 5,000) and bookmaker licensing fee (₹ 10,00,000) in (2)?",
                               "options":  [
                                               "28% on both",
                                               "5% on admission and 18% on licensing",
@@ -2925,22 +2925,22 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T6_HARD_3",
                               "chapter_name":  "Charge of GST",
-                              "question":  "In (3), because commercial apartments constitute 20% (> 15%) of total carpet area in PrimeRealty's project, how do the 1%/5% without-ITC rates apply?",
+                              "question":  "In (3), because commercial apartments constitute 20% (\u003e 15%) of total carpet area in PrimeRealty\u0027s project, how do the 1%/5% without-ITC rates apply?",
                               "options":  [
                                               "Commercial spaces are exempt",
                                               "Entire project loses 1%/5% concessional rates",
                                               "Commercial spaces attract 1% rate",
-                                              "Affordable 1%; Luxury 5%; Commercial (>15%) outside 5% RREP"
+                                              "Affordable 1%; Luxury 5%; Commercial (\u003e15%) outside 5% RREP"
                                           ],
                               "answer":  3,
-                              "explanation":  "The 5% without-ITC rate for commercial apartments applies ONLY in an RREP where commercial carpet area is ≤ 15% of total carpet area. When commercial area is 20% (> 15%), it exceeds the RREP 15% cap and thus commercial offices do not get the 5% concessional rate."
+                              "explanation":  "The 5% without-ITC rate for commercial apartments applies ONLY in an RREP where commercial carpet area is ≤ 15% of total carpet area. When commercial area is 20% (\u003e 15%), it exceeds the RREP 15% cap and thus commercial offices do not get the 5% concessional rate."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T6_HARD_4",
                               "chapter_name":  "Charge of GST",
                               "question":  "In (4), which legal rules govern the resolution of whether the sorting machine falls under Chapter 84 or Chapter 90 for GST rate purposes?",
                               "options":  [
-                                              "Customs Tariff Act Interpretation Rules, Section & Chapter Notes",
+                                              "Customs Tariff Act Interpretation Rules, Section \u0026 Chapter Notes",
                                               "Trade parlance only, overriding Chapter Notes",
                                               "Chapter 99 UN CPC explanatory notes",
                                               "Accounting Standard AS-10 / Ind AS 16"
@@ -2968,9 +2968,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Composition Levy – Eligibility, Turnover Limits, Marginal Services & Ineligibilities (Sec 10(1), 10(2), 10(2A))",
+        "topic":  "Composition Levy – Eligibility, Turnover Limits, Marginal Services \u0026 Ineligibilities (Sec 10(1), 10(2), 10(2A))",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Five small enterprises approach you in April 2026 to check their eligibility to opt for the Composition Levy under section 10 of the CGST Act, 2017 for FY 2026-27:</p><p>(i) <strong>M/s Shillong Handicrafts</strong> (registered in Meghalaya) had an aggregate turnover of ₹ 82 lakh in FY 2025-26 from intra-State trading of bamboo crafts.</p><p>(ii) <strong>M/s Shimla Apples &amp; Spices</strong> (registered in Himachal Pradesh) had an aggregate turnover of ₹ 1.20 crore in FY 2025-26 from intra-State sale of goods.</p><p>(iii) <strong>M/s ChillFrost Industries</strong> (registered in Pune, Maharashtra) manufactures ice cream with an aggregate turnover of ₹ 60 lakh in FY 2025-26.</p><p>(iv) <strong>M/s StyleCut Salon</strong> (registered in Jaipur, Rajasthan) provides exclusively intra-State salon services with an aggregate turnover of ₹ 42 lakh in FY 2025-26.</p><p>(v) <strong>M/s Deccan Electronics</strong> (registered in Hyderabad, Telangana) trades in home appliances with FY 2025-26 turnover of ₹ 90 lakh and proposes to make an inter-State sale of ₹ 2 lakh to Bengaluru in FY 2026-27.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Five small enterprises approach you in April 2026 to check their eligibility to opt for the Composition Levy under section 10 of the CGST Act, 2017 for FY 2026-27:\u003c/p\u003e\u003cp\u003e(i) \u003cstrong\u003eM/s Shillong Handicrafts\u003c/strong\u003e (registered in Meghalaya) had an aggregate turnover of ₹ 82 lakh in FY 2025-26 from intra-State trading of bamboo crafts.\u003c/p\u003e\u003cp\u003e(ii) \u003cstrong\u003eM/s Shimla Apples \u0026amp; Spices\u003c/strong\u003e (registered in Himachal Pradesh) had an aggregate turnover of ₹ 1.20 crore in FY 2025-26 from intra-State sale of goods.\u003c/p\u003e\u003cp\u003e(iii) \u003cstrong\u003eM/s ChillFrost Industries\u003c/strong\u003e (registered in Pune, Maharashtra) manufactures ice cream with an aggregate turnover of ₹ 60 lakh in FY 2025-26.\u003c/p\u003e\u003cp\u003e(iv) \u003cstrong\u003eM/s StyleCut Salon\u003c/strong\u003e (registered in Jaipur, Rajasthan) provides exclusively intra-State salon services with an aggregate turnover of ₹ 42 lakh in FY 2025-26.\u003c/p\u003e\u003cp\u003e(v) \u003cstrong\u003eM/s Deccan Electronics\u003c/strong\u003e (registered in Hyderabad, Telangana) trades in home appliances with FY 2025-26 turnover of ₹ 90 lakh and proposes to make an inter-State sale of ₹ 2 lakh to Bengaluru in FY 2026-27.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T7_EASY_1",
@@ -2988,7 +2988,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T7_EASY_2",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Is M/s Shimla Apples &amp; Spices (Himachal Pradesh, preceding FY turnover ₹ 1.20 crore) eligible for Composition Levy u/s 10(1) in FY 2026-27?",
+                              "question":  "Is M/s Shimla Apples \u0026amp; Spices (Himachal Pradesh, preceding FY turnover ₹ 1.20 crore) eligible for Composition Levy u/s 10(1) in FY 2026-27?",
                               "options":  [
                                               "No, HP has a ₹ 75 lakh limit",
                                               "Only under section 10(2A)",
@@ -2996,7 +2996,7 @@ const pf1_21_130317 = [
                                               "Yes, HP turnover limit u/s 10(1) is ₹ 1.5 crore"
                                           ],
                               "answer":  3,
-                              "explanation":  "Notification No. 14/2019-CT explicitly retains the ₹ 1.5 crore limit for Assam, Himachal Pradesh, and Jammu & Kashmir (unlike the other 8 Special Category States at ₹ 75 lakh)."
+                              "explanation":  "Notification No. 14/2019-CT explicitly retains the ₹ 1.5 crore limit for Assam, Himachal Pradesh, and Jammu \u0026 Kashmir (unlike the other 8 Special Category States at ₹ 75 lakh)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T7_EASY_3",
@@ -3027,7 +3027,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T7_EASY_5",
                               "chapter_name":  "Charge of GST",
-                              "question":  "What happens to M/s Deccan Electronics' composition eligibility u/s 10(1) if it makes the ₹ 2 lakh inter-State outward sale to Bengaluru?",
+                              "question":  "What happens to M/s Deccan Electronics\u0027 composition eligibility u/s 10(1) if it makes the ₹ 2 lakh inter-State outward sale to Bengaluru?",
                               "options":  [
                                               "Disqualifies composition u/s 10(2)(c)",
                                               "Permitted if IGST is paid on ₹ 2 lakh",
@@ -3044,14 +3044,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Composition Levy – Eligibility, Turnover Limits, Marginal Services & Ineligibilities (Sec 10(1), 10(2), 10(2A))",
+        "topic":  "Composition Levy – Eligibility, Turnover Limits, Marginal Services \u0026 Ineligibilities (Sec 10(1), 10(2), 10(2A))",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> M/s Kaveri Appliances &amp; Cafe (PAN: AABPK9988L) operates two GST-registered units in Karnataka in FY 2025-26: Unit 1 (restaurant 'Kaveri Spice') had turnover of ₹ 95 lakh; Unit 2 (retail trading of kitchenware) had turnover of ₹ 45 lakh. Additionally, M/s Kaveri earned ₹ 22 lakh as interest on fixed deposits with State Bank of India and paid ₹ 4 lakh freight to an unregistered GTA (under RCM) in FY 2025-26.</p><p>In FY 2026-27, Unit 2 plans to start offering appliance repair services (other than restaurant service) estimated at ₹ 12 lakh in Karnataka, and Unit 1 wants to opt for composition u/s 10(1) while Unit 2 initially considered staying under regular scheme. Also, Unit 2 intends to procure ₹ 8 lakh of raw steel utensils inter-State from Tamil Nadu.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e M/s Kaveri Appliances \u0026amp; Cafe (PAN: AABPK9988L) operates two GST-registered units in Karnataka in FY 2025-26: Unit 1 (restaurant \u0027Kaveri Spice\u0027) had turnover of ₹ 95 lakh; Unit 2 (retail trading of kitchenware) had turnover of ₹ 45 lakh. Additionally, M/s Kaveri earned ₹ 22 lakh as interest on fixed deposits with State Bank of India and paid ₹ 4 lakh freight to an unregistered GTA (under RCM) in FY 2025-26.\u003c/p\u003e\u003cp\u003eIn FY 2026-27, Unit 2 plans to start offering appliance repair services (other than restaurant service) estimated at ₹ 12 lakh in Karnataka, and Unit 1 wants to opt for composition u/s 10(1) while Unit 2 initially considered staying under regular scheme. Also, Unit 2 intends to procure ₹ 8 lakh of raw steel utensils inter-State from Tamil Nadu.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T7_MED_1",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Compute M/s Kaveri's 'aggregate turnover' for FY 2025-26 to check composition eligibility u/s 10(1) for FY 2026-27:",
+                              "question":  "Compute M/s Kaveri\u0027s \u0027aggregate turnover\u0027 for FY 2025-26 to check composition eligibility u/s 10(1) for FY 2026-27:",
                               "options":  [
                                               "₹ 166 lakh",
                                               "₹ 144 lakh",
@@ -3090,7 +3090,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T7_MED_4",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Does Unit 2's plan to purchase ₹ 8 lakh of steel utensils inter-State from Tamil Nadu disqualify M/s Kaveri from the composition scheme?",
+                              "question":  "Does Unit 2\u0027s plan to purchase ₹ 8 lakh of steel utensils inter-State from Tamil Nadu disqualify M/s Kaveri from the composition scheme?",
                               "options":  [
                                               "No, only inter-State outward supplies are barred",
                                               "Yes, all inter-State transactions are barred",
@@ -3120,32 +3120,32 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Composition Levy – Eligibility, Turnover Limits, Marginal Services & Ineligibilities (Sec 10(1), 10(2), 10(2A))",
+        "topic":  "Composition Levy – Eligibility, Turnover Limits, Marginal Services \u0026 Ineligibilities (Sec 10(1), 10(2), 10(2A))",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Evaluate four tricky multi-State &amp; multi-activity cases for FY 2026-27 composition eligibility:</p><p>(1) <strong>M/s Heritage Bricks &amp; Tiles</strong> operates in Assam with preceding FY turnover of ₹ 1.10 crore from trading cement (₹ 70 lakh) and manufacturing fly ash blocks (₹ 40 lakh).</p><p>(2) <strong>M/s QuickBite &amp; Delivery</strong> runs a restaurant in Delhi (FY 2025-26 turnover ₹ 40 lakh). In FY 2026-27, it plans to list on <strong>Zomato/Swiggy (an ECO required to collect TCS u/s 52 / pay tax u/s 9(5))</strong> for online restaurant food orders, AND also deliver groceries through another local app.</p><p>(3) <strong>M/s Vaidya Clinic &amp; Pharmacy</strong> (Uttarakhand) had FY 2025-26 turnover of ₹ 48 lakh (₹ 28 lakh exempt healthcare services + ₹ 20 lakh taxable medicine trading) plus ₹ 10 lakh bank FD interest.</p><p>(4) <strong>M/s Crafty Artisans</strong> (a casual taxable person registered for a 20-day exhibition in Mumbai) has zero preceding FY turnover and seeks composition u/s 10(2A).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Evaluate four tricky multi-State \u0026amp; multi-activity cases for FY 2026-27 composition eligibility:\u003c/p\u003e\u003cp\u003e(1) \u003cstrong\u003eM/s Heritage Bricks \u0026amp; Tiles\u003c/strong\u003e operates in Assam with preceding FY turnover of ₹ 1.10 crore from trading cement (₹ 70 lakh) and manufacturing fly ash blocks (₹ 40 lakh).\u003c/p\u003e\u003cp\u003e(2) \u003cstrong\u003eM/s QuickBite \u0026amp; Delivery\u003c/strong\u003e runs a restaurant in Delhi (FY 2025-26 turnover ₹ 40 lakh). In FY 2026-27, it plans to list on \u003cstrong\u003eZomato/Swiggy (an ECO required to collect TCS u/s 52 / pay tax u/s 9(5))\u003c/strong\u003e for online restaurant food orders, AND also deliver groceries through another local app.\u003c/p\u003e\u003cp\u003e(3) \u003cstrong\u003eM/s Vaidya Clinic \u0026amp; Pharmacy\u003c/strong\u003e (Uttarakhand) had FY 2025-26 turnover of ₹ 48 lakh (₹ 28 lakh exempt healthcare services + ₹ 20 lakh taxable medicine trading) plus ₹ 10 lakh bank FD interest.\u003c/p\u003e\u003cp\u003e(4) \u003cstrong\u003eM/s Crafty Artisans\u003c/strong\u003e (a casual taxable person registered for a 20-day exhibition in Mumbai) has zero preceding FY turnover and seeks composition u/s 10(2A).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T7_HARD_1",
                               "chapter_name":  "Charge of GST",
-                              "question":  "In (1), is M/s Heritage Bricks &amp; Tiles eligible for composition scheme u/s 10(1) in Assam?",
+                              "question":  "In (1), is M/s Heritage Bricks \u0026amp; Tiles eligible for composition scheme u/s 10(1) in Assam?",
                               "options":  [
                                               "No, fly ash blocks are notified barred goods u/s 10(2)(e)",
                                               "No, Assam limit is ₹ 75 lakh",
                                               "Yes, if 1% is paid on fly ash blocks",
-                                              "Yes, ₹ 1.10 crore < ₹ 1.5 crore limit in Assam"
+                                              "Yes, ₹ 1.10 crore \u003c ₹ 1.5 crore limit in Assam"
                                           ],
                               "answer":  0,
-                              "explanation":  "Even though Assam's turnover threshold is ₹ 1.5 crore, Notification No. 14/2019-CT u/s 10(2)(e) bars manufacturers of fly ash bricks, fly ash aggregate, fly ash blocks, bricks of fossil meals, building bricks, and earthen/roofing tiles from composition scheme."
+                              "explanation":  "Even though Assam\u0027s turnover threshold is ₹ 1.5 crore, Notification No. 14/2019-CT u/s 10(2)(e) bars manufacturers of fly ash bricks, fly ash aggregate, fly ash blocks, bricks of fossil meals, building bricks, and earthen/roofing tiles from composition scheme."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T7_HARD_2",
                               "chapter_name":  "Charge of GST",
-                              "question":  "In (3), can M/s Vaidya Clinic &amp; Pharmacy (Uttarakhand: ₹ 28L healthcare services + ₹ 20L medicine trading + ₹ 10L FD interest) opt for Composition Scheme u/s 10(1) or u/s 10(2A) in FY 2026-27?",
+                              "question":  "In (3), can M/s Vaidya Clinic \u0026amp; Pharmacy (Uttarakhand: ₹ 28L healthcare services + ₹ 20L medicine trading + ₹ 10L FD interest) opt for Composition Scheme u/s 10(1) or u/s 10(2A) in FY 2026-27?",
                               "options":  [
-                                              "Ineligible for both (₹ 58L > ₹ 50L)",
-                                              "Eligible u/s 10(1) (₹ 48L < ₹ 75L)",
+                                              "Ineligible for both (₹ 58L \u003e ₹ 50L)",
+                                              "Eligible u/s 10(1) (₹ 48L \u003c ₹ 75L)",
                                               "Ineligible for both due to healthcare",
-                                              "Ineligible u/s 10(1); eligible u/s 10(2A) (₹ 48L <= ₹ 50L)"
+                                              "Ineligible u/s 10(1); eligible u/s 10(2A) (₹ 48L \u003c= ₹ 50L)"
                                           ],
                               "answer":  3,
                               "explanation":  "1) Under 10(1), marginal non-restaurant services cap is max(10% of ₹ 48L, ₹ 5L) = ₹ 5 lakh; since healthcare services are ₹ 28L, 10(1) is unavailable. 2) Under 10(2A), aggregate turnover u/s 2(6) + Expl 1 excludes ₹ 10L FD interest, leaving ₹ 48L ≤ ₹ 50L! Hence eligible u/s 10(2A) (note: at 6% on turnover in State including exempt healthcare!)."
@@ -3156,7 +3156,7 @@ const pf1_21_130317 = [
                               "question":  "In (4), can M/s Crafty Artisans (Casual Taxable Person) opt for Composition Levy u/s 10(2A) given zero preceding FY turnover?",
                               "options":  [
                                               "Yes, for intra-State exhibitions",
-                                              "Yes, zero <= ₹ 50 lakh",
+                                              "Yes, zero \u003c= ₹ 50 lakh",
                                               "No, CTP and NRTP are expressly barred",
                                               "Allowed upon ₹ 5 lakh security deposit"
                                           ],
@@ -3183,7 +3183,7 @@ const pf1_21_130317 = [
                               "options":  [
                                               "₹ 5.0 lakh",
                                               "₹ 7.0 lakh (10% of ₹ 70 lakh, excluding FD interest)",
-                                              "Ineligible because ₹ 6 lakh &gt; ₹ 5 lakh",
+                                              "Ineligible because ₹ 6 lakh \u0026gt; ₹ 5 lakh",
                                               "₹ 8.5 lakh (10% of ₹ 85 lakh)"
                                           ],
                               "answer":  1,
@@ -3196,9 +3196,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Composition Tax Rates, Turnover in State, Opting, Withdrawal & Penalty (Sec 10(3)–10(5), Rules 3–7)",
+        "topic":  "Composition Tax Rates, Turnover in State, Opting, Withdrawal \u0026 Penalty (Sec 10(3)–10(5), Rules 3–7)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> M/s Sunrise Enterprises (registered in Gujarat under Composition Scheme u/s 10(1)) furnishes the following intra-State turnover details for Q1 (April–June 2026) of FY 2026-27 (all amounts exclusive of taxes):</p><p>(i) Taxable supply of goods within Gujarat: ₹ 20,00,000</p><p>(ii) Exempt supply of goods (exempted by notification) within Gujarat: ₹ 10,00,000</p><p>(iii) Bank FD interest earned: ₹ 1,50,000</p><p>(iv) Inward GTA service availed (GTA did not opt for forward charge; rate 5%): ₹ 2,00,000</p><p>M/s Sunrise seeks your computation under two alternative business profiles (Manufacturer vs Trader), along with procedural compliance rules.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e M/s Sunrise Enterprises (registered in Gujarat under Composition Scheme u/s 10(1)) furnishes the following intra-State turnover details for Q1 (April–June 2026) of FY 2026-27 (all amounts exclusive of taxes):\u003c/p\u003e\u003cp\u003e(i) Taxable supply of goods within Gujarat: ₹ 20,00,000\u003c/p\u003e\u003cp\u003e(ii) Exempt supply of goods (exempted by notification) within Gujarat: ₹ 10,00,000\u003c/p\u003e\u003cp\u003e(iii) Bank FD interest earned: ₹ 1,50,000\u003c/p\u003e\u003cp\u003e(iv) Inward GTA service availed (GTA did not opt for forward charge; rate 5%): ₹ 2,00,000\u003c/p\u003e\u003cp\u003eM/s Sunrise seeks your computation under two alternative business profiles (Manufacturer vs Trader), along with procedural compliance rules.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_EASY_1",
@@ -3211,7 +3211,7 @@ const pf1_21_130317 = [
                                               "₹ 31,500"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under Rule 7, a composition manufacturer pays 1% (0.5% CGST + 0.5% SGST) on 'turnover in the State' (which includes BOTH taxable and exempt goods = ₹ 20L + ₹ 10L = ₹ 30L), while excluding FD interest (Expl 2 to Sec 10) and inward RCM supplies (Sec 2(112))."
+                              "explanation":  "Under Rule 7, a composition manufacturer pays 1% (0.5% CGST + 0.5% SGST) on \u0027turnover in the State\u0027 (which includes BOTH taxable and exempt goods = ₹ 20L + ₹ 10L = ₹ 30L), while excluding FD interest (Expl 2 to Sec 10) and inward RCM supplies (Sec 2(112))."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_EASY_2",
@@ -3224,7 +3224,7 @@ const pf1_21_130317 = [
                                               "₹ 20,000"
                                           ],
                               "answer":  3,
-                              "explanation":  "Under Rule 7 S.No. 3, 'any other supplier' (e.g., trader) pays 1% (0.5% CGST + 0.5% SGST) strictly on 'turnover of TAXABLE supplies of goods & services in the State' — hence exempt goods of ₹ 10 lakh are excluded, giving 1% of ₹ 20,00,000 = ₹ 20,000!"
+                              "explanation":  "Under Rule 7 S.No. 3, \u0027any other supplier\u0027 (e.g., trader) pays 1% (0.5% CGST + 0.5% SGST) strictly on \u0027turnover of TAXABLE supplies of goods \u0026 services in the State\u0027 — hence exempt goods of ₹ 10 lakh are excluded, giving 1% of ₹ 20,00,000 = ₹ 20,000!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_EASY_3",
@@ -3237,7 +3237,7 @@ const pf1_21_130317 = [
                                               "Exempt for composition dealers"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under section 10(1) ('subject to the provisions of sub-sections (3) and (4) of section 9') and Rule 5, a composition taxpayer must discharge RCM on inward supplies at regular RCM rates (here 5% on ₹ 2L = ₹ 10,000) without availing ITC."
+                              "explanation":  "Under section 10(1) (\u0027subject to the provisions of sub-sections (3) and (4) of section 9\u0027) and Rule 5, a composition taxpayer must discharge RCM on inward supplies at regular RCM rates (here 5% on ₹ 2L = ₹ 10,000) without availing ITC."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_EASY_4",
@@ -3250,7 +3250,7 @@ const pf1_21_130317 = [
                                               "Delivery Challan"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under section 10(4) read with Rule 5, a composition supplier cannot collect tax, must issue a Bill of Supply (not Tax Invoice), and must mention 'composition taxable person, not eligible to collect tax on supplies' at the top of the Bill of Supply."
+                              "explanation":  "Under section 10(4) read with Rule 5, a composition supplier cannot collect tax, must issue a Bill of Supply (not Tax Invoice), and must mention \u0027composition taxable person, not eligible to collect tax on supplies\u0027 at the top of the Bill of Supply."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_EASY_5",
@@ -3272,14 +3272,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Composition Tax Rates, Turnover in State, Opting, Withdrawal & Penalty (Sec 10(3)–10(5), Rules 3–7)",
+        "topic":  "Composition Tax Rates, Turnover in State, Opting, Withdrawal \u0026 Penalty (Sec 10(3)–10(5), Rules 3–7)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Miss Priya commenced an intra-State interior architecture consultancy in Bengaluru (Karnataka) on 1st April 2026. Her quarterly taxable turnovers for FY 2026-27 are:</p><p>&bull; April–June 2026: ₹ 20,00,000 (she becomes liable for registration u/s 22 on crossing ₹ 20 lakh on 30th June, applies within time, and opts for Composition Scheme u/s 10(2A) effective from registration date 1st July 2026)</p><p>&bull; July–September 2026: ₹ 30,00,000 (reaches ₹ 50,00,000 cumulative on 30th September 2026)</p><p>&bull; October–December 2026: ₹ 25,00,000</p><p>Separately, <strong>M/s Metro Bakers</strong> (existing regular taxpayer in Delhi) wants to switch to Composition Scheme u/s 10(1) from FY 2027-28.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Miss Priya commenced an intra-State interior architecture consultancy in Bengaluru (Karnataka) on 1st April 2026. Her quarterly taxable turnovers for FY 2026-27 are:\u003c/p\u003e\u003cp\u003e\u0026bull; April–June 2026: ₹ 20,00,000 (she becomes liable for registration u/s 22 on crossing ₹ 20 lakh on 30th June, applies within time, and opts for Composition Scheme u/s 10(2A) effective from registration date 1st July 2026)\u003c/p\u003e\u003cp\u003e\u0026bull; July–September 2026: ₹ 30,00,000 (reaches ₹ 50,00,000 cumulative on 30th September 2026)\u003c/p\u003e\u003cp\u003e\u0026bull; October–December 2026: ₹ 25,00,000\u003c/p\u003e\u003cp\u003eSeparately, \u003cstrong\u003eM/s Metro Bakers\u003c/strong\u003e (existing regular taxpayer in Delhi) wants to switch to Composition Scheme u/s 10(1) from FY 2027-28.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_MED_1",
                               "chapter_name":  "Charge of GST",
-                              "question":  "What is Miss Priya's GST liability for Q1 (April–June 2026) and Q2 (July–September 2026)?",
+                              "question":  "What is Miss Priya\u0027s GST liability for Q1 (April–June 2026) and Q2 (July–September 2026)?",
                               "options":  [
                                               "Q1: Nil; Q2: ₹ 5,40,000",
                                               "Q1: Nil; Q2: ₹ 3,00,000",
@@ -3287,12 +3287,12 @@ const pf1_21_130317 = [
                                               "Q1: Nil; Q2: ₹ 1,80,000"
                                           ],
                               "answer":  3,
-                              "explanation":  "Under Explanation 2 to section 10, 'turnover in State' for paying composition tax EXCLUDES supplies from 1st April up to the date the person becomes liable for registration (₹ 20 lakh of Q1). Thus Q1 tax = Nil, and Q2 tax = 6% of ₹ 30 lakh = ₹ 1,80,000 (CGST ₹ 90,000 + SGST ₹ 90,000)."
+                              "explanation":  "Under Explanation 2 to section 10, \u0027turnover in State\u0027 for paying composition tax EXCLUDES supplies from 1st April up to the date the person becomes liable for registration (₹ 20 lakh of Q1). Thus Q1 tax = Nil, and Q2 tax = 6% of ₹ 30 lakh = ₹ 1,80,000 (CGST ₹ 90,000 + SGST ₹ 90,000)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_MED_2",
                               "chapter_name":  "Charge of GST",
-                              "question":  "What is Miss Priya's GST liability for Q3 (October–December 2026, ₹ 25,00,000) assuming normal GST rate is 18%?",
+                              "question":  "What is Miss Priya\u0027s GST liability for Q3 (October–December 2026, ₹ 25,00,000) assuming normal GST rate is 18%?",
                               "options":  [
                                               "Nil",
                                               "₹ 25,000",
@@ -3313,7 +3313,7 @@ const pf1_21_130317 = [
                                               "Within 30 days after 1st April 2027; 90 days"
                                           ],
                               "answer":  2,
-                              "explanation":  "Under Rules 3 & 4, a registered person opting for composition must file intimation electronically on the GST Common Portal PRIOR to the commencement of the relevant FY (effective from 1st April), and furnish the statement u/r 44(4) within 60 days from commencement of the relevant FY."
+                              "explanation":  "Under Rules 3 \u0026 4, a registered person opting for composition must file intimation electronically on the GST Common Portal PRIOR to the commencement of the relevant FY (effective from 1st April), and furnish the statement u/r 44(4) within 60 days from commencement of the relevant FY."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_MED_4",
@@ -3348,14 +3348,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Charge of GST"
                          ],
-        "topic":  "Composition Tax Rates, Turnover in State, Opting, Withdrawal & Penalty (Sec 10(3)–10(5), Rules 3–7)",
+        "topic":  "Composition Tax Rates, Turnover in State, Opting, Withdrawal \u0026 Penalty (Sec 10(3)–10(5), Rules 3–7)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> M/s Kalyan Traders, a partnership firm in Nagpur (Maharashtra), is a wholesaler registered under Composition Scheme u/s 10(1) dealing in taxable Product X (GST rate 18%) and exempt Product Y (exempted by notification). All amounts are exclusive of taxes:</p><p>&bull; Q1 (April–June 2026): Product X = ₹ 62,00,000; Product Y = ₹ 18,00,000</p><p>&bull; Q2 (July–September 2026): Product X = ₹ 48,00,000; Product Y = ₹ 17,00,000</p><p>&bull; October 2026 bill book extract: Bill 101 (1st Oct): X ₹ 2,50,000, Y ₹ 50,000; Bill 102 (2nd Oct): X ₹ 1,20,000, Y ₹ 80,000; Bill 103 (3rd Oct): X ₹ 1,00,000, Y ₹ 50,000.</p><p>Additionally, M/s Kalyan Traders paid ₹ 20,000 freight on the 10th day of EACH month (April to October) to an unregistered GTA (5% RCM) for goods transported between the 12th and 18th of each month. Also, it rented a commercial shop from an unregistered individual landlord for ₹ 25,000/month throughout April–October.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e M/s Kalyan Traders, a partnership firm in Nagpur (Maharashtra), is a wholesaler registered under Composition Scheme u/s 10(1) dealing in taxable Product X (GST rate 18%) and exempt Product Y (exempted by notification). All amounts are exclusive of taxes:\u003c/p\u003e\u003cp\u003e\u0026bull; Q1 (April–June 2026): Product X = ₹ 62,00,000; Product Y = ₹ 18,00,000\u003c/p\u003e\u003cp\u003e\u0026bull; Q2 (July–September 2026): Product X = ₹ 48,00,000; Product Y = ₹ 17,00,000\u003c/p\u003e\u003cp\u003e\u0026bull; October 2026 bill book extract: Bill 101 (1st Oct): X ₹ 2,50,000, Y ₹ 50,000; Bill 102 (2nd Oct): X ₹ 1,20,000, Y ₹ 80,000; Bill 103 (3rd Oct): X ₹ 1,00,000, Y ₹ 50,000.\u003c/p\u003e\u003cp\u003eAdditionally, M/s Kalyan Traders paid ₹ 20,000 freight on the 10th day of EACH month (April to October) to an unregistered GTA (5% RCM) for goods transported between the 12th and 18th of each month. Also, it rented a commercial shop from an unregistered individual landlord for ₹ 25,000/month throughout April–October.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_HARD_1",
                               "chapter_name":  "Charge of GST",
-                              "question":  "On which exact date does M/s Kalyan Traders' Composition Scheme u/s 10(1) lapse during October 2026?",
+                              "question":  "On which exact date does M/s Kalyan Traders\u0027 Composition Scheme u/s 10(1) lapse during October 2026?",
                               "options":  [
                                               "Does not lapse in October",
                                               "2nd October 2026",
@@ -3368,7 +3368,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_HARD_2",
                               "chapter_name":  "Charge of GST",
-                              "question":  "Compute M/s Kalyan Traders' total outward composition tax (CGST + SGST @ 1%) for the composition period (1st April to 2nd October 2026):",
+                              "question":  "Compute M/s Kalyan Traders\u0027 total outward composition tax (CGST + SGST @ 1%) for the composition period (1st April to 2nd October 2026):",
                               "options":  [
                                               "₹ 1,50,000",
                                               "₹ 1,13,700",
@@ -3389,12 +3389,12 @@ const pf1_21_130317 = [
                                               "Regular scheme (paid after lapse on 3rd Oct)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Exactly like ICAI Study Material Q6 (B & D Company): GTA payments for April–September (6 months × ₹ 20,000 = ₹ 1,20,000 @ 5% = ₹ 6,000 RCM) fall in the composition quarters, whereas the 10th October payment (after lapse on 3rd Oct) is assessed under the regular scheme (where Kalyan Traders can also evaluate ITC!)."
+                              "explanation":  "Exactly like ICAI Study Material Q6 (B \u0026 D Company): GTA payments for April–September (6 months × ₹ 20,000 = ₹ 1,20,000 @ 5% = ₹ 6,000 RCM) fall in the composition quarters, whereas the 10th October payment (after lapse on 3rd Oct) is assessed under the regular scheme (where Kalyan Traders can also evaluate ITC!)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_HARD_4",
                               "chapter_name":  "Charge of GST",
-                              "question":  "What is M/s Kalyan Traders' RCM liability under Entry 5AB on the ₹ 25,000/month commercial shop rent paid to the unregistered landlord during April–September vs October 2026?",
+                              "question":  "What is M/s Kalyan Traders\u0027 RCM liability under Entry 5AB on the ₹ 25,000/month commercial shop rent paid to the unregistered landlord during April–September vs October 2026?",
                               "options":  [
                                               "Nil for all 7 months",
                                               "1% RCM for April–September",
@@ -3402,7 +3402,7 @@ const pf1_21_130317 = [
                                               "18% RCM for all 7 months"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 5AB excludes 'a person who has opted to pay tax under composition levy'. During April–September (and up to 2nd October), Kalyan Traders is a composition supplier -> NO Entry 5AB RCM. Once it shifts to the regular scheme on 3rd October, Entry 5AB triggers on rent for regular-scheme periods!"
+                              "explanation":  "Entry 5AB excludes \u0027a person who has opted to pay tax under composition levy\u0027. During April–September (and up to 2nd October), Kalyan Traders is a composition supplier -\u003e NO Entry 5AB RCM. Once it shifts to the regular scheme on 3rd October, Entry 5AB triggers on rent for regular-scheme periods!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH02_T8_HARD_5",
@@ -3424,9 +3424,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Place of Supply of Domestic, Imported & Exported Goods (Sec 10 & Sec 11 IGST)",
+        "topic":  "Place of Supply of Domestic, Imported \u0026 Exported Goods (Sec 10 \u0026 Sec 11 IGST)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Zenith Appliances Ltd. (registered in Pune, Maharashtra) carries out the following supply of goods during June 2026:</p><p>(i) Sells 20 commercial refrigerators to Metro Foods Pvt. Ltd. (registered in Ahmedabad, Gujarat) and arranges lorry transport from Pune to Metro Foods' Ahmedabad warehouse.</p><p>(ii) Leases a heavy packaging machine earlier located at its client's factory in Noida (Uttar Pradesh) and subsequently sells the machine to that client on an 'as is where is' basis without any physical movement.</p><p>(iii) Sells and installs a centralized air-conditioning chiller plant at the new factory of Alpha Pharma Ltd. (registered in Mumbai) located in Baddi (Himachal Pradesh).</p><p>(iv) Imports precision CNC controllers from Japan for its Pune manufacturing plant.</p><p>(v) Exports 100 industrial ovens from Pune to a distributor in Dubai, UAE.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Zenith Appliances Ltd. (registered in Pune, Maharashtra) carries out the following supply of goods during June 2026:\u003c/p\u003e\u003cp\u003e(i) Sells 20 commercial refrigerators to Metro Foods Pvt. Ltd. (registered in Ahmedabad, Gujarat) and arranges lorry transport from Pune to Metro Foods\u0027 Ahmedabad warehouse.\u003c/p\u003e\u003cp\u003e(ii) Leases a heavy packaging machine earlier located at its client\u0027s factory in Noida (Uttar Pradesh) and subsequently sells the machine to that client on an \u0027as is where is\u0027 basis without any physical movement.\u003c/p\u003e\u003cp\u003e(iii) Sells and installs a centralized air-conditioning chiller plant at the new factory of Alpha Pharma Ltd. (registered in Mumbai) located in Baddi (Himachal Pradesh).\u003c/p\u003e\u003cp\u003e(iv) Imports precision CNC controllers from Japan for its Pune manufacturing plant.\u003c/p\u003e\u003cp\u003e(v) Exports 100 industrial ovens from Pune to a distributor in Dubai, UAE.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T1_EASY_1",
@@ -3444,7 +3444,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T1_EASY_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 10(1)(c), what is the place of supply for the leased packaging machine sold on 'as is where is' basis in transaction (ii)?",
+                              "question":  "Under section 10(1)(c), what is the place of supply for the leased packaging machine sold on \u0027as is where is\u0027 basis in transaction (ii)?",
                               "options":  [
                                               "Noida, Uttar Pradesh",
                                               "Pune, Maharashtra",
@@ -3500,14 +3500,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Place of Supply of Domestic, Imported & Exported Goods (Sec 10 & Sec 11 IGST)",
+        "topic":  "Place of Supply of Domestic, Imported \u0026 Exported Goods (Sec 10 \u0026 Sec 11 IGST)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine the following domestic goods supply scenarios during July 2026:</p><p>(a) <strong>Asha Machinery</strong> (registered in Kota, Rajasthan) receives an order from <strong>Deep Traders</strong> (registered in Jalandhar, Punjab) for 100 sewing machines with an instruction to ship them directly to Deep Traders' buyer, <strong>Jyoti Sons</strong> (registered in Patiala, Punjab). Asha dispatches the lorry from Kota directly to Patiala.</p><p>(b) <strong>Mr. Arjun</strong> (an unregistered resident of Surat, Gujarat) places an order on an e-commerce website for a laptop worth ₹ 75,000, entering his <em>billing address</em> as Surat (Gujarat) but requesting delivery at his sister's house in Mumbai (Maharashtra); the seller (registered in Bengaluru, Karnataka) records the delivery address on the invoice.</p><p>(c) <strong>Mr. Rohan</strong> (an unregistered walk-in tourist from Jaipur) purchases an expensive wristwatch worth ₹ 38,000 over the counter at a watch showroom in New Delhi; the showroom omits the buyer's address/State from the cash-memo invoice.</p><p>(d) <strong>Mr. Kabir</strong> boards the Rajdhani Express train at New Delhi for Mumbai and during the halt near Vadodara (Gujarat) sells packaged gift boxes (which he took on board at New Delhi) to a co-passenger.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine the following domestic goods supply scenarios during July 2026:\u003c/p\u003e\u003cp\u003e(a) \u003cstrong\u003eAsha Machinery\u003c/strong\u003e (registered in Kota, Rajasthan) receives an order from \u003cstrong\u003eDeep Traders\u003c/strong\u003e (registered in Jalandhar, Punjab) for 100 sewing machines with an instruction to ship them directly to Deep Traders\u0027 buyer, \u003cstrong\u003eJyoti Sons\u003c/strong\u003e (registered in Patiala, Punjab). Asha dispatches the lorry from Kota directly to Patiala.\u003c/p\u003e\u003cp\u003e(b) \u003cstrong\u003eMr. Arjun\u003c/strong\u003e (an unregistered resident of Surat, Gujarat) places an order on an e-commerce website for a laptop worth ₹ 75,000, entering his \u003cem\u003ebilling address\u003c/em\u003e as Surat (Gujarat) but requesting delivery at his sister\u0027s house in Mumbai (Maharashtra); the seller (registered in Bengaluru, Karnataka) records the delivery address on the invoice.\u003c/p\u003e\u003cp\u003e(c) \u003cstrong\u003eMr. Rohan\u003c/strong\u003e (an unregistered walk-in tourist from Jaipur) purchases an expensive wristwatch worth ₹ 38,000 over the counter at a watch showroom in New Delhi; the showroom omits the buyer\u0027s address/State from the cash-memo invoice.\u003c/p\u003e\u003cp\u003e(d) \u003cstrong\u003eMr. Kabir\u003c/strong\u003e boards the Rajdhani Express train at New Delhi for Mumbai and during the halt near Vadodara (Gujarat) sells packaged gift boxes (which he took on board at New Delhi) to a co-passenger.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T1_MED_1",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In the tripartite 'bill to ship to' transaction (a), what are the places of supply for (1) Asha Enterprises to Deep Traders, and (2) Deep Traders to Jyoti Sons?",
+                              "question":  "In the tripartite \u0027bill to ship to\u0027 transaction (a), what are the places of supply for (1) Asha Enterprises to Deep Traders, and (2) Deep Traders to Jyoti Sons?",
                               "options":  [
                                               "(1) Jalandhar; (2) Patiala",
                                               "(1) Patiala; (2) Patiala",
@@ -3515,12 +3515,12 @@ const pf1_21_130317 = [
                                               "(1) Patiala; (2) Jalandhar"
                                           ],
                               "answer":  0,
-                              "explanation":  "First limb (Asha to Deep Traders) is governed by section 10(1)(b): POS is the principal place of business of the third person (Jalandhar, Punjab -> IGST from Kota). Second limb (Deep Traders to Jyoti Sons) is governed by section 10(1)(a): POS is where movement terminates for delivery (Patiala, Punjab -> CGST+SGST within Punjab)."
+                              "explanation":  "First limb (Asha to Deep Traders) is governed by section 10(1)(b): POS is the principal place of business of the third person (Jalandhar, Punjab -\u003e IGST from Kota). Second limb (Deep Traders to Jyoti Sons) is governed by section 10(1)(a): POS is where movement terminates for delivery (Patiala, Punjab -\u003e CGST+SGST within Punjab)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T1_MED_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "What is the place of supply for Mr. Arjun's laptop purchase in (b)?",
+                              "question":  "What is the place of supply for Mr. Arjun\u0027s laptop purchase in (b)?",
                               "options":  [
                                               "Surat, Gujarat",
                                               "Either Gujarat or Maharashtra",
@@ -3533,12 +3533,12 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T1_MED_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "What is the place of supply for Mr. Rohan's over-the-counter wristwatch purchase in (c) under section 10(1)(ca)?",
+                              "question":  "What is the place of supply for Mr. Rohan\u0027s over-the-counter wristwatch purchase in (c) under section 10(1)(ca)?",
                               "options":  [
                                               "Jaipur, Rajasthan",
                                               "New Delhi",
                                               "Exempt below ₹ 50,000",
-                                              "Mr. Rohan's Aadhaar address"
+                                              "Mr. Rohan\u0027s Aadhaar address"
                                           ],
                               "answer":  1,
                               "explanation":  "Under section 10(1)(ca), where supply of goods is made to an unregistered person and the address (or State name) of the recipient is NOT recorded in the invoice, the place of supply is the location of the supplier (New Delhi)."
@@ -3559,7 +3559,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T1_MED_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "For section 10(1)(ca) to treat the unregistered recipient's location as the place of supply, what minimum detail on the invoice suffices per the Explanation to section 10(1)(ca)?",
+                              "question":  "For section 10(1)(ca) to treat the unregistered recipient\u0027s location as the place of supply, what minimum detail on the invoice suffices per the Explanation to section 10(1)(ca)?",
                               "options":  [
                                               "Mobile number with STD code",
                                               "Name of the State of unregistered recipient",
@@ -3576,27 +3576,27 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Place of Supply of Domestic, Imported & Exported Goods (Sec 10 & Sec 11 IGST)",
+        "topic":  "Place of Supply of Domestic, Imported \u0026 Exported Goods (Sec 10 \u0026 Sec 11 IGST)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Analyse four complex domestic and cross-border goods transactions during August 2026:</p><p>(1) <strong>Apex Steel Ltd.</strong> (Mumbai, Maharashtra) contracts to sell 50 tonnes of steel coils to <strong>Bajaj Infra Ltd.</strong> (registered in Mumbai) for delivery at Bajaj Infra's Delhi depot. While the truck is mid-way in Madhya Pradesh, Bajaj Infra sells the coils in transit by endorsing the lorry receipt (document of title) to <strong>Verma Builders</strong> (registered in Jaipur, Rajasthan) and directs the truck directly to Jaipur.</p><p>(2) <strong>Vortex Engineering</strong> (Pune, Maharashtra) purchases a heavy CNC press from <strong>Mehta Tools</strong> (Pune, Maharashtra) on ex-factory terms; Vortex hires its own crane/transporter to move the machine to Vortex's branch in Chennai (Tamil Nadu), where it is merely bolted to the shop floor without on-site assembly contract.</p><p>(3) <strong>KTS Builders</strong> (Gurugram, Haryana) sells a newly constructed commercial building in Gurugram to <strong>XZ Ltd.</strong> (registered in Mumbai) and enters into a <em>separate</em> contract to sell pre-installed modular workstations and fixtures inside that building for ₹ 24,00,000.</p><p>(4) <strong>Metro Air Caterers</strong> (registered in Delhi) loads meal trays onto a Delhi–Chennai–Bengaluru flight at Delhi, and loads additional snack boxes at Chennai halt; both trays and snack boxes are sold to passengers during the Chennai–Bengaluru leg.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Analyse four complex domestic and cross-border goods transactions during August 2026:\u003c/p\u003e\u003cp\u003e(1) \u003cstrong\u003eApex Steel Ltd.\u003c/strong\u003e (Mumbai, Maharashtra) contracts to sell 50 tonnes of steel coils to \u003cstrong\u003eBajaj Infra Ltd.\u003c/strong\u003e (registered in Mumbai) for delivery at Bajaj Infra\u0027s Delhi depot. While the truck is mid-way in Madhya Pradesh, Bajaj Infra sells the coils in transit by endorsing the lorry receipt (document of title) to \u003cstrong\u003eVerma Builders\u003c/strong\u003e (registered in Jaipur, Rajasthan) and directs the truck directly to Jaipur.\u003c/p\u003e\u003cp\u003e(2) \u003cstrong\u003eVortex Engineering\u003c/strong\u003e (Pune, Maharashtra) purchases a heavy CNC press from \u003cstrong\u003eMehta Tools\u003c/strong\u003e (Pune, Maharashtra) on ex-factory terms; Vortex hires its own crane/transporter to move the machine to Vortex\u0027s branch in Chennai (Tamil Nadu), where it is merely bolted to the shop floor without on-site assembly contract.\u003c/p\u003e\u003cp\u003e(3) \u003cstrong\u003eKTS Builders\u003c/strong\u003e (Gurugram, Haryana) sells a newly constructed commercial building in Gurugram to \u003cstrong\u003eXZ Ltd.\u003c/strong\u003e (registered in Mumbai) and enters into a \u003cem\u003eseparate\u003c/em\u003e contract to sell pre-installed modular workstations and fixtures inside that building for ₹ 24,00,000.\u003c/p\u003e\u003cp\u003e(4) \u003cstrong\u003eMetro Air Caterers\u003c/strong\u003e (registered in Delhi) loads meal trays onto a Delhi–Chennai–Bengaluru flight at Delhi, and loads additional snack boxes at Chennai halt; both trays and snack boxes are sold to passengers during the Chennai–Bengaluru leg.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T1_HARD_1",
                               "chapter_name":  "Place of Supply",
                               "question":  "In (1), determine the Place of Supply and nature of tax for the first supply (Apex Steel Ltd., Mumbai to Bajaj Infra Ltd., Mumbai) when Bajaj endorses the lorry receipt mid-transit directing delivery to Jaipur:",
                               "options":  [
-                                              "POS: Mumbai (Maharashtra) -> CGST + SGST",
-                                              "POS: Delhi -> IGST",
-                                              "POS: Madhya Pradesh -> IGST",
-                                              "POS: Jaipur (Rajasthan) -> IGST"
+                                              "POS: Mumbai (Maharashtra) -\u003e CGST + SGST",
+                                              "POS: Delhi -\u003e IGST",
+                                              "POS: Madhya Pradesh -\u003e IGST",
+                                              "POS: Jaipur (Rajasthan) -\u003e IGST"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under section 10(1)(b), where goods are delivered to any other person (Verma Builders) on direction of a third person (Bajaj Infra) before or during movement of goods by transfer of document of title or otherwise, POS for Apex -> Bajaj is the principal place of business of Bajaj Infra (Mumbai). Since Apex is in Mumbai, Apex -> Bajaj attracts CGST+SGST! (Second supply Bajaj -> Verma has POS Jaipur u/s 10(1)(a) -> IGST)."
+                              "explanation":  "Under section 10(1)(b), where goods are delivered to any other person (Verma Builders) on direction of a third person (Bajaj Infra) before or during movement of goods by transfer of document of title or otherwise, POS for Apex -\u003e Bajaj is the principal place of business of Bajaj Infra (Mumbai). Since Apex is in Mumbai, Apex -\u003e Bajaj attracts CGST+SGST! (Second supply Bajaj -\u003e Verma has POS Jaipur u/s 10(1)(a) -\u003e IGST)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T1_HARD_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (2), what is the place of supply for Mehta Tools (Pune) selling the CNC press ex-factory to Vortex Engineering (Pune), where Vortex's own transporter moves it to Chennai?",
+                              "question":  "In (2), what is the place of supply for Mehta Tools (Pune) selling the CNC press ex-factory to Vortex Engineering (Pune), where Vortex\u0027s own transporter moves it to Chennai?",
                               "options":  [
                                               "Pune, Maharashtra (no movement)",
                                               "Chennai, Tamil Nadu (movement terminates)",
@@ -3604,7 +3604,7 @@ const pf1_21_130317 = [
                                               "Exempt stock transfer"
                                           ],
                               "answer":  1,
-                              "explanation":  "Section 10(1)(a) expressly covers movement of goods 'whether by the supplier OR the recipient OR by any other person' and states that POS is the location of goods where movement terminates for delivery to the recipient (here Vortex's Chennai branch — IGST applies!)."
+                              "explanation":  "Section 10(1)(a) expressly covers movement of goods \u0027whether by the supplier OR the recipient OR by any other person\u0027 and states that POS is the location of goods where movement terminates for delivery to the recipient (here Vortex\u0027s Chennai branch — IGST applies!)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T1_HARD_3",
@@ -3617,7 +3617,7 @@ const pf1_21_130317 = [
                                               "Building: non-supply; Furniture: Gurugram (CGST + SGST)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Per Study Material Example 5 (p. 3.17): Sale of completed building is Schedule III non-supply. The separate contract for pre-installed office furniture involves NO movement of goods; u/s 10(1)(c), POS is location of goods at time of delivery (Gurugram, Haryana) -> intra-State supply by KTS Builders (Gurugram)."
+                              "explanation":  "Per Study Material Example 5 (p. 3.17): Sale of completed building is Schedule III non-supply. The separate contract for pre-installed office furniture involves NO movement of goods; u/s 10(1)(c), POS is location of goods at time of delivery (Gurugram, Haryana) -\u003e intra-State supply by KTS Builders (Gurugram)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T1_HARD_4",
@@ -3630,20 +3630,20 @@ const pf1_21_130317 = [
                                               "Bengaluru for both"
                                           ],
                               "answer":  2,
-                              "explanation":  "Beware the classic ICAI trap confusing Sec 10(1)(e) (goods on board) with Sec 12(10) (services on board)! For GOODS on board u/s 10(1)(e), POS is the location where such goods are taken on board — so Delhi for meal trays and Chennai for snack boxes! ('First scheduled point of departure' applies only to SERVICES u/s 12(10)/13(11).)"
+                              "explanation":  "Beware the classic ICAI trap confusing Sec 10(1)(e) (goods on board) with Sec 12(10) (services on board)! For GOODS on board u/s 10(1)(e), POS is the location where such goods are taken on board — so Delhi for meal trays and Chennai for snack boxes! (\u0027First scheduled point of departure\u0027 applies only to SERVICES u/s 12(10)/13(11).)"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T1_HARD_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "If Apex Steel Ltd. in (1) had already delivered the coils to Bajaj Infra's Delhi depot (movement terminated), and THEN Bajaj Infra instructed the truck to move onward to Jaipur, would section 10(1)(b) still apply to Apex -> Bajaj?",
+                              "question":  "If Apex Steel Ltd. in (1) had already delivered the coils to Bajaj Infra\u0027s Delhi depot (movement terminated), and THEN Bajaj Infra instructed the truck to move onward to Jaipur, would section 10(1)(b) still apply to Apex -\u003e Bajaj?",
                               "options":  [
                                               "Only if Bajaj Infra is unregistered",
-                                              "No; Apex -> Bajaj POS becomes Delhi u/s 10(1)(a)",
+                                              "No; Apex -\u003e Bajaj POS becomes Delhi u/s 10(1)(a)",
                                               "Yes; section 10(1)(b) applies even post-delivery",
                                               "Yes; if endorsed within 24 hours"
                                           ],
                               "answer":  1,
-                              "explanation":  "Section 10(1)(b) explicitly requires direction by the third person 'before or during movement of goods' (and NOT after movement terminates, Study Material p. 3.15). Once movement terminates at Delhi, Apex -> Bajaj has POS Delhi u/s 10(1)(a)."
+                              "explanation":  "Section 10(1)(b) explicitly requires direction by the third person \u0027before or during movement of goods\u0027 (and NOT after movement terminates, Study Material p. 3.15). Once movement terminates at Delhi, Apex -\u003e Bajaj has POS Delhi u/s 10(1)(a)."
                           }
                       ]
     },
@@ -3652,9 +3652,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Domestic Services – Default Rule, Online Services & Immovable Property (Sec 12(2), 12(3), Rule 4 & Circulars)",
+        "topic":  "Domestic Services – Default Rule, Online Services \u0026 Immovable Property (Sec 12(2), 12(3), Rule 4 \u0026 Circulars)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Zenith Consulting &amp; Realty Services (registered in New Delhi) renders the following domestic services to Indian clients during August 2026:</p><p>(i) Provides business strategy consultancy to Omega Ltd. (registered in Mumbai, Maharashtra).</p><p>(ii) Provides personal tax advisory to Mr. Rakesh (unregistered individual) who walks into the Delhi office and pays cash; Zenith does not record Mr. Rakesh's residential address in its records.</p><p>(iii) Provides architectural design services to Metro Builders (registered in Bengaluru, Karnataka) for an upcoming commercial mall to be constructed in Pune (Maharashtra).</p><p>(iv) Books accommodation at Grand Resort in Goa for Mr. Mehta (registered in Ahmedabad, Gujarat) for a 3-night business conference stay.</p><p>(v) Renders interior decoration advisory to Mrs. Kapoor (registered in Gurugram, Haryana) for her newly bought residential villa located in Dubai, UAE.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Zenith Consulting \u0026amp; Realty Services (registered in New Delhi) renders the following domestic services to Indian clients during August 2026:\u003c/p\u003e\u003cp\u003e(i) Provides business strategy consultancy to Omega Ltd. (registered in Mumbai, Maharashtra).\u003c/p\u003e\u003cp\u003e(ii) Provides personal tax advisory to Mr. Rakesh (unregistered individual) who walks into the Delhi office and pays cash; Zenith does not record Mr. Rakesh\u0027s residential address in its records.\u003c/p\u003e\u003cp\u003e(iii) Provides architectural design services to Metro Builders (registered in Bengaluru, Karnataka) for an upcoming commercial mall to be constructed in Pune (Maharashtra).\u003c/p\u003e\u003cp\u003e(iv) Books accommodation at Grand Resort in Goa for Mr. Mehta (registered in Ahmedabad, Gujarat) for a 3-night business conference stay.\u003c/p\u003e\u003cp\u003e(v) Renders interior decoration advisory to Mrs. Kapoor (registered in Gurugram, Haryana) for her newly bought residential villa located in Dubai, UAE.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_EASY_1",
@@ -3675,12 +3675,12 @@ const pf1_21_130317 = [
                               "question":  "Under section 12(2)(b)(ii), what is the place of supply for tax advisory to Mr. Rakesh (address not on record) in (ii)?",
                               "options":  [
                                               "Exempt for unregistered persons",
-                                              "Location of Mr. Rakesh's bank",
+                                              "Location of Mr. Rakesh\u0027s bank",
                                               "New Delhi (location of supplier)",
                                               "Mumbai"
                                           ],
                               "answer":  2,
-                              "explanation":  "Under section 12(2)(b)(ii), for B2C services where the address of the unregistered recipient does NOT exist in the supplier's records, the place of supply is the location of the supplier (New Delhi)."
+                              "explanation":  "Under section 12(2)(b)(ii), for B2C services where the address of the unregistered recipient does NOT exist in the supplier\u0027s records, the place of supply is the location of the supplier (New Delhi)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_EASY_3",
@@ -3698,7 +3698,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_EASY_4",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 12(3)(b), what is the place of supply for Mr. Mehta's 3-night stay at Grand Resort in Goa in (iv)?",
+                              "question":  "Under section 12(3)(b), what is the place of supply for Mr. Mehta\u0027s 3-night stay at Grand Resort in Goa in (iv)?",
                               "options":  [
                                               "Mumbai",
                                               "Ahmedabad, Gujarat",
@@ -3711,7 +3711,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_EASY_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under the proviso to section 12(3), what is the place of supply for Mrs. Kapoor's Dubai villa interior decoration service in (v) (both supplier &amp; recipient in India)?",
+                              "question":  "Under the proviso to section 12(3), what is the place of supply for Mrs. Kapoor\u0027s Dubai villa interior decoration service in (v) (both supplier \u0026amp; recipient in India)?",
                               "options":  [
                                               "Gurugram, Haryana",
                                               "Dubai, UAE",
@@ -3728,9 +3728,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Domestic Services – Default Rule, Online Services & Immovable Property (Sec 12(2), 12(3), Rule 4 & Circulars)",
+        "topic":  "Domestic Services – Default Rule, Online Services \u0026 Immovable Property (Sec 12(2), 12(3), Rule 4 \u0026 Circulars)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine four practical domestic service arrangements during September 2026:</p><p>(a) <strong>StreamFlix India Pvt. Ltd.</strong> (registered in Mumbai) sells monthly OTT entertainment subscriptions of ₹ 499 each to unregistered individual subscribers across India. Because the value is below ₹ 50,000, StreamFlix did not record the State of subscribers on the tax invoices and reported POS as Mumbai.</p><p>(b) <strong>SkyBillboards Ltd.</strong> (registered in Delhi) owns steel hoarding structures embedded in earth across Noida (UP) and Gurugram (Haryana). In Contract 1, SkyBillboards grants exclusive right to use Noida hoarding space to <strong>AdCraft Ltd.</strong> (registered in Mumbai). In Contract 2, SkyBillboards retains full possession and control of Gurugram hoardings and merely provides display/visibility service to AdCraft Ltd. for 2 months.</p><p>(c) <strong>Royal Stay Hotels</strong> charges a single consolidated sum of ₹ 45,000 (without contract breakup) to a guest for 3 nights in its Udaipur (Rajasthan) hotel and 2 nights in its Agra (UP) hotel.</p><p>(d) <strong>Visakhapatnam Port Trust</strong> (registered in Andhra Pradesh) provides wagon haulage inside the port area, unloading, and plot stacking cargo-handling services to <strong>Deccan Exports Ltd.</strong> (registered in Hyderabad, Telangana).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine four practical domestic service arrangements during September 2026:\u003c/p\u003e\u003cp\u003e(a) \u003cstrong\u003eStreamFlix India Pvt. Ltd.\u003c/strong\u003e (registered in Mumbai) sells monthly OTT entertainment subscriptions of ₹ 499 each to unregistered individual subscribers across India. Because the value is below ₹ 50,000, StreamFlix did not record the State of subscribers on the tax invoices and reported POS as Mumbai.\u003c/p\u003e\u003cp\u003e(b) \u003cstrong\u003eSkyBillboards Ltd.\u003c/strong\u003e (registered in Delhi) owns steel hoarding structures embedded in earth across Noida (UP) and Gurugram (Haryana). In Contract 1, SkyBillboards grants exclusive right to use Noida hoarding space to \u003cstrong\u003eAdCraft Ltd.\u003c/strong\u003e (registered in Mumbai). In Contract 2, SkyBillboards retains full possession and control of Gurugram hoardings and merely provides display/visibility service to AdCraft Ltd. for 2 months.\u003c/p\u003e\u003cp\u003e(c) \u003cstrong\u003eRoyal Stay Hotels\u003c/strong\u003e charges a single consolidated sum of ₹ 45,000 (without contract breakup) to a guest for 3 nights in its Udaipur (Rajasthan) hotel and 2 nights in its Agra (UP) hotel.\u003c/p\u003e\u003cp\u003e(d) \u003cstrong\u003eVisakhapatnam Port Trust\u003c/strong\u003e (registered in Andhra Pradesh) provides wagon haulage inside the port area, unloading, and plot stacking cargo-handling services to \u003cstrong\u003eDeccan Exports Ltd.\u003c/strong\u003e (registered in Hyderabad, Telangana).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_MED_1",
@@ -3738,12 +3738,12 @@ const pf1_21_130317 = [
                               "question":  "Under the CGST/IGST Act and Rules, how was StreamFlix India required to determine and report Place of Supply in (a)?",
                               "options":  [
                                               "Delhi for all digital app subscriptions",
-                                              "Mumbai is valid since invoice < ₹ 50,000",
+                                              "Mumbai is valid since invoice \u003c ₹ 50,000",
                                               "Exempt below ₹ 500",
-                                              "Record State name on invoice; POS is recipient's State"
+                                              "Record State name on invoice; POS is recipient\u0027s State"
                                           ],
                               "answer":  3,
-                              "explanation":  "Circular No. 242/36/2024-GST clarifies that for all online/digital services (OTT, e-newspapers, app services, OIDAR, online money gaming) supplied to unregistered recipients, proviso to Rule 46(f) mandates recording the recipient's State on the invoice regardless of value, making POS the recipient's location u/s 12(2)(b)(i)."
+                              "explanation":  "Circular No. 242/36/2024-GST clarifies that for all online/digital services (OTT, e-newspapers, app services, OIDAR, online money gaming) supplied to unregistered recipients, proviso to Rule 46(f) mandates recording the recipient\u0027s State on the invoice regardless of value, making POS the recipient\u0027s location u/s 12(2)(b)(i)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_MED_2",
@@ -3761,7 +3761,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_MED_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under Rule 4 of the IGST Rules, how is Royal Stay Hotels' consolidated ₹ 45,000 charge apportioned between Rajasthan and Uttar Pradesh in (c)?",
+                              "question":  "Under Rule 4 of the IGST Rules, how is Royal Stay Hotels\u0027 consolidated ₹ 45,000 charge apportioned between Rajasthan and Uttar Pradesh in (c)?",
                               "options":  [
                                               "Equally ₹ 22,500 in each State",
                                               "₹ 27,000 in Rajasthan and ₹ 18,000 in Uttar Pradesh",
@@ -3769,12 +3769,12 @@ const pf1_21_130317 = [
                                               "Entire ₹ 45,000 in Rajasthan"
                                           ],
                               "answer":  1,
-                              "explanation":  "Under Rule 4(a) of the IGST Rules, for lodging accommodation by hotels/inns/guest houses (other than a single contiguous property across 2+ States), proportionate value is apportioned in the ratio of number of nights stayed: 3:2 -> ₹ 27,000 (Rajasthan) and ₹ 18,000 (UP)."
+                              "explanation":  "Under Rule 4(a) of the IGST Rules, for lodging accommodation by hotels/inns/guest houses (other than a single contiguous property across 2+ States), proportionate value is apportioned in the ratio of number of nights stayed: 3:2 -\u003e ₹ 27,000 (Rajasthan) and ₹ 18,000 (UP)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_MED_4",
                               "chapter_name":  "Place of Supply",
-                              "question":  "What is the Place of Supply for Visakhapatnam Port Trust's cargo-handling services in (d)?",
+                              "question":  "What is the Place of Supply for Visakhapatnam Port Trust\u0027s cargo-handling services in (d)?",
                               "options":  [
                                               "Visakhapatnam, Andhra Pradesh",
                                               "Hyderabad, Telangana",
@@ -3782,7 +3782,7 @@ const pf1_21_130317 = [
                                               "Proportionate to port plot area"
                                           ],
                               "answer":  1,
-                              "explanation":  "Circular No. 103/22/2019-GST clarifies that wagon arrival, haulage inside port, unloading, stacking, and loading onto vessel are cargo-handling services and NOT services directly in relation to immovable property; hence POS is governed by Sec 12(2) -> Hyderabad, Telangana (registered recipient)."
+                              "explanation":  "Circular No. 103/22/2019-GST clarifies that wagon arrival, haulage inside port, unloading, stacking, and loading onto vessel are cargo-handling services and NOT services directly in relation to immovable property; hence POS is governed by Sec 12(2) -\u003e Hyderabad, Telangana (registered recipient)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_MED_5",
@@ -3792,10 +3792,10 @@ const pf1_21_130317 = [
                                               "Mumbai head office of the bank",
                                               "Jaipur (location of issuing bank branch)",
                                               "Exempt bank instrument",
-                                              "Recipient's Aadhaar state"
+                                              "Recipient\u0027s Aadhaar state"
                                           ],
                               "answer":  1,
-                              "explanation":  "Both under Sec 12(2)(b)(ii) and Sec 12(12) proviso (Study Material p. 3.32 & Example 53), where a walk-in non-account-holder gets a demand draft and address is not in supplier's records, POS is the location of the supplier (Jaipur bank branch)."
+                              "explanation":  "Both under Sec 12(2)(b)(ii) and Sec 12(12) proviso (Study Material p. 3.32 \u0026 Example 53), where a walk-in non-account-holder gets a demand draft and address is not in supplier\u0027s records, POS is the location of the supplier (Jaipur bank branch)."
                           }
                       ]
     },
@@ -3804,9 +3804,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Domestic Services – Default Rule, Online Services & Immovable Property (Sec 12(2), 12(3), Rule 4 & Circulars)",
+        "topic":  "Domestic Services – Default Rule, Online Services \u0026 Immovable Property (Sec 12(2), 12(3), Rule 4 \u0026 Circulars)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Analyse four advanced multi-State immovable property and vessel cases under Section 12(3) read with Rule 4 of the IGST Rules (no separate contract-wise value split exists):</p><p>(1) <strong>BorderLand Resort</strong> is a <em>single contiguous resort property</em> straddling two States: 60% of its total land area (12,000 sq ft) lies in Maharashtra and 40% (8,000 sq ft) lies in Goa. A guest stays 4 nights in a cottage located on the Goa wing and 1 night in a suite on the Maharashtra wing for a single consolidated package of ₹ 1,00,000.</p><p>(2) <strong>InfraStruct Builders</strong> (Mumbai) constructs a multi-State river bridge spanning 300 metres in Madhya Pradesh and 700 metres in Uttar Pradesh for a consolidated fee of ₹ 10 crore.</p><p>(3) <strong>Backwater Cruise Houseboats</strong> (registered in Kochi, Kerala) provides a 5-day luxury houseboat stay package (consolidated ₹ 1,50,000) traversing coastal/backwater stretches declared by the operator as: 72 hours in Kerala and 48 hours in Tamil Nadu.</p><p>(4) <strong>Metro Convention Centre</strong> (Delhi) charges ₹ 8,00,000 for renting its banquet hall plus ₹ 2,00,000 for ancillary floral &amp; AV arrangements at the hall for a corporate annual dealer meet of Alpha Motors Ltd. (registered in Chennai, Tamil Nadu).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Analyse four advanced multi-State immovable property and vessel cases under Section 12(3) read with Rule 4 of the IGST Rules (no separate contract-wise value split exists):\u003c/p\u003e\u003cp\u003e(1) \u003cstrong\u003eBorderLand Resort\u003c/strong\u003e is a \u003cem\u003esingle contiguous resort property\u003c/em\u003e straddling two States: 60% of its total land area (12,000 sq ft) lies in Maharashtra and 40% (8,000 sq ft) lies in Goa. A guest stays 4 nights in a cottage located on the Goa wing and 1 night in a suite on the Maharashtra wing for a single consolidated package of ₹ 1,00,000.\u003c/p\u003e\u003cp\u003e(2) \u003cstrong\u003eInfraStruct Builders\u003c/strong\u003e (Mumbai) constructs a multi-State river bridge spanning 300 metres in Madhya Pradesh and 700 metres in Uttar Pradesh for a consolidated fee of ₹ 10 crore.\u003c/p\u003e\u003cp\u003e(3) \u003cstrong\u003eBackwater Cruise Houseboats\u003c/strong\u003e (registered in Kochi, Kerala) provides a 5-day luxury houseboat stay package (consolidated ₹ 1,50,000) traversing coastal/backwater stretches declared by the operator as: 72 hours in Kerala and 48 hours in Tamil Nadu.\u003c/p\u003e\u003cp\u003e(4) \u003cstrong\u003eMetro Convention Centre\u003c/strong\u003e (Delhi) charges ₹ 8,00,000 for renting its banquet hall plus ₹ 2,00,000 for ancillary floral \u0026amp; AV arrangements at the hall for a corporate annual dealer meet of Alpha Motors Ltd. (registered in Chennai, Tamil Nadu).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_HARD_1",
@@ -3819,7 +3819,7 @@ const pf1_21_130317 = [
                                               "₹ 1,00,000 entirely in Goa"
                                           ],
                               "answer":  0,
-                              "explanation":  "Watch this classic CA Final trap in Rule 4(a) vs Rule 4(b) (Study Material p. 3.36–3.37)! Rule 4(a) (nights stayed) explicitly EXCLUDES 'cases where such property is a single property located in 2 or more contiguous States/UTs'. Rule 4(b) brings single contiguous hotel/club/campsite properties under the AREA ratio (12,000 : 8,000 = 60% Maharashtra, 40% Goa)!"
+                              "explanation":  "Watch this classic CA Final trap in Rule 4(a) vs Rule 4(b) (Study Material p. 3.36–3.37)! Rule 4(a) (nights stayed) explicitly EXCLUDES \u0027cases where such property is a single property located in 2 or more contiguous States/UTs\u0027. Rule 4(b) brings single contiguous hotel/club/campsite properties under the AREA ratio (12,000 : 8,000 = 60% Maharashtra, 40% Goa)!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_HARD_2",
@@ -3832,7 +3832,7 @@ const pf1_21_130317 = [
                                               "₹ 3 crore in MP and ₹ 7 crore in UP"
                                           ],
                               "answer":  3,
-                              "explanation":  "Under Rule 4(b), all other immovable property services spanning multiple States (bridges, highways, railways, land) are apportioned by area/extent lying in each State (3:7 -> ₹ 3 crore MP and ₹ 7 crore UP)."
+                              "explanation":  "Under Rule 4(b), all other immovable property services spanning multiple States (bridges, highways, railways, land) are apportioned by area/extent lying in each State (3:7 -\u003e ₹ 3 crore MP and ₹ 7 crore UP)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_HARD_3",
@@ -3842,10 +3842,10 @@ const pf1_21_130317 = [
                                               "Equally ₹ 75,000 in each State",
                                               "₹ 90,000 in Kerala and ₹ 60,000 in Tamil Nadu",
                                               "Entire ₹ 1,50,000 in Kerala",
-                                              "Based on guest's residence State"
+                                              "Based on guest\u0027s residence State"
                                           ],
                               "answer":  1,
-                              "explanation":  "Under Rule 4(c), lodging accommodation by a houseboat or vessel (and ancillary services) spanning multiple States is apportioned based on the TIME spent by the boat/vessel in each State/UT as declared by the service provider (72:48 = 3:2 -> ₹ 90,000 Kerala, ₹ 60,000 TN)."
+                              "explanation":  "Under Rule 4(c), lodging accommodation by a houseboat or vessel (and ancillary services) spanning multiple States is apportioned based on the TIME spent by the boat/vessel in each State/UT as declared by the service provider (72:48 = 3:2 -\u003e ₹ 90,000 Kerala, ₹ 60,000 TN)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_HARD_4",
@@ -3858,12 +3858,12 @@ const pf1_21_130317 = [
                                               "Delhi for hall and Chennai for floral/AV"
                                           ],
                               "answer":  2,
-                              "explanation":  "Section 12(3)(c) covers accommodation in immovable property for organising any official, social, cultural, religious or business function AND services provided in relation to such function at such property; Section 12(3)(d) covers ancillary services. Thus POS = location of property (Delhi -> CGST + SGST) even though recipient Alpha Motors is registered in Chennai!"
+                              "explanation":  "Section 12(3)(c) covers accommodation in immovable property for organising any official, social, cultural, religious or business function AND services provided in relation to such function at such property; Section 12(3)(d) covers ancillary services. Thus POS = location of property (Delhi -\u003e CGST + SGST) even though recipient Alpha Motors is registered in Chennai!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T2_HARD_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "If a digital OTT supplier fails to record the unregistered recipient's State name on the tax invoice, what statutory consequence arises?",
+                              "question":  "If a digital OTT supplier fails to record the unregistered recipient\u0027s State name on the tax invoice, what statutory consequence arises?",
                               "options":  [
                                               "Contravention of section 31(2) read with Rule 46(f)",
                                               "No violation if IGST is paid",
@@ -3871,7 +3871,7 @@ const pf1_21_130317 = [
                                               "Supply becomes exempt u/n 12/2017"
                                           ],
                               "answer":  0,
-                              "explanation":  "Circular No. 242/36/2024-GST highlights that failing to record the unregistered recipient's State name on tax invoices for online/digital/OIDAR/online money gaming supplies breaches Section 31(2) read with proviso to Rule 46(f) (attracting penalty u/s 122(3)(e) and misreporting of POS)."
+                              "explanation":  "Circular No. 242/36/2024-GST highlights that failing to record the unregistered recipient\u0027s State name on tax invoices for online/digital/OIDAR/online money gaming supplies breaches Section 31(2) read with proviso to Rule 46(f) (attracting penalty u/s 122(3)(e) and misreporting of POS)."
                           }
                       ]
     },
@@ -3880,14 +3880,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Domestic Services – Performance, Events, Goods & Passenger Transport and On-Board (Sec 12(4)–12(10))",
+        "topic":  "Domestic Services – Performance, Events, Goods \u0026 Passenger Transport and On-Board (Sec 12(4)–12(10))",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Determine the Place of Supply across five domestic personal, training, event, and transport transactions during July 2026:</p><p>(i) Mr. Arjun (registered businessman in Jaipur) travels to Mumbai on a business trip and dines at Taj Restaurant in Mumbai for ₹ 6,000 (providing his Jaipur GSTIN).</p><p>(ii) FinSkill Academy (Kolkata) conducts a 3-day GST training workshop in Delhi for the finance team of Sun Cements Ltd. (registered in Guwahati, Assam, which entered into the training contract).</p><p>(iii) Mrs. Meera (unregistered resident of Noida, UP) buys a ₹ 2,500 entry ticket to attend a music concert held in Gurugram, Haryana.</p><p>(iv) Mr. Srikant (unregistered bank manager transferred from Bareilly to Bhopal) hires Goel Carriers (Lucknow) to transport his household furniture from Kanpur (UP) to Bhopal (MP).</p><p>(v) On a Delhi–Mumbai flight, passenger Mr. X pays ₹ 400 to watch an on-demand movie during the flight while flying over Madhya Pradesh.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Determine the Place of Supply across five domestic personal, training, event, and transport transactions during July 2026:\u003c/p\u003e\u003cp\u003e(i) Mr. Arjun (registered businessman in Jaipur) travels to Mumbai on a business trip and dines at Taj Restaurant in Mumbai for ₹ 6,000 (providing his Jaipur GSTIN).\u003c/p\u003e\u003cp\u003e(ii) FinSkill Academy (Kolkata) conducts a 3-day GST training workshop in Delhi for the finance team of Sun Cements Ltd. (registered in Guwahati, Assam, which entered into the training contract).\u003c/p\u003e\u003cp\u003e(iii) Mrs. Meera (unregistered resident of Noida, UP) buys a ₹ 2,500 entry ticket to attend a music concert held in Gurugram, Haryana.\u003c/p\u003e\u003cp\u003e(iv) Mr. Srikant (unregistered bank manager transferred from Bareilly to Bhopal) hires Goel Carriers (Lucknow) to transport his household furniture from Kanpur (UP) to Bhopal (MP).\u003c/p\u003e\u003cp\u003e(v) On a Delhi–Mumbai flight, passenger Mr. X pays ₹ 400 to watch an on-demand movie during the flight while flying over Madhya Pradesh.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_EASY_1",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 12(4) of the IGST Act, what is the place of supply for Mr. Arjun's restaurant meal in Mumbai in (i)?",
+                              "question":  "Under section 12(4) of the IGST Act, what is the place of supply for Mr. Arjun\u0027s restaurant meal in Mumbai in (i)?",
                               "options":  [
                                               "Mumbai, Maharashtra",
                                               "Jaipur, Rajasthan",
@@ -3913,7 +3913,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_EASY_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 12(6), what is the place of supply for Mrs. Meera's ₹ 2,500 music concert entry ticket in (iii)?",
+                              "question":  "Under section 12(6), what is the place of supply for Mrs. Meera\u0027s ₹ 2,500 music concert entry ticket in (iii)?",
                               "options":  [
                                               "Noida, UP",
                                               "Gurugram, Haryana (place where the event is actually held)",
@@ -3926,7 +3926,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_EASY_4",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 12(8)(b), what is the place of supply for transporting unregistered Mr. Srikant's household goods from Kanpur to Bhopal in (iv)?",
+                              "question":  "Under section 12(8)(b), what is the place of supply for transporting unregistered Mr. Srikant\u0027s household goods from Kanpur to Bhopal in (iv)?",
                               "options":  [
                                               "Bhopal, Madhya Pradesh",
                                               "Kanpur, Uttar Pradesh",
@@ -3956,9 +3956,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Domestic Services – Performance, Events, Goods & Passenger Transport and On-Board (Sec 12(4)–12(10))",
+        "topic":  "Domestic Services – Performance, Events, Goods \u0026 Passenger Transport and On-Board (Sec 12(4)–12(10))",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine the following domestic event, transportation, and fitness service engagements during August 2026:</p><p>(a) <strong>Mega Events Pvt. Ltd.</strong> (Delhi) is hired by <strong>Shah Jewellers Ltd.</strong> (registered in Ahmedabad, Gujarat) to organize a dealer awards gala in Mauritius; simultaneously, Mega Events is hired by <strong>Mr. Ramesh</strong> (unregistered resident of Hyderabad, Telangana) to organize his destination wedding in Seychelles.</p><p>(b) <strong>Strong Logistics Ltd.</strong> (registered in Chennai) ships export containers for <strong>JKL Mfg. Pvt. Ltd.</strong> (registered in Bengaluru, Karnataka) from Chennai Port to London, UK.</p><p>(c) <strong>Mr. Shyam</strong> (unregistered resident of Gurugram) books a single round-trip flight ticket (New Delhi to Mumbai on 10th Dec, staying in Mumbai for 4 days, and returning Mumbai to New Delhi on 14th Dec) with AirJet.</p><p>(d) <strong>AirJet</strong> sells an unregistered commuter a '10-trip Flexi Pass' (right to passage for future use between any two domestic cities where boarding point is not known at time of purchase); the commuter's address in AirJet's records is Pune.</p><p>(e) <strong>Glamour Makeover Studio</strong> (registered in Kolkata) sends its makeup artist to Jaipur to perform bridal makeup for an unregistered celebrity residing in Mumbai.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine the following domestic event, transportation, and fitness service engagements during August 2026:\u003c/p\u003e\u003cp\u003e(a) \u003cstrong\u003eMega Events Pvt. Ltd.\u003c/strong\u003e (Delhi) is hired by \u003cstrong\u003eShah Jewellers Ltd.\u003c/strong\u003e (registered in Ahmedabad, Gujarat) to organize a dealer awards gala in Mauritius; simultaneously, Mega Events is hired by \u003cstrong\u003eMr. Ramesh\u003c/strong\u003e (unregistered resident of Hyderabad, Telangana) to organize his destination wedding in Seychelles.\u003c/p\u003e\u003cp\u003e(b) \u003cstrong\u003eStrong Logistics Ltd.\u003c/strong\u003e (registered in Chennai) ships export containers for \u003cstrong\u003eJKL Mfg. Pvt. Ltd.\u003c/strong\u003e (registered in Bengaluru, Karnataka) from Chennai Port to London, UK.\u003c/p\u003e\u003cp\u003e(c) \u003cstrong\u003eMr. Shyam\u003c/strong\u003e (unregistered resident of Gurugram) books a single round-trip flight ticket (New Delhi to Mumbai on 10th Dec, staying in Mumbai for 4 days, and returning Mumbai to New Delhi on 14th Dec) with AirJet.\u003c/p\u003e\u003cp\u003e(d) \u003cstrong\u003eAirJet\u003c/strong\u003e sells an unregistered commuter a \u002710-trip Flexi Pass\u0027 (right to passage for future use between any two domestic cities where boarding point is not known at time of purchase); the commuter\u0027s address in AirJet\u0027s records is Pune.\u003c/p\u003e\u003cp\u003e(e) \u003cstrong\u003eGlamour Makeover Studio\u003c/strong\u003e (registered in Kolkata) sends its makeup artist to Jaipur to perform bridal makeup for an unregistered celebrity residing in Mumbai.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_MED_1",
@@ -3976,7 +3976,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_MED_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 12(8), what is the Place of Supply for Strong Logistics Ltd. (Chennai) transporting JKL Mfg. Pvt. Ltd.'s (Bengaluru) goods from Chennai Port to London, UK in (b)?",
+                              "question":  "Under section 12(8), what is the Place of Supply for Strong Logistics Ltd. (Chennai) transporting JKL Mfg. Pvt. Ltd.\u0027s (Bengaluru) goods from Chennai Port to London, UK in (b)?",
                               "options":  [
                                               "Chennai, Tamil Nadu",
                                               "London, UK",
@@ -3984,12 +3984,12 @@ const pf1_21_130317 = [
                                               "Bengaluru, Karnataka"
                                           ],
                               "answer":  3,
-                              "explanation":  "As expressly explained in Chapter 3 CGST/IGST Act): where both supplier and recipient are in India and goods are transported outside India, Sec 12(8) applies directly -> for registered recipient JKL Mfg., POS is Bengaluru, Karnataka!"
+                              "explanation":  "As expressly explained in Chapter 3 CGST/IGST Act): where both supplier and recipient are in India and goods are transported outside India, Sec 12(8) applies directly -\u003e for registered recipient JKL Mfg., POS is Bengaluru, Karnataka!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_MED_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 12(9) and its Explanation, what are the Places of Supply for Mr. Shyam's onward (Delhi–Mumbai) and return (Mumbai–Delhi) flights in (c)?",
+                              "question":  "Under section 12(9) and its Explanation, what are the Places of Supply for Mr. Shyam\u0027s onward (Delhi–Mumbai) and return (Mumbai–Delhi) flights in (c)?",
                               "options":  [
                                               "New Delhi for both flights",
                                               "New Delhi (onward) and Mumbai (return)",
@@ -4002,10 +4002,10 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_MED_4",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under the proviso to section 12(9), what is the Place of Supply for the '10-trip Flexi Pass' sold to the unregistered commuter whose address is Pune in (d)?",
+                              "question":  "Under the proviso to section 12(9), what is the Place of Supply for the \u002710-trip Flexi Pass\u0027 sold to the unregistered commuter whose address is Pune in (d)?",
                               "options":  [
                                               "New Delhi",
-                                              "Location of AirJet's head office",
+                                              "Location of AirJet\u0027s head office",
                                               "Determined at time of first flight",
                                               "Pune, Maharashtra"
                                           ],
@@ -4015,7 +4015,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_MED_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 12(4), what is the Place of Supply for Glamour Makeover Studio's bridal makeup in (e)?",
+                              "question":  "Under section 12(4), what is the Place of Supply for Glamour Makeover Studio\u0027s bridal makeup in (e)?",
                               "options":  [
                                               "Kolkata",
                                               "Mumbai",
@@ -4032,9 +4032,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Domestic Services – Performance, Events, Goods & Passenger Transport and On-Board (Sec 12(4)–12(10))",
+        "topic":  "Domestic Services – Performance, Events, Goods \u0026 Passenger Transport and On-Board (Sec 12(4)–12(10))",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Analyse four integrated CA Final-style domestic service cases during September 2026:</p><p>(1) <strong>Melody Events Pvt. Ltd.</strong> (registered in Delhi) is contracted by <strong>Mr. Karan</strong> (unregistered event patron of Mumbai) to organize 5 musical promotional events — 3 in Karnataka and 2 in Tamil Nadu — for a consolidated fee of ₹ 15,00,000 (no State-wise fee breakup in the contract).</p><p>(2) In a separate arrangement, <strong>StarLive Pvt. Ltd.</strong> (registered in Chandigarh) contracts with <strong>EventCo Ltd.</strong> (registered in Delhi) to organize a comedy tour across 3 States (Maharashtra, Gujarat, Goa) for ₹ 30,00,000; StarLive also contracts with <strong>Hotel Paradise</strong> (Pune, Maharashtra) for ₹ 6,00,000 to book the banquet lawn for the Pune leg, and sells 1,000 public entry tickets for the Pune show at ₹ 450 per ticket.</p><p>(3) <strong>Mr. Vikram</strong> (unregistered passenger) purchases a single Mumbai–Delhi–Chennai ticket issued at the same time by a single airline where the Delhi halt is a 40-minute aircraft transit without disembarking to break the journey.</p><p>(4) <strong>Metro Rail Corp</strong> (registered in Delhi) sells anonymous smart travel cards (usable across Delhi, Noida in UP, and Faridabad in Haryana; embarkation unknown and no passenger address recorded) at its Rajiv Chowk counter in New Delhi.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Analyse four integrated CA Final-style domestic service cases during September 2026:\u003c/p\u003e\u003cp\u003e(1) \u003cstrong\u003eMelody Events Pvt. Ltd.\u003c/strong\u003e (registered in Delhi) is contracted by \u003cstrong\u003eMr. Karan\u003c/strong\u003e (unregistered event patron of Mumbai) to organize 5 musical promotional events — 3 in Karnataka and 2 in Tamil Nadu — for a consolidated fee of ₹ 15,00,000 (no State-wise fee breakup in the contract).\u003c/p\u003e\u003cp\u003e(2) In a separate arrangement, \u003cstrong\u003eStarLive Pvt. Ltd.\u003c/strong\u003e (registered in Chandigarh) contracts with \u003cstrong\u003eEventCo Ltd.\u003c/strong\u003e (registered in Delhi) to organize a comedy tour across 3 States (Maharashtra, Gujarat, Goa) for ₹ 30,00,000; StarLive also contracts with \u003cstrong\u003eHotel Paradise\u003c/strong\u003e (Pune, Maharashtra) for ₹ 6,00,000 to book the banquet lawn for the Pune leg, and sells 1,000 public entry tickets for the Pune show at ₹ 450 per ticket.\u003c/p\u003e\u003cp\u003e(3) \u003cstrong\u003eMr. Vikram\u003c/strong\u003e (unregistered passenger) purchases a single Mumbai–Delhi–Chennai ticket issued at the same time by a single airline where the Delhi halt is a 40-minute aircraft transit without disembarking to break the journey.\u003c/p\u003e\u003cp\u003e(4) \u003cstrong\u003eMetro Rail Corp\u003c/strong\u003e (registered in Delhi) sells anonymous smart travel cards (usable across Delhi, Noida in UP, and Faridabad in Haryana; embarkation unknown and no passenger address recorded) at its Rajiv Chowk counter in New Delhi.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_HARD_1",
@@ -4047,17 +4047,17 @@ const pf1_21_130317 = [
                                               "Equally ₹ 7,50,000 each"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under section 12(7) Explanation read with Rule 5 of the IGST Rules (Study Material Example 30, p. 3.43), when an event is held in multiple States for an unregistered recipient without a contractual breakup, value is apportioned by applying GAAP (3:2 -> ₹ 9,00,000 Karnataka, ₹ 6,00,000 Tamil Nadu)."
+                              "explanation":  "Under section 12(7) Explanation read with Rule 5 of the IGST Rules (Study Material Example 30, p. 3.43), when an event is held in multiple States for an unregistered recipient without a contractual breakup, value is apportioned by applying GAAP (3:2 -\u003e ₹ 9,00,000 Karnataka, ₹ 6,00,000 Tamil Nadu)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_HARD_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (2), what is the Place of Supply for EventCo Ltd.'s ₹ 30,00,000 multi-State event organization service provided to REGISTERED StarLive Pvt. Ltd. (Chandigarh)?",
+                              "question":  "In (2), what is the Place of Supply for EventCo Ltd.\u0027s ₹ 30,00,000 multi-State event organization service provided to REGISTERED StarLive Pvt. Ltd. (Chandigarh)?",
                               "options":  [
                                               "Equally across all 3 event States",
                                               "Chandigarh ONLY u/s 12(7)(a)(i)",
                                               "New Delhi (supplier EventCo)",
-                                              "Apportioned across Maharashtra, Gujarat & Goa"
+                                              "Apportioned across Maharashtra, Gujarat \u0026 Goa"
                                           ],
                               "answer":  1,
                               "explanation":  "Crucial exam distinction (Study Material p. 3.42): Multi-State apportionment under Sec 12(7) Explanation / Rule 5 applies ONLY when the recipient is UNREGISTERED. Since StarLive Pvt. Ltd. is registered in Chandigarh, POS for the entire ₹ 30,00,000 is Chandigarh u/s 12(7)(a)(i)!"
@@ -4065,20 +4065,20 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_HARD_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (2), determine the Place of Supply and GST applicability for (i) Hotel Paradise's ₹ 6,00,000 Pune lawn booking and (ii) the 1,000 Pune show tickets @ ₹ 450 each:",
+                              "question":  "In (2), determine the Place of Supply and GST applicability for (i) Hotel Paradise\u0027s ₹ 6,00,000 Pune lawn booking and (ii) the 1,000 Pune show tickets @ ₹ 450 each:",
                               "options":  [
                                               "Hotel lawn: Chandigarh; Tickets: ₹ 81,000 IGST",
-                                              "Hotel lawn: Pune (taxable); Tickets: Pune (exempt <= ₹ 500)",
+                                              "Hotel lawn: Pune (taxable); Tickets: Pune (exempt \u003c= ₹ 500)",
                                               "Both taxable at 18% IGST",
                                               "Hotel lawn: Delhi; Tickets: exempt"
                                           ],
                               "answer":  1,
-                              "explanation":  "Mirroring ICAI Study Material Q4 (Musicera Pvt. Ltd., p. 3.130–3.131): (i) Hotel lawn accommodation for event has POS Pune u/s 12(3)(c) -> CGST+SGST; (ii) Admission tickets have POS Pune u/s 12(6), and because ticket price (₹ 450) does not exceed ₹ 500 per person, admission to such entertainment/musical/comedy event is exempt!"
+                              "explanation":  "Mirroring ICAI Study Material Q4 (Musicera Pvt. Ltd., p. 3.130–3.131): (i) Hotel lawn accommodation for event has POS Pune u/s 12(3)(c) -\u003e CGST+SGST; (ii) Admission tickets have POS Pune u/s 12(6), and because ticket price (₹ 450) does not exceed ₹ 500 per person, admission to such entertainment/musical/comedy event is exempt!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_HARD_4",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (3), does Mr. Vikram's 40-minute aircraft transit at Delhi break the 'continuous journey' under section 2(3) of the IGST Act?",
+                              "question":  "In (3), does Mr. Vikram\u0027s 40-minute aircraft transit at Delhi break the \u0027continuous journey\u0027 under section 2(3) of the IGST Act?",
                               "options":  [
                                               "POS is New Delhi",
                                               "Yes; creates new journey with POS Delhi",
@@ -4086,12 +4086,12 @@ const pf1_21_130317 = [
                                               "No; single continuous journey with POS Mumbai"
                                           ],
                               "answer":  3,
-                              "explanation":  "Under section 2(3) IGST Act, 'continuous journey' is one for which single/multiple tickets are issued at the same time involving NO stopover between legs. A mere 40-minute aircraft transit without breaking journey is not a stopover, so POS = embarkation point Mumbai."
+                              "explanation":  "Under section 2(3) IGST Act, \u0027continuous journey\u0027 is one for which single/multiple tickets are issued at the same time involving NO stopover between legs. A mere 40-minute aircraft transit without breaking journey is not a stopover, so POS = embarkation point Mumbai."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T3_HARD_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (4), what is the Place of Supply for Metro Rail Corp's anonymous smart cards sold at Rajiv Chowk, New Delhi (usable across Delhi, Noida &amp; Faridabad)?",
+                              "question":  "In (4), what is the Place of Supply for Metro Rail Corp\u0027s anonymous smart cards sold at Rajiv Chowk, New Delhi (usable across Delhi, Noida \u0026amp; Faridabad)?",
                               "options":  [
                                               "New Delhi",
                                               "Apportioned across Delhi, UP, and Haryana",
@@ -4108,9 +4108,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Domestic Services – Telecom, Banking/Stock Broking, Insurance & Govt Ads (Sec 12(11)–12(14), Rules 3 & 6)",
+        "topic":  "Domestic Services – Telecom, Banking/Stock Broking, Insurance \u0026 Govt Ads (Sec 12(11)–12(14), Rules 3 \u0026 6)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine five domestic service transactions during August 2026 involving telecom, banking, stock broking, and insurance:</p><p>(i) Mr. X (resident of Kolkata) gets a landline telephone and DTH dish antenna installed at his home in Kolkata from SkyTel Ltd. (registered in New Delhi).</p><p>(ii) Mr. D (resident of Mumbai; billing address in Mumbai on supplier's records) pays his post-paid mobile phone bill online while travelling in Goa.</p><p>(iii) Mr. F (resident of Puducherry) walks into a grocery shop in Chennai and recharges his pre-paid mobile SIM with ₹ 500 cash.</p><p>(iv) Mr. A (registered resident of Chennai on broker's KYC records) buys listed equity shares through a stock broker located at BSE, Mumbai.</p><p>(v) Ms. B (unregistered resident of Kolkata) travels to her native town Patna (Bihar) and purchases a medical insurance policy for her parents residing in Patna (giving Patna address on the insurer's policy records).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine five domestic service transactions during August 2026 involving telecom, banking, stock broking, and insurance:\u003c/p\u003e\u003cp\u003e(i) Mr. X (resident of Kolkata) gets a landline telephone and DTH dish antenna installed at his home in Kolkata from SkyTel Ltd. (registered in New Delhi).\u003c/p\u003e\u003cp\u003e(ii) Mr. D (resident of Mumbai; billing address in Mumbai on supplier\u0027s records) pays his post-paid mobile phone bill online while travelling in Goa.\u003c/p\u003e\u003cp\u003e(iii) Mr. F (resident of Puducherry) walks into a grocery shop in Chennai and recharges his pre-paid mobile SIM with ₹ 500 cash.\u003c/p\u003e\u003cp\u003e(iv) Mr. A (registered resident of Chennai on broker\u0027s KYC records) buys listed equity shares through a stock broker located at BSE, Mumbai.\u003c/p\u003e\u003cp\u003e(v) Ms. B (unregistered resident of Kolkata) travels to her native town Patna (Bihar) and purchases a medical insurance policy for her parents residing in Patna (giving Patna address on the insurer\u0027s policy records).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_EASY_1",
@@ -4128,7 +4128,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_EASY_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 12(11)(b), what is the Place of Supply for Mr. D's post-paid mobile bill paid from Goa in (ii)?",
+                              "question":  "Under section 12(11)(b), what is the Place of Supply for Mr. D\u0027s post-paid mobile bill paid from Goa in (ii)?",
                               "options":  [
                                               "New Delhi",
                                               "Goa",
@@ -4141,7 +4141,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_EASY_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 12(11)(c)(ii), what is the Place of Supply for Mr. F's cash pre-paid mobile recharge at the Chennai grocery shop in (iii)?",
+                              "question":  "Under section 12(11)(c)(ii), what is the Place of Supply for Mr. F\u0027s cash pre-paid mobile recharge at the Chennai grocery shop in (iii)?",
                               "options":  [
                                               "Exempt",
                                               "Location of telecom headquarters",
@@ -4167,7 +4167,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_EASY_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 12(13)(b), what is the Place of Supply for Ms. B's medical insurance policy in (v)?",
+                              "question":  "Under section 12(13)(b), what is the Place of Supply for Ms. B\u0027s medical insurance policy in (v)?",
                               "options":  [
                                               "Mumbai",
                                               "Kolkata, West Bengal",
@@ -4184,9 +4184,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Domestic Services – Telecom, Banking/Stock Broking, Insurance & Govt Ads (Sec 12(11)–12(14), Rules 3 & 6)",
+        "topic":  "Domestic Services – Telecom, Banking/Stock Broking, Insurance \u0026 Govt Ads (Sec 12(11)–12(14), Rules 3 \u0026 6)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Analyse four telecom and Government-advertisement cases during September 2026 (no separate State-wise price split in contracts):</p><p>(a) <strong>FiberNet Ltd.</strong> installs a dedicated leased circuit for <strong>FinCore Bank</strong> connecting FinCore's Kolkata (West Bengal), Patna (Bihar), and Guwahati (Assam) offices for a consolidated ₹ 6,00,000; the benefit of the leased circuit is active at all three offices.</p><p>(b) <strong>TeleFast Ltd.</strong> supplies bulk pre-paid SIM recharge vouchers worth ₹ 5,00,000 to its regional distributor <em>Western Distributors</em> (registered in Pune), AND separately sells ₹ 50,000 of pre-paid mobile recharges via UPI/internet banking to a Pune subscriber whose address in TeleFast's records is Nagpur.</p><p>(c) <strong>Central Health Ministry</strong> releases an advertisement order of ₹ 9,64,000 on railway tickets issued across stations in Madhya Pradesh (713 stations) and Chhattisgarh (251 stations).</p><p>(d) <strong>Ministry of Agriculture</strong> issues a release order of ₹ 1,20,000 to <em>RailAds Ltd.</em> for displaying advertisements on a train running across Delhi, Haryana, UP, MP, Maharashtra, Karnataka, and Goa, where track lengths are in the ratio 0.5 : 0.5 : 2 : 2 : 3 : 3 : 1 (total 12 units).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Analyse four telecom and Government-advertisement cases during September 2026 (no separate State-wise price split in contracts):\u003c/p\u003e\u003cp\u003e(a) \u003cstrong\u003eFiberNet Ltd.\u003c/strong\u003e installs a dedicated leased circuit for \u003cstrong\u003eFinCore Bank\u003c/strong\u003e connecting FinCore\u0027s Kolkata (West Bengal), Patna (Bihar), and Guwahati (Assam) offices for a consolidated ₹ 6,00,000; the benefit of the leased circuit is active at all three offices.\u003c/p\u003e\u003cp\u003e(b) \u003cstrong\u003eTeleFast Ltd.\u003c/strong\u003e supplies bulk pre-paid SIM recharge vouchers worth ₹ 5,00,000 to its regional distributor \u003cem\u003eWestern Distributors\u003c/em\u003e (registered in Pune), AND separately sells ₹ 50,000 of pre-paid mobile recharges via UPI/internet banking to a Pune subscriber whose address in TeleFast\u0027s records is Nagpur.\u003c/p\u003e\u003cp\u003e(c) \u003cstrong\u003eCentral Health Ministry\u003c/strong\u003e releases an advertisement order of ₹ 9,64,000 on railway tickets issued across stations in Madhya Pradesh (713 stations) and Chhattisgarh (251 stations).\u003c/p\u003e\u003cp\u003e(d) \u003cstrong\u003eMinistry of Agriculture\u003c/strong\u003e issues a release order of ₹ 1,20,000 to \u003cem\u003eRailAds Ltd.\u003c/em\u003e for displaying advertisements on a train running across Delhi, Haryana, UP, MP, Maharashtra, Karnataka, and Goa, where track lengths are in the ratio 0.5 : 0.5 : 2 : 2 : 3 : 3 : 1 (total 12 units).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_MED_1",
@@ -4199,7 +4199,7 @@ const pf1_21_130317 = [
                                               "By floor area of the 3 bank offices"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under Rule 6 of the IGST Rules (Study Material Example 50, p. 3.51), start and end points constitute 2 points, and any intermediate point also constitutes a point if the benefit of the leased circuit is available there. Hence 1:1:1 -> ₹ 2,00,000 each in WB, Bihar, and Assam."
+                              "explanation":  "Under Rule 6 of the IGST Rules (Study Material Example 50, p. 3.51), start and end points constitute 2 points, and any intermediate point also constitutes a point if the benefit of the leased circuit is available there. Hence 1:1:1 -\u003e ₹ 2,00,000 each in WB, Bihar, and Assam."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_MED_2",
@@ -4212,7 +4212,7 @@ const pf1_21_130317 = [
                                               "Nagpur for both"
                                           ],
                               "answer":  2,
-                              "explanation":  "For pre-paid vouchers supplied through a distributor/selling agent u/s 12(11)(c)(i), POS is the distributor's address (Pune). For pre-paid recharge paid via internet banking or electronic mode (2nd proviso to Sec 12(11)), POS is the recipient's location on supplier's records (Nagpur)!"
+                              "explanation":  "For pre-paid vouchers supplied through a distributor/selling agent u/s 12(11)(c)(i), POS is the distributor\u0027s address (Pune). For pre-paid recharge paid via internet banking or electronic mode (2nd proviso to Sec 12(11)), POS is the recipient\u0027s location on supplier\u0027s records (Nagpur)!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_MED_3",
@@ -4225,7 +4225,7 @@ const pf1_21_130317 = [
                                               "Entire ₹ 9,64,000 in Delhi"
                                           ],
                               "answer":  1,
-                              "explanation":  "Watch the difference between Rule 3 Sl. No. 4 (trains) and Sl. No. 6 (railway tickets)! For advertisements on railway tickets, value is apportioned by the number of railway stations in each State (713:251 -> ₹ 7,13,000 MP and ₹ 2,51,000 Chhattisgarh; Study Material Example 60)."
+                              "explanation":  "Watch the difference between Rule 3 Sl. No. 4 (trains) and Sl. No. 6 (railway tickets)! For advertisements on railway tickets, value is apportioned by the number of railway stations in each State (713:251 -\u003e ₹ 7,13,000 MP and ₹ 2,51,000 Chhattisgarh; Study Material Example 60)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_MED_4",
@@ -4243,7 +4243,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_MED_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 12(14) read with Rule 3 (Sl. No. 7), if a Government ministry buys radio ads on 'FM Rainbow Delhi' whose physical studio/uplink is located in Noida (Uttar Pradesh), what is the Place of Supply?",
+                              "question":  "Under section 12(14) read with Rule 3 (Sl. No. 7), if a Government ministry buys radio ads on \u0027FM Rainbow Delhi\u0027 whose physical studio/uplink is located in Noida (Uttar Pradesh), what is the Place of Supply?",
                               "options":  [
                                               "Location of the Ministry",
                                               "Delhi",
@@ -4251,7 +4251,7 @@ const pf1_21_130317 = [
                                               "50% Delhi, 50% UP"
                                           ],
                               "answer":  1,
-                              "explanation":  "Per Rule 3 Sl. No. 7 and Study Material Example 61 (p. 3.60), for radio advertisements, POS is the State/UT which by virtue of the radio station's name it is part of (Delhi), even though the physical studio is in another State (Noida)."
+                              "explanation":  "Per Rule 3 Sl. No. 7 and Study Material Example 61 (p. 3.60), for radio advertisements, POS is the State/UT which by virtue of the radio station\u0027s name it is part of (Delhi), even though the physical studio is in another State (Noida)."
                           }
                       ]
     },
@@ -4260,9 +4260,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Domestic Services – Telecom, Banking/Stock Broking, Insurance & Govt Ads (Sec 12(11)–12(14), Rules 3 & 6)",
+        "topic":  "Domestic Services – Telecom, Banking/Stock Broking, Insurance \u0026 Govt Ads (Sec 12(11)–12(14), Rules 3 \u0026 6)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> The Government of India issues three consolidated release orders in November 2026 (Q3 of FY 2026-27) under section 12(14) read with Rule 3 of the IGST Rules (no contract-wise State split):</p><p>(1) <strong>TV Channel Campaign (₹ 20,00,000):</strong> Telecast across Delhi, UP, Uttarakhand, Bihar, and Jharkhand. BARC viewership figures for the last week of September 2026 are: Delhi = 1,00,000; UP+Uttarakhand region = 2,00,000; Bihar+Jharkhand region = 1,00,000. Latest Census population ratios are UP : Uttarakhand = 9 : 1 and Bihar : Jharkhand = 4 : 1.</p><p>(2) <strong>SMS Voter Campaign in Maharashtra &amp; Goa (₹ 12,00,000):</strong> Telecom circle of Maharashtra covers Maharashtra (excluding Mumbai) + Goa, while Mumbai is a separate telecom circle. TRAI subscriber counts for Q2 (Jul–Sep 2026) are: Maharashtra circle = 7 crore, Mumbai circle = 3 crore. Latest Census population ratio of Maharashtra (entire State) : Goa = 9 : 1.</p><p>(3) <strong>Internet Campaign (₹ 10,00,000):</strong> TRAI internet subscriber figures are taken for Q4 of FY 2025-26; AND separately, <strong>BharatNet Ltd.</strong> installs a leased circuit from Chennai to Mysuru with an intermediate hub in Bengaluru (where benefit is available at Bengaluru) for ₹ 9,00,000.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e The Government of India issues three consolidated release orders in November 2026 (Q3 of FY 2026-27) under section 12(14) read with Rule 3 of the IGST Rules (no contract-wise State split):\u003c/p\u003e\u003cp\u003e(1) \u003cstrong\u003eTV Channel Campaign (₹ 20,00,000):\u003c/strong\u003e Telecast across Delhi, UP, Uttarakhand, Bihar, and Jharkhand. BARC viewership figures for the last week of September 2026 are: Delhi = 1,00,000; UP+Uttarakhand region = 2,00,000; Bihar+Jharkhand region = 1,00,000. Latest Census population ratios are UP : Uttarakhand = 9 : 1 and Bihar : Jharkhand = 4 : 1.\u003c/p\u003e\u003cp\u003e(2) \u003cstrong\u003eSMS Voter Campaign in Maharashtra \u0026amp; Goa (₹ 12,00,000):\u003c/strong\u003e Telecom circle of Maharashtra covers Maharashtra (excluding Mumbai) + Goa, while Mumbai is a separate telecom circle. TRAI subscriber counts for Q2 (Jul–Sep 2026) are: Maharashtra circle = 7 crore, Mumbai circle = 3 crore. Latest Census population ratio of Maharashtra (entire State) : Goa = 9 : 1.\u003c/p\u003e\u003cp\u003e(3) \u003cstrong\u003eInternet Campaign (₹ 10,00,000):\u003c/strong\u003e TRAI internet subscriber figures are taken for Q4 of FY 2025-26; AND separately, \u003cstrong\u003eBharatNet Ltd.\u003c/strong\u003e installs a leased circuit from Chennai to Mysuru with an intermediate hub in Bengaluru (where benefit is available at Bengaluru) for ₹ 9,00,000.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_HARD_1",
@@ -4275,12 +4275,12 @@ const pf1_21_130317 = [
                                               "UP ₹ 9,00,000; UK ₹ 1,00,000; Bihar ₹ 4,00,000"
                                           ],
                               "answer":  3,
-                              "explanation":  "Following Rule 3 Sl. No. 8 (Study Material Example 62, p. 3.60–3.61): UP+UK 2,00,000 split 9:1 = UP 1,80,000, UK 20,000; Bihar+JH 1,00,000 split 4:1 = Bihar 80,000, JH 20,000; Delhi = 1,00,000. Total = 4,00,000 (ratio 5:9:1:4:1). Applied to ₹ 20,00,000 -> Delhi ₹ 5L, UP ₹ 9L, UK ₹ 1L, Bihar ₹ 4L, JH ₹ 1L!"
+                              "explanation":  "Following Rule 3 Sl. No. 8 (Study Material Example 62, p. 3.60–3.61): UP+UK 2,00,000 split 9:1 = UP 1,80,000, UK 20,000; Bihar+JH 1,00,000 split 4:1 = Bihar 80,000, JH 20,000; Delhi = 1,00,000. Total = 4,00,000 (ratio 5:9:1:4:1). Applied to ₹ 20,00,000 -\u003e Delhi ₹ 5L, UP ₹ 9L, UK ₹ 1L, Bihar ₹ 4L, JH ₹ 1L!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_HARD_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (2) (SMS Campaign in Maharashtra &amp; Goa for ₹ 12,00,000), how must the supplier compute the split between Maharashtra and Goa under Rule 3 (Sl. No. 11)?",
+                              "question":  "In (2) (SMS Campaign in Maharashtra \u0026amp; Goa for ₹ 12,00,000), how must the supplier compute the split between Maharashtra and Goa under Rule 3 (Sl. No. 11)?",
                               "options":  [
                                               "₹ 8,40,000 (Maharashtra) and ₹ 3,60,000 (Goa)",
                                               "Equally ₹ 6,00,000 each",
@@ -4288,7 +4288,7 @@ const pf1_21_130317 = [
                                               "₹ 9,60,000 (Maharashtra) and ₹ 2,40,000 (Goa)"
                                           ],
                               "answer":  2,
-                              "explanation":  "Per Study Material Example 67 (p. 3.63), because Maharashtra State includes Mumbai (which is a separate TRAI circle), the supplier MUST first add Maharashtra circle (7 Cr) + Mumbai circle (3 Cr) = 10 Cr combined subscribers, and then apply the Census population ratio (9:1) -> ₹ 10,80,000 Maharashtra and ₹ 1,20,000 Goa!"
+                              "explanation":  "Per Study Material Example 67 (p. 3.63), because Maharashtra State includes Mumbai (which is a separate TRAI circle), the supplier MUST first add Maharashtra circle (7 Cr) + Mumbai circle (3 Cr) = 10 Cr combined subscribers, and then apply the Census population ratio (9:1) -\u003e ₹ 10,80,000 Maharashtra and ₹ 1,20,000 Goa!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_HARD_3",
@@ -4306,7 +4306,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_HARD_4",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (3), how is BharatNet Ltd.'s ₹ 9,00,000 leased circuit (Chennai – Bengaluru – Mysuru, active benefit at Bengaluru) apportioned under Rule 6?",
+                              "question":  "In (3), how is BharatNet Ltd.\u0027s ₹ 9,00,000 leased circuit (Chennai – Bengaluru – Mysuru, active benefit at Bengaluru) apportioned under Rule 6?",
                               "options":  [
                                               "₹ 6,00,000 Tamil Nadu and ₹ 3,00,000 Karnataka",
                                               "₹ 9,00,000 entirely in Karnataka",
@@ -4314,7 +4314,7 @@ const pf1_21_130317 = [
                                               "₹ 4,50,000 Tamil Nadu and ₹ 4,50,000 Karnataka"
                                           ],
                               "answer":  2,
-                              "explanation":  "Per Study Material Example 49 (p. 3.50): Chennai (1 point in Tamil Nadu), Bengaluru (active intermediate point in Karnataka), Mysuru (end point in Karnataka) -> 1:2 ratio -> ₹ 3,00,000 in Tamil Nadu and ₹ 6,00,000 in Karnataka."
+                              "explanation":  "Per Study Material Example 49 (p. 3.50): Chennai (1 point in Tamil Nadu), Bengaluru (active intermediate point in Karnataka), Mysuru (end point in Karnataka) -\u003e 1:2 ratio -\u003e ₹ 3,00,000 in Tamil Nadu and ₹ 6,00,000 in Karnataka."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T4_HARD_5",
@@ -4336,9 +4336,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Cross-Border Services – Default Rule, Intermediary (Post-FA 2026), Performance & Property/Events (Sec 13(1)–13(7))",
+        "topic":  "Cross-Border Services – Default Rule, Intermediary (Post-FA 2026), Performance \u0026 Property/Events (Sec 13(1)–13(7))",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> GlobalBridge Solutions Ltd. (registered in New Delhi) enters into five cross-border service transactions during June 2026:</p><p>(i) Receives legal advice from an independent attorney in London (UK) for registering a trademark in the UK, paying £ 8,000.</p><p>(ii) Sends its senior software engineer to install and calibrate physical CNC equipment imported into GlobalBridge's New Delhi factory by hiring a German specialist engineer who flies to New Delhi for 10 days.</p><p>(iii) Mr. C (an architect in New Delhi) renders architectural design services to Mr. Z (resident of New York, USA) for a luxury villa located in Pune (Maharashtra).</p><p>(iv) EventCo India (Mumbai) organizes an international medical conference in Singapore for a US pharmaceutical company.</p><p>(v) GlobalBridge acts as a procurement intermediary/agent facilitating supply of textiles between Indian mills and a foreign buyer in Tokyo (Japan), earning a 5% commission in convertible foreign exchange.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e GlobalBridge Solutions Ltd. (registered in New Delhi) enters into five cross-border service transactions during June 2026:\u003c/p\u003e\u003cp\u003e(i) Receives legal advice from an independent attorney in London (UK) for registering a trademark in the UK, paying £ 8,000.\u003c/p\u003e\u003cp\u003e(ii) Sends its senior software engineer to install and calibrate physical CNC equipment imported into GlobalBridge\u0027s New Delhi factory by hiring a German specialist engineer who flies to New Delhi for 10 days.\u003c/p\u003e\u003cp\u003e(iii) Mr. C (an architect in New Delhi) renders architectural design services to Mr. Z (resident of New York, USA) for a luxury villa located in Pune (Maharashtra).\u003c/p\u003e\u003cp\u003e(iv) EventCo India (Mumbai) organizes an international medical conference in Singapore for a US pharmaceutical company.\u003c/p\u003e\u003cp\u003e(v) GlobalBridge acts as a procurement intermediary/agent facilitating supply of textiles between Indian mills and a foreign buyer in Tokyo (Japan), earning a 5% commission in convertible foreign exchange.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_EASY_1",
@@ -4356,7 +4356,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_EASY_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 13(3)(a), what is the Place of Supply for the German engineer's on-site machine installation in New Delhi in (ii)?",
+                              "question":  "Under section 13(3)(a), what is the Place of Supply for the German engineer\u0027s on-site machine installation in New Delhi in (ii)?",
                               "options":  [
                                               "Mumbai Port",
                                               "New Delhi, India",
@@ -4369,7 +4369,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_EASY_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 13(4), what is the Place of Supply for Mr. C's (New Delhi) architectural services to Mr. Z (New York) for the Pune villa in (iii)?",
+                              "question":  "Under section 13(4), what is the Place of Supply for Mr. C\u0027s (New Delhi) architectural services to Mr. Z (New York) for the Pune villa in (iii)?",
                               "options":  [
                                               "New York, USA",
                                               "Pune, Maharashtra (place where the immovable property is located)",
@@ -4395,7 +4395,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_EASY_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Following the omission of section 13(8)(b) by the Finance Act, 2026 (w.e.f. 30.03.2026), what is the Place of Supply for GlobalBridge's intermediary services to the Tokyo buyer in (v)?",
+                              "question":  "Following the omission of section 13(8)(b) by the Finance Act, 2026 (w.e.f. 30.03.2026), what is the Place of Supply for GlobalBridge\u0027s intermediary services to the Tokyo buyer in (v)?",
                               "options":  [
                                               "Exempt regardless of POS",
                                               "Location of Indian textile mills",
@@ -4403,7 +4403,7 @@ const pf1_21_130317 = [
                                               "New Delhi, India (location of supplier u/s 13(8)(b))"
                                           ],
                               "answer":  2,
-                              "explanation":  "Section 13(8)(b) was omitted by the Finance Act, 2026 w.e.f. 30.03.2026. Consequently, cross-border intermediary services are governed by the default rule u/s 13(2) — location of the recipient of services (Tokyo, Japan; Study Material Example 83 &amp; Q6)."
+                              "explanation":  "Section 13(8)(b) was omitted by the Finance Act, 2026 w.e.f. 30.03.2026. Consequently, cross-border intermediary services are governed by the default rule u/s 13(2) — location of the recipient of services (Tokyo, Japan; Study Material Example 83 \u0026amp; Q6)."
                           }
                       ]
     },
@@ -4412,14 +4412,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Cross-Border Services – Default Rule, Intermediary (Post-FA 2026), Performance & Property/Events (Sec 13(1)–13(7))",
+        "topic":  "Cross-Border Services – Default Rule, Intermediary (Post-FA 2026), Performance \u0026 Property/Events (Sec 13(1)–13(7))",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine five cross-border technical, repair, and transport engagements during July 2026:</p><p>(a) <strong>Bengaluru TechSoft Pvt. Ltd.</strong> installs and patches proprietary firmware onto mobile phones physically located in the USA via remote electronic access from Bengaluru for a US mobile manufacturer.</p><p>(b) <strong>Surat GemCraft Pvt. Ltd.</strong> temporarily imports rough/unpolished diamonds from a Belgium merchant for cutting, polishing, and finishing in Surat, and exports the finished diamonds back to Belgium without putting them to any other use in India.</p><p>(c) <strong>SiliconChip India Ltd.</strong> (Bengaluru) designs integrated circuit (IC) layouts electronically for a Taiwan semiconductor firm using Taiwan firm's IP blocks; Taiwan firm ships 5 sample prototype hardware chips to Bengaluru purely so SiliconChip can test and validate its software design as an ancillary part of the composite design contract.</p><p>(d) <strong>OceanFreight Lines</strong> (located in Singapore) transports export machinery from Chennai Port to Hamburg (Germany) for <strong>Apex Machines Ltd.</strong> (registered in Chennai).</p><p>(e) <strong>KoreaMotors</strong> (South Korea) hires <strong>PQR Consultants</strong> (New Delhi) to conduct on-ground consumer vehicle-testing research across 5 countries — South Korea, Japan, Thailand, Singapore, and India (New Delhi).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine five cross-border technical, repair, and transport engagements during July 2026:\u003c/p\u003e\u003cp\u003e(a) \u003cstrong\u003eBengaluru TechSoft Pvt. Ltd.\u003c/strong\u003e installs and patches proprietary firmware onto mobile phones physically located in the USA via remote electronic access from Bengaluru for a US mobile manufacturer.\u003c/p\u003e\u003cp\u003e(b) \u003cstrong\u003eSurat GemCraft Pvt. Ltd.\u003c/strong\u003e temporarily imports rough/unpolished diamonds from a Belgium merchant for cutting, polishing, and finishing in Surat, and exports the finished diamonds back to Belgium without putting them to any other use in India.\u003c/p\u003e\u003cp\u003e(c) \u003cstrong\u003eSiliconChip India Ltd.\u003c/strong\u003e (Bengaluru) designs integrated circuit (IC) layouts electronically for a Taiwan semiconductor firm using Taiwan firm\u0027s IP blocks; Taiwan firm ships 5 sample prototype hardware chips to Bengaluru purely so SiliconChip can test and validate its software design as an ancillary part of the composite design contract.\u003c/p\u003e\u003cp\u003e(d) \u003cstrong\u003eOceanFreight Lines\u003c/strong\u003e (located in Singapore) transports export machinery from Chennai Port to Hamburg (Germany) for \u003cstrong\u003eApex Machines Ltd.\u003c/strong\u003e (registered in Chennai).\u003c/p\u003e\u003cp\u003e(e) \u003cstrong\u003eKoreaMotors\u003c/strong\u003e (South Korea) hires \u003cstrong\u003ePQR Consultants\u003c/strong\u003e (New Delhi) to conduct on-ground consumer vehicle-testing research across 5 countries — South Korea, Japan, Thailand, Singapore, and India (New Delhi).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_MED_1",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under the first proviso to section 13(3)(a), what is the Place of Supply for Bengaluru TechSoft's remote firmware installation on US mobile phones in (a)?",
+                              "question":  "Under the first proviso to section 13(3)(a), what is the Place of Supply for Bengaluru TechSoft\u0027s remote firmware installation on US mobile phones in (a)?",
                               "options":  [
                                               "Location of telecom server",
                                               "Bengaluru, India",
@@ -4432,7 +4432,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_MED_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "What is the Place of Supply for cutting & polishing the temporarily imported diamonds in (b)?",
+                              "question":  "What is the Place of Supply for cutting \u0026 polishing the temporarily imported diamonds in (b)?",
                               "options":  [
                                               "Surat, Gujarat",
                                               "Belgium",
@@ -4440,12 +4440,12 @@ const pf1_21_130317 = [
                                               "Mumbai Customs port"
                                           ],
                               "answer":  1,
-                              "explanation":  "Under the second proviso to section 13(3)(a) and Circular No. 103/22/2019-GST, services on goods temporarily imported into India for repairs/treatment/process (including diamond cutting &amp; polishing) and exported without other use are excluded from Sec 13(3)(a) and governed by Sec 13(2) -> Belgium."
+                              "explanation":  "Under the second proviso to section 13(3)(a) and Circular No. 103/22/2019-GST, services on goods temporarily imported into India for repairs/treatment/process (including diamond cutting \u0026amp; polishing) and exported without other use are excluded from Sec 13(3)(a) and governed by Sec 13(2) -\u003e Belgium."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_MED_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "How is the Place of Supply determined for SiliconChip India's ESDM chip design + prototype hardware testing in (c)?",
+                              "question":  "How is the Place of Supply determined for SiliconChip India\u0027s ESDM chip design + prototype hardware testing in (c)?",
                               "options":  [
                                               "Taiwan u/s 13(2)",
                                               "Bengaluru, India u/s 13(3)(a)",
@@ -4453,12 +4453,12 @@ const pf1_21_130317 = [
                                               "Exempt u/s 13(13)"
                                           ],
                               "answer":  0,
-                              "explanation":  "Circular No. 118/37/2019-GST clarifies that artificial vivisection of a composite ESDM design contract is impermissible; testing on sample prototype hardware is ancillary to principal supply of software/chip design, so POS is recipient's location (Taiwan) u/s 13(2) — NOT Sec 13(3)(a)."
+                              "explanation":  "Circular No. 118/37/2019-GST clarifies that artificial vivisection of a composite ESDM design contract is impermissible; testing on sample prototype hardware is ancillary to principal supply of software/chip design, so POS is recipient\u0027s location (Taiwan) u/s 13(2) — NOT Sec 13(3)(a)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_MED_4",
                               "chapter_name":  "Place of Supply",
-                              "question":  "What is the Place of Supply for OceanFreight Lines (Singapore) transporting Apex Machines' (Chennai) cargo to Hamburg in (d)?",
+                              "question":  "What is the Place of Supply for OceanFreight Lines (Singapore) transporting Apex Machines\u0027 (Chennai) cargo to Hamburg in (d)?",
                               "options":  [
                                               "Exempt as export cargo",
                                               "Singapore",
@@ -4466,12 +4466,12 @@ const pf1_21_130317 = [
                                               "Chennai, India"
                                           ],
                               "answer":  3,
-                              "explanation":  "Section 13(9) was omitted w.e.f. 01.10.2023. Circular No. 203/15/2023-GST (Study Material p. 3.90) confirms that cross-border transportation of goods now falls under default rule Sec 13(2) — location of recipient (Chennai, India -> taxable under IGST RCM!)."
+                              "explanation":  "Section 13(9) was omitted w.e.f. 01.10.2023. Circular No. 203/15/2023-GST (Study Material p. 3.90) confirms that cross-border transportation of goods now falls under default rule Sec 13(2) — location of recipient (Chennai, India -\u003e taxable under IGST RCM!)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_MED_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 13(6), what is the Place of Supply for PQR Consultants' 5-country vehicle research for KoreaMotors in (e)?",
+                              "question":  "Under section 13(6), what is the Place of Supply for PQR Consultants\u0027 5-country vehicle research for KoreaMotors in (e)?",
                               "options":  [
                                               "South Korea",
                                               "Outside India",
@@ -4488,14 +4488,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Cross-Border Services – Default Rule, Intermediary (Post-FA 2026), Performance & Property/Events (Sec 13(1)–13(7))",
+        "topic":  "Cross-Border Services – Default Rule, Intermediary (Post-FA 2026), Performance \u0026 Property/Events (Sec 13(1)–13(7))",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Analyse four advanced multi-State and multi-country cross-border cases under Section 13 read with Rules 7, 8, and 9 of the IGST Rules (no contractual value breakup exists):</p><p>(1) <strong>EuroTest GmbH</strong> (Germany) sends two industrial turbines to India for load testing — one turbine (invoice value ₹ 40 lakh) is tested in Odisha and another identical-purpose turbine (invoice value ₹ 60 lakh) is tested in Andhra Pradesh by <strong>Kalinga Inspect Ltd.</strong> (Kolkata) for a consolidated fee of ₹ 10,00,000. Separately, Kalinga tests a <em>single</em> German dredging rig sequentially in both Odisha and Andhra Pradesh for a consolidated fee of ₹ 8,00,000.</p><p>(2) <strong>Mr. Z</strong> (resident of New York, USA) hires <strong>DecorIndia Pvt. Ltd.</strong> (New Delhi) to provide interior design services for three properties owned by Mr. Z: Property A (Pune, 4,000 sq ft), Property B (Goa, 6,000 sq ft), and Property C (New York, 5,000 sq ft) for a consolidated fee of ₹ 20,00,000.</p><p>(3) <strong>DubaiArt Foundation</strong> (UAE) hires <strong>StarEvents India</strong> (Mumbai) to organize an international art exhibition across 3 locations: Dubai, Mumbai, and Bengaluru for ₹ 18,00,000 consolidated (GAAP attributes 40% to Dubai, 36% to Mumbai, and 24% to Bengaluru).</p><p>(4) <strong>Dr. Rao</strong> (Bengaluru) exports an agricultural harvester to a buyer in Kenya; the harvester breaks down in Kenya, is temporarily imported back to Bengaluru for paid repairs, and is put to commercial harvesting demonstration in Karnataka for 2 months before being re-exported to Kenya.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Analyse four advanced multi-State and multi-country cross-border cases under Section 13 read with Rules 7, 8, and 9 of the IGST Rules (no contractual value breakup exists):\u003c/p\u003e\u003cp\u003e(1) \u003cstrong\u003eEuroTest GmbH\u003c/strong\u003e (Germany) sends two industrial turbines to India for load testing — one turbine (invoice value ₹ 40 lakh) is tested in Odisha and another identical-purpose turbine (invoice value ₹ 60 lakh) is tested in Andhra Pradesh by \u003cstrong\u003eKalinga Inspect Ltd.\u003c/strong\u003e (Kolkata) for a consolidated fee of ₹ 10,00,000. Separately, Kalinga tests a \u003cem\u003esingle\u003c/em\u003e German dredging rig sequentially in both Odisha and Andhra Pradesh for a consolidated fee of ₹ 8,00,000.\u003c/p\u003e\u003cp\u003e(2) \u003cstrong\u003eMr. Z\u003c/strong\u003e (resident of New York, USA) hires \u003cstrong\u003eDecorIndia Pvt. Ltd.\u003c/strong\u003e (New Delhi) to provide interior design services for three properties owned by Mr. Z: Property A (Pune, 4,000 sq ft), Property B (Goa, 6,000 sq ft), and Property C (New York, 5,000 sq ft) for a consolidated fee of ₹ 20,00,000.\u003c/p\u003e\u003cp\u003e(3) \u003cstrong\u003eDubaiArt Foundation\u003c/strong\u003e (UAE) hires \u003cstrong\u003eStarEvents India\u003c/strong\u003e (Mumbai) to organize an international art exhibition across 3 locations: Dubai, Mumbai, and Bengaluru for ₹ 18,00,000 consolidated (GAAP attributes 40% to Dubai, 36% to Mumbai, and 24% to Bengaluru).\u003c/p\u003e\u003cp\u003e(4) \u003cstrong\u003eDr. Rao\u003c/strong\u003e (Bengaluru) exports an agricultural harvester to a buyer in Kenya; the harvester breaks down in Kenya, is temporarily imported back to Bengaluru for paid repairs, and is put to commercial harvesting demonstration in Karnataka for 2 months before being re-exported to Kenya.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_HARD_1",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (1), under Rule 7 of the IGST Rules, how are Kalinga Inspect Ltd.'s two consolidated contracts apportioned between Odisha and Andhra Pradesh?",
+                              "question":  "In (1), under Rule 7 of the IGST Rules, how are Kalinga Inspect Ltd.\u0027s two consolidated contracts apportioned between Odisha and Andhra Pradesh?",
                               "options":  [
                                               "Invoice value ratio on both contracts",
                                               "Entire fee in Kolkata",
@@ -4503,12 +4503,12 @@ const pf1_21_130317 = [
                                               "Equally 50:50 on both contracts"
                                           ],
                               "answer":  2,
-                              "explanation":  "Rule 7 of IGST Rules (Study Material Examples 75 &amp; 76, pp. 3.73–3.74) draws this exact distinction: (i) Services on the SAME goods -> split EQUALLY across States where performed; (ii) Services on DIFFERENT goods -> split in ratio of INVOICE VALUE of goods in each State!"
+                              "explanation":  "Rule 7 of IGST Rules (Study Material Examples 75 \u0026amp; 76, pp. 3.73–3.74) draws this exact distinction: (i) Services on the SAME goods -\u003e split EQUALLY across States where performed; (ii) Services on DIFFERENT goods -\u003e split in ratio of INVOICE VALUE of goods in each State!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_HARD_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (2), what is the Place of Supply and value split for Mr. Z's (New York) properties in Pune, Goa, and New York under section 13(4), 13(6), 13(7) and Rule 8?",
+                              "question":  "In (2), what is the Place of Supply and value split for Mr. Z\u0027s (New York) properties in Pune, Goa, and New York under section 13(4), 13(6), 13(7) and Rule 8?",
                               "options":  [
                                               "New York (recipient location)",
                                               "Apportioned 4:6:5 across Pune, Goa, and New York",
@@ -4516,7 +4516,7 @@ const pf1_21_130317 = [
                                               "₹ 8,00,000 Maharashtra and ₹ 12,00,000 Goa"
                                           ],
                               "answer":  3,
-                              "explanation":  "Under section 13(6) (Study Material Example 79, p. 3.75), when immovable property services u/s 13(4) are supplied at multiple locations including a location in the taxable territory, POS is the location in the taxable territory (India: Pune &amp; Goa). Under Sec 13(7) &amp; Rule 8 (applying Rule 4), the full ₹ 20L is split between Maharashtra and Goa in area ratio 4,000:6,000 -> ₹ 8L and ₹ 12L!"
+                              "explanation":  "Under section 13(6) (Study Material Example 79, p. 3.75), when immovable property services u/s 13(4) are supplied at multiple locations including a location in the taxable territory, POS is the location in the taxable territory (India: Pune \u0026amp; Goa). Under Sec 13(7) \u0026amp; Rule 8 (applying Rule 4), the full ₹ 20L is split between Maharashtra and Goa in area ratio 4,000:6,000 -\u003e ₹ 8L and ₹ 12L!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_HARD_3",
@@ -4529,12 +4529,12 @@ const pf1_21_130317 = [
                                               "Entire ₹ 18,00,000 in Mumbai"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under section 13(6), because the Sec 13(5) event is held at multiple locations including taxable territory (Mumbai &amp; Bengaluru), POS is the location in the taxable territory (100% taxable in India, NOT 60%!). Under Sec 13(7) &amp; Rule 9 (applying Rule 5 GAAP), Mumbai:Bengaluru (3:2) yields ₹ 10.80L Maharashtra and ₹ 7.20L Karnataka."
+                              "explanation":  "Under section 13(6), because the Sec 13(5) event is held at multiple locations including taxable territory (Mumbai \u0026amp; Bengaluru), POS is the location in the taxable territory (100% taxable in India, NOT 60%!). Under Sec 13(7) \u0026amp; Rule 9 (applying Rule 5 GAAP), Mumbai:Bengaluru (3:2) yields ₹ 10.80L Maharashtra and ₹ 7.20L Karnataka."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_HARD_4",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (4), because the temporarily imported harvester was put to commercial harvesting demonstration in Karnataka for 2 months before re-export, what is the Place of Supply for Dr. Rao's repair service?",
+                              "question":  "In (4), because the temporarily imported harvester was put to commercial harvesting demonstration in Karnataka for 2 months before re-export, what is the Place of Supply for Dr. Rao\u0027s repair service?",
                               "options":  [
                                               "50% Kenya, 50% Karnataka",
                                               "Exempt as re-export",
@@ -4542,14 +4542,14 @@ const pf1_21_130317 = [
                                               "Bengaluru, Karnataka u/s 13(3)(a)"
                                           ],
                               "answer":  3,
-                              "explanation":  "The second proviso to section 13(3)(a) applies ONLY if the goods are re-exported 'without being put to any use in India, other than that which is required for such repairs or treatment or process'. Commercial harvesting use for 2 months forfeits the proviso -> Sec 13(3)(a) applies -> POS = Bengaluru!"
+                              "explanation":  "The second proviso to section 13(3)(a) applies ONLY if the goods are re-exported \u0027without being put to any use in India, other than that which is required for such repairs or treatment or process\u0027. Commercial harvesting use for 2 months forfeits the proviso -\u003e Sec 13(3)(a) applies -\u003e POS = Bengaluru!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T5_HARD_5",
                               "chapter_name":  "Place of Supply",
                               "question":  "If an overseas consulting firm renders advisory services (covered u/s 13(2)) to a walk-in foreign tourist in Mumbai whose location/address is NOT available in the ordinary course of business, what is the Place of Supply u/s 13(2) proviso?",
                               "options":  [
-                                              "Location of tourist's passport country",
+                                              "Location of tourist\u0027s passport country",
                                               "New Delhi",
                                               "Location of the supplier of services",
                                               "Mumbai (where tourist was present)"
@@ -4564,14 +4564,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Cross-Border Services – Banking, Transport Hiring, OIDAR, Sec 13(13) & Circulars 220/230/232",
+        "topic":  "Cross-Border Services – Banking, Transport Hiring, OIDAR, Sec 13(13) \u0026 Circulars 220/230/232",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine five cross-border service transactions during August 2026 under sections 13(8) to 13(13) of the IGST Act:</p><p>(i) Varanasi Bank (UP, India) provides NRE account maintenance services to Mr. C, an NRI residing in Dubai, UAE.</p><p>(ii) Mr. D (resident of New Delhi) hires a luxury yacht for 20 days from a yacht charter company located in London, UK.</p><p>(iii) Mr. A (a foreign tourist) buys a New Delhi–Colombo (Sri Lanka) non-stop flight ticket from an airline registered in New Delhi and boards the flight at New Delhi.</p><p>(iv) AeroMRO Ltd. (Bengaluru) provides Maintenance, Repair, and Overhaul (MRO) services on aircraft engines belonging to Singapore Airlines (for use in its airline business).</p><p>(v) PharmaLab India Ltd. (Hyderabad) conducts Phase-II clinical trials under a direct contract with a Swiss pharma company (fulfilling all export conditions except POS check).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine five cross-border service transactions during August 2026 under sections 13(8) to 13(13) of the IGST Act:\u003c/p\u003e\u003cp\u003e(i) Varanasi Bank (UP, India) provides NRE account maintenance services to Mr. C, an NRI residing in Dubai, UAE.\u003c/p\u003e\u003cp\u003e(ii) Mr. D (resident of New Delhi) hires a luxury yacht for 20 days from a yacht charter company located in London, UK.\u003c/p\u003e\u003cp\u003e(iii) Mr. A (a foreign tourist) buys a New Delhi–Colombo (Sri Lanka) non-stop flight ticket from an airline registered in New Delhi and boards the flight at New Delhi.\u003c/p\u003e\u003cp\u003e(iv) AeroMRO Ltd. (Bengaluru) provides Maintenance, Repair, and Overhaul (MRO) services on aircraft engines belonging to Singapore Airlines (for use in its airline business).\u003c/p\u003e\u003cp\u003e(v) PharmaLab India Ltd. (Hyderabad) conducts Phase-II clinical trials under a direct contract with a Swiss pharma company (fulfilling all export conditions except POS check).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_EASY_1",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 13(8)(a), what is the Place of Supply for Varanasi Bank's NRE account services to Mr. C (Dubai) in (i)?",
+                              "question":  "Under section 13(8)(a), what is the Place of Supply for Varanasi Bank\u0027s NRE account services to Mr. C (Dubai) in (i)?",
                               "options":  [
                                               "Dubai, UAE",
                                               "Mumbai (RBI head office)",
@@ -4579,12 +4579,12 @@ const pf1_21_130317 = [
                                               "Exempt as export of service"
                                           ],
                               "answer":  2,
-                              "explanation":  "Under section 13(8)(a) read with Explanation (a), banking services to 'account holders' (explicitly including NRE and NRO accounts) have POS at the location of the supplier of services (Varanasi, UP)."
+                              "explanation":  "Under section 13(8)(a) read with Explanation (a), banking services to \u0027account holders\u0027 (explicitly including NRE and NRO accounts) have POS at the location of the supplier of services (Varanasi, UP)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_EASY_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 13(8)(c), what is the Place of Supply for Mr. D's 20-day yacht hire from the London company in (ii)?",
+                              "question":  "Under section 13(8)(c), what is the Place of Supply for Mr. D\u0027s 20-day yacht hire from the London company in (ii)?",
                               "options":  [
                                               "Where yacht sails",
                                               "London, UK",
@@ -4597,12 +4597,12 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_EASY_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 13(10), what is the Place of Supply for the foreign tourist's New Delhi–Colombo flight in (iii)?",
+                              "question":  "Under section 13(10), what is the Place of Supply for the foreign tourist\u0027s New Delhi–Colombo flight in (iii)?",
                               "options":  [
                                               "New Delhi, India",
                                               "Colombo, Sri Lanka",
                                               "Mumbai",
-                                              "Tourist's home country"
+                                              "Tourist\u0027s home country"
                                           ],
                               "answer":  0,
                               "explanation":  "Under section 13(10), POS for cross-border passenger transportation is the place where the passenger embarks on the conveyance for a continuous journey (New Delhi; Study Material Example 85)."
@@ -4610,7 +4610,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_EASY_4",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under Notification No. 04/2019-IT issued u/s 13(13), what is the Place of Supply for AeroMRO Ltd.'s B2B aircraft engine MRO services to Singapore Airlines in (iv)?",
+                              "question":  "Under Notification No. 04/2019-IT issued u/s 13(13), what is the Place of Supply for AeroMRO Ltd.\u0027s B2B aircraft engine MRO services to Singapore Airlines in (iv)?",
                               "options":  [
                                               "Singapore",
                                               "Bengaluru, India",
@@ -4623,7 +4623,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_EASY_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Under section 13(13) Notification No. 04/2019-IT, what is the Place of Supply for PharmaLab India's clinical trials for the Swiss pharma company in (v)?",
+                              "question":  "Under section 13(13) Notification No. 04/2019-IT, what is the Place of Supply for PharmaLab India\u0027s clinical trials for the Swiss pharma company in (v)?",
                               "options":  [
                                               "Switzerland",
                                               "Hyderabad, India",
@@ -4631,7 +4631,7 @@ const pf1_21_130317 = [
                                               "Taxable at 18% CGST/SGST"
                                           ],
                               "answer":  0,
-                              "explanation":  "Clinical trials (Sl. No. 9) are among the 10 specified pharmaceutical R&D services notified u/s 13(13) where POS is the location of the foreign recipient (Switzerland), enabling export of service treatment."
+                              "explanation":  "Clinical trials (Sl. No. 9) are among the 10 specified pharmaceutical R\u0026D services notified u/s 13(13) where POS is the location of the foreign recipient (Switzerland), enabling export of service treatment."
                           }
                       ]
     },
@@ -4640,14 +4640,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Cross-Border Services – Banking, Transport Hiring, OIDAR, Sec 13(13) & Circulars 220/230/232",
+        "topic":  "Cross-Border Services – Banking, Transport Hiring, OIDAR, Sec 13(13) \u0026 Circulars 220/230/232",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine four high-frequency CBIC Circular &amp; statutory cross-border scenarios from September 2026:</p><p>(a) <strong>Indus Bank Ltd.</strong> (Mumbai) provides <strong>custodial services</strong> (safekeeping of Indian securities, dividend collection, corporate action tracking) to <strong>Tiger Global FPI</strong> (a Foreign Portfolio Investor registered in Mauritius), earning ₹ 25,00,000 fees in USD.</p><p>(b) <strong>AdSpark India Pvt. Ltd.</strong> (New Delhi) enters into a comprehensive one-stop agreement with <strong>BrandUS Inc.</strong> (USA) to plan, design, procure media space from Indian TV channels on principal-to-principal basis, and run an Indian consumer campaign targeting Indian audiences; BrandUS's Indian subsidiary coordinates feedback, while AdSpark invoices BrandUS directly and receives USD.</p><p>(c) <strong>CloudVault Data Centers Ltd.</strong> (Chennai) provides comprehensive <strong>data hosting services</strong> (server rack space, uninterrupted power, network connectivity, firewall, monitoring) on its own account to <strong>SkyCloud Corp</strong> (a Cloud Computing Service Provider in Singapore), with zero interaction with SkyCloud's end users.</p><p>(d) <strong>AirLease Ireland</strong> leases a commercial Boeing aircraft (not a yacht) to <strong>GoIndia Airlines</strong> (New Delhi) for 25 days (less than 1 month).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine four high-frequency CBIC Circular \u0026amp; statutory cross-border scenarios from September 2026:\u003c/p\u003e\u003cp\u003e(a) \u003cstrong\u003eIndus Bank Ltd.\u003c/strong\u003e (Mumbai) provides \u003cstrong\u003ecustodial services\u003c/strong\u003e (safekeeping of Indian securities, dividend collection, corporate action tracking) to \u003cstrong\u003eTiger Global FPI\u003c/strong\u003e (a Foreign Portfolio Investor registered in Mauritius), earning ₹ 25,00,000 fees in USD.\u003c/p\u003e\u003cp\u003e(b) \u003cstrong\u003eAdSpark India Pvt. Ltd.\u003c/strong\u003e (New Delhi) enters into a comprehensive one-stop agreement with \u003cstrong\u003eBrandUS Inc.\u003c/strong\u003e (USA) to plan, design, procure media space from Indian TV channels on principal-to-principal basis, and run an Indian consumer campaign targeting Indian audiences; BrandUS\u0027s Indian subsidiary coordinates feedback, while AdSpark invoices BrandUS directly and receives USD.\u003c/p\u003e\u003cp\u003e(c) \u003cstrong\u003eCloudVault Data Centers Ltd.\u003c/strong\u003e (Chennai) provides comprehensive \u003cstrong\u003edata hosting services\u003c/strong\u003e (server rack space, uninterrupted power, network connectivity, firewall, monitoring) on its own account to \u003cstrong\u003eSkyCloud Corp\u003c/strong\u003e (a Cloud Computing Service Provider in Singapore), with zero interaction with SkyCloud\u0027s end users.\u003c/p\u003e\u003cp\u003e(d) \u003cstrong\u003eAirLease Ireland\u003c/strong\u003e leases a commercial Boeing aircraft (not a yacht) to \u003cstrong\u003eGoIndia Airlines\u003c/strong\u003e (New Delhi) for 25 days (less than 1 month).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_MED_1",
                               "chapter_name":  "Place of Supply",
-                              "question":  "What is the Place of Supply for Indus Bank's custodial services to Tiger Global FPI in (a)?",
+                              "question":  "What is the Place of Supply for Indus Bank\u0027s custodial services to Tiger Global FPI in (a)?",
                               "options":  [
                                               "Mauritius u/s 13(2)",
                                               "Location of stock exchange",
@@ -4655,12 +4655,12 @@ const pf1_21_130317 = [
                                               "Mumbai u/s 13(8)(a)"
                                           ],
                               "answer":  0,
-                              "explanation":  "Circular No. 220/14/2024-GST clarifies that custodial services provided by banks/FIs to FPIs are NOT covered under 'services to account holders' u/s 13(8)(a) (which applies to interest-bearing deposit accounts). Hence POS falls under default rule Sec 13(2) -> Mauritius (location of FPI)."
+                              "explanation":  "Circular No. 220/14/2024-GST clarifies that custodial services provided by banks/FIs to FPIs are NOT covered under \u0027services to account holders\u0027 u/s 13(8)(a) (which applies to interest-bearing deposit accounts). Hence POS falls under default rule Sec 13(2) -\u003e Mauritius (location of FPI)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_MED_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Who is the 'recipient' and what is the Place of Supply for AdSpark India's advertising campaign in (b)?",
+                              "question":  "Who is the \u0027recipient\u0027 and what is the Place of Supply for AdSpark India\u0027s advertising campaign in (b)?",
                               "options":  [
                                               "Recipient: BrandUS Inc.; POS: USA",
                                               "Recipient: Mumbai broadcaster; POS: Mumbai",
@@ -4668,12 +4668,12 @@ const pf1_21_130317 = [
                                               "Recipient: Indian subsidiary; POS: India"
                                           ],
                               "answer":  0,
-                              "explanation":  "Circular No. 230/24/2024-GST clarifies that (1) neither Indian target audience nor the Indian subsidiary/representative is 'recipient' u/s 2(93), (2) comprehensive P2P advertising does not trigger Sec 13(3)(a)/(b) or intermediary, and (3) POS is foreign client's location (USA) u/s 13(2)."
+                              "explanation":  "Circular No. 230/24/2024-GST clarifies that (1) neither Indian target audience nor the Indian subsidiary/representative is \u0027recipient\u0027 u/s 2(93), (2) comprehensive P2P advertising does not trigger Sec 13(3)(a)/(b) or intermediary, and (3) POS is foreign client\u0027s location (USA) u/s 13(2)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_MED_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "What is the Place of Supply for CloudVault Data Centers' data hosting services to SkyCloud Corp (Singapore) in (c)?",
+                              "question":  "What is the Place of Supply for CloudVault Data Centers\u0027 data hosting services to SkyCloud Corp (Singapore) in (c)?",
                               "options":  [
                                               "Chennai u/s 13(3)(a)",
                                               "Chennai u/s 13(4)",
@@ -4681,7 +4681,7 @@ const pf1_21_130317 = [
                                               "Singapore u/s 13(2)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Circular No. 232/26/2024-GST confirms that DHSP services to foreign CCSPs are P2P services (not intermediary), neither immovable property u/s 13(4) nor goods made available u/s 13(3)(a), so POS is location of foreign CCSP (Singapore) u/s 13(2) -> export of services!"
+                              "explanation":  "Circular No. 232/26/2024-GST confirms that DHSP services to foreign CCSPs are P2P services (not intermediary), neither immovable property u/s 13(4) nor goods made available u/s 13(3)(a), so POS is location of foreign CCSP (Singapore) u/s 13(2) -\u003e export of services!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_MED_4",
@@ -4694,7 +4694,7 @@ const pf1_21_130317 = [
                                               "New Delhi, India u/s 13(2)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Section 13(8)(c) covers hiring of means of transport 'including yachts BUT EXCLUDING aircrafts and vessels, up to a period of one month'. Since aircrafts and vessels are excluded from Sec 13(8)(c), the 25-day aircraft lease falls under Sec 13(2) -> location of recipient (New Delhi, India)!"
+                              "explanation":  "Section 13(8)(c) covers hiring of means of transport \u0027including yachts BUT EXCLUDING aircrafts and vessels, up to a period of one month\u0027. Since aircrafts and vessels are excluded from Sec 13(8)(c), the 25-day aircraft lease falls under Sec 13(2) -\u003e location of recipient (New Delhi, India)!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_MED_5",
@@ -4707,7 +4707,7 @@ const pf1_21_130317 = [
                                               "London, UK u/s 13(8)(c)"
                                           ],
                               "answer":  2,
-                              "explanation":  "Section 13(8)(c) applies to hiring of means of transport (including yachts) ONLY 'up to a period of one month'. Hiring for 45 days (> 1 month) falls outside Sec 13(8)(c) and reverts to default rule Sec 13(2) -> location of recipient (New Delhi)!"
+                              "explanation":  "Section 13(8)(c) applies to hiring of means of transport (including yachts) ONLY \u0027up to a period of one month\u0027. Hiring for 45 days (\u003e 1 month) falls outside Sec 13(8)(c) and reverts to default rule Sec 13(2) -\u003e location of recipient (New Delhi)!"
                           }
                       ]
     },
@@ -4716,9 +4716,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Cross-Border Services – Banking, Transport Hiring, OIDAR, Sec 13(13) & Circulars 220/230/232",
+        "topic":  "Cross-Border Services – Banking, Transport Hiring, OIDAR, Sec 13(13) \u0026 Circulars 220/230/232",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Analyse four nuanced cross-border OIDAR, banking, MRO, and on-board scenarios under Section 13:</p><p>(1) <strong>StreamCloud Europe</strong> (unregistered in India, located in Germany) provides paid cloud AI-storage OIDAR services to Mr. Rohan (an individual currently vacationing in Thailand). During sign-up and payment: (i) Mr. Rohan enters an Indian residential address in Pune, (ii) pays using a credit card issued by HDFC Bank in India, (iii) accesses the service from a Thai hotel IP address, and (iv) uses a Thai tourist SIM card.</p><p>(2) <strong>GlobalBank Ltd.</strong> (London) provides (a) current account overdraft facility (non-interest-bearing current account) to an Indian corporate exporter, and (b) savings bank NRO account service to a UK-resident NRI.</p><p>(3) <strong>MarineFix Goa Ltd.</strong> performs MRO repair services in Goa on a commercial cargo vessel owned by a Greek shipping company (for business use); AND performs MRO repair services on a private leisure yacht owned by a Dubai individual solely for his personal family vacation (non-business).</p><p>(4) A cruise vessel starts its international voyage in <strong>Singapore</strong>, halts at <strong>Kochi (India)</strong>, and ends in <strong>Dubai</strong>. During the Kochi–Dubai leg, a passenger pays for an on-board spa &amp; wellness service on the ship.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Analyse four nuanced cross-border OIDAR, banking, MRO, and on-board scenarios under Section 13:\u003c/p\u003e\u003cp\u003e(1) \u003cstrong\u003eStreamCloud Europe\u003c/strong\u003e (unregistered in India, located in Germany) provides paid cloud AI-storage OIDAR services to Mr. Rohan (an individual currently vacationing in Thailand). During sign-up and payment: (i) Mr. Rohan enters an Indian residential address in Pune, (ii) pays using a credit card issued by HDFC Bank in India, (iii) accesses the service from a Thai hotel IP address, and (iv) uses a Thai tourist SIM card.\u003c/p\u003e\u003cp\u003e(2) \u003cstrong\u003eGlobalBank Ltd.\u003c/strong\u003e (London) provides (a) current account overdraft facility (non-interest-bearing current account) to an Indian corporate exporter, and (b) savings bank NRO account service to a UK-resident NRI.\u003c/p\u003e\u003cp\u003e(3) \u003cstrong\u003eMarineFix Goa Ltd.\u003c/strong\u003e performs MRO repair services in Goa on a commercial cargo vessel owned by a Greek shipping company (for business use); AND performs MRO repair services on a private leisure yacht owned by a Dubai individual solely for his personal family vacation (non-business).\u003c/p\u003e\u003cp\u003e(4) A cruise vessel starts its international voyage in \u003cstrong\u003eSingapore\u003c/strong\u003e, halts at \u003cstrong\u003eKochi (India)\u003c/strong\u003e, and ends in \u003cstrong\u003eDubai\u003c/strong\u003e. During the Kochi–Dubai leg, a passenger pays for an on-board spa \u0026amp; wellness service on the ship.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_HARD_1",
@@ -4731,12 +4731,12 @@ const pf1_21_130317 = [
                                               "No, requires at least 4 of 7 conditions"
                                           ],
                               "answer":  1,
-                              "explanation":  "Under the Explanation to section 13(12), an OIDAR recipient is deemed located in the taxable territory if ANY TWO of the 7 listed non-contradictory conditions are met. Because Mr. Rohan gave an Indian address (a) AND settled payment via an Indian credit card (b), 2 conditions are met -> deemed located in India!"
+                              "explanation":  "Under the Explanation to section 13(12), an OIDAR recipient is deemed located in the taxable territory if ANY TWO of the 7 listed non-contradictory conditions are met. Because Mr. Rohan gave an Indian address (a) AND settled payment via an Indian credit card (b), 2 conditions are met -\u003e deemed located in India!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_HARD_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (2), determine the Place of Supply for GlobalBank Ltd.'s (London) services to (a) Indian corporate's non-interest-bearing current account vs (b) UK-resident's interest-bearing NRO account:",
+                              "question":  "In (2), determine the Place of Supply for GlobalBank Ltd.\u0027s (London) services to (a) Indian corporate\u0027s non-interest-bearing current account vs (b) UK-resident\u0027s interest-bearing NRO account:",
                               "options":  [
                                               "(a) India; (b) London",
                                               "India for both",
@@ -4744,12 +4744,12 @@ const pf1_21_130317 = [
                                               "London for both"
                                           ],
                               "answer":  0,
-                              "explanation":  "Sharp statutory reading of Explanation (a) to Sec 13(8)! 'Account' means an account BEARING INTEREST to the depositor and includes NRE and NRO accounts. A non-interest-bearing current account is NOT an 'account' u/s 13(8)(a), so it goes to Sec 13(2) (India); whereas the NRO account stays u/s 13(8)(a) (London)!"
+                              "explanation":  "Sharp statutory reading of Explanation (a) to Sec 13(8)! \u0027Account\u0027 means an account BEARING INTEREST to the depositor and includes NRE and NRO accounts. A non-interest-bearing current account is NOT an \u0027account\u0027 u/s 13(8)(a), so it goes to Sec 13(2) (India); whereas the NRO account stays u/s 13(8)(a) (London)!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_HARD_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (3), compare the Place of Supply for MarineFix Goa Ltd.'s MRO on the Greek commercial cargo vessel vs the Dubai individual's personal leisure yacht:",
+                              "question":  "In (3), compare the Place of Supply for MarineFix Goa Ltd.\u0027s MRO on the Greek commercial cargo vessel vs the Dubai individual\u0027s personal leisure yacht:",
                               "options":  [
                                               "Exempt for both",
                                               "Goa for both",
@@ -4757,7 +4757,7 @@ const pf1_21_130317 = [
                                               "Cargo vessel: Greece; Leisure yacht: Goa"
                                           ],
                               "answer":  3,
-                              "explanation":  "Entry 3 of Sec 13(13) notification (Study Material p. 3.85) shifts vessel MRO POS to recipient's location ONLY when supplied 'to a person for the use in the course or furtherance of business'. A personal leisure yacht (non-business) falls back to Sec 13(3)(a) -> Goa, India!"
+                              "explanation":  "Entry 3 of Sec 13(13) notification (Study Material p. 3.85) shifts vessel MRO POS to recipient\u0027s location ONLY when supplied \u0027to a person for the use in the course or furtherance of business\u0027. A personal leisure yacht (non-business) falls back to Sec 13(3)(a) -\u003e Goa, India!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_HARD_4",
@@ -4775,7 +4775,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T6_HARD_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "For pharmaceutical R&amp;D services notified u/s 13(13) to get Place of Supply = location of foreign recipient, which twin conditions MUST be satisfied?",
+                              "question":  "For pharmaceutical R\u0026amp;D services notified u/s 13(13) to get Place of Supply = location of foreign recipient, which twin conditions MUST be satisfied?",
                               "options":  [
                                               "Prior approval from CDSCO only",
                                               "Payment strictly in US Dollars only",
@@ -4783,7 +4783,7 @@ const pf1_21_130317 = [
                                               "Contract with foreign recipient and export conditions met (excl. POS)"
                                           ],
                               "answer":  3,
-                              "explanation":  "As tabulated in Study Material p. 3.81–3.82 (Notif. 04/2019-IT), the 10 pharma R&D services get POS = foreign recipient's location subject to: (i) contract between supplier in taxable territory and recipient in non-taxable territory, and (ii) fulfilling all other conditions of export of services u/s 2(6) except POS outside India."
+                              "explanation":  "As tabulated in Study Material p. 3.81–3.82 (Notif. 04/2019-IT), the 10 pharma R\u0026D services get POS = foreign recipient\u0027s location subject to: (i) contract between supplier in taxable territory and recipient in non-taxable territory, and (ii) fulfilling all other conditions of export of services u/s 2(6) except POS outside India."
                           }
                       ]
     },
@@ -4792,9 +4792,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Inter-State vs Intra-State Supply, Export/Import of Services, SEZ, Tourist & Territorial Waters (Sec 2(6), 2(11), 7, 8, 9 & 15)",
+        "topic":  "Inter-State vs Intra-State Supply, Export/Import of Services, SEZ, Tourist \u0026 Territorial Waters (Sec 2(6), 2(11), 7, 8, 9 \u0026 15)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Classify the nature of supply (Inter-State vs Intra-State / Export / Import) across five transactions during August 2026:</p><p>(i) A supplier registered in Noida (Uttar Pradesh) supplies IT services to a client located in a Special Economic Zone (SEZ) unit situated in Noida (Uttar Pradesh) itself.</p><p>(ii) George, a US citizen visiting Delhi on a 3-week tourist visa, purchases a Kashmiri shawl over the counter from a registered emporium in Connaught Place, New Delhi.</p><p>(iii) TechServe India Pvt. Ltd. (Bengaluru) provides cloud software services (POS = London u/s 13(2)) to an unrelated UK company and receives payment in convertible GBP.</p><p>(iv) Anchor Fuel Supplies (Mumbai, Maharashtra) supplies bunker fuel to a coastal vessel stationed in territorial waters at 5 nautical miles from Maharashtra's baseline (and 7 nautical miles from Gujarat's baseline).</p><p>(v) Infosys Ltd. (Bengaluru) receives management consultancy from its own London branch office (establishment outside India) for consideration.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Classify the nature of supply (Inter-State vs Intra-State / Export / Import) across five transactions during August 2026:\u003c/p\u003e\u003cp\u003e(i) A supplier registered in Noida (Uttar Pradesh) supplies IT services to a client located in a Special Economic Zone (SEZ) unit situated in Noida (Uttar Pradesh) itself.\u003c/p\u003e\u003cp\u003e(ii) George, a US citizen visiting Delhi on a 3-week tourist visa, purchases a Kashmiri shawl over the counter from a registered emporium in Connaught Place, New Delhi.\u003c/p\u003e\u003cp\u003e(iii) TechServe India Pvt. Ltd. (Bengaluru) provides cloud software services (POS = London u/s 13(2)) to an unrelated UK company and receives payment in convertible GBP.\u003c/p\u003e\u003cp\u003e(iv) Anchor Fuel Supplies (Mumbai, Maharashtra) supplies bunker fuel to a coastal vessel stationed in territorial waters at 5 nautical miles from Maharashtra\u0027s baseline (and 7 nautical miles from Gujarat\u0027s baseline).\u003c/p\u003e\u003cp\u003e(v) Infosys Ltd. (Bengaluru) receives management consultancy from its own London branch office (establishment outside India) for consideration.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_EASY_1",
@@ -4820,12 +4820,12 @@ const pf1_21_130317 = [
                                               "Inter-State supply (IGST)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Proviso (iii) to section 8(1) explicitly excludes supplies of goods made to a 'tourist' referred to in section 15 (not normally resident in India, staying ≤ 6 months for non-immigrant purposes) from intra-State supply; hence it becomes an inter-State supply subject to IGST (Study Material Example 90, p. 3.108)."
+                              "explanation":  "Proviso (iii) to section 8(1) explicitly excludes supplies of goods made to a \u0027tourist\u0027 referred to in section 15 (not normally resident in India, staying ≤ 6 months for non-immigrant purposes) from intra-State supply; hence it becomes an inter-State supply subject to IGST (Study Material Example 90, p. 3.108)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_EASY_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Does TechServe India's supply to the unrelated UK company in (iii) satisfy all conditions of 'Export of Services' under section 2(6) of the IGST Act?",
+                              "question":  "Does TechServe India\u0027s supply to the unrelated UK company in (iii) satisfy all conditions of \u0027Export of Services\u0027 under section 2(6) of the IGST Act?",
                               "options":  [
                                               "No, payment must be in USD only",
                                               "Yes, even if supplied to its own London branch",
@@ -4859,7 +4859,7 @@ const pf1_21_130317 = [
                                               "Export of service"
                                           ],
                               "answer":  2,
-                              "explanation":  "Under Explanation 1 to Sec 8, an establishment in India and an establishment outside India are establishments of distinct persons. Supplier outside India + recipient in India + POS in India satisfies 'import of services' u/s 2(11) and inter-State supply u/s 7(4)."
+                              "explanation":  "Under Explanation 1 to Sec 8, an establishment in India and an establishment outside India are establishments of distinct persons. Supplier outside India + recipient in India + POS in India satisfies \u0027import of services\u0027 u/s 2(11) and inter-State supply u/s 7(4)."
                           }
                       ]
     },
@@ -4868,14 +4868,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Inter-State vs Intra-State Supply, Export/Import of Services, SEZ, Tourist & Territorial Waters (Sec 2(6), 2(11), 7, 8, 9 & 15)",
+        "topic":  "Inter-State vs Intra-State Supply, Export/Import of Services, SEZ, Tourist \u0026 Territorial Waters (Sec 2(6), 2(11), 7, 8, 9 \u0026 15)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine four tricky inter-State / distinct-person / export-status situations during September 2026:</p><p>(a) <strong>Apex Tech India Ltd.</strong> (Pune) supplies software maintenance services worth ₹ 40,00,000 to its own wholly-owned subsidiary <strong>Apex Tech UK Ltd.</strong> (a separate company incorporated in the UK), receiving payment in convertible GBP (POS = UK u/s 13(2)). Separately, Apex Tech India supplies ₹ 15,00,000 of engineering services to its own <strong>London Branch Office</strong> (unincorporated branch of Apex Tech India) in convertible GBP.</p><p>(b) <strong>Mr. John</strong> (an Australian citizen residing in Sydney) comes to Mumbai on a 2-year work employment visa and buys a luxury watch worth ₹ 1,20,000 over the counter in Mumbai.</p><p>(c) <strong>Offshore Rig Services</strong> (located on an oil platform inside territorial waters at 8 NM from Gujarat's baseline and 10 NM from Daman's baseline) supplies repair services to a ship registered in Mumbai (location of recipient = Mumbai).</p><p>(d) <strong>Global Consultants</strong> (Pune) advises a <strong>London client</strong> on an immovable property located in <strong>Chennai</strong> (Tamil Nadu), receiving fees in USD.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine four tricky inter-State / distinct-person / export-status situations during September 2026:\u003c/p\u003e\u003cp\u003e(a) \u003cstrong\u003eApex Tech India Ltd.\u003c/strong\u003e (Pune) supplies software maintenance services worth ₹ 40,00,000 to its own wholly-owned subsidiary \u003cstrong\u003eApex Tech UK Ltd.\u003c/strong\u003e (a separate company incorporated in the UK), receiving payment in convertible GBP (POS = UK u/s 13(2)). Separately, Apex Tech India supplies ₹ 15,00,000 of engineering services to its own \u003cstrong\u003eLondon Branch Office\u003c/strong\u003e (unincorporated branch of Apex Tech India) in convertible GBP.\u003c/p\u003e\u003cp\u003e(b) \u003cstrong\u003eMr. John\u003c/strong\u003e (an Australian citizen residing in Sydney) comes to Mumbai on a 2-year work employment visa and buys a luxury watch worth ₹ 1,20,000 over the counter in Mumbai.\u003c/p\u003e\u003cp\u003e(c) \u003cstrong\u003eOffshore Rig Services\u003c/strong\u003e (located on an oil platform inside territorial waters at 8 NM from Gujarat\u0027s baseline and 10 NM from Daman\u0027s baseline) supplies repair services to a ship registered in Mumbai (location of recipient = Mumbai).\u003c/p\u003e\u003cp\u003e(d) \u003cstrong\u003eGlobal Consultants\u003c/strong\u003e (Pune) advises a \u003cstrong\u003eLondon client\u003c/strong\u003e on an immovable property located in \u003cstrong\u003eChennai\u003c/strong\u003e (Tamil Nadu), receiving fees in USD.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_MED_1",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (a), which of the two supplies qualifies as an 'Export of Services' under section 2(6) of the IGST Act?",
+                              "question":  "In (a), which of the two supplies qualifies as an \u0027Export of Services\u0027 under section 2(6) of the IGST Act?",
                               "options":  [
                                               "Neither qualifies due to related-party status",
                                               "Apex Tech UK subsidiary qualifies; London Branch fails",
@@ -4883,41 +4883,41 @@ const pf1_21_130317 = [
                                               "Both supplies qualify as export of services"
                                           ],
                               "answer":  1,
-                              "explanation":  "Condition (e) of section 2(6) requires that supplier and recipient are NOT merely establishments of a distinct person under Explanation 1 to Sec 8. A foreign subsidiary incorporated separately is a distinct legal person (so it qualifies as export!), whereas a company's own foreign branch is an establishment of a distinct person and FAILS Sec 2(6)(e) (though still inter-State u/s 7(5)(a))."
+                              "explanation":  "Condition (e) of section 2(6) requires that supplier and recipient are NOT merely establishments of a distinct person under Explanation 1 to Sec 8. A foreign subsidiary incorporated separately is a distinct legal person (so it qualifies as export!), whereas a company\u0027s own foreign branch is an establishment of a distinct person and FAILS Sec 2(6)(e) (though still inter-State u/s 7(5)(a))."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_MED_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (b), does the special 'tourist' IGST rule under section 8(1) proviso (iii) read with section 15 apply to Mr. John's watch purchase in Mumbai?",
+                              "question":  "In (b), does the special \u0027tourist\u0027 IGST rule under section 8(1) proviso (iii) read with section 15 apply to Mr. John\u0027s watch purchase in Mumbai?",
                               "options":  [
                                               "Yes, as an Australian passport holder",
                                               "Exempt for foreign nationals",
-                                              "No, 2-year work visa fails 'tourist' test u/s 15",
+                                              "No, 2-year work visa fails \u0027tourist\u0027 test u/s 15",
                                               "Yes, IGST always applies to foreigners"
                                           ],
                               "answer":  2,
-                              "explanation":  "Under Explanation to section 15 of the IGST Act, 'tourist' means a person not normally resident in India who enters India for a stay of not more than 6 months for legitimate non-immigrant purposes. A 2-year employment visa fails this definition, so normal Sec 10(1)(ca) intra-State CGST+SGST applies."
+                              "explanation":  "Under Explanation to section 15 of the IGST Act, \u0027tourist\u0027 means a person not normally resident in India who enters India for a stay of not more than 6 months for legitimate non-immigrant purposes. A 2-year employment visa fails this definition, so normal Sec 10(1)(ca) intra-State CGST+SGST applies."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_MED_3",
                               "chapter_name":  "Place of Supply",
                               "question":  "In (c), what is the deemed Location of Supplier under section 9(a) of the IGST Act and the nature of tax for the repair services to the Mumbai ship?",
                               "options":  [
-                                              "Supplier = Gujarat; POS = Mumbai -> IGST",
+                                              "Supplier = Gujarat; POS = Mumbai -\u003e IGST",
                                               "Supplier = Mumbai; Intra-State",
                                               "Supplier = Daman; IGST",
-                                              "Outside India -> Export"
+                                              "Outside India -\u003e Export"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under section 9(a) of the IGST Act, where location of supplier is in territorial waters, it is deemed to be in the coastal State/UT with the nearest baseline point (Gujarat: 8 NM < 10 NM). With POS = Mumbai (registered recipient u/s 12(2)), Gujarat -> Maharashtra is inter-State (IGST)."
+                              "explanation":  "Under section 9(a) of the IGST Act, where location of supplier is in territorial waters, it is deemed to be in the coastal State/UT with the nearest baseline point (Gujarat: 8 NM \u003c 10 NM). With POS = Mumbai (registered recipient u/s 12(2)), Gujarat -\u003e Maharashtra is inter-State (IGST)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_MED_4",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (d), does Global Consultants' (Pune) advisory to the London client on Chennai immovable property qualify as 'Export of Services'?",
+                              "question":  "In (d), does Global Consultants\u0027 (Pune) advisory to the London client on Chennai immovable property qualify as \u0027Export of Services\u0027?",
                               "options":  [
                                               "Yes, under section 13(2)",
-                                              "No, POS is Chennai -> Inter-State IGST",
+                                              "No, POS is Chennai -\u003e Inter-State IGST",
                                               "Exempt",
                                               "Yes, client is in London paying USD"
                                           ],
@@ -4927,7 +4927,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_MED_5",
                               "chapter_name":  "Place of Supply",
-                              "question":  "Suppose an Indian exporter renders consulting services to an unrelated US client where POS is USA (outside India), and receives payment in Indian Rupees (INR) from a foreign bank's Vostro account specifically permitted by RBI. Is section 2(6)(d) satisfied?",
+                              "question":  "Suppose an Indian exporter renders consulting services to an unrelated US client where POS is USA (outside India), and receives payment in Indian Rupees (INR) from a foreign bank\u0027s Vostro account specifically permitted by RBI. Is section 2(6)(d) satisfied?",
                               "options":  [
                                               "No, only USD/EUR/GBP allowed",
                                               "Only for export of goods",
@@ -4935,7 +4935,7 @@ const pf1_21_130317 = [
                                               "Only 50% qualifies as export"
                                           ],
                               "answer":  2,
-                              "explanation":  "Section 2(6)(d) of the IGST Act expressly recognizes payment received 'in convertible foreign exchange or in Indian rupees wherever permitted by the Reserve Bank of India'."
+                              "explanation":  "Section 2(6)(d) of the IGST Act expressly recognizes payment received \u0027in convertible foreign exchange or in Indian rupees wherever permitted by the Reserve Bank of India\u0027."
                           }
                       ]
     },
@@ -4944,27 +4944,27 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Place of Supply"
                          ],
-        "topic":  "Inter-State vs Intra-State Supply, Export/Import of Services, SEZ, Tourist & Territorial Waters (Sec 2(6), 2(11), 7, 8, 9 & 15)",
+        "topic":  "Inter-State vs Intra-State Supply, Export/Import of Services, SEZ, Tourist \u0026 Territorial Waters (Sec 2(6), 2(11), 7, 8, 9 \u0026 15)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Evaluate four high-level IGST statutory boundary situations from October 2026:</p><p>(1) <strong>Dr. Nair</strong> (an unregistered individual in Kochi) imports personal residential interior design advisory via video call from a Paris studio for ₹ 2,00,000, while <strong>Global Corp India</strong> (Mumbai) imports corporate ERP architecture from its own Singapore branch without any consideration.</p><p>(2) <strong>TechHub India Ltd.</strong> operates a registered unit in Maharashtra and a <em>second separately registered business vertical</em> within Maharashtra itself, PLUS an unregistered representational liaison office in Dubai (UAE) and a branch office in Gujarat.</p><p>(3) <strong>Maritime Salvage Co.</strong> (registered in Chennai) renders on-site vessel repair services to a foreign ship anchored at <strong>18 nautical miles</strong> from the Tamil Nadu baseline (inside India's Exclusive Economic Zone / Contiguous Zone, but BEYOND the 12 NM territorial waters!). Note: The recipient foreign shipping company is located in Greece.</p><p>(4) <strong>Daman Plast Ltd.</strong> (registered in the UT of Dadra &amp; Nagar Haveli and Daman &amp; Diu) supplies plastic crates to a buyer in the UT of Chandigarh, and also supplies crates to a customer inside Dadra &amp; Nagar Haveli and Daman &amp; Diu.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Evaluate four high-level IGST statutory boundary situations from October 2026:\u003c/p\u003e\u003cp\u003e(1) \u003cstrong\u003eDr. Nair\u003c/strong\u003e (an unregistered individual in Kochi) imports personal residential interior design advisory via video call from a Paris studio for ₹ 2,00,000, while \u003cstrong\u003eGlobal Corp India\u003c/strong\u003e (Mumbai) imports corporate ERP architecture from its own Singapore branch without any consideration.\u003c/p\u003e\u003cp\u003e(2) \u003cstrong\u003eTechHub India Ltd.\u003c/strong\u003e operates a registered unit in Maharashtra and a \u003cem\u003esecond separately registered business vertical\u003c/em\u003e within Maharashtra itself, PLUS an unregistered representational liaison office in Dubai (UAE) and a branch office in Gujarat.\u003c/p\u003e\u003cp\u003e(3) \u003cstrong\u003eMaritime Salvage Co.\u003c/strong\u003e (registered in Chennai) renders on-site vessel repair services to a foreign ship anchored at \u003cstrong\u003e18 nautical miles\u003c/strong\u003e from the Tamil Nadu baseline (inside India\u0027s Exclusive Economic Zone / Contiguous Zone, but BEYOND the 12 NM territorial waters!). Note: The recipient foreign shipping company is located in Greece.\u003c/p\u003e\u003cp\u003e(4) \u003cstrong\u003eDaman Plast Ltd.\u003c/strong\u003e (registered in the UT of Dadra \u0026amp; Nagar Haveli and Daman \u0026amp; Diu) supplies plastic crates to a buyer in the UT of Chandigarh, and also supplies crates to a customer inside Dadra \u0026amp; Nagar Haveli and Daman \u0026amp; Diu.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_HARD_1",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (1), verify whether BOTH transactions qualify as 'Import of Services' u/s 2(11) IGST Act and inter-State supply u/s 7(4) IGST Act:",
+                              "question":  "In (1), verify whether BOTH transactions qualify as \u0027Import of Services\u0027 u/s 2(11) IGST Act and inter-State supply u/s 7(4) IGST Act:",
                               "options":  [
-                                              "Yes, both qualify u/s 2(11) &amp; 7(4)",
+                                              "Yes, both qualify u/s 2(11) \u0026amp; 7(4)",
                                               "Dr. Nair fails (unregistered non-business)",
                                               "Only Global Corp qualifies",
                                               "Global Corp fails (no consideration)"
                                           ],
                               "answer":  0,
-                              "explanation":  "Section 2(11) IGST requires only 3 conditions: supplier outside India, recipient in India, POS in India. Both Dr. Nair (POS Kochi u/s 13(4) for Indian residential property) and Global Corp (POS Mumbai u/s 13(2)) meet Sec 2(11) &amp; Sec 7(4)! (Check exemption separately for Dr. Nair under Notif. 9/2017-IT(R), while Global Corp pays IGST under RCM.)"
+                              "explanation":  "Section 2(11) IGST requires only 3 conditions: supplier outside India, recipient in India, POS in India. Both Dr. Nair (POS Kochi u/s 13(4) for Indian residential property) and Global Corp (POS Mumbai u/s 13(2)) meet Sec 2(11) \u0026amp; Sec 7(4)! (Check exemption separately for Dr. Nair under Notif. 9/2017-IT(R), while Global Corp pays IGST under RCM.)"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_HARD_2",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (2), under Explanation 1 and Explanation 2 to section 8 of the IGST Act, which pairs are treated as 'establishments of distinct persons'?",
+                              "question":  "In (2), under Explanation 1 and Explanation 2 to section 8 of the IGST Act, which pairs are treated as \u0027establishments of distinct persons\u0027?",
                               "options":  [
                                               "All three pairs qualify",
                                               "Only different-State GSTINs qualify",
@@ -4972,12 +4972,12 @@ const pf1_21_130317 = [
                                               "Dubai office is excluded"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under Explanation 1 to section 8, ALL three categories are establishments of distinct persons: (i) India &amp; outside India, (ii) one State &amp; another State, and (iii) two establishments registered within the SAME State! Explanation 2 deems a branch, agency, or representational office to be an establishment."
+                              "explanation":  "Under Explanation 1 to section 8, ALL three categories are establishments of distinct persons: (i) India \u0026amp; outside India, (ii) one State \u0026amp; another State, and (iii) two establishments registered within the SAME State! Explanation 2 deems a branch, agency, or representational office to be an establishment."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_HARD_3",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (3), because the foreign ship is anchored at 18 NM (beyond 12 NM territorial waters, inside India's Contiguous Zone/EEZ), what is the Place of Supply and nature of supply u/s 7(5)(c) vs 13(3)(a)/13(13)?",
+                              "question":  "In (3), because the foreign ship is anchored at 18 NM (beyond 12 NM territorial waters, inside India\u0027s Contiguous Zone/EEZ), what is the Place of Supply and nature of supply u/s 7(5)(c) vs 13(3)(a)/13(13)?",
                               "options":  [
                                               "Outside India completely (high seas)",
                                               "Deemed Tamil Nadu u/s 9 IGST Act",
@@ -4985,20 +4985,20 @@ const pf1_21_130317 = [
                                               "Residuary inter-State u/s 7(5)(c) unless B2B MRO applies u/s 13(13)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Brilliant CA Final intersection of Sec 2(56), Sec 9, Sec 7(5)(c), and Sec 13(13)! 1) Section 9 territorial-water deeming stops at 12 NM. 2) 18 NM is still within 'India' (EEZ/CS u/s 2(56)) but belongs to NO State — so any taxable supply with POS at 18 NM would fall under residuary inter-State supply u/s 7(5)(c)! 3) Crucially, since this is B2B vessel MRO for a Greek shipping co., Sec 13(13) shifts POS to Greece (export/inter-State u/s 7(5)(a))!"
+                              "explanation":  "Brilliant CA Final intersection of Sec 2(56), Sec 9, Sec 7(5)(c), and Sec 13(13)! 1) Section 9 territorial-water deeming stops at 12 NM. 2) 18 NM is still within \u0027India\u0027 (EEZ/CS u/s 2(56)) but belongs to NO State — so any taxable supply with POS at 18 NM would fall under residuary inter-State supply u/s 7(5)(c)! 3) Crucially, since this is B2B vessel MRO for a Greek shipping co., Sec 13(13) shifts POS to Greece (export/inter-State u/s 7(5)(a))!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_HARD_4",
                               "chapter_name":  "Place of Supply",
-                              "question":  "In (4), classify Daman Plast Ltd.'s two supplies (Daman to Chandigarh vs Daman to Dadra &amp; Nagar Haveli):",
+                              "question":  "In (4), classify Daman Plast Ltd.\u0027s two supplies (Daman to Chandigarh vs Daman to Dadra \u0026amp; Nagar Haveli):",
                               "options":  [
                                               "Both are inter-State IGST",
-                                              "Daman to Dadra &amp; Nagar Haveli: IGST",
+                                              "Daman to Dadra \u0026amp; Nagar Haveli: IGST",
                                               "Both are intra-UT (UTGST)",
-                                              "Chandigarh: IGST; Dadra &amp; Nagar Haveli: CGST + UTGST"
+                                              "Chandigarh: IGST; Dadra \u0026amp; Nagar Haveli: CGST + UTGST"
                                           ],
                               "answer":  3,
-                              "explanation":  "Under section 7(1)(b), supply between two different UTs (Dadra &amp; Nagar Haveli and Daman &amp; Diu -> Chandigarh) is inter-State (IGST). Supply within the merged UT of Dadra &amp; Nagar Haveli and Daman &amp; Diu is intra-UT (CGST + UTGST)."
+                              "explanation":  "Under section 7(1)(b), supply between two different UTs (Dadra \u0026amp; Nagar Haveli and Daman \u0026amp; Diu -\u003e Chandigarh) is inter-State (IGST). Supply within the merged UT of Dadra \u0026amp; Nagar Haveli and Daman \u0026amp; Diu is intra-UT (CGST + UTGST)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH03_T7_HARD_5",
@@ -5007,7 +5007,7 @@ const pf1_21_130317 = [
                               "options":  [
                                               "Automatic cross-head set-off with no refund needed",
                                               "24% interest applies on short-paid IGST",
-                                              "Pay correct IGST &amp; claim refund of CGST+SGST without interest",
+                                              "Pay correct IGST \u0026amp; claim refund of CGST+SGST without interest",
                                               "18% interest on IGST plus 18% penalty"
                                           ],
                               "answer":  2,
@@ -5020,9 +5020,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Power to Exempt, Exempt Goods & General Practice Regularisation (Sec 11 & 11A CGST / Sec 6 & 6A IGST)",
+        "topic":  "Power to Exempt, Exempt Goods \u0026 General Practice Regularisation (Sec 11 \u0026 11A CGST / Sec 6 \u0026 6A IGST)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> AgroFresh Traders (registered in Punjab) deals in agricultural produce and grocery items, supplying live fish (₹ 4,00,000), fresh pasteurised milk (₹ 6,00,000), ultra-high temperature (UHT) milk (₹ 3,00,000), fresh potatoes (₹ 2,50,000), plastic bangles (₹ 1,20,000), and loose unbranded wheat flour (₹ 3,50,000) during July 2026. The Central Government issues an absolute unconditional exemption notification under section 11(1) covering one new agricultural commodity, which AgroFresh tries to ignore so it can pass on ITC to a hotel buyer.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e AgroFresh Traders (registered in Punjab) deals in agricultural produce and grocery items, supplying live fish (₹ 4,00,000), fresh pasteurised milk (₹ 6,00,000), ultra-high temperature (UHT) milk (₹ 3,00,000), fresh potatoes (₹ 2,50,000), plastic bangles (₹ 1,20,000), and loose unbranded wheat flour (₹ 3,50,000) during July 2026. The Central Government issues an absolute unconditional exemption notification under section 11(1) covering one new agricultural commodity, which AgroFresh tries to ignore so it can pass on ITC to a hotel buyer.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T1_EASY_1",
@@ -5040,7 +5040,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T1_EASY_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Which item in AgroFresh Traders' milk product portfolio is taxable rather than falling under the general exempt milk category?",
+                              "question":  "Which item in AgroFresh Traders\u0027 milk product portfolio is taxable rather than falling under the general exempt milk category?",
                               "options":  [
                                               "Fresh milk",
                                               "Pasteurised milk",
@@ -5096,9 +5096,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Power to Exempt, Exempt Goods & General Practice Regularisation (Sec 11 & 11A CGST / Sec 6 & 6A IGST)",
+        "topic":  "Power to Exempt, Exempt Goods \u0026 General Practice Regularisation (Sec 11 \u0026 11A CGST / Sec 6 \u0026 6A IGST)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> On 15th May 2026, the Central Government issues Notification No. XX/2026-CT(R) u/s 11(1) exempting an industrial testing service conditionally (subject to non-availment of ITC). Six months later, on 10th November 2026, the Government inserts an Explanation into Notification No. XX/2026-CT(R) u/s 11(3) clarifying the scope of eligible recipients. Meanwhile, across an entire sub-sector of coir processors, taxpayers had historically paid only 5% GST instead of 12% based on a widely prevalent industry belief until 2025. Another firm, FlagCraft India, supplies Indian National Flags (₹ 2,00,000), unbranded loose besan (₹ 1,80,000), and pre-packaged &amp; labelled 5 kg atta bags (₹ 5,00,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e On 15th May 2026, the Central Government issues Notification No. XX/2026-CT(R) u/s 11(1) exempting an industrial testing service conditionally (subject to non-availment of ITC). Six months later, on 10th November 2026, the Government inserts an Explanation into Notification No. XX/2026-CT(R) u/s 11(3) clarifying the scope of eligible recipients. Meanwhile, across an entire sub-sector of coir processors, taxpayers had historically paid only 5% GST instead of 12% based on a widely prevalent industry belief until 2025. Another firm, FlagCraft India, supplies Indian National Flags (₹ 2,00,000), unbranded loose besan (₹ 1,80,000), and pre-packaged \u0026amp; labelled 5 kg atta bags (₹ 5,00,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T1_MED_1",
@@ -5142,7 +5142,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T1_MED_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate the taxable turnover among FlagCraft India's three goods: Indian National Flag (₹ 2,00,000), unbranded loose besan (₹ 1,80,000), and pre-packaged &amp; labelled 5 kg atta bags (₹ 5,00,000).",
+                              "question":  "Evaluate the taxable turnover among FlagCraft India\u0027s three goods: Indian National Flag (₹ 2,00,000), unbranded loose besan (₹ 1,80,000), and pre-packaged \u0026amp; labelled 5 kg atta bags (₹ 5,00,000).",
                               "options":  [
                                               "₹ 5,00,000",
                                               "₹ 8,80,000",
@@ -5172,9 +5172,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Power to Exempt, Exempt Goods & General Practice Regularisation (Sec 11 & 11A CGST / Sec 6 & 6A IGST)",
+        "topic":  "Power to Exempt, Exempt Goods \u0026 General Practice Regularisation (Sec 11 \u0026 11A CGST / Sec 6 \u0026 6A IGST)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Zenith Nutraceuticals Ltd. (Maharashtra) manufactures probiotic dairy mixes and agricultural commodities. On 1st April 2025, an exemption notification was issued u/s 11(1) without any conditions for item X. On 20th March 2026, the Government issued an Explanation u/s 11(3) clarifying that item X excludes fortified variants, and simultaneously on 1st June 2026 issued a section 11A notification regularising past short-levy on a different product Y where industry practice charged 5% instead of 12%. Zenith had already collected 12% GST on product Y from one B2B customer during FY 2024-25 and deposited it, whereas for all other customers it collected 5%.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Zenith Nutraceuticals Ltd. (Maharashtra) manufactures probiotic dairy mixes and agricultural commodities. On 1st April 2025, an exemption notification was issued u/s 11(1) without any conditions for item X. On 20th March 2026, the Government issued an Explanation u/s 11(3) clarifying that item X excludes fortified variants, and simultaneously on 1st June 2026 issued a section 11A notification regularising past short-levy on a different product Y where industry practice charged 5% instead of 12%. Zenith had already collected 12% GST on product Y from one B2B customer during FY 2024-25 and deposited it, whereas for all other customers it collected 5%.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T1_HARD_1",
@@ -5205,7 +5205,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T1_HARD_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Why does an exemption notification under GST apply only to 'goods or services of any specified description' and not merely to 'supply in general' without Council involvement?",
+                              "question":  "Why does an exemption notification under GST apply only to \u0027goods or services of any specified description\u0027 and not merely to \u0027supply in general\u0027 without Council involvement?",
                               "options":  [
                                               "States can independently exempt central tax",
                                               "Section 11 applies only to imported services",
@@ -5248,14 +5248,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Charitable, Religious, Pilgrimage, Yoga, Sports & Arts/Culture Coaching (Entries 1, 13, 60, 80)",
+        "topic":  "Charitable, Religious, Pilgrimage, Yoga, Sports \u0026 Arts/Culture Coaching (Entries 1, 13, 60, 80)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Divya Seva Mission, a charitable trust registered under section 12AB of the Income-tax Act, 1961, operates a temple complex open to the general public and also carries out charitable activities in July 2026: (i) conducts a 5-day residential yoga &amp; meditation camp charging ₹ 12,000 per participant (inclusive of food and lodging); (ii) conducts Vedic marriage &amp; puja ceremonies for devotees (₹ 1,50,000); (iii) runs a sports coaching academy for rural youth (₹ 2,00,000); and (iv) rents 20 pilgrim rooms inside temple precincts at ₹ 800 per day (total ₹ 3,20,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Divya Seva Mission, a charitable trust registered under section 12AB of the Income-tax Act, 1961, operates a temple complex open to the general public and also carries out charitable activities in July 2026: (i) conducts a 5-day residential yoga \u0026amp; meditation camp charging ₹ 12,000 per participant (inclusive of food and lodging); (ii) conducts Vedic marriage \u0026amp; puja ceremonies for devotees (₹ 1,50,000); (iii) runs a sports coaching academy for rural youth (₹ 2,00,000); and (iv) rents 20 pilgrim rooms inside temple precincts at ₹ 800 per day (total ₹ 3,20,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T2_EASY_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "What is the GST treatment of the residential yoga & meditation camp (₹ 12,000 per participant including food and lodging) conducted by Divya Seva Mission u/s 12AB?",
+                              "question":  "What is the GST treatment of the residential yoga \u0026 meditation camp (₹ 12,000 per participant including food and lodging) conducted by Divya Seva Mission u/s 12AB?",
                               "options":  [
                                               "Exempt only up to ₹ 1,000 per day",
                                               "Exempt composite supply (principal: advancement of yoga)",
@@ -5286,7 +5286,7 @@ const pf1_21_130317 = [
                                               "Exempt only for national-level athletes",
                                               "Exempt as sports coaching by a 12AB charitable entity",
                                               "Taxable unless students are minors",
-                                              "Taxable unless fee per student < ₹ 500"
+                                              "Taxable unless fee per student \u003c ₹ 500"
                                           ],
                               "answer":  1,
                               "explanation":  "Under Entry 80(b), training or coaching in sports is exempt when provided by charitable entities registered u/s 12AA or 12AB of the Income-tax Act."
@@ -5324,9 +5324,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Charitable, Religious, Pilgrimage, Yoga, Sports & Arts/Culture Coaching (Entries 1, 13, 60, 80)",
+        "topic":  "Charitable, Religious, Pilgrimage, Yoga, Sports \u0026 Arts/Culture Coaching (Entries 1, 13, 60, 80)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Anand Bhawan Trust (registered u/s 12AB of Income-tax Act, 1961) owns a public temple in Varanasi and carries out the following activities in August 2026 (all amounts exclusive of GST): (1) Rents 10 rooms inside precincts at exactly ₹ 1,000 per day per room (total ₹ 2,50,000); (2) Rents kalyanamandapam inside precincts at ₹ 9,900 per day (total ₹ 1,98,000); (3) Rents commercial flower &amp; prasad shops inside precincts at ₹ 10,000 per month per shop (total ₹ 1,20,000); (4) Conducts paid aerobics, Zumba, and fitness weight-loss classes for urban working adults (₹ 3,00,000); and (5) Receives a ₹ 5,00,000 donation from Mr. Mehta to build a water cooler with a simple plaque reading \"Donated by Mehta Family in memory of Late Shri R. Mehta\" (no commercial ad/logo).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Anand Bhawan Trust (registered u/s 12AB of Income-tax Act, 1961) owns a public temple in Varanasi and carries out the following activities in August 2026 (all amounts exclusive of GST): (1) Rents 10 rooms inside precincts at exactly ₹ 1,000 per day per room (total ₹ 2,50,000); (2) Rents kalyanamandapam inside precincts at ₹ 9,900 per day (total ₹ 1,98,000); (3) Rents commercial flower \u0026amp; prasad shops inside precincts at ₹ 10,000 per month per shop (total ₹ 1,20,000); (4) Conducts paid aerobics, Zumba, and fitness weight-loss classes for urban working adults (₹ 3,00,000); and (5) Receives a ₹ 5,00,000 donation from Mr. Mehta to build a water cooler with a simple plaque reading \"Donated by Mehta Family in memory of Late Shri R. Mehta\" (no commercial ad/logo).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T2_MED_1",
@@ -5335,8 +5335,8 @@ const pf1_21_130317 = [
                               "options":  [
                                               "Exempt on ₹ 999/day and taxable on ₹ 1/day",
                                               "Exempt because the trust holds 12AB status",
-                                              "No, room rent >= ₹ 1,000/day makes full ₹ 2,50,000 taxable",
-                                              "Yes, ceiling is 'up to ₹ 1,000 per day'"
+                                              "No, room rent \u003e= ₹ 1,000/day makes full ₹ 2,50,000 taxable",
+                                              "Yes, ceiling is \u0027up to ₹ 1,000 per day\u0027"
                                           ],
                               "answer":  2,
                               "explanation":  "Notice the strict wording of Entry 13(b): exemption is excluded where room charges are ₹ 1,000 OR MORE per day. Exactly ₹ 1,000/day is taxable!"
@@ -5352,7 +5352,7 @@ const pf1_21_130317 = [
                                               "Kalyanamandapam taxable; commercial shops exempt"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under Entry 13(b), hall/kalyanamandapam rent < ₹ 10,000/day is exempt (so ₹ 9,900/day is exempt), whereas commercial shop rent >= ₹ 10,000/month is taxable (so ₹ 10,000/month is taxable)."
+                              "explanation":  "Under Entry 13(b), hall/kalyanamandapam rent \u003c ₹ 10,000/day is exempt (so ₹ 9,900/day is exempt), whereas commercial shop rent \u003e= ₹ 10,000/month is taxable (so ₹ 10,000/month is taxable)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T2_MED_3",
@@ -5378,7 +5378,7 @@ const pf1_21_130317 = [
                                               "Taxable under RCM by Mr. Mehta"
                                           ],
                               "answer":  0,
-                              "explanation":  "Per Circular No. 116/35/2019-GST, philanthropic donations carrying a donor's name without promoting any business/product/quid pro quo are not consideration for any supply and hence not subject to GST."
+                              "explanation":  "Per Circular No. 116/35/2019-GST, philanthropic donations carrying a donor\u0027s name without promoting any business/product/quid pro quo are not consideration for any supply and hence not subject to GST."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T2_MED_5",
@@ -5400,9 +5400,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Charitable, Religious, Pilgrimage, Yoga, Sports & Arts/Culture Coaching (Entries 1, 13, 60, 80)",
+        "topic":  "Charitable, Religious, Pilgrimage, Yoga, Sports \u0026 Arts/Culture Coaching (Entries 1, 13, 60, 80)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Kalakshetra Foundation (a charitable trust registered u/s 12AB) and its founder Ms. Meera (an individual Bharatanatyam guru) report these transactions for September 2026: (1) Kalakshetra Foundation conducts weekend Bharatanatyam &amp; Carnatic vocal classes for amateurs (₹ 4,00,000); (2) Ms. Meera individually conducts evening Bharatanatyam &amp; classical vocal coaching for hobbyists in her studio (₹ 2,40,000) AND separately runs a 3-year non-recognised private certificate coaching centre in event management (₹ 3,00,000); (3) Kalakshetra Foundation (12AB) provides skill development programmes for rural residents aged 60 years (₹ 6,00,000) AND public awareness programmes on prevention of HIV infection in a metro city (₹ 2,00,000); (4) A religious trust registered u/s 10(23C)(v) rents an open lawn inside a private shrine NOT open to general public at ₹ 6,000/day (₹ 1,80,000); and (5) Kalakshetra Foundation places a corporate sponsor's trade logo and product tagline on stage banners in return for ₹ 3,50,000 grant.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Kalakshetra Foundation (a charitable trust registered u/s 12AB) and its founder Ms. Meera (an individual Bharatanatyam guru) report these transactions for September 2026: (1) Kalakshetra Foundation conducts weekend Bharatanatyam \u0026amp; Carnatic vocal classes for amateurs (₹ 4,00,000); (2) Ms. Meera individually conducts evening Bharatanatyam \u0026amp; classical vocal coaching for hobbyists in her studio (₹ 2,40,000) AND separately runs a 3-year non-recognised private certificate coaching centre in event management (₹ 3,00,000); (3) Kalakshetra Foundation (12AB) provides skill development programmes for rural residents aged 60 years (₹ 6,00,000) AND public awareness programmes on prevention of HIV infection in a metro city (₹ 2,00,000); (4) A religious trust registered u/s 10(23C)(v) rents an open lawn inside a private shrine NOT open to general public at ₹ 6,000/day (₹ 1,80,000); and (5) Kalakshetra Foundation places a corporate sponsor\u0027s trade logo and product tagline on stage banners in return for ₹ 3,50,000 grant.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T2_HARD_1",
@@ -5420,7 +5420,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T2_HARD_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate Kalakshetra Foundation's (3) skill development programme for rural persons aged 60 years (₹ 6,00,000) vs urban public awareness programme on prevention of HIV infection (₹ 2,00,000):",
+                              "question":  "Evaluate Kalakshetra Foundation\u0027s (3) skill development programme for rural persons aged 60 years (₹ 6,00,000) vs urban public awareness programme on prevention of HIV infection (₹ 2,00,000):",
                               "options":  [
                                               "Both taxable (urban HIV awareness excluded)",
                                               "Rural skill programme exempt; urban HIV awareness taxable",
@@ -5441,12 +5441,12 @@ const pf1_21_130317 = [
                                               "Section 10(23C)(v) entities are excluded"
                                           ],
                               "answer":  1,
-                              "explanation":  "Entry 13(b) specifically stipulates renting of precincts of a religious place 'meant for general public'. A private shrine not meant for the general public fails this condition."
+                              "explanation":  "Entry 13(b) specifically stipulates renting of precincts of a religious place \u0027meant for general public\u0027. A private shrine not meant for the general public fails this condition."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T2_HARD_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "How is the ₹ 3,50,000 received by Kalakshetra Foundation for placing a corporate sponsor's trade logo and product tagline on stage banners treated?",
+                              "question":  "How is the ₹ 3,50,000 received by Kalakshetra Foundation for placing a corporate sponsor\u0027s trade logo and product tagline on stage banners treated?",
                               "options":  [
                                               "Taxable advertising/sponsorship (commercial publicity quid pro quo)",
                                               "Exempt charitable activity u/e 1",
@@ -5454,12 +5454,12 @@ const pf1_21_130317 = [
                                               "Not a supply under philanthropy guidelines"
                                           ],
                               "answer":  0,
-                              "explanation":  "Circular No. 116/35/2019-GST excludes philanthropic acknowledgements only where there is NO commercial reference to business/products/advertisement. Displaying a corporate trade logo & product tagline constitutes a taxable supply (and sponsorship to a body corporate/partnership attracts RCM u/s 9(3))."
+                              "explanation":  "Circular No. 116/35/2019-GST excludes philanthropic acknowledgements only where there is NO commercial reference to business/products/advertisement. Displaying a corporate trade logo \u0026 product tagline constitutes a taxable supply (and sponsorship to a body corporate/partnership attracts RCM u/s 9(3))."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T2_HARD_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Is Ms. Meera's event management certificate coaching (₹ 3,00,000) covered under Entry 80(a)?",
+                              "question":  "Is Ms. Meera\u0027s event management certificate coaching (₹ 3,00,000) covered under Entry 80(a)?",
                               "options":  [
                                               "Exempt u/e 66 as educational institution",
                                               "No, Entry 80(a) covers recreational arts/culture only",
@@ -5476,9 +5476,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Agriculture, Warehousing, APMC & Agro-Processing Services (Entries 24, 24A, 24B, 54, 55, 55A, 57, 58)",
+        "topic":  "Agriculture, Warehousing, APMC \u0026 Agro-Processing Services (Entries 24, 24A, 24B, 54, 55, 55A, 57, 58)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Kisan Agro Park (registered in Madhya Pradesh) operates warehouses and agricultural support facilities. During October 2026, it bills: (i) loading, unloading, packing and warehousing of raw rice (₹ 3,00,000); (ii) warehousing of tendu leaves — minor forest produce (₹ 1,50,000); (iii) storage/warehousing of fresh potatoes and pulses (₹ 4,00,000); (iv) storage/warehousing of processed potato chips (₹ 2,00,000); and (v) artificial insemination of dairy cows (₹ 80,000) and thoroughbred racehorses (₹ 1,20,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Kisan Agro Park (registered in Madhya Pradesh) operates warehouses and agricultural support facilities. During October 2026, it bills: (i) loading, unloading, packing and warehousing of raw rice (₹ 3,00,000); (ii) warehousing of tendu leaves — minor forest produce (₹ 1,50,000); (iii) storage/warehousing of fresh potatoes and pulses (₹ 4,00,000); (iv) storage/warehousing of processed potato chips (₹ 2,00,000); and (v) artificial insemination of dairy cows (₹ 80,000) and thoroughbred racehorses (₹ 1,20,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T3_EASY_1",
@@ -5535,7 +5535,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T3_EASY_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Compute Kisan Agro Park's total taxable turnover in October 2026:",
+                              "question":  "Compute Kisan Agro Park\u0027s total taxable turnover in October 2026:",
                               "options":  [
                                               "₹ 2,00,000",
                                               "₹ 4,70,000",
@@ -5552,9 +5552,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Agriculture, Warehousing, APMC & Agro-Processing Services (Entries 24, 24A, 24B, 54, 55, 55A, 57, 58)",
+        "topic":  "Agriculture, Warehousing, APMC \u0026 Agro-Processing Services (Entries 24, 24A, 24B, 54, 55, 55A, 57, 58)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> GreenHarvest Mills &amp; Co. provides agricultural and processing services in Assam &amp; Karnataka during November 2026: (1) Job work of cleaning and grading raw pulses at farm level for primary market sale (₹ 2,50,000); (2) Job work of de-husking and splitting pulses into finished split dal sold in retail consumer packs (₹ 4,00,000); (3) Job work of custom milling of paddy into rice for a private trader (₹ 3,50,000); (4) Sun-drying and curing of harvested green tea leaves into black/processed tea on a tea estate (₹ 5,00,000); and (5) Artificial ethylene ripening, waxing, and retail packing of raw bananas without altering their essential characteristics (₹ 1,80,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e GreenHarvest Mills \u0026amp; Co. provides agricultural and processing services in Assam \u0026amp; Karnataka during November 2026: (1) Job work of cleaning and grading raw pulses at farm level for primary market sale (₹ 2,50,000); (2) Job work of de-husking and splitting pulses into finished split dal sold in retail consumer packs (₹ 4,00,000); (3) Job work of custom milling of paddy into rice for a private trader (₹ 3,50,000); (4) Sun-drying and curing of harvested green tea leaves into black/processed tea on a tea estate (₹ 5,00,000); and (5) Artificial ethylene ripening, waxing, and retail packing of raw bananas without altering their essential characteristics (₹ 1,80,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T3_MED_1",
@@ -5593,7 +5593,7 @@ const pf1_21_130317 = [
                                               "Exempt u/e 3A regardless of recipient"
                                           ],
                               "answer":  1,
-                              "explanation":  "Circular No. 19/19/2017-GST clarifies that custom milling of paddy into rice is NOT eligible for exemption u/e 55 (note: milling for State Govt under PDS with <=25% goods gets exemption u/e 3A, NOT for a private trader)."
+                              "explanation":  "Circular No. 19/19/2017-GST clarifies that custom milling of paddy into rice is NOT eligible for exemption u/e 55 (note: milling for State Govt under PDS with \u003c=25% goods gets exemption u/e 3A, NOT for a private trader)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T3_MED_4",
@@ -5611,7 +5611,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T3_MED_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Calculate GreenHarvest Mills &amp; Co.'s taxable supply value for November 2026:",
+                              "question":  "Calculate GreenHarvest Mills \u0026amp; Co.\u0027s taxable supply value for November 2026:",
                               "options":  [
                                               "₹ 12,50,000",
                                               "₹ 9,00,000",
@@ -5628,9 +5628,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Agriculture, Warehousing, APMC & Agro-Processing Services (Entries 24, 24A, 24B, 54, 55, 55A, 57, 58)",
+        "topic":  "Agriculture, Warehousing, APMC \u0026 Agro-Processing Services (Entries 24, 24A, 24B, 54, 55, 55A, 57, 58)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Krishi Samriddhi Hub reports the following mixed receipts in December 2026: (1) Leasing vacant agricultural land (with a farm storage shed incidental to its use) to a horticulture farmer growing ornamental cut-flowers (₹ 3,00,000), and leasing another vacant land with an incidental horse-breeding stable to a stud farm (₹ 2,00,000); (2) APMC (Agricultural Produce Marketing Committee) charges ₹ 1,50,000 statutory mandi fee from traders for facilitating paddy auctions AND ₹ 1,00,000 rent for permanent retail grocery shops in the mandi yard; (3) Services by way of rearing of silkworms (sericulture) on job-work basis (₹ 1,20,000) and pisciculture/fish farming services (₹ 1,80,000); and (4) Warehousing of shelled coffee beans (₹ 2,40,000) vs black pepper dried by cultivator on farm (₹ 1,60,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Krishi Samriddhi Hub reports the following mixed receipts in December 2026: (1) Leasing vacant agricultural land (with a farm storage shed incidental to its use) to a horticulture farmer growing ornamental cut-flowers (₹ 3,00,000), and leasing another vacant land with an incidental horse-breeding stable to a stud farm (₹ 2,00,000); (2) APMC (Agricultural Produce Marketing Committee) charges ₹ 1,50,000 statutory mandi fee from traders for facilitating paddy auctions AND ₹ 1,00,000 rent for permanent retail grocery shops in the mandi yard; (3) Services by way of rearing of silkworms (sericulture) on job-work basis (₹ 1,20,000) and pisciculture/fish farming services (₹ 1,80,000); and (4) Warehousing of shelled coffee beans (₹ 2,40,000) vs black pepper dried by cultivator on farm (₹ 1,60,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T3_HARD_1",
@@ -5648,7 +5648,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T3_HARD_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "How is APMC's ₹ 1,50,000 statutory mandi fee vs ₹ 1,00,000 retail shop rent treated under Entry 54(g)?",
+                              "question":  "How is APMC\u0027s ₹ 1,50,000 statutory mandi fee vs ₹ 1,00,000 retail shop rent treated under Entry 54(g)?",
                               "options":  [
                                               "Mandi fee taxable; shop rent exempt",
                                               "Mandi fee exempt u/e 54(g); retail shop rent taxable",
@@ -5704,9 +5704,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Educational Institutions: Output & Input Services, Affiliation, IIMs, Maritime & FTOs (Entries 66, 66A)",
+        "topic":  "Educational Institutions: Output \u0026 Input Services, Affiliation, IIMs, Maritime \u0026 FTOs (Entries 66, 66A)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Vidya Niketan Public School (offering pre-school through Class XII affiliated to CBSE) conducts its operations in FY 2026-27: (i) Tuition fees &amp; bus transport fees collected from its own students (₹ 40,00,000); (ii) Entrance examination fee charged from prospective admission applicants (₹ 2,00,000); (iii) Outsourced student bus transport contractor charges paid by the school (₹ 6,00,000); (iv) Outsourced canteen catering contractor charges paid by the school (₹ 4,00,000); and (v) Subscription to an online international science journal (₹ 1,00,000) used by Class XI-XII teachers and students.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Vidya Niketan Public School (offering pre-school through Class XII affiliated to CBSE) conducts its operations in FY 2026-27: (i) Tuition fees \u0026amp; bus transport fees collected from its own students (₹ 40,00,000); (ii) Entrance examination fee charged from prospective admission applicants (₹ 2,00,000); (iii) Outsourced student bus transport contractor charges paid by the school (₹ 6,00,000); (iv) Outsourced canteen catering contractor charges paid by the school (₹ 4,00,000); and (v) Subscription to an online international science journal (₹ 1,00,000) used by Class XI-XII teachers and students.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T4_EASY_1",
@@ -5780,22 +5780,22 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Educational Institutions: Output & Input Services, Affiliation, IIMs, Maritime & FTOs (Entries 66, 66A)",
+        "topic":  "Educational Institutions: Output \u0026 Input Services, Affiliation, IIMs, Maritime \u0026 FTOs (Entries 66, 66A)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Pioneer Higher Learning &amp; Aviation Group runs three units in July 2026: (1) IIM Udaipur-style statutory management institute offering a 2-year Post Graduate Diploma (PGP, ₹ 80,00,000), a 3-month Executive Certificate Program (₹ 15,00,000), and campus placement fees from recruiting companies (₹ 5,00,000); (2) SkyWing Flying Training Organisation (FTO), approved by the Directorate General of Civil Aviation (DGCA), delivering commercial pilot training courses (₹ 40,00,000); and (3) a Private Industrial Training Institute (ITI) imparting both NCVT-approved Electrician trade (₹ 6,00,000) and non-notified short-term personality grooming classes (₹ 2,00,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Pioneer Higher Learning \u0026amp; Aviation Group runs three units in July 2026: (1) IIM Udaipur-style statutory management institute offering a 2-year Post Graduate Diploma (PGP, ₹ 80,00,000), a 3-month Executive Certificate Program (₹ 15,00,000), and campus placement fees from recruiting companies (₹ 5,00,000); (2) SkyWing Flying Training Organisation (FTO), approved by the Directorate General of Civil Aviation (DGCA), delivering commercial pilot training courses (₹ 40,00,000); and (3) a Private Industrial Training Institute (ITI) imparting both NCVT-approved Electrician trade (₹ 6,00,000) and non-notified short-term personality grooming classes (₹ 2,00,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T4_MED_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "What is the GST treatment of IIM's 2-year PGP (₹ 80,00,000), 3-month Executive Program (₹ 15,00,000), and campus placement fee from recruiters (₹ 5,00,000)?",
+                              "question":  "What is the GST treatment of IIM\u0027s 2-year PGP (₹ 80,00,000), 3-month Executive Program (₹ 15,00,000), and campus placement fee from recruiters (₹ 5,00,000)?",
                               "options":  [
                                               "All three are exempt u/e 66(a)",
-                                              "2-year PGP & placement fees exempt; 3-month program taxable",
+                                              "2-year PGP \u0026 placement fees exempt; 3-month program taxable",
                                               "Only 3-month Executive Program exempt",
-                                              "2-year PGP exempt; 3-month Executive Program & placement fees taxable"
+                                              "2-year PGP exempt; 3-month Executive Program \u0026 placement fees taxable"
                                           ],
                               "answer":  3,
-                              "explanation":  "Circular No. 82/01/2019-GST exempts long-duration (>= 1 year) degree/diploma programs by IIMs u/s 66(a), while short-duration executive programs are taxable. Campus recruitment fees from companies are taxable (not provided to students/faculty/staff — see also Notification No. 12/2017-CT(R)."
+                              "explanation":  "Circular No. 82/01/2019-GST exempts long-duration (\u003e= 1 year) degree/diploma programs by IIMs u/s 66(a), while short-duration executive programs are taxable. Campus recruitment fees from companies are taxable (not provided to students/faculty/staff — see also Notification No. 12/2017-CT(R)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T4_MED_2",
@@ -5813,11 +5813,11 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T4_MED_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Examine the private ITI's two streams: NCVT Electrician trade (₹ 6,00,000) and non-notified personality grooming (₹ 2,00,000):",
+                              "question":  "Examine the private ITI\u0027s two streams: NCVT Electrician trade (₹ 6,00,000) and non-notified personality grooming (₹ 2,00,000):",
                               "options":  [
                                               "Both wholly exempt as private ITI",
                                               "Only Government ITIs get Entry 66 exemption",
-                                              "Both taxable unless turnover < ₹ 20 lakh",
+                                              "Both taxable unless turnover \u003c ₹ 20 lakh",
                                               "NCVT Electrician exempt u/e 66(a); personality grooming taxable"
                                           ],
                               "answer":  3,
@@ -5839,7 +5839,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T4_MED_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Calculate total TAXABLE receipts across Pioneer Group's three units in July 2026:",
+                              "question":  "Calculate total TAXABLE receipts across Pioneer Group\u0027s three units in July 2026:",
                               "options":  [
                                               "₹ 22,00,000",
                                               "₹ 62,00,000",
@@ -5856,9 +5856,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Educational Institutions: Output & Input Services, Affiliation, IIMs, Maritime & FTOs (Entries 66, 66A)",
+        "topic":  "Educational Institutions: Output \u0026 Input Services, Affiliation, IIMs, Maritime \u0026 FTOs (Entries 66, 66A)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> During August 2026, examine these nuanced transactions relating to education boards, universities, schools, and Anganwadis: (1) A State Educational Board collects ₹ 3,00,000 affiliation fee from a State-Government-owned High School AND ₹ 4,00,000 affiliation fee from a private unaided CBSE school; (2) A State University collects ₹ 10,00,000 annual affiliation fee from a private engineering college; (3) National Board of Examinations (NBE) collects ₹ 12,00,000 exam fee from NEET-PG medical candidates AND ₹ 2,50,000 accreditation-inspection fee from private hospitals; (4) Catering &amp; transport services of ₹ 2,00,000 each are provided to (A) Balwadi Anganwadi (pre-school) and (B) Metro Engineering College (university-affiliated); and (5) Security &amp; housekeeping charges of ₹ 1,50,000 are paid by Spring High School (Class X) for its annual day held at a commercial auditorium OUTSIDE the school campus.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e During August 2026, examine these nuanced transactions relating to education boards, universities, schools, and Anganwadis: (1) A State Educational Board collects ₹ 3,00,000 affiliation fee from a State-Government-owned High School AND ₹ 4,00,000 affiliation fee from a private unaided CBSE school; (2) A State University collects ₹ 10,00,000 annual affiliation fee from a private engineering college; (3) National Board of Examinations (NBE) collects ₹ 12,00,000 exam fee from NEET-PG medical candidates AND ₹ 2,50,000 accreditation-inspection fee from private hospitals; (4) Catering \u0026amp; transport services of ₹ 2,00,000 each are provided to (A) Balwadi Anganwadi (pre-school) and (B) Metro Engineering College (university-affiliated); and (5) Security \u0026amp; housekeeping charges of ₹ 1,50,000 are paid by Spring High School (Class X) for its annual day held at a commercial auditorium OUTSIDE the school campus.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T4_HARD_1",
@@ -5876,7 +5876,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T4_HARD_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "How are NBE's receipts of ₹ 12,00,000 (exam fee from candidates) and ₹ 2,50,000 (hospital accreditation inspection fee) treated?",
+                              "question":  "How are NBE\u0027s receipts of ₹ 12,00,000 (exam fee from candidates) and ₹ 2,50,000 (hospital accreditation inspection fee) treated?",
                               "options":  [
                                               "Accreditation exempt; candidate exam fee taxable",
                                               "Both exempt u/e 66",
@@ -5902,7 +5902,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T4_HARD_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Is the ₹ 1,50,000 security &amp; housekeeping charge paid by Spring High School for its annual day held at an off-campus commercial auditorium exempt?",
+                              "question":  "Is the ₹ 1,50,000 security \u0026amp; housekeeping charge paid by Spring High School for its annual day held at an off-campus commercial auditorium exempt?",
                               "options":  [
                                               "Exempt u/e 79",
                                               "No, taxable (security performed outside school premises)",
@@ -5923,7 +5923,7 @@ const pf1_21_130317 = [
                                               "Both printing and exam centre rent are exempt u/e 66(b)(iv)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Unlike 66(b)(i)-(iii), Entry 66(b)(iv) (services relating to admission to, or conduct of examination) applies to ALL three categories of educational institutions (including colleges!). Printing question papers with college content/paper & hiring exam centres are both exempt u/e 66(b)(iv)."
+                              "explanation":  "Unlike 66(b)(i)-(iii), Entry 66(b)(iv) (services relating to admission to, or conduct of examination) applies to ALL three categories of educational institutions (including colleges!). Printing question papers with college content/paper \u0026 hiring exam centres are both exempt u/e 66(b)(iv)."
                           }
                       ]
     },
@@ -5932,19 +5932,19 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Health Care, Clinical Establishments & Veterinary Services (Entries 46, 74)",
+        "topic":  "Health Care, Clinical Establishments \u0026 Veterinary Services (Entries 46, 74)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> JeevanCare Multi-Speciality Hospital (clinical establishment in Pune) provides allopathic and Ayurvedic treatments during August 2026: (i) In-patient general ward rooms charged at ₹ 4,200 per day (₹ 8,40,000) and Intensive Care Unit (ICU) beds charged at ₹ 9,500 per day (₹ 5,70,000); (ii) Ambulance service to transport emergency patients to the hospital (₹ 1,20,000); (iii) Cosmetic rhinoplasty solely for facial beautification of a film actor (₹ 3,00,000); and (iv) PetCare Veterinary Clinic (a separate unit) treats sick cattle and pet dogs (₹ 2,50,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e JeevanCare Multi-Speciality Hospital (clinical establishment in Pune) provides allopathic and Ayurvedic treatments during August 2026: (i) In-patient general ward rooms charged at ₹ 4,200 per day (₹ 8,40,000) and Intensive Care Unit (ICU) beds charged at ₹ 9,500 per day (₹ 5,70,000); (ii) Ambulance service to transport emergency patients to the hospital (₹ 1,20,000); (iii) Cosmetic rhinoplasty solely for facial beautification of a film actor (₹ 3,00,000); and (iv) PetCare Veterinary Clinic (a separate unit) treats sick cattle and pet dogs (₹ 2,50,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T5_EASY_1",
                               "chapter_name":  "Exemptions from GST",
                               "question":  "Determine the GST treatment of general ward rooms at ₹ 4,200/day (₹ 8,40,000) and ICU beds at ₹ 9,500/day (₹ 5,70,000) under Entry 74:",
                               "options":  [
-                                              "General ward exempt; ICU taxable (> ₹ 5,000/day)",
+                                              "General ward exempt; ICU taxable (\u003e ₹ 5,000/day)",
                                               "Both general ward and ICU taxable as accommodation",
                                               "Taxable if hospital turnover exceeds ₹ 1.5 crore",
-                                              "Both general ward (<= ₹ 5,000/day) and ICU exempt"
+                                              "Both general ward (\u003c= ₹ 5,000/day) and ICU exempt"
                                           ],
                               "answer":  3,
                               "explanation":  "Under the proviso to Entry 74, hospital rooms exceeding ₹ 5,000 per day are taxable EXCEPT Intensive Care Unit (ICU)/Critical Care Unit (CCU)/Intensive Cardiac Care Unit (ICCU)/Neonatal Intensive Care Unit (NICU)."
@@ -5991,7 +5991,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T5_EASY_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Which system of medicine is NOT a 'recognised system of medicines in India' for health care exemption u/e 74?",
+                              "question":  "Which system of medicine is NOT a \u0027recognised system of medicines in India\u0027 for health care exemption u/e 74?",
                               "options":  [
                                               "Allopathy and Ayurveda",
                                               "Reiki / Pranic energy healing",
@@ -6008,9 +6008,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Health Care, Clinical Establishments & Veterinary Services (Entries 46, 74)",
+        "topic":  "Health Care, Clinical Establishments \u0026 Veterinary Services (Entries 46, 74)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Apex Care Hospital (registered in Mumbai) executes the following transactions in September 2026: (1) Charges in-patients ₹ 25,00,000 for cardiac treatment, pays independent consultant cardiologists ₹ 18,00,000 (not employees), and retains ₹ 7,00,000 ('retention money') towards nursing care, OT infrastructure, and diagnostics; (2) Charges private deluxe suite rooms at ₹ 6,500 per day (₹ 3,90,000); (3) Hospital's own Annapurna Kitchen (run by hospital employees) supplies doctor-prescribed therapeutic diet meals to admitted in-patients (₹ 4,00,000) and general cafeteria meals to visiting family attendants and OPD walk-in patients (₹ 2,50,000); and (4) Performs congenital cleft-lip reconstruction surgery on a 2-year-old child (₹ 1,50,000) and IVF / Assisted Reproductive Technology (ART) procedures for an infertile couple (₹ 3,20,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Apex Care Hospital (registered in Mumbai) executes the following transactions in September 2026: (1) Charges in-patients ₹ 25,00,000 for cardiac treatment, pays independent consultant cardiologists ₹ 18,00,000 (not employees), and retains ₹ 7,00,000 (\u0027retention money\u0027) towards nursing care, OT infrastructure, and diagnostics; (2) Charges private deluxe suite rooms at ₹ 6,500 per day (₹ 3,90,000); (3) Hospital\u0027s own Annapurna Kitchen (run by hospital employees) supplies doctor-prescribed therapeutic diet meals to admitted in-patients (₹ 4,00,000) and general cafeteria meals to visiting family attendants and OPD walk-in patients (₹ 2,50,000); and (4) Performs congenital cleft-lip reconstruction surgery on a 2-year-old child (₹ 1,50,000) and IVF / Assisted Reproductive Technology (ART) procedures for an infertile couple (₹ 3,20,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T5_MED_1",
@@ -6018,7 +6018,7 @@ const pf1_21_130317 = [
                               "question":  "How are the ₹ 18,00,000 consultancy paid to independent freelance doctors and ₹ 7,00,000 retention money kept by Apex Care Hospital treated?",
                               "options":  [
                                               "Only ₹ 7,00,000 retention money is exempt",
-                                              "Doctors' fee exempt; retention money taxable",
+                                              "Doctors\u0027 fee exempt; retention money taxable",
                                               "Independent doctors pay 18% GST to hospital",
                                               "Both freelance doctor fee and retention money exempt"
                                           ],
@@ -6045,7 +6045,7 @@ const pf1_21_130317 = [
                               "options":  [
                                               "Exempt as composite health care",
                                               "Taxable only on excess ₹ 1,500/day",
-                                              "Exempt if total treatment > ₹ 1,00,000",
+                                              "Exempt if total treatment \u003e ₹ 1,00,000",
                                               "Entire ₹ 3,90,000 taxable (exceeds ₹ 5,000/day)"
                                           ],
                               "answer":  3,
@@ -6067,7 +6067,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T5_MED_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Determine Apex Care Hospital's aggregate TAXABLE supply value in September 2026:",
+                              "question":  "Determine Apex Care Hospital\u0027s aggregate TAXABLE supply value in September 2026:",
                               "options":  [
                                               "₹ 9,60,000",
                                               "₹ 6,40,000",
@@ -6075,7 +6075,7 @@ const pf1_21_130317 = [
                                               "₹ 3,90,000"
                                           ],
                               "answer":  1,
-                              "explanation":  "Taxable supplies = Deluxe room > ₹ 5,000/day (₹ 3,90,000) + Canteen food to attendants/OPD visitors (₹ 2,50,000) = ₹ 6,40,000. All other items (doctor/retention, in-patient food, cleft-lip surgery, IVF/ART) are exempt."
+                              "explanation":  "Taxable supplies = Deluxe room \u003e ₹ 5,000/day (₹ 3,90,000) + Canteen food to attendants/OPD visitors (₹ 2,50,000) = ₹ 6,40,000. All other items (doctor/retention, in-patient food, cleft-lip surgery, IVF/ART) are exempt."
                           }
                       ]
     },
@@ -6084,14 +6084,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Health Care, Clinical Establishments & Veterinary Services (Entries 46, 74)",
+        "topic":  "Health Care, Clinical Establishments \u0026 Veterinary Services (Entries 46, 74)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> MedLife &amp; Emergency Network operates in October 2026: (1) Outsources its hospital patient-food kitchen to an external commercial caterer, CaterPro Pvt. Ltd., which bills the hospital ₹ 6,00,000 for meals later served to in-patients on doctor's diet chart; (2) Provides end-stage terminal palliative home-care nursing and pain management by qualified paramedics/doctors at patients' residences (₹ 3,50,000); (3) Runs Dial-108 Emergency Ambulance fleets as a Private Service Provider (PSP) contracted by the State Government under National Health Mission (NHM) for ₹ 25,00,000 (pure service); (4) Charges a patient ₹ 5,000 per day for a normal room for 4 days (₹ 20,000) plus separately ₹ 1,200 per day for an extra attendant bed/cot in the same room for 4 days (₹ 4,800) and ₹ 10,000/day for 2 days in NICU (₹ 20,000); and (5) Charges ₹ 1,80,000 for preventive cosmetic hair transplant for male-pattern baldness.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e MedLife \u0026amp; Emergency Network operates in October 2026: (1) Outsources its hospital patient-food kitchen to an external commercial caterer, CaterPro Pvt. Ltd., which bills the hospital ₹ 6,00,000 for meals later served to in-patients on doctor\u0027s diet chart; (2) Provides end-stage terminal palliative home-care nursing and pain management by qualified paramedics/doctors at patients\u0027 residences (₹ 3,50,000); (3) Runs Dial-108 Emergency Ambulance fleets as a Private Service Provider (PSP) contracted by the State Government under National Health Mission (NHM) for ₹ 25,00,000 (pure service); (4) Charges a patient ₹ 5,000 per day for a normal room for 4 days (₹ 20,000) plus separately ₹ 1,200 per day for an extra attendant bed/cot in the same room for 4 days (₹ 4,800) and ₹ 10,000/day for 2 days in NICU (₹ 20,000); and (5) Charges ₹ 1,80,000 for preventive cosmetic hair transplant for male-pattern baldness.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T5_HARD_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "How is CaterPro Pvt. Ltd.'s ₹ 6,00,000 billing to MedLife Hospital for preparing meals meant for admitted in-patients treated?",
+                              "question":  "How is CaterPro Pvt. Ltd.\u0027s ₹ 6,00,000 billing to MedLife Hospital for preparing meals meant for admitted in-patients treated?",
                               "options":  [
                                               "Exempt (ultimate consumer is in-patient)",
                                               "Exempt u/e 66",
@@ -6099,20 +6099,20 @@ const pf1_21_130317 = [
                                               "Zero-rated"
                                           ],
                               "answer":  2,
-                              "explanation":  "Circular No. 32/06/2018-GST explicitly distinguishes outsourced catering: food supplied by an outsourced caterer TO the hospital is NOT healthcare service and attracts GST, whereas the hospital's supply of advised food to its in-patients is composite healthcare (exempt)."
+                              "explanation":  "Circular No. 32/06/2018-GST explicitly distinguishes outsourced catering: food supplied by an outsourced caterer TO the hospital is NOT healthcare service and attracts GST, whereas the hospital\u0027s supply of advised food to its in-patients is composite healthcare (exempt)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T5_HARD_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Are end-stage palliative home-care nursing/pain management services provided at patients' residences (₹ 3,50,000) eligible for Entry 74 exemption?",
+                              "question":  "Are end-stage palliative home-care nursing/pain management services provided at patients\u0027 residences (₹ 3,50,000) eligible for Entry 74 exemption?",
                               "options":  [
                                               "Taxable (Entry 74 applies inside hospital only)",
                                               "Exempt only if ICU bed installed at home",
-                                              "Taxable unless patient > 80 years old",
+                                              "Taxable unless patient \u003e 80 years old",
                                               "Exempt under Entry 74 (palliative care at home)"
                                           ],
                               "answer":  3,
-                              "explanation":  "As clarified under GST law that palliative care for terminally ill patients given at home by clinical establishments/authorized medical practitioners/paramedics falls squarely within 'care for illness' under Entry 74."
+                              "explanation":  "As clarified under GST law that palliative care for terminally ill patients given at home by clinical establishments/authorized medical practitioners/paramedics falls squarely within \u0027care for illness\u0027 under Entry 74."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T5_HARD_3",
@@ -6125,7 +6125,7 @@ const pf1_21_130317 = [
                                               "Exempt only for Central PSU hospitals"
                                           ],
                               "answer":  1,
-                              "explanation":  "Circular No. 51/25/2018-GST clarified that Dial 102/108 ambulance services provided by PSPs to State Governments under NHM constitute public health services entrusted to Panchayats/Municipalities u/e 3 & 3A (apart from patient transport u/e 74(b))."
+                              "explanation":  "Circular No. 51/25/2018-GST clarified that Dial 102/108 ambulance services provided by PSPs to State Governments under NHM constitute public health services entrusted to Panchayats/Municipalities u/e 3 \u0026 3A (apart from patient transport u/e 74(b))."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T5_HARD_4",
@@ -6133,12 +6133,12 @@ const pf1_21_130317 = [
                               "question":  "Look carefully at item (4): normal patient room charged at ₹ 5,000/day (₹ 20,000) and NICU at ₹ 10,000/day (₹ 20,000). Which is EXEMPT?",
                               "options":  [
                                               "Only NICU exempt; ₹ 5,000/day room taxable",
-                                              "Normal room exempt; NICU taxable > ₹ 5,000",
+                                              "Normal room exempt; NICU taxable \u003e ₹ 5,000",
                                               "Both taxable due to extra attendant cot",
-                                              "Both ₹ 5,000/day room (not > ₹ 5,000) and NICU exempt"
+                                              "Both ₹ 5,000/day room (not \u003e ₹ 5,000) and NICU exempt"
                                           ],
                               "answer":  3,
-                              "explanation":  "Notice the wording of Entry 74 proviso: room charges 'exceeding ₹ 5,000 per day' (> ₹ 5,000) are excluded from exemption — so exactly ₹ 5,000/day is exempt! NICU is expressly outside the ₹ 5,000 ceiling and also exempt."
+                              "explanation":  "Notice the wording of Entry 74 proviso: room charges \u0027exceeding ₹ 5,000 per day\u0027 (\u003e ₹ 5,000) are excluded from exemption — so exactly ₹ 5,000/day is exempt! NICU is expressly outside the ₹ 5,000 ceiling and also exempt."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T5_HARD_5",
@@ -6160,9 +6160,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Services Provided BY Government, Governmental Authorities, Railways, Posts, Old Age Homes & Guarantees (Entries 4, 5, 6, 7, 8, 9, 9C, 9D, 9E, 9F, 9G, 24C, 34A, 47, 61, 61A, 62, 63, 65, 65A, 65B, 74A)",
+        "topic":  "Services Provided BY Government, Governmental Authorities, Railways, Posts, Old Age Homes \u0026 Guarantees (Entries 4, 5, 6, 7, 8, 9, 9C, 9D, 9E, 9F, 9G, 24C, 34A, 47, 61, 61A, 62, 63, 65, 65A, 65B, 74A)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine the following services provided by Government departments, Indian Railways, India Post, and a Section 12AB Old Age Home in September 2026: (i) Ministry of External Affairs issues passports to Indian citizens (₹ 3,00,000); (ii) Department of Posts delivers postcards (₹ 50,000) and Speed Post parcels weighing 150 grams (₹ 2,00,000); (iii) Indian Railways collects ₹ 1,00,000 for platform tickets and retiring room charges from individual passengers; (iv) A charitable trust registered u/s 12AB runs an old age home for residents aged 62 years charging an inclusive monthly fee of ₹ 22,000 per resident for boarding, lodging, and maintenance (₹ 4,40,000); and (v) A Public Information Officer charges ₹ 12,000 under the RTI Act, 2005 for furnishing public information.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine the following services provided by Government departments, Indian Railways, India Post, and a Section 12AB Old Age Home in September 2026: (i) Ministry of External Affairs issues passports to Indian citizens (₹ 3,00,000); (ii) Department of Posts delivers postcards (₹ 50,000) and Speed Post parcels weighing 150 grams (₹ 2,00,000); (iii) Indian Railways collects ₹ 1,00,000 for platform tickets and retiring room charges from individual passengers; (iv) A charitable trust registered u/s 12AB runs an old age home for residents aged 62 years charging an inclusive monthly fee of ₹ 22,000 per resident for boarding, lodging, and maintenance (₹ 4,40,000); and (v) A Public Information Officer charges ₹ 12,000 under the RTI Act, 2005 for furnishing public information.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T6_EASY_1",
@@ -6182,13 +6182,13 @@ const pf1_21_130317 = [
                               "chapter_name":  "Exemptions from GST",
                               "question":  "Which postal service of Department of Posts is exempt under Entry 24C vs taxable?",
                               "options":  [
-                                              "Postcards/inland/book/ordinary (<10g) exempt; 150g Speed Post taxable",
+                                              "Postcards/inland/book/ordinary (\u003c10g) exempt; 150g Speed Post taxable",
                                               "Both postcards and 150g Speed Post exempt",
                                               "Speed Post exempt; postcards taxable",
                                               "All Department of Posts services exempt u/e 6"
                                           ],
                               "answer":  0,
-                              "explanation":  "Entry 6(a) excludes Department of Posts from general Govt exemption, while Entry 24C specifically exempts ONLY post card, inland letter, book post and ordinary post (envelopes < 10 grams)."
+                              "explanation":  "Entry 6(a) excludes Department of Posts from general Govt exemption, while Entry 24C specifically exempts ONLY post card, inland letter, book post and ordinary post (envelopes \u003c 10 grams)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T6_EASY_3",
@@ -6209,9 +6209,9 @@ const pf1_21_130317 = [
                               "question":  "Evaluate the Old Age Home run by the 12AB trust charging ₹ 22,000/month inclusive of boarding, lodging, and maintenance to residents aged 62 years:",
                               "options":  [
                                               "Taxable (Entry 9D cap is ₹ 15,000/month)",
-                                              "Taxable (residents must be >= 65 years)",
+                                              "Taxable (residents must be \u003e= 65 years)",
                                               "Exempt only if run by State Government",
-                                              "Exempt u/e 9D (age >= 60, <= ₹ 25,000/month inclusive)"
+                                              "Exempt u/e 9D (age \u003e= 60, \u003c= ₹ 25,000/month inclusive)"
                                           ],
                               "answer":  3,
                               "explanation":  "Entry 9D exempts old age homes run by CG/SG/12AA/12AB entity for residents aged 60 years or more against consideration up to ₹ 25,000 per month per member inclusive of boarding, lodging, and maintenance."
@@ -6236,9 +6236,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Services Provided BY Government, Governmental Authorities, Railways, Posts, Old Age Homes & Guarantees (Entries 4, 5, 6, 7, 8, 9, 9C, 9D, 9E, 9F, 9G, 24C, 34A, 47, 61, 61A, 62, 63, 65, 65A, 65B, 74A)",
+        "topic":  "Services Provided BY Government, Governmental Authorities, Railways, Posts, Old Age Homes \u0026 Guarantees (Entries 4, 5, 6, 7, 8, 9, 9C, 9D, 9E, 9F, 9G, 24C, 34A, 47, 61, 61A, 62, 63, 65, 65A, 65B, 74A)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Alpha Industries Ltd. (registered in Gujarat, preceding FY turnover ₹ 4 crore) and Beta Micro Works (unregistered business entity in Gujarat, preceding FY turnover ₹ 14 lakh) have the following dealings with Government/Statutory Authorities in October 2026: (1) Gujarat Municipal Corporation provides road-testing &amp; factory fire-safety certification required under statutory law to Alpha Industries Ltd. for ₹ 8,000; (2) Gujarat Pollution Board issues a mandatory statutory testing fee of ₹ 4,500 to Alpha Industries Ltd., AND separately leases a municipal commercial shop (renting of immovable property) to Beta Micro Works for ₹ 4,800 per month (one-off 1-month lease) and to Alpha Industries Ltd. for ₹ 50,000/month; (3) State Government charges Alpha Industries Ltd. ₹ 2,00,000 liquidated damages for delay in completing a public road contract; (4) State Maritime Board charges ₹ 1,50,000 port mooring charges to a coastal cargo vessel inside port precincts for Beta Micro Works; and (5) Central Government guarantees a bank loan taken by Bharat PSU Ltd. for ₹ 5,00,000 guarantee commission (and Bharat PSU defaults later).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Alpha Industries Ltd. (registered in Gujarat, preceding FY turnover ₹ 4 crore) and Beta Micro Works (unregistered business entity in Gujarat, preceding FY turnover ₹ 14 lakh) have the following dealings with Government/Statutory Authorities in October 2026: (1) Gujarat Municipal Corporation provides road-testing \u0026amp; factory fire-safety certification required under statutory law to Alpha Industries Ltd. for ₹ 8,000; (2) Gujarat Pollution Board issues a mandatory statutory testing fee of ₹ 4,500 to Alpha Industries Ltd., AND separately leases a municipal commercial shop (renting of immovable property) to Beta Micro Works for ₹ 4,800 per month (one-off 1-month lease) and to Alpha Industries Ltd. for ₹ 50,000/month; (3) State Government charges Alpha Industries Ltd. ₹ 2,00,000 liquidated damages for delay in completing a public road contract; (4) State Maritime Board charges ₹ 1,50,000 port mooring charges to a coastal cargo vessel inside port precincts for Beta Micro Works; and (5) Central Government guarantees a bank loan taken by Bharat PSU Ltd. for ₹ 5,00,000 guarantee commission (and Bharat PSU defaults later).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T6_MED_1",
@@ -6246,7 +6246,7 @@ const pf1_21_130317 = [
                               "question":  "How is the statutory factory fire-safety license/certification fee of ₹ 8,000 charged by Gujarat Municipal Corporation to Alpha Industries Ltd. treated?",
                               "options":  [
                                               "Exempt only u/e 9",
-                                              "Taxable under RCM (> ₹ 5,000 to large BE)",
+                                              "Taxable under RCM (\u003e ₹ 5,000 to large BE)",
                                               "Taxable under FCM",
                                               "Exempt u/e 47(b) (statutory safety/fire license)"
                                           ],
@@ -6258,13 +6258,13 @@ const pf1_21_130317 = [
                               "chapter_name":  "Exemptions from GST",
                               "question":  "Examine the 1-month municipal shop lease of ₹ 4,800 to unregistered Beta Micro Works (turnover ₹ 14L) vs ₹ 50,000/month lease to registered Alpha Industries Ltd.:",
                               "options":  [
-                                              "Beta's ₹ 4,800 exempt u/e 9; Alpha's ₹ 50,000/month taxable RCM",
+                                              "Beta\u0027s ₹ 4,800 exempt u/e 9; Alpha\u0027s ₹ 50,000/month taxable RCM",
                                               "Both taxable under FCM",
-                                              "Beta's ₹ 4,800 taxable (Entry 7 excludes renting)",
+                                              "Beta\u0027s ₹ 4,800 taxable (Entry 7 excludes renting)",
                                               "Both exempt u/e 7"
                                           ],
                               "answer":  0,
-                              "explanation":  "Classic CA Final distinction! Entry 7 (to small BE below registration limit) excludes renting of immovable property, BUT Entry 9 (consideration <= ₹ 5,000) only excludes Entries 6(a)-(c) 'specified services', NOT renting! So one-off rent <= ₹ 5,000 is exempt u/e 9; Alpha's ₹ 50,000/month is taxable under RCM (Entry 5A of Notif 13/2017-CT(R))."
+                              "explanation":  "Classic CA Final distinction! Entry 7 (to small BE below registration limit) excludes renting of immovable property, BUT Entry 9 (consideration \u003c= ₹ 5,000) only excludes Entries 6(a)-(c) \u0027specified services\u0027, NOT renting! So one-off rent \u003c= ₹ 5,000 is exempt u/e 9; Alpha\u0027s ₹ 50,000/month is taxable under RCM (Entry 5A of Notif 13/2017-CT(R))."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T6_MED_3",
@@ -6284,9 +6284,9 @@ const pf1_21_130317 = [
                               "chapter_name":  "Exemptions from GST",
                               "question":  "Is the ₹ 1,50,000 port mooring charge for a coastal vessel charged to Beta Micro Works (preceding FY turnover ₹ 14 lakh) exempt under Entry 7?",
                               "options":  [
-                                              "Yes, Beta turnover < ₹ 20 lakh threshold",
+                                              "Yes, Beta turnover \u003c ₹ 20 lakh threshold",
                                               "Exempt u/e 47",
-                                              "No, vessel/aircraft specified services excluded from 7 & 9",
+                                              "No, vessel/aircraft specified services excluded from 7 \u0026 9",
                                               "Exempt u/e 8"
                                           ],
                               "answer":  2,
@@ -6295,7 +6295,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T6_MED_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Does Bharat PSU Ltd.'s subsequent loan default affect Entry 34A exemption on the Central Government's ₹ 5,00,000 PSU loan guarantee commission?",
+                              "question":  "Does Bharat PSU Ltd.\u0027s subsequent loan default affect Entry 34A exemption on the Central Government\u0027s ₹ 5,00,000 PSU loan guarantee commission?",
                               "options":  [
                                               "Yes, exemption withdrawn upon borrower default",
                                               "Entry 34A applies only to private companies",
@@ -6303,7 +6303,7 @@ const pf1_21_130317 = [
                                               "Guarantee commission taxable under RCM on bank"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 34A (and Notification No. 12/2017-CT(R). 154/10/2021-GST) clearly states that default by the PSU borrower does not affect the GST exemption on the Government's guarantee service."
+                              "explanation":  "Entry 34A (and Notification No. 12/2017-CT(R). 154/10/2021-GST) clearly states that default by the PSU borrower does not affect the GST exemption on the Government\u0027s guarantee service."
                           }
                       ]
     },
@@ -6312,9 +6312,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Services Provided BY Government, Governmental Authorities, Railways, Posts, Old Age Homes & Guarantees (Entries 4, 5, 6, 7, 8, 9, 9C, 9D, 9E, 9F, 9G, 24C, 34A, 47, 61, 61A, 62, 63, 65, 65A, 65B, 74A)",
+        "topic":  "Services Provided BY Government, Governmental Authorities, Railways, Posts, Old Age Homes \u0026 Guarantees (Entries 4, 5, 6, 7, 8, 9, 9C, 9D, 9E, 9F, 9G, 24C, 34A, 47, 61, 61A, 62, 63, 65, 65A, 65B, 74A)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine six complex sovereign/quasi-sovereign transactions in November 2026: (1) State Real Estate Regulatory Authority (RERA) collects ₹ 4,00,000 registration/regulatory fee from builders; (2) An Indian Air Force Officers' Mess (run by Unit/Ministry of Defence directly — not third-party contractor) collects ₹ 6,00,000 accommodation charges from retired/serving officers without profit motive; (3) Central Government grants natural-resource mining spectrum/quarry right to an individual farmer for agricultural cultivation of pulses (₹ 1,00,000) AND separately assigns royalty collection right to an Excess Royalty Collection Contractor (ERCC) against ₹ 10,00,000 contract fee where the royalty collected from mining leaseholders (who pay RCM on royalty) equals ₹ 12,00,000; (4) Regional Transport Office (RTO) collects ₹ 50,000 fee for granting a National Permit to a truck fleet for contiguous states; (5) Ministry of Railways charges ₹ 20,00,000 maintenance fee to an SPV for SPV-owned rail infrastructure during concession period; and (6) Central Board of Direct Taxes charges ₹ 4,000/month throughout FY 2026-27 (continuous annual supply = ₹ 48,000/year) for a specific non-statutory commercial portal subscription to a registered trader.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine six complex sovereign/quasi-sovereign transactions in November 2026: (1) State Real Estate Regulatory Authority (RERA) collects ₹ 4,00,000 registration/regulatory fee from builders; (2) An Indian Air Force Officers\u0027 Mess (run by Unit/Ministry of Defence directly — not third-party contractor) collects ₹ 6,00,000 accommodation charges from retired/serving officers without profit motive; (3) Central Government grants natural-resource mining spectrum/quarry right to an individual farmer for agricultural cultivation of pulses (₹ 1,00,000) AND separately assigns royalty collection right to an Excess Royalty Collection Contractor (ERCC) against ₹ 10,00,000 contract fee where the royalty collected from mining leaseholders (who pay RCM on royalty) equals ₹ 12,00,000; (4) Regional Transport Office (RTO) collects ₹ 50,000 fee for granting a National Permit to a truck fleet for contiguous states; (5) Ministry of Railways charges ₹ 20,00,000 maintenance fee to an SPV for SPV-owned rail infrastructure during concession period; and (6) Central Board of Direct Taxes charges ₹ 4,000/month throughout FY 2026-27 (continuous annual supply = ₹ 48,000/year) for a specific non-statutory commercial portal subscription to a registered trader.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T6_HARD_1",
@@ -6332,7 +6332,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T6_HARD_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "In transaction (3), State Govt receives ₹ 10,00,000 from the ERCC for assigning royalty collection rights, while the mining leaseholders pay GST under RCM on ₹ 12,00,000 royalty collected by ERCC on SG's behalf. Under Entry 65B, how much of ERCC's ₹ 10,00,000 service from State Govt is exempt?",
+                              "question":  "In transaction (3), State Govt receives ₹ 10,00,000 from the ERCC for assigning royalty collection rights, while the mining leaseholders pay GST under RCM on ₹ 12,00,000 royalty collected by ERCC on SG\u0027s behalf. Under Entry 65B, how much of ERCC\u0027s ₹ 10,00,000 service from State Govt is exempt?",
                               "options":  [
                                               "50% exempt",
                                               "Wholly exempt u/e 65B (Nil RCM by ERCC)",
@@ -6340,27 +6340,27 @@ const pf1_21_130317 = [
                                               "Entire ₹ 10,00,000 taxable under RCM"
                                           ],
                               "answer":  1,
-                              "explanation":  "Entry 65B exempts SG's assignment of right to collect royalty to ERCC to the extent of GST paid by mining leaseholders on the royalty collected on SG's behalf — since GST on ₹ 12,00,000 exceeds GST on ₹ 10,00,000 (and State Govt issues the requisite certificate), no net GST is payable on the SG-ERCC assignment!"
+                              "explanation":  "Entry 65B exempts SG\u0027s assignment of right to collect royalty to ERCC to the extent of GST paid by mining leaseholders on the royalty collected on SG\u0027s behalf — since GST on ₹ 12,00,000 exceeds GST on ₹ 10,00,000 (and State Govt issues the requisite certificate), no net GST is payable on the SG-ERCC assignment!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T6_HARD_3",
                               "chapter_name":  "Exemptions from GST",
                               "question":  "Evaluate National Permit fee by RTO (₹ 50,000), individual farmer natural-resource right for agriculture (₹ 1,00,000), and Railway SPV maintenance service (₹ 20,00,000):",
                               "options":  [
-                                              "National Permit & farmer right exempt; SPV taxable",
+                                              "National Permit \u0026 farmer right exempt; SPV taxable",
                                               "All three exempt (Entries 61A, 63, and 9G)",
                                               "Only Railway SPV maintenance exempt",
                                               "RTO National Permit taxable u/e 6(d)"
                                           ],
                               "answer":  1,
-                              "explanation":  "All three have specific standalone entries: Entry 61A (National Permit for goods carriage), Entry 63 (assignment of natural resource use right to individual farmer), and Entry 9G (SPV/Indian Railways infrastructure use & maintenance during concession period)."
+                              "explanation":  "All three have specific standalone entries: Entry 61A (National Permit for goods carriage), Entry 63 (assignment of natural resource use right to individual farmer), and Entry 9G (SPV/Indian Railways infrastructure use \u0026 maintenance during concession period)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T6_HARD_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "In transaction (6), each monthly invoice is ₹ 4,000 (< ₹ 5,000), but the continuous supply totals ₹ 48,000 over FY 2026-27. Does Entry 9 exempt this?",
+                              "question":  "In transaction (6), each monthly invoice is ₹ 4,000 (\u003c ₹ 5,000), but the continuous supply totals ₹ 48,000 over FY 2026-27. Does Entry 9 exempt this?",
                               "options":  [
-                                              "Yes, each monthly invoice <= ₹ 5,000",
+                                              "Yes, each monthly invoice \u003c= ₹ 5,000",
                                               "First ₹ 5,000 exempt; ₹ 43,000 taxable",
                                               "No, ₹ 5,000 continuous-supply limit is per FY (₹ 48,000 taxable)",
                                               "Exempt u/e 8"
@@ -6388,9 +6388,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Services Provided TO Government, Local Authorities & Governmental Authorities (Entries 3, 3A, 3B, 11A, 40, 72)",
+        "topic":  "Services Provided TO Government, Local Authorities \u0026 Governmental Authorities (Entries 3, 3A, 3B, 11A, 40, 72)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> CivicServe Contractors provides services TO Government bodies during July 2026: (i) Pure manpower supply for sweeping municipal roads entrusted to a Municipal Corporation under Article 243W (₹ 8,00,000); (ii) Composite supply of street-light maintenance including supply of replacement LED bulbs/spares to a Gram Panchayat under Article 243G for ₹ 10,00,000, where replacement goods constitute 20% (₹ 2,00,000) of total contract value; (iii) Solid waste management services supplied to a Governmental Authority (₹ 5,00,000); (iv) Fair Price Shop (FPS) margin/commission for distributing PDS food grains and kerosene to BPL families on behalf of State Government (₹ 1,50,000); and (v) Crop/health insurance policy supplied to State Government where 80% of premium is paid by State Government and 20% by insured farmers (₹ 6,00,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e CivicServe Contractors provides services TO Government bodies during July 2026: (i) Pure manpower supply for sweeping municipal roads entrusted to a Municipal Corporation under Article 243W (₹ 8,00,000); (ii) Composite supply of street-light maintenance including supply of replacement LED bulbs/spares to a Gram Panchayat under Article 243G for ₹ 10,00,000, where replacement goods constitute 20% (₹ 2,00,000) of total contract value; (iii) Solid waste management services supplied to a Governmental Authority (₹ 5,00,000); (iv) Fair Price Shop (FPS) margin/commission for distributing PDS food grains and kerosene to BPL families on behalf of State Government (₹ 1,50,000); and (v) Crop/health insurance policy supplied to State Government where 80% of premium is paid by State Government and 20% by insured farmers (₹ 6,00,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_EASY_1",
@@ -6400,7 +6400,7 @@ const pf1_21_130317 = [
                                               "Exempt u/e 3 (pure Art 243W municipal service)",
                                               "Taxable under RCM by Municipal Corporation",
                                               "Taxable @ 18% FCM",
-                                              "Exempt only if contract <= ₹ 5,00,000"
+                                              "Exempt only if contract \u003c= ₹ 5,00,000"
                                           ],
                               "answer":  0,
                               "explanation":  "Entry 3 exempts pure services (involving no goods supply) provided to CG/SG/UT/LA by way of any activity in relation to a Panchayat (Art 243G) or Municipality (Art 243W) function."
@@ -6410,10 +6410,10 @@ const pf1_21_130317 = [
                               "chapter_name":  "Exemptions from GST",
                               "question":  "Determine the exemption status of street-light maintenance (₹ 10,00,000 with 20% replacement bulbs/spares) supplied to the Gram Panchayat:",
                               "options":  [
-                                              "Exempt u/e 3A (composite Art 243G, goods 20% <= 25%)",
+                                              "Exempt u/e 3A (composite Art 243G, goods 20% \u003c= 25%)",
                                               "Taxable as works contract",
                                               "Exempt only on 80% service portion",
-                                              "Taxable unless goods <= 10%"
+                                              "Taxable unless goods \u003c= 10%"
                                           ],
                               "answer":  0,
                               "explanation":  "Entry 3A exempts composite supply of goods and services to CG/SG/UT/LA under Art 243G/243W provided the value of goods constitutes NOT MORE THAN 25% of the value of said composite supply."
@@ -6429,7 +6429,7 @@ const pf1_21_130317 = [
                                               "As Local Authority u/s 2(69)"
                                           ],
                               "answer":  1,
-                              "explanation":  "Notice Entries 3 & 3A omit Governmental Authorities! Instead, Entry 3B specifically exempts 5 services (water supply, public health, sanitation conservancy, solid waste management, slum improvement/upgradation) provided to a Governmental Authority."
+                              "explanation":  "Notice Entries 3 \u0026 3A omit Governmental Authorities! Instead, Entry 3B specifically exempts 5 services (water supply, public health, sanitation conservancy, solid waste management, slum improvement/upgradation) provided to a Governmental Authority."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_EASY_4",
@@ -6442,7 +6442,7 @@ const pf1_21_130317 = [
                                               "Insurance exempt u/e 40 (threshold 75%)"
                                           ],
                               "answer":  1,
-                              "explanation":  "Don't confuse Entry 72 (training: >= 75% expenditure borne by Govt) with Entry 40 (insurance: TOTAL i.e. 100% premium must be paid by CG/SG/UT)! FPS commission is exempt u/e 11A."
+                              "explanation":  "Don\u0027t confuse Entry 72 (training: \u003e= 75% expenditure borne by Govt) with Entry 40 (insurance: TOTAL i.e. 100% premium must be paid by CG/SG/UT)! FPS commission is exempt u/e 11A."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_EASY_5",
@@ -6464,22 +6464,22 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Services Provided TO Government, Local Authorities & Governmental Authorities (Entries 3, 3A, 3B, 11A, 40, 72)",
+        "topic":  "Services Provided TO Government, Local Authorities \u0026 Governmental Authorities (Entries 3, 3A, 3B, 11A, 40, 72)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> UrbanWorks &amp; AgroTech Pvt. Ltd. provides the following supplies to Government/public agencies during August 2026: (1) Facility management services (housekeeping, civil maintenance, furniture maintenance and indoor plant upkeep) supplied to Municipal Corporation of Delhi (MCD) Headquarters for upkeep of MCD's own office building (₹ 12,00,000, goods value = 10%); (2) Horticulture &amp; maintenance of public parks in Central Government residential colonies/public areas supplied to CPWD (₹ 7,00,000, pure service); (3) Milling of wheat into fortified wheat flour for distribution by State Government under Public Distribution System (PDS) (₹ 5,00,000, fortification/packing goods value = 18%); (4) Pure security &amp; IT consulting services supplied to the Indian Army Headquarters for defence operations (₹ 9,00,000); and (5) Free coaching services by a private NGO to disabled students under the Central Scheme 'Scholarships for Students with Disabilities' funded 80% via Government grant-in-aid (₹ 4,00,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e UrbanWorks \u0026amp; AgroTech Pvt. Ltd. provides the following supplies to Government/public agencies during August 2026: (1) Facility management services (housekeeping, civil maintenance, furniture maintenance and indoor plant upkeep) supplied to Municipal Corporation of Delhi (MCD) Headquarters for upkeep of MCD\u0027s own office building (₹ 12,00,000, goods value = 10%); (2) Horticulture \u0026amp; maintenance of public parks in Central Government residential colonies/public areas supplied to CPWD (₹ 7,00,000, pure service); (3) Milling of wheat into fortified wheat flour for distribution by State Government under Public Distribution System (PDS) (₹ 5,00,000, fortification/packing goods value = 18%); (4) Pure security \u0026amp; IT consulting services supplied to the Indian Army Headquarters for defence operations (₹ 9,00,000); and (5) Free coaching services by a private NGO to disabled students under the Central Scheme \u0027Scholarships for Students with Disabilities\u0027 funded 80% via Government grant-in-aid (₹ 4,00,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_MED_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Are facility management services (housekeeping, civil & furniture maintenance with 10% goods) for the upkeep of MCD Headquarters office building exempt u/e 3A?",
+                              "question":  "Are facility management services (housekeeping, civil \u0026 furniture maintenance with 10% goods) for the upkeep of MCD Headquarters office building exempt u/e 3A?",
                               "options":  [
-                                              "Yes, MCD is a Municipality and goods <= 25%",
+                                              "Yes, MCD is a Municipality and goods \u003c= 25%",
                                               "Exempt u/e 3B as sanitation conservancy",
                                               "No, office upkeep is not an Art 243W municipal function",
                                               "Exempt u/e 3"
                                           ],
                               "answer":  2,
-                              "explanation":  "Circular No. 245/02/2025-GST explicitly clarified that facility management services for upkeep of MCD HQ's own office building are NOT supplied in relation to any function entrusted under Article 243W and are taxable!"
+                              "explanation":  "Circular No. 245/02/2025-GST explicitly clarified that facility management services for upkeep of MCD HQ\u0027s own office building are NOT supplied in relation to any function entrusted under Article 243W and are taxable!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_MED_2",
@@ -6497,33 +6497,33 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_MED_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate item (3) wheat milling & fortification for State Govt PDS distribution (goods = 18%, ₹ 5,00,000):",
+                              "question":  "Evaluate item (3) wheat milling \u0026 fortification for State Govt PDS distribution (goods = 18%, ₹ 5,00,000):",
                               "options":  [
                                               "Taxable @ 5% job-work milling",
                                               "Exempt u/e 54",
-                                              "Exempt u/e 3A (PDS in 11th Sch, goods <= 25%)",
+                                              "Exempt u/e 3A (PDS in 11th Sch, goods \u003c= 25%)",
                                               "Exempt only if goods = 0%"
                                           ],
                               "answer":  2,
-                              "explanation":  "Circular No. 153/09/2021-GST confirms that milling wheat/paddy with fortification/packing for State Government PDS distribution is exempt u/e 3A so long as goods value <= 25%."
+                              "explanation":  "Circular No. 153/09/2021-GST confirms that milling wheat/paddy with fortification/packing for State Government PDS distribution is exempt u/e 3A so long as goods value \u003c= 25%."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_MED_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Is the NGO's free coaching for students with disabilities funded 80% by Government grant-in-aid (₹ 4,00,000) exempt?",
+                              "question":  "Is the NGO\u0027s free coaching for students with disabilities funded 80% by Government grant-in-aid (₹ 4,00,000) exempt?",
                               "options":  [
                                               "No, private coaching centres excluded",
                                               "Taxable unless 100% Govt funded",
-                                              "Yes, exempt u/e 72 (>= 75% Govt expenditure)",
+                                              "Yes, exempt u/e 72 (\u003e= 75% Govt expenditure)",
                                               "Exempt only u/e 1"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 72 (after amendment to 75% or more, read with Circular No. 164/20/2021-GST) exempts coaching/NGO programmes under Scholarships for Students with Disabilities where >= 75% expenditure is borne by Government."
+                              "explanation":  "Entry 72 (after amendment to 75% or more, read with Circular No. 164/20/2021-GST) exempts coaching/NGO programmes under Scholarships for Students with Disabilities where \u003e= 75% expenditure is borne by Government."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_MED_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Compute UrbanWorks &amp; AgroTech Pvt. Ltd.'s total TAXABLE receipts across items (1) to (5):",
+                              "question":  "Compute UrbanWorks \u0026amp; AgroTech Pvt. Ltd.\u0027s total TAXABLE receipts across items (1) to (5):",
                               "options":  [
                                               "₹ 9,00,000",
                                               "₹ 21,00,000",
@@ -6540,14 +6540,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Services Provided TO Government, Local Authorities & Governmental Authorities (Entries 3, 3A, 3B, 11A, 40, 72)",
+        "topic":  "Services Provided TO Government, Local Authorities \u0026 Governmental Authorities (Entries 3, 3A, 3B, 11A, 40, 72)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> InfraCivic Ltd. (registered contractor) executes these specialized Government/Authority contracts in September 2026: (1) Pure engineering consultancy for urban town-planning supplied to a State-constituted District Mineral Foundation Trust (DMFT) (₹ 6,00,000); (2) Drinking water pipeline maintenance (composite contract, goods = 22%) supplied to the same DMFT (₹ 10,00,000); (3) Street-light replacement &amp; maintenance composite contract supplied to a Municipality (Art 243W) for ₹ 20,00,000, where replacement poles &amp; LED fixtures constitute 30% (₹ 6,00,000) of contract value; (4) Public health sanitation services supplied to Delhi Development Authority (DDA — a Governmental Authority, not a Local Authority u/s 2(69)) (₹ 8,00,000); and (5) Composite works contract of constructing a new municipal office building (goods = 65%) for Pune Municipal Corporation (₹ 50,00,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e InfraCivic Ltd. (registered contractor) executes these specialized Government/Authority contracts in September 2026: (1) Pure engineering consultancy for urban town-planning supplied to a State-constituted District Mineral Foundation Trust (DMFT) (₹ 6,00,000); (2) Drinking water pipeline maintenance (composite contract, goods = 22%) supplied to the same DMFT (₹ 10,00,000); (3) Street-light replacement \u0026amp; maintenance composite contract supplied to a Municipality (Art 243W) for ₹ 20,00,000, where replacement poles \u0026amp; LED fixtures constitute 30% (₹ 6,00,000) of contract value; (4) Public health sanitation services supplied to Delhi Development Authority (DDA — a Governmental Authority, not a Local Authority u/s 2(69)) (₹ 8,00,000); and (5) Composite works contract of constructing a new municipal office building (goods = 65%) for Pune Municipal Corporation (₹ 50,00,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_HARD_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Given that State-constituted DMFTs qualify as 'Governmental Authorities', evaluate Contract (1) urban town-planning consultancy (₹ 6,00,000) vs Contract (2) drinking water pipeline maintenance (₹ 10,00,000) supplied to DMFT:",
+                              "question":  "Given that State-constituted DMFTs qualify as \u0027Governmental Authorities\u0027, evaluate Contract (1) urban town-planning consultancy (₹ 6,00,000) vs Contract (2) drinking water pipeline maintenance (₹ 10,00,000) supplied to DMFT:",
                               "options":  [
                                               "Both exempt u/e 3 and 3A",
                                               "Town-planning exempt; water supply taxable",
@@ -6555,15 +6555,15 @@ const pf1_21_130317 = [
                                               "Neither exempt (DMFT is private trust)"
                                           ],
                               "answer":  2,
-                              "explanation":  "Master-level trap tested in ICAI Final! Entries 3 & 3A omit Governmental Authorities! DMFT is a Governmental Authority (Circular No. 206/18/2023-GST), so it gets Entry 3B ONLY for the 5 enumerated activities (water supply, public health, sanitation conservancy, solid waste management, slum improvement/upgradation) — NOT urban town-planning!"
+                              "explanation":  "Master-level trap tested in ICAI Final! Entries 3 \u0026 3A omit Governmental Authorities! DMFT is a Governmental Authority (Circular No. 206/18/2023-GST), so it gets Entry 3B ONLY for the 5 enumerated activities (water supply, public health, sanitation conservancy, solid waste management, slum improvement/upgradation) — NOT urban town-planning!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_HARD_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Does Contract (2) drinking water supply to DMFT under Entry 3B carry any 25% cap on value of goods, or does Entry 3B apply broadly to 'Services provided to a Governmental Authority by way of water supply...'?",
+                              "question":  "Does Contract (2) drinking water supply to DMFT under Entry 3B carry any 25% cap on value of goods, or does Entry 3B apply broadly to \u0027Services provided to a Governmental Authority by way of water supply...\u0027?",
                               "options":  [
                                               "No 25% cap text in Entry 3B (and goods 22% here anyway)",
-                                              "Entry 3B applies only <= ₹ 5,00,000",
+                                              "Entry 3B applies only \u003c= ₹ 5,00,000",
                                               "Entry 3B enforces strict 25% cap like 3A",
                                               "Entry 3B prohibits all spares/goods"
                                           ],
@@ -6573,7 +6573,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_HARD_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "What happens to Contract (3) Municipal street-light composite supply (₹ 20,00,000) where goods = 30% (> 25%)?",
+                              "question":  "What happens to Contract (3) Municipal street-light composite supply (₹ 20,00,000) where goods = 30% (\u003e 25%)?",
                               "options":  [
                                               "25% exempt and excess 5% taxable",
                                               "Exempt u/e 3B",
@@ -6581,7 +6581,7 @@ const pf1_21_130317 = [
                                               "Exempt on 70% labour portion"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 3A requires goods NOT to exceed 25% of total composite supply value. Once goods = 30% (> 25%), the entire composite supply of ₹ 20,00,000 falls outside Entry 3A and is taxable!"
+                              "explanation":  "Entry 3A requires goods NOT to exceed 25% of total composite supply value. Once goods = 30% (\u003e 25%), the entire composite supply of ₹ 20,00,000 falls outside Entry 3A and is taxable!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_HARD_4",
@@ -6594,12 +6594,12 @@ const pf1_21_130317 = [
                                               "Both taxable (DDA is not LA u/s 2(69))"
                                           ],
                               "answer":  0,
-                              "explanation":  "DDA is excluded from section 2(69) Local Authority (it is a Governmental Authority), so it gets Entry 3B for public health/sanitation conservancy (₹ 8,00,000 exempt). Municipal office building construction (works contract with 65% goods) fails Entry 3, 3A (25% cap & Art 243W office upkeep), and 3B."
+                              "explanation":  "DDA is excluded from section 2(69) Local Authority (it is a Governmental Authority), so it gets Entry 3B for public health/sanitation conservancy (₹ 8,00,000 exempt). Municipal office building construction (works contract with 65% goods) fails Entry 3, 3A (25% cap \u0026 Art 243W office upkeep), and 3B."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T7_HARD_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Calculate InfraCivic Ltd.'s total TAXABLE turnover in September 2026:",
+                              "question":  "Calculate InfraCivic Ltd.\u0027s total TAXABLE turnover in September 2026:",
                               "options":  [
                                               "₹ 84,00,000",
                                               "₹ 70,00,000",
@@ -6616,14 +6616,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Construction, TDR/FSI & Passenger Transport Services (Entries 10, 10A, 11, 41A, 41B, 15, 16, 17)",
+        "topic":  "Construction, TDR/FSI \u0026 Passenger Transport Services (Entries 10, 10A, 11, 41A, 41B, 15, 16, 17)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> MetroBuild &amp; Transit Agencies report the following activities in October 2026: (i) Pure labour contract for original construction of Mr. Nair's independent single residential house (not in a residential complex, ₹ 12,00,000) AND pure labour contract for repairing another independent bungalow (₹ 3,00,000); (ii) Pure labour construction pertaining to beneficiary-led individual house enhancement under Pradhan Mantri Awas Yojana (PMAY) (₹ 4,50,000); (iii) Electricity Distribution Utility builds overhead poles/transformer line up to farmer Ramesh's agricultural tube well (₹ 2,00,000); (iv) Economy class air passenger ticket from Guwahati (Assam) to Delhi (₹ 1,00,000) and Business class air ticket from Imphal (Manipur) to Kolkata (₹ 1,50,000); and (v) Non-AC stage carriage public bus fares (₹ 3,00,000) booked directly at the bus counter.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e MetroBuild \u0026amp; Transit Agencies report the following activities in October 2026: (i) Pure labour contract for original construction of Mr. Nair\u0027s independent single residential house (not in a residential complex, ₹ 12,00,000) AND pure labour contract for repairing another independent bungalow (₹ 3,00,000); (ii) Pure labour construction pertaining to beneficiary-led individual house enhancement under Pradhan Mantri Awas Yojana (PMAY) (₹ 4,50,000); (iii) Electricity Distribution Utility builds overhead poles/transformer line up to farmer Ramesh\u0027s agricultural tube well (₹ 2,00,000); (iv) Economy class air passenger ticket from Guwahati (Assam) to Delhi (₹ 1,00,000) and Business class air ticket from Imphal (Manipur) to Kolkata (₹ 1,50,000); and (v) Non-AC stage carriage public bus fares (₹ 3,00,000) booked directly at the bus counter.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T8_EASY_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Compare Mr. Nair's new single residential house pure labour contract (₹ 12,00,000) vs the bungalow repair pure labour contract (₹ 3,00,000) under Entry 11:",
+                              "question":  "Compare Mr. Nair\u0027s new single residential house pure labour contract (₹ 12,00,000) vs the bungalow repair pure labour contract (₹ 3,00,000) under Entry 11:",
                               "options":  [
                                               "Both taxable unless under PMAY",
                                               "Repairs exempt u/e 10",
@@ -6631,28 +6631,28 @@ const pf1_21_130317 = [
                                               "New house original works exempt; repair taxable"
                                           ],
                               "answer":  3,
-                              "explanation":  "Crucial contrast: Entry 10 (PMAY beneficiary-led) covers construction, repair, maintenance, renovation OR alteration; whereas Entry 11 (non-PMAY single residential unit) covers ONLY 'original works' (repairs are taxable — see Notification No. 12/2017-CT(R)."
+                              "explanation":  "Crucial contrast: Entry 10 (PMAY beneficiary-led) covers construction, repair, maintenance, renovation OR alteration; whereas Entry 11 (non-PMAY single residential unit) covers ONLY \u0027original works\u0027 (repairs are taxable — see Notification No. 12/2017-CT(R)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T8_EASY_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "How are PMAY beneficiary-led enhancement pure labour (₹ 4,50,000) and the electricity Discom's extension up to farmer Ramesh's tube well (₹ 2,00,000) treated?",
+                              "question":  "How are PMAY beneficiary-led enhancement pure labour (₹ 4,50,000) and the electricity Discom\u0027s extension up to farmer Ramesh\u0027s tube well (₹ 2,00,000) treated?",
                               "options":  [
                                               "PMAY enhancement is taxable; farmer tube well infrastructure is exempt",
                                               "Discom infra is taxable u/e 25 exclusion",
                                               "Both are EXEMPT under Entry 10 and Entry 10A respectively",
-                                              "Both are taxable unless value <= ₹ 1,00,000"
+                                              "Both are taxable unless value \u003c= ₹ 1,00,000"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 10 exempts PMAY beneficiary-led pure labour (including enhancement/repair/renovation), and Entry 10A exempts Electricity Distribution Utilities' construction/erection/installation of infrastructure extending distribution network up to agricultural tube well."
+                              "explanation":  "Entry 10 exempts PMAY beneficiary-led pure labour (including enhancement/repair/renovation), and Entry 10A exempts Electricity Distribution Utilities\u0027 construction/erection/installation of infrastructure extending distribution network up to agricultural tube well."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T8_EASY_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate air passenger transport u/e 15(a): Economy ticket Guwahati->Delhi (₹ 1,00,000) vs Business class ticket Imphal->Kolkata (₹ 1,50,000):",
+                              "question":  "Evaluate air passenger transport u/e 15(a): Economy ticket Guwahati-\u003eDelhi (₹ 1,00,000) vs Business class ticket Imphal-\u003eKolkata (₹ 1,50,000):",
                               "options":  [
                                               "Both exempt from NE States",
-                                              "Only Imphal->Kolkata exempt",
+                                              "Only Imphal-\u003eKolkata exempt",
                                               "Both taxable on flights to metro cities",
                                               "Guwahati Economy exempt; Imphal Business class taxable"
                                           ],
@@ -6675,7 +6675,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T8_EASY_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Compute MetroBuild &amp; Transit Agencies' total TAXABLE supply value in October 2026:",
+                              "question":  "Compute MetroBuild \u0026amp; Transit Agencies\u0027 total TAXABLE supply value in October 2026:",
                               "options":  [
                                               "₹ 4,50,000",
                                               "₹ 6,50,000",
@@ -6692,9 +6692,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Construction, TDR/FSI & Passenger Transport Services (Entries 10, 10A, 11, 41A, 41B, 15, 16, 17)",
+        "topic":  "Construction, TDR/FSI \u0026 Passenger Transport Services (Entries 10, 10A, 11, 41A, 41B, 15, 16, 17)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> CityTransit &amp; Skyways provide passenger transport in November 2026: (1) Non-AC contract carriage buses operated on fixed pre-determined routes and schedules under an annual contract with an IT company for employee pick-up and drop (not chartered at the IT company's disposal/tourism — ₹ 5,00,000); (2) Air-conditioned mini-vans providing identical fixed-route daily employee pick-up/drop for night-shift IT staff (₹ 4,00,000); (3) Auto-rickshaw and e-rickshaw (< 4000W) rides booked via QuickRide (a notified E-Commerce Operator u/s 9(5) — ₹ 2,50,000) vs direct street-hailed metered cabs/auto-rickshaws (₹ 1,80,000); (4) Public transport passenger ferry in a vessel between Kochi mainland and Vypeen Island predominantly for daily commuters (non-tourism — ₹ 3,00,000); and (5) Viability Gap Funding (VGF) paid by Central Government for flights terminating at a new Regional Connectivity Scheme (RCS) airport that commenced operations 4 years ago as notified by MoCA (₹ 10,00,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e CityTransit \u0026amp; Skyways provide passenger transport in November 2026: (1) Non-AC contract carriage buses operated on fixed pre-determined routes and schedules under an annual contract with an IT company for employee pick-up and drop (not chartered at the IT company\u0027s disposal/tourism — ₹ 5,00,000); (2) Air-conditioned mini-vans providing identical fixed-route daily employee pick-up/drop for night-shift IT staff (₹ 4,00,000); (3) Auto-rickshaw and e-rickshaw (\u003c 4000W) rides booked via QuickRide (a notified E-Commerce Operator u/s 9(5) — ₹ 2,50,000) vs direct street-hailed metered cabs/auto-rickshaws (₹ 1,80,000); (4) Public transport passenger ferry in a vessel between Kochi mainland and Vypeen Island predominantly for daily commuters (non-tourism — ₹ 3,00,000); and (5) Viability Gap Funding (VGF) paid by Central Government for flights terminating at a new Regional Connectivity Scheme (RCS) airport that commenced operations 4 years ago as notified by MoCA (₹ 10,00,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T8_MED_1",
@@ -6707,7 +6707,7 @@ const pf1_21_130317 = [
                                               "Only AC mini-van exempt"
                                           ],
                               "answer":  2,
-                              "explanation":  "Circular No. 177/09/2022-GST clarifies that non-AC contract carriage for employee transport on predetermined routes/timings (not at charterer's disposal) gets Entry 15(b) exemption; however, AC contract carriage is ALWAYS taxable (Notification No. 12/2017-CT(R)."
+                              "explanation":  "Circular No. 177/09/2022-GST clarifies that non-AC contract carriage for employee transport on predetermined routes/timings (not at charterer\u0027s disposal) gets Entry 15(b) exemption; however, AC contract carriage is ALWAYS taxable (Notification No. 12/2017-CT(R)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T8_MED_2",
@@ -6768,9 +6768,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Construction, TDR/FSI & Passenger Transport Services (Entries 10, 10A, 11, 41A, 41B, 15, 16, 17)",
+        "topic":  "Construction, TDR/FSI \u0026 Passenger Transport Services (Entries 10, 10A, 11, 41A, 41B, 15, 16, 17)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> SkyHigh Developers Ltd. (promoter in Pune) receives Transferable Development Rights (TDR) from landowner Mr. Rao on 10.04.2025 for constructing a residential apartment project comprising 100 identical non-affordable residential flats (total TDR value = ₹ 10,00,00,000). Construction completes and Completion Certificate (CC) is obtained on 15.09.2026: 70 flats were sold before CC (and 1%/5% GST paid as applicable), while 30 flats remain UNSOLD on the date of CC, valued at ₹ 60,00,000 per flat (aggregate value of unsold flats = ₹ 18,00,00,000; assume applicable tax rate without cap on proportional TDR = 18%). Meanwhile, SkyHigh's sister concern MetroBus hires out non-AC buses on an online aggregator ECO (notified u/s 9(5)) as stage carriage (₹ 4,00,000) and separately charters a non-AC bus at a school's disposal for a sightseeing picnic tour (₹ 2,00,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e SkyHigh Developers Ltd. (promoter in Pune) receives Transferable Development Rights (TDR) from landowner Mr. Rao on 10.04.2025 for constructing a residential apartment project comprising 100 identical non-affordable residential flats (total TDR value = ₹ 10,00,00,000). Construction completes and Completion Certificate (CC) is obtained on 15.09.2026: 70 flats were sold before CC (and 1%/5% GST paid as applicable), while 30 flats remain UNSOLD on the date of CC, valued at ₹ 60,00,000 per flat (aggregate value of unsold flats = ₹ 18,00,00,000; assume applicable tax rate without cap on proportional TDR = 18%). Meanwhile, SkyHigh\u0027s sister concern MetroBus hires out non-AC buses on an online aggregator ECO (notified u/s 9(5)) as stage carriage (₹ 4,00,000) and separately charters a non-AC bus at a school\u0027s disposal for a sightseeing picnic tour (₹ 2,00,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T8_HARD_1",
@@ -6779,7 +6779,7 @@ const pf1_21_130317 = [
                               "options":  [
                                               "On 70% sold before CC",
                                               "On 100% of TDR value",
-                                              "On 30% unbooked flats (₹ 3 crore TDR -> ₹ 54 lakh pre-cap)",
+                                              "On 30% unbooked flats (₹ 3 crore TDR -\u003e ₹ 54 lakh pre-cap)",
                                               "Zero withdrawal on TDR"
                                           ],
                               "answer":  2,
@@ -6796,7 +6796,7 @@ const pf1_21_130317 = [
                                               "₹ 30,00,000"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 41A caps the tax on withdrawn TDR exemption at 1% (for affordable) or 5% (for other than affordable residential apartments) of the value of unbooked flats remaining on CC date. Here: 18% of ₹ 3 crore = ₹ 54 lakh; 5% of ₹ 18 crore unsold flats = ₹ 90 lakh. Whichever is LOWER applies -> ₹ 54,00,000!"
+                              "explanation":  "Entry 41A caps the tax on withdrawn TDR exemption at 1% (for affordable) or 5% (for other than affordable residential apartments) of the value of unbooked flats remaining on CC date. Here: 18% of ₹ 3 crore = ₹ 54 lakh; 5% of ₹ 18 crore unsold flats = ₹ 90 lakh. Whichever is LOWER applies -\u003e ₹ 54,00,000!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T8_HARD_3",
@@ -6822,7 +6822,7 @@ const pf1_21_130317 = [
                                               "Exempt up to ₹ 2,50,000"
                                           ],
                               "answer":  1,
-                              "explanation":  "The proviso below Entry 15 states: 'However, nothing contained in items (b) and (c) above shall apply to services supplied through an ECO, and notified under section 9(5) of the CGST Act.' So non-AC stage carriage/contract carriage sold via ECO loses its exemption!"
+                              "explanation":  "The proviso below Entry 15 states: \u0027However, nothing contained in items (b) and (c) above shall apply to services supplied through an ECO, and notified under section 9(5) of the CGST Act.\u0027 So non-AC stage carriage/contract carriage sold via ECO loses its exemption!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T8_HARD_5",
@@ -6831,11 +6831,11 @@ const pf1_21_130317 = [
                               "options":  [
                                               "Exempt u/e 15(b) because non-AC",
                                               "Exempt u/e 17(e)",
-                                              "Taxable (charter/tourism excluded from 15(b) & 66(b)(i))",
+                                              "Taxable (charter/tourism excluded from 15(b) \u0026 66(b)(i))",
                                               "Exempt u/e 22"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 15(b) specifically excludes 'tourism, conducted tour, charter or hire' from non-AC contract carriage exemption (and sightseeing picnic hire is not regular home-to-school transport u/e 66(b)(i))."
+                              "explanation":  "Entry 15(b) specifically excludes \u0027tourism, conducted tour, charter or hire\u0027 from non-AC contract carriage exemption (and sightseeing picnic hire is not regular home-to-school transport u/e 66(b)(i))."
                           }
                       ]
     },
@@ -6844,9 +6844,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Goods Transport, ECO Local Delivery, Vehicle Hiring, Tolls & Plot Leasing (Entries 18, 19, 20, 21, 21A, 21B, 22, 23, 41)",
+        "topic":  "Goods Transport, ECO Local Delivery, Vehicle Hiring, Tolls \u0026 Plot Leasing (Entries 18, 19, 20, 21, 21A, 21B, 22, 23, 41)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> FastHaul Logistics Pvt. Ltd. (registered GTA in Maharashtra, not exercising forward charge option u/s 9(3)) and individual truck owner Mr. Hari execute the following transactions in October 2026: (i) FastHaul GTA transports fresh vegetables (agricultural produce) by road from Nashik farm to Pune (₹ 1,20,000); (ii) FastHaul GTA transports commercial consumer electronics for a partnership firm M/s Zenith Traders (unregistered under GST — freight ₹ 80,000); (iii) FastHaul GTA transports household furniture for an unregistered salaried individual Mr. Deshmukh relocating from Nagpur to Mumbai (₹ 45,000); (iv) Mr. Hari gives his 10-tonne goods truck on hire to FastHaul GTA for ₹ 1,50,000; and (v) Air freight charges paid to an airline for transporting imported machinery by aircraft from Frankfurt (Germany) up to Mumbai Customs Station (₹ 4,00,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e FastHaul Logistics Pvt. Ltd. (registered GTA in Maharashtra, not exercising forward charge option u/s 9(3)) and individual truck owner Mr. Hari execute the following transactions in October 2026: (i) FastHaul GTA transports fresh vegetables (agricultural produce) by road from Nashik farm to Pune (₹ 1,20,000); (ii) FastHaul GTA transports commercial consumer electronics for a partnership firm M/s Zenith Traders (unregistered under GST — freight ₹ 80,000); (iii) FastHaul GTA transports household furniture for an unregistered salaried individual Mr. Deshmukh relocating from Nagpur to Mumbai (₹ 45,000); (iv) Mr. Hari gives his 10-tonne goods truck on hire to FastHaul GTA for ₹ 1,50,000; and (v) Air freight charges paid to an airline for transporting imported machinery by aircraft from Frankfurt (Germany) up to Mumbai Customs Station (₹ 4,00,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T9_EASY_1",
@@ -6867,8 +6867,8 @@ const pf1_21_130317 = [
                               "question":  "Is GTA freight of ₹ 80,000 charged to M/s Zenith Traders (an UNREGISTERED partnership firm) exempt under Entry 21A?",
                               "options":  [
                                               "Exempt u/e 21B",
-                                              "Taxable only if freight > ₹ 1,00,000",
-                                              "No, partnership firm is excluded from 21A -> 5% RCM",
+                                              "Taxable only if freight \u003e ₹ 1,00,000",
+                                              "No, partnership firm is excluded from 21A -\u003e 5% RCM",
                                               "Yes, Zenith Traders is unregistered"
                                           ],
                               "answer":  2,
@@ -6911,7 +6911,7 @@ const pf1_21_130317 = [
                                               "Potato chips, agricultural produce, packed biscuits"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 21 (and Entry 20 for rail/vessel) covers exactly those 6 categories: agricultural produce; milk, salt & food grain (flours, pulses, rice); organic manure; RNI-registered newspapers/magazines; defence/military equipment; and disaster relief materials."
+                              "explanation":  "Entry 21 (and Entry 20 for rail/vessel) covers exactly those 6 categories: agricultural produce; milk, salt \u0026 food grain (flours, pulses, rice); organic manure; RNI-registered newspapers/magazines; defence/military equipment; and disaster relief materials."
                           }
                       ]
     },
@@ -6920,9 +6920,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Goods Transport, ECO Local Delivery, Vehicle Hiring, Tolls & Plot Leasing (Entries 18, 19, 20, 21, 21A, 21B, 22, 23, 41)",
+        "topic":  "Goods Transport, ECO Local Delivery, Vehicle Hiring, Tolls \u0026 Plot Leasing (Entries 18, 19, 20, 21, 21A, 21B, 22, 23, 41)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> QuickDrop Platform Ltd. operates an Electronic Commerce Operator (ECO) hyperlocal delivery app and logistics fleet in November 2026: (1) Independent unregistered two-wheeler gig riders execute local food/grocery delivery services THROUGH QuickDrop ECO (₹ 10,00,000), while QuickDrop also provides local delivery directly through its own employed fleet (₹ 4,00,000) and a traditional individual tempo-wala (not an ECO, not issuing consignment note) delivers bricks by road (₹ 1,50,000); (2) CoalHaul Operators supplies dumpers/tippers with drivers at the full operational disposal of an opencast coal mining leaseholder to haul ore within mine pits (₹ 12,00,000); (3) SafeWay GTA charges ₹ 3,00,000 as a single composite bill (₹ 2,40,000 road freight + ₹ 60,000 transit loading/unloading and 2-day temporary transshipment warehousing) with a consignment note; and (4) Highway Toll Operator collects ₹ 8,00,000 normal tolls, ₹ 1,20,000 MORTH-permitted overloading charges, and ₹ 90,000 double toll fees for vehicles lacking functional FASTags.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e QuickDrop Platform Ltd. operates an Electronic Commerce Operator (ECO) hyperlocal delivery app and logistics fleet in November 2026: (1) Independent unregistered two-wheeler gig riders execute local food/grocery delivery services THROUGH QuickDrop ECO (₹ 10,00,000), while QuickDrop also provides local delivery directly through its own employed fleet (₹ 4,00,000) and a traditional individual tempo-wala (not an ECO, not issuing consignment note) delivers bricks by road (₹ 1,50,000); (2) CoalHaul Operators supplies dumpers/tippers with drivers at the full operational disposal of an opencast coal mining leaseholder to haul ore within mine pits (₹ 12,00,000); (3) SafeWay GTA charges ₹ 3,00,000 as a single composite bill (₹ 2,40,000 road freight + ₹ 60,000 transit loading/unloading and 2-day temporary transshipment warehousing) with a consignment note; and (4) Highway Toll Operator collects ₹ 8,00,000 normal tolls, ₹ 1,20,000 MORTH-permitted overloading charges, and ₹ 90,000 double toll fees for vehicles lacking functional FASTags.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T9_MED_1",
@@ -6930,17 +6930,17 @@ const pf1_21_130317 = [
                               "question":  "Examine the three road deliveries in item (1) under GST:",
                               "options":  [
                                               "All three deliveries exempt u/e 18",
-                                              "ECO deliveries (₹ 4L & ₹ 10L) taxable; tempo-wala ₹ 1.5L exempt",
+                                              "ECO deliveries (₹ 4L \u0026 ₹ 10L) taxable; tempo-wala ₹ 1.5L exempt",
                                               "Only delivery BY ECO taxable; gig riders exempt",
                                               "Only traditional tempo-wala taxable"
                                           ],
                               "answer":  1,
-                              "explanation":  "Crucial amendment in Chapter 4: The Explanation below Entry 18 explicitly excludes '(i) local delivery services provided by an ECO; or (ii) local delivery services provided through an ECO' from the road transport exemption! Traditional non-GTA road transport not via ECO stays exempt u/e 18."
+                              "explanation":  "Crucial amendment in Chapter 4: The Explanation below Entry 18 explicitly excludes \u0027(i) local delivery services provided by an ECO; or (ii) local delivery services provided through an ECO\u0027 from the road transport exemption! Traditional non-GTA road transport not via ECO stays exempt u/e 18."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T9_MED_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "How is CoalHaul Operators supplying dumpers with drivers at the mining operator's operational disposal inside mine pits (₹ 12,00,000) classified under GST?",
+                              "question":  "How is CoalHaul Operators supplying dumpers with drivers at the mining operator\u0027s operational disposal inside mine pits (₹ 12,00,000) classified under GST?",
                               "options":  [
                                               "Exempt u/e 18 as non-GTA road transport",
                                               "Exempt u/e 22(b)",
@@ -6948,12 +6948,12 @@ const pf1_21_130317 = [
                                               "Exempt u/e 21"
                                           ],
                               "answer":  2,
-                              "explanation":  "Circular No. 177/09/2022-GST clarifies that giving transport vehicles with drivers on rent at the mining operator's disposal (where lessee dictates routes/schedules) is rental of vehicles with operator, NOT transport of goods, hence ineligible for Entry 18."
+                              "explanation":  "Circular No. 177/09/2022-GST clarifies that giving transport vehicles with drivers on rent at the mining operator\u0027s disposal (where lessee dictates routes/schedules) is rental of vehicles with operator, NOT transport of goods, hence ineligible for Entry 18."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T9_MED_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "How is SafeWay GTA's ₹ 60,000 charge for transit loading/unloading and 2-day temporary transshipment warehousing billed alongside ₹ 2,40,000 road freight treated?",
+                              "question":  "How is SafeWay GTA\u0027s ₹ 60,000 charge for transit loading/unloading and 2-day temporary transshipment warehousing billed alongside ₹ 2,40,000 road freight treated?",
                               "options":  [
                                               "Wholly exempt u/e 18",
                                               "Wholly exempt u/e 24B",
@@ -6966,9 +6966,9 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T9_MED_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate the Highway Toll Operator's three collections — normal toll (₹ 8L), MORTH overloading charges (₹ 1.2L), and 2x non-functional FASTag fees (₹ 90k):",
+                              "question":  "Evaluate the Highway Toll Operator\u0027s three collections — normal toll (₹ 8L), MORTH overloading charges (₹ 1.2L), and 2x non-functional FASTag fees (₹ 90k):",
                               "options":  [
-                                              "Normal toll exempt; overloading & 2x FASTag taxable",
+                                              "Normal toll exempt; overloading \u0026 2x FASTag taxable",
                                               "Only FASTag double fees taxable",
                                               "Overloading charges taxable u/s 15",
                                               "All three exempt u/e 23 as toll/additional toll"
@@ -6996,22 +6996,22 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Goods Transport, ECO Local Delivery, Vehicle Hiring, Tolls & Plot Leasing (Entries 18, 19, 20, 21, 21A, 21B, 22, 23, 41)",
+        "topic":  "Goods Transport, ECO Local Delivery, Vehicle Hiring, Tolls \u0026 Plot Leasing (Entries 18, 19, 20, 21, 21A, 21B, 22, 23, 41)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine five advanced vehicle-hiring, GTA, and industrial-plot leasing transactions in December 2026: (1) GreenFleet Ltd. gives 25-seater Diesel buses on hire to Maharashtra State Road Transport Corporation (MSRTC, an STU) (₹ 8,00,000), 25-seater Diesel buses on hire directly to State Transport Department (a Govt Dept, not an STU) (₹ 4,00,000), and 25-seater Electrically Operated Buses (EOVs) on hire to Pune Municipal Corporation (a Local Authority) under effective route/timing control of PMC (₹ 6,00,000); (2) FleetOwner rents a 5-seater Sedan passenger car to SafeWay GTA (₹ 1,00,000) and a 35-seater school bus to BrightBus Pvt. Ltd. which uses it strictly to transport students of Spring CBSE High School (₹ 3,00,000); (3) State Industrial Development Corporation (100% SG-owned) allots a 35-year industrial plot to TechFab Manufacturing Ltd. for an upfront salami/lease premium of ₹ 2,00,00,000 payable in 4 upfront-determined annual instalments PLUS ₹ 15,00,000 upfront Preferential Location Charges (PLC); and 2 years later TechFab changes land use from industrial to commercial shopping mall violating the lease condition; (4) SafeWay GTA transports office stationery to Directorate of Public Works (a State Govt Department registered ONLY for TDS u/s 51 — freight ₹ 90,000) AND separately stores 500 office chairs in its warehouse for 3 months WITHOUT any contract of road transportation (₹ 50,000); and (5) MetroRail transports milk &amp; organic manure (₹ 2,00,000) and non-RNI promotional brochures (₹ 80,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine five advanced vehicle-hiring, GTA, and industrial-plot leasing transactions in December 2026: (1) GreenFleet Ltd. gives 25-seater Diesel buses on hire to Maharashtra State Road Transport Corporation (MSRTC, an STU) (₹ 8,00,000), 25-seater Diesel buses on hire directly to State Transport Department (a Govt Dept, not an STU) (₹ 4,00,000), and 25-seater Electrically Operated Buses (EOVs) on hire to Pune Municipal Corporation (a Local Authority) under effective route/timing control of PMC (₹ 6,00,000); (2) FleetOwner rents a 5-seater Sedan passenger car to SafeWay GTA (₹ 1,00,000) and a 35-seater school bus to BrightBus Pvt. Ltd. which uses it strictly to transport students of Spring CBSE High School (₹ 3,00,000); (3) State Industrial Development Corporation (100% SG-owned) allots a 35-year industrial plot to TechFab Manufacturing Ltd. for an upfront salami/lease premium of ₹ 2,00,00,000 payable in 4 upfront-determined annual instalments PLUS ₹ 15,00,000 upfront Preferential Location Charges (PLC); and 2 years later TechFab changes land use from industrial to commercial shopping mall violating the lease condition; (4) SafeWay GTA transports office stationery to Directorate of Public Works (a State Govt Department registered ONLY for TDS u/s 51 — freight ₹ 90,000) AND separately stores 500 office chairs in its warehouse for 3 months WITHOUT any contract of road transportation (₹ 50,000); and (5) MetroRail transports milk \u0026amp; organic manure (₹ 2,00,000) and non-RNI promotional brochures (₹ 80,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T9_HARD_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate GreenFleet Ltd.'s three bus-hiring contracts in (1) under Entry 22:",
+                              "question":  "Evaluate GreenFleet Ltd.\u0027s three bus-hiring contracts in (1) under Entry 22:",
                               "options":  [
                                               "EOV buses under PMC control taxable",
                                               "Both Diesel bus contracts exempt",
                                               "All three bus contracts exempt",
-                                              "STU Diesel & LA EOV exempt; non-STU Govt Dept Diesel taxable"
+                                              "STU Diesel \u0026 LA EOV exempt; non-STU Govt Dept Diesel taxable"
                                           ],
                               "answer":  3,
-                              "explanation":  "Entry 22(a) (>12 seats to STU) excludes non-STU Govt Departments! Entry 22(aa) (>12 seats EOV to Local Authority) stays exempt even when rented under effective route/timing control of the LA (Circular No. 164/20/2021-GST)."
+                              "explanation":  "Entry 22(a) (\u003e12 seats to STU) excludes non-STU Govt Departments! Entry 22(aa) (\u003e12 seats EOV to Local Authority) stays exempt even when rented under effective route/timing control of the LA (Circular No. 164/20/2021-GST)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T9_HARD_2",
@@ -7042,7 +7042,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T9_HARD_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate SafeWay GTA's (4) freight to TDS-only State Govt Dept (₹ 90,000) and standalone 3-month chair warehousing without road transport (₹ 50,000):",
+                              "question":  "Evaluate SafeWay GTA\u0027s (4) freight to TDS-only State Govt Dept (₹ 90,000) and standalone 3-month chair warehousing without road transport (₹ 50,000):",
                               "options":  [
                                               "TDS-only Govt Dept pays GST under RCM",
                                               "Standalone chair warehousing exempt u/e 24B",
@@ -7055,9 +7055,9 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T9_HARD_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "In item (5), how is rail transport of milk &amp; organic manure (₹ 2,00,000) vs non-RNI commercial promotional brochures (₹ 80,000) treated u/e 20?",
+                              "question":  "In item (5), how is rail transport of milk \u0026amp; organic manure (₹ 2,00,000) vs non-RNI commercial promotional brochures (₹ 80,000) treated u/e 20?",
                               "options":  [
-                                              "Milk & manure exempt u/e 20; non-RNI brochures taxable",
+                                              "Milk \u0026 manure exempt u/e 20; non-RNI brochures taxable",
                                               "Both taxable by MetroRail",
                                               "Both exempt as printed/essential material",
                                               "Only milk exempt; organic manure taxable"
@@ -7072,18 +7072,18 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Banking, Financial Services, Specified Bodies, Pension & BF/BC (Entries 27, 27A, 30, 31, 31A, 31B, 34, 37, 38, 39, 39A)",
+        "topic":  "Banking, Financial Services, Specified Bodies, Pension \u0026 BF/BC (Entries 27, 27A, 30, 31, 31A, 31B, 34, 37, 38, 39, 39A)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Pragati National Bank reports these monthly earnings/activities in October 2026: (i) Interest earned on corporate term loans (₹ 50,00,000) and invoice discounting margin (₹ 8,00,000); (ii) Loan processing fees (₹ 2,50,000) and savings/current account minimum balance charges (₹ 1,20,000); (iii) Late-payment interest charged on overdue credit card bills (₹ 3,00,000); (iv) Services provided to Basic Saving Bank Deposit (BSBD) account holders under Pradhan Mantri Jan Dhan Yojana (PMJDY) (₹ 90,000); and (v) Inter-se sale/purchase of USD foreign currency with another authorised dealer bank (₹ 4,00,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Pragati National Bank reports these monthly earnings/activities in October 2026: (i) Interest earned on corporate term loans (₹ 50,00,000) and invoice discounting margin (₹ 8,00,000); (ii) Loan processing fees (₹ 2,50,000) and savings/current account minimum balance charges (₹ 1,20,000); (iii) Late-payment interest charged on overdue credit card bills (₹ 3,00,000); (iv) Services provided to Basic Saving Bank Deposit (BSBD) account holders under Pradhan Mantri Jan Dhan Yojana (PMJDY) (₹ 90,000); and (v) Inter-se sale/purchase of USD foreign currency with another authorised dealer bank (₹ 4,00,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T10_EASY_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Which banking receipts in Pragati National Bank's portfolio are EXEMPT under Entry 27?",
+                              "question":  "Which banking receipts in Pragati National Bank\u0027s portfolio are EXEMPT under Entry 27?",
                               "options":  [
                                               "Minimum balance charges and inter-se forex",
-                                              "Loan interest, invoice discounting & credit card interest",
-                                              "Corporate loan interest, invoice discounting & inter-se forex",
+                                              "Loan interest, invoice discounting \u0026 credit card interest",
+                                              "Corporate loan interest, invoice discounting \u0026 inter-se forex",
                                               "Loan processing fees and PMJDY BSBD services"
                                           ],
                               "answer":  2,
@@ -7095,7 +7095,7 @@ const pf1_21_130317 = [
                               "question":  "Why are late-payment interest on credit card dues (₹ 3,00,000), loan processing fees (₹ 2,50,000), and minimum balance charges (₹ 1,20,000) TAXABLE?",
                               "options":  [
                                               "Banks are exempt only on RBI transactions",
-                                              "Credit card interest & separate fees are excluded u/e 27(a)",
+                                              "Credit card interest \u0026 separate fees are excluded u/e 27(a)",
                                               "All interest is taxable above ₹ 10,00,000",
                                               "Minimum balance charges are exempt u/e 27A"
                                           ],
@@ -7131,7 +7131,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T10_EASY_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Calculate Pragati National Bank's total TAXABLE revenue in October 2026:",
+                              "question":  "Calculate Pragati National Bank\u0027s total TAXABLE revenue in October 2026:",
                               "options":  [
                                               "₹ 3,70,000",
                                               "₹ 6,70,000",
@@ -7148,40 +7148,40 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Banking, Financial Services, Specified Bodies, Pension & BF/BC (Entries 27, 27A, 30, 31, 31A, 31B, 34, 37, 38, 39, 39A)",
+        "topic":  "Banking, Financial Services, Specified Bodies, Pension \u0026 BF/BC (Entries 27, 27A, 30, 31, 31A, 31B, 34, 37, 38, 39, 39A)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Examine five financial-sector transactions in November 2026: (1) SmartSettle Ltd. (an RBI-regulated Payment Aggregator handling escrow settlements to merchants) earns settlement fees of ₹ 6,00,000 for credit/debit card transactions up to ₹ 2,000 per transaction and ₹ 2,00,000 for card transactions of ₹ 2,500 per transaction, while TechRoute Pvt. Ltd. (a pure technology Payment Gateway not handling funds/settlements) charges ₹ 3,00,000 for routing transactions up to ₹ 2,000; (2) PhoneMart sells a mobile phone for ₹ 40,000 cash-value on 4 EMIs of ₹ 11,000 each directly financed by PhoneMart itself, and charges ₹ 500/month delayed-EMI penal interest (total ₹ 1,500); separately FinCorp NBFC lends ₹ 40,000 directly to buyer Y to purchase another phone from GadgetStore and charges Y ₹ 1,000 penal interest on overdue loan EMI; (3) Bharat Bank earns interest of ₹ 10,00,000 from finance leases of industrial equipment owned by Bharat Bank; (4) Mr. Sohan acts as Business Correspondent (BC) to a rural branch of SBI earning ₹ 1,00,000 AND to an urban branch earning ₹ 1,50,000; and (5) An agent of Sohan assists Sohan in respect of the rural SBI branch earning ₹ 40,000 commission from Sohan.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Examine five financial-sector transactions in November 2026: (1) SmartSettle Ltd. (an RBI-regulated Payment Aggregator handling escrow settlements to merchants) earns settlement fees of ₹ 6,00,000 for credit/debit card transactions up to ₹ 2,000 per transaction and ₹ 2,00,000 for card transactions of ₹ 2,500 per transaction, while TechRoute Pvt. Ltd. (a pure technology Payment Gateway not handling funds/settlements) charges ₹ 3,00,000 for routing transactions up to ₹ 2,000; (2) PhoneMart sells a mobile phone for ₹ 40,000 cash-value on 4 EMIs of ₹ 11,000 each directly financed by PhoneMart itself, and charges ₹ 500/month delayed-EMI penal interest (total ₹ 1,500); separately FinCorp NBFC lends ₹ 40,000 directly to buyer Y to purchase another phone from GadgetStore and charges Y ₹ 1,000 penal interest on overdue loan EMI; (3) Bharat Bank earns interest of ₹ 10,00,000 from finance leases of industrial equipment owned by Bharat Bank; (4) Mr. Sohan acts as Business Correspondent (BC) to a rural branch of SBI earning ₹ 1,00,000 AND to an urban branch earning ₹ 1,50,000; and (5) An agent of Sohan assists Sohan in respect of the rural SBI branch earning ₹ 40,000 commission from Sohan.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T10_MED_1",
                               "chapter_name":  "Exemptions from GST",
                               "question":  "Evaluate SmartSettle Ltd. (RBI-regulated PA) and TechRoute Pvt. Ltd. (pure technology Payment Gateway) under GST:",
                               "options":  [
-                                              "PA exempt on ₹ 6L (<= ₹ 2k), taxable ₹ 2L; PG wholly taxable",
+                                              "PA exempt on ₹ 6L (\u003c= ₹ 2k), taxable ₹ 2L; PG wholly taxable",
                                               "PAs exempt regardless of ₹ 2,000 limit",
-                                              "Both PA and PG exempt for txns <= ₹ 2,000",
+                                              "Both PA and PG exempt for txns \u003c= ₹ 2,000",
                                               "Only acquiring banks (not PAs) get Entry 34"
                                           ],
                               "answer":  0,
-                              "explanation":  "As clarified under GST law that RBI-regulated Payment Aggregators (handling escrow settlement) qualify as 'acquiring bank' u/e 34 for card settlements <= ₹ 2,000, whereas Payment Gateways (PGs) merely providing technology routing without fund handling are NOT exempt!"
+                              "explanation":  "As clarified under GST law that RBI-regulated Payment Aggregators (handling escrow settlement) qualify as \u0027acquiring bank\u0027 u/e 34 for card settlements \u003c= ₹ 2,000, whereas Payment Gateways (PGs) merely providing technology routing without fund handling are NOT exempt!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T10_MED_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Contrast PhoneMart's ₹ 1,500 penal interest on seller-deferred instalments vs FinCorp NBFC's ₹ 1,000 penal interest on independent loan EMIs:",
+                              "question":  "Contrast PhoneMart\u0027s ₹ 1,500 penal interest on seller-deferred instalments vs FinCorp NBFC\u0027s ₹ 1,000 penal interest on independent loan EMIs:",
                               "options":  [
-                                              "FinCorp NBFC's ₹ 1,000 taxable; PhoneMart's ₹ 1,500 exempt",
-                                              "PhoneMart's ₹ 1,500 taxable; FinCorp NBFC's ₹ 1,000 exempt",
+                                              "FinCorp NBFC\u0027s ₹ 1,000 taxable; PhoneMart\u0027s ₹ 1,500 exempt",
+                                              "PhoneMart\u0027s ₹ 1,500 taxable; FinCorp NBFC\u0027s ₹ 1,000 exempt",
                                               "Both exempt under Entry 27",
                                               "Both taxable as liquidated damages"
                                           ],
                               "answer":  1,
-                              "explanation":  "Circular No. 102/21/2019-GST distinguishes the two EMI models: seller-financed deferred payment penal interest forms part of taxable consideration u/s 15(2)(d), while a third-party lender/NBFC's penal interest on loan EMI is exempt u/e 27 (and NOT liquidated damages)."
+                              "explanation":  "Circular No. 102/21/2019-GST distinguishes the two EMI models: seller-financed deferred payment penal interest forms part of taxable consideration u/s 15(2)(d), while a third-party lender/NBFC\u0027s penal interest on loan EMI is exempt u/e 27 (and NOT liquidated damages)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T10_MED_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "How is Bharat Bank's ₹ 10,00,000 interest component in finance lease transactions treated under GST?",
+                              "question":  "How is Bharat Bank\u0027s ₹ 10,00,000 interest component in finance lease transactions treated under GST?",
                               "options":  [
                                               "Taxable (not purely loan/interest; ownership with bank)",
                                               "Exempt u/e 27(a) as loan interest",
@@ -7194,9 +7194,9 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T10_MED_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate Mr. Sohan's BC commission (₹ 1,00,000 rural + ₹ 1,50,000 urban) and his agent's ₹ 40,000 commission on the rural SBI branch under Entry 39 &amp; RCM:",
+                              "question":  "Evaluate Mr. Sohan\u0027s BC commission (₹ 1,00,000 rural + ₹ 1,50,000 urban) and his agent\u0027s ₹ 40,000 commission on the rural SBI branch under Entry 39 \u0026amp; RCM:",
                               "options":  [
-                                              "Rural BC & agent exempt; urban BC taxable FCM by Sohan",
+                                              "Rural BC \u0026 agent exempt; urban BC taxable FCM by Sohan",
                                               "All three exempt u/e 39",
                                               "Urban BC taxable under RCM by SBI",
                                               "Rural BC-agent taxable under RCM by Sohan"
@@ -7207,7 +7207,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T10_MED_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "If SBI charges ₹ 50 per customer directly (collected via BC Sohan as bank's agent and remitted to SBI) for a rural branch transaction, who pays GST on that ₹ 50 fee?",
+                              "question":  "If SBI charges ₹ 50 per customer directly (collected via BC Sohan as bank\u0027s agent and remitted to SBI) for a rural branch transaction, who pays GST on that ₹ 50 fee?",
                               "options":  [
                                               "SBI (banking company) pays GST on entire ₹ 50",
                                               "Exempt u/e 39",
@@ -7224,9 +7224,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Banking, Financial Services, Specified Bodies, Pension & BF/BC (Entries 27, 27A, 30, 31, 31A, 31B, 34, 37, 38, 39, 39A)",
+        "topic":  "Banking, Financial Services, Specified Bodies, Pension \u0026 BF/BC (Entries 27, 27A, 30, 31, 31A, 31B, 34, 37, 38, 39, 39A)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Apex Treasury &amp; Multinational Banking operations in December 2026 include six complex transactions: (1) GlobalFin Corp (USA, an overseas affiliate) grants an intra-group USD loan of ₹ 10 crore to its Indian subsidiary GlobalFin India Ltd., charging ONLY 6% p.a. interest with zero processing/administrative fees; (2) Axis/HDFC Bank pays ₹ 2,00,000 card interchange settlement fee to an issuing bank AND charges ₹ 1,50,000 CBLO interest + ₹ 25,000 CBLO administrative fee + ₹ 4,00,000 repo/reverse-repo interest; (3) GIFTFin IFSC Ltd. (SEBI-permitted intermediary of financial services located in GIFT City Multi-Services SEZ with IFSC status) advises an overseas UK hedge fund in USD (₹ 25,00,000) AND an Indian mutual fund in INR (₹ 10,00,000); (4) Nationalised Bank charges RBI ₹ 3,00,000 commission for managing a commercial currency chest/forex transaction for RBI, and sells USD to retail walk-in tourists earning ₹ 1,00,000 forex margin; (5) Atal Pension Yojana contribution collection agency charges ₹ 80,000; and (6) Broker charges ₹ 50,000 delayed-payment interest on client's Margin Trading Facility (MTF) debit balance plus ₹ 30,000 brokerage.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Apex Treasury \u0026amp; Multinational Banking operations in December 2026 include six complex transactions: (1) GlobalFin Corp (USA, an overseas affiliate) grants an intra-group USD loan of ₹ 10 crore to its Indian subsidiary GlobalFin India Ltd., charging ONLY 6% p.a. interest with zero processing/administrative fees; (2) Axis/HDFC Bank pays ₹ 2,00,000 card interchange settlement fee to an issuing bank AND charges ₹ 1,50,000 CBLO interest + ₹ 25,000 CBLO administrative fee + ₹ 4,00,000 repo/reverse-repo interest; (3) GIFTFin IFSC Ltd. (SEBI-permitted intermediary of financial services located in GIFT City Multi-Services SEZ with IFSC status) advises an overseas UK hedge fund in USD (₹ 25,00,000) AND an Indian mutual fund in INR (₹ 10,00,000); (4) Nationalised Bank charges RBI ₹ 3,00,000 commission for managing a commercial currency chest/forex transaction for RBI, and sells USD to retail walk-in tourists earning ₹ 1,00,000 forex margin; (5) Atal Pension Yojana contribution collection agency charges ₹ 80,000; and (6) Broker charges ₹ 50,000 delayed-payment interest on client\u0027s Margin Trading Facility (MTF) debit balance plus ₹ 30,000 brokerage.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T10_HARD_1",
@@ -7247,17 +7247,17 @@ const pf1_21_130317 = [
                               "question":  "Evaluate item (2): card interchange fee (₹ 2,00,000), CBLO interest (₹ 1,50,000), CBLO administrative fee (₹ 25,000), and repo/reverse-repo margin (₹ 4,00,000):",
                               "options":  [
                                               "All four exempt u/e 27",
-                                              "CBLO interest & repo exempt; interchange & CBLO admin fee taxable",
+                                              "CBLO interest \u0026 repo exempt; interchange \u0026 CBLO admin fee taxable",
                                               "Only repo exempt; CBLO interest taxable",
                                               "Interchange fee exempt u/e 34"
                                           ],
                               "answer":  1,
-                              "explanation":  "As clarified under GST law specifies: CBLO lending interest & repo/reverse repo margins (s.45U RBI Act) are exempt u/e 27, whereas any CBLO charges/fees and card interchange settlement fees between banks are taxable!"
+                              "explanation":  "As clarified under GST law specifies: CBLO lending interest \u0026 repo/reverse repo margins (s.45U RBI Act) are exempt u/e 27, whereas any CBLO charges/fees and card interchange settlement fees between banks are taxable!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T10_HARD_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Compare GIFTFin IFSC Ltd.'s ₹ 25,00,000 advisory to a UK hedge fund in USD vs ₹ 10,00,000 advisory to an Indian mutual fund in INR under Entry 39A:",
+                              "question":  "Compare GIFTFin IFSC Ltd.\u0027s ₹ 25,00,000 advisory to a UK hedge fund in USD vs ₹ 10,00,000 advisory to an Indian mutual fund in INR under Entry 39A:",
                               "options":  [
                                               "UK hedge fund USD advisory exempt u/e 39A; Indian MF INR taxable",
                                               "Both taxable (Entry 39A covers insurance only)",
@@ -7270,7 +7270,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T10_HARD_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "How are Nationalised Bank's ₹ 3,00,000 service charges to RBI and ₹ 1,00,000 retail forex sales to tourists treated u/e 27(b)?",
+                              "question":  "How are Nationalised Bank\u0027s ₹ 3,00,000 service charges to RBI and ₹ 1,00,000 retail forex sales to tourists treated u/e 27(b)?",
                               "options":  [
                                               "Retail tourist forex exempt up to ₹ 2,000",
                                               "Both exempt u/e 27(b)",
@@ -7278,14 +7278,14 @@ const pf1_21_130317 = [
                                               "Charges to RBI exempt u/e 6"
                                           ],
                               "answer":  2,
-                              "explanation":  "Chapter 4 (p. 4.87) expressly states: general public forex is NOT covered u/e 27(b), and 'Services provided by commercial banks to RBI would be taxable'."
+                              "explanation":  "Chapter 4 (p. 4.87) expressly states: general public forex is NOT covered u/e 27(b), and \u0027Services provided by commercial banks to RBI would be taxable\u0027."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T10_HARD_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate item (5) APY contribution collection (₹ 80,000) and item (6) broker's MTF delayed-payment interest (₹ 50,000) + brokerage (₹ 30,000):",
+                              "question":  "Evaluate item (5) APY contribution collection (₹ 80,000) and item (6) broker\u0027s MTF delayed-payment interest (₹ 50,000) + brokerage (₹ 30,000):",
                               "options":  [
-                                              "APY & MTF delayed interest exempt; brokerage taxable",
+                                              "APY \u0026 MTF delayed interest exempt; brokerage taxable",
                                               "MTF delayed-payment interest taxable",
                                               "Only APY contribution collection exempt",
                                               "All three exempt"
@@ -7300,22 +7300,22 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Life Insurance, Health Insurance, General Insurance, Reinsurance & Legal Services (Entries 28, 29, 29A, 29B, 35, 36, 36A, 36B, 36C, 36D, 36E, 45)",
+        "topic":  "Life Insurance, Health Insurance, General Insurance, Reinsurance \u0026 Legal Services (Entries 28, 29, 29A, 29B, 35, 36, 36A, 36B, 36C, 36D, 36E, 45)",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Suraksha Life &amp; General Insurers Ltd. issues the following policies in October 2026: (i) Annuity life insurance policy under National Pension System (NPS) regulated by PFRDA (₹ 4,00,000); (ii) Individual term life insurance policy to Mr. Verma (₹ 50,000) and family-floater health insurance policy covering Mr. Verma, his spouse, and two dependent children (₹ 45,000); (iii) Crop insurance under Pradhan Mantri Fasal Bima Yojana (PMFBY) (₹ 12,00,000) and commercial fire insurance policy for a factory (₹ 6,00,000); (iv) Life micro-insurance product approved by IRDA with cover of ₹ 1,50,000 (₹ 30,000); and (v) Separately, M/s Nyay Associates (a registered partnership firm of advocates) provides legal consultancy of ₹ 1,00,000 to Alpha Pvt. Ltd. (preceding FY turnover ₹ 85 lakh) and ₹ 40,000 to an individual Mr. Ramesh for his personal property dispute.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Suraksha Life \u0026amp; General Insurers Ltd. issues the following policies in October 2026: (i) Annuity life insurance policy under National Pension System (NPS) regulated by PFRDA (₹ 4,00,000); (ii) Individual term life insurance policy to Mr. Verma (₹ 50,000) and family-floater health insurance policy covering Mr. Verma, his spouse, and two dependent children (₹ 45,000); (iii) Crop insurance under Pradhan Mantri Fasal Bima Yojana (PMFBY) (₹ 12,00,000) and commercial fire insurance policy for a factory (₹ 6,00,000); (iv) Life micro-insurance product approved by IRDA with cover of ₹ 1,50,000 (₹ 30,000); and (v) Separately, M/s Nyay Associates (a registered partnership firm of advocates) provides legal consultancy of ₹ 1,00,000 to Alpha Pvt. Ltd. (preceding FY turnover ₹ 85 lakh) and ₹ 40,000 to an individual Mr. Ramesh for his personal property dispute.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_EASY_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "What is the GST treatment of Mr. Verma's individual term life policy (₹ 50,000) and his family-floater health policy (₹ 45,000)?",
+                              "question":  "What is the GST treatment of Mr. Verma\u0027s individual term life policy (₹ 50,000) and his family-floater health policy (₹ 45,000)?",
                               "options":  [
-                                              "Both exempt u/e 36C & 36D (non-group individual/family)",
+                                              "Both exempt u/e 36C \u0026 36D (non-group individual/family)",
                                               "Individual life exempt; family-floater health taxable",
                                               "Taxable under RCM by Mr. Verma",
                                               "Both taxable @ 18% except micro-insurance"
                                           ],
                               "answer":  0,
-                              "explanation":  "Under newly inserted Entries 36C & 36D, life insurance and health insurance provided by an insurer to an individual or an individual and his family (where insured is NOT a group) are EXEMPT from GST!"
+                              "explanation":  "Under newly inserted Entries 36C \u0026 36D, life insurance and health insurance provided by an insurer to an individual or an individual and his family (where insured is NOT a group) are EXEMPT from GST!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_EASY_2",
@@ -7323,7 +7323,7 @@ const pf1_21_130317 = [
                               "question":  "Determine the taxability of NPS annuity (₹ 4,00,000), PMFBY crop insurance (₹ 12,00,000), IRDA life micro-insurance of ₹ 1,50,000 cover (₹ 30,000), and commercial factory fire insurance (₹ 6,00,000):",
                               "options":  [
                                               "NPS annuity and commercial fire taxable",
-                                              "Micro-insurance > ₹ 1,00,000 taxable",
+                                              "Micro-insurance \u003e ₹ 1,00,000 taxable",
                                               "PMFBY crop insurance taxable",
                                               "Only factory fire insurance taxable; others exempt"
                                           ],
@@ -7333,7 +7333,7 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_EASY_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate M/s Nyay Associates' legal consultancy of ₹ 1,00,000 to Alpha Pvt. Ltd. (preceding FY turnover ₹ 85 lakh) vs ₹ 40,000 to Mr. Ramesh for personal dispute u/e 45:",
+                              "question":  "Evaluate M/s Nyay Associates\u0027 legal consultancy of ₹ 1,00,000 to Alpha Pvt. Ltd. (preceding FY turnover ₹ 85 lakh) vs ₹ 40,000 to Mr. Ramesh for personal dispute u/e 45:",
                               "options":  [
                                               "Service to Mr. Ramesh is taxable",
                                               "Both legal services exempt",
@@ -7376,27 +7376,27 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Life Insurance, Health Insurance, General Insurance, Reinsurance & Legal Services (Entries 28, 29, 29A, 29B, 35, 36, 36A, 36B, 36C, 36D, 36E, 45)",
+        "topic":  "Life Insurance, Health Insurance, General Insurance, Reinsurance \u0026 Legal Services (Entries 28, 29, 29A, 29B, 35, 36, 36A, 36B, 36C, 36D, 36E, 45)",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> ShieldRe &amp; Protect Insurance Group plus Senior Advocate Shri Deshpande report these November 2026 transactions: (1) Protect Insurance issues a corporate group health insurance policy to all 500 employees of TechSoft Pvt. Ltd. paid directly by TechSoft (₹ 25,00,000) AND an affinity non-employer group health policy to members of a Professional Builders' Association through its master policyholder (₹ 8,00,000), and obtains reinsurance from ShieldRe covering both policies (₹ 6,00,000); (2) ShieldRe also provides retrocession reinsurance to an Indian insurer for PMFBY agricultural crop insurance originally ceded u/e 35 (₹ 4,00,000) and reinsurance for individual family-floater life insurance u/e 36C (₹ 3,00,000); (3) Motor Vehicle Accident Fund (u/s 164B of Motor Vehicles Act, 1988) receives ₹ 10,00,000 insurance contributions out of third-party motor premiums; (4) Senior Advocate Shri Deshpande provides legal services to (A) another partnership firm of advocates M/s LawBridge (preceding FY turnover ₹ 60 lakh) for ₹ 2,00,000, and (B) a small registered business entity TraderSmall (preceding FY turnover ₹ 16 lakh in Maharashtra — service only, below ₹ 20L threshold, voluntarily registered) for ₹ 1,50,000; and (5) Arbitral Tribunal adjudicates a dispute for a State Government department for ₹ 3,00,000.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e ShieldRe \u0026amp; Protect Insurance Group plus Senior Advocate Shri Deshpande report these November 2026 transactions: (1) Protect Insurance issues a corporate group health insurance policy to all 500 employees of TechSoft Pvt. Ltd. paid directly by TechSoft (₹ 25,00,000) AND an affinity non-employer group health policy to members of a Professional Builders\u0027 Association through its master policyholder (₹ 8,00,000), and obtains reinsurance from ShieldRe covering both policies (₹ 6,00,000); (2) ShieldRe also provides retrocession reinsurance to an Indian insurer for PMFBY agricultural crop insurance originally ceded u/e 35 (₹ 4,00,000) and reinsurance for individual family-floater life insurance u/e 36C (₹ 3,00,000); (3) Motor Vehicle Accident Fund (u/s 164B of Motor Vehicles Act, 1988) receives ₹ 10,00,000 insurance contributions out of third-party motor premiums; (4) Senior Advocate Shri Deshpande provides legal services to (A) another partnership firm of advocates M/s LawBridge (preceding FY turnover ₹ 60 lakh) for ₹ 2,00,000, and (B) a small registered business entity TraderSmall (preceding FY turnover ₹ 16 lakh in Maharashtra — service only, below ₹ 20L threshold, voluntarily registered) for ₹ 1,50,000; and (5) Arbitral Tribunal adjudicates a dispute for a State Government department for ₹ 3,00,000.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_MED_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate Protect Insurance's two group policies (TechSoft employer-employee ₹ 25L + Builders' Association non-employer group ₹ 8L) and ShieldRe's ₹ 6L reinsurance on them under Entries 36D &amp; 36E:",
+                              "question":  "Evaluate Protect Insurance\u0027s two group policies (TechSoft employer-employee ₹ 25L + Builders\u0027 Association non-employer group ₹ 8L) and ShieldRe\u0027s ₹ 6L reinsurance on them under Entries 36D \u0026amp; 36E:",
                               "options":  [
-                                              "All three (both group policies & their reinsurance) taxable",
+                                              "All three (both group policies \u0026 their reinsurance) taxable",
                                               "Non-employer affinity group exempt; employer group taxable",
                                               "Reinsurance of group health exempt u/e 36A",
                                               "Only reinsurance taxable"
                                           ],
                               "answer":  0,
-                              "explanation":  "Notice the strict definition below Entry 36E: 'group' includes BOTH employer-employee groups AND non-employer-employee groups where a clearly evident relationship exists for activities other than insurance! Consequently, Entries 36D & 36E do NOT exempt either policy or its reinsurance."
+                              "explanation":  "Notice the strict definition below Entry 36E: \u0027group\u0027 includes BOTH employer-employee groups AND non-employer-employee groups where a clearly evident relationship exists for activities other than insurance! Consequently, Entries 36D \u0026 36E do NOT exempt either policy or its reinsurance."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_MED_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Are ShieldRe's retrocession of PMFBY crop insurance (₹ 4,00,000) and reinsurance of individual life insurance u/e 36C (₹ 3,00,000) exempt?",
+                              "question":  "Are ShieldRe\u0027s retrocession of PMFBY crop insurance (₹ 4,00,000) and reinsurance of individual life insurance u/e 36C (₹ 3,00,000) exempt?",
                               "options":  [
                                               "Neither is exempt",
                                               "Individual life reinsurance exempt; retrocession taxable",
@@ -7404,7 +7404,7 @@ const pf1_21_130317 = [
                                               "Both PMFBY retrocession and individual life reinsurance exempt"
                                           ],
                               "answer":  3,
-                              "explanation":  "Circular No. 228/22/2024-GST clarifies that 'reinsurance' u/e 36A includes 'retrocession', and Entry 36E expressly exempts reinsurance of individual/family life & health policies (36C/36D)."
+                              "explanation":  "Circular No. 228/22/2024-GST clarifies that \u0027reinsurance\u0027 u/e 36A includes \u0027retrocession\u0027, and Entry 36E expressly exempts reinsurance of individual/family life \u0026 health policies (36C/36D)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_MED_3",
@@ -7422,20 +7422,20 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_MED_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Examine Senior Advocate Shri Deshpande's legal services to (A) M/s LawBridge Advocates (turnover ₹ 60L — ₹ 2,00,000) and (B) voluntarily registered TraderSmall (preceding FY turnover ₹ 16L — ₹ 1,50,000):",
+                              "question":  "Examine Senior Advocate Shri Deshpande\u0027s legal services to (A) M/s LawBridge Advocates (turnover ₹ 60L — ₹ 2,00,000) and (B) voluntarily registered TraderSmall (preceding FY turnover ₹ 16L — ₹ 1,50,000):",
                               "options":  [
                                               "Both taxable under RCM",
                                               "Both exempt u/e 45(c)",
                                               "LawBridge exempt; TraderSmall taxable",
-                                              "LawBridge taxable under RCM; TraderSmall exempt (<= ₹ 20L)"
+                                              "LawBridge taxable under RCM; TraderSmall exempt (\u003c= ₹ 20L)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Classic CA Final double-trap on Entry 45! (1) Entry 45(b)(i) exempts non-senior advocate/firm -> another advocate/firm, whereas Entry 45(c) (Senior Advocate) has NO advocate-to-advocate exemption (so senior advocate to a large law firm > threshold is taxable under RCM!). (2) Entry 45 tests PRECEDING FY turnover eligibility for registration exemption (₹ 16L <= ₹ 20L, so TraderSmall gets exemption even if voluntarily registered!)."
+                              "explanation":  "Classic CA Final double-trap on Entry 45! (1) Entry 45(b)(i) exempts non-senior advocate/firm -\u003e another advocate/firm, whereas Entry 45(c) (Senior Advocate) has NO advocate-to-advocate exemption (so senior advocate to a large law firm \u003e threshold is taxable under RCM!). (2) Entry 45 tests PRECEDING FY turnover eligibility for registration exemption (₹ 16L \u003c= ₹ 20L, so TraderSmall gets exemption even if voluntarily registered!)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_MED_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Is the Arbitral Tribunal's ₹ 3,00,000 arbitration fee charged to a State Government department exempt?",
+                              "question":  "Is the Arbitral Tribunal\u0027s ₹ 3,00,000 arbitration fee charged to a State Government department exempt?",
                               "options":  [
                                               "Taxable under RCM by State Govt",
                                               "Yes, EXEMPT under Entry 45(a)(iii) (arbitral tribunal to CG/SG/UT/LA/GA/GE)",
@@ -7452,14 +7452,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "Life Insurance, Health Insurance, General Insurance, Reinsurance & Legal Services (Entries 28, 29, 29A, 29B, 35, 36, 36A, 36B, 36C, 36D, 36E, 45)",
+        "topic":  "Life Insurance, Health Insurance, General Insurance, Reinsurance \u0026 Legal Services (Entries 28, 29, 29A, 29B, 35, 36, 36A, 36B, 36C, 36D, 36E, 45)",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Analyze five intricate legal &amp; insurance edge cases in December 2026: (1) Vidhi Law LLP (an LLP formed under LLP Act, 2008 comprising advocates) supplies legal consultancy to M/s Shakti Advocates (partnership firm with preceding FY turnover ₹ 50 lakh) for ₹ 3,00,000, AND separately to GreenCo, a newly incorporated business entity formed in April 2026 whose preceding FY turnover was Nil (₹ 0), for ₹ 1,20,000; (2) Mr. Sharma, an advocate, provides pure management-accounting/tax-return filing business advisory unrelated to any branch of law to a corporate client (turnover ₹ 5 crore) for ₹ 2,00,000; (3) Senior Advocate Ms. Rao represents a Manipur-based partnership trading firm (preceding FY aggregate turnover ₹ 14 lakh) for ₹ 2,50,000; (4) SafeLife Insurer issues a ₹ 2,50,000-cover life micro-insurance policy (₹ 20,000 premium) to an individual Mr. Kumar AND a ₹ 5,00,000 general third-party vehicle damage insurance to Mr. Kumar; and (5) CrossRe (an Indian branch of a UK foreign reinsurance company under Lloyd's) cedes retrocession risk on a group corporate life policy to another foreign reinsurer (₹ 4,00,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Analyze five intricate legal \u0026amp; insurance edge cases in December 2026: (1) Vidhi Law LLP (an LLP formed under LLP Act, 2008 comprising advocates) supplies legal consultancy to M/s Shakti Advocates (partnership firm with preceding FY turnover ₹ 50 lakh) for ₹ 3,00,000, AND separately to GreenCo, a newly incorporated business entity formed in April 2026 whose preceding FY turnover was Nil (₹ 0), for ₹ 1,20,000; (2) Mr. Sharma, an advocate, provides pure management-accounting/tax-return filing business advisory unrelated to any branch of law to a corporate client (turnover ₹ 5 crore) for ₹ 2,00,000; (3) Senior Advocate Ms. Rao represents a Manipur-based partnership trading firm (preceding FY aggregate turnover ₹ 14 lakh) for ₹ 2,50,000; (4) SafeLife Insurer issues a ₹ 2,50,000-cover life micro-insurance policy (₹ 20,000 premium) to an individual Mr. Kumar AND a ₹ 5,00,000 general third-party vehicle damage insurance to Mr. Kumar; and (5) CrossRe (an Indian branch of a UK foreign reinsurance company under Lloyd\u0027s) cedes retrocession risk on a group corporate life policy to another foreign reinsurer (₹ 4,00,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_HARD_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Examine Vidhi Law LLP's two supplies in (1) under the Note at the end of Notification No. 12/2017-CT(R) and Entry 45(b):",
+                              "question":  "Examine Vidhi Law LLP\u0027s two supplies in (1) under the Note at the end of Notification No. 12/2017-CT(R) and Entry 45(b):",
                               "options":  [
                                               "GreenCo taxable as body corporate",
                                               "M/s Shakti Advocates pays RCM",
@@ -7467,41 +7467,41 @@ const pf1_21_130317 = [
                                               "Both Shakti Advocates and GreenCo (Nil prev. FY) exempt"
                                           ],
                               "answer":  3,
-                              "explanation":  "Two classic traps! First, the Note after Entry 81 states an LLP under LLP Act, 2008 is considered a 'partnership firm' (so Vidhi Law LLP gets Entry 45(b)(i) advocate-to-advocate exemption). Second, GreenCo's PRECEDING FY aggregate turnover is ₹ 0 (eligible for registration exemption), so Entry 45(b)(iii) exempts it!"
+                              "explanation":  "Two classic traps! First, the Note after Entry 81 states an LLP under LLP Act, 2008 is considered a \u0027partnership firm\u0027 (so Vidhi Law LLP gets Entry 45(b)(i) advocate-to-advocate exemption). Second, GreenCo\u0027s PRECEDING FY aggregate turnover is ₹ 0 (eligible for registration exemption), so Entry 45(b)(iii) exempts it!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_HARD_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "In item (3), is Senior Advocate Ms. Rao's ₹ 2,50,000 legal service to a Manipur business entity (preceding FY turnover ₹ 14 lakh) exempt u/e 45(c)(ii)?",
+                              "question":  "In item (3), is Senior Advocate Ms. Rao\u0027s ₹ 2,50,000 legal service to a Manipur business entity (preceding FY turnover ₹ 14 lakh) exempt u/e 45(c)(ii)?",
                               "options":  [
-                                              "Yes, because ₹ 14 lakh < ₹ 20 lakh",
+                                              "Yes, because ₹ 14 lakh \u003c ₹ 20 lakh",
                                               "Yes, intra-State services exempt",
-                                              "No, Manipur threshold is ₹ 10L -> taxable under RCM",
+                                              "No, Manipur threshold is ₹ 10L -\u003e taxable under RCM",
                                               "Taxable under FCM by Ms. Rao"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 45(c)(ii) links exemption to 'such amount in the preceding FY as makes it eligible for exemption from registration under the CGST Act, 2017'. In Manipur (Special Category State), registration threshold is ₹ 10 lakh! Thus ₹ 14 lakh exceeds the threshold -> taxable under RCM."
+                              "explanation":  "Entry 45(c)(ii) links exemption to \u0027such amount in the preceding FY as makes it eligible for exemption from registration under the CGST Act, 2017\u0027. In Manipur (Special Category State), registration threshold is ₹ 10 lakh! Thus ₹ 14 lakh exceeds the threshold -\u003e taxable under RCM."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_HARD_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate SafeLife Insurer's two policies issued to individual Mr. Kumar in (4): ₹ 2,50,000-cover life policy (₹ 20,000 premium) vs ₹ 5,00,000 general third-party vehicle damage insurance:",
+                              "question":  "Evaluate SafeLife Insurer\u0027s two policies issued to individual Mr. Kumar in (4): ₹ 2,50,000-cover life policy (₹ 20,000 premium) vs ₹ 5,00,000 general third-party vehicle damage insurance:",
                               "options":  [
                                               "Both policies taxable",
-                                              "Micro-insurance > ₹ 2L always taxable",
+                                              "Micro-insurance \u003e ₹ 2L always taxable",
                                               "General third-party vehicle insurance exempt u/e 36B",
                                               "Individual life policy exempt u/e 36C; motor third-party taxable"
                                           ],
                               "answer":  3,
-                              "explanation":  "Brilliant synthesis of May/Nov 2027 law! Even though ₹ 2,50,000 cover exceeds Entry 36(c)'s ₹ 2,00,000 micro-insurance ceiling, Entry 36C broadly exempts ALL individual/family LIFE insurance! Conversely, general motor vehicle insurance is neither health (36D) nor Motor Vehicle Accident Fund (36B), so it remains taxable."
+                              "explanation":  "Brilliant synthesis of May/Nov 2027 law! Even though ₹ 2,50,000 cover exceeds Entry 36(c)\u0027s ₹ 2,00,000 micro-insurance ceiling, Entry 36C broadly exempts ALL individual/family LIFE insurance! Conversely, general motor vehicle insurance is neither health (36D) nor Motor Vehicle Accident Fund (36B), so it remains taxable."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_HARD_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "In item (5), does CrossRe's retrocession of a GROUP corporate life insurance policy (₹ 4,00,000) qualify for exemption under Entry 36A or 36E?",
+                              "question":  "In item (5), does CrossRe\u0027s retrocession of a GROUP corporate life insurance policy (₹ 4,00,000) qualify for exemption under Entry 36A or 36E?",
                               "options":  [
-                                              "Exempt as foreign Lloyd's branch",
-                                              "No, underlying group life policy is taxable -> retrocession taxable",
+                                              "Exempt as foreign Lloyd\u0027s branch",
+                                              "No, underlying group life policy is taxable -\u003e retrocession taxable",
                                               "Exempt u/e 28",
                                               "Yes, retrocession always exempt u/e 36A"
                                           ],
@@ -7511,15 +7511,15 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T11_HARD_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "If Mr. Sharma's corporate service (₹ 2,00,000) to a large corporate client (turnover ₹ 5 crore) covers general 'legal service' (advice in branch of law + representation) vs non-legal accounting work, how does RCM apply?",
+                              "question":  "If Mr. Sharma\u0027s corporate service (₹ 2,00,000) to a large corporate client (turnover ₹ 5 crore) covers general \u0027legal service\u0027 (advice in branch of law + representation) vs non-legal accounting work, how does RCM apply?",
                               "options":  [
                                               "Non-legal accounting exempt u/e 45",
                                               "Both attract forward charge",
-                                              "Legal service -> RCM; non-legal accounting -> Forward Charge",
+                                              "Legal service -\u003e RCM; non-legal accounting -\u003e Forward Charge",
                                               "Both attract RCM"
                                           ],
                               "answer":  2,
-                              "explanation":  "Entry 45 and RCM Notification 13/2017-CT(R) cover 'legal services' (advice/consultancy/assistance in any branch of law & representation). Pure non-legal business/accounting services fall outside RCM and are taxed under forward charge (if Mr. Sharma is registered)."
+                              "explanation":  "Entry 45 and RCM Notification 13/2017-CT(R) cover \u0027legal services\u0027 (advice/consultancy/assistance in any branch of law \u0026 representation). Pure non-legal business/accounting services fall outside RCM and are taxed under forward charge (if Mr. Sharma is registered)."
                           }
                       ]
     },
@@ -7528,14 +7528,14 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "RWA, Residential Renting, Entertainment/Sports, Other Exempt Services & IGST Exemptions (Entries 2, 9B, 12, 12A, 19C, 25, 25A, 44, 48-53, 59, 68-81 & Notif 9/2017-IT(R))",
+        "topic":  "RWA, Residential Renting, Entertainment/Sports, Other Exempt Services \u0026 IGST Exemptions (Entries 2, 9B, 12, 12A, 19C, 25, 25A, 44, 48-53, 59, 68-81 \u0026 Notif 9/2017-IT(R))",
         "difficulty":  "easy",
-        "caseText":  "<p><strong>Case Scenario:</strong> Analyze five everyday exemptions in October 2026: (i) Gokuldham Co-operative Housing Society (registered under GST; annual turnover ₹ 45 lakh) collects monthly maintenance charges of ₹ 7,500 per flat per month from 50 members (including ₹ 9,000/month collected from 10 premium penthouse members separately); (ii) Mr. Verma rents his residential flat to Mr. Anand (an unregistered salaried employee) for residence at ₹ 30,000/month, AND rents a second residential flat to Zenith Pvt. Ltd. (registered company) for its manager's residence at ₹ 40,000/month; (iii) Folk singer Ms. Geeta performs a traditional Rajasthani folk concert charging ₹ 1,50,000; (iv) Ticket price for a circus show &amp; planetarium is ₹ 450 per person, and for an Indian Premier League cricket match is ₹ 800 per person; and (v) Zoo and ASI Protected Monument entry tickets are ₹ 600 per person.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Analyze five everyday exemptions in October 2026: (i) Gokuldham Co-operative Housing Society (registered under GST; annual turnover ₹ 45 lakh) collects monthly maintenance charges of ₹ 7,500 per flat per month from 50 members (including ₹ 9,000/month collected from 10 premium penthouse members separately); (ii) Mr. Verma rents his residential flat to Mr. Anand (an unregistered salaried employee) for residence at ₹ 30,000/month, AND rents a second residential flat to Zenith Pvt. Ltd. (registered company) for its manager\u0027s residence at ₹ 40,000/month; (iii) Folk singer Ms. Geeta performs a traditional Rajasthani folk concert charging ₹ 1,50,000; (iv) Ticket price for a circus show \u0026amp; planetarium is ₹ 450 per person, and for an Indian Premier League cricket match is ₹ 800 per person; and (v) Zoo and ASI Protected Monument entry tickets are ₹ 600 per person.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_EASY_1",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "What amount is taxable for the 10 penthouse members paying ₹ 9,000/month each (vs 50 members paying ₹ 7,500/month) in Gokuldham Society (turnover ₹ 45L > ₹ 20L)?",
+                              "question":  "What amount is taxable for the 10 penthouse members paying ₹ 9,000/month each (vs 50 members paying ₹ 7,500/month) in Gokuldham Society (turnover ₹ 45L \u003e ₹ 20L)?",
                               "options":  [
                                               "All 60 members taxable",
                                               "50 members exempt; full ₹ 9,000/month taxable for 10 members",
@@ -7543,14 +7543,14 @@ const pf1_21_130317 = [
                                               "Only excess ₹ 1,500/month taxable for 10 members"
                                           ],
                               "answer":  1,
-                              "explanation":  "Entry 77(c) is a threshold exemption, not a standard deduction: if monthly maintenance exceeds ₹ 7,500 per member (and RWA turnover > ₹ 20L / ₹ 10L), GST applies on the ENTIRE ₹ 9,000 (not ₹ 1,500)! Meanwhile members paying ₹ 7,500 or less stay exempt."
+                              "explanation":  "Entry 77(c) is a threshold exemption, not a standard deduction: if monthly maintenance exceeds ₹ 7,500 per member (and RWA turnover \u003e ₹ 20L / ₹ 10L), GST applies on the ENTIRE ₹ 9,000 (not ₹ 1,500)! Meanwhile members paying ₹ 7,500 or less stay exempt."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_EASY_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate Mr. Verma's two residential flat leases under Entry 12:",
+                              "question":  "Evaluate Mr. Verma\u0027s two residential flat leases under Entry 12:",
                               "options":  [
-                                              "Both taxable (> ₹ 20,000/month)",
+                                              "Both taxable (\u003e ₹ 20,000/month)",
                                               "Mr. Anand exempt; Zenith Pvt. Ltd. taxable under RCM",
                                               "Mr. Verma pays FCM on Zenith Pvt. Ltd.",
                                               "Both exempt (used for residence)"
@@ -7561,37 +7561,37 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_EASY_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Is folk singer Ms. Geeta's concert fee of ₹ 1,50,000 exempt under Entry 78?",
+                              "question":  "Is folk singer Ms. Geeta\u0027s concert fee of ₹ 1,50,000 exempt under Entry 78?",
                               "options":  [
-                                              "Taxable (limit is strictly < ₹ 1,50,000)",
+                                              "Taxable (limit is strictly \u003c ₹ 1,50,000)",
                                               "Taxable unless brand ambassador",
                                               "Exempt u/e 80",
                                               "Exempt u/e 78 (up to ₹ 1,50,000 inclusive)"
                                           ],
                               "answer":  3,
-                              "explanation":  "Entry 78 covers folk/classical music, dance, or theatre up to ₹ 1,50,000 ('not more than ₹ 1,50,000', so ₹ 1,50,000 is exempt; ₹ 1,50,001 makes the entire sum taxable)."
+                              "explanation":  "Entry 78 covers folk/classical music, dance, or theatre up to ₹ 1,50,000 (\u0027not more than ₹ 1,50,000\u0027, so ₹ 1,50,000 is exempt; ₹ 1,50,001 makes the entire sum taxable)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_EASY_4",
                               "chapter_name":  "Exemptions from GST",
                               "question":  "Compare the ₹ 450 circus/planetarium ticket, ₹ 800 sporting match ticket, and ₹ 600 Zoo/ASI Protected Monument ticket under Entries 79, 79A, and 81:",
                               "options":  [
-                                              "Zoo/Monument & Circus/Planetarium exempt; ₹ 800 cricket taxable",
+                                              "Zoo/Monument \u0026 Circus/Planetarium exempt; ₹ 800 cricket taxable",
                                               "Only Planetarium exempt",
-                                              "Zoo/Monument > ₹ 500 taxable",
+                                              "Zoo/Monument \u003e ₹ 500 taxable",
                                               "All three exempt"
                                           ],
                               "answer":  0,
-                              "explanation":  "Entries 79 (museum, national park, wildlife sanctuary, tiger reserve, zoo) and 79A (protected monument) have NO ₹ 500 ticket cap! Only Entry 81 (circus, dance, theatrical, concert, award function, planetarium, sporting event) has the <= ₹ 500 per person limit."
+                              "explanation":  "Entries 79 (museum, national park, wildlife sanctuary, tiger reserve, zoo) and 79A (protected monument) have NO ₹ 500 ticket cap! Only Entry 81 (circus, dance, theatrical, concert, award function, planetarium, sporting event) has the \u003c= ₹ 500 per person limit."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_EASY_5",
                               "chapter_name":  "Exemptions from GST",
                               "question":  "What if Mr. Gareeb owns two separate flats in Gokuldham Society and pays ₹ 7,500/month maintenance for EACH flat (₹ 15,000 total per month)?",
                               "options":  [
-                                              "Taxable on full ₹ 15,000 (> ₹ 7,500)",
+                                              "Taxable on full ₹ 15,000 (\u003e ₹ 7,500)",
                                               "Taxable on excess ₹ 7,500",
-                                              "Exempt only if turnover < ₹ 20 lakh",
+                                              "Exempt only if turnover \u003c ₹ 20 lakh",
                                               "Exempt (₹ 7,500 limit applies per flat separately)"
                                           ],
                               "answer":  3,
@@ -7604,9 +7604,9 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "RWA, Residential Renting, Entertainment/Sports, Other Exempt Services & IGST Exemptions (Entries 2, 9B, 12, 12A, 19C, 25, 25A, 44, 48-53, 59, 68-81 & Notif 9/2017-IT(R))",
+        "topic":  "RWA, Residential Renting, Entertainment/Sports, Other Exempt Services \u0026 IGST Exemptions (Entries 2, 9B, 12, 12A, 19C, 25, 25A, 44, 48-53, 59, 68-81 \u0026 Notif 9/2017-IT(R))",
         "difficulty":  "medium",
-        "caseText":  "<p><strong>Case Scenario:</strong> Evaluate these six nuanced transactions in November 2026: (1) Mr. Kapoor, registered under GST as sole proprietor of 'Kapoor Textiles', takes a residential flat on rent in his personal capacity for residing with his family (rent ₹ 45,000/month paid from personal bank account, not debited to business books); (2) ScholarNest Hostels Pvt. Ltd. runs student hostel accommodation charging ₹ 18,000/month per student for continuous 10-month (300-day) academic stays (₹ 18,00,000), and ₹ 15,000/month per guest for short 45-day internship stays (₹ 3,00,000); (3) GlobeTours Pvt. Ltd. provides a package tour to Mr. John (a foreign tourist visiting India for 2 months) covering 2 days in India and 3 nights in Nepal for a lump-sum price of ₹ 1,00,000; (4) TechSpark Incubatee (signed agreement with NSTEDB-recognised TBI 2 years ago; preceding FY turnover ₹ 42 lakh; current FY turnover ₹ 49 lakh) provides tech services; (5) XYZ Electricity Discom charges ₹ 1,00,000 for electricity distribution AND ₹ 40,000 for testing customer meters, shifting meters, and issuing duplicate electricity bills; and (6) Sansad TV pays ₹ 1,20,000 honorarium to an expert guest anchor (registered under GST) for anchoring talk shows.</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Evaluate these six nuanced transactions in November 2026: (1) Mr. Kapoor, registered under GST as sole proprietor of \u0027Kapoor Textiles\u0027, takes a residential flat on rent in his personal capacity for residing with his family (rent ₹ 45,000/month paid from personal bank account, not debited to business books); (2) ScholarNest Hostels Pvt. Ltd. runs student hostel accommodation charging ₹ 18,000/month per student for continuous 10-month (300-day) academic stays (₹ 18,00,000), and ₹ 15,000/month per guest for short 45-day internship stays (₹ 3,00,000); (3) GlobeTours Pvt. Ltd. provides a package tour to Mr. John (a foreign tourist visiting India for 2 months) covering 2 days in India and 3 nights in Nepal for a lump-sum price of ₹ 1,00,000; (4) TechSpark Incubatee (signed agreement with NSTEDB-recognised TBI 2 years ago; preceding FY turnover ₹ 42 lakh; current FY turnover ₹ 49 lakh) provides tech services; (5) XYZ Electricity Discom charges ₹ 1,00,000 for electricity distribution AND ₹ 40,000 for testing customer meters, shifting meters, and issuing duplicate electricity bills; and (6) Sansad TV pays ₹ 1,20,000 honorarium to an expert guest anchor (registered under GST) for anchoring talk shows.\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_MED_1",
@@ -7624,20 +7624,20 @@ const pf1_21_130317 = [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_MED_2",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Examine ScholarNest Hostels' two accommodation streams (₹ 18,000/month for 300 days vs ₹ 15,000/month for 45 days):",
+                              "question":  "Examine ScholarNest Hostels\u0027 two accommodation streams (₹ 18,000/month for 300 days vs ₹ 15,000/month for 45 days):",
                               "options":  [
-                                              "Both exempt u/e 12A (<= ₹ 20,000/month)",
-                                              "300-day stay exempt u/e 12A; 45-day stay (< 90 days) taxable",
+                                              "Both exempt u/e 12A (\u003c= ₹ 20,000/month)",
+                                              "300-day stay exempt u/e 12A; 45-day stay (\u003c 90 days) taxable",
                                               "Both wholly taxable (Explanation 2 excludes hostels)",
                                               "Both exempt u/e 66"
                                           ],
                               "answer":  1,
-                              "explanation":  "Vital Entry 12 + Entry 12A interplay! Explanation 2 excludes student residences/hostels/PGs from Entry 12, AND Entry 12A separately exempts accommodation services <= ₹ 20,000 per person per month PROVIDED it is supplied for a minimum continuous period of 90 days! Thus 300-day stay qualifies u/e 12A, while 45-day stay fails the 90-day test."
+                              "explanation":  "Vital Entry 12 + Entry 12A interplay! Explanation 2 excludes student residences/hostels/PGs from Entry 12, AND Entry 12A separately exempts accommodation services \u003c= ₹ 20,000 per person per month PROVIDED it is supplied for a minimum continuous period of 90 days! Thus 300-day stay qualifies u/e 12A, while 45-day stay fails the 90-day test."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_MED_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Under Entry 52A, compute the EXEMPT and TAXABLE portions of GlobeTours Pvt. Ltd.'s ₹ 1,00,000 package tour to foreign tourist Mr. John (2 days India + 3 days Nepal = 5 days):",
+                              "question":  "Under Entry 52A, compute the EXEMPT and TAXABLE portions of GlobeTours Pvt. Ltd.\u0027s ₹ 1,00,000 package tour to foreign tourist Mr. John (2 days India + 3 days Nepal = 5 days):",
                               "options":  [
                                               "Wholly taxable (₹ 1,00,000)",
                                               "Exempt ₹ 60,000; Taxable ₹ 40,000",
@@ -7645,20 +7645,20 @@ const pf1_21_130317 = [
                                               "Exempt ₹ 50,000; Taxable ₹ 50,000"
                                           ],
                               "answer":  3,
-                              "explanation":  "Entry 52A (Example 75(b) in Chapter 4): exemption = lower of (foreign days / total days × consideration = 3/5 × ₹ 1L = ₹ 60,000) OR (50% of ₹ 1L = ₹ 50,000) -> ₹ 50,000 exempt and ₹ 50,000 taxable!"
+                              "explanation":  "Entry 52A (Example 75(b) in Chapter 4): exemption = lower of (foreign days / total days × consideration = 3/5 × ₹ 1L = ₹ 60,000) OR (50% of ₹ 1L = ₹ 50,000) -\u003e ₹ 50,000 exempt and ₹ 50,000 taxable!"
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_MED_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate TechSpark Incubatee (u/e 44) and XYZ Electricity Discom's ₹ 40,000 ancillary metering/testing/duplicate-bill charges (u/e 25A):",
+                              "question":  "Evaluate TechSpark Incubatee (u/e 44) and XYZ Electricity Discom\u0027s ₹ 40,000 ancillary metering/testing/duplicate-bill charges (u/e 25A):",
                               "options":  [
                                               "TechSpark exempt 5 yrs; Discom taxable",
                                               "Both TechSpark (u/e 44) and Discom incidental charges (u/e 25A) exempt",
                                               "Only Discom exempt u/e 25",
-                                              "TechSpark taxable > ₹ 20L; Discom taxable"
+                                              "TechSpark taxable \u003e ₹ 20L; Discom taxable"
                                           ],
                               "answer":  1,
-                              "explanation":  "Entry 44 exempts NSTEDB-recognised TBI incubatees up to ₹ 50L turnover (if preceding FY <= ₹ 50L & within 3 years of agreement). Entry 25A separately exempts Discom incidental services (meter rent, testing, connection release, shifting, duplicate bills)."
+                              "explanation":  "Entry 44 exempts NSTEDB-recognised TBI incubatees up to ₹ 50L turnover (if preceding FY \u003c= ₹ 50L \u0026 within 3 years of agreement). Entry 25A separately exempts Discom incidental services (meter rent, testing, connection release, shifting, duplicate bills)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_MED_5",
@@ -7680,40 +7680,40 @@ const pf1_21_130317 = [
         "case_chapter":  [
                              "Exemptions from GST"
                          ],
-        "topic":  "RWA, Residential Renting, Entertainment/Sports, Other Exempt Services & IGST Exemptions (Entries 2, 9B, 12, 12A, 19C, 25, 25A, 44, 48-53, 59, 68-81 & Notif 9/2017-IT(R))",
+        "topic":  "RWA, Residential Renting, Entertainment/Sports, Other Exempt Services \u0026 IGST Exemptions (Entries 2, 9B, 12, 12A, 19C, 25, 25A, 44, 48-53, 59, 68-81 \u0026 Notif 9/2017-IT(R))",
         "difficulty":  "hard",
-        "caseText":  "<p><strong>Case Scenario:</strong> Solve six integrated Chapter 4 &amp; IGST-only exemption questions in December 2026: (1) Royal Housing Society collects quarterly dues per flat: Property Tax paid on actuals to MCGM (₹ 3,000), MCGM Water Tax (₹ 1,000), Electricity Charges for Society's own DG diesel generator backup (₹ 2,500), Mandatory Sinking Fund under Co-operative Bye-laws (₹ 4,000), Car Parking &amp; Non-Occupancy Charges (₹ 6,000); (2) OrbitNova Pvt. Ltd. (a private Indian space start-up) supplies satellite launch services to an Indian telecom client (₹ 1 crore); (3) Central Govt Ministry imports OIDAR cloud database access services from a US supplier for non-business public administration (₹ 5,00,000), AND imports non-OIDAR technical policy consulting for non-business purpose (₹ 4,00,000); (4) IndiaCorp (Mumbai) provides consulting services (POS outside India u/s 13) to its own unincorporated Singapore branch (₹ 8,00,000), AND German Lufthansa Airline's Indian establishment imports flight-ops support services from its Munich Head Office WITHOUT consideration fulfilling MoCA reciprocity conditions (₹ 12,00,000); (5) A Gujarat SEZ Unit imports engineering design services for authorised SEZ operations (₹ 6,00,000); and (6) IndoBridge Traders acts as an intermediary in India facilitating direct sale of copper from Chile to a buyer in Vietnam (both goods supplier &amp; buyer outside India) maintaining all 5 specified documents for 5 years (₹ 3,00,000).</p>",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCase Scenario:\u003c/strong\u003e Solve six integrated Chapter 4 \u0026amp; IGST-only exemption questions in December 2026: (1) Royal Housing Society collects quarterly dues per flat: Property Tax paid on actuals to MCGM (₹ 3,000), MCGM Water Tax (₹ 1,000), Electricity Charges for Society\u0027s own DG diesel generator backup (₹ 2,500), Mandatory Sinking Fund under Co-operative Bye-laws (₹ 4,000), Car Parking \u0026amp; Non-Occupancy Charges (₹ 6,000); (2) OrbitNova Pvt. Ltd. (a private Indian space start-up) supplies satellite launch services to an Indian telecom client (₹ 1 crore); (3) Central Govt Ministry imports OIDAR cloud database access services from a US supplier for non-business public administration (₹ 5,00,000), AND imports non-OIDAR technical policy consulting for non-business purpose (₹ 4,00,000); (4) IndiaCorp (Mumbai) provides consulting services (POS outside India u/s 13) to its own unincorporated Singapore branch (₹ 8,00,000), AND German Lufthansa Airline\u0027s Indian establishment imports flight-ops support services from its Munich Head Office WITHOUT consideration fulfilling MoCA reciprocity conditions (₹ 12,00,000); (5) A Gujarat SEZ Unit imports engineering design services for authorised SEZ operations (₹ 6,00,000); and (6) IndoBridge Traders acts as an intermediary in India facilitating direct sale of copper from Chile to a buyer in Vietnam (both goods supplier \u0026amp; buyer outside India) maintaining all 5 specified documents for 5 years (₹ 3,00,000).\u003c/p\u003e",
         "questions":  [
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_HARD_1",
                               "chapter_name":  "Exemptions from GST",
                               "question":  "Under GST law governing Co-operative Housing Societies, which charges in item (1) remain non-taxable vs taxable?",
                               "options":  [
-                                              "Property Tax, Water Tax & Sinking Fund exempt; Parking taxable",
+                                              "Property Tax, Water Tax \u0026 Sinking Fund exempt; Parking taxable",
                                               "DG-generator electricity exempt u/e 25",
-                                              "MCGM Property/Water tax exempt; DG electricity, Sinking Fund & Parking taxable",
+                                              "MCGM Property/Water tax exempt; DG electricity, Sinking Fund \u0026 Parking taxable",
                                               "Mandatory Sinking Fund under Bye-laws exempt"
                                           ],
                               "answer":  2,
-                              "explanation":  "Per CBIC Flyer/Circular No. 109/28/2019-GST (p. 4.117): statutory MCGM Property/Water taxes collected as pure pass-through are non-taxable; however, electricity generated by Society's OWN generator, mandatory Sinking Fund, Repair Fund, Car Parking, Non-Occupancy charges, and late-payment interest ARE taxable (subject to Entry 77(c) ceiling)."
+                              "explanation":  "Per CBIC Flyer/Circular No. 109/28/2019-GST (p. 4.117): statutory MCGM Property/Water taxes collected as pure pass-through are non-taxable; however, electricity generated by Society\u0027s OWN generator, mandatory Sinking Fund, Repair Fund, Car Parking, Non-Occupancy charges, and late-payment interest ARE taxable (subject to Entry 77(c) ceiling)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_HARD_2",
                               "chapter_name":  "Exemptions from GST",
                               "question":  "Is OrbitNova Pvt. Ltd. (a PRIVATE space start-up, NOT ISRO/NSIL) eligible for satellite launch exemption on ₹ 1 crore?",
                               "options":  [
-                                              "Yes, exempt u/e 19C (covers private & public entities alike)",
+                                              "Yes, exempt u/e 19C (covers private \u0026 public entities alike)",
                                               "Exempt only for foreign satellites",
                                               "Taxable @ 5%",
                                               "No, Entry 19C covers ISRO/Antrix/NSIL only"
                                           ],
                               "answer":  0,
-                              "explanation":  "Entry 19C was widened to exempt ALL 'Satellite launch services' regardless of whether provided by ISRO/Antrix/NSIL or private sector start-ups (Example 60 in Chapter 4)."
+                              "explanation":  "Entry 19C was widened to exempt ALL \u0027Satellite launch services\u0027 regardless of whether provided by ISRO/Antrix/NSIL or private sector start-ups (Example 60 in Chapter 4)."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_HARD_3",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate Central Government Ministry's two service imports in (3) under Entry 1 of Notification No. 9/2017-IT(R):",
+                              "question":  "Evaluate Central Government Ministry\u0027s two service imports in (3) under Entry 1 of Notification No. 9/2017-IT(R):",
                               "options":  [
                                               "Both non-business Govt imports exempt",
                                               "Both taxable under RCM",
@@ -7721,25 +7721,25 @@ const pf1_21_130317 = [
                                               "Non-OIDAR consulting exempt; OIDAR import taxable"
                                           ],
                               "answer":  3,
-                              "explanation":  "Entry 1 of Notification No. 9/2017-IT(R) carries an explicit proviso: 'However, the exemption shall not apply to online information and database access or retrieval [OIDAR] services received by persons specified in entry (a) or entry (b)'."
+                              "explanation":  "Entry 1 of Notification No. 9/2017-IT(R) carries an explicit proviso: \u0027However, the exemption shall not apply to online information and database access or retrieval [OIDAR] services received by persons specified in entry (a) or entry (b)\u0027."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_HARD_4",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Examine item (4) — IndiaCorp's service to its own Singapore branch (POS outside India — ₹ 8L) and Lufthansa India's no-consideration import from Munich HQ (₹ 12L) — plus item (5) Gujarat SEZ import (₹ 6L):",
+                              "question":  "Examine item (4) — IndiaCorp\u0027s service to its own Singapore branch (POS outside India — ₹ 8L) and Lufthansa India\u0027s no-consideration import from Munich HQ (₹ 12L) — plus item (5) Gujarat SEZ import (₹ 6L):",
                               "options":  [
                                               "Lufthansa no-consideration import taxable u/s 7(1)(c)",
                                               "All three exempt under IGST exemption notifications",
                                               "Only Gujarat SEZ import exempt",
-                                              "IndiaCorp -> Singapore branch taxable IGST"
+                                              "IndiaCorp -\u003e Singapore branch taxable IGST"
                                           ],
                               "answer":  1,
-                              "explanation":  "Master-level IGST exemption synthesis! Even though IndiaCorp -> own Singapore branch fails Export u/s 2(6)(e) (Chapter 3!), Entry 4 of Notification No. 9/2017-IT(R) separately EXEMPTS supplies by an Indian establishment to its own foreign distinct establishment when POS is outside India! Likewise Entry 2 (foreign airline) & Notif 18/2017-IT(R) (SEZ import) exempt the others."
+                              "explanation":  "Master-level IGST exemption synthesis! Even though IndiaCorp -\u003e own Singapore branch fails Export u/s 2(6)(e) (Chapter 3!), Entry 4 of Notification No. 9/2017-IT(R) separately EXEMPTS supplies by an Indian establishment to its own foreign distinct establishment when POS is outside India! Likewise Entry 2 (foreign airline) \u0026 Notif 18/2017-IT(R) (SEZ import) exempt the others."
                           },
                           {
                               "question_id":  "IDT_AI_MCQ_CH04_T12_HARD_5",
                               "chapter_name":  "Exemptions from GST",
-                              "question":  "Evaluate IndoBridge Traders' offshore-to-offshore Chile->Vietnam copper intermediary commission (₹ 3,00,000) maintaining all 5 specified documents (Bill of Lading, executed contract, debit note, certificate of origin, declaration) for 5 years:",
+                              "question":  "Evaluate IndoBridge Traders\u0027 offshore-to-offshore Chile-\u003eVietnam copper intermediary commission (₹ 3,00,000) maintaining all 5 specified documents (Bill of Lading, executed contract, debit note, certificate of origin, declaration) for 5 years:",
                               "options":  [
                                               "Exempt from IGST u/e 7 of Notif 9/2017-IT(R)",
                                               "Taxable @ 18% without exemption",
@@ -7747,7 +7747,1831 @@ const pf1_21_130317 = [
                                               "Zero-rated only if paid in Euro"
                                           ],
                               "answer":  0,
-                              "explanation":  "Entry 7 of Notification No. 9/2017-IT(R) specifically exempts intermediary services where location of both supplier and recipient of goods is outside taxable territory subject to maintaining those 5 documents for 5 years (and separately note Entry 9B exempts transit cargo incl. empty containers to/from Nepal & Bhutan)."
+                              "explanation":  "Entry 7 of Notification No. 9/2017-IT(R) specifically exempts intermediary services where location of both supplier and recipient of goods is outside taxable territory subject to maintaining those 5 documents for 5 years (and separately note Entry 9B exempts transit cargo incl. empty containers to/from Nepal \u0026 Bhutan)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T1_EASY",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Definitions, IGST Extension \u0026 Goods Forward Charge (Sec 2, Sec 20 IGST, Sec 12(2), Sec 31 \u0026 Notif 66/2017-CT)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eApex Industrial Valves Ltd.\u003c/strong\u003e (a regular registered manufacturer in Pune, Maharashtra) supplies industrial valves taxable @ 18% GST under forward charge. On \u003cstrong\u003e3rd July\u003c/strong\u003e, it enters into a purchase order with \u003cstrong\u003eSahyadri Engineering Co.\u003c/strong\u003e for supply of 200 heavy-duty valves valued at ₹ 6,00,000, receiving an advance of ₹ 1,50,000 by NEFT on \u003cstrong\u003e5th July\u003c/strong\u003e (bank credit on \u003cstrong\u003e6th July\u003c/strong\u003e). The goods are removed from the Pune factory on \u003cstrong\u003e12th July\u003c/strong\u003e for transport to Nashik, and the tax invoice is issued on \u003cstrong\u003e15th July\u003c/strong\u003e. The balance payment of ₹ 4,50,000 is received on \u003cstrong\u003e22nd July\u003c/strong\u003e.\u003c/p\u003e\u003cp\u003eSeparately, Apex sends 100 precision gauges (valued at ₹ 2,00,000) to a dealer in Nagpur on \u003cstrong\u003e1st March\u003c/strong\u003e on a \u003cem\u003esale on approval for sale or return\u003c/em\u003e basis. No acceptance is communicated within the statutory period, nor are the goods returned.\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_EASY_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for the advance of ₹ 1,50,000 and balance ₹ 4,50,000 in respect of the 200 industrial valves supplied by Apex Industrial Valves Ltd.:",
+                              "options":  [
+                                              "12th July for the entire ₹ 6,00,000",
+                                              "5th July for ₹ 1,50,000 and 12th July for ₹ 4,50,000",
+                                              "15th July for the entire ₹ 6,00,000",
+                                              "6th July for ₹ 1,50,000 and 15th July for ₹ 4,50,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 12(2) read with Notification No. 66/2017-CT, regular forward-charge suppliers of goods pay GST only at the time of invoice / due date u/s 31(1) (no tax on advances). Since goods involve movement, the last date to issue invoice u/s 31(1)(a) is removal (12th July), which is earlier than actual invoice (15th July). Hence TOS for the entire ₹ 6,00,000 is 12th July."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_EASY_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What would be the time of supply for the 200 valves if the tax invoice had been issued on 10th July instead of 15th July (with removal remaining on 12th July)?",
+                              "options":  [
+                                              "12th July for the entire ₹ 6,00,000",
+                                              "10th July for the entire ₹ 6,00,000",
+                                              "5th July for ₹ 1,50,000 and 10th July for ₹ 4,50,000",
+                                              "22nd July for the balance ₹ 4,50,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Invoice issued on 10th July is before the due date of removal (12th July). Under Sec 12(2)(a), the actual date of issue of invoice (10th July) is earlier than the last date u/s 31(1) (12th July), making 10th July the TOS for the entire ₹ 6,00,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_EASY_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What is the time of supply for the 100 precision gauges sent on sale-on-approval basis on 1st March if the dealer neither accepts nor returns them?",
+                              "options":  [
+                                              "1st March",
+                                              "31st August",
+                                              "1st September",
+                                              "30th September"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 31(7), where goods sent on approval are neither accepted nor returned, invoice must be issued before or at expiry of 6 months from the date of removal (1st March + 6 months = 1st September). Thus TOS u/s 12(2)(a) is 1st September."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_EASY_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "If the Nagpur dealer communicates formal acceptance of the precision gauges on 10th June and Apex issues the tax invoice on 18th June, what is the time of supply?",
+                              "options":  [
+                                              "1st March",
+                                              "1st September",
+                                              "18th June",
+                                              "10th June"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Sec 31(7), when approval is received before 6 months, the invoice must be issued before or at the time of supply (10th June). Since actual invoice (18th June) is later than the due date u/s 31(7) (10th June), TOS is 10th June."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_EASY_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Which statement correctly reflects the statutory applicability of time of supply provisions for goods to IGST transactions?",
+                              "options":  [
+                                              "Sec 20 of IGST Act extends Sec 12 \u0026 14 mutatis mutandis",
+                                              "IGST has independent date rules excluding Sec 12",
+                                              "IGST is triggered only on bank credit of consideration",
+                                              "Notification relief on goods advance applies only to intra-State"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Section 20 of the IGST Act makes the CGST provisions relating to time and value of supply applicable mutatis mutandis to IGST, and Notification No. 2/2017-IT (parallel to 66/2017-CT) provides identical relief from tax on advances for inter-State forward-charge supplies of goods."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T1_MED",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Definitions, IGST Extension \u0026 Goods Forward Charge (Sec 2, Sec 20 IGST, Sec 12(2), Sec 31 \u0026 Notif 66/2017-CT)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eNarmada PetroGrid Ltd.\u003c/strong\u003e (Gujarat) operates an inter-State pipeline supplying natural-gas equipment and piped industrial nitrogen continuously to \u003cstrong\u003eMewar Chemicals\u003c/strong\u003e (Rajasthan) under a multi-year contract specifying issue of \u003cem\u003emonthly statements of account\u003c/em\u003e on the 5th of every following month, with payment due by the 12th. For October supplies:\u003c/p\u003e\u003cul\u003e\u003cli\u003eOctober statement of account (₹ 12,00,000) is issued on \u003cstrong\u003e5th November\u003c/strong\u003e; payment is received on \u003cstrong\u003e11th November\u003c/strong\u003e; tax invoice is issued on \u003cstrong\u003e9th November\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003eOn \u003cstrong\u003e10th November\u003c/strong\u003e, Mewar Chemicals transfers a lumpsum advance of ₹ 3,00,000 towards an upcoming special batch of nitrogen cylinders, before issuance of November\u0027s statement.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003eMeanwhile, in two other unrelated domestic transactions during November:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eShree Traders\u003c/strong\u003e (a composition taxpayer paying tax at concessional composite rate) receives ₹ 2,00,000 advance on \u003cstrong\u003e14th November\u003c/strong\u003e for trading goods removed and invoiced on \u003cstrong\u003e28th November\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eKaveri Heavy Machinery\u003c/strong\u003e sells a 5-tonne lathe machine already installed at the buyer\u0027s premises (no movement of goods): possession is transferred on \u003cstrong\u003e4th November\u003c/strong\u003e and invoice is issued on \u003cstrong\u003e7th November\u003c/strong\u003e.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_MED_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Narmada PetroGrid Ltd.\u0027s October continuous pipeline supply of ₹ 12,00,000:",
+                              "options":  [
+                                              "31st October",
+                                              "5th November",
+                                              "9th November",
+                                              "11th November"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 31(4) for continuous supply of goods involving successive statements of accounts or successive payments, the invoice must be issued before or at the time each such statement is issued or each such payment is received. Here statement is issued on 5th November (earlier than actual invoice on 9th November and payment on 11th November). Hence TOS is 5th November."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_MED_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "How is the lumpsum advance of ₹ 3,00,000 received on 10th November by Narmada PetroGrid Ltd. (a regular taxpayer) treated for GST time of supply?",
+                              "options":  [
+                                              "Taxable immediately on 10th November",
+                                              "Taxable on 5th December irrespective of invoice",
+                                              "Not taxable at receipt; taxed on subsequent due invoice date",
+                                              "Taxable only if statement exceeds ₹ 5,00,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Since Narmada PetroGrid Ltd. is a regular forward-charge supplier (not composition / specified actionable claims), Notification No. 66/2017-CT (read with parallel IGST Notification No. 2/2017-IT) shifts GST liability on advances wholly to the invoice date / last date u/s 31. Even under continuous supply of goods u/s 31(4), receipt of advance does not trigger TOS at advance receipt unless an invoice was required for a successive payment cycle under the contract."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_MED_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Shree Traders (composition dealer) in respect of the ₹ 2,00,000 advance received on 14th November:",
+                              "options":  [
+                                              "5th December",
+                                              "28th November",
+                                              "30th November",
+                                              "14th November"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Composition suppliers paying tax u/s 10 are expressly excluded from Notification No. 66/2017-CT! Therefore, normal Sec 12(2) applies to Shree Traders: earlier of invoice/due date (28th November) or date of receipt of payment (14th November) = 14th November."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_MED_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What is the time of supply for Kaveri Heavy Machinery\u0027s sale of the 5-tonne lathe machine not involving movement of goods?",
+                              "options":  [
+                                              "4th November",
+                                              "7th November",
+                                              "11th November",
+                                              "30th November"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 31(1)(b), where supply of goods does not involve movement, invoice must be issued before or at the time of delivery of goods or making available thereof to the recipient (4th November). Since actual invoice (7th November) is later, TOS u/s 12(2)(a) is 4th November."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_MED_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Under the statutory definition of \u0027recipient\u0027 for GST purposes, if a machine is delivered to a consignee on the direction of a third party paying consideration, who is the recipient?",
+                              "options":  [
+                                              "The consignee actually receiving possession",
+                                              "The person liable to pay consideration",
+                                              "Both consignee and payer jointly",
+                                              "The transporter holding the e-way bill"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 2(93)(a), where consideration is payable for the supply of goods or services, the \u0027recipient\u0027 means the person who is liable to pay that consideration."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T1_HARD",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Definitions, IGST Extension \u0026 Goods Forward Charge (Sec 2, Sec 20 IGST, Sec 12(2), Sec 31 \u0026 Notif 66/2017-CT)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eDelta PlayTech Pvt. Ltd.\u003c/strong\u003e operates a real-money digital gaming platform facilitating \u003cem\u003eonline money gaming\u003c/em\u003e (specified actionable claims taxable @ 28% GST). On \u003cstrong\u003e18th January\u003c/strong\u003e, a player deposits ₹ 50,000 into their gaming wallet on Delta\u0027s platform (credited in Delta\u0027s bank account on \u003cstrong\u003e20th January\u003c/strong\u003e; recorded in Delta\u0027s books on \u003cstrong\u003e18th January\u003c/strong\u003e). The player participates in cash tournaments on \u003cstrong\u003e25th January\u003c/strong\u003e, and Delta issues an electronic consolidated receipt/statement on \u003cstrong\u003e31st January\u003c/strong\u003e.\u003c/p\u003e\u003cp\u003eIn another division, \u003cstrong\u003eDelta Merchandising\u003c/strong\u003e (separate GSTIN under regular scheme trading branded hardware) supplies custom gaming consoles under three split transactions:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eLot A (₹ 4,00,000):\u003c/strong\u003e Removed in two trucks — Truck 1 (₹ 2,40,000) removed on \u003cstrong\u003e2nd February\u003c/strong\u003e (invoice issued on \u003cstrong\u003e5th February\u003c/strong\u003e); Truck 2 (₹ 1,60,000) removed on \u003cstrong\u003e6th February\u003c/strong\u003e (invoice issued on \u003cstrong\u003e4th February\u003c/strong\u003e).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eLot B (₹ 50,000):\u003c/strong\u003e Advance of ₹ 50,800 received on \u003cstrong\u003e1st February\u003c/strong\u003e for goods billed at ₹ 50,000, removed and invoiced on \u003cstrong\u003e10th February\u003c/strong\u003e; the excess ₹ 800 is adjusted in a subsequent invoice dated \u003cstrong\u003e2nd March\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eLot C (₹ 3,00,000):\u003c/strong\u003e Goods dispatched on \u003cstrong\u003e10th August 2025\u003c/strong\u003e on sale-on-approval basis; buyer neither returned nor approved them even after \u003cstrong\u003e10th February 2026\u003c/strong\u003e; Delta raises invoice only on \u003cstrong\u003e25th February 2026\u003c/strong\u003e.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_HARD_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Delta PlayTech Pvt. Ltd. in respect of the ₹ 50,000 online money gaming deposit:",
+                              "options":  [
+                                              "25th January",
+                                              "20th January",
+                                              "18th January",
+                                              "31st January"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Suppliers of specified actionable claims (such as online money gaming, betting, casinos, lottery, horse racing) are expressly excluded from Notification No. 66/2017-CT! Therefore, normal Sec 12(2) applies: earlier of invoice/due date (25th/31st January) or date of receipt of payment (earlier of books entry 18th Jan or bank credit 20th Jan = 18th January)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_HARD_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Under GST law, why is Delta PlayTech Pvt. Ltd. treated as the \u0027supplier\u0027 of specified actionable claims rather than only a software intermediary?",
+                              "options":  [
+                                              "Because software platforms exceed ₹ 20 lakh turnover",
+                                              "Because specified actionable claims are treated as services",
+                                              "Because bank credit occurs before invoice generation",
+                                              "The statutory definition of supplier expressly includes platform organisers"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "The proviso to Sec 2(105) expressly deems a person who organises or arranges, directly or indirectly, supply of specified actionable claims (including owning/operating a digital or electronic platform for such supply) to be the \u0027supplier\u0027 of such specified actionable claims."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_HARD_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What are the respective times of supply for Lot A Truck 1 (₹ 2,40,000) and Truck 2 (₹ 1,60,000) under Delta Merchandising?",
+                              "options":  [
+                                              "Truck 1: 2nd February; Truck 2: 4th February",
+                                              "Truck 1: 5th February; Truck 2: 6th February",
+                                              "6th February for both Truck 1 and Truck 2",
+                                              "5th February for both Truck 1 and Truck 2"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Explanation 1 to Sec 12(2), supply is deemed made to the extent covered by invoice or payment. For Truck 1, due date u/s 31(1)(a) is removal (2nd Feb) vs invoice (5th Feb) -\u003e 2nd February. For Truck 2, invoice (4th Feb) is earlier than removal (6th Feb) -\u003e 4th February."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_HARD_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Lot B (₹ 50,000 hardware supply + ₹ 800 excess paid on 1st February and adjusted in the 2nd March invoice):",
+                              "options":  [
+                                              "1st February for entire ₹ 50,800",
+                                              "10th February for ₹ 50,000 and 2nd March for ₹ 800",
+                                              "10th February for ₹ 50,000; ₹ 800 on 1st February",
+                                              "2nd March for the entire ₹ 50,800"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "For Lot B regular hardware (not excluded from Notif 66/2017-CT), the ₹ 50,000 supply has TOS on 10th February (invoice/removal). For the excess payment of ₹ 800 (which does not exceed ₹ 1,000), both Notification No. 66/2017-CT and the proviso to Sec 12(2) allow the supplier to take the subsequent invoice date (2nd March) as TOS."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T1_HARD_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What is the time of supply for Lot C dispatched on sale-on-approval on 10th August 2025 when Delta issues the invoice on 25th February 2026?",
+                              "options":  [
+                                              "10th August 2025",
+                                              "9th February 2026",
+                                              "10th February 2026",
+                                              "25th February 2026"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 31(7), 6 months from 10th August 2025 expires on 10th February 2026. Since actual invoice (25th February 2026) is issued after the statutory due date of 10th February 2026, TOS u/s 12(2)(a) is 10th February 2026."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T2_EASY",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Goods Reverse Charge, Residual \u0026 Interest/Late Fee (Sec 12(3), 12(5), 12(6))",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eKisan Agro Foods Ltd.\u003c/strong\u003e (registered in Nagpur, Maharashtra) purchases raw cotton (taxable under Reverse Charge Mechanism when supplied by an agriculturist to a registered person) and also procures cashew nuts in shell under RCM from \u003cstrong\u003eMalabar Growers Ltd.\u003c/strong\u003e (registered supplier) during May:\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eConsignment 1 (from registered supplier Malabar Growers Ltd., ₹ 5,00,000):\u003c/strong\u003e Supplier issues tax invoice on \u003cstrong\u003e12th May\u003c/strong\u003e. Kisan Agro receives the goods at its warehouse on \u003cstrong\u003e14th May\u003c/strong\u003e. Kisan Agro records the payment entry in its books on \u003cstrong\u003e18th June\u003c/strong\u003e, whereas its bank account is debited on \u003cstrong\u003e20th June\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eConsignment 2 (from registered supplier, ₹ 3,00,000):\u003c/strong\u003e Supplier issues tax invoice on \u003cstrong\u003e1st May\u003c/strong\u003e. Goods are received on \u003cstrong\u003e10th June\u003c/strong\u003e. Kisan Agro enters payment in books on \u003cstrong\u003e25th June\u003c/strong\u003e and bank debit occurs on \u003cstrong\u003e24th June\u003c/strong\u003e.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003eSeparately, Kisan Agro supplies packaged grain worth ₹ 4,00,000 to a retailer on credit due by 15th May, with a penal interest clause of ₹ 12,000 for late payment. The buyer delays and pays ₹ 4,00,000 on 10th June and finally pays the ₹ 12,000 interest on \u003cstrong\u003e28th July\u003c/strong\u003e (debit note raised on 1st July).\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_EASY_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Consignment 1 (₹ 5,00,000 under RCM on goods) in the hands of Kisan Agro Foods Ltd.:",
+                              "options":  [
+                                              "12th May",
+                                              "18th June",
+                                              "12th June",
+                                              "14th May"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Sec 12(3), TOS of goods under RCM is the earliest of: (a) receipt of goods (14th May), (b) payment date (18th June books vs 20th June bank = 18th June), or (c) 31st day from supplier\u0027s invoice (12th May + 30 days = 11th June -\u003e 12th June). Earliest is 14th May."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_EASY_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Consignment 2 (₹ 3,00,000 under RCM on goods):",
+                              "options":  [
+                                              "1st June",
+                                              "1st May",
+                                              "10th June",
+                                              "24th June"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 12(3), compare: (a) receipt of goods = 10th June; (b) payment date = earlier of 25th June (books) or 24th June (bank) = 24th June; (c) day immediately following 30 days from supplier\u0027s invoice (1st May: May has 31 days, so 30 days ends 31st May -\u003e 31st day is 1st June). Earliest is 1st June!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_EASY_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What is the time of supply for the penal interest of ₹ 12,000 collected by Kisan Agro Foods Ltd. from the defaulting retailer?",
+                              "options":  [
+                                              "15th May",
+                                              "28th July",
+                                              "1st July",
+                                              "10th June"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 12(6), the time of supply to the extent it relates to an addition in the value of supply by way of interest, late fee or penalty for delayed payment of any consideration shall be the date on which the supplier receives such addition in value (28th July)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_EASY_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Under residual time of supply provisions for goods, where time of supply cannot be determined under specific sub-sections and a periodical return is required to be filed, TOS is:",
+                              "options":  [
+                                              "Last day of the relevant financial year",
+                                              "Date of audit sign-off under the GST Act",
+                                              "Date on which periodical return has to be filed",
+                                              "Date of recipient\u0027s bank debit entry"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 12(5)(a), where a periodical return has to be filed, the residual time of supply is the date on which such return is to be filed."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_EASY_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "If, in a goods RCM transaction, none of the three primary dates (receipt, payment, 31st day) can be ascertained, what becomes the fallback time of supply?",
+                              "options":  [
+                                              "Date of supplier\u0027s original dispatch",
+                                              "Date of invoice issued by the transporter",
+                                              "Due date of GSTR-3B of the next financial year",
+                                              "Date of entry in the books of account of the recipient"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the proviso to Sec 12(3), where it is not possible to determine TOS under clauses (a), (b), or (c), the time of supply shall be the date of entry in the books of account of the recipient of supply."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T2_MED",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Goods Reverse Charge, Residual \u0026 Interest/Late Fee (Sec 12(3), 12(5), 12(6))",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eMeenakshi Spinning Mills Pvt. Ltd.\u003c/strong\u003e (Coimbatore, registered under GST) procures raw cotton (taxable under RCM) from two sources in August:\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eBatch X (₹ 8,00,000 from Farmer Co-op Ltd., a registered supplier):\u003c/strong\u003e Meenakshi pays an advance of ₹ 2,00,000 via cheque handed over and entered in books on \u003cstrong\u003e4th August\u003c/strong\u003e (debited in bank on \u003cstrong\u003e7th August\u003c/strong\u003e). Supplier issues invoice for ₹ 8,00,000 on \u003cstrong\u003e12th August\u003c/strong\u003e. Cotton reaches the mill on \u003cstrong\u003e19th August\u003c/strong\u003e, and the balance ₹ 6,00,000 is recorded in books on \u003cstrong\u003e25th September\u003c/strong\u003e (bank debit \u003cstrong\u003e23rd September\u003c/strong\u003e).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eBatch Y (₹ 2,50,000 from an unregistered individual agriculturist):\u003c/strong\u003e No supplier tax invoice exists. Cotton is received on \u003cstrong\u003e10th August\u003c/strong\u003e; Meenakshi enters purchase in books on \u003cstrong\u003e10th August\u003c/strong\u003e, issues its self-invoice on \u003cstrong\u003e18th August\u003c/strong\u003e, and pays via RTGS on \u003cstrong\u003e25th August\u003c/strong\u003e (recorded in books on \u003cstrong\u003e25th August\u003c/strong\u003e).\u003c/li\u003e\u003c/ul\u003e\u003cp\u003eOn the sales side, Meenakshi charged ₹ 25,000 late-payment interest to a garment exporter via debit note on 1st August; on 20th August, the exporter settled ₹ 15,000 and Meenakshi waived the remaining ₹ 10,000.\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_MED_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Batch X (₹ 2,00,000 advance and ₹ 6,00,000 balance) under RCM in the hands of Meenakshi Spinning Mills:",
+                              "options":  [
+                                              "4th August for ₹ 2,00,000 and 19th August for ₹ 6,00,000",
+                                              "19th August for the entire ₹ 8,00,000",
+                                              "12th September for the entire ₹ 8,00,000",
+                                              "7th August for ₹ 2,00,000 and 12th September for ₹ 6,00,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Advance tax exemption under Notification No. 66/2017-CT does not apply to reverse charge u/s 12(3). For ₹ 2,00,000 advance: payment date (earlier of 4th Aug books or 7th Aug bank = 4th Aug) precedes receipt (19th Aug) and 31st day (12th Sep) -\u003e 4th August. For balance ₹ 6,00,000: receipt of goods (19th Aug) precedes 31st day from 12th Aug invoice (12th Sep) and payment (23rd Sep) -\u003e 19th August."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_MED_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What is the time of supply for Batch Y (₹ 2,50,000 purchased from an unregistered agriculturist)?",
+                              "options":  [
+                                              "18th August",
+                                              "10th August",
+                                              "25th August",
+                                              "9th September"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 12(3) for Batch Y, receipt of goods is 10th August, self-invoice u/s 31(3)(f) \u0026 Rule 47A is issued on 18th August (well within 30 days), and payment is 25th August. Even comparing against self-invoice or 31st day, the earliest date is receipt of goods on 10th August."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_MED_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Under statutory time-limits for reverse charge procurement of goods from an unregistered supplier, within how many days from receipt of goods must the registered recipient issue a self-invoice?",
+                              "options":  [
+                                              "Within 15 days from receipt of goods",
+                                              "Within 45 days from payment date",
+                                              "Within 30 days from receipt of goods",
+                                              "Within 60 days from book entry"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 47A (read with Sec 31(3)(f)), a registered person liable to pay tax under Sec 9(3) or 9(4) for supplies from an unregistered supplier must issue an invoice within 30 days from the date of receipt of the said supply of goods or services."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_MED_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the taxable value and time of supply for the ₹ 25,000 penal interest debit note where ₹ 15,000 was collected and ₹ 10,000 waived:",
+                              "options":  [
+                                              "₹ 25,000 taxable on 1st August",
+                                              "₹ 25,000 taxable on 20th August",
+                                              "₹ 15,000 taxable on 1st August; ₹ 10,000 on 20th August",
+                                              "₹ 15,000 taxable on 20th August; ₹ 10,000 untaxed"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Sec 12(6), TOS for addition in value via interest/late fee/penalty is the date of actual receipt by the supplier. Since ₹ 15,000 was received on 20th August and ₹ 10,000 was waived (never received), only ₹ 15,000 is taxable with TOS 20th August."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_MED_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Why does GST become payable on the ₹ 2,00,000 advance paid by Meenakshi Spinning Mills for Batch X cotton under RCM even though advance tax on goods was relaxed for regular suppliers?",
+                              "options":  [
+                                              "Because advance relaxation applies only to forward charge, not RCM",
+                                              "Because cotton is a notified agricultural commodity",
+                                              "Because payment exceeded ₹ 1,00,000 threshold",
+                                              "Because cheque payment overrides invoice dates"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Notification No. 66/2017-CT applies solely to outward forward-charge supplies u/s 9(1), leaving Sec 12(3) reverse charge completely untouched. Consequently, payment of advance triggers TOS under Sec 12(3)(b)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T2_HARD",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Goods Reverse Charge, Residual \u0026 Interest/Late Fee (Sec 12(3), 12(5), 12(6))",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003eDuring departmental audit of \u003cstrong\u003eVindhya Metals Ltd.\u003c/strong\u003e (Bhopal), the following irregularities and complex events are detected for the year:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eUnrecorded Cashew Imports/RCM Lot (₹ 10,00,000):\u003c/strong\u003e Supplier \u003cem\u003eCoastal Agro Corp\u003c/em\u003e issued invoice on \u003cstrong\u003e1st October\u003c/strong\u003e. Vindhya Metals cleared goods from carrier but never logged receipt date in inward register; bank statement shows debit on \u003cstrong\u003e5th November\u003c/strong\u003e (books entry recorded only on \u003cstrong\u003e10th November\u003c/strong\u003e).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDisputed Scrap Purchase under Sec 9(3) (₹ 6,00,000 from Govt Department):\u003c/strong\u003e Allotment order (deemed document in lieu of invoice) dated \u003cstrong\u003e1st March\u003c/strong\u003e (not a leap year — Feb ended 28th). Goods lifted in two lots: ₹ 2,50,000 lifted on \u003cstrong\u003e28th March\u003c/strong\u003e and ₹ 3,50,000 lifted on \u003cstrong\u003e4th April\u003c/strong\u003e. Full payment of ₹ 6,00,000 had been paid earlier: ₹ 2,00,000 on \u003cstrong\u003e20th February\u003c/strong\u003e and ₹ 4,00,000 bank debited on \u003cstrong\u003e2nd April\u003c/strong\u003e (cheque entered in Vindhya\u0027s books on \u003cstrong\u003e30th March\u003c/strong\u003e).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eConfiscated \u0026amp; Clandestinely Cleared Goods (₹ 7,00,000):\u003c/strong\u003e During inspection, stock removed without invoice or records is adjudicated; tax of ₹ 1,26,000 is paid by challan on \u003cstrong\u003e14th December\u003c/strong\u003e after due date of the monthly return for that period (due date \u003cstrong\u003e20th November\u003c/strong\u003e). Vindhya is a regular monthly return filer.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_HARD_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for the ₹ 10,00,000 Cashew Lot from Coastal Agro Corp where inward receipt date is missing:",
+                              "options":  [
+                                              "1st October",
+                                              "1st November",
+                                              "5th November",
+                                              "10th November"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 12(3), even without receipt date (clause a), clauses (b) and (c) still apply! Payment date (b) is 5th November (bank debit earlier than 10th Nov books). 31st day from 1st October invoice (Oct has 31 days -\u003e 30 days ends 31st Oct -\u003e 31st day is 1st November). Since 1st November is earlier than 5th November, TOS is 1st November (fallback books entry is only when NONE of a/b/c can be ascertained)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_HARD_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What is the 31st-day deadline under the third limb of goods RCM for the Government scrap allotment order dated 1st March?",
+                              "options":  [
+                                              "30th March",
+                                              "31st March",
+                                              "1st April",
+                                              "2nd April"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "March has 31 days. Counting 30 days from 1st March: 2nd March to 31st March = 30 days. The date immediately following 30 days (31st day) is 1st April!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_HARD_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for the ₹ 6,00,000 Government scrap purchase (₹ 2,00,000 paid 20th Feb; Lot 1 ₹ 2,50,000 lifted 28th Mar; books entry for ₹ 4,00,000 on 30th Mar; 31st day 1st Apr):",
+                              "options":  [
+                                              "20th Feb for ₹ 2,00,000; 28th Mar for ₹ 2,50,000; 30th Mar for ₹ 1,50,000",
+                                              "20th Feb for ₹ 2,00,000 and 1st Apr for ₹ 4,00,000",
+                                              "28th Mar for ₹ 2,50,000 and 4th Apr for ₹ 3,50,000",
+                                              "20th Feb for ₹ 2,00,000; 28th Mar for ₹ 50,000; 30th Mar for ₹ 3,50,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "For ₹ 2,00,000: advance paid 20th Feb is earliest -\u003e 20th Feb. Remaining ₹ 50,000 of Lot 1 lifted on 28th Mar (earlier than 30th Mar books payment \u0026 1st Apr) -\u003e 28th Mar. Remaining ₹ 3,50,000 lifted 4th Apr vs payment books 30th Mar (earlier than 2nd Apr bank \u0026 1st Apr 31st day) -\u003e 30th March!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_HARD_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for the unaccounted clandestinely cleared goods where a monthly return had to be filed (due 20th Nov) and tax was paid on 14th Dec:",
+                              "options":  [
+                                              "20th November",
+                                              "14th December",
+                                              "30th November",
+                                              "31st March"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 12(5)(a), in residual cases where a periodical return has to be filed, the time of supply is the date on which such return is to be filed (20th November), regardless of delayed payment on 14th December (clause (b) date of payment applies only where no periodical return is required)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T2_HARD_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "If the 14th December GST payment had been demanded from an unregistered casual/one-off person having NO obligation to file any periodical return, what would be the residual time of supply?",
+                              "options":  [
+                                              "20th November",
+                                              "14th December",
+                                              "Date of detection by officer",
+                                              "30 days from adjudication order"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 12(5)(b), in any other case (where no periodical return has to be filed), the residual time of supply is the date on which GST is paid (14th December)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T3_EASY",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Services Forward Charge, Rule 47 Timelines \u0026 Printing Classification (Sec 13(2), Sec 31(2), Rule 47, Circular 11/11/2017)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eHorizon Advisory LLP\u003c/strong\u003e (a registered management consultancy in Hyderabad) renders business consulting services taxable under forward charge. Examine the dates below for three independent engagements:\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eClient A (₹ 3,00,000):\u003c/strong\u003e Services completed on \u003cstrong\u003e10th July\u003c/strong\u003e; invoice issued on \u003cstrong\u003e30th July\u003c/strong\u003e; payment received and credited on \u003cstrong\u003e12th August\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eClient B (₹ 4,00,000):\u003c/strong\u003e Services completed on \u003cstrong\u003e10th July\u003c/strong\u003e; advance of ₹ 1,00,000 received in bank on \u003cstrong\u003e5th July\u003c/strong\u003e (recorded in books on \u003cstrong\u003e6th July\u003c/strong\u003e); invoice for full ₹ 4,00,000 issued on \u003cstrong\u003e2nd August\u003c/strong\u003e; balance ₹ 3,00,000 received on \u003cstrong\u003e18th August\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eClient C (₹ 2,50,000):\u003c/strong\u003e Services completed on \u003cstrong\u003e10th July\u003c/strong\u003e; invoice delayed and issued only on \u003cstrong\u003e20th August\u003c/strong\u003e; payment received on \u003cstrong\u003e25th August\u003c/strong\u003e.\u003c/li\u003e\u003c/ul\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_EASY_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Client A (₹ 3,00,000):",
+                              "options":  [
+                                              "10th July",
+                                              "9th August",
+                                              "30th July",
+                                              "12th August"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 31(2) read with Rule 47, a service invoice must be issued within 30 days of supply (from 10th July -\u003e 9th August). Client A\u0027s invoice dated 30th July is within 30 days. Hence TOS u/s 13(2)(a) is earlier of invoice (30th July) or payment (12th Aug) = 30th July."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_EASY_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Client B (₹ 1,00,000 advance and ₹ 3,00,000 balance):",
+                              "options":  [
+                                              "2nd August for entire ₹ 4,00,000",
+                                              "10th July for entire ₹ 4,00,000",
+                                              "6th July for ₹ 1,00,000 and 18th August for ₹ 3,00,000",
+                                              "5th July for ₹ 1,00,000 and 2nd August for ₹ 3,00,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Advance tax exemption applies ONLY to goods, NOT services! Since Client B\u0027s invoice (2nd August) is within 30 days of service completion (10th July), u/s 13(2)(a): ₹ 1,00,000 advance -\u003e payment date (bank credit 5th July earlier than books 6th July) = 5th July; balance ₹ 3,00,000 -\u003e earlier of invoice (2nd Aug) or balance payment (18th Aug) = 2nd August."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_EASY_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Client C (₹ 2,50,000) where the invoice is issued on 20th August:",
+                              "options":  [
+                                              "10th July",
+                                              "9th August",
+                                              "20th August",
+                                              "25th August"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "30 days from 10th July expires on 9th August (July has 31 days: 21 days left + 9 days in Aug = 30 days). Invoice issued on 20th August is BEYOND the 30-day statutory time limit! Hence u/s 13(2)(b), TOS is earlier of date of provision of service (10th July) or receipt of payment (25th Aug) = 10th July."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_EASY_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Had Horizon Advisory LLP been an NBFC or banking company rather than a management consultancy, what would be its statutory time limit to issue invoice for Client C?",
+                              "options":  [
+                                              "15 days from provision of service",
+                                              "45 days from provision of service",
+                                              "30 days from provision of service",
+                                              "60 days from provision of service"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under the first proviso to Rule 47, where the supplier of services is an insurer, banking company, financial institution, or NBFC, the period for issuing tax invoice is 45 days (instead of 30 days) from the date of supply of service."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_EASY_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Under the excess payment option for forward-charge services, if a customer pays ₹ 10,800 against a ₹ 10,000 invoice and the excess ₹ 800 is adjusted in next month\u0027s bill, what is the TOS for the excess ₹ 800?",
+                              "options":  [
+                                              "Mandatorily the date of receipt of the ₹ 10,800 payment",
+                                              "Last day of the financial year in which payment is made",
+                                              "Optionally the date of issue of next invoice for the excess ₹ 800",
+                                              "Exempt from GST because it is below ₹ 1,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the proviso to Sec 13(2), where the supplier of taxable service receives an amount up to ₹ 1,000 in excess of the invoice amount, the supplier has the option to take the date of issue of invoice in respect of such excess amount as the time of supply (not exemption!)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T3_MED",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Services Forward Charge, Rule 47 Timelines \u0026 Printing Classification (Sec 13(2), Sec 31(2), Rule 47, Circular 11/11/2017)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSaraswati Press Pvt. Ltd.\u003c/strong\u003e (Jaipur) executes two distinct printing contracts in September (all receipts via RTGS on same day as books entry):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eContract 1 — Law Textbooks for LexPublishers (₹ 5,00,000):\u003c/strong\u003e LexPublishers owns the copyright and supplies full digital manuscript content; Saraswati supplies ink and paper and binds the books. Printing finishes on \u003cstrong\u003e2nd September\u003c/strong\u003e; advance of ₹ 1,50,000 received on \u003cstrong\u003e25th August\u003c/strong\u003e; invoice issued on \u003cstrong\u003e5th October\u003c/strong\u003e; balance ₹ 3,50,000 received on \u003cstrong\u003e12th October\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eContract 2 — Branded Corrugated Boxes with buyer\u0027s logo for SpiceMart (₹ 3,00,000):\u003c/strong\u003e SpiceMart supplies only its registered trademark artwork/design; Saraswati supplies cardboard, prints the logo, and manufactures boxes. Advance of ₹ 1,00,000 received on \u003cstrong\u003e10th September\u003c/strong\u003e; boxes removed on \u003cstrong\u003e18th September\u003c/strong\u003e; invoice issued on \u003cstrong\u003e20th September\u003c/strong\u003e; balance ₹ 2,00,000 received on \u003cstrong\u003e28th September\u003c/strong\u003e.\u003c/li\u003e\u003c/ol\u003e\u003cp\u003eSeparately, \u003cstrong\u003eSafeGuard Insurance Ltd.\u003c/strong\u003e (Mumbai Head Office) provides internal claims-processing support to its own \u003cstrong\u003eDelhi Branch\u003c/strong\u003e (distinct person) during July–September (Q2), billing and recording the cross-charge in its books on \u003cstrong\u003e10th October\u003c/strong\u003e.\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_MED_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Contract 1 (printing law textbooks with copyright content supplied by LexPublishers):",
+                              "options":  [
+                                              "5th October for entire ₹ 5,00,000",
+                                              "25th August for ₹ 1,50,000 and 5th October for ₹ 3,50,000",
+                                              "2nd September for entire ₹ 5,00,000",
+                                              "25th August for ₹ 1,50,000 and 2nd September for ₹ 3,50,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Where content belongs to the publisher and printer supplies only paper/ink for printing books, the predominant supply is printing SERVICE (not goods). 30 days from completion (2nd Sep) ends 2nd October! Invoice on 5th October is LATE! Thus u/s 13(2)(b): ₹ 1,50,000 advance -\u003e payment date 25th August; balance ₹ 3,50,000 -\u003e earlier of provision date (2nd Sep) or balance payment (12th Oct) = 2nd September!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_MED_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Contract 2 (printing buyer\u0027s logo onto branded corrugated boxes supplied to SpiceMart):",
+                              "options":  [
+                                              "18th September for the entire ₹ 3,00,000",
+                                              "10th September for ₹ 1,00,000 and 18th September for ₹ 2,00,000",
+                                              "20th September for the entire ₹ 3,00,000",
+                                              "10th September for ₹ 1,00,000 and 20th September for ₹ 2,00,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Printing of buyer\u0027s trademark/logo onto packaging envelopes, cartons, or corrugated boxes constitutes a composite supply predominantly of GOODS (because physical packaging retains primary utility, unlike literary content). Hence Sec 12(2) + Notification No. 66/2017-CT applies: no GST on the 10th Sep advance; due date u/s 31(1)(a) is removal (18th Sep) earlier than invoice (20th Sep) -\u003e TOS for entire ₹ 3,00,000 is 18th September!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_MED_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "For SafeGuard Insurance Ltd.\u0027s distinct-person supply to its Delhi Branch for Q2 (July–September), what was the statutory outer due date for issuing tax invoice?",
+                              "options":  [
+                                              "15th October",
+                                              "30th September or recording date, whichever is earlier",
+                                              "14th November (45 days from 30th September)",
+                                              "10th October regardless of quarter-end"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under the second proviso to Rule 47, insurers, banking companies, FIs, NBFCs, and telecom operators supplying services between distinct persons u/s 25 may issue invoice before or at the time the supplier records the same in his books of account OR before expiry of the quarter during which supply was made (30th September), whichever is earlier!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_MED_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Suppose an NBFC provides standalone taxable loan-processing service to an unrelated corporate borrower on 1st June, and issues the tax invoice on 12th July (41st day). When is the time of supply if payment comes on 25th July?",
+                              "options":  [
+                                              "1st June",
+                                              "16th July",
+                                              "12th July",
+                                              "25th July"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "An NBFC enjoys a 45-day invoice window (1st June + 45 days = 16th July). Issuing the invoice on 12th July is within time! Therefore u/s 13(2)(a), TOS is earlier of invoice (12th July) or payment (25th July) = 12th July."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_MED_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "If neither invoice issuance, service provision date, nor payment receipt date can be determined in a forward-charge service transaction, what is the statutory fallback time of supply?",
+                              "options":  [
+                                              "Date of invoice demand raised by proper officer",
+                                              "Date of supplier\u0027s annual financial closing",
+                                              "Last day of the calendar quarter of negotiation",
+                                              "Date recipient shows receipt of services in his books of account"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Sec 13(2)(c), where TOS cannot be determined under clause (a) or (b), it shall be the date on which the recipient shows the receipt of services in his books of account."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T3_HARD",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Services Forward Charge, Rule 47 Timelines \u0026 Printing Classification (Sec 13(2), Sec 31(2), Rule 47, Circular 11/11/2017)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eZenith TelBank Ltd.\u003c/strong\u003e (a registered scheduled commercial bank headquartered in Mumbai) provides financial and treasury services across multiple legs in the same quarter:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eCorporate Syndication Fee (unrelated client, ₹ 15,00,000):\u003c/strong\u003e Loan syndication service completed on \u003cstrong\u003e10th April\u003c/strong\u003e. Bank collects an upfront processing advance of ₹ 5,00,000 entered in bank\u0027s books on \u003cstrong\u003e29th March\u003c/strong\u003e (instrument cleared in bank account on \u003cstrong\u003e31st March\u003c/strong\u003e). Tax invoice is issued on \u003cstrong\u003e24th May\u003c/strong\u003e. Balance ₹ 10,00,000 is received on \u003cstrong\u003e30th May\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eTreasury Advisory to own Chennai Branch (distinct person, ₹ 6,00,000):\u003c/strong\u003e Service rendered and completed on \u003cstrong\u003e25th June\u003c/strong\u003e; recorded by Mumbai HO in its books on \u003cstrong\u003e25th June\u003c/strong\u003e, but cross-charge invoice issued only on \u003cstrong\u003e4th July\u003c/strong\u003e (no payment entry).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eBespoke Financial Year-Book Printing (supplied to Zenith Bank by PrintArt Press):\u003c/strong\u003e Zenith Bank supplies proprietary economic text/manuscripts; PrintArt Press supplies specialised archival paper, prints and delivers 5,000 copies on \u003cstrong\u003e1st May\u003c/strong\u003e, raising invoice on \u003cstrong\u003e5th June\u003c/strong\u003e; bank pays on \u003cstrong\u003e12th June\u003c/strong\u003e.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_HARD_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Evaluate whether Zenith TelBank\u0027s invoice dated 24th May for the 10th April loan syndication service is within the statutory time limit:",
+                              "options":  [
+                                              "Within time, because 45 days expires on 25th May",
+                                              "Late, because 30 days expired on 10th May",
+                                              "Late, because 45 days expired on 24th May and quarter closed",
+                                              "Within time, because banking invoices get 60 days"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Banking companies get 45 days u/r 47 proviso. Counting from 10th April: 20 days left in April + 25 days in May = 45 days, ending 25th May. Thus the invoice issued on 24th May IS within time!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_HARD_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Zenith TelBank\u0027s ₹ 15,00,000 Corporate Syndication Fee (₹ 5,00,000 advance + ₹ 10,00,000 balance):",
+                              "options":  [
+                                              "31st March for ₹ 5,00,000 and 24th May for ₹ 10,00,000",
+                                              "29th March for ₹ 5,00,000 and 24th May for ₹ 10,00,000",
+                                              "24th May for the entire ₹ 15,00,000",
+                                              "29th March for ₹ 5,00,000 and 10th April for ₹ 10,00,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Since invoice (24th May) is within 45 days, Sec 13(2)(a) applies. For the ₹ 5,00,000 advance, payment receipt date is earlier of books entry (29th March) or bank credit (31st March) = 29th March. For balance ₹ 10,00,000, earlier of invoice (24th May) or payment (30th May) = 24th May."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_HARD_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What is the due date of invoice and consequential time of supply for Treasury Advisory rendered by Mumbai HO to its Chennai Branch?",
+                              "options":  [
+                                              "30th June",
+                                              "4th July",
+                                              "25th June",
+                                              "14th August (45 days from 30th June)"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the second proviso to Rule 47, for distinct-person supplies of a bank, invoice must be issued before or at the time supplier records the same in its books (25th June) OR before expiry of the quarter (30th June). Recording occurred on 25th June, making 25th June the statutory due date. Since the actual invoice (4th July) is late, TOS u/s 13(2)(b) is the date of provision of service (25th June)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_HARD_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "For PrintArt Press\u0027s bespoke financial year-book printing (content owned by Zenith Bank), what is the time of supply?",
+                              "options":  [
+                                              "12th June",
+                                              "31st May",
+                                              "5th June",
+                                              "1st May"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "PrintArt Press is a general commercial printer (not an NBFC/bank), so its invoice window u/r 47 is 30 days, NOT 45 days! Printing proprietary content owned by the client constitutes supply of printing SERVICE. 30 days from 1st May (31-day month) expires on 31st May. Invoice on 5th June is LATE, shifting TOS u/s 13(2)(b) to earlier of provision (1st May) or payment (12th June) = 1st May!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T3_HARD_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "If PrintArt Press had instead supplied plain blank letterheads carrying only Zenith Bank\u0027s name and logo (value ₹ 5,00,000) under the identical May–June dates, when would the time of supply arise?",
+                              "options":  [
+                                              "1st May",
+                                              "31st May",
+                                              "5th June",
+                                              "12th June"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Blank letterheads carrying buyer\u0027s logo are composite supply predominantly of GOODS u/s 12(2) + Notif 66/2017-CT. Due date u/s 31(1)(a) is date of removal/delivery (1st May), which is earlier than actual invoice (5th June). Hence TOS is still 1st May (though legally driven by Sec 12(2) \u0026 31(1)(a) instead of late-invoice Sec 13(2)(b))!"
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T4_EASY",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Continuous Supply of Services, Cessation \u0026 NHAI HAM Model (Sec 2(33), Sec 13(2), Sec 31(5)/(6), Circular 221/15/2024)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSkyline Infrabuild Ltd.\u003c/strong\u003e enters into three distinct commercial building construction/maintenance contracts exceeding 12 months:\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eContract P (Ascertainable monthly due date):\u003c/strong\u003e Contract specifies fixed monthly payment of ₹ 2,00,000 due on the \u003cstrong\u003e10th of each month\u003c/strong\u003e. For September, invoice is issued on \u003cstrong\u003e12th September\u003c/strong\u003e and payment is credited on \u003cstrong\u003e15th September\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eContract Q (Unascertainable payment date):\u003c/strong\u003e No fixed due date is mentioned in the contract; billing follows ad-hoc fund releases. Skyline receives ₹ 3,00,000 via NEFT on \u003cstrong\u003e18th September\u003c/strong\u003e and issues the tax invoice on \u003cstrong\u003e22nd September\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eContract R (Milestone-linked):\u003c/strong\u003e Stage 1 completion of foundation (₹ 10,00,000 payable) is certified on \u003cstrong\u003e20th September\u003c/strong\u003e; invoice is issued on \u003cstrong\u003e19th September\u003c/strong\u003e and payment is received on \u003cstrong\u003e28th September\u003c/strong\u003e.\u003c/li\u003e\u003c/ul\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_EASY_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Under GST law, a supply of services qualifies as \u0027continuous supply of services\u0027 only if provided continuously or on a recurrent basis under a contract for a period exceeding:",
+                              "options":  [
+                                              "1 month with lump-sum consideration",
+                                              "3 months with periodic payment obligations",
+                                              "6 months with mandatory milestones",
+                                              "12 months with government entities"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 2(33), \u0027continuous supply of services\u0027 means a supply of services provided continuously or on recurrent basis, under a contract, for a period exceeding 3 months with periodic payment obligations (and includes notified services)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_EASY_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for September instalment of ₹ 2,00,000 under Contract P:",
+                              "options":  [
+                                              "15th September",
+                                              "12th September",
+                                              "10th September",
+                                              "30th September"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 31(5)(a), where due date of payment is ascertainable from the contract (10th Sep), invoice must be issued on or before 10th Sep. Since actual invoice (12th Sep) is late, TOS u/s 13(2)(b) is earlier of deemed provision date / due date (10th Sep) or payment (15th Sep) = 10th September."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_EASY_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for the ₹ 3,00,000 receipt under Contract Q (due date not ascertainable):",
+                              "options":  [
+                                              "10th October",
+                                              "22nd September",
+                                              "30th September",
+                                              "18th September"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Sec 31(5)(b), where due date of payment is not ascertainable from the contract, invoice must be issued before or at the time supplier receives payment (18th Sep). Both due-date violation and payment receipt point to 18th September."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_EASY_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Stage 1 (₹ 10,00,000) under milestone-linked Contract R:",
+                              "options":  [
+                                              "19th September",
+                                              "20th September",
+                                              "28th September",
+                                              "19th October"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 31(5)(c), where payment is linked to completion of an event (20th Sep), invoice must be issued on or before 20th Sep. Here invoice is issued on 19th Sep (within statutory time!). Thus TOS u/s 13(2)(a) is earlier of invoice (19th Sep) or payment (28th Sep) = 19th September."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_EASY_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What happens to the invoice requirement if a commercial building service contract is mutually terminated midway before full completion?",
+                              "options":  [
+                                              "No invoice may be issued at all until full completion",
+                                              "Invoice must be issued at cessation to the extent of service already supplied",
+                                              "Supplier gets 90 extra days to raise consolidated credit note",
+                                              "Earlier advances stand automatically exempt from GST"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 31(6), in a case where supply of services ceases under a contract before completion of the supply, the invoice shall be issued at the time when the supply ceases, and such invoice shall be issued to the extent of the supply made before such cessation."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T4_MED",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Continuous Supply of Services, Cessation \u0026 NHAI HAM Model (Sec 2(33), Sec 13(2), Sec 31(5)/(6), Circular 221/15/2024)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSankalp Developers Ltd.\u003c/strong\u003e constructs a multi-storey commercial complex for \u003cstrong\u003eVogue Retail Ltd.\u003c/strong\u003e (total contract ₹ 1,20,00,000) under a 24-month milestone contract with no credit period beyond milestone certification:\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eMilestone 1 (25% progress, ₹ 30,00,000):\u003c/strong\u003e Completed and certified on \u003cstrong\u003e15th April\u003c/strong\u003e; invoice issued on \u003cstrong\u003e12th April\u003c/strong\u003e; payment received on \u003cstrong\u003e25th April\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMilestone 2 (50% progress, ₹ 30,00,000):\u003c/strong\u003e Completed on \u003cstrong\u003e20th July\u003c/strong\u003e; invoice issued on \u003cstrong\u003e30th July\u003c/strong\u003e; payment received on \u003cstrong\u003e2nd August\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003ePremature Termination:\u003c/strong\u003e On \u003cstrong\u003e10th October\u003c/strong\u003e (when overall work reached 62%, leaving a further unbilled portion worth ₹ 14,40,000 over Milestone 2), both parties sign a cessation deed terminating the contract; Sankalp issues final invoice on \u003cstrong\u003e10th October\u003c/strong\u003e for ₹ 14,40,000 and receives payment on \u003cstrong\u003e18th October\u003c/strong\u003e.\u003c/li\u003e\u003c/ul\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_MED_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Milestone 1 (₹ 30,00,000):",
+                              "options":  [
+                                              "25th April",
+                                              "15th April",
+                                              "12th April",
+                                              "12th May"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 31(5)(c), due date for invoice is on or before event completion (15th April). Since invoice was issued on 12th April (on or before 15th April), TOS u/s 13(2)(a) is earlier of invoice (12th April) or payment (25th April) = 12th April."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_MED_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Milestone 2 (₹ 30,00,000) where invoice is issued on 30th July:",
+                              "options":  [
+                                              "19th August",
+                                              "30th July",
+                                              "2nd August",
+                                              "20th July"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Trap alert! Under continuous supply of services u/s 31(5)(c), the general 30-day Rule 47 grace period does NOT apply! The statutory due date is on or before milestone completion (20th July). Since invoice on 30th July is AFTER 20th July, it is not within Sec 31 time; TOS shifts u/s 13(2)(b) to earlier of completion/provision (20th July) or payment (2nd Aug) = 20th July!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_MED_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for the unbilled ₹ 14,40,000 completed up to premature contract termination on 10th October:",
+                              "options":  [
+                                              "10th October",
+                                              "20th July",
+                                              "18th October",
+                                              "9th November"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 31(6), upon cessation before completion, invoice must be issued at the time of cessation (10th October) for work supplied up to cessation (₹ 14,40,000). Invoice is timely on 10th Oct, earlier than payment (18th Oct) -\u003e TOS is 10th October."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_MED_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Why does Milestone 2 NOT receive the 30-day post-completion invoicing grace period even though it is a construction service?",
+                              "options":  [
+                                              "Because construction contracts above ₹ 1 crore forfeit 30-day relief",
+                                              "Because continuous supply has its own mandatory due dates overriding the general 30-day rule",
+                                              "Because Vogue Retail Ltd. is a registered corporate recipient",
+                                              "Standard 30-day invoicing rule applies strictly to banks and telecom entities"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Sec 31(2) read with Rule 47 (30-day window) governs standalone service supplies, whereas Sec 31(5) specifically dictates stricter invoice dates (\u0027on or before due date / receipt / event completion\u0027) for continuous supply of services u/s 2(33)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_MED_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What if Milestone 2 payment of ₹ 30,00,000 had been received in advance on 5th July (with completion on 20th July and invoice on 30th July)?",
+                              "options":  [
+                                              "30th July",
+                                              "20th July",
+                                              "5th July",
+                                              "19th August"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 13(2)(b) (late invoice on 30th July), TOS is earlier of date of provision (20th July) or date of receipt of payment (5th July) = 5th July."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T4_HARD",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Continuous Supply of Services, Cessation \u0026 NHAI HAM Model (Sec 2(33), Sec 13(2), Sec 31(5)/(6), Circular 221/15/2024)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eDeccan Highway Concessionaire Pvt. Ltd.\u003c/strong\u003e (SPV) signs a Hybrid Annuity Mode (HAM) concession agreement with \u003cstrong\u003eNHAI\u003c/strong\u003e for designing, building, financing, operating, and transferring a 60 km expressway (2-year construction + 15-year O\u0026amp;M under a single indivisible DBOT contract). 40% of bid project cost is paid during construction across 5 milestones, and the remaining 60% + interest is payable in 30 semi-annual annuities over 15 years.\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eConstruction Milestone 3 (₹ 40,00,00,000):\u003c/strong\u003e Contractually payable upon completion certified on \u003cstrong\u003e10th May\u003c/strong\u003e; SPV issues tax invoice on \u003cstrong\u003e8th May\u003c/strong\u003e; NHAI releases payment on \u003cstrong\u003e22nd May\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSemi-Annual Annuity No. 4 (Principal ₹ 12,00,00,000 + Annuity Interest ₹ 2,40,00,000):\u003c/strong\u003e Contract specifies fixed due date of payment as \u003cstrong\u003e15th November\u003c/strong\u003e. SPV delays invoicing and raises invoice on \u003cstrong\u003e25th November\u003c/strong\u003e; NHAI credits funds on \u003cstrong\u003e2nd December\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSemi-Annual Annuity No. 5 (Principal ₹ 12,00,00,000 + Annuity Interest ₹ 2,20,00,000):\u003c/strong\u003e Contract specifies fixed due date as \u003cstrong\u003e15th May\u003c/strong\u003e. SPV raises invoice on \u003cstrong\u003e12th May\u003c/strong\u003e, but NHAI pays early advance on \u003cstrong\u003e28th April\u003c/strong\u003e.\u003c/li\u003e\u003c/ul\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_HARD_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "How is the 17-year HAM DBOT concession contract (construction + O\u0026M) classified for determining time of supply of annuities?",
+                              "options":  [
+                                              "Separate construction goods contract plus exempt O\u0026M service",
+                                              "Standalone works contract billed only at end of 17 years",
+                                              "Financial lease exempt as interest on loan",
+                                              "Single indivisible continuous supply of services"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "As clarified regarding HAM contracts, the construction and O\u0026M obligation under a single indivisible concession contract exceeding 3 months with periodic annuity payments constitutes a \u0027continuous supply of services\u0027 u/s 2(33) governed by Sec 13(2) read with Sec 31(5)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_HARD_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Construction Milestone 3 (₹ 40 crore):",
+                              "options":  [
+                                              "8th May",
+                                              "10th May",
+                                              "22nd May",
+                                              "9th June"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Invoice on 8th May was issued on or before milestone completion date (10th May) u/s 31(5)(c). Therefore, TOS u/s 13(2)(a) is earlier of invoice (8th May) or payment (22nd May) = 8th May."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_HARD_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and taxable value for Semi-Annual Annuity No. 4 (contractual due date 15th Nov; invoice 25th Nov; payment 2nd Dec):",
+                              "options":  [
+                                              "25th November for ₹ 12,00,00,000 only",
+                                              "15th November for ₹ 14,40,00,000 (Principal + Interest)",
+                                              "2nd December for ₹ 14,40,00,000 (Principal + Interest)",
+                                              "15th November for ₹ 12,00,00,000 and 2nd December for ₹ 2,40,00,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Two key HAM rules: (1) Under Sec 15(2)(d) as clarified for HAM annuities, the interest component paid along with instalments is includible in taxable value (₹ 12Cr + ₹ 2.4Cr = ₹ 14.4Cr). (2) Because invoice (25th Nov) was NOT issued on/before contractual due date (15th Nov) u/s 31(5)(a), TOS u/s 13(2)(b) is earlier of deemed date of provision (= contractual due date, 15th Nov) or payment (2nd Dec) = 15th November!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_HARD_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Semi-Annual Annuity No. 5 (contractual due date 15th May; invoice 12th May; payment 28th April):",
+                              "options":  [
+                                              "15th May",
+                                              "12th May",
+                                              "28th April",
+                                              "11th June"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Invoice (12th May) is on/before due date (15th May), so Sec 13(2)(a) applies: earlier of invoice (12th May) or receipt of payment (28th April) = 28th April."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T4_HARD_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "In HAM projects where NHAI specifies no pre-fixed instalment calendar and annuities become payable only upon certification of each O\u0026M inspection event, which statutory due-date limb triggers invoice timing?",
+                              "options":  [
+                                              "Actual receipt of payment only",
+                                              "Date of SPV incorporation",
+                                              "30 days after end of O\u0026M quarter",
+                                              "Completion of the specified O\u0026M event"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Sec 31(5)(c), if payment is linked to completion of an event (O\u0026M milestone certification) rather than a calendar due date, invoice must be issued on or before the date of completion of that event."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T5_EASY",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Services Reverse Charge, Self-Invoicing \u0026 Spectrum Allocation (Sec 13(3), Sec 31(3)(f), Rule 47A, Circular 222/16/2024)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSovereign Logistics Ltd.\u003c/strong\u003e (a registered body corporate in Mumbai) receives three services taxable under Reverse Charge Mechanism:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eLegal Advisory from Advocate Mr. Deshmukh (registered in Pune, ₹ 2,00,000):\u003c/strong\u003e Invoice issued by advocate on \u003cstrong\u003e5th June\u003c/strong\u003e; service received on \u003cstrong\u003e3rd June\u003c/strong\u003e; Sovereign Logistics records payment in books on \u003cstrong\u003e14th August\u003c/strong\u003e (bank account debited on \u003cstrong\u003e16th August\u003c/strong\u003e).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eGTA Freight Service from M/s SpeedWay Cargo (registered GTA not opting for FCM, ₹ 1,20,000):\u003c/strong\u003e Consignment note issued on \u003cstrong\u003e10th July\u003c/strong\u003e; service completed on \u003cstrong\u003e12th July\u003c/strong\u003e; advance of ₹ 40,000 debited in Sovereign\u0027s bank on \u003cstrong\u003e2nd July\u003c/strong\u003e (books entry \u003cstrong\u003e3rd July\u003c/strong\u003e) and balance ₹ 80,000 paid on \u003cstrong\u003e25th July\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSponsorship Service from an unregistered local Sports Club (₹ 3,00,000):\u003c/strong\u003e Service received on \u003cstrong\u003e1st August\u003c/strong\u003e; Sovereign Logistics raises self-invoice on \u003cstrong\u003e20th August\u003c/strong\u003e; payment debited in bank on \u003cstrong\u003e5th September\u003c/strong\u003e (books entry \u003cstrong\u003e6th September\u003c/strong\u003e).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_EASY_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Advocate Mr. Deshmukh\u0027s registered legal service (₹ 2,00,000) under RCM:",
+                              "options":  [
+                                              "5th August",
+                                              "5th June",
+                                              "3rd June",
+                                              "14th August"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 13(3)(a)/(b) for RCM services from a registered supplier required to issue invoice: TOS is earlier of payment date (earlier of 14th Aug books or 16th Aug bank = 14th Aug) OR 61st day from supplier\u0027s invoice (5th June: June has 25 days left + July 31 days = 56 days -\u003e 4th August is 60th day -\u003e 61st day is 5th August). Earliest is 5th August."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_EASY_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for SpeedWay Cargo\u0027s GTA service (₹ 40,000 advance and ₹ 80,000 balance) under RCM:",
+                              "options":  [
+                                              "10th July for the entire ₹ 1,20,000",
+                                              "2nd July for ₹ 40,000 and 25th July for ₹ 80,000",
+                                              "3rd July for ₹ 40,000 and 9th September for ₹ 80,000",
+                                              "9th September for the entire ₹ 1,20,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 13(3), compare payment date vs 61st day from invoice/document (10th July + 60 days = 8th Sep -\u003e 61st day is 9th Sep). For ₹ 40,000 advance: earlier of bank debit (2nd July) and books (3rd July) = 2nd July (precedes 9th Sep). For ₹ 80,000 balance: payment (25th July) precedes 61st day (9th Sep). Hence 2nd July for ₹ 40,000 and 25th July for ₹ 80,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_EASY_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for sponsorship service received from the unregistered Sports Club (₹ 3,00,000):",
+                              "options":  [
+                                              "1st August",
+                                              "31st August",
+                                              "20th August",
+                                              "5th September"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Where services are received under RCM from an unregistered supplier, the recipient must issue a self-invoice within 30 days of receipt (1st Aug + 30 days = 31st Aug; issued on 20th Aug). Under Sec 13(3)(c), TOS is earlier of payment date (5th Sep) or date of issue of invoice by recipient (20th Aug) = 20th August (NOT 61st day!)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_EASY_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Within what period must a registered recipient liable under reverse charge issue a self-invoice when procuring taxable services from an unregistered supplier?",
+                              "options":  [
+                                              "15 days from date of service receipt",
+                                              "60 days from date of contract",
+                                              "45 days from date of payment",
+                                              "30 days from date of service receipt"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Rule 47A mandates that a registered recipient liable u/s 9(3) or 9(4) for supplies from an unregistered supplier must issue an invoice u/s 31(3)(f) within 30 days from the date of receipt of the said goods or services."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_EASY_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Which date rule applies to registered domestic RCM services as compared to registered RCM goods regarding the statutory waiting period from supplier\u0027s invoice?",
+                              "options":  [
+                                              "61st day for services; 31st day for goods",
+                                              "31st day for services; 61st day for goods",
+                                              "45th day for services; 30th day for goods",
+                                              "30th day for both goods and services"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "For registered-supplier RCM, Sec 13(3)(b) triggers TOS on the day immediately following 60 days (61st day) for services, whereas Sec 12(3)(c) triggers TOS on the day immediately following 30 days (31st day) for goods."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T5_MED",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Services Reverse Charge, Self-Invoicing \u0026 Spectrum Allocation (Sec 13(3), Sec 31(3)(f), Rule 47A, Circular 222/16/2024)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eKiran Precision Engineers Ltd.\u003c/strong\u003e (registered in Bengaluru) engages two unrelated foreign/domestic vendors for services taxable under Reverse Charge:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eImport of Architectural Design from Atelier Nord GmbH (Germany — NOT an associated enterprise; unregistered in India):\u003c/strong\u003e Value ₹ 9,00,000. Services are received on \u003cstrong\u003e13th August\u003c/strong\u003e. Kiran Precision issues self-invoice on \u003cstrong\u003e28th August\u003c/strong\u003e, enters the transaction in books on \u003cstrong\u003e15th August\u003c/strong\u003e, records payment voucher on \u003cstrong\u003e22nd September\u003c/strong\u003e, and remits USD through bank (debited \u003cstrong\u003e27th August\u003c/strong\u003e).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCommercial Renting from unregistered landlord Mr. Kulkarni (₹ 1,50,000):\u003c/strong\u003e Month of September service completed on \u003cstrong\u003e30th September\u003c/strong\u003e; Kiran Precision issues self-invoice on \u003cstrong\u003e22nd October\u003c/strong\u003e and pays rent via NEFT on \u003cstrong\u003e10th October\u003c/strong\u003e (books entry \u003cstrong\u003e12th October\u003c/strong\u003e).\u003c/li\u003e\u003c/ol\u003e\u003cp\u003eMeanwhile, \u003cstrong\u003eAirtel-X Telecom Ltd.\u003c/strong\u003e is allotted 5G radio spectrum by Department of Telecommunications (DoT) for ₹ 500 crore payable either fully upfront or in 20 equal annual deferred instalments due on 1st October every year (for Year 1, due 1st October, paid 4th October; for Year 2, due 1st October, paid early on 25th September).\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_MED_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for import of architectural design services from unrelated foreign supplier Atelier Nord GmbH (Germany):",
+                              "options":  [
+                                              "13th August",
+                                              "27th August",
+                                              "15th August",
+                                              "28th August"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Atelier Nord is NOT an associated enterprise, and being outside India is unregistered in India. Hence self-invoicing u/s 31(3)(f) \u0026 Rule 47A applies (self-invoice raised 28th Aug within 30 days of 13th Aug receipt). Under Sec 13(3)(c), compare payment date (earlier of bank debit 27th Aug and books payment 22nd Sep = 27th Aug) OR self-invoice date (28th Aug) -\u003e earlier is 27th August! (Book entry of receipt on 15th Aug is NOT payment)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_MED_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What if Kiran Precision had remitted the foreign fee to Atelier Nord only on 29th September (bank debit and books both on 29th September), leaving self-invoice on 28th August?",
+                              "options":  [
+                                              "13th August",
+                                              "29th September",
+                                              "28th August",
+                                              "13th October"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "With payment on 29th September and self-invoice issued by recipient on 28th August (within 30 days of 13th Aug receipt), Sec 13(3)(c) picks the earlier of payment (29th Sep) or self-invoice by recipient (28th Aug) = 28th August! The 61st-day clause does NOT apply to unregistered suppliers."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_MED_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for September commercial renting from unregistered landlord Mr. Kulkarni:",
+                              "options":  [
+                                              "30th September",
+                                              "22nd October",
+                                              "12th October",
+                                              "10th October"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Renting of immovable property (commercial) by an unregistered person to a registered person is taxable under RCM u/s 9(3). Self-invoice issued on 22nd Oct (within 30 days of 30th Sep), while payment occurred on 10th Oct (bank debit earlier than 12th Oct books). Earlier u/s 13(3)(a)/(c) is 10th October."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_MED_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply under RCM for Airtel-X Telecom Ltd.\u0027s deferred spectrum instalments (Year 1 paid 4th Oct; Year 2 paid 25th Sep; both due 1st Oct):",
+                              "options":  [
+                                              "Year 1 on 1st October; Year 2 on 25th September",
+                                              "Full ₹ 500 crore taxable on date of spectrum grant",
+                                              "Year 1 on 4th October; Year 2 on 1st October",
+                                              "61st day from DoT demand note for each year"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Deferred spectrum allocation with ascertainable annual instalments constitutes a continuous supply of services u/s 2(33) r/w Sec 31(5)(a), where RCM GST liability arises as and when payments are DUE or MADE, whichever is earlier! Thus Year 1 due 1st Oct (paid 4th Oct) -\u003e 1st Oct; Year 2 paid 25th Sep (due 1st Oct) -\u003e 25th September."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_MED_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Why does DoT NOT pay GST directly on spectrum allocation fees, leaving telecom operators to apply RCM continuous-supply rules?",
+                              "options":  [
+                                              "Central Government services above ₹ 10 lakh use RCM",
+                                              "Services by Government to a business entity attract RCM generally",
+                                              "Telecom spectrum is treated as goods under reverse charge",
+                                              "Unregistered DoT units cannot generate e-invoices"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Services supplied by the Central/State Government or local authority to a business entity (excluding specified exceptions like renting or speed post/vessel/transport) are taxable under Reverse Charge u/s 9(3) in the hands of the business recipient (telecom operator)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T5_HARD",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Services Reverse Charge, Self-Invoicing \u0026 Spectrum Allocation (Sec 13(3), Sec 31(3)(f), Rule 47A, Circular 222/16/2024)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eWaveLink Mobile Services Ltd.\u003c/strong\u003e (a registered telecom company) has the following complex RCM events during FY 2026-27:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eSpectrum Auction Upfront + Deferred Package:\u003c/strong\u003e DoT allocates frequency spectrum vide allotment letter dated \u003cstrong\u003e1st May\u003c/strong\u003e. WaveLink pays an upfront commitment tranche of ₹ 100 crore due on \u003cstrong\u003e10th May\u003c/strong\u003e (paid on \u003cstrong\u003e14th May\u003c/strong\u003e). Balance ₹ 400 crore is split into equal annual deferred instalments due on \u003cstrong\u003e1st May\u003c/strong\u003e each subsequent year; WaveLink pays the 1st annual instalment (along with statutory deferred-payment interest ₹ 8 crore) on \u003cstrong\u003e29th April\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eImport of Network Security Audit from CyberShield LLC (Singapore — non-AE, unregistered in India):\u003c/strong\u003e Audit completed \u0026amp; report received on \u003cstrong\u003e1st July\u003c/strong\u003e. WaveLink forgets to raise self-invoice within 30 days and raises self-invoice belatedly on \u003cstrong\u003e12th August\u003c/strong\u003e; Wire transfer debited in WaveLink\u0027s bank on \u003cstrong\u003e18th August\u003c/strong\u003e (recorded in books on \u003cstrong\u003e19th August\u003c/strong\u003e).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eLegal Representation from M/s LexJuris Associates (registered partnership firm of advocates in Delhi, ₹ 5,00,000):\u003c/strong\u003e Firm raises invoice on \u003cstrong\u003e31st December\u003c/strong\u003e. WaveLink enters invoice in accounts on \u003cstrong\u003e5th January\u003c/strong\u003e and makes payment via RTGS on \u003cstrong\u003e10th March\u003c/strong\u003e.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_HARD_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply under RCM for WaveLink\u0027s ₹ 100 crore upfront spectrum tranche (allotment 1st May; due 10th May; paid 14th May):",
+                              "options":  [
+                                              "1st May",
+                                              "14th May",
+                                              "10th May",
+                                              "1st July (61st day from 1st May)"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Where spectrum operator opts for upfront payment (due 10th May, paid 14th May), RCM GST liability arises when the upfront payment is MADE or DUE, whichever is earlier -\u003e 10th May!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_HARD_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What is the time of supply for WaveLink\u0027s 1st deferred annual instalment + deferred interest paid on 29th April (due date 1st May)?",
+                              "options":  [
+                                              "29th April for principal; 1st May for interest",
+                                              "1st May",
+                                              "30th June",
+                                              "29th April"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Since periodic payment is actually made on 29th April BEFORE the due date of 1st May, RCM GST liability on deferred spectrum continuous supply arises when payment is due or made, whichever is earlier = 29th April."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_HARD_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for the CyberShield LLC (Singapore non-AE) import where self-invoice was belatedly raised on 12th August and payment debited 18th August:",
+                              "options":  [
+                                              "12th August",
+                                              "31st July",
+                                              "1st July",
+                                              "18th August"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 13(3)(c), where invoice is required to be issued by recipient u/s 31(3)(f), TOS is strictly the earlier of date of payment (18th Aug) OR date of issue of invoice by the recipient (12th Aug) = 12th August! (Delayed self-invoicing beyond 30-day Rule 47A deadline i.e. 31st July triggers procedural penalty, while Sec 13(3)(c) still points to actual self-invoice date when earlier than payment)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_HARD_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for LexJuris Associates\u0027 registered advocate invoice dated 31st December (61st-day computation across Jan–Feb non-leap year):",
+                              "options":  [
+                                              "5th January",
+                                              "2nd March",
+                                              "1st March",
+                                              "10th March"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Count 60 days from 31st December (non-leap year): January = 31 days + February = 28 days = 59 days + 1st March = 60th day! Thus the day immediately following 60 days (61st day) is 2nd March! Payment on 10th March is later. Hence TOS is 2nd March."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T5_HARD_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Suppose Government grants other natural-resource mining rights (not spectrum) to a private company against periodic fixed annual royalty payments under RCM. Which timing principle governs?",
+                              "options":  [
+                                              "61st day from mining lease deed only",
+                                              "Bank credit date of mineral sale proceeds",
+                                              "Due date or payment date, whichever earlier",
+                                              "End of mining lease tenure"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "The natural-resource allocation principle treats assignment of right to use spectrum and other natural resources granted by Government against deferred periodic payments as continuous supply u/s 2(33) r/w Sec 31(5)(a), taxable under RCM on payment due date or payment date, whichever is earlier."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T6_EASY",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Associated Enterprises Import, Residual Services \u0026 Interest/Late Fee (Sec 2(12), Sec 13(3) Provisos, Sec 13(5), Sec 13(6))",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eKothari Industrial Group Ltd.\u003c/strong\u003e (Mumbai, registered under GST) holds \u003cstrong\u003e51% equity shares and voting power\u003c/strong\u003e in \u003cstrong\u003eWilson Global Consulting Inc.\u003c/strong\u003e (USA — an Associated Enterprise located outside India). During Q3:\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eTransaction 1 (IT Software Licensing Support from Wilson Inc. USA, USD 40,000 / ₹ 32,00,000):\u003c/strong\u003e Wilson Inc. issues its foreign invoice on \u003cstrong\u003e10th October\u003c/strong\u003e. Kothari Ltd. makes entry in its books of account for this liability on \u003cstrong\u003e14th October\u003c/strong\u003e, while actual bank remittance/payment takes place on \u003cstrong\u003e25th November\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eTransaction 2 (Domestic Advisory Fee billed by Kothari Ltd. to an unrelated Indian client, ₹ 5,00,000 + delayed-payment penalty ₹ 15,000):\u003c/strong\u003e Principal fee is collected on time, whereas delayed-payment penalty of ₹ 15,000 (billed via debit note on \u003cstrong\u003e1st November\u003c/strong\u003e) is received by Kothari Ltd. on \u003cstrong\u003e18th December\u003c/strong\u003e.\u003c/li\u003e\u003c/ul\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_EASY_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply in the hands of Kothari Industrial Group Ltd. for importing IT support from its US associated enterprise Wilson Inc.:",
+                              "options":  [
+                                              "10th October",
+                                              "10th December (61st day)",
+                                              "25th November",
+                                              "14th October"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the second proviso to Sec 13(3), for supply of services by associated enterprises where the supplier is located outside India, TOS is the EARLIER of: (a) date of entry in the books of account of the recipient (14th October) OR (b) date of payment (25th November). Supplier invoice date (10th Oct) and 61st-day rule do NOT apply! Hence TOS is 14th October."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_EASY_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "How is Kothari Ltd.\u0027s 51% equity holding in Wilson Inc. relevant in determining time of supply under GST?",
+                              "options":  [
+                                              "Establishes associated enterprise status for books-vs-payment rule",
+                                              "Exempts the import as an intra-company branch transfer",
+                                              "Extends the 61st-day waiting period to 90 days",
+                                              "Shifts tax liability from RCM to forward charge"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 2(12) of the CGST Act read with Sec 92A of the Income-tax Act, 1961, holding 26% or more voting power (here 51%) makes two enterprises \u0027associated enterprises\u0027. Consequently, the second proviso to Sec 13(3) (books entry vs payment) overrides normal RCM timing."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_EASY_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for the ₹ 15,000 delayed-payment penalty received by Kothari Ltd. on 18th December:",
+                              "options":  [
+                                              "1st November",
+                                              "18th December",
+                                              "30th November",
+                                              "31st December"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 13(6), time of supply for addition in value by way of interest, late fee, or penalty for delayed payment of consideration is strictly the date on which the supplier receives such addition in value (18th December), regardless of debit note date (1st Nov)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_EASY_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "If, in Transaction 1, Kothari Ltd. had paid an advance to Wilson Inc. (US AE) on 2nd October BEFORE recording the entry in its books on 14th October, what would be the time of supply?",
+                              "options":  [
+                                              "14th October",
+                                              "10th October",
+                                              "2nd October",
+                                              "25th November"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the second proviso to Sec 13(3), TOS is earlier of date of entry in recipient\u0027s books (14th Oct) or date of payment (2nd Oct) -\u003e 2nd October."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_EASY_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Under residual provisions for services, where TOS cannot be determined under regular forward/reverse charge rules and no periodical return is required to be filed, TOS is:",
+                              "options":  [
+                                              "Date of recipient\u0027s journal entry",
+                                              "61st day from detection notice",
+                                              "Last date of next financial year",
+                                              "Date on which GST is paid"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Sec 13(5)(b), where TOS cannot be determined under Sec 13(2)/(3) and no periodical return is to be filed, the time of supply is the date on which GST is paid."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T6_MED",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Associated Enterprises Import, Residual Services \u0026 Interest/Late Fee (Sec 2(12), Sec 13(3) Provisos, Sec 13(5), Sec 13(6))",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003ePinnacle Pharma Ltd.\u003c/strong\u003e (Hyderabad) receives technical R\u0026amp;D validation services from \u003cstrong\u003eHelvetia Labs AG\u003c/strong\u003e (Switzerland — both companies have a common parent company holding 60% voting power in each):\u003c/p\u003e\u003cul\u003e\u003cli\u003eHelvetia Labs AG completes service on \u003cstrong\u003e20th August\u003c/strong\u003e and issues foreign invoice for ₹ 25,00,000 on \u003cstrong\u003e22nd August\u003c/strong\u003e. Pinnacle records the purchase/service receipt in its books on \u003cstrong\u003e1st September\u003c/strong\u003e, raises a self-invoice on \u003cstrong\u003e15th September\u003c/strong\u003e, and remits funds on \u003cstrong\u003e10th October\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003eSeparately, Pinnacle receives management consulting worth ₹ 4,00,000 under RCM from an \u003cem\u003eunrelated domestic CA firm\u003c/em\u003e (untraceable date of invoice and payment not recorded yet), and Pinnacle enters the expense in its books of account on \u003cstrong\u003e28th September\u003c/strong\u003e.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003eOn its outward technical-testing billing (₹ 10,00,000) to domestic buyer \u003cstrong\u003eMedCare Ltd.\u003c/strong\u003e, payment was due on 1st June with 2% monthly late-payment interest. MedCare pays principal on 1st August along with ₹ 20,000 late-payment interest via post-dated cheque dated \u003cstrong\u003e5th September\u003c/strong\u003e, which clears in Pinnacle\u0027s bank on \u003cstrong\u003e7th September\u003c/strong\u003e (recorded on \u003cstrong\u003e5th September\u003c/strong\u003e). Another ₹ 20,000 late-fee claim is completely waived by Pinnacle.\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_MED_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for import of technical R\u0026D services from Helvetia Labs AG (Switzerland):",
+                              "options":  [
+                                              "1st September",
+                                              "22nd August",
+                                              "15th September",
+                                              "10th October"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Because a common parent holds \u003e= 26% (60%) voting power in both Pinnacle Pharma and Helvetia Labs AG, they are \u0027associated enterprises\u0027 u/s 2(12) / s.92A IT Act, and supplier is outside India. Under 2nd Proviso to Sec 13(3), TOS = earlier of book entry (1st Sep) or payment (10th Oct) = 1st September (self-invoice date of 15th Sep and foreign invoice 22nd Aug are ignored!)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_MED_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What is the time of supply for the ₹ 4,00,000 domestic RCM consulting service where invoice date and payment date cannot be determined, and Pinnacle records it in books on 28th September?",
+                              "options":  [
+                                              "Date of periodical return due",
+                                              "28th September",
+                                              "28th November (61st day)",
+                                              "Date of bank payment whenever made"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under the first proviso to Sec 13(3), where it is not possible to determine TOS under clause (a), (b), or (c), the time of supply is the date of entry in the books of account of the recipient (28th September)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_MED_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the taxable amount and time of supply for the late-payment interest charged to MedCare Ltd.:",
+                              "options":  [
+                                              "₹ 40,000 on 1st August",
+                                              "₹ 20,000 on 1st August (₹ 20,000 waived untaxed)",
+                                              "₹ 20,000 on 5th September (₹ 20,000 waived untaxed)",
+                                              "₹ 20,000 on 7th September (₹ 20,000 waived untaxed)"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 13(6), TOS for late-payment interest is the date supplier receives it. Since ₹ 20,000 was waived (never received), zero GST applies to the waived portion. For the ₹ 20,000 paid via cheque recorded on 5th September (bank cleared 7th September), earlier of books entry (5th Sep) or bank credit (7th Sep) is 5th September!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_MED_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What if Helvetia Labs AG were located inside an Indian SEZ unit in Gujarat (supplier located IN India, though an associated enterprise) instead of Switzerland?",
+                              "options":  [
+                                              "Books entry vs payment rule still applies",
+                                              "Exempt from time of supply determination",
+                                              "61st day from self-invoice strictly",
+                                              "Normal RCM/FCM rules apply as supplier is in India"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "The special second proviso to Sec 13(3) explicitly applies ONLY to supply by associated enterprises \u0027where the supplier of service is located outside India\u0027."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_MED_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Suppose Pinnacle had an unaccounted domestic service supply detected in audit where it files regular monthly returns (July return due 20th August) and deposits tax on 30th September:",
+                              "options":  [
+                                              "20th August",
+                                              "30th September",
+                                              "31st July",
+                                              "20th September"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 13(5)(a), where TOS cannot be determined u/s 13(2)/(3) and a periodical return has to be filed, TOS is the date on which such return has to be filed (20th August)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T6_HARD",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Associated Enterprises Import, Residual Services \u0026 Interest/Late Fee (Sec 2(12), Sec 13(3) Provisos, Sec 13(5), Sec 13(6))",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eMs. Kavya Advisory Services\u003c/strong\u003e (registered architect, monthly GSTR-3B filer) and her corporate client \u003cstrong\u003eOrion Infra Ltd.\u003c/strong\u003e present three interconnected events:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eDelayed Fee \u0026amp; Interest (Outward Service by Ms. Kavya):\u003c/strong\u003e On \u003cstrong\u003e20th January\u003c/strong\u003e, Ms. Kavya completes architectural design (₹ 3,00,000) for Orion Infra Ltd. and raises invoice on \u003cstrong\u003e1st February\u003c/strong\u003e. Payment is due on \u003cstrong\u003e15th February\u003c/strong\u003e, failing which interest @ 12% p.a. applies. Orion delays and pays principal ₹ 3,00,000 via cheque on \u003cstrong\u003e10th March\u003c/strong\u003e (bank cleared \u003cstrong\u003e12th March\u003c/strong\u003e). Separately, on \u003cstrong\u003e25th March\u003c/strong\u003e, Ms. Kavya raises a debit note for ₹ 4,000 penal interest, which Orion settles on \u003cstrong\u003e8th April\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCross-Border Group Charge (Orion Infra Ltd. \u0026harr; Orion Pte Ltd., Singapore):\u003c/strong\u003e Orion Pte Ltd. (holds 30% voting stock in Orion Infra Ltd.) provides cloud engineering worth ₹ 18,00,000. On \u003cstrong\u003e1st February\u003c/strong\u003e, Orion Pte issues foreign invoice; on \u003cstrong\u003e10th February\u003c/strong\u003e, Orion Infra sends ₹ 6,00,000 advance by SWIFT (recorded in books \u003cstrong\u003e10th Feb\u003c/strong\u003e); on \u003cstrong\u003e28th February\u003c/strong\u003e, Orion Infra books liability for the remaining ₹ 12,00,000, while remitting ₹ 12,00,000 on \u003cstrong\u003e20th April\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eUnregistered Foreign Non-AE Expert (₹ 5,00,000):\u003c/strong\u003e Orion Infra also imports structural testing from \u003cstrong\u003eGeoTest UK\u003c/strong\u003e (0% common shareholding; non-AE) received on \u003cstrong\u003e1st March\u003c/strong\u003e, self-invoiced on \u003cstrong\u003e18th March\u003c/strong\u003e, and paid on \u003cstrong\u003e15th April\u003c/strong\u003e.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_HARD_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Ms. Kavya\u0027s principal architectural fee (₹ 3,00,000) and penal interest (₹ 4,000):",
+                              "options":  [
+                                              "₹ 3,00,000 on 20th January; ₹ 4,000 on 25th March",
+                                              "₹ 3,00,000 on 1st February; ₹ 4,000 on 8th April",
+                                              "₹ 3,00,000 on 1st February; ₹ 4,000 on 25th March",
+                                              "₹ 3,00,000 on 10th March; ₹ 4,000 on 8th April"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Service completed 20th Jan; invoice on 1st Feb is within 30 days. Under Sec 13(2)(a), ₹ 3,00,000 TOS = earlier of invoice (1st Feb) or payment (10th Mar) = 1st February. For ₹ 4,000 penal interest, Sec 13(6) shifts TOS strictly to receipt date = 8th April!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_HARD_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Orion Infra Ltd.\u0027s import from Orion Pte Ltd. Singapore (₹ 6,00,000 tranche + ₹ 12,00,000 tranche):",
+                              "options":  [
+                                              "1st February for entire ₹ 18,00,000",
+                                              "3rd April (61st day) for entire ₹ 18,00,000",
+                                              "10th February for ₹ 6,00,000 and 28th February for ₹ 12,00,000",
+                                              "10th February for ₹ 6,00,000 and 20th April for ₹ 12,00,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "With 30% voting stock (\u003e= 26%), Orion Pte (outside India) is an Associated Enterprise u/s 2(12) / s.92A IT Act! Under 2nd Proviso to Sec 13(3), compare book entry vs payment: ₹ 6,00,000 paid on 10th Feb -\u003e 10th February; remaining ₹ 12,00,000 booked on 28th Feb (earlier than payment on 20th Apr) -\u003e 28th February!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_HARD_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Why does Orion Infra Ltd.\u0027s import from GeoTest UK have a different TOS rule than Orion Pte Ltd. Singapore even though both are unregistered foreign suppliers?",
+                              "options":  [
+                                              "UK imports use forward charge while Singapore imports use RCM",
+                                              "AE rule excludes advance payments above ₹ 5 lakh",
+                                              "Singapore qualifies under zero-rated export exemptions",
+                                              "GeoTest UK is non-AE, triggering self-invoice rule instead of books-entry rule"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Non-AE foreign supplier (GeoTest UK) falls under general unregistered RCM Sec 13(3)(c) (earlier of payment 15th Apr or recipient\u0027s self-invoice 18th Mar = 18th Mar), whereas foreign Associated Enterprise (Orion Pte) falls under 2nd Proviso to Sec 13(3) (earlier of books entry or payment)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_HARD_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "What is the exact time of supply for Orion Infra Ltd.\u0027s ₹ 5,00,000 import from GeoTest UK?",
+                              "options":  [
+                                              "18th March",
+                                              "1st March",
+                                              "31st March",
+                                              "15th April"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Self-invoice issued on 18th March (within 30-day window from 1st March receipt) precedes payment on 15th April. Under Sec 13(3)(c), TOS is 18th March."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T6_HARD_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Can Ms. Kavya report the ₹ 4,000 interest on accrual basis in FY 2025-26 on 31st March instead of April, since she follows mercantile accounting and raised debit note in March?",
+                              "options":  [
+                                              "Yes, if accounted under mercantile system on 31st March",
+                                              "No, addition via delayed-payment interest has TOS strictly on receipt date",
+                                              "Yes, because underlying service occurred in January",
+                                              "Only if Orion Infra Ltd. claims ITC on 31st March"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Sec 13(6) overrides accounting method for delayed-payment additions: GST liability arises strictly on the date of actual receipt (8th April = FY 2026-27), not accrual or debit note date."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T7_EASY",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Change in Rate of Tax \u0026 4-Working-Day Bank Credit Rule (Sec 14 \u0026 Proviso read with Notif 66/2017-CT)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eAura Wellness Spa Pvt. Ltd.\u003c/strong\u003e (a registered salon \u0026amp; spa service provider) faces an upward GST rate change on fitness \u0026amp; wellness \u003cstrong\u003eservices\u003c/strong\u003e from \u003cstrong\u003e12% to 18%\u003c/strong\u003e effective from \u003cstrong\u003e1st October\u003c/strong\u003e. Determine the applicable GST rate and time of supply for five independent customer bookings (all bank credits occur within 2 days of cheque deposit, i.e., within 4 working days of rate change):\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eBooking 1:\u003c/strong\u003e Service rendered on \u003cstrong\u003e25th September\u003c/strong\u003e; invoice issued on \u003cstrong\u003e3rd October\u003c/strong\u003e; payment received on \u003cstrong\u003e8th October\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eBooking 2:\u003c/strong\u003e Service rendered on \u003cstrong\u003e25th September\u003c/strong\u003e; invoice issued on \u003cstrong\u003e28th September\u003c/strong\u003e; payment received on \u003cstrong\u003e8th October\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eBooking 3:\u003c/strong\u003e Service rendered on \u003cstrong\u003e25th September\u003c/strong\u003e; payment received on \u003cstrong\u003e29th September\u003c/strong\u003e; invoice issued on \u003cstrong\u003e5th October\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eBooking 4:\u003c/strong\u003e Service rendered on \u003cstrong\u003e4th October\u003c/strong\u003e; invoice issued on \u003cstrong\u003e6th October\u003c/strong\u003e; payment received on \u003cstrong\u003e28th September\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eBooking 5:\u003c/strong\u003e Service rendered on \u003cstrong\u003e4th October\u003c/strong\u003e; invoice issued on \u003cstrong\u003e27th September\u003c/strong\u003e; payment received on \u003cstrong\u003e29th September\u003c/strong\u003e.\u003c/li\u003e\u003c/ul\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_EASY_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and applicable tax rate for Booking 1 (Service before; Invoice \u0026 Payment after 1st October):",
+                              "options":  [
+                                              "25th September @ 12%",
+                                              "8th October @ 18%",
+                                              "3rd October @ 18%",
+                                              "3rd October @ 12%"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 14(a)(i), where service is supplied BEFORE rate change, while both invoice (3rd Oct) and payment (8th Oct) occur AFTER rate change: 2 out of 3 events are post-change -\u003e NEW rate (18%), and TOS = earlier of Invoice or Payment = 3rd October."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_EASY_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and applicable tax rate for Booking 2 (Service \u0026 Invoice before; Payment after):",
+                              "options":  [
+                                              "25th September @ 12%",
+                                              "28th September @ 18%",
+                                              "8th October @ 18%",
+                                              "28th September @ 12%"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Sec 14(a)(ii), supplied BEFORE rate change + Invoice BEFORE (28th Sep) + Payment AFTER (8th Oct): 2 out of 3 events are pre-change -\u003e OLD rate (12%), and TOS = date of issue of invoice = 28th September."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_EASY_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and applicable tax rate for Booking 3 (Service \u0026 Payment before; Invoice after):",
+                              "options":  [
+                                              "29th September @ 12%",
+                                              "25th September @ 12%",
+                                              "5th October @ 18%",
+                                              "29th September @ 18%"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 14(a)(iii), supplied BEFORE + Payment BEFORE (29th Sep) + Invoice AFTER (5th Oct): TOS = date of receipt of payment = 29th September @ OLD rate (12%)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_EASY_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and applicable tax rate for Booking 4 (Service \u0026 Invoice after; Payment before):",
+                              "options":  [
+                                              "28th September @ 12%",
+                                              "28th September @ 18%",
+                                              "6th October @ 18%",
+                                              "4th October @ 18%"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 14(b)(i), supplied AFTER (4th Oct) + Invoice AFTER (6th Oct) + Payment BEFORE (28th Sep): 2 out of 3 markers are post-change -\u003e NEW rate (18%), and TOS = date of receipt of payment = 28th September."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_EASY_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and applicable tax rate for Booking 5 (Service after; Invoice \u0026 Payment both before):",
+                              "options":  [
+                                              "4th October @ 18%",
+                                              "29th September @ 12%",
+                                              "27th September @ 12%",
+                                              "27th September @ 18%"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 14(b)(ii), supplied AFTER (4th Oct) while both Invoice (27th Sep) and Payment (29th Sep) occur BEFORE change: 2 out of 3 events are pre-change -\u003e OLD rate (12%), and TOS = earlier of Invoice (27th Sep) or Payment (29th Sep) = 27th September."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T7_MED",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Change in Rate of Tax \u0026 4-Working-Day Bank Credit Rule (Sec 14 \u0026 Proviso read with Notif 66/2017-CT)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eRathore Event Planners Pvt. Ltd.\u003c/strong\u003e provides corporate conference management services. GST rate is \u003cstrong\u003erevised downwards from 18% to 12% effective from 1st September\u003c/strong\u003e. Note that \u003cstrong\u003e2nd September is a Sunday\u003c/strong\u003e and \u003cstrong\u003e4th September is a declared public bank holiday\u003c/strong\u003e (1st, 3rd, 5th, 6th, 7th, and 8th September are bank working days):\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eEvent A (₹ 5,00,000):\u003c/strong\u003e Event managed \u0026amp; completed on \u003cstrong\u003e28th August\u003c/strong\u003e. Invoice raised on \u003cstrong\u003e30th August\u003c/strong\u003e. Client hands over a cheque entered in Rathore\u0027s books on \u003cstrong\u003e31st August\u003c/strong\u003e; cheque clears and is credited in Rathore\u0027s bank account on \u003cstrong\u003e6th September\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eEvent B (₹ 6,00,000):\u003c/strong\u003e Event completed on \u003cstrong\u003e28th August\u003c/strong\u003e. Client hands over cheque entered in Rathore\u0027s books on \u003cstrong\u003e31st August\u003c/strong\u003e, which clears in Rathore\u0027s bank on \u003cstrong\u003e8th September\u003c/strong\u003e. Rathore issues the tax invoice on \u003cstrong\u003e3rd September\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eEvent C (₹ 4,00,000):\u003c/strong\u003e Event completed on \u003cstrong\u003e5th September\u003c/strong\u003e. Rathore issues invoice on \u003cstrong\u003e30th August\u003c/strong\u003e. Client pays via cheque entered in books on \u003cstrong\u003e31st August\u003c/strong\u003e, cleared in bank on \u003cstrong\u003e6th September\u003c/strong\u003e.\u003c/li\u003e\u003c/ul\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_MED_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Which date marks the expiry of 4 working days from 1st September (rate change date), given 2nd Sep is Sunday and 4th Sep is a bank holiday?",
+                              "options":  [
+                                              "5th September",
+                                              "6th September",
+                                              "8th September",
+                                              "7th September"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Counting 4 working days from rate change date 1st September (excluding 1st Sep itself per statutory Example 20, plus skipping 2nd Sep Sunday and 4th Sep bank holiday): Working Day 1 = 3rd Sep, Day 2 = 5th Sep, Day 3 = 6th Sep, Day 4 = 7th September! Hence bank credit on 6th Sep is WITHIN 4 working days, while credit on 8th Sep is AFTER 4 working days."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_MED_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and applicable tax rate for Event A (service 28th Aug; invoice 30th Aug; cheque booked 31st Aug, bank credit 6th Sep):",
+                              "options":  [
+                                              "30th August @ 18%",
+                                              "6th September @ 12%",
+                                              "31st August @ 18%",
+                                              "30th August @ 12%"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Bank credit on 6th September is within 4 working days (3rd working day), so payment date = books entry 31st August (pre-change). Even independently, service (28th Aug) and invoice (30th Aug) are both pre-change u/s 14(a)(ii) -\u003e TOS = 30th August @ OLD rate (18%)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_MED_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and GST rate for Event B (service 28th Aug; invoice 3rd Sep; cheque booked 31st Aug, bank credit 8th Sep):",
+                              "options":  [
+                                              "31st August @ 18%",
+                                              "3rd September @ 12%",
+                                              "8th September @ 12%",
+                                              "28th August @ 18%"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Because bank credit on 8th September is AFTER 4 working days (ending 7th Sep) from 1st September, the proviso to Explanation u/s 14 makes 8th September (bank credit, post-change!) the strict date of receipt of payment. With Supply before (28th Aug) and Invoice (3rd Sep) + Payment (8th Sep) after change, Sec 14(a)(i) gives TOS = 3rd September @ NEW rate (12%)!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_MED_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and GST rate for Event C (service 5th Sep; invoice 30th Aug; cheque booked 31st Aug, bank credit 6th Sep):",
+                              "options":  [
+                                              "6th September @ 12%",
+                                              "30th August @ 12%",
+                                              "30th August @ 18%",
+                                              "5th September @ 12%"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Because bank credit on 6th September is WITHIN 4 working days (3rd working day, before 7th Sep cutoff), normal rule gives payment date = earlier of books (31st Aug) or bank (6th Sep) = 31st August (pre-change!). With Invoice (30th Aug) and Payment (31st Aug) BOTH pre-change and Service (5th Sep) post-change, Sec 14(b)(ii) gives TOS = 30th August @ OLD rate (18%)!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_MED_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Suppose Event A were a regular forward-charge supply of GOODS (instead of services) supplied on 5th Sep, invoiced 6th Sep, and paid fully in advance on 31st Aug (bank credit 31st Aug). What rate applies?",
+                              "options":  [
+                                              "OLD rate 18% on 31st August",
+                                              "Lower of 12% or 18% at buyer\u0027s choice",
+                                              "OLD rate 18% on 5th September",
+                                              "NEW rate 12% on 5th September"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Even in Sec 14 rate-change situations, Notification No. 66/2017-CT STILL protects regular forward-charge suppliers of goods: receipt of advance on 31st August does NOT trigger GST liability! Both supply (5th Sep) and invoice (6th Sep) occur AFTER rate change -\u003e taxable at NEW rate (12%) on 5th Sep (or removal/invoice earlier)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T7_HARD",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Change in Rate of Tax \u0026 4-Working-Day Bank Credit Rule (Sec 14 \u0026 Proviso read with Notif 66/2017-CT)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003eGST rate on commercial equipment/services rises from \u003cstrong\u003e12% to 18% effective from 1st September\u003c/strong\u003e (and on online money gaming from \u003cstrong\u003e18% to 28% w.e.f. 1st September\u003c/strong\u003e). Assume 2nd, 3rd, 4th, and 5th September are 4 consecutive bank working days, so any bank credit on or after \u003cstrong\u003e6th September\u003c/strong\u003e is \u003cem\u003eafter 4 working days\u003c/em\u003e. Evaluate three taxpayers:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eAlpha Machinery Ltd. (regular FCM GOODS supplier, ₹ 10,00,000):\u003c/strong\u003e Alpha removes machine from factory on \u003cstrong\u003e5th September\u003c/strong\u003e and issues invoice on \u003cstrong\u003e6th September\u003c/strong\u003e, having received full advance ₹ 10,00,000 in its bank on \u003cstrong\u003e29th August\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eBeta PlayTech (regular supplier of SPECIFIED ACTIONABLE CLAIMS / online gaming, ₹ 5,00,000):\u003c/strong\u003e Gaming supply occurs on \u003cstrong\u003e5th September\u003c/strong\u003e; invoice/statement issued on \u003cstrong\u003e6th September\u003c/strong\u003e; player deposits/pays ₹ 5,00,000 on \u003cstrong\u003e29th August\u003c/strong\u003e (credited in bank 29th August).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eGamma Consultants Ltd. (FCM SERVICE provider, ₹ 8,00,000):\u003c/strong\u003e Services rendered on \u003cstrong\u003e28th August\u003c/strong\u003e. Client gives cheque recorded in Gamma\u0027s books on \u003cstrong\u003e30th August\u003c/strong\u003e; bank credits funds on \u003cstrong\u003e7th September\u003c/strong\u003e. Gamma issues invoice on \u003cstrong\u003e2nd September\u003c/strong\u003e.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_HARD_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and GST rate for Alpha Machinery Ltd. (regular FCM GOODS supplier) on the ₹ 10,00,000 supply:",
+                              "options":  [
+                                              "5th September @ 18%",
+                                              "29th August @ 12%",
+                                              "6th September @ 18%",
+                                              "29th August @ 18%"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Alpha is a regular FCM supplier of goods covered by Notification No. 66/2017-CT even in Sec 14 situations! Therefore, the advance paid on 29th August is ignored for TOS. Between removal due date u/s 31(1)(a) (5th Sep) and invoice (6th Sep), TOS is 5th September, attracting the NEW rate of 18%!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_HARD_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and GST rate for Beta PlayTech\u0027s specified actionable claims supply (29th Aug payment; 5th Sep supply; 6th Sep invoice; rate up from 18% to 28% on 1st Sep):",
+                              "options":  [
+                                              "29th August @ 18%",
+                                              "29th August @ 28%",
+                                              "5th September @ 28%",
+                                              "6th September @ 28%"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Double trap! First, specified actionable claims are EXCLUDED from Notification No. 66/2017-CT, so advance receipt IS a valid payment marker! Second, apply Sec 14(b)(i): Supply AFTER (5th Sep) + Invoice AFTER (6th Sep) + Payment BEFORE (29th Aug) -\u003e 2 of 3 post-change -\u003e NEW rate (28%), and TOS = date of receipt of payment = 29th August!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_HARD_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and GST rate for Gamma Consultants Ltd. (services completed 28th Aug; cheque booked 30th Aug; bank credited 7th Sep; invoice 2nd Sep):",
+                              "options":  [
+                                              "30th August @ 12%",
+                                              "7th September @ 18%",
+                                              "2nd September @ 18%",
+                                              "28th August @ 12%"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Since bank credit on 7th September is AFTER 4 working days from 1st September (which ended 5th Sep), the proviso to Explanation under Sec 14 deems the date of receipt of payment to be strictly the bank credit date (7th September, post-change!). Now Supply (28th Aug) is before change, while Invoice (2nd Sep) AND Payment (7th Sep) are after change -\u003e Sec 14(a)(i): earlier of Invoice or Payment = 2nd September @ NEW rate (18%)!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_HARD_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Had Gamma\u0027s bank credited the ₹ 8,00,000 cheque on 4th September (within 4 working days) instead of 7th September, what would have been Gamma\u0027s TOS and GST rate?",
+                              "options":  [
+                                              "28th August @ 12%",
+                                              "4th September @ 18%",
+                                              "2nd September @ 18%",
+                                              "30th August @ 12%"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "When bank credit (4th Sep) is within 4 working days of rate change, normal rule applies: earlier of books entry (30th Aug) or bank credit (4th Sep) = 30th August (before change!). With Supply (28th Aug) and Payment (30th Aug) both before change and Invoice (2nd Sep) after -\u003e Sec 14(a)(iii): TOS = 30th August @ OLD rate (12%)!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T7_HARD_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Suppose Alpha Machinery Ltd. supplied machine BEFORE rate change (28th Aug), issued invoice BEFORE (29th Aug), and received full payment AFTER (5th Sep) — all under regular FCM goods:",
+                              "options":  [
+                                              "28th August @ 12%",
+                                              "29th August @ 12%",
+                                              "5th September @ 18%",
+                                              "29th August @ 18%"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Watch the invoice date vs removal date! Due date u/s 31(1)(a) is removal (28th Aug), whereas actual invoice is 29th Aug -\u003e Sec 12(2)(a) picks 28th August (before change), and Sec 14(a)(ii) (supply before + invoice before + payment after) confirms OLD rate (12%) on 28th August!"
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T8_EASY",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Comprehensive Multi-Provision Time of Supply Integrations (Sec 12, 13, 14, 31 \u0026 Rules 47/47A)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSurya Conglomerate Ltd.\u003c/strong\u003e (registered in Delhi) undertakes four independent transactions in October:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eSale of Office Furniture (FCM Goods, ₹ 4,00,000):\u003c/strong\u003e Receives ₹ 1,00,000 advance on \u003cstrong\u003e1st October\u003c/strong\u003e; dispatches furniture on \u003cstrong\u003e10th October\u003c/strong\u003e; issues tax invoice on \u003cstrong\u003e12th October\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003ePurchase of Silk Yarn under RCM from unregistered rural weaver (RCM Goods, ₹ 1,50,000):\u003c/strong\u003e Goods received at Delhi warehouse on \u003cstrong\u003e8th October\u003c/strong\u003e; self-invoice issued on \u003cstrong\u003e15th October\u003c/strong\u003e; advance of ₹ 50,000 paid on \u003cstrong\u003e3rd October\u003c/strong\u003e; balance ₹ 1,00,000 paid on \u003cstrong\u003e25th October\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eAvailing Legal Service from Registered Law Firm (RCM Service, ₹ 2,00,000):\u003c/strong\u003e Law firm issues invoice on \u003cstrong\u003e1st October\u003c/strong\u003e; Surya records liability on \u003cstrong\u003e3rd October\u003c/strong\u003e and pays via NEFT on \u003cstrong\u003e15th December\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eProviding Training Service (FCM Service, ₹ 3,00,000):\u003c/strong\u003e Training completed on \u003cstrong\u003e5th October\u003c/strong\u003e; invoice issued on \u003cstrong\u003e12th November\u003c/strong\u003e; fee received on \u003cstrong\u003e20th November\u003c/strong\u003e.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_EASY_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Transaction 1 (Sale of Office Furniture under FCM):",
+                              "options":  [
+                                              "1st October for ₹ 1,00,000 and 10th October for ₹ 3,00,000",
+                                              "10th October for the entire ₹ 4,00,000",
+                                              "12th October for the entire ₹ 4,00,000",
+                                              "1st October for the entire ₹ 4,00,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Regular FCM goods supplier ignores 1st Oct advance (Notif 66/2017-CT). Between invoice (12th Oct) and due date u/s 31(1)(a) removal (10th Oct), earliest is 10th October for the entire ₹ 4,00,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_EASY_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Transaction 2 (Purchase of silk yarn under RCM):",
+                              "options":  [
+                                              "8th October for the entire ₹ 1,50,000",
+                                              "15th October for the entire ₹ 1,50,000",
+                                              "3rd October for ₹ 50,000 and 8th October for ₹ 1,00,000",
+                                              "3rd October for ₹ 50,000 and 25th October for ₹ 1,00,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 12(3) RCM goods, advance IS taxable! ₹ 50,000 paid on 3rd Oct precedes receipt (8th Oct) -\u003e 3rd October. For balance ₹ 1,00,000, receipt of goods (8th Oct) precedes balance payment (25th Oct) and self-invoice/31st day -\u003e 8th October."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_EASY_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Transaction 3 (Registered Law Firm RCM service; invoice 1st Oct; paid 15th Dec):",
+                              "options":  [
+                                              "3rd October",
+                                              "30th November",
+                                              "15th December",
+                                              "1st December"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Count 60 days from 1st Oct invoice: Oct (30 remaining days) + Nov (30 days) = 60 days ends 30th Nov -\u003e 61st day u/s 13(3)(b) is 1st December! Payment (15th Dec) is later. Hence TOS is 1st December."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_EASY_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Transaction 4 (Training service completed 5th Oct; invoice 12th Nov; payment 20th Nov):",
+                              "options":  [
+                                              "5th October",
+                                              "4th November",
+                                              "12th November",
+                                              "20th November"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "30-day window from 5th Oct ends 4th Nov. Invoice on 12th Nov is late! Under Sec 13(2)(b), TOS is earlier of provision (5th Oct) or payment (20th Nov) = 5th October."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_EASY_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Comparing Transactions 1 and 2 above, what is the key statutory distinction regarding advance payments for goods?",
+                              "options":  [
+                                              "Advances are exempt under both FCM and RCM for goods",
+                                              "Advances are untaxed for regular FCM goods, but taxed under RCM goods",
+                                              "Advances above ₹ 1,00,000 only are taxed under FCM goods",
+                                              "Advances are taxed on bank credit under FCM and books under RCM"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Notification No. 66/2017-CT grants relief from paying tax on advances only to regular forward-charge suppliers of goods (u/s 9(1)); goods under RCM (u/s 12(3)) do not get this relief and tax advances upon payment."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T8_MED",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Comprehensive Multi-Provision Time of Supply Integrations (Sec 12, 13, 14, 31 \u0026 Rules 47/47A)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eTriveni Multi-Business Corp.\u003c/strong\u003e (Kolkata) executes five diverse GST transactions during Q4:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eSale on Approval of Lab Analyzers (₹ 4,00,000):\u003c/strong\u003e Removed on \u003cstrong\u003e10th August 2025\u003c/strong\u003e; buyer accepts only 50% (₹ 2,00,000) on \u003cstrong\u003e2nd November 2025\u003c/strong\u003e (invoice issued \u003cstrong\u003e5th November 2025\u003c/strong\u003e), while remaining 50% (₹ 2,00,000) is neither returned nor accepted by \u003cstrong\u003e10th February 2026\u003c/strong\u003e (invoice issued \u003cstrong\u003e20th February 2026\u003c/strong\u003e).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eImport of Brand Licensing from Tokyo Parent Co. (holds 100% shares in Triveni, ₹ 15,00,000):\u003c/strong\u003e Invoice dated \u003cstrong\u003e1st January\u003c/strong\u003e; booked in Triveni\u0027s accounts on \u003cstrong\u003e25th January\u003c/strong\u003e; remittance cleared on \u003cstrong\u003e10th March\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDomestic Insurance Claim-Audit Service by Triveni NBFC Division (₹ 3,00,000):\u003c/strong\u003e Completed on \u003cstrong\u003e1st January\u003c/strong\u003e; invoice issued on \u003cstrong\u003e10th February\u003c/strong\u003e; paid on \u003cstrong\u003e18th February\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDelayed Payment Penalty collected by Triveni on Freight Contract (₹ 25,000):\u003c/strong\u003e Debit note issued \u003cstrong\u003e15th January\u003c/strong\u003e; ₹ 18,000 received on \u003cstrong\u003e3rd March\u003c/strong\u003e and balance ₹ 7,000 written off.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_MED_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for the two 50% halves of Lab Analyzers sent on sale-on-approval on 10th August 2025:",
+                              "options":  [
+                                              "First 50%: 5th Nov 2025; Second 50%: 20th Feb 2026",
+                                              "First 50%: 10th Aug 2025; Second 50%: 9th Feb 2026",
+                                              "First 50%: 2nd Nov 2025; Second 50%: 10th Feb 2026",
+                                              "Entire ₹ 4,00,000 on 10th February 2026"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 31(7): First 50% accepted on 2nd Nov 2025 -\u003e due date is 2nd Nov (earlier than actual invoice 5th Nov) -\u003e 2nd Nov 2025. Remaining 50% -\u003e 6 months from 10th Aug 2025 expires 10th Feb 2026 (earlier than 20th Feb invoice) -\u003e 10th Feb 2026."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_MED_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for the ₹ 15,00,000 Brand Licensing import from Tokyo Parent Co. (100% shareholder):",
+                              "options":  [
+                                              "1st January",
+                                              "10th March",
+                                              "3rd March",
+                                              "25th January"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "100% parent company outside India is an Associated Enterprise u/s 2(12). Under 2nd Proviso to Sec 13(3), TOS = earlier of book entry in Triveni\u0027s accounts (25th Jan) or payment (10th Mar) = 25th January."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_MED_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Triveni NBFC Division\u0027s ₹ 3,00,000 service completed 1st January \u0026 invoiced 10th February:",
+                              "options":  [
+                                              "10th February",
+                                              "31st January",
+                                              "1st January",
+                                              "18th February"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "NBFCs enjoy a 45-day invoice limit u/r 47 proviso (1st Jan + 45 days = 15th Feb). Thus invoice on 10th February (40th day) IS timely! Under Sec 13(2)(a), TOS = earlier of invoice (10th Feb) or payment (18th Feb) = 10th February."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_MED_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the taxable amount and time of supply for the ₹ 25,000 delayed-payment penalty debit note:",
+                              "options":  [
+                                              "₹ 25,000 on 15th January",
+                                              "₹ 18,000 on 3rd March (₹ 7,000 untaxed)",
+                                              "₹ 18,000 on 15th January (₹ 7,000 untaxed)",
+                                              "₹ 25,000 on 3rd March"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 13(6), only the ₹ 18,000 actually received triggers GST liability on the date of receipt (3rd March). Written-off/uncollected ₹ 7,000 never attains a time of supply."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_MED_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Had Triveni\u0027s NBFC Division rendered that ₹ 3,00,000 service on 31st March to Triveni\u0027s own Mumbai Branch (distinct person) in Q4, recording it on 31st March and invoicing on 10th April, what would be the TOS?",
+                              "options":  [
+                                              "15th May (45 days from 31st March)",
+                                              "10th April",
+                                              "31st March",
+                                              "30th April"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the 2nd proviso to Rule 47 for distinct-person NBFC/bank/insurer supplies, invoice must be issued before/at recording in books (31st March) OR quarter expiry (31st March), whichever is earlier. Belated invoice on 10th April shifts TOS back to provision date 31st March."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH05_T8_HARD",
+        "case_chapter":  [
+                             "Time of Supply"
+                         ],
+        "topic":  "Comprehensive Multi-Provision Time of Supply Integrations (Sec 12, 13, 14, 31 \u0026 Rules 47/47A)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eMagnum Integrated Enterprises Ltd.\u003c/strong\u003e (Mumbai, regular monthly GSTR-3B filer) undergoes a GST rate revision on \u003cstrong\u003eCategory-Z Advisory \u0026amp; Equipment\u003c/strong\u003e from \u003cstrong\u003e12% to 18% w.e.f. 1st November\u003c/strong\u003e (2nd Nov is a Sunday; 3rd, 4th, 5th, and 6th Nov are consecutive bank working days, so bank credit on or after \u003cstrong\u003e7th November\u003c/strong\u003e is after 4 working days):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eOnline Money Gaming Segment (Excluded Category — rate up from 18% to 28% w.e.f. 1st Nov):\u003c/strong\u003e Player deposits ₹ 1,00,000 wallet balance on \u003cstrong\u003e29th October\u003c/strong\u003e (bank credited 30th Oct); plays matches on \u003cstrong\u003e4th November\u003c/strong\u003e; platform statement issued \u003cstrong\u003e5th November\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCustom Equipment Sale (Regular FCM Goods — rate up from 12% to 18% w.e.f. 1st Nov):\u003c/strong\u003e Buyer pays full advance ₹ 6,00,000 on \u003cstrong\u003e28th October\u003c/strong\u003e; machine removed on \u003cstrong\u003e3rd November\u003c/strong\u003e; invoice issued on \u003cstrong\u003e2nd November\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eUnregistered Foreign Non-AE Cybersecurity Audit (RCM Service — ₹ 4,00,000):\u003c/strong\u003e Audit received \u003cstrong\u003e10th October\u003c/strong\u003e; Magnum issues self-invoice on \u003cstrong\u003e4th November\u003c/strong\u003e; payment remitted on \u003cstrong\u003e12th November\u003c/strong\u003e (rate constant at 18%).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCorporate Advisory (FCM Service — rate up 12% to 18% w.e.f. 1st Nov):\u003c/strong\u003e Advisory finished \u003cstrong\u003e28th October\u003c/strong\u003e; client gives cheque entered in Magnum\u0027s books on \u003cstrong\u003e30th October\u003c/strong\u003e, credited in bank on \u003cstrong\u003e7th November\u003c/strong\u003e; invoice issued on \u003cstrong\u003e3rd November\u003c/strong\u003e.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_HARD_1",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and GST rate for Magnum\u0027s ₹ 1,00,000 Online Money Gaming transaction:",
+                              "options":  [
+                                              "29th October @ 18%",
+                                              "5th November @ 28%",
+                                              "4th November @ 28%",
+                                              "29th October @ 28%"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Online money gaming (specified actionable claims) is excluded from Notif 66/2017-CT, so advance deposit on 29th Oct IS a payment marker! Under Sec 14(b)(i): supply AFTER (4th Nov) + invoice/statement AFTER (5th Nov) + payment BEFORE (29th Oct) -\u003e NEW rate (28%), and TOS = 29th October!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_HARD_2",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and GST rate for Magnum\u0027s ₹ 6,00,000 Custom Equipment sale (regular FCM goods):",
+                              "options":  [
+                                              "2nd November @ 18%",
+                                              "28th October @ 18%",
+                                              "28th October @ 12%",
+                                              "3rd November @ 18%"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Notification No. 66/2017-CT protects regular FCM goods even in Sec 14 situations: advance on 28th Oct is NOT taxed! Between removal (3rd Nov) and actual invoice (2nd Nov), earliest is 2nd November, taxed at NEW rate (18%)!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_HARD_3",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply for Magnum\u0027s ₹ 4,00,000 Cybersecurity Audit import from the unregistered foreign non-AE supplier:",
+                              "options":  [
+                                              "10th October",
+                                              "4th November",
+                                              "9th November",
+                                              "12th November"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 13(3)(c) r/w Sec 31(3)(f) \u0026 Rule 47A (self-invoice raised 4th Nov within 30 days of 10th Oct receipt), TOS is earlier of payment (12th Nov) or self-invoice by recipient (4th Nov) = 4th November."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_HARD_4",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Determine the time of supply and GST rate for Magnum\u0027s ₹ 8,00,000 Corporate Advisory service (finished 28th Oct; cheque booked 30th Oct; bank credited 7th Nov; invoice 3rd Nov):",
+                              "options":  [
+                                              "30th October @ 12%",
+                                              "7th November @ 18%",
+                                              "3rd November @ 18%",
+                                              "3rd November @ 12%"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "4 working days from 1st Nov (skipping 2nd Nov Sunday) ends on 6th November (3rd, 4th, 5th, 6th Nov). Bank credit on 7th November is AFTER 4 working days -\u003e effective payment date = 7th November (post-change). Supply (28th Oct) is before change, while Invoice (3rd Nov) and Payment (7th Nov) are both after change -\u003e Sec 14(a)(i): TOS = 3rd November @ NEW rate (18%)!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH05_T8_HARD_5",
+                              "chapter_name":  "Time of Supply",
+                              "question":  "Which statement accurately differentiates the Online Money Gaming deposit (1) from the Custom Equipment advance (2) under rate change rules?",
+                              "options":  [
+                                              "Equipment advance triggers TOS on receipt whereas gaming waits",
+                                              "Both trigger TOS on 28th/29th October under OLD rate",
+                                              "Neither transaction attracts the revised 18%/28% rate",
+                                              "Gaming counts as payment marker; regular goods ignores advance"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Because Notification No. 66/2017-CT explicitly excludes suppliers of specified actionable claims (online money gaming), advance deposit is a valid payment date u/s 12 \u0026 14 for gaming, whereas regular FCM goods suppliers disregard advance receipts even under Sec 14."
                           }
                       ]
     }
