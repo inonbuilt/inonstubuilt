@@ -9574,5 +9574,1829 @@ const pf1_21_130317 = [
                               "explanation":  "Because Notification No. 66/2017-CT explicitly excludes suppliers of specified actionable claims (online money gaming), advance deposit is a valid payment date u/s 12 \u0026 14 for gaming, whereas regular FCM goods suppliers disregard advance receipts even under Sec 14."
                           }
                       ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T1_EASY",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Scope, Definitions, Related Persons \u0026 Transaction Value (Sec 2, Sec 15(1), Sec 20 IGST \u0026 Explanation)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSagar Cement Works Ltd.\u003c/strong\u003e (registered manufacturer in Gujarat) supplies Ordinary Portland Cement in the normal course of business at a standard wholesale list price of ₹ 7,000 per metric tonne (MT). During July:\u003c/p\u003e\u003cul\u003e\u003cli\u003eSagar sells 50 MT to an unrelated contractor \u003cstrong\u003ePatel Infrastructure\u003c/strong\u003e at a negotiated arm\u0027s-length contract price of ₹ 6,600 per MT (price is the sole consideration).\u003c/li\u003e\u003cli\u003eSagar supplies 20 MT to \u003cstrong\u003eNarmada Distributors\u003c/strong\u003e, who acts as the \u003cem\u003esole distributor\u003c/em\u003e for Sagar Cement across Saurashtra region, at ₹ 5,800 per MT.\u003c/li\u003e\u003cli\u003eMs. Meera holds \u003cstrong\u003e28% equity voting shares\u003c/strong\u003e in Sagar Cement Works Ltd. and \u003cstrong\u003e30% equity voting shares\u003c/strong\u003e in \u003cstrong\u003eKaveri Traders Pvt. Ltd.\u003c/strong\u003e Sagar supplies 10 MT to Kaveri Traders at ₹ 6,000 per MT.\u003c/li\u003e\u003c/ul\u003e\u003cp\u003eAdditionally, Sagar collects a \u003cstrong\u003erefundable security deposit\u003c/strong\u003e of ₹ 50,000 for reusable steel silos lent to buyers, which is returned upon silo return.\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_EASY_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value per MT for the 50 MT cement supplied by Sagar Cement Works Ltd. to unrelated buyer Patel Infrastructure:",
+                              "options":  [
+                                              "₹ 6,600 per MT (contracted transaction value)",
+                                              "₹ 7,000 per MT (standard wholesale price)",
+                                              "₹ 6,800 per MT (average market value)",
+                                              "₹ 7,260 per MT (110% of contract price)"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 15(1), where supplier and recipient are unrelated and price is the sole consideration, the value of supply is the transaction value — i.e., the price actually paid or payable (₹ 6,600 per MT), not the general wholesale price (₹ 7,000 per MT)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_EASY_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Can Sagar Cement adopt ₹ 5,800 per MT directly under transaction value provisions for the 20 MT sold to Narmada Distributors?",
+                              "options":  [
+                                              "Yes, because commercial discounts to distributors are absolute",
+                                              "No, because a sole distributor is deemed a related person",
+                                              "Yes, unless aggregate turnover exceeds ₹ 10 crore",
+                                              "No, because bulk quantity falls below 50 MT threshold"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Explanation (c) to Sec 15, persons who are associated in the business of one another such that one is the sole agent, sole distributor, or sole concessionaire of the other are deemed \u0027related persons\u0027. Hence Sec 15(1) transaction value cannot apply automatically; Rule 28 governs."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_EASY_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What is the statutory status between Sagar Cement Works Ltd. and Kaveri Traders Pvt. Ltd. on account of Ms. Meera\u0027s shareholdings (28% and 30%)?",
+                              "options":  [
+                                              "Unrelated persons since shareholdings are below 50%",
+                                              "Distinct persons sharing the same corporate PAN",
+                                              "Deemed related persons because common holding reaches 25%",
+                                              "Principal and agent for all intra-State supplies"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Explanation (a)(iv) to Sec 15, any person directly or indirectly owning, controlling, or holding 25% or more of the outstanding voting stock or shares of both entities renders them \u0027related persons\u0027."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_EASY_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "How is the ₹ 50,000 refundable steel silo deposit treated under the statutory definition of \u0027consideration\u0027 when silos are returned intact?",
+                              "options":  [
+                                              "Excluded only when deposits remain below ₹ 1,00,000",
+                                              "Included immediately on receipt as interest-free advance",
+                                              "Taxed at 10% notional annual interest benefit",
+                                              "Excluded unless forfeited or applied toward consideration"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the proviso to Sec 2(31), a deposit given in respect of supply of goods or services shall not be considered as payment made for such supply unless the supplier applies such deposit as consideration for the said supply."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_EASY_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "If Patel Infrastructure purchases cement for its inter-State highway site in Rajasthan, how do CGST valuation rules apply to that IGST transaction?",
+                              "options":  [
+                                              "IGST Act expressly extends CGST valuation provisions mutatis mutandis",
+                                              "Separate IGST valuation sections override CGST rules",
+                                              "Inter-State supplies always require cost-plus-10% valuation",
+                                              "Subsidies from State Governments become taxable under IGST"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Section 20 of the IGST Act expressly makes CGST provisions relating to time and value of supply applicable mutatis mutandis to inter-State supplies chargeable to IGST."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T1_MED",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Scope, Definitions, Related Persons \u0026 Transaction Value (Sec 2, Sec 15(1), Sec 20 IGST \u0026 Explanation)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003eExamine the corporate and family group structure of \u003cstrong\u003eBharat Heritage Group\u003c/strong\u003e during September:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eArjun Fabrics (Proprietor: Mr. Arjun)\u003c/strong\u003e supplies custom corporate suiting free of cost to \u003cstrong\u003eMr. Kabir\u003c/strong\u003e (Arjun\u0027s non-dependent adult younger brother who runs his own independent software business), and separately to \u003cstrong\u003eMrs. Kavita\u003c/strong\u003e (Arjun\u0027s wife).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eAlpha Tools Ltd.\u003c/strong\u003e and \u003cstrong\u003eBeta Machinery Ltd.\u003c/strong\u003e have no cross-shareholding, but together they jointly control a third company, \u003cstrong\u003eGamma Components Pvt. Ltd.\u003c/strong\u003e (via shareholder agreement giving both joint veto over board policy).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSurya Numismatics \u0026amp; Forex\u003c/strong\u003e sells two items: (a) ₹ 1,00,000 normal ₹ 500 currency notes exchanged for ₹ 1,00,000 in ₹ 100 notes for zero fee; and (b) rare 1947 British-India silver coins held for numismatic collection value sold to a collector for ₹ 2,40,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eWealthBridge Securities Ltd.\u003c/strong\u003e charges ₹ 1,50,000 brokerage for facilitating purchase and sale of listed equity shares on NSE for a client.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_MED_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Which free-of-cost supply by Mr. Arjun triggers related-person valuation under GST family definitions?",
+                              "options":  [
+                                              "Both supplies to Mr. Kabir and Mrs. Kavita",
+                                              "Only the supply to Mrs. Kavita, not independent brother Kabir",
+                                              "Only the supply to Mr. Kabir as an adult business peer",
+                                              "Neither supply because family covers only minor children"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 2(49), \u0027family\u0027 covers (i) spouse and children (unconditionally), and (ii) parents, grand-parents, brothers, and sisters ONLY if wholly or mainly dependent on the person. Hence wife Kavita is a related person, whereas non-dependent brother Kabir is NOT!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_MED_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Are Alpha Tools Ltd. and Beta Machinery Ltd. \u0027related persons\u0027 under GST when they have no cross-shareholding?",
+                              "options":  [
+                                              "No, because neither company holds 25% shares in the other",
+                                              "Only if Gamma Components turns over above ₹ 2 crore",
+                                              "Yes, because together they control a third person",
+                                              "No, unless they share common managing directors"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Explanation (a)(vii) to Sec 15, persons are deemed \u0027related persons\u0027 if \u0027together they directly or indirectly control a third person\u0027. Both legal persons (companies) are expressly covered by Explanation (b)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_MED_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "How are Surya Numismatics \u0026 Forex\u0027s two transactions classified for GST valuation purposes?",
+                              "options":  [
+                                              "Both excluded from GST as legal-tender currency",
+                                              "Both taxable at 100% of gross face/sale value",
+                                              "Denomination exchange taxed at 1%; numismatic coins exempt",
+                                              "Denomination exchange excluded as money; numismatic coins taxable"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Sec 2(75), currency exchanged with Indian legal tender of another denomination (with zero separate charge) is \u0027money\u0027 (outside goods/services), whereas currency held for its numismatic value is expressly excluded from \u0027money\u0027 and becomes taxable goods (₹ 2,40,000)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_MED_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Is WealthBridge Securities Ltd.\u0027s ₹ 1,50,000 brokerage for facilitating equity share trades includible in taxable value of supply?",
+                              "options":  [
+                                              "Yes, because facilitating or arranging securities trades is a service",
+                                              "No, because shares are securities outside goods and services",
+                                              "No, unless brokerage exceeds ₹ 5,00,000 per trade",
+                                              "Only 1% of brokerage is taxable under money-changing rules"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "While securities themselves are excluded from \u0027goods\u0027 and \u0027services\u0027, the Explanation to Sec 2(102) explicitly clarifies that \u0027services\u0027 includes facilitating or arranging transactions in securities. Thus brokerage of ₹ 1,50,000 is fully taxable."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_MED_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Under the GST definition of \u0027recipient\u0027, where no consideration is payable for a free supply of services, who is treated as the recipient?",
+                              "options":  [
+                                              "Person holding title to physical premises",
+                                              "Person to whom the service is rendered",
+                                              "Commission agent who introduced the parties",
+                                              "Registered branch nearest to the supplier"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 2(93)(c), where no consideration is payable for the supply of a service, \u0027recipient\u0027 means the person to whom the service is rendered."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T1_HARD",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Scope, Definitions, Related Persons \u0026 Transaction Value (Sec 2, Sec 15(1), Sec 20 IGST \u0026 Explanation)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003ePinnacle Mobility Ltd.\u003c/strong\u003e distributes electric two-wheelers across Western India through multiple arrangements:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eRelated Entity Verification:\u003c/strong\u003e Pinnacle holds \u003cstrong\u003e26% voting stock\u003c/strong\u003e in \u003cstrong\u003eVoltBattery Pvt. Ltd.\u003c/strong\u003e; VoltBattery and \u003cstrong\u003eGridCharge LLP\u003c/strong\u003e are legally recognised partners in a joint EV-charging firm; and Mr. Verma is an executive director of both Pinnacle Mobility Ltd. and \u003cstrong\u003eAlloyCast Ltd.\u003c/strong\u003e\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSecurity Forfeiture \u0026amp; Price Reductions:\u003c/strong\u003e Dealer \u003cem\u003eMetro Motors\u003c/em\u003e paid ₹ 3,00,000 refundable showroom security deposit upon dealership onboarding. Due to Metro Motors defaulting on cancellation terms for an order of 10 scooters, Pinnacle forfeits ₹ 1,20,000 out of the deposit towards scooter cancellation charges and refunds ₹ 1,80,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eThird-Party Payment \u0026amp; Inducement:\u003c/strong\u003e For a fleet order priced at ₹ 10,00,000 sold to \u003cem\u003eEcoFleet Cabs\u003c/em\u003e, EcoFleet pays ₹ 8,50,000 while a charitable ESG foundation pays the remaining ₹ 1,50,000 directly to Pinnacle (not a Government body) to support green fleets.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eEmployee Fringe Supply:\u003c/strong\u003e Pinnacle sells a display scooter (market price ₹ 1,10,000) to its full-time factory manager for a nominal ₹ 40,000.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_HARD_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Which pairs constitute \u0027related persons\u0027 under statutory deemed-relationship criteria?",
+                              "options":  [
+                                              "Pinnacle \u0026 VoltBattery, and Pinnacle \u0026 Factory Manager only",
+                                              "Only Pinnacle \u0026 VoltBattery (\u003e25%) and Employer-Employee",
+                                              "All four pairs: VoltBattery, Joint Firm partners, AlloyCast, Factory Manager",
+                                              "None, because 26% voting stock falls below 51% control"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Explanation (a) to Sec 15: Pinnacle-VoltBattery (26% voting stock \u003e= 25% / direct or indirect holding/control), VoltBattery-GridCharge (legally recognised partners u/a(ii)), Pinnacle-AlloyCast (Mr. Verma is officer/director of both businesses u/a(i)), and Pinnacle-Factory Manager (employer-employee u/a(iii)) ALL qualify as related persons!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_HARD_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What portion of the ₹ 3,00,000 security deposit from Metro Motors becomes \u0027consideration\u0027 for GST valuation?",
+                              "options":  [
+                                              "Full ₹ 3,00,000 upon initial receipt",
+                                              "Only ₹ 1,80,000 refunded portion",
+                                              "Zero, as deposits remain outside consideration forever",
+                                              "Only the ₹ 1,20,000 appropriated by Pinnacle"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the proviso to Sec 2(31), a deposit is not treated as payment UNLESS the supplier applies such deposit as consideration for the supply. Here ₹ 1,20,000 applied towards charges is consideration, while ₹ 1,80,000 refunded is not."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_HARD_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What is the taxable consideration for the fleet sale to EcoFleet Cabs (₹ 8,50,000 paid by EcoFleet + ₹ 1,50,000 paid by non-govt ESG foundation)?",
+                              "options":  [
+                                              "₹ 10,00,000 (includes third-party pay)",
+                                              "₹ 8,50,000 only (third-party payment excluded)",
+                                              "₹ 11,50,000 (double counting inducement)",
+                                              "₹ 1,50,000 only as corporate sponsorship"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 2(31)(a), consideration includes payment made \u0027whether by the recipient or by any other person\u0027, excluding only subsidies given by Central or State Governments (and non-govt subsidies linked to price are also includible u/s 15(2)(e)). Total value = ₹ 10,00,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_HARD_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Why can Pinnacle NOT adopt ₹ 40,000 as transaction value for the scooter sold to its full-time factory manager?",
+                              "options":  [
+                                              "Factory managers cannot buy display scooters legally",
+                                              "Employer and employee are related, invalidating transaction value",
+                                              "Vehicles sold below ₹ 50,000 attract residual valuation",
+                                              "Price paid in instalments bars transaction value"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Explanation (a)(iii) to Sec 15, employer and employee are \u0027related persons\u0027. Since Sec 15(1) transaction value requires supplier and recipient to be unrelated, value must be determined under Chapter IV valuation rules (Rule 28)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T1_HARD_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "If Pinnacle\u0027s online gaming affiliate accepts Virtual Digital Assets (cryptocurrency) from users instead of INR to enter specified gaming pools, how is the affiliate treated?",
+                              "options":  [
+                                              "As a barter intermediary exempt from valuation rules",
+                                              "Outside GST until crypto converts into INR bank balance",
+                                              "As the deemed supplier receiving money\u0027s worth consideration",
+                                              "Taxable only on 1% spread over RBI reference rate"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the proviso to Sec 2(105), a person organising/operating a digital platform for specified actionable claims is deemed the \u0027supplier\u0027 whether consideration in money or money\u0027s worth, including Virtual Digital Assets, is paid to or through him."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T2_EASY",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Inclusions in Transaction Value — Taxes, Third-Party Payments, FOC Moulds, Incidentals, Interest \u0026 Subsidies (Sec 15(2))",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSurya Enterprises Ltd.\u003c/strong\u003e (a registered manufacturer in Jaipur) sells specialty industrial equipment to an unrelated buyer \u003cstrong\u003eMeenakshi Textiles\u003c/strong\u003e in Udaipur. Invoice and transaction details (amounts exclusive of GST) are:\u003c/p\u003e\u003cul\u003e\u003cli\u003eContracted base machine price: ₹ 5,00,000\u003c/li\u003e\u003cli\u003eMunicipal green-cess / local body fee levied on sale \u0026amp; charged separately: ₹ 15,000\u003c/li\u003e\u003cli\u003eProtective wooden crate packing \u0026amp; pre-delivery testing charged by Surya: ₹ 22,000\u003c/li\u003e\u003cli\u003eIncome-tax TCS @ 0.1% collected separately on the invoice: ₹ 537\u003c/li\u003e\u003cli\u003eOutward freight \u0026amp; transit insurance (contract is FOR buyer\u0027s Udaipur premises; arranged \u0026amp; billed by Surya): ₹ 18,000\u003c/li\u003e\u003cli\u003eCGST \u0026amp; SGST @ 18% charged separately on invoice\u003c/li\u003e\u003c/ul\u003e\u003cp\u003eAdditionally, Surya receives a price-linked subsidy of ₹ 40,000 per machine from the \u003cstrong\u003eRajasthan State Government\u003c/strong\u003e (base price of ₹ 5,00,000 is fixed after deducting this subsidy).\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_EASY_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the taxable value of supply of the industrial equipment sold by Surya Enterprises Ltd. to Meenakshi Textiles:",
+                              "options":  [
+                                              "₹ 5,37,000",
+                                              "₹ 5,95,000",
+                                              "₹ 5,55,537",
+                                              "₹ 5,55,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Base price (₹ 5,00,000) + Municipal cess u/s 15(2)(a) (₹ 15,000) + Packing \u0026 testing u/s 15(2)(c) (₹ 22,000) + Outward freight \u0026 insurance on FOR delivery basis (₹ 18,000) = ₹ 5,55,000. Both Income-tax TCS (₹ 537, interim levy not a tax u/s 15(2)(a)) and State Govt subsidy (₹ 40,000, excluded u/s 15(2)(e)) are excluded!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_EASY_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Why is the ₹ 537 Income-tax TCS (Tax Collected at Source) NOT added to the GST taxable value?",
+                              "options":  [
+                                              "It is an interim income-tax collection modality, not a tax on supply",
+                                              "Because amounts below ₹ 1,000 are ignored in valuation",
+                                              "Only TDS, not TCS, is ever excluded from transaction value",
+                                              "Because TCS is subsumed inside CGST and SGST"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "As clarified vide Circular No. 76/50/2018-GST, TCS under the Income-tax Act, 1961 is merely an interim levy/modality for tax collection not having the character of a tax on goods/services, and is therefore NOT includible u/s 15(2)(a)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_EASY_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What would be the taxable value if the ₹ 40,000 price-linked subsidy were instead paid by a non-government CSR Trade Association?",
+                              "options":  [
+                                              "₹ 5,55,000 (unchanged)",
+                                              "₹ 5,95,000 (₹ 40,000 added)",
+                                              "₹ 5,15,000 (₹ 40,000 deducted)",
+                                              "₹ 5,95,537"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 15(2)(e), subsidies directly linked to price MUST be included in transaction value EXCEPT subsidies provided by the Central Government or a State Government. Hence ₹ 40,000 from a CSR Trade Association is added: ₹ 5,55,000 + ₹ 40,000 = ₹ 5,95,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_EASY_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "At what GST rate are the ₹ 18,000 outward freight \u0026 transit insurance charges taxed when Surya supplies the machine on FOR buyer\u0027s premises terms (say GTA rate is 5% vs Machine rate 18%)?",
+                              "options":  [
+                                              "5% standalone freight service rate",
+                                              "Exempt from GST as GTA freight",
+                                              "18% principal supply rate (machine)",
+                                              "Pro-rata average of 18% and 5%"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Where the supplier agrees to deliver goods at buyer\u0027s premises (FOR contract) and arranges freight/insurance, it constitutes a composite supply u/s 8(a) with goods (machine) as principal supply. Hence freight/insurance bears the machine rate (18%)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_EASY_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "If Meenakshi Textiles had instead bought the machine on an ex-factory basis and contracted directly with an independent transporter paying ₹ 18,000 freight directly, what would be Surya\u0027s taxable value?",
+                              "options":  [
+                                              "₹ 5,55,000",
+                                              "₹ 5,00,000",
+                                              "₹ 5,15,000",
+                                              "₹ 5,37,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under an ex-factory contract where buyer contracts and pays freight directly (no liability of supplier u/s 15(2)(b)), outward freight (₹ 18,000) does NOT form part of supplier\u0027s value -\u003e ₹ 5,55,000 - ₹ 18,000 = ₹ 5,37,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T2_MED",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Inclusions in Transaction Value — Taxes, Third-Party Payments, FOC Moulds, Incidentals, Interest \u0026 Subsidies (Sec 15(2))",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003ePrecision Auto Ancillaries Ltd.\u003c/strong\u003e (Chennai) manufactures dashboard plastic components (GST @ 18%) for \u003cstrong\u003eZenith Motors Ltd.\u003c/strong\u003e (OEM). Examine the transactions for August:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eTooling / Moulds Arrangement A:\u003c/strong\u003e Under Contract 1 (worth ₹ 10,00,000 components), Zenith Motors (OEM) owns custom injection moulds worth ₹ 4,00,000 (amortised share ₹ 80,000) and sends them free of cost (FOC) to Precision Auto purely for moulding Zenith\u0027s order; the contract clearly requires Zenith to supply these moulds.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eTooling / Moulds Arrangement B:\u003c/strong\u003e Under Contract 2 (worth ₹ 6,00,000 components), Precision Auto had contractually undertaken responsibility to manufacture components using moulds belonging to \u003cem\u003ePrecision Auto itself\u003c/em\u003e; however, Zenith Motors procures and supplies those moulds FOC to Precision Auto (amortised cost attributable to Contract 2 = ₹ 60,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDealers\u0027 Conference \u0026amp; Direct Vendor Payment:\u003c/strong\u003e Precision Auto separately hires an event manager \u003cstrong\u003eGrand Eventz\u003c/strong\u003e for ₹ 4,00,000 to organize a dealers\u0027 meet. Under Grand Eventz\u0027s contract with vendors, Grand Eventz is liable to pay ₹ 50,000 to a caterer, but Precision Auto pays that ₹ 50,000 directly to the caterer at the venue, and Grand Eventz excludes ₹ 50,000 from its invoice of ₹ 3,50,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMunicipal Tax by Landlord:\u003c/strong\u003e Precision Auto pays ₹ 1,20,000 monthly rent to a landlord; the landlord separately paid ₹ 18,000 property municipal tax directly to the municipal corporation and did NOT pass on or charge this ₹ 18,000 to Precision Auto.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_MED_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value for Contract 1 (₹ 10,00,000) and Contract 2 (₹ 6,00,000) regarding FOC moulds provided by OEM Zenith Motors:",
+                              "options":  [
+                                              "Contract 1: ₹ 10,00,000; Contract 2: ₹ 6,60,000",
+                                              "Contract 1: ₹ 10,80,000; Contract 2: ₹ 6,60,000",
+                                              "Contract 1: ₹ 10,00,000; Contract 2: ₹ 6,00,000",
+                                              "Contract 1: ₹ 10,80,000; Contract 2: ₹ 6,00,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "As clarified vide Circular No. 47/21/2018-GST: in Contract 1, moulds owned by OEM belong to OEM\u0027s contractual scope (component maker was NOT liable to incur their cost), so ₹ 80,000 is NOT added (value = ₹ 10,00,000). In Contract 2, component maker was contractually liable to use its own moulds, so amortised cost (₹ 60,000) IS added u/s 15(2)(b) (value = ₹ 6,60,000)!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_MED_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value of supply made by event manager Grand Eventz to Precision Auto for the dealers\u0027 meet:",
+                              "options":  [
+                                              "₹ 3,50,000",
+                                              "₹ 4,00,000",
+                                              "₹ 4,50,000",
+                                              "₹ 3,00,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 15(2)(b), any amount that the supplier (Grand Eventz) is contractually liable to pay in relation to the supply (₹ 50,000 catering liability) but incurred directly by the recipient (Precision Auto) and omitted from Grand Eventz\u0027s bill must be INCLUDED in Grand Eventz\u0027s value: ₹ 3,50,000 + ₹ 50,000 = ₹ 4,00,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_MED_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What is the taxable value of commercial renting service billed by the landlord to Precision Auto?",
+                              "options":  [
+                                              "₹ 1,02,000 (₹ 1,20,000 less municipal tax)",
+                                              "₹ 1,38,000 (municipal tax must always be added)",
+                                              "₹ 1,20,000 (municipal tax neither added nor deducted)",
+                                              "₹ 1,18,000 (net of proportionate local cess)"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 15(2)(a), non-GST taxes are included \u0027if charged separately by the supplier\u0027. Because the landlord neither charged ₹ 18,000 municipal tax to the tenant nor billed it, it is neither added (value = ₹ 1,20,000) nor deductible from agreed rent (see TYK Q7 Dushyant!)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_MED_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Suppose Precision Auto\u0027s buyer delays payment on an unrelated sale of ₹ 2,00,000 (attracting 18% GST) beyond free credit period and pays ₹ 5,900 as total delayed-payment interest without paying separate GST. What taxable value is added for such interest?",
+                              "options":  [
+                                              "₹ 5,900",
+                                              "Nil (interest is exempt)",
+                                              "₹ 4,838",
+                                              "₹ 5,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Sec 15(2)(d), delayed-payment interest is includible at the same GST rate as the main goods (18%). Since no separate GST was recovered, ₹ 5,900 is cum-tax: taxable value = ₹ 5,900 × 100/118 = ₹ 5,000 (just like SA Ltd. Illustration 2!)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_MED_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Which type of grant or subsidy received by Precision Auto is NOT includible in taxable value of supply?",
+                              "options":  [
+                                              "General lump-sum R\u0026D grant unlinked to selling price",
+                                              "Per-unit price subsidy from holding company",
+                                              "Per-piece subsidy from CSR NGO reducing buyer price",
+                                              "Commission paid to sales agent recovered on invoice"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Sec 15(2)(e), only subsidies \u0027directly linked to the price\u0027 (from non-Government sources) are included. Blanket subsidies or general R\u0026D grants not directly linked to the price of supply are NOT includible."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T2_HARD",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Inclusions in Transaction Value — Taxes, Third-Party Payments, FOC Moulds, Incidentals, Interest \u0026 Subsidies (Sec 15(2))",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSurya Tobacco \u0026amp; Beverage Co.\u003c/strong\u003e (Kolkata, regular GST registered manufacturer) supplies specialty pipe tobacco / cigar assortments (GST @ 18% assumed for computation, plus Central Excise Duty) to an unrelated distributor \u003cstrong\u003eVardhman Agencies\u003c/strong\u003e (Mumbai) on \u003cstrong\u003e10th October\u003c/strong\u003e. Particulars from the contract and books (all amounts exclusive of GST unless specified):\u003c/p\u003e\u003cul\u003e\u003cli\u003eContracted base price (after deducting ₹ 40,000 price-linked subsidy from parent company \u003cem\u003eGlobalLeaf Holdings\u003c/em\u003e, and ₹ 30,000 export-promotion subsidy from \u003cem\u003eCentral Government\u003c/em\u003e): \u003cstrong\u003e₹ 8,00,000\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003eCentral Excise Duty leviable \u0026amp; charged separately on invoice: \u003cstrong\u003e₹ 80,000\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003ePre-delivery quality-certification \u0026amp; weighment charges incurred and billed by Surya: \u003cstrong\u003e₹ 24,000\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003eSelling agent\u0027s commission payable by Surya (₹ 25,000) — Vardhman Agencies pays ₹ 25,000 directly to the agent on Surya\u0027s instruction, and Surya deducts it from invoice billing (omitted from the ₹ 8,00,000 above).\u003c/li\u003e\u003cli\u003eContract is ex-factory Kolkata; however, on Vardhman\u0027s written request, Surya pays ₹ 16,000 freight to transporter strictly as reimbursement agent, and Vardhman also pays ₹ 904 Income-tax TCS billed separately.\u003c/li\u003e\u003cli\u003eVardhman delays payment beyond the 30-day credit period and settles the dues on \u003cstrong\u003e25th November\u003c/strong\u003e along with \u003cstrong\u003e₹ 17,700\u003c/strong\u003e towards delayed-payment interest (no separate GST billed on interest).\u003c/li\u003e\u003c/ul\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_HARD_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the transaction value of supply taxable in October (at the time of original invoice/supply on 10th October):",
+                              "options":  [
+                                              "₹ 9,99,000",
+                                              "₹ 9,69,000",
+                                              "₹ 9,85,000",
+                                              "₹ 9,44,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Step-by-step computation: Base price (₹ 8,00,000) + Holding co. non-govt price subsidy u/s 15(2)(e) (₹ 40,000) [Central Govt ₹ 30,000 excluded!] + Central Excise Duty u/s 15(2)(a) (₹ 80,000) + Certification \u0026 weighment u/s 15(2)(c) (₹ 24,000) + Agent commission paid directly by recipient on supplier\u0027s liability u/s 15(2)(b) (₹ 25,000) = ₹ 9,69,000! (Ex-factory pure-agent freight ₹ 16,000 and IT TCS ₹ 904 excluded!)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_HARD_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "How is the ₹ 17,700 delayed-payment interest collected on 25th November valued and timed for GST liability?",
+                              "options":  [
+                                              "₹ 17,700 taxable in October",
+                                              "₹ 17,700 taxable in November",
+                                              "₹ 15,000 taxable in November",
+                                              "₹ 15,000 taxable in October"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Two combined provisions: (1) Under Sec 15(2)(d) r/w Rule 35 (no separate GST billed -\u003e inclusive of 18% GST), taxable value of interest = ₹ 17,700 × 100/118 = ₹ 15,000; (2) Under Sec 12(6), TOS for delayed-payment interest is the date supplier receives it = 25th November!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_HARD_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What is the cumulative taxable value of supply (October supply + November delayed-payment interest)?",
+                              "options":  [
+                                              "₹ 10,00,000",
+                                              "₹ 9,86,700",
+                                              "₹ 10,14,000",
+                                              "₹ 9,84,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "October original supply taxable value (₹ 9,69,000) + November interest taxable value (₹ 15,000) = ₹ 9,84,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_HARD_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "If the ₹ 30,000 Central Government subsidy had instead been granted directly to Vardhman Agencies (the buyer) rather than Surya Tobacco, how would it affect Surya\u0027s taxable value?",
+                              "options":  [
+                                              "Remains excluded; value stays ₹ 9,69,000",
+                                              "Deducted further to ₹ 7,70,000",
+                                              "Must be added back raising value to ₹ 9,99,000",
+                                              "Reduces Excise Duty component proportionally"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under the Explanation to Sec 15(2)(e), \u0027the amount of subsidy shall be included in the value of supply of the supplier who receives the subsidy\u0027, and Central/State Govt subsidies are excluded regardless."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T2_HARD_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Why is the ₹ 25,000 selling agent commission added to Surya\u0027s value even though Vardhman Agencies paid the agent directly?",
+                              "options":  [
+                                              "Because any commission above ₹ 10,000 triggers RCM",
+                                              "It was Surya\u0027s own obligation paid by the buyer",
+                                              "Because agents are always deemed related persons",
+                                              "Because bank debits override invoice billing limits"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sec 15(2)(b), any amount that the supplier (Surya) is liable to pay in relation to the supply, incurred by the recipient (Vardhman) and not already included in price, MUST be added to the supplier\u0027s transaction value."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T3_EASY",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Exclusions \u0026 Discounts, Secondary Discounts \u0026 No Claim Bonus (Sec 15(3), Circulars 92/11/2019, 186/18/2022 \u0026 251/08/2025)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSaffron Confectionery Ltd.\u003c/strong\u003e (registered in Ahmedabad, supplies biscuits taxable @ 18% GST) adopts four discount schemes during Q3:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eScheme 1 — Staggered Invoice Discount:\u003c/strong\u003e Catalog offers \u0027Buy more, Save more\u0027: 10% for orders above ₹ 50,000 and 20% for orders above ₹ 1,00,000. Buyer \u003cem\u003eAakash Mart\u003c/em\u003e orders ₹ 1,20,000 on \u003cstrong\u003e5th October\u003c/strong\u003e; 20% discount (₹ 24,000) is duly shown on the tax invoice.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eScheme 2 — Prompt Cash Discount:\u003c/strong\u003e Contract entered on 1st October stipulates 2% cash discount if full invoice value is paid within 15 days. \u003cem\u003eBhumi Traders\u003c/em\u003e buys ₹ 2,00,000 on \u003cstrong\u003e10th October\u003c/strong\u003e (billed ₹ 2,00,000 + ₹ 36,000 GST), takes full ₹ 36,000 ITC, pays within 15 days on \u003cstrong\u003e20th October\u003c/strong\u003e, receives GST credit note for ₹ 4,000 + ₹ 720 GST, and reverses ₹ 720 ITC.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eScheme 3 — Surprise Year-End Cashback:\u003c/strong\u003e On \u003cstrong\u003e20th November\u003c/strong\u003e, without any prior agreement at supply time, Saffron rewards loyal distributor \u003cem\u003eChirag Foods\u003c/em\u003e with a 3% retrospective price reduction on earlier invoices totaling ₹ 5,00,000 via a financial credit note of ₹ 15,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eScheme 4 — Motor Insurance Policy:\u003c/strong\u003e Separately, Saffron renews its commercial fleet motor policy where insurer \u003cem\u003eSuraksha General Insurance\u003c/em\u003e specifies 25% No Claim Bonus (NCB) on ₹ 1,00,000 own-damage premium inside both policy schedule and invoice (net billed: ₹ 75,000).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_EASY_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value under Scheme 1 (Aakash Mart order of ₹ 1,20,000 with 20% staggered discount recorded on invoice):",
+                              "options":  [
+                                              "₹ 1,20,000",
+                                              "₹ 1,08,000",
+                                              "₹ 96,000",
+                                              "₹ 86,400"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Staggered discounts (\u0027Buy more, Save more\u0027) given at the time of supply and duly recorded on the invoice are deductible u/s 15(3)(a). Taxable value = ₹ 1,20,000 - ₹ 24,000 = ₹ 96,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_EASY_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Can Saffron Confectionery reduce its GST output liability by ₹ 720 under Scheme 2 (Bhumi Traders 2% prompt payment discount)?",
+                              "options":  [
+                                              "No, because discount was not deducted on original invoice",
+                                              "Yes, even if Bhumi Traders retains the full ₹ 36,000 ITC",
+                                              "No, unless Bhumi Traders cancels the original supply",
+                                              "Yes, as pre-existing agreement, invoice link, and ITC reversal exist"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Sec 15(3)(b), post-supply discount is deductible when (i) established under an agreement existing at/before supply and linked to relevant invoices, and (ii) proportionate ITC (₹ 720) is reversed by recipient on basis of supplier\u0027s GST credit note."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_EASY_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "How does Scheme 3 (retrospective unagreed ₹ 15,000 discount to Chirag Foods) impact GST value and ITC?",
+                              "options":  [
+                                              "GST value stays ₹ 5,00,000; Chirag needs no ITC reversal",
+                                              "Taxable value drops to ₹ 4,85,000 and GST reduces by ₹ 2,700",
+                                              "Saffron must still reverse output tax via commercial credit note",
+                                              "Chirag must reverse ₹ 2,700 ITC despite no GST credit note"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "A secondary discount not known at/before supply does NOT satisfy Sec 15(3)(b), so GST remains payable on ₹ 5,00,000. The supplier issues a commercial/financial credit note (without GST), and recipient need NOT reverse ITC!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_EASY_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What is the taxable value of insurance service supplied by Suraksha General Insurance to Saffron under Scheme 4?",
+                              "options":  [
+                                              "₹ 1,00,000 (NCB cannot be deducted)",
+                                              "₹ 75,000 (NCB pre-disclosed discount)",
+                                              "₹ 87,500 (50% NCB disallowance)",
+                                              "₹ 25,000 (only bonus portion taxed)"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "No Claim Bonus (NCB) pre-disclosed in policy documents and shown in the invoice satisfies Sec 15(3)(a), so GST is leviable only on the actual net premium of ₹ 75,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_EASY_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What net cash amount would Bhumi Traders have remitted to Saffron Confectionery under Scheme 2 on 20th October after accounting for the GST credit note?",
+                              "options":  [
+                                              "₹ 2,36,000",
+                                              "₹ 2,32,000",
+                                              "₹ 2,31,280",
+                                              "₹ 1,96,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Original invoice = ₹ 2,00,000 + ₹ 36,000 GST = ₹ 2,36,000. Less GST credit note for discount (₹ 4,000) + proportionate GST (₹ 720) = ₹ 4,720 -\u003e Net cash paid = ₹ 2,31,280 (exactly matching Pink \u0026 Blue Pvt. Ltd. Example 16!)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T3_MED",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Exclusions \u0026 Discounts, Secondary Discounts \u0026 No Claim Bonus (Sec 15(3), Circulars 92/11/2019, 186/18/2022 \u0026 251/08/2025)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eKrono Consumer Durables Ltd.\u003c/strong\u003e (manufacturer of smart TVs, GST @ 18%) sells TVs on principal-to-principal basis to authorized dealer \u003cstrong\u003eElectroWorld Retailers\u003c/strong\u003e at ₹ 40,000 per TV (total 100 TVs = ₹ 40,00,000). After transfer of title, evaluate three separate commercial schemes in November:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eCompetitive Price-Push Credit Note:\u003c/strong\u003e Due to unexpected market slowdown, Krono (with NO agreement with any end-consumer) issues a post-sale financial credit note of ₹ 2,000 per TV (₹ 2,00,000 total) to ElectroWorld purely to enable competitive retail pricing. ElectroWorld runs its own local newspaper ad campaign at its own cost to sell its owned TV stock faster.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eEnd-Customer Festival Commitment Scheme:\u003c/strong\u003e Separately, for corporate bank employees, Krono directly signed a tripartite/end-customer agreement promising end customers a festival price of ₹ 38,000 instead of ₹ 45,000, and instructs ElectroWorld to bill end customers at ₹ 38,000 while compensating ElectroWorld via ₹ 7,000 per TV commercial credit note (on 20 TVs sold to those employees).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCo-Branding \u0026amp; Special Display Service:\u003c/strong\u003e Separately, Krono executes a formal marketing agreement requiring ElectroWorld to construct a dedicated Krono brand-experience kiosk in its flagship mall store and manage citywide Krono launch events for an explicit agreed fee of ₹ 1,50,000.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_MED_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Under Scheme 1 (price-push credit note of ₹ 2,00,000 with no end-consumer agreement), is this ₹ 2,00,000 treated as third-party consideration for ElectroWorld\u0027s retail sale of TVs?",
+                              "options":  [
+                                              "Yes, as inducement from manufacturer for retail sale",
+                                              "Yes, because retail ad boost benefits Krono brand equity",
+                                              "Yes, unless ElectroWorld reverses proportionate ITC",
+                                              "No, principal-to-principal discount merely lowers dealer\u0027s purchase cost"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "When manufacturer sells on principal-to-principal basis transferring title to dealer and has NO agreement with the end customer, a post-sale financial credit note purely to push competitive sales is NOT an inducement consideration for the dealer\u0027s subsequent retail supply."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_MED_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Are ElectroWorld\u0027s self-initiated local newspaper ads under Scheme 1 taxable as a separate promotional service rendered to Krono?",
+                              "options":  [
+                                              "No, promoting dealer\u0027s own goods does not create separate service",
+                                              "Yes, valued at deemed open market value of advertising",
+                                              "Yes, equal to the ₹ 2,00,000 financial credit note received",
+                                              "Only if Krono claims ITC on ElectroWorld\u0027s invoices"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "When a dealer boosts sales of goods that the dealer itself owns without a separate explicit advertising contract/consideration, general post-sale discounts are NOT consideration for an independent promotional service to the manufacturer."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_MED_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Under Scheme 2 (Krono has prior agreement with end customer for ₹ 38,000 discounted price and reimburses ₹ 7,000/TV via CN), what is ElectroWorld\u0027s taxable value per TV sold to those employees?",
+                              "options":  [
+                                              "₹ 38,000 only",
+                                              "₹ 45,000 (includes Krono inducement)",
+                                              "₹ 31,000 (net of manufacturer credit note)",
+                                              "₹ 40,000 (original factory purchase price)"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Where the manufacturer has an agreement with end customers to supply at a discounted price (₹ 38,000) and issues commercial credit notes (₹ 7,000) enabling the dealer to deliver at that agreed discounted rate, such ₹ 7,000 post-sale credit note IS included in overall consideration as inducement u/s 2(31) -\u003e ₹ 45,000 per TV!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_MED_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "How is the explicit ₹ 1,50,000 agreed fee under Scheme 3 (dedicated Krono mall kiosk \u0026 launch events) treated for GST?",
+                              "options":  [
+                                              "Tax-free trade rebate deducted from TV billing",
+                                              "Included in Krono\u0027s own outward TV value",
+                                              "Separate taxable promotional service supplied by ElectroWorld",
+                                              "Ignored under commercial credit note exclusion"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "When a dealer undertakes specific promotional activities (co-branding, exhibition, launch drives) explicitly stated in an agreement with a clearly defined consideration (₹ 1,50,000), it constitutes a distinct taxable supply of service by the dealer to the manufacturer."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_MED_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "If Krono sells 100 TVs on credit of 15 days offering 2% cash discount up front on the invoice (worth ₹ 40,00,000 - ₹ 80,000 = ₹ 39,20,000), and buyer defaults so Krono recovers the ₹ 80,000 discount (cum-tax) later, what value is taxable upon recovery?",
+                              "options":  [
+                                              "₹ 80,000 without GST adjustment",
+                                              "₹ 94,400 grossed up by 18%",
+                                              "Zero, as forfeited discounts remain exempt",
+                                              "₹ 67,797 (₹ 80,000 back-calculated @ 18% GST)"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "As established in Aviant Ltd. (TYK Q15), recovered cash discount where no separate GST is collected is cum-tax! Back-calculating u/r 35 at 18%: ₹ 80,000 × 100/118 = ₹ 67,796.61 (rounded ₹ 67,797)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T3_HARD",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Exclusions \u0026 Discounts, Secondary Discounts \u0026 No Claim Bonus (Sec 15(3), Circulars 92/11/2019, 186/18/2022 \u0026 251/08/2025)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eAviant Engineering Ltd.\u003c/strong\u003e (Noida, UP) supplies bottling machinery (GST @ 12%; unrelated wholesale list price ₹ 42,00,000) to \u003cstrong\u003eDaffodil Beverages Pvt. Ltd.\u003c/strong\u003e (Gurugram, Haryana) on \u003cstrong\u003e29th August\u003c/strong\u003e:\u003c/p\u003e\u003cul\u003e\u003cli\u003eAgreed base price for Daffodil: \u003cstrong\u003e₹ 40,00,000\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003eCompulsory handling \u0026amp; loading charges: \u003cstrong\u003e₹ 10,000\u003c/strong\u003e; site installation \u0026amp; commissioning (machinery can be dismantled/erected elsewhere): \u003cstrong\u003e₹ 1,00,000\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003eTransportation (GTA @ 5%): Contracted \u0026amp; paid directly by Daffodil to GTA: \u003cstrong\u003e₹ 45,000\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003ePrice-linked subsidy received by Aviant from its holding company \u003cem\u003eDiligent Ltd.\u003c/em\u003e: \u003cstrong\u003e₹ 2,00,000\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003eInvoice dated \u003cstrong\u003e29th August\u003c/strong\u003e deducts an upfront \u003cstrong\u003e2% cash discount on base machinery price\u003c/strong\u003e (assuming payment within 15 days). On default, Aviant recovers the forfeited cash discount (no separate GST recovered) PLUS simple interest @ \u003cstrong\u003e1% per month or part of a month\u003c/strong\u003e on total amount due from buyer (excluding taxes) from 29th August till actual payment on \u003cstrong\u003e30th September\u003c/strong\u003e (no separate GST recovered on interest).\u003c/li\u003e\u003c/ul\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_HARD_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the initial taxable value of supply for August (on 29th August invoice) before default adjustments:",
+                              "options":  [
+                                              "₹ 42,30,000",
+                                              "₹ 43,10,000",
+                                              "₹ 44,30,000",
+                                              "₹ 40,30,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Base price (₹ 40,00,000) + Handling/loading (₹ 10,000) + Installation/commissioning (₹ 1,00,000) + Holding co. price subsidy (₹ 2,00,000) = ₹ 43,10,000; Less 2% upfront cash discount on ₹ 40,00,000 (₹ 80,000) = ₹ 42,30,000! (Direct GTA freight ₹ 45,000 paid by buyer is excluded)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_HARD_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What amount forms the principal base for computing the simple interest @ 1% per month for delay from 29th August to 30th September (33 days = 2 months incl. part of a month)?",
+                              "options":  [
+                                              "₹ 42,30,000",
+                                              "₹ 41,10,000",
+                                              "₹ 43,10,000",
+                                              "₹ 40,00,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Interest is charged on total amount due from the customer (Daffodil), which EXCLUDES holding company\u0027s ₹ 2,00,000 subsidy! Amount due from buyer (excluding taxes, including recovered ₹ 80k discount, or total buyer receivable ₹ 40L + ₹ 10k + ₹ 1L) = ₹ 41,10,000! (For 2 months @ 1%/month = 2% = ₹ 82,200!)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_HARD_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the cum-tax gross amount received in September towards defaulted cash discount and delayed-payment interest, and the IGST @ 12% payable thereon:",
+                              "options":  [
+                                              "₹ 1,64,600 gross; IGST ₹ 17,636",
+                                              "₹ 1,62,200 gross; IGST ₹ 19,464",
+                                              "₹ 1,62,200 gross; IGST ₹ 17,379",
+                                              "₹ 82,200 gross; IGST ₹ 8,807"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Cash discount recovered (₹ 80,000) + Interest @ 2% on ₹ 41,10,000 (₹ 82,200) = ₹ 1,62,200 (inclusive of 12% IGST!). Back-calculating IGST u/r 35: ₹ 1,62,200 × 12/112 = ₹ 17,378.57 = ₹ 17,379!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_HARD_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute Aviant Engineering Ltd.\u0027s total IGST liability on the entire transaction (August supply + September recovery \u0026 interest):",
+                              "options":  [
+                                              "₹ 5,07,600",
+                                              "₹ 5,27,064",
+                                              "₹ 5,34,579",
+                                              "₹ 5,24,979"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "August IGST @ 12% on ₹ 42,30,000 = ₹ 5,07,600 + September IGST on interest \u0026 recovered discount = ₹ 17,379 -\u003e Total IGST = ₹ 5,24,979 (matching ICAI Study Material Illustration / TYK Q15 exact figure!)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T3_HARD_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "At what GST rate are the ₹ 1,00,000 installation and commissioning charges taxed (goods machine @ 12% vs other services @ 18%)?",
+                              "options":  [
+                                              "12% as part of composite supply of machinery",
+                                              "18% as standalone erection service",
+                                              "Exempt because machinery can be dismantled",
+                                              "5% matching GTA freight service"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Machinery supply + compulsory handling/loading + installation/commissioning forms a composite supply u/s 8(a) with machinery (12%) as the principal supply. Hence 12% applies to the entire composite bundle (and also to September interest \u0026 discount recovery!)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T4_EASY",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Non-Monetary Consideration, Distinct/Related Persons, Cross-Charge \u0026 Corporate Guarantees (Sec 15(4), Rules 27-31, Circulars)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003eEvaluate the four independent supply arrangements below (all figures exclusive of GST):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eExchange Offer (Non-Monetary Consideration):\u003c/strong\u003e \u003cem\u003eMobileZone Ltd.\u003c/em\u003e supplies a new smartphone (standalone cash price without exchange = ₹ 48,000) to an unrelated customer for ₹ 36,000 cash plus exchange of an old phone.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCustom Equipment Barter (No Open Market Value):\u003c/strong\u003e \u003cem\u003eTechCraft\u003c/em\u003e supplies a bespoke testing rig (open market value NOT available) to an unrelated firm for ₹ 2,50,000 cash plus a calibrated workstation (known market value = ₹ 45,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDistinct-Person Stock Transfer (No Full ITC at Recipient):\u003c/strong\u003e \u003cem\u003eOmega Auto (Maharashtra)\u003c/em\u003e transfers spare parts costing ₹ 1,00,000 to its own branch in Gujarat (where recipient branch is NOT eligible for full ITC because it makes exempt supplies; neither OMV nor like-kind goods value exists).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003ePersonal Guarantee by Director:\u003c/strong\u003e Managing Director Mr. Kapoor furnishes a personal bank guarantee for ₹ 10 crore credit facility of \u003cem\u003eOmega Auto Ltd.\u003c/em\u003e without any fee/remuneration (RBI restricts payment of guarantee fee to promoter-directors).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_EASY_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value of the new smartphone supplied by MobileZone Ltd. under the exchange offer:",
+                              "options":  [
+                                              "₹ 36,000",
+                                              "₹ 48,000",
+                                              "₹ 52,800",
+                                              "₹ 12,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 27(a), where consideration is not wholly in money, the FIRST value to be adopted is the Open Market Value (OMV) of the supply = ₹ 48,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_EASY_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value of the bespoke testing rig supplied by TechCraft where OMV is unavailable:",
+                              "options":  [
+                                              "₹ 2,50,000",
+                                              "₹ 2,75,000",
+                                              "₹ 2,95,000",
+                                              "₹ 3,24,500"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 27(b), when OMV is not available, value equals monetary consideration (₹ 2,50,000) + money equivalent of non-monetary consideration known at time of supply (₹ 45,000) = ₹ 2,95,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_EASY_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value for Omega Auto\u0027s stock transfer costing ₹ 1,00,000 when recipient branch lacks full ITC and OMV/like-kind are unavailable:",
+                              "options":  [
+                                              "₹ 1,00,000",
+                                              "Nil",
+                                              "₹ 90,000",
+                                              "₹ 1,10,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Because recipient distinct branch is NOT eligible for full ITC, the second proviso to Rule 28(1) (deeming invoice value as OMV) cannot be invoked! Without OMV or like-kind goods, Rule 28(1)(c) directs valuation via Rule 30 = 110% of cost = ₹ 1,10,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_EASY_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What is the taxable value of Mr. Kapoor\u0027s zero-remuneration personal bank guarantee given for Omega Auto Ltd.?",
+                              "options":  [
+                                              "Zero / Nil (no GST payable)",
+                                              "₹ 10,00,000 (1% of guaranteed limit)",
+                                              "₹ 1,10,000 (110% of bank stamp duty)",
+                                              "Determined by residual best judgement method"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "As clarified vide Circular No. 204/16/2023-GST, since RBI mandates that no consideration/commission may be paid by the company to a director for personal guarantee, Open Market Value is treated as ZERO and no GST is payable (unless exceptional remuneration is actually paid)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_EASY_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Which category of suppliers enjoys the option to bypass cost-plus-10% valuation and directly adopt the residual reasonable-means method when earlier methods fail?",
+                              "options":  [
+                                              "Suppliers of goods only",
+                                              "Suppliers of services only",
+                                              "Both goods and services equally",
+                                              "Principal-to-agent goods consignors only"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under the proviso to Rule 31, in the case of supply of SERVICES, the supplier may opt directly for Rule 31 (Best Judgement / reasonable means), ignoring Rule 30 (110% of cost). Suppliers of goods must exhaust Rule 30 first."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T4_MED",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Non-Monetary Consideration, Distinct/Related Persons, Cross-Charge \u0026 Corporate Guarantees (Sec 15(4), Rules 27-31, Circulars)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eVanguard Pharma \u0026amp; Holding Group\u003c/strong\u003e undertakes four intra-group / agent transactions during the year:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eIntermediate Chemical Stock Transfer:\u003c/strong\u003e Vanguard\u0027s Gujarat unit manufactures a proprietary drug intermediate costing ₹ 20,00,000 (invoice declared value = ₹ 20,00,000) and transfers it to its Himachal Pradesh unit (eligible for full ITC) for further conversion into tablets (NOT sold as such). Same-kind intermediate supplied locally by another manufacturer sells at ₹ 19,00,000 ex-factory.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eHO Internal Support Cross-Charge:\u003c/strong\u003e Vanguard Mumbai Head Office provides internal HR \u0026amp; IT administrative support to its Delhi Branch (which is eligible for \u003cem\u003efull ITC\u003c/em\u003e), and omits to raise any tax invoice for internally generated services worth ₹ 8,00,000 (salary cost component ₹ 5,00,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003ePrincipal–Agent Agricultural Consignment:\u003c/strong\u003e Vanguard Agro supplies 100 quintals of turmeric to its commission-agent (acting u/s 2(5) selling on Vanguard\u0027s behalf) who sells like-kind turmeric to unrelated buyers at ₹ 10,000/quintal; independent wholesale price sold directly to that agent by another supplier is ₹ 9,600/quintal.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eRetainership with Non-Monetary Benefit:\u003c/strong\u003e Consultant \u003cem\u003eRao \u0026amp; Co.\u003c/em\u003e receives ₹ 15,00,000 annual fee plus exclusive car with driver \u0026amp; fuel (OMV of comparable unrestricted consultancy = ₹ 18,00,000; car/fuel cost = ₹ 2,40,000).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_MED_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the value of the 1,000 units of proprietary drug intermediate transferred by Gujarat unit to Himachal Pradesh unit:",
+                              "options":  [
+                                              "₹ 19,00,000 (local like-kind price)",
+                                              "₹ 22,00,000 (110% of cost)",
+                                              "₹ 20,00,000 (invoice declared value)",
+                                              "₹ 17,10,000 (90% of local price)"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Matches ICAI TYK Q12 (Rustagi \u0026 Co.)! The 90% resale option does NOT apply because goods are processed, not sold \u0027as such\u0027. However, since Himachal unit is eligible for full ITC, the second proviso to Rule 28(1) deems the invoice declared value (₹ 20,00,000) to be the Open Market Value!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_MED_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What is the GST valuation of Mumbai HO\u0027s internally generated HR/IT services rendered to its full-ITC Delhi Branch when NO tax invoice is issued?",
+                              "options":  [
+                                              "₹ 8,80,000 (110% of total cost)",
+                                              "₹ 8,00,000 mandatory market value",
+                                              "₹ 5,50,000 (110% of employee salary cost)",
+                                              "Deemed to be Nil (no GST payable)"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "As clarified vide Circular No. 199/11/2023-GST, where full ITC is available to the recipient Branch Office and the HO has NOT issued an invoice for internally generated services, the value of such services is deemed declared as Nil (equal to OMV u/r 28 second proviso). Furthermore, HO employee salary cost need not be mandatorily included."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_MED_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Under Vanguard Agro\u0027s supply of 100 quintals of turmeric to its agent, what two valuation choices are available per quintal?",
+                              "options":  [
+                                              "₹ 9,600 (OMV) OR ₹ 9,000 (90% of agent\u0027s resale price)",
+                                              "₹ 10,000 (agent resale) OR ₹ 10,560 (110% of OMV)",
+                                              "₹ 9,000 mandatorily without option",
+                                              "₹ 9,600 mandatorily without option"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 29(a) (goods supplied between principal and agent), supplier has the option to adopt either Open Market Value (₹ 9,600/quintal) OR 90% of the price charged for like-kind goods by the recipient agent to his unrelated customer (90% of ₹ 10,000 = ₹ 9,000/quintal)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_MED_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value of consultancy services supplied by Rao \u0026 Co. (receiving ₹ 15,00,000 + car with driver \u0026 fuel):",
+                              "options":  [
+                                              "₹ 15,00,000",
+                                              "₹ 18,00,000",
+                                              "₹ 17,40,000",
+                                              "₹ 19,14,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Because non-monetary consideration (car + driver + fuel) exists, Rule 27 applies sequentially! Clause (a) requires adopting the Open Market Value (₹ 18,00,000) FIRST whenever available; monetary + non-monetary equivalent (₹ 15L + ₹ 2.4L = ₹ 17.4L) u/r 27(b) applies ONLY when OMV is unavailable."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_MED_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Had Delhi Branch in Item 2 been an exempt healthcare division (NOT eligible for full ITC), would Mumbai HO be legally forced to include the ₹ 5,00,000 HO employee salary cost in cross-charge value?",
+                              "options":  [
+                                              "Yes, salary cost is mandatory whenever ITC is blocked",
+                                              "Yes, at 110% of gross CTC under cost method",
+                                              "No, HO salary cost is not mandatorily includible even without full ITC",
+                                              "Only if total group turnover exceeds ₹ 50 crore"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Circular No. 199/11/2023-GST expressly clarified that even where full ITC is NOT available to the concerned Branch Office, the cost of salary of HO employees involved in providing internally generated services is NOT mandatorily required to be included in computing taxable value."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T4_HARD",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Non-Monetary Consideration, Distinct/Related Persons, Cross-Charge \u0026 Corporate Guarantees (Sec 15(4), Rules 27-31, Circulars)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eBharat InfraHoldings Ltd.\u003c/strong\u003e (Mumbai) executes complex intra-group corporate guarantees and cross-border related-party services (assume subsidiaries below are eligible only for \u003cstrong\u003epartial ITC — NOT full ITC\u003c/strong\u003e, except where specified, and GST @ 18%):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eMulti-Year Corporate Guarantee:\u003c/strong\u003e Bharat InfraHoldings furnishes a \u003cstrong\u003e3-year corporate guarantee\u003c/strong\u003e to SBI on behalf of Indian subsidiary \u003cem\u003eSolarGrid Ltd.\u003c/em\u003e (not eligible for full ITC) for a sanctioned loan limit of \u003cstrong\u003e₹ 50 crore\u003c/strong\u003e, charging actual guarantee fee of ₹ 10 lakh upfront. SolarGrid draws only ₹ 20 crore in Year 1.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eShort-Duration \u0026amp; Co-Guarantee:\u003c/strong\u003e Separately, Bharat InfraHoldings and associate \u003cem\u003eWindPower Ltd.\u003c/em\u003e act as joint co-guarantors (60% : 40% share) for a \u003cstrong\u003e6-month\u003c/strong\u003e bridge loan of ₹ 10 crore obtained by related Indian entity \u003cem\u003eBioFuel Ltd.\u003c/em\u003e (not eligible for full ITC) with zero consideration charged.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eLoan Takeover \u0026amp; Foreign Guarantee:\u003c/strong\u003e (a) HDFC Bank takes over an existing ₹ 30 crore loan of \u003cem\u003eSolarGrid Ltd.\u003c/em\u003e from ICICI Bank (existing corporate guarantee simply assigned, no fresh/renewed guarantee issued); (b) Bharat InfraHoldings separately issues a ₹ 25 crore corporate guarantee for its wholly owned subsidiary in Singapore (export of service).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eForeign Affiliate Support (Full ITC Available):\u003c/strong\u003e Bharat InfraHoldings\u0027 German parent provides management IT services (worth ₹ 40 lakh at cost) to Bharat InfraHoldings (now assuming this unit has \u003cem\u003efull ITC\u003c/em\u003e), and Bharat raises a self-invoice for only ₹ 12 lakh (omitting parent salary costs).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_HARD_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the taxable value at issuance for the 3-year ₹ 50 crore corporate guarantee provided to SolarGrid Ltd. (actual fee ₹ 10 lakh; drawn ₹ 20 crore):",
+                              "options":  [
+                                              "₹ 10,00,000 (actual fee)",
+                                              "₹ 50,00,000 (1% × 1 year × ₹ 50 crore)",
+                                              "₹ 60,00,000 (1% × 3 years × ₹ 20 crore drawn)",
+                                              "₹ 1,50,00,000 (1% × 3 years × ₹ 50 crore)"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Rule 28(2) \u0026 clarifying Circular: (1) Value is based on full guaranteed amount (₹ 50 Cr), NOT loan actually availed (₹ 20 Cr); (2) For 3-year guarantee, value = 1% × 3 years × ₹ 50 Cr = ₹ 1,50,00,000, compared against actual fee (₹ 10,00,000), whichever is HIGHER -\u003e ₹ 1,50,00,000 payable at issuance!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_HARD_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the proportionate taxable value in the hands of co-guarantors Bharat InfraHoldings (60%) and WindPower Ltd. (40%) for the 6-month ₹ 10 crore bridge loan:",
+                              "options":  [
+                                              "Bharat: ₹ 3,00,000; WindPower: ₹ 2,00,000",
+                                              "Bharat: ₹ 6,00,000; WindPower: ₹ 4,00,000",
+                                              "Bharat: ₹ 5,00,000; WindPower: ₹ 5,00,000",
+                                              "Nil for both since guarantee duration is under 1 year"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "For period \u003c 1 year (6 months = 6/12), valuation is pro-rated to 0.5% of ₹ 10 crore = ₹ 5,00,000 total. Across co-guarantors with 60:40 split: Bharat = 60% × ₹ 5,00,000 = ₹ 3,00,000; WindPower = 40% × ₹ 5,00,000 = ₹ 2,00,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_HARD_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "How are the HDFC Bank loan takeover (₹ 30 crore) and Singapore subsidiary corporate guarantee (₹ 25 crore) treated under special corporate guarantee valuation rules?",
+                              "options":  [
+                                              "Both trigger fresh 1% valuation on ₹ 30 Cr and ₹ 25 Cr",
+                                              "Neither triggers special 1% valuation (no fresh guarantee; export excluded)",
+                                              "Only Singapore guarantee attracts 1% tax under export parity",
+                                              "Only HDFC takeover attracts 1% tax upon assignment"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Mere assignment of an existing guarantee upon loan takeover without fresh issue/renewal triggers NO fresh GST. Moreover, Rule 28(2) expressly covers guarantees for related persons \u0027located in India\u0027 and does NOT apply to export of corporate guarantee services to a foreign subsidiary outside India!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_HARD_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "For Bharat InfraHoldings\u0027 self-invoice of ₹ 12 lakh (where full ITC is available) on services imported from its German parent (cost ₹ 40 lakh), what is the deemed taxable value under RCM?",
+                              "options":  [
+                                              "₹ 44,00,000 (110% of German cost)",
+                                              "₹ 40,00,000 (actual foreign cost)",
+                                              "₹ 12,00,000 (self-invoice value deemed OMV)",
+                                              "Nil irrespective of self-invoice amount"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Circular No. 210/4/2024-GST extending Circular 199 logic to import of services from foreign affiliates where full ITC is available: the value declared in the self-invoice issued u/s 31(3)(f) by the domestic related recipient (₹ 12,00,000) is deemed Open Market Value u/r 28(1) second proviso! (Only if NO self-invoice is raised would it be deemed Nil)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T4_HARD_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What would have been the taxable value of the 3-year ₹ 50 crore corporate guarantee to SolarGrid Ltd. (actual fee ₹ 10 lakh) if SolarGrid Ltd. HAD been eligible for full ITC?",
+                              "options":  [
+                                              "₹ 1,50,00,000",
+                                              "₹ 50,00,000 (1 year value)",
+                                              "Nil automatically even if ₹ 10 lakh billed",
+                                              "₹ 10,00,000 (value declared in invoice)"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the proviso to Rule 28(2), where the related recipient is eligible for full input tax credit, the value declared in the invoice (₹ 10,00,000) shall be deemed to be the value of the corporate guarantee service!"
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T5_EASY",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Notified Supplies — Lottery, Betting, Online Gaming, Casinos \u0026 RSP Goods (Sec 15(5), Rules 31A-31D)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003eCompute GST valuation for four independent notified supply businesses during November (assume applicable GST rate of \u003cstrong\u003e40%\u003c/strong\u003e for lottery, horse-race betting, online money gaming, and casinos, and \u003cstrong\u003e40%\u003c/strong\u003e on RSP tobacco products):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eState-Organised Weekly Lottery:\u003c/strong\u003e Organising State sells 1,000 lottery tickets having face value of ₹ 280 each, whereas the price notified in the Official Gazette by the State is ₹ 266 each.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eRoyal Turf Race Club:\u003c/strong\u003e Accepts totalisator horse-racing bets aggregating ₹ 5,00,000 on Sunday\u0027s Derby.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eGoa Grand Casino:\u003c/strong\u003e A player pays ₹ 50,000 at the counter to buy gaming chips. After playing, the player returns unused chips worth ₹ 12,000 and receives a ₹ 12,000 cash refund from the casino.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eTobacco \u0026amp; Pan Masala Wholesaler:\u003c/strong\u003e Supplies packaged pan masala pouches (declared maximum Retail Sale Price on pack = ₹ 140 per pouch, tax rate 40%).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_EASY_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the deemed value of supply per lottery ticket for the State-organised weekly lottery:",
+                              "options":  [
+                                              "₹ 200.00",
+                                              "₹ 190.00",
+                                              "₹ 280.00",
+                                              "₹ 266.00"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 31A(2), value of supply of lottery = higher of 100/140 of face value (₹ 280 × 100/140 = ₹ 200) OR 100/140 of Gazette notified price (₹ 266 × 100/140 = ₹ 190) -\u003e ₹ 200.00 per ticket."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_EASY_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What is the taxable value of supply for the ₹ 5,00,000 paid into the Royal Turf Race Club totalisator?",
+                              "options":  [
+                                              "₹ 3,57,143 (100/140 of bets)",
+                                              "₹ 5,00,000 (100% of totalisator pool)",
+                                              "Only club commission retained (say ₹ 50,000)",
+                                              "Net winnings distributed minus ₹ 5,00,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 31A(3), value of actionable claim in the form of chance to win in betting, gambling, or horse racing in a race club is 100% of the face value of the bet or the amount paid into the totalisator (₹ 5,00,000)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_EASY_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value of supply in Goa Grand Casino after the player returns ₹ 12,000 worth of unused chips:",
+                              "options":  [
+                                              "₹ 38,000",
+                                              "₹ 35,714",
+                                              "₹ 50,000",
+                                              "₹ 12,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 31C and its proviso, value of casino actionable claims is the total amount paid by the player for chips/tokens (₹ 50,000), and any amount refunded by the casino on return of chips/tokens is NOT deductible!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_EASY_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value of supply per pouch of packaged pan masala having Retail Sale Price of ₹ 140 (applicable GST rate 40%):",
+                              "options":  [
+                                              "₹ 140",
+                                              "₹ 112",
+                                              "₹ 84",
+                                              "₹ 100"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Rule 31D, value of specified pan masala/tobacco products = RSP less tax amount. Tax = (140 × 40) / (100 + 40) = ₹ 40. Hence taxable value = ₹ 140 - ₹ 40 = ₹ 100 per pouch."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_EASY_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "If a packaged cigarette carton prints two different Retail Sale Prices (₹ 350 and ₹ 420) on the same pack, which price governs tax computation?",
+                              "options":  [
+                                              "Maximum declared RSP (₹ 420)",
+                                              "Lower price (₹ 350)",
+                                              "Simple average (₹ 385)",
+                                              "Wholesale factory cost plus 10%"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Explanation (c) to Rule 31D, where more than one retail sale price is declared on the package of specified goods, the MAXIMUM of such retail sale prices (₹ 420) is deemed the RSP."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T5_MED",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Notified Supplies — Lottery, Betting, Online Gaming, Casinos \u0026 RSP Goods (Sec 15(5), Rules 31A-31D)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eFortune 365\u003c/strong\u003e (an offshore online money gaming platform operating from UAE) supplies online games in India. During December, an unregistered player \u003cstrong\u003ePlayer A\u003c/strong\u003e located in India deposits \u003cstrong\u003e₹ 28,000 (inclusive of GST @ 40%)\u003c/strong\u003e in his master wallet. Subsequently (all figures below exclusive of GST unless specified):\u003c/p\u003e\u003cul\u003e\u003cli\u003ePlayer A uses \u003cstrong\u003e₹ 5,000\u003c/strong\u003e from the master wallet to enter a virtual poker tournament and wins \u003cstrong\u003e₹ 30,000\u003c/strong\u003e, which is credited into the master wallet.\u003c/li\u003e\u003cli\u003eWithout withdrawing anything to his bank, Player A re-deploys \u003cstrong\u003e₹ 12,000\u003c/strong\u003e from his wallet winnings to enter a high-stakes rummy contest on Fortune 365 (and loses ₹ 12,000).\u003c/li\u003e\u003cli\u003eSeparately, on another betting portal \u003cem\u003eBet180\u003c/em\u003e, Player A uses the master wallet to place a live-match bet of face value \u003cstrong\u003e₹ 10,000\u003c/strong\u003e (exclusive of 40% GST) and loses the bet; ₹ 10,000 + ₹ 4,000 GST is transferred from master wallet to Bet180.\u003c/li\u003e\u003cli\u003eFinally, Player A withdraws his entire remaining balance to his Indian bank account (plus ₹ 2,000 unused initial deposit never played).\u003c/li\u003e\u003c/ul\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_MED_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the GST payable @ 40% by Fortune 365 on Player A\u0027s initial master-wallet deposit of ₹ 28,000 (inclusive of GST):",
+                              "options":  [
+                                              "₹ 11,200",
+                                              "₹ 8,000",
+                                              "₹ 2,000",
+                                              "₹ 7,429"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 31B, value of online money gaming = total amount deposited by player (excluding GST). With ₹ 28,000 inclusive of 40% GST: Value = ₹ 28,000 × 100/140 = ₹ 20,000; GST @ 40% = ₹ 8,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_MED_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Does Player A\u0027s re-deployment of ₹ 12,000 from unwithdrawn poker winnings into the rummy contest trigger fresh GST under online gaming valuation?",
+                              "options":  [
+                                              "Yes, GST @ 40% applies again on ₹ 12,000",
+                                              "Yes, unless poker winnings are transferred via bank first",
+                                              "No, unwithdrawn winnings reused to play further are excluded",
+                                              "Only net profit of ₹ 18,000 is taxable at 40%"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the Explanation to Rules 31B and 31C, any amount received by a player by winning an event which is used for playing in a further event WITHOUT withdrawing shall NOT be considered as a fresh amount paid or deposited with the supplier!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_MED_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the total GST collected across BOTH platforms (Fortune 365 initial deposit + Bet180 live-match bet):",
+                              "options":  [
+                                              "₹ 8,000",
+                                              "₹ 16,800",
+                                              "₹ 14,800",
+                                              "₹ 12,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "GST on Fortune 365 deposit (Rule 31B) = ₹ 8,000 + GST on Bet180 bet (Rule 31A(3): 40% of 100% face value ₹ 10,000) = ₹ 4,000 -\u003e Total GST = ₹ 12,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_MED_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Does Player A withdrawing the unused ₹ 2,000 of his deposit back to his bank account entitle Fortune 365 to reduce its taxable value?",
+                              "options":  [
+                                              "No, amounts returned/refunded are never deductible",
+                                              "Yes, refund reduces value by ₹ 1,429",
+                                              "Yes, if refunded within 30 days via credit note",
+                                              "Only 50% of unused deposit is deductible"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under the proviso to Rule 31B, any amount returned or refunded by the supplier to the player for any reasons whatsoever (including player not using deposited funds) shall NOT be deductible from the value of supply."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_MED_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What net closing balance is available for withdrawal by Player A into his bank account after all transactions (using initial deposit ₹ 28,000, GST ₹ 8,000, ₹ 5,000 game entry, +₹ 30,000 win, -₹ 12,000 rummy entry, -₹ 14,000 bet+tax)?",
+                              "options":  [
+                                              "₹ 28,000",
+                                              "₹ 19,000",
+                                              "₹ 24,000",
+                                              "₹ 17,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Master wallet ledger: +₹ 28,000 deposit - ₹ 8,000 GST - ₹ 5,000 virtual game + ₹ 30,000 winnings - ₹ 12,000 rummy - ₹ 10,000 bet - ₹ 4,000 bet GST = ₹ 19,000 net cash balance available for withdrawal."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T5_HARD",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Notified Supplies — Lottery, Betting, Online Gaming, Casinos \u0026 RSP Goods (Sec 15(5), Rules 31A-31D)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eImperial Gaming \u0026amp; Tobacco Holdings\u003c/strong\u003e operates four specialised divisions facing statutory special valuation rules (GST @ 40% across all four verticals):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eDivision 1 — Casino Royale (Goa):\u003c/strong\u003e Foreign tourist purchases chips worth \u003cstrong\u003e₹ 2,00,000\u003c/strong\u003e via credit card and pays direct VIP tournament entry fee (requiring no chips) of \u003cstrong\u003e₹ 40,000\u003c/strong\u003e. During play, he wins extra chips worth ₹ 1,50,000 and wagers ₹ 1,00,000 of those winning chips at roulette without cashing out; finally he returns ₹ 80,000 unused chips for cash refund before leaving.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDivision 2 — Online Crypto Skill Arena:\u003c/strong\u003e Collects entry deposit of \u003cstrong\u003eVirtual Digital Assets (USDT) worth ₹ 1,40,000\u003c/strong\u003e (exclusive of GST) from Indian players. Because the tournament faces server glitch, ₹ 35,000 USDT is refunded to players who opt out.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDivision 3 — State Lottery Agency:\u003c/strong\u003e Distributes tickets of State Y (face value ₹ 210 per ticket; Gazette notified price by State Y = ₹ 224 per ticket) for 500 tickets.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDivision 4 — Manufactured Tobacco (Tariff 2403):\u003c/strong\u003e Sells packaged chewing tobacco pouches stamped with initial Retail Sale Price ₹ 280 per pouch (inter-State IGST @ 40%), sold to distributor at ₹ 180; before retail sale, distributor alters and increases the declared RSP on packs to \u003cstrong\u003e₹ 350\u003c/strong\u003e for South Zone market.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_HARD_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the total taxable value of supply for Casino Royale in respect of the foreign tourist:",
+                              "options":  [
+                                              "₹ 3,40,000",
+                                              "₹ 1,60,000",
+                                              "₹ 2,40,000",
+                                              "₹ 2,60,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 31C: Value = ₹ 2,00,000 (chips purchased) + ₹ 40,000 (direct tournament entry fee without chips) = ₹ 2,40,000. Returned chips refund (₹ 80,000) is NOT deductible, and unwithdrawn winning chips reused (₹ 1,00,000) are NOT added!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_HARD_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the taxable value of supply for Online Crypto Skill Arena on the ₹ 1,40,000 VDA deposit after ₹ 35,000 refund:",
+                              "options":  [
+                                              "₹ 1,05,000",
+                                              "₹ 1,00,000",
+                                              "Zero because VDA is not Indian rupee",
+                                              "₹ 1,40,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Rule 31B explicitly includes deposits made via \u0027money or money\u0027s worth, including virtual digital assets\u0027, and strictly disallows deduction of ANY amount refunded/returned for any reasons whatsoever -\u003e Value = ₹ 1,40,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_HARD_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the total taxable value for all 500 lottery tickets distributed by Division 3:",
+                              "options":  [
+                                              "₹ 80,000",
+                                              "₹ 75,000",
+                                              "₹ 1,12,000",
+                                              "₹ 1,05,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Per ticket u/r 31A(2): higher of 100/140 × ₹ 210 (₹ 150) or 100/140 × ₹ 224 (₹ 160) = ₹ 160. For 500 tickets: 500 × ₹ 160 = ₹ 80,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_HARD_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the deemed taxable value and IGST @ 40% per pouch for Division 4\u0027s packaged chewing tobacco after the RSP is altered upwards to ₹ 350:",
+                              "options":  [
+                                              "Value ₹ 180; IGST ₹ 72",
+                                              "Value ₹ 250; IGST ₹ 100",
+                                              "Value ₹ 200; IGST ₹ 80",
+                                              "Value ₹ 350; IGST ₹ 140"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Explanation (d) to Rule 31D, where declared RSP on specified tobacco goods is altered to increase the RSP before, during, or after supply, such ALTERED RSP (₹ 350) is deemed the RSP! Tax = (350 × 40)/140 = ₹ 100; Deemed value = ₹ 350 - ₹ 100 = ₹ 250 per pouch!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T5_HARD_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Does it make any statutory registration difference if Casino or Online Gaming platform is operated by a UAE supplier for registered Indian businesses vs unregistered Indian individuals?",
+                              "options":  [
+                                              "Registration mandatory only for B2C unregistered players",
+                                              "Only B2B Indian recipient pays RCM; UAE exempt",
+                                              "Compulsory registration required regardless of player status",
+                                              "Threshold exemption of ₹ 20 lakh applies to foreign platforms"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Sec 24(xia), every person supplying online money gaming from a place outside India to a person in India is mandatorily required to obtain GST registration in India, irrespective of whether the Indian recipient is registered or unregistered (TYK Q9(3)!)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T6_EASY",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Optional Valuation Rules — Forex, Air Travel, Life Insurance, Second-Hand Goods \u0026 Vouchers (Rule 32)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003eCalculate taxable values under special optional GST valuation schemes for four independent service/goods businesses:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003ePrada Forex Pvt. Ltd. (Money Changer):\u003c/strong\u003e Purchases USD 2,000 from a customer at \u003cstrong\u003e₹ 82.00 per USD\u003c/strong\u003e when the RBI reference rate for USD on that day is \u003cstrong\u003e₹ 82.50\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSkyWings Travel Agency (Air Travel Agent):\u003c/strong\u003e Books air tickets during October: Domestic basic fare ₹ 2,00,000 (plus airport taxes/other fees ₹ 30,000); International basic fare ₹ 5,00,000 (plus taxes/fees ₹ 55,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eBharosa Life Insurance Co.:\u003c/strong\u003e Issues three policy categories (without intimating investment allocation at supply time): (a) Term pure-risk policy ₹ 20,00,000; (b) New Year-1 endowment policies ₹ 40,00,000; (c) Single-premium annuity policy ₹ 60,00,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eClassic Pre-Owned Cars (Second-Hand Dealer, NO ITC availed):\u003c/strong\u003e Buys a used sedan from an individual for ₹ 4,20,000, spends ₹ 25,000 on minor detailing (no ITC), and sells it for ₹ 4,80,000 (and separately sells a small hatchback bought at ₹ 2,50,000 for ₹ 2,30,000).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_EASY_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine Prada Forex Pvt. Ltd.\u0027s taxable value under the RBI reference-rate method for buying USD 2,000:",
+                              "options":  [
+                                              "₹ 1,640",
+                                              "₹ 1,320",
+                                              "₹ 1,650",
+                                              "₹ 1,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Rule 32(2)(a), value = (RBI reference rate ₹ 82.50 - Buying rate ₹ 82.00) × 2,000 USD = ₹ 0.50 × 2,000 = ₹ 1,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_EASY_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine SkyWings Travel Agency\u0027s deemed value of air-ticket booking services for October:",
+                              "options":  [
+                                              "₹ 60,000",
+                                              "₹ 67,000",
+                                              "₹ 35,000",
+                                              "₹ 70,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 32(3), value = 5% of domestic basic fare (5% × ₹ 2,00,000 = ₹ 10,000) + 10% of international basic fare (10% × ₹ 5,00,000 = ₹ 50,000) = ₹ 60,000. Other charges/taxes are ignored."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_EASY_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine Bharosa Life Insurance Co.\u0027s aggregate taxable value across all three policy types:",
+                              "options":  [
+                                              "₹ 28,00,000",
+                                              "₹ 36,00,000",
+                                              "₹ 42,00,000",
+                                              "₹ 1,20,00,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 32(4): Pure-risk cover = 100% (₹ 20,00,000) + New Year-1 policies (investment not intimated) = 25% of ₹ 40,00,000 (₹ 10,00,000) + Single-premium annuity = 10% of ₹ 60,00,000 (₹ 6,00,000) = ₹ 36,00,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_EASY_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine Classic Pre-Owned Cars\u0027 total taxable value under the Margin Scheme for the sedan and hatchback:",
+                              "options":  [
+                                              "₹ 35,000",
+                                              "₹ 40,000",
+                                              "₹ 60,000",
+                                              "₹ 15,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 32(5): Margin = Selling price - Purchase price (repair/detailing cost is NOT subtracted from margin!). Sedan: ₹ 4,80,000 - ₹ 4,20,000 = ₹ 60,000. Hatchback negative margin (₹ 2,30,000 - ₹ 2,50,000 = -₹ 20,000) is IGNORED (not set off against sedan profit)! Total = ₹ 60,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_EASY_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What is the taxable value of a redeemable gift voucher or coupon (other than postage stamp) purchased for ₹ 4,500 against goods worth ₹ 5,000?",
+                              "options":  [
+                                              "₹ 4,500 paid initially",
+                                              "10% of ₹ 5,000",
+                                              "₹ 500 discount spread",
+                                              "₹ 5,000 redeemable money value of supply"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Rule 32(6), the value of a token, voucher, coupon, or stamp (other than postage stamp) redeemable against goods/services is equal to the money value of the goods or services redeemable against it (₹ 5,000)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T6_MED",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Optional Valuation Rules — Forex, Air Travel, Life Insurance, Second-Hand Goods \u0026 Vouchers (Rule 32)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eGlobalSwap Forex Ltd.\u003c/strong\u003e (authorized money changer) and \u003cstrong\u003eSafeLife Assurance\u003c/strong\u003e furnish the following data:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eForex Transaction A (Missing RBI Reference Rate):\u003c/strong\u003e GlobalSwap sells USD 2,000 to a traveller at ₹ 83.00 per USD on a day when RBI reference rate is \u003cem\u003eunavailable\u003c/em\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eForex Transaction B (Cross-Currency Non-INR Trade):\u003c/strong\u003e GlobalSwap converts USD 10,000 directly into GBP 6,000 (RBI reference rates that day: USD 1 = ₹ 83; GBP 1 = ₹ 105).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eForex Transaction C (Slab Method Election):\u003c/strong\u003e Separately, GlobalSwap computes value under the slab-based option for three exchanges: (i) ₹ 18,000; (ii) ₹ 6,00,000; (iii) ₹ 7,00,00,000 (INR ₹ 7 crore).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSafeLife Assurance (Mixed Intimated + Renewal):\u003c/strong\u003e Collects ₹ 1,20,00,000 from dual-benefit ULIP policyholders where ₹ 95,00,000 investment allocation IS intimated at supply time, plus ₹ 80,00,000 renewal premiums (2nd+ year) where investment allocation is NOT intimated.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_MED_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value under Method 1 for Forex Transaction A (USD 2,000 sold @ ₹ 83 when RBI reference rate is unavailable):",
+                              "options":  [
+                                              "₹ 1,660",
+                                              "₹ 1,330",
+                                              "₹ 1,000",
+                                              "Nil without reference rate"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under first proviso to Rule 32(2)(a), when RBI reference rate is NOT available, value = 1% of gross amount of Indian Rupees provided or received = 1% of (2,000 × ₹ 83 = ₹ 1,66,000) = ₹ 1,660."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_MED_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value under Method 1 for cross-currency Transaction B (USD 10,000 converted to GBP 6,000):",
+                              "options":  [
+                                              "₹ 8,300",
+                                              "₹ 6,300",
+                                              "₹ 14,600",
+                                              "₹ 3,650"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under second proviso to Rule 32(2)(a), when neither currency is INR, value = 1% of LOWER of the two INR equivalents at RBI reference rates: (a) USD 10,000 × ₹ 83 = ₹ 8,30,000 vs (b) GBP 6,000 × ₹ 105 = ₹ 6,30,000. Lower = ₹ 6,30,000 -\u003e 1% = ₹ 6,300!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_MED_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Under Slab Method 2, what are the taxable values for the three exchanges in Transaction C (₹ 18,000; ₹ 6,00,000; ₹ 7,00,00,000)?",
+                              "options":  [
+                                              "₹ 180; ₹ 3,500; ₹ 74,500",
+                                              "₹ 250; ₹ 3,000; ₹ 60,000",
+                                              "₹ 250; ₹ 3,500; ₹ 60,000",
+                                              "₹ 180; ₹ 3,000; ₹ 64,500"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 32(2)(b): (i) ₹ 18,000 -\u003e 1% (₹ 180) vs minimum ₹ 250 = ₹ 250; (ii) ₹ 6,00,000 -\u003e ₹ 1,000 + 0.5% of ₹ 5,00,000 (₹ 2,500) = ₹ 3,500; (iii) ₹ 7,00,00,000 -\u003e ₹ 5,500 + 0.1% of ₹ 6,90,00,000 (₹ 69,000) = ₹ 74,500, capped at MAXIMUM ₹ 60,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_MED_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Once GlobalSwap opts for Slab Method 2 at the start of the financial year, can it switch back to Method 1 in December for large corporate deals?",
+                              "options":  [
+                                              "Yes, on a transaction-by-transaction basis",
+                                              "Only for cross-currency trades above ₹ 10 lakh",
+                                              "Yes, after filing a portal modification request",
+                                              "No, slab option once opted cannot be withdrawn during the FY"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the third proviso to Rule 32(2)(a), a supplier exercising the option u/r 32(2)(b) (slab method) cannot withdraw such option during the remaining part of that financial year."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_MED_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute SafeLife Assurance\u0027s total taxable value for the intimated ULIP (₹ 1.2 Cr gross, ₹ 95L invested) and un-intimated renewal policies (₹ 80L):",
+                              "options":  [
+                                              "₹ 35,00,000",
+                                              "₹ 45,00,000",
+                                              "₹ 25,00,000",
+                                              "₹ 1,05,00,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "ULIP with intimated investment allocation u/r 32(4)(a): ₹ 1,20,00,000 - ₹ 95,00,000 = ₹ 25,00,000. Renewal (subsequent year) un-intimated policies u/r 32(4)(c): 12.5% of ₹ 80,00,000 = ₹ 10,00,000. Total = ₹ 35,00,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T6_HARD",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Optional Valuation Rules — Forex, Air Travel, Life Insurance, Second-Hand Goods \u0026 Vouchers (Rule 32)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eFinShield NBFC Ltd.\u003c/strong\u003e (repossesses defaulted vehicles) and \u003cstrong\u003eMetro Motor Traders\u003c/strong\u003e execute three second-hand/repossessed asset transactions (assume NO ITC was availed unless noted):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eRepossession from Unregistered Borrower (Mr. Das):\u003c/strong\u003e Mr. Das (unregistered) bought a pickup truck for \u003cstrong\u003e₹ 10,00,000\u003c/strong\u003e on \u003cstrong\u003e10th May 2025\u003c/strong\u003e using a loan from FinShield NBFC. After default, FinShield repossesses the truck and disposes of it on \u003cstrong\u003e25th January 2026\u003c/strong\u003e for \u003cstrong\u003e₹ 8,90,000\u003c/strong\u003e.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eRepossession from Registered Borrower (LogiHaul LLP):\u003c/strong\u003e LogiHaul LLP (registered) bought a similar truck for ₹ 10,00,000 on \u003cstrong\u003e10th May 2025\u003c/strong\u003e, availed ITC, defaulted, and FinShield repossesses and sells it on \u003cstrong\u003e25th January 2026\u003c/strong\u003e for ₹ 8,90,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCorporate Sale of Old Company Car (Non-Dealer, NO ITC availed):\u003c/strong\u003e \u003cem\u003eApex Textiles Ltd.\u003c/em\u003e bought an executive SUV for ₹ 20,00,000, claimed Income-tax depreciation u/s 32 (written down depreciated value on sale date = ₹ 13,50,000), and sells the used SUV for ₹ 14,50,000 (and another depreciated car with WDV ₹ 9,00,000 for ₹ 8,20,000).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_HARD_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "How many quarters (or part thereof) have elapsed from 10th May 2025 to 25th January 2026 for reducing Mr. Das\u0027s purchase price, and what is the deemed purchase value?",
+                              "options":  [
+                                              "2 quarters -\u003e ₹ 9,00,000",
+                                              "3 quarters -\u003e ₹ 8,50,000",
+                                              "4 quarters -\u003e ₹ 8,00,000",
+                                              "5 quarters -\u003e ₹ 7,50,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Count quarters from purchase (10th May 2025) to disposal (25th Jan 2026): Q1 (10 May–9 Aug 2025), Q2 (10 Aug–9 Nov 2025), Q3 (10 Nov 2025–25 Jan 2026, part of quarter = 1 full quarter!) = 3 quarters! Reduction = 3 × 5% = 15% of ₹ 10,00,000 (₹ 1,50,000) -\u003e Deemed purchase value = ₹ 8,50,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_HARD_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine FinShield NBFC\u0027s taxable margin on selling Mr. Das\u0027s repossessed pickup truck for ₹ 8,90,000:",
+                              "options":  [
+                                              "₹ 90,000",
+                                              "₹ 8,90,000",
+                                              "₹ 40,000",
+                                              "Negative (Nil)"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Taxable value = Selling price (₹ 8,90,000) - Deemed purchase value (₹ 8,50,000) = ₹ 40,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_HARD_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What is FinShield NBFC\u0027s taxable value when it sells the repossessed truck belonging to REGISTERED borrower LogiHaul LLP for ₹ 8,90,000?",
+                              "options":  [
+                                              "₹ 40,000 (same 5%/quarter reduction)",
+                                              "₹ 1,10,000 loss ignored",
+                                              "Zero because ITC was reversed by LogiHaul",
+                                              "₹ 8,90,000 (no deduction from purchase value)"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Crucial distinction under the proviso to Rule 32(5): the 5%-per-quarter deemed purchase value deduction applies ONLY when the defaulting borrower is UNREGISTERED! Where the defaulting borrower is REGISTERED, the repossessing lender must pay GST on the full supply value (₹ 8,90,000) without any reduction!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_HARD_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute Apex Textiles Ltd.\u0027s taxable margin on selling the two company-owned used cars on which Income-tax depreciation u/s 32 was claimed (no GST ITC availed):",
+                              "options":  [
+                                              "₹ 1,00,000 (negative margin on second car ignored)",
+                                              "₹ 20,000 (₹ 1,00,000 net of ₹ 80,000 loss)",
+                                              "₹ 22,70,000 (full consideration of both cars)",
+                                              "Zero because non-dealers never pay GST on old cars"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Notification No. 8/2018-CT(R) for old \u0026 used motor vehicles where NO GST ITC was availed and Income-tax depreciation u/s 32 was claimed: Value = Consideration - Depreciated value on supply date. SUV = ₹ 14.5L - ₹ 13.5L = ₹ 1,00,000; Second car = ₹ 8.2L - ₹ 9.0L = -₹ 80,000 (ignored!). Taxable value = ₹ 1,00,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T6_HARD_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "If a second-hand car dealer purchases a used car from a registered seller paying 18% GST AND avails full Input Tax Credit on that purchase invoice, how is its resale valued?",
+                              "options":  [
+                                              "Margin Scheme (SP minus PP)",
+                                              "Full transaction value (Margin Scheme barred)",
+                                              "50% of selling price at dealer\u0027s option",
+                                              "Depreciated value u/s 32 of Income-tax Act"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Rule 32(5) Margin Scheme applies strictly \u0027where no input tax credit has been availed on the purchase of such goods\u0027. If ITC is availed, normal GST valuation applies on the full selling price."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T7_EASY",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Pure Agent, Exchange Rate \u0026 Tax-Inclusive Valuation (Rules 33-35, Circulars 115/34/2019 \u0026 206/18/2023)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eKiran Corporate Services LLP\u003c/strong\u003e (Mumbai) acts as company-formation consultant and customs-facilitation adviser. During September, examine three billing situations:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eCompany Incorporation for Alpha Start-up Pvt. Ltd.:\u003c/strong\u003e Kiran charges ₹ 35,000 as its own legal \u0026amp; drafting fee, plus recovers ₹ 12,000 compulsory Registrar of Companies (RoC) statutory registration \u0026amp; name-approval fees (paid on Alpha Start-up\u0027s authorisation at actuals and shown separately on Kiran\u0027s invoice), and ₹ 8,000 towards Kiran\u0027s own local taxi/printing overheads.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCommercial Mall Electricity Billing:\u003c/strong\u003e \u003cem\u003eHorizon Mall Pvt. Ltd.\u003c/em\u003e leases retail shops at ₹ 2,00,000/month (GST @ 18%) and supplies backup/grid electricity billed separately on a bundled fixed-plus-maintenance mark-up of ₹ 45,000 (above DISCOM actual tariff) as part of composite shop-maintenance terms.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eTax-Inclusive Retail Bill:\u003c/strong\u003e \u003cem\u003eVerve Boutique\u003c/em\u003e sells a designer jacket for ₹ 5,600 (explicitly agreed inclusive of 12% GST).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_EASY_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the taxable value of supply billed by Kiran Corporate Services LLP to Alpha Start-up Pvt. Ltd.:",
+                              "options":  [
+                                              "₹ 35,000",
+                                              "₹ 55,000",
+                                              "₹ 43,000",
+                                              "₹ 47,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 33, compulsory RoC statutory fees (₹ 12,000) paid on behalf of Alpha Start-up at actuals, authorised by recipient and shown separately on invoice, qualify as pure-agent disbursement and are EXCLUDED. Own professional fee (₹ 35,000) + own travel/printing expenses (₹ 8,000) = ₹ 43,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_EASY_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "How is the ₹ 45,000 electricity charge billed by Horizon Mall Pvt. Ltd. (above actual DISCOM cost under bundled maintenance/lease) taxed?",
+                              "options":  [
+                                              "Exempt entirely as electrical energy supply",
+                                              "Taxed @ 5% standalone utility rate",
+                                              "Excluded automatically even with mark-up",
+                                              "Taxed @ 18% as part of composite renting/maintenance supply"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "When electricity is bundled with renting/maintenance of premises (even if billed separately) and NOT supplied strictly as pure agent on actual DISCOM basis, it forms a composite supply taxed at the principal supply rate (18% for renting/maintenance)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_EASY_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What if Horizon Mall recovered electricity strictly at exact DISCOM tariff (no mark-up) fulfilling pure-agent terms?",
+                              "options":  [
+                                              "Excluded from value of supply as deemed pure agent",
+                                              "Still taxed @ 18% whenever billed to commercial tenants",
+                                              "Taxed only on common-area corridor lighting at 5%",
+                                              "Deducted from monthly lease security deposit"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Where real estate owners, malls, or RWAs charge electricity from lessees/occupants on an actual basis (same amount as charged by DISCOM), they are deemed pure agents and the electricity amount is excluded from value of supply."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_EASY_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the GST component and taxable value for Verve Boutique\u0027s ₹ 5,600 jacket sold inclusive of 12% GST:",
+                              "options":  [
+                                              "Tax ₹ 672; Value ₹ 4,928",
+                                              "Tax ₹ 600; Value ₹ 5,000",
+                                              "Tax ₹ 560; Value ₹ 5,040",
+                                              "Tax ₹ 672; Value ₹ 5,600"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 35: Tax = (Value inclusive of tax × 12) / (100 + 12) = (5,600 × 12)/112 = ₹ 600. Taxable value = ₹ 5,600 - ₹ 600 = ₹ 5,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_EASY_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Which condition is NOT required for excluding a third-party disbursement under pure-agent rules?",
+                              "options":  [
+                                              "Supplier acts on authorisation of recipient to pay third party",
+                                              "Disbursement is separately indicated in supplier\u0027s tax invoice",
+                                              "Third-party supplier must also be registered under GST",
+                                              "Supplier receives only actual amount incurred without mark-up"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Rule 33 requires authorisation, separate indication on invoice, own-account supply in addition, no title/own interest, and actual-only recovery — there is no condition that the third party be GST-registered."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T7_MED",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Pure Agent, Exchange Rate \u0026 Tax-Inclusive Valuation (Rules 33-35, Circulars 115/34/2019 \u0026 206/18/2023)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eRudra Logistics\u003c/strong\u003e (licensed customs broker, Ahmedabad) clears an imported footwear machine for \u003cstrong\u003eRolly Polly Manufacturers Ltd.\u003c/strong\u003e (Mumbai), who separately authorises Rudra to incur clearance \u0026amp; onward delivery costs on actual reimbursement basis. Rudra\u0027s itemized tax invoice reflects:\u003c/p\u003e\u003cul\u003e\u003cli\u003e(i) Agency charges: ₹ 5,00,000\u003c/li\u003e\u003cli\u003e(ii) Unloading of machine at Kandla port: ₹ 50,000 (on client\u0027s behalf at actuals)\u003c/li\u003e\u003cli\u003e(iii) Transport from Kandla port to Rudra\u0027s Ahmedabad godown: ₹ 25,000 (authorised at actuals)\u003c/li\u003e\u003cli\u003e(iv) Transport from Ahmedabad godown to client\u0027s Mumbai factory: ₹ 28,000 (authorised at actuals)\u003c/li\u003e\u003cli\u003e(v) Customs duty paid on Bill of Entry: ₹ 5,00,000\u003c/li\u003e\u003cli\u003e(vi) Dock dues paid: ₹ 50,000; (vii) Port charges paid: ₹ 50,000\u003c/li\u003e\u003cli\u003e(viii) Hotel expenses of Rudra\u0027s staff: ₹ 45,000; (ix) Travelling expenses: ₹ 50,000; (x) Telephone expenses: ₹ 2,000\u003c/li\u003e\u003c/ul\u003e\u003cp\u003eSeparately, an airline \u003cstrong\u003eSkyJet\u003c/strong\u003e collects ₹ 1,200 Passenger Service Fee (PSF) + ₹ 216 GST on behalf of Airport Operator and receives ₹ 60 collection fee from Airport Operator.\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_MED_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the taxable value of supply made by Rudra Logistics when all 10 items are billed separately as itemized reimbursements and agency fee:",
+                              "options":  [
+                                              "₹ 5,00,000",
+                                              "₹ 13,00,000",
+                                              "₹ 6,50,000",
+                                              "₹ 5,97,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Matches ICAI TYK Q11 exact solution! Items (ii) to (vii) totalling ₹ 7,03,000 (unloading, authorised transport, customs duty, dock dues, port charges) satisfy all pure-agent conditions u/r 33 and are excluded. Agency charges (₹ 5,00,000) + Rudra\u0027s own hotel (₹ 45,000) + travelling (₹ 50,000) + telephone (₹ 2,000) = ₹ 5,97,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_MED_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What would be the taxable value if Rudra Logistics instead charged a single un-itemized lump sum of ₹ 13,00,000 for clearance and delivery to Mumbai?",
+                              "options":  [
+                                              "₹ 13,00,000 (entire lump sum taxable)",
+                                              "₹ 5,97,000 (proportionate pure-agent break-up estimated)",
+                                              "₹ 8,00,000 (excluding only customs duty ₹ 5,00,000)",
+                                              "₹ 5,00,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Pure-agent exclusion strictly requires third-party payments to be separately indicated in the invoice issued to recipient! A lump-sum consideration of ₹ 13,00,000 fails this mandatory condition, rendering the entire ₹ 13,00,000 taxable!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_MED_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "In the SkyJet airport levy case, who is liable to pay GST on the ₹ 1,200 PSF, and who is eligible to claim ITC of the ₹ 216 GST?",
+                              "options":  [
+                                              "SkyJet pays GST; SkyJet claims ITC",
+                                              "Airport operator pays GST; registered passenger claims ITC",
+                                              "Airport operator pays GST; SkyJet claims ITC",
+                                              "PSF is exempt from GST as statutory airport cess"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Airline (SkyJet) acts purely as agent collecting PSF/UDF u/r 33: Airport licensee (operator) is liable to pay the ₹ 216 GST; SkyJet shows it separately without taking ITC; the registered passenger (ultimate recipient of airport services) can take ITC of ₹ 216 based on SkyJet\u0027s invoice."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_MED_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "How is the ₹ 60 collection fee received by SkyJet from the Airport Operator treated for GST?",
+                              "options":  [
+                                              "Excluded under pure-agent agency exemption",
+                                              "Taxable under RCM by Airport Operator",
+                                              "Taxable under forward charge by SkyJet",
+                                              "Exempt as ancillary air passenger levy"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Collection charges paid by airport operator to airlines represent consideration for collection service rendered by airlines to airport operator, hence taxable under forward charge by SkyJet (with ITC available to airport operator)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_MED_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Why are Rudra Logistics\u0027 hotel (₹ 45,000), travel (₹ 50,000), and telephone (₹ 2,000) charges included in its taxable value even if reimbursed separately?",
+                              "options":  [
+                                              "Because pure agent rules exclude all travel above ₹ 25,000",
+                                              "Only statutory government fees qualify as pure-agent expenses",
+                                              "Hotel GST cannot be passed through across States",
+                                              "Rudra consumed those services in its own interest while serving client"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "To qualify as a pure agent, the supplier must NOT use for his own interest the services so procured. Hotel stay, travel, and phone calls are inputs consumed by Rudra itself in performing its agency services."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T7_HARD",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Pure Agent, Exchange Rate \u0026 Tax-Inclusive Valuation (Rules 33-35, Circulars 115/34/2019 \u0026 206/18/2023)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eGlobalBridge Exports \u0026amp; Advisory\u003c/strong\u003e (registered in Delhi) undertakes two foreign-currency billing transactions in December where time of supply differs from invoice/receipt date:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eForeign-Currency Supply of Taxable Domestic Equipment (Goods, USD 20,000):\u003c/strong\u003e Equipment sold to an Indian SEZ Developer / taxable domestic buyer in USD (assume taxable @ 18% GST). Removal occurs on \u003cstrong\u003e5th December\u003c/strong\u003e; invoice raised on \u003cstrong\u003e8th December\u003c/strong\u003e; USD 20,000 payment credited on \u003cstrong\u003e18th December\u003c/strong\u003e. Exchange rates per USD are:\u003cul\u003e\u003cli\u003eCBIC notified exchange rate under Customs Act: \u003cstrong\u003e5th Dec = ₹ 84.00\u003c/strong\u003e; 8th Dec = ₹ 84.50; 18th Dec = ₹ 85.00.\u003c/li\u003e\u003cli\u003eGAAP accounting exchange rate: \u003cstrong\u003e5th Dec = ₹ 84.20\u003c/strong\u003e; 8th Dec = ₹ 84.60; 18th Dec = ₹ 85.10.\u003c/li\u003e\u003c/ul\u003e\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eForeign-Currency Import/Domestic Consulting Service (Services, USD 10,000):\u003c/strong\u003e Service completed on \u003cstrong\u003e10th December\u003c/strong\u003e; advance of USD 4,000 received in bank/books on \u003cstrong\u003e2nd December\u003c/strong\u003e; invoice issued on \u003cstrong\u003e20th December\u003c/strong\u003e; balance USD 6,000 paid on \u003cstrong\u003e30th December\u003c/strong\u003e. Exchange rates per USD:\u003cul\u003e\u003cli\u003eCBIC Customs rate: 2nd Dec = ₹ 83.80; 10th Dec = ₹ 84.10; 20th Dec = ₹ 84.40.\u003c/li\u003e\u003cli\u003eGAAP exchange rate: \u003cstrong\u003e2nd Dec = ₹ 84.00\u003c/strong\u003e; 10th Dec = ₹ 84.20; \u003cstrong\u003e20th Dec = ₹ 84.50\u003c/strong\u003e; 30th Dec = ₹ 84.90.\u003c/li\u003e\u003c/ul\u003e\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_HARD_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the applicable exchange rate and INR taxable value for GlobalBridge\u0027s USD 20,000 supply of GOODS:",
+                              "options":  [
+                                              "₹ 84.00 (CBIC rate on removal TOS 5th Dec) -\u003e ₹ 16,80,000",
+                                              "₹ 84.50 (CBIC rate on invoice 8th Dec) -\u003e ₹ 16,90,000",
+                                              "₹ 84.20 (GAAP rate on removal 5th Dec) -\u003e ₹ 16,84,000",
+                                              "₹ 85.00 (CBIC rate on payment 18th Dec) -\u003e ₹ 17,00,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Two provisions combine! First, TOS of FCM goods is earlier of removal (5th Dec) or invoice (8th Dec) = 5th December. Second, for goods, the applicable rate of exchange is strictly the CBIC rate notified under Customs Act on the date of TIME OF SUPPLY = ₹ 84.00 -\u003e 20,000 × ₹ 84.00 = ₹ 16,80,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_HARD_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the applicable exchange rate and INR taxable value for GlobalBridge\u0027s USD 10,000 supply of SERVICES (USD 4,000 advance + USD 6,000 balance):",
+                              "options":  [
+                                              "₹ 84.20 for entire USD 10,000 -\u003e ₹ 8,42,000",
+                                              "₹ 84.00 for USD 4,000 + ₹ 84.50 for USD 6,000 -\u003e ₹ 8,43,000",
+                                              "₹ 83.80 for USD 4,000 + ₹ 84.40 for USD 6,000 -\u003e ₹ 8,41,600",
+                                              "₹ 84.50 for entire USD 10,000 -\u003e ₹ 8,45,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Invoice (20th Dec) is within 30 days of service completion (10th Dec). Thus TOS for services = 2nd Dec (USD 4,000 advance) and 20th Dec (USD 6,000 balance, earlier than 30th Dec payment). For SERVICES, Rule 34(2) uses GAAP exchange rate on TOS date: (4,000 × ₹ 84.00 = ₹ 3,36,000) + (6,000 × ₹ 84.50 = ₹ 5,07,000) = ₹ 8,43,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_HARD_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Suppose GlobalBridge\u0027s customs broker ALSO incurred USD 1,000 foreign inspection fee on behalf of an importer, but charged a 5% handling mark-up over actual remittance while billing separately. Can that USD 1,000 be excluded as pure-agent expense?",
+                              "options":  [
+                                              "Yes, only the 5% mark-up is taxable",
+                                              "Yes, if recipient is eligible for full ITC",
+                                              "No, mark-up disqualifies pure-agent status",
+                                              "Only USD equivalent at CBIC rate is excluded"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Explanation (d) to Rule 33 strictly requires that the pure agent receives \u0027only the actual amount incurred\u0027 without mark-up. Charging any mark-up over actuals violates pure-agent status, making the entire expense (including USD 1,000 + 5%) includible in taxable value!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_HARD_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Which statutory difference explains why Goods use CBIC Customs exchange rates while Services use GAAP exchange rates?",
+                              "options":  [
+                                              "GAAP rates apply only when payment exceeds USD 10,000",
+                                              "CBIC Customs rates apply only to zero-rated SEZ transactions",
+                                              "Services cannot have a determinable time of supply date",
+                                              "Customs Act notifies exchange rates primarily for goods; GAAP covers services"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Rule 34(1), value of taxable goods uses the CBIC notified rate under Sec 14 of Customs Act on TOS date u/s 12; under Rule 34(2), value of taxable services uses the applicable GAAP rate on TOS date u/s 13."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T7_HARD_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Suppose the ₹ 8,43,000 service fee above had been negotiated on an \u0027all-inclusive of 18% GST\u0027 basis instead of \u0027exclusive of GST\u0027. What would be the net taxable value and GST component?",
+                              "options":  [
+                                              "Value ₹ 7,14,407; GST ₹ 1,28,593",
+                                              "Value ₹ 6,91,260; GST ₹ 1,51,740",
+                                              "Value ₹ 8,43,000; GST ₹ 1,51,740",
+                                              "Value ₹ 7,14,407; GST ₹ 1,51,740"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 35: GST = (8,43,000 × 18) / 118 = ₹ 1,28,593.22 -\u003e ₹ 1,28,593. Taxable value = ₹ 8,43,000 - ₹ 1,28,593 = ₹ 7,14,407."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T8_EASY",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Comprehensive Multi-Provision Value of Supply Integrations (Sec 15 + Rules 27-35 + TOS)",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSahyadri Multi-Trade Ltd.\u003c/strong\u003e (Pune) reports four independent taxable transactions in December (all amounts exclusive of GST unless specified):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eMachinery Sale to Unrelated Buyer:\u003c/strong\u003e Base price ₹ 4,00,000 (standard wholesale list price ₹ 4,40,000); upfront trade discount 5% on base price recorded in invoice; Income-tax TCS ₹ 400 collected separately; non-government NGO price subsidy ₹ 25,000 received by Sahyadri (deducted while fixing base price).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eBarter of Office Printer:\u003c/strong\u003e Sahyadri supplies a new color laser printer (unrelated cash OMV = ₹ 60,000) for ₹ 42,000 cash plus exchange of an old scanner (valued ₹ 14,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eStock Transfer to Full-ITC Branch:\u003c/strong\u003e Sahyadri transfers manufactured spares costing ₹ 1,50,000 to its Nagpur branch (eligible for full ITC), billing at ₹ 1,40,000 on the tax invoice (like-kind OMV = ₹ 1,80,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eAir Ticket Booking Service:\u003c/strong\u003e Sahyadri\u0027s travel desk books domestic flights with basic fare ₹ 1,20,000 (airport fees ₹ 18,000) and international flights with basic fare ₹ 3,00,000 (airport taxes ₹ 35,000).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_EASY_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value for Transaction 1 (Machinery Sale to unrelated buyer):",
+                              "options":  [
+                                              "₹ 4,05,400",
+                                              "₹ 4,05,000",
+                                              "₹ 4,43,000",
+                                              "₹ 3,80,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Contracted price ₹ 4,00,000 less 5% invoice discount (₹ 20,000) = ₹ 3,80,000 + NGO price-linked subsidy u/s 15(2)(e) (₹ 25,000) = ₹ 4,05,000! Standard wholesale list price and IT TCS ₹ 400 are excluded."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_EASY_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value for Transaction 2 (Printer supplied in exchange for ₹ 42,000 cash + old scanner):",
+                              "options":  [
+                                              "₹ 56,000",
+                                              "₹ 42,000",
+                                              "₹ 60,000",
+                                              "₹ 46,200"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 27(a), where consideration is not wholly in money and Open Market Value (₹ 60,000) is available, OMV = ₹ 60,000 takes precedence over cash + scanner equivalent (₹ 56,000)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_EASY_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value for Transaction 3 (Stock transfer to Nagpur Branch eligible for full ITC):",
+                              "options":  [
+                                              "₹ 1,80,000",
+                                              "₹ 1,65,000",
+                                              "₹ 1,50,000",
+                                              "₹ 1,40,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the second proviso to Rule 28(1), where recipient distinct person (Nagpur branch) is eligible for full ITC, the value declared in the invoice (₹ 1,40,000) is deemed Open Market Value."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_EASY_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value of air-ticket booking services under Transaction 4:",
+                              "options":  [
+                                              "₹ 36,000",
+                                              "₹ 42,000",
+                                              "₹ 47,300",
+                                              "₹ 21,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 32(3): 5% of domestic basic fare (₹ 1,20,000 × 5% = ₹ 6,000) + 10% of international basic fare (₹ 3,00,000 × 10% = ₹ 30,000) = ₹ 36,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_EASY_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What would be the taxable value of Transaction 3 (transfer costing ₹ 1,50,000, invoice ₹ 1,40,000, like-kind OMV ₹ 1,80,000) if Nagpur Branch were engaged purely in exempt supplies (zero ITC)?",
+                              "options":  [
+                                              "₹ 1,40,000",
+                                              "₹ 1,80,000",
+                                              "₹ 1,65,000",
+                                              "₹ 1,50,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Without full ITC eligibility, second proviso fails! Since like-kind OMV is ₹ 1,80,000 u/r 28(1)(a)/(b) (or assuming OMV unavailable, like-kind value = ₹ 1,80,000), ₹ 1,80,000 applies before 110% of cost."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T8_MED",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Comprehensive Multi-Provision Value of Supply Integrations (Sec 15 + Rules 27-35 + TOS)",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eDeccan Mobility \u0026amp; Auto Finance Group\u003c/strong\u003e furnishes five transactions for Q3 (GST rates: Auto components 18%; Second-hand/repossessed cars 18%; Tobacco pouches 40%; Corporate guarantee 18%):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eOEM Component Supply:\u003c/strong\u003e Component division manufactures ₹ 5,00,000 brackets using specialised dies supplied FOC by OEM (under the contract, OEM owns \u0026amp; is responsible for providing dies, amortised value ₹ 50,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDealer End-Customer Discount Inducement:\u003c/strong\u003e Auto division sold 10 scooters to an independent dealer at ₹ 70,000 each. Separately, Deccan agreed directly with a corporate employee union for a ₹ 72,000 retail price (regular price ₹ 75,000) and issues ₹ 3,000/scooter commercial credit notes to the dealer on all 10 scooters sold to union members.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eNon-Full-ITC Intra-Group Corporate Guarantee:\u003c/strong\u003e Deccan Holding issues a 2-year corporate guarantee for ₹ 20 crore loan of an exempt healthcare group subsidiary (NOT eligible for full ITC) at actual fee ₹ 1,00,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eRepossessed Vehicle Disposal:\u003c/strong\u003e Auto Finance division repossesses a car from an unregistered borrower (original purchase price ₹ 8,00,000 on \u003cstrong\u003e1st July 2025\u003c/strong\u003e) and sells it on \u003cstrong\u003e10th February 2026\u003c/strong\u003e for ₹ 7,20,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eChewing Tobacco Packs:\u003c/strong\u003e Trading division sells specified chewing tobacco packs stamped with altered increased RSP ₹ 420 per pack (IGST @ 40%; 100 packs).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_MED_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value of OEM component supply (₹ 5,00,000 + ₹ 50,000 OEM-owned FOC dies):",
+                              "options":  [
+                                              "₹ 5,50,000",
+                                              "₹ 4,50,000",
+                                              "₹ 5,00,000",
+                                              "₹ 5,55,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Since OEM owned and was contractually obligated to supply the dies FOC, component maker never had liability to incur their cost. Hence ₹ 50,000 is NOT added -\u003e Value = ₹ 5,00,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_MED_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "What is the dealer\u0027s taxable value per scooter sold to corporate employee union members (billed ₹ 72,000 + ₹ 3,000 manufacturer credit note backed by manufacturer-union price agreement)?",
+                              "options":  [
+                                              "₹ 72,000",
+                                              "₹ 70,000",
+                                              "₹ 69,000",
+                                              "₹ 75,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Because the manufacturer had an agreement with the end customers/union for a ₹ 72,000 discounted price and compensated the dealer via ₹ 3,000 commercial credit note to pass on that discount, ₹ 3,000 is third-party consideration/inducement u/s 2(31) -\u003e Dealer\u0027s value = ₹ 75,000 per scooter!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_MED_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the taxable value at issuance for the 2-year ₹ 20 crore corporate guarantee provided to the non-full-ITC group subsidiary:",
+                              "options":  [
+                                              "₹ 40,00,000",
+                                              "₹ 20,00,000",
+                                              "₹ 1,00,000",
+                                              "₹ 10,00,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Since recipient is NOT eligible for full ITC, Rule 28(2) values a 2-year guarantee at higher of actual consideration (₹ 1,00,000) OR (1% × 2 years × ₹ 20 crore = ₹ 40,00,000) -\u003e ₹ 40,00,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_MED_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the taxable margin on selling the repossessed car (unregistered borrower\u0027s purchase ₹ 8,00,000 on 1st July 2025; sold 10th Feb 2026 for ₹ 7,20,000):",
+                              "options":  [
+                                              "Zero / Nil",
+                                              "₹ 40,000",
+                                              "₹ 80,000",
+                                              "₹ 7,20,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Quarters from 1st July 2025 to 10th Feb 2026: Q1 (Jul–Sep 2025), Q2 (Oct–Dec 2025), Q3 (1 Jan–10 Feb 2026 part = 3rd quarter) = 3 quarters! 3 × 5% = 15% reduction -\u003e Deemed purchase value = ₹ 8,00,000 - ₹ 1,20,000 = ₹ 6,80,000. Taxable margin = ₹ 7,20,000 - ₹ 6,80,000 = ₹ 40,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_MED_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the total deemed taxable value for 100 chewing tobacco packs (altered RSP ₹ 420/pack; IGST @ 40%):",
+                              "options":  [
+                                              "₹ 25,200",
+                                              "₹ 42,000",
+                                              "₹ 30,000",
+                                              "₹ 12,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 31D: Altered RSP ₹ 420 applies. Tax per pack = (420 × 40)/140 = ₹ 120; Value per pack = ₹ 420 - ₹ 120 = ₹ 300. For 100 packs = ₹ 30,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH06_T8_HARD",
+        "case_chapter":  [
+                             "Value of Supply"
+                         ],
+        "topic":  "Comprehensive Multi-Provision Value of Supply Integrations (Sec 15 + Rules 27-35 + TOS)",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSovereign Diversified Enterprises Ltd.\u003c/strong\u003e (Bengaluru) provides complete particulars for five complex transactions in Q4 FY 2026-27 (ignore bifurcation into CGST/SGST/IGST unless specified):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eSpecial Equipment Supply (Taxable @ 18%):\u003c/strong\u003e Supplied to an unrelated factory on FOR destination basis for ₹ 10,00,000 base price (invoice records 4% trade discount on base price), PLUS municipal levy ₹ 20,000, freight \u0026amp; transit insurance ₹ 30,000 arranged \u0026amp; billed by Sovereign, Income-tax TCS ₹ 1,010, and price-linked subsidy from \u003cem\u003eKarnataka State Govt\u003c/em\u003e ₹ 50,000. On buyer\u0027s delay, Sovereign recovers ₹ 23,600 late-payment interest (no separate GST billed).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCustom Broker Pure-Agent Agency:\u003c/strong\u003e Sovereign\u0027s logistics desk acts as customs broker: Agency fee ₹ 3,00,000, own staff travel/hotel ₹ 40,000, plus authorised actual disbursements shown separately on invoice: Customs duty ₹ 4,00,000 \u0026amp; Port dues ₹ 45,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eOnline Skill-Gaming Division (Taxable @ 40%):\u003c/strong\u003e Player deposits \u003cstrong\u003e₹ 70,000 (inclusive of 40% GST)\u003c/strong\u003e via bank transfer, plays tournaments, wins ₹ 40,000 and immediately stakes ₹ 25,000 of those winnings on a further contest without withdrawing, and receives ₹ 10,000 refund of unused deposit.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCross-Border Foreign-Currency Advisory Service (USD 10,000 @ 18%):\u003c/strong\u003e Service completed \u003cstrong\u003e5th Jan\u003c/strong\u003e; USD 4,000 advance received on \u003cstrong\u003e2nd Jan\u003c/strong\u003e (GAAP rate ₹ 84.00; CBIC rate ₹ 83.75); invoice issued on \u003cstrong\u003e18th Jan\u003c/strong\u003e (GAAP rate ₹ 84.50; CBIC rate ₹ 84.20); balance USD 6,000 paid on \u003cstrong\u003e30th Jan\u003c/strong\u003e (GAAP rate ₹ 85.00).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eForex Exchange Counter (Cross-Currency Non-INR, Method 1):\u003c/strong\u003e Converts EUR 5,000 directly to USD 5,500 when RBI reference rates are EUR 1 = ₹ 92 and USD 1 = ₹ 84.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_HARD_1",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the combined taxable value for Transaction 1 (Equipment Supply + late-payment interest received later):",
+                              "options":  [
+                                              "₹ 10,10,000",
+                                              "₹ 10,33,600",
+                                              "₹ 10,80,000",
+                                              "₹ 10,30,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Equipment: ₹ 10,00,000 - 4% discount (₹ 40,000) = ₹ 9,60,000 + Municipal levy (₹ 20,000) + FOR freight/insurance (₹ 30,000) = ₹ 10,10,000 (IT TCS ₹ 1,010 and Karnataka Govt subsidy ₹ 50,000 excluded!). Plus interest cum-tax @ 18%: ₹ 23,600 × 100/118 = ₹ 20,000. Combined taxable value = ₹ 10,30,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_HARD_2",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine Sovereign\u0027s taxable value in Transaction 2 (Customs Broker agency \u0026 disbursements):",
+                              "options":  [
+                                              "₹ 3,40,000",
+                                              "₹ 3,00,000",
+                                              "₹ 3,85,000",
+                                              "₹ 7,85,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Authorised actual customs duty (₹ 4,00,000) \u0026 port dues (₹ 45,000) separately indicated on invoice are excluded u/r 33; agency fee (₹ 3,00,000) + own travel/hotel (₹ 40,000) = ₹ 3,40,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_HARD_3",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Determine the taxable value and 40% GST for Transaction 3 (Online Skill-Gaming deposit of ₹ 70,000 inclusive of GST):",
+                              "options":  [
+                                              "Value ₹ 42,857; GST ₹ 17,143",
+                                              "Value ₹ 50,000; GST ₹ 20,000",
+                                              "Value ₹ 75,000; GST ₹ 30,000",
+                                              "Value ₹ 60,000; GST ₹ 24,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 31B \u0026 Explanation: Value excludes GST -\u003e ₹ 70,000 × 100/140 = ₹ 50,000; GST @ 40% = ₹ 20,000! Refund of unused ₹ 10,000 is NOT deductible, and reused ₹ 25,000 winnings without withdrawal are NOT taxed again!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_HARD_4",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the INR taxable value for Transaction 4 (USD 10,000 foreign-currency advisory service):",
+                              "options":  [
+                                              "₹ 8,40,200",
+                                              "₹ 8,45,000",
+                                              "₹ 8,43,000",
+                                              "₹ 8,46,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Service invoice (18th Jan) is within 30 days of 5th Jan completion -\u003e TOS: USD 4,000 advance = 2nd Jan (GAAP rate ₹ 84.00 -\u003e ₹ 3,36,000); USD 6,000 balance = 18th Jan (earlier than 30th Jan payment; GAAP rate ₹ 84.50 -\u003e ₹ 5,07,000). Total = ₹ 8,43,000!"
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH06_T8_HARD_5",
+                              "chapter_name":  "Value of Supply",
+                              "question":  "Compute the taxable value under Method 1 for Transaction 5 (converting EUR 5,000 directly into USD 5,500):",
+                              "options":  [
+                                              "₹ 4,610",
+                                              "₹ 4,620",
+                                              "₹ 9,220",
+                                              "₹ 4,600"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under second proviso to Rule 32(2)(a): convert both into INR at RBI reference rates -\u003e EUR 5,000 × ₹ 92 = ₹ 4,60,000 vs USD 5,500 × ₹ 84 = ₹ 4,62,000. Lower = ₹ 4,60,000 -\u003e 1% = ₹ 4,600!"
+                          }
+                      ]
     }
 ];
