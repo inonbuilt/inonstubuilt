@@ -11398,5 +11398,2285 @@ const pf1_21_130317 = [
                               "explanation":  "Under second proviso to Rule 32(2)(a): convert both into INR at RBI reference rates -\u003e EUR 5,000 × ₹ 92 = ₹ 4,60,000 vs USD 5,500 × ₹ 84 = ₹ 4,62,000. Lower = ₹ 4,60,000 -\u003e 1% = ₹ 4,600!"
                           }
                       ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T1_EASY",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Eligibility, 6 Conditions \u0026 Documentary Essentials",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eApex Tools Pvt. Ltd.\u003c/strong\u003e (Pune, Maharashtra), a registered manufacturer of engineering tools taxable at 18%, provides the following inward supply details for May 2026:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eSteel Rods:\u003c/strong\u003e Purchased from a compliant local vendor for ₹ 5,00,000 (GST ₹ 90,000). Goods arrived at the factory on 12-May-2026, and the invoice appeared in Apex\u0027s auto-drafted credit statement (GSTR-2B) after the vendor furnished GSTR-1.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eImported CNC Machine:\u003c/strong\u003e Imported directly from Germany on payment of IGST ₹ 2,16,000 via Bill of Entry. Apex capitalised only the basic machinery cost excluding IGST in its books and claimed income-tax depreciation strictly on that basic cost.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eLegal Consultancy (Reverse Charge):\u003c/strong\u003e Availed legal advisory from an advocate firm for ₹ 2,22,222 (GST ₹ 40,000 payable under reverse charge). Apex generated a self-invoice and discharged ₹ 40,000 through its Electronic Cash Ledger in May 2026, though the advocate is unregistered.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eInter-State Freight Inward:\u003c/strong\u003e Paid ₹ 1,00,000 (IGST ₹ 18,000) to a registered GTA under forward charge. The tax invoice correctly printed tax charged, description, total value, both GSTINs, and Maharashtra as place of supply, but inadvertently omitted the SAC code.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eFactory Consumables from Composition Supplier:\u003c/strong\u003e Procured packing consumables worth ₹ 1,00,000 on a Bill of Supply from a composition dealer (no GST charged).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_EASY_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Which statutory document enables Apex Tools Pvt. Ltd. to avail IGST credit of ₹ 2,16,000 on the imported CNC machine?",
+                              "options":  [
+                                              "Bill of Entry",
+                                              "Exporter\u0027s commercial invoice",
+                                              "Shipping Bill copy",
+                                              "Letter of credit advice"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 16(2)(a) read with Rule 36(1)(d), a Bill of Entry or similar document prescribed under the Customs Act is the valid duty-paying document for claiming IGST ITC on imported goods."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_EASY_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How is the ₹ 40,000 tax paid under reverse charge on legal consultancy treated when the advocate did not upload the invoice in GSTR-1?",
+                              "options":  [
+                                              "Eligible in full via self-invoice",
+                                              "Blocked until the advocate registers",
+                                              "Restricted to 50% of tax paid",
+                                              "Allowed only in the next quarter"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 16(2)(aa), auto-population in GSTR-2B via supplier\u0027s GSTR-1 is required only for invoices furnished under Section 37(1). Tax paid under RCM u/s 9(3) backed by a self-invoice u/s 31(3)(f) and tax payment is fully eligible."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_EASY_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Does omission of the SAC code on the inter-State GTA invoice (₹ 18,000 IGST) disentitle Apex from availing credit?",
+                              "options":  [
+                                              "No, all five core details exist",
+                                              "Yes, unless a credit note replaces it",
+                                              "Yes, full ₹ 18,000 is disallowed",
+                                              "Only half credit is permitted"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under the proviso to Rule 36(2), ITC may be availed even if an invoice lacks certain particulars so long as five essential details appear: amount of tax charged, description of goods/services, total value of supply, GSTIN of supplier and recipient, and place of supply (if inter-State)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_EASY_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Can Apex avail the entire ₹ 2,16,000 IGST on the CNC machine outright instead of spreading it over its useful life?",
+                              "options":  [
+                                              "No, claim 20% annually over 5 years",
+                                              "Yes, since depreciation excluded GST",
+                                              "No, claim credit only after first sale",
+                                              "Yes, but only after annual audit"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Section 16(1) read with Section 16(3), ITC on capital goods is allowed immediately in full without spreading over years, provided income-tax depreciation under the Income-tax Act is not claimed on the tax component."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_EASY_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the total eligible input tax credit available to Apex Tools Pvt. Ltd. for May 2026:",
+                              "options":  [
+                                              "₹ 3,06,000",
+                                              "₹ 3,46,000",
+                                              "₹ 3,24,000",
+                                              "₹ 3,64,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Eligible ITC = Steel Rods (₹ 90,000) + CNC Machine import IGST (₹ 2,16,000) + RCM Legal Consultancy (₹ 40,000) + GTA Forward Charge (₹ 18,000) = ₹ 3,64,000. Composition supplies carry zero tax and no credit."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T1_MEDIUM",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Bill-to-Ship-to Services, EXW Delivery \u0026 Free-of-Cost Moulds",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eHorizon Auto Dealers Pvt. Ltd.\u003c/strong\u003e (Jaipur, Rajasthan) is an authorised dealer of passenger vehicles and also operates a regional service branch in Udaipur. Examine its August 2026 transactions:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003ePassenger SUVs on Ex-Works (EXW) Basis:\u003c/strong\u003e Horizon ordered 10 passenger SUVs for onward taxable sale (GST ₹ 1,40,000 per vehicle = ₹ 14,00,000 total) under an EXW contract. The manufacturer handed over the vehicles to Horizon\u0027s appointed transporter at its Chennai factory gate on 28-Aug-2026, transferring risk and title there. The vehicles physically reached Horizon\u0027s Jaipur showroom on 03-Sep-2026; the invoice appeared in Horizon\u0027s August GSTR-2B.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDiagnostic Software Service (Bill-to-Ship-to):\u003c/strong\u003e Horizon placed an order with a Bengaluru IT vendor for diagnostic software customisation billed to Horizon Jaipur (IGST ₹ 54,000, reflected in August GSTR-2B), directing delivery/installation directly at its Udaipur workshop on Horizon\u0027s behalf.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eFree-of-Cost (FOC) Moulds to Surya Castings:\u003c/strong\u003e Horizon had earlier availed ₹ 90,000 GST on industrial moulds and sent them FOC to component maker Surya Castings. The contract expressly stipulated that Horizon would supply the moulds at its own cost.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eFree-of-Cost (FOC) Moulds to Mehta Forgings:\u003c/strong\u003e Horizon also supplied separate moulds (₹ 36,000 GST availed earlier) FOC to Mehta Forgings, even though the agreement made Mehta Forgings contractually responsible for arranging its own moulds.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eRestricted Vendor Credit:\u003c/strong\u003e Supplier Kiran Plastics uploaded an invoice (GST ₹ 18,000) in August, but Horizon\u0027s August GSTR-2B flagged the entire ₹ 18,000 in the restricted credit block because Kiran had defaulted on paying its declared GSTR-1 tax above prescribed limits.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_MEDIUM_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "In which tax period is Horizon eligible to avail ₹ 14,00,000 ITC on the 10 passenger SUVs purchased on EXW terms?",
+                              "options":  [
+                                              "August 2026 on factory-gate handover",
+                                              "September 2026 on physical unloading",
+                                              "Ineligible due to passenger seating limit",
+                                              "50% in August and 50% in September"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "As clarified by Circular No. 241/35/2024-GST under Section 16(2)(b), where an OEM hands over vehicles to a dealer\u0027s transporter at the factory gate under an EXW contract transferring property/risk, the dealer is deemed to have \u0027received\u0027 the goods on 28-Aug-2026. Since SUVs are for further supply, Section 17(5)(a) allows full ₹ 14,00,000 in August 2026."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_MEDIUM_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Can Horizon Jaipur claim ₹ 54,000 IGST on diagnostic software billed to Jaipur but installed directly at its Udaipur branch?",
+                              "options":  [
+                                              "No, only Udaipur can claim it",
+                                              "Yes, deemed received on buyer\u0027s direction",
+                                              "No, services lack physical delivery",
+                                              "Only after cross-charging to Udaipur"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Explanation (ii) to Section 16(2)(b), where services are provided by the supplier to any person on the direction of and on account of the registered person (Bill-to-Ship-to model for services), the registered person (Horizon Jaipur) is deemed to have received the services, making ₹ 54,000 eligible."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_MEDIUM_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What ITC reversal is required on moulds worth ₹ 90,000 GST sent FOC to Surya Castings under Horizon\u0027s contractual obligation?",
+                              "options":  [
+                                              "Reverse entire ₹ 90,000 immediately",
+                                              "Reverse 5% per quarter of usage",
+                                              "No ITC reversal is required",
+                                              "Pay GST on open market value"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Per Circular No. 47/21/2018-GST, where an OEM owns moulds and is contractually obligated to supply them FOC to a component manufacturer for producing parts for the OEM, sending them FOC is in the course or furtherance of business and requires no ITC reversal."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_MEDIUM_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the ITC consequence for Horizon on the ₹ 36,000 moulds sent FOC to Mehta Forgings against contractual terms?",
+                              "options":  [
+                                              "Reverse ₹ 36,000 ITC availed earlier",
+                                              "No reversal as ownership stays with Horizon",
+                                              "Re-claim credit on component receipt",
+                                              "Taxable as deemed supply at zero value"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Per Circular No. 47/21/2018-GST, if the component manufacturer was contractually liable to supply its own moulds but the OEM supplies them FOC, such supply is not in the course or furtherance of business, requiring reversal of ₹ 36,000 ITC availed on those moulds."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_MEDIUM_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute Horizon\u0027s net credit balance available from August after deducting any mandatory reversal on Mehta Forgings\u0027 moulds:",
+                              "options":  [
+                                              "₹ 14,18,000",
+                                              "₹ 14,54,000",
+                                              "₹ 14,36,000",
+                                              "₹ 13,82,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Eligible August ITC = EXW SUVs (₹ 14,00,000) + Bill-to-Ship-to Software (₹ 54,000) = ₹ 14,54,000 (Kiran Plastics ₹ 18,000 is blocked u/s 16(2)(ba) r/w Sec 38). Less mandatory reversal on Mehta Forgings\u0027 moulds (₹ 36,000) = ₹ 14,18,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T1_HARD",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Lots/Instalments, Depreciation Trap, GSTR-2B Restrictions \u0026 Enclosed Vehicles",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eVeritas Infra \u0026amp; Energy Ltd.\u003c/strong\u003e (Hyderabad, Telangana) provides the following details of inward supplies for December 2026 (all goods/services are used for taxable manufacturing supplies unless otherwise specified):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eEnclosed-Mine Earth-Moving Dumpers:\u003c/strong\u003e Purchased specialised off-highway dumpers usable solely within enclosed mining sites (GST ₹ 3,60,000). Veritas capitalised the full invoice value inclusive of ₹ 3,60,000 GST and claimed income-tax depreciation on that tax-inclusive amount.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eStructural Steel in Lots:\u003c/strong\u003e Contracted for 500 MT steel under a single tax invoice dated 05-Aug-2026 (total GST ₹ 4,50,000, reflected in August GSTR-2B), deliverable in five equal monthly instalments from September 2026 to January 2027. The fourth instalment arrived in December 2026, while the final fifth instalment arrived on 04-Jan-2027.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eIndustrial Chiller (Bill-to-Ship-to Goods):\u003c/strong\u003e Purchased a factory chiller (GST ₹ 1,08,000, reflected in December GSTR-2B) billed to Veritas Hyderabad and shipped directly to a sub-contractor\u0027s workshop in Chennai on 18-Dec-2026 on Veritas\u0027s instructions (GST component not depreciated).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eGTA Freight under Reverse Charge:\u003c/strong\u003e Paid ₹ 10,00,000 freight to an unregistered GTA for transporting finished goods (GST @ 5% = ₹ 50,000 under reverse charge). Veritas issued a self-invoice and paid ₹ 50,000 via Electronic Cash Ledger in December 2026; this invoice does not appear in GSTR-2B.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eOffice Laptops from New Registrant:\u003c/strong\u003e Procured laptops (IGST ₹ 72,000) from a supplier registered only three weeks earlier whose invoice failed inter-State place-of-supply disclosure and was flagged under GSTR-2B\u0027s auto-restricted credit bucket.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eWarehouse Electric Forklift:\u003c/strong\u003e Purchased an enclosed-factory battery-operated forklift (GST ₹ 1,26,000, capitalised excluding GST, reflected cleanly in December GSTR-2B).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_HARD_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Is Veritas entitled to claim ₹ 3,60,000 ITC on the enclosed-mine dumpers in December 2026?",
+                              "options":  [
+                                              "Yes, enclosed site vehicles are eligible",
+                                              "Only proportionate to mining tonnage",
+                                              "No, barred because GST was depreciated",
+                                              "Yes, after amending the fixed asset ledger"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Although special-purpose vehicles adapted solely for enclosed premises fall outside Section 2(28) motor-vehicle blocks, Section 16(3) strictly bars ITC where income-tax depreciation is claimed on the GST component."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_HARD_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How much ITC can Veritas claim in December 2026 on the 500 MT structural steel delivered in five instalments?",
+                              "options":  [
+                                              "₹ 3,60,000 for four lots received",
+                                              "₹ 4,50,000 since invoice is in GSTR-2B",
+                                              "₹ 90,000 per month from August",
+                                              "₹ 0 in December; full ₹ 4,50,000 in January"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the first proviso to Section 16(2), where goods against a single invoice are received in lots or instalments, the registered person can avail credit only upon receipt of the last lot or instalment (04-Jan-2027)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_HARD_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Which two conditions jointly determine the eligibility of ₹ 72,000 IGST on the office laptops?",
+                              "options":  [
+                                              "Credit succeeds once vendor pays March tax",
+                                              "Only depreciation bar invalidates the invoice",
+                                              "Both documentary sufficiency and non-restricted status fail",
+                                              "Permitted at 50% pending Place of Supply"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 36(2) proviso, omission of Place of Supply in an inter-State invoice breaks the five mandatory invoice details; independently, Section 16(2)(ba) r/w Section 38(2)(a) bars ITC restricted in GSTR-2B for newly registered defaulting vendors."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_HARD_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How is the ₹ 50,000 RCM tax on GTA freight treated if it is absent from Veritas\u0027s December GSTR-2B?",
+                              "options":  [
+                                              "Blocked until GTA uploads GSTR-1",
+                                              "Carried forward to next financial year",
+                                              "Disallowed as GTA chose unregistered status",
+                                              "Eligible in full via self-invoice and payment"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "ITC on inward supplies attracting reverse charge u/s 9(3) does not depend on GSTR-2B auto-population u/s 16(2)(aa) because Section 37(1) does not apply to RCM recipients; self-invoice u/s 31(3)(f) and tax payment validate ₹ 50,000 credit."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T1_HARD_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the total eligible ITC available to Veritas Infra \u0026 Energy Ltd. in December 2026:",
+                              "options":  [
+                                              "₹ 2,34,000",
+                                              "₹ 7,34,000",
+                                              "₹ 6,44,000",
+                                              "₹ 2,84,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Eligible December ITC = Industrial Chiller Bill-to-Ship-to (₹ 1,08,000) + GTA RCM (₹ 50,000) + Enclosed Warehouse Electric Forklift (₹ 1,26,000) = ₹ 2,84,000. Mine dumpers (₹ 0 due to depreciation), steel lots (deferred to Jan), and laptops (restricted + missing PoS) are excluded."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T2_EASY",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "180-Day Non-Payment Reversal \u0026 Statutory Credit Cutoff Dates",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003ePragati Paper Mills Ltd.\u003c/strong\u003e (Nagpur, Maharashtra) tracks its unpaid vendor invoices and year-end credit cutoffs for FY 2026-27:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eInvoice A (Forward Charge Machinery Parts):\u003c/strong\u003e Dated 10-Apr-2026 for ₹ 2,00,000 plus 18% GST (₹ 36,000); entire ₹ 36,000 ITC availed in April 2026 GSTR-3B. Pragati paid ₹ 1,18,000 (50% of invoice value) on 20-May-2026, while the remaining ₹ 1,18,000 stayed unpaid beyond 180 days (beyond 07-Oct-2026) and was finally paid on 15-Jan-2029.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eInvoice B (Legal Fees under Reverse Charge):\u003c/strong\u003e Dated 15-May-2026 for ₹ 1,00,000 plus 18% RCM GST (₹ 18,000). Pragati paid ₹ 18,000 GST to the Government and availed credit, though the ₹ 1,00,000 fee to the advocate remained unpaid even after 210 days.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eInvoice C (Omitted Raw Material Invoice):\u003c/strong\u003e Dated 01-Mar-2027 (pertaining to FY 2026-27), omitted from monthly claims during FY 2026-27. Pragati filed its FY 2026-27 annual return (GSTR-9) on 15-Oct-2027.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_EASY_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How much ITC must Pragati reverse in its October 2026 GSTR-3B upon expiry of 180 days for Invoice A?",
+                              "options":  [
+                                              "Entire ₹ 36,000 availed earlier",
+                                              "Nil since half invoice was settled",
+                                              "Proportionate unpaid ₹ 18,000 ITC",
+                                              "₹ 21,240 inclusive of GST rate"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the second proviso to Section 16(2) read with Rule 37(1), failure to pay the full value plus tax within 180 days from invoice date requires reversal of credit proportionate to the unpaid amount: 50% of ₹ 36,000 = ₹ 18,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_EASY_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "At what annual rate and starting from which date is interest payable on the ₹ 18,000 reversal for Invoice A?",
+                              "options":  [
+                                              "18% p.a. after expiry of 180 days",
+                                              "24% p.a. from invoice issue date",
+                                              "18% p.a. from date of availing credit",
+                                              "No interest if reversed in GSTR-3B"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 37(2) read with Section 50(1), interest at 18% per annum is payable for the period starting from the date of availing credit on such supplies till the date when the reversed amount is paid."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_EASY_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Can Pragati re-avail the ₹ 18,000 credit in January 2029 upon paying the overdue balance, even though the FY 2026-27 annual cutoff passed long ago?",
+                              "options":  [
+                                              "Yes, re-availment has no cutoff limit",
+                                              "No, barred after 30th November 2027",
+                                              "Only with Jurisdictional Commissioner approval",
+                                              "Restricted to 50% after one year"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under the third proviso to Section 16(2) read with Rule 37(4), the recipient becomes entitled to re-avail reversed credit upon subsequent payment, and the time limit under Section 16(4) does not apply to such re-availment."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_EASY_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Does non-payment of ₹ 1,00,000 professional fee to the advocate beyond 180 days trigger ITC reversal on Invoice B?",
+                              "options":  [
+                                              "Yes, ₹ 18,000 must be reversed",
+                                              "Reverse only 50% in October return",
+                                              "No, reverse-charge supplies are exempt",
+                                              "Depends on advocate\u0027s GSTR-1 filing"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the first proviso to Rule 37(1), supplies on which tax is payable on reverse charge basis are explicitly excluded from the 180-day payment-to-supplier reversal condition."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_EASY_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the statutory last date for Pragati Paper Mills Ltd. to claim ITC on omitted Invoice C (dated 01-Mar-2027)?",
+                              "options":  [
+                                              "15-Oct-2027 (annual return date)",
+                                              "31-Dec-2027 statutory annual date",
+                                              "30-Nov-2027 without exception",
+                                              "30-Sep-2027 following financial year"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 16(4), ITC for FY 2026-27 cannot be taken after 30th November following the end of the financial year (30-Nov-2027) or furnishing of the relevant annual return (15-Oct-2027), whichever is earlier."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T2_MEDIUM",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Supplier Non-Filing Reversal, Debit Notes, Self-Invoices \u0026 Deemed Payments",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eNova Chemicals Ltd.\u003c/strong\u003e (Vadodara, Gujarat) encounters four compliance events across FY 2025-26 and FY 2026-27:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eSupplier GSTR-3B Non-Filing (Metro Valves):\u003c/strong\u003e Metro Valves filed GSTR-1 for a FY 2025-26 invoice (GST ₹ 45,000), which appeared in Nova\u0027s GSTR-2B and was availed by Nova in FY 2025-26. However, Metro Valves failed to file its GSTR-3B for that period even up to 30-Sep-2026. Nova reversed ₹ 45,000 in its October 2026 return filed on 20-Nov-2026. Later, Metro Valves filed the pending GSTR-3B and paid tax on 10-May-2027.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDebit Note Linked to Older Invoice:\u003c/strong\u003e Against an original supply invoice dated 15-Feb-2025 (FY 2024-25), a vendor issued a tax Debit Note dated 10-May-2025 (FY 2025-26, GST ₹ 27,000) for post-supply price escalation. Nova plans to file its FY 2025-26 annual return on 31-Dec-2026.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDelayed Self-Invoice on Unregistered RCM Service:\u003c/strong\u003e In July 2026 (FY 2026-27), an internal audit uncovered an omitted reverse-charge liability for commercial renting/transport received from an unregistered person in FY 2022-23 (paid in FY 2022-23). Nova immediately issued a self-invoice on 15-Jul-2026 and paid ₹ 54,000 RCM tax with applicable interest.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eThird-Party Payment Obligation (Invoice P-99):\u003c/strong\u003e Against Invoice P-99 (taxable value ₹ 1,00,000 + GST ₹ 18,000), the contract obligated Nova to pay ₹ 30,000 directly to an independent testing lab on the supplier\u0027s behalf. Nova paid ₹ 88,000 to the supplier and ₹ 30,000 to the lab within 120 days, leaving ₹ 30,000 unpaid directly to the supplier after 180 days.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_MEDIUM_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How much interest is payable by Nova upon reversing ₹ 45,000 on 20-Nov-2026 for Metro Valves\u0027 non-filing of GSTR-3B?",
+                              "options":  [
+                                              "18% interest from FY 2025-26 availment",
+                                              "18% interest from 01-Oct-2026 to 20-Nov-2026",
+                                              "Nil interest since reversed by 30th November",
+                                              "24% interest as penalty for mismatch"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Section 41 read with Rule 37A, if the supplier fails to furnish GSTR-3B by 30th September following the FY end, the recipient must reverse the credit in GSTR-3B on or before 30th November following the FY end; interest under Section 50 applies only if reversal is not done by 30th November."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_MEDIUM_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Can Nova Chemicals re-avail ₹ 45,000 in May 2027 after Metro Valves finally files its GSTR-3B, despite the 30-Nov-2026 general cutoff having lapsed?",
+                              "options":  [
+                                              "Yes, re-availment is allowed without cutoff",
+                                              "No, fresh credit time limit expired",
+                                              "Yes, after deducting 18% late fee",
+                                              "Only through refund application in cash"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 37A, once the defaulting supplier subsequently furnishes GSTR-3B for that tax period, the recipient may re-avail the reversed credit without any Section 16(4) time limitation."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_MEDIUM_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the statutory time limit for claiming ₹ 27,000 ITC on the Debit Note dated 10-May-2025?",
+                              "options":  [
+                                              "30-Nov-2025 linked to original invoice",
+                                              "30-Nov-2026 linked to debit note FY",
+                                              "31-Dec-2026 annual return deadline",
+                                              "Ineligible since original FY already closed"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Per Section 16(4) as clarified by Circular No. 160/16/2021-GST, the financial year for a debit note\u0027s ITC cutoff is determined independently by the date of issue of the debit note (FY 2025-26), making the cutoff earlier of 30-Nov-2026 or actual annual return filing (31-Dec-2026)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_MEDIUM_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Is Nova eligible to claim ₹ 54,000 ITC in July 2026 on the delayed RCM self-invoice for a FY 2022-23 unregistered supply?",
+                              "options":  [
+                                              "Allowed up to 30-Nov-2027 (self-invoice FY)",
+                                              "Time-barred since FY 2022-23 closed",
+                                              "Allowed only up to 30-Nov-2026",
+                                              "Blocked permanently after 3 years"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Per Circular No. 211/5/2024-GST, where a registered recipient issues a self-invoice u/s 31(3)(f) in FY 2026-27 for earlier RCM supplies from an unregistered person and pays tax with interest, the Section 16(4) FY cutoff is linked to the FY of self-invoice issuance (FY 2026-27 -\u003e up to 30-Nov-2027 or annual return)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_MEDIUM_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Does non-payment of ₹ 30,000 directly to the supplier on Invoice P-99 require proportionate ITC reversal after 180 days?",
+                              "options":  [
+                                              "Yes, reverse proportionate ₹ 4,576 ITC",
+                                              "Allowed only if lab waives GST",
+                                              "Reverse entire ₹ 18,000 within 180 days",
+                                              "No, third-party obligation counts as paid"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the second proviso to Rule 37(1), amounts payable by the supplier that the recipient is contractually liable to pay directly to third parties (forming value additions u/s 15(2)(b)) are deemed paid towards value of supply, preventing 180-day reversal."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T2_HARD",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Revoked Registration Credit Window, Late Supplier Reversals \u0026 Schedule I Exceptions",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eZenith Telecom Components Ltd.\u003c/strong\u003e (Bengaluru) had its GST registration cancelled by the proper officer on \u003cstrong\u003e10-Jun-2026\u003c/strong\u003e. Upon compliance rectification, the cancellation was formally revoked via order dated \u003cstrong\u003e25-Nov-2026\u003c/strong\u003e. Zenith filed all pending GSTR-3B returns from June 2026 to November 2026 on \u003cstrong\u003e18-Dec-2026\u003c/strong\u003e (note: FY 2025-26 annual return has not yet been filed). Examine its pending credit items:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eLot 1 (FY 2024-25 Omitted Invoices):\u003c/strong\u003e Eligible taxable input invoices totaling ₹ 60,000 GST pertaining to FY 2024-25 (never claimed earlier).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eLot 2 (FY 2025-26 Unclaimed Invoices):\u003c/strong\u003e Eligible input invoices totaling ₹ 1,20,000 GST pertaining to FY 2025-26, already reflected in GSTR-2B prior to cancellation.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDelta Vendor Non-Filing (Supplier GSTR-3B Default):\u003c/strong\u003e Zenith had claimed ₹ 80,000 ITC in Dec 2025 on supplies from Delta Traders; Delta defaulted in filing its GSTR-3B even by 30-Sep-2026. Because Zenith was closed/cancelled during Oct-Nov 2026, it reversed the ₹ 80,000 only in the return filed on 18-Dec-2026.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDistinct-Person Head Office Stock Transfer:\u003c/strong\u003e Received ₹ 1,00,000 worth of spare components without consideration from its Mumbai Head Office (a distinct registration) invoiced with ₹ 18,000 IGST; Zenith never remits monetary payment to Mumbai HO beyond 180 days.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSelf-Invoice Late Issuance Penalty Exposure:\u003c/strong\u003e For an unregistered supply from FY 2024-25, Zenith delayed issuing the self-invoice until Dec 2026.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_HARD_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Can Zenith avail ₹ 60,000 ITC on Lot 1 (FY 2024-25 invoices) in the returns filed on 18-Dec-2026 within 30 days of revocation?",
+                              "options":  [
+                                              "No, time limit already expired before cancellation",
+                                              "Yes, special 30-day extension overrides all years",
+                                              "Yes, subject to 18% late fee payment",
+                                              "Allowed at 50% via electronic cash credit"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 16(6), the extended 30-day post-revocation window applies only if the Section 16(4) time limit had NOT expired on the date of the cancellation order (10-Jun-2026). For FY 2024-25, the 30-Nov-2025 cutoff had already expired prior to 10-Jun-2026, so Lot 1 stays permanently barred."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_HARD_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Is Zenith permitted to avail ₹ 1,20,000 ITC on Lot 2 (FY 2025-26 invoices) on 18-Dec-2026, even though 30-Nov-2026 has passed?",
+                              "options":  [
+                                              "No, strictly time-barred after 30-Nov-2026",
+                                              "Yes, return filed within 30 days of revocation",
+                                              "Blocked until FY 2026-27 annual return",
+                                              "Available only if supplier re-issues invoices"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "For FY 2025-26, the general cutoff (30-Nov-2026) had NOT expired on the cancellation order date (10-Jun-2026). Since Zenith furnished its return on 18-Dec-2026 — within 30 days of the 25-Nov-2026 revocation order — Section 16(6) allows full ₹ 1,20,000 ITC."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_HARD_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What interest consequence arises when Zenith reverses Delta Traders\u0027 ₹ 80,000 ITC on 18-Dec-2026 instead of on or before 30-Nov-2026?",
+                              "options":  [
+                                              "Payable along with statutory interest",
+                                              "No interest due to revoked registration",
+                                              "Penalty equal to 100% of reversed credit",
+                                              "Reversal itself is waived after 30-Nov"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under the proviso to Rule 37A, if credit attributable to a supplier\u0027s non-filed GSTR-3B is not reversed on or before 30th November following the end of the FY, the amount becomes payable along with interest under Section 50."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_HARD_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Does Zenith\u0027s non-payment of ₹ 1,00,000 consideration to its Mumbai Head Office beyond 180 days trigger reversal of ₹ 18,000 IGST?",
+                              "options":  [
+                                              "Yes, distinct persons follow 180-day payment",
+                                              "Triggered unless Board waives settlement",
+                                              "Reverse 50% if no cross-charge ledger exists",
+                                              "No, deemed supplies without consideration are exempt"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the first proviso to Rule 37(1), deemed supplies made without consideration as specified in Schedule I (such as stock transfers between distinct registrations) are exempt from the 180-day payment-to-supplier reversal condition."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T2_HARD_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Apart from allowing ITC linked to the FY of delayed self-invoice issuance, what exposure does delayed self-invoicing create for an unregistered RCM supply?",
+                              "options":  [
+                                              "Interest on delayed tax plus penal action",
+                                              "Zero consequence as RCM is revenue-neutral",
+                                              "Automatic cancellation of registration",
+                                              "Denial of credit even after tax payment"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Circular No. 211/5/2024-GST clarifies that while the Section 16(4) ITC timeline is tied to the FY of issuing the delayed self-invoice, delayed tax discharge attracts Section 50 interest and delayed self-invoice issuance attracts general penal consequences under Section 122."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T3_EASY",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Blocked Credits: Motor Vehicles, Vessels \u0026 Aircraft",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eKaveri Logistics \u0026amp; Motors Pvt. Ltd.\u003c/strong\u003e (Coimbatore, Tamil Nadu), a registered manufacturer and distributor of industrial agricultural pumps, purchases the following transport assets and services in July 2026 (all supplier invoices are compliant and reflected in GSTR-2B):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eExecutive 8-Seater SUV:\u003c/strong\u003e Purchased for senior directors\u0027 official site visits (GST ₹ 2,80,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003e24-Seater Factory Staff Bus:\u003c/strong\u003e Purchased exclusively for daily pick-up and drop of factory workers (GST ₹ 4,20,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eTwo Commercial Goods Trucks:\u003c/strong\u003e Purchased for hauling finished agricultural pumps to distributors across South India (GST ₹ 3,60,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eInsurance \u0026amp; Servicing of Directors\u0027 SUV:\u003c/strong\u003e Paid comprehensive motor insurance (GST ₹ 30,000) and periodic workshop maintenance (GST ₹ 18,000) for the 8-seater SUV mentioned above.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003e10-Seater Corporate Aircraft:\u003c/strong\u003e Purchased for rapid travel of executives between factories (GST ₹ 18,00,000).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_EASY_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine ITC eligibility on the 8-seater executive SUV (₹ 2,80,000 GST) used for directors\u0027 official site visits:",
+                              "options":  [
+                                              "Allowed since used strictly for business",
+                                              "Allowed at 50% over two years",
+                                              "Blocked (passenger capacity not exceeding 13)",
+                                              "Allowed only if driver is on payroll"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Section 17(5)(a), ITC is blocked on motor vehicles for transportation of persons having an approved seating capacity of not more than 13 persons (including the driver), even if used for official business, unless used for further supply, passenger transport, or driving training."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_EASY_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Can Kaveri avail ₹ 4,20,000 ITC on the 24-seater bus purchased for commuting factory staff?",
+                              "options":  [
+                                              "Blocked as non-revenue employee amenity",
+                                              "Allowed since seating capacity exceeds 13",
+                                              "Blocked unless fares are charged from staff",
+                                              "Allowed only for registered transport operators"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Section 17(5)(a) restricts passenger motor vehicles only where approved seating capacity does not exceed 13 persons (including driver). A 24-seater factory staff bus used in the course of business qualifies for full ₹ 4,20,000 ITC."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_EASY_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the treatment of ₹ 48,000 total GST paid on insurance (₹ 30,000) and servicing (₹ 18,000) of the 8-seater SUV?",
+                              "options":  [
+                                              "Insurance allowed; servicing blocked",
+                                              "Both blocked following vehicle restriction",
+                                              "Servicing allowed; insurance blocked",
+                                              "Both allowed as routine business overheads"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Section 17(5)(ab), ITC on general insurance, servicing, repair and maintenance is blocked insofar as they relate to motor vehicles, vessels or aircraft on which credit is disallowed under clauses (a) or (aa)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_EASY_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Which statement correctly governs ITC on the 10-seater corporate aircraft (₹ 18,00,000 GST) used for executive travel?",
+                              "options":  [
+                                              "Allowed since aircraft exceeds 8 seats",
+                                              "Blocked under vessel and aircraft restrictions",
+                                              "Allowed at 50% as capital equipment",
+                                              "Allowed if GST depreciation is skipped"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Unlike the 13-person threshold for motor vehicles, Section 17(5)(aa) blocks ITC on vessels and aircraft irrespective of seating capacity unless used for further supply, passenger transport, flying/navigating training, or transportation of goods."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_EASY_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the total eligible ITC available to Kaveri Logistics \u0026 Motors Pvt. Ltd. for July 2026:",
+                              "options":  [
+                                              "₹ 3,60,000",
+                                              "₹ 7,80,000",
+                                              "₹ 4,20,000",
+                                              "₹ 8,28,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Eligible ITC = 24-Seater Staff Bus (₹ 4,20,000) + Two Commercial Goods Trucks (₹ 3,60,000) = ₹ 7,80,000. Goods-transport vehicles are unrestricted u/s 17(5)(a)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T3_MEDIUM",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Demo Vehicles, Agent Dealers, Training Schools \u0026 Workshop Repairs",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSterling Prestige Cars \u0026amp; Marine Services Ltd.\u003c/strong\u003e (Kochi, Kerala) operates an authorised passenger-car dealership alongside an approved driving/maritime training division. Examine its September 2026 acquisitions (all compliant in GSTR-2B; no depreciation claimed on GST):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eFour Genuine Demo SUVs (7-Seater):\u003c/strong\u003e Purchased from the OEM (₹ 2,50,000 GST each = ₹ 10,00,000) and capitalised in Sterling\u0027s books. They are used exclusively for customer test drives to promote bookings and are sold at written-down price after 24 months.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eTwo Executive-Use Demo-Tagged Cars:\u003c/strong\u003e Purchased similarly (₹ 2,50,000 GST each = ₹ 5,00,000) and booked under demo stock, but actually assigned exclusively for daily office commuting of Sterling\u0027s directors without offering test drives.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eTraining School Assets:\u003c/strong\u003e Acquired two dual-control driving-training cars (GST ₹ 1,60,000) and one navigation-training boat (GST ₹ 6,00,000) for its accredited driver/marine training academy.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003ePure-Agent Demonstration Car:\u003c/strong\u003e Bought one showroom display hatchback (GST ₹ 1,80,000) solely to facilitate bookings as a commission agent where cars are billed directly by the OEM to retail buyers (no purchase/sale on Sterling\u0027s own account).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eWorkshop Consumables vs Directors\u0027 Car Repairs:\u003c/strong\u003e Procured workshop spares and paints (GST ₹ 45,000) used to render taxable car-repair services to customers, and paid ₹ 20,000 GST to an external garage for servicing the directors\u0027 two commuting cars.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_MEDIUM_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Are the four genuine demo SUVs (₹ 10,00,000 GST) capitalised as fixed assets eligible for ITC?",
+                              "options":  [
+                                              "Eligible as intended for further car supply",
+                                              "Blocked because capitalised in fixed assets",
+                                              "Restricted to GST on resale value later",
+                                              "Blocked unless sold within 6 months"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Per Circular No. 231/25/2024-GST, authorised dealers using demo vehicles to promote customer test drives and eventual onward taxable sale (even after capitalisation as fixed assets without GST depreciation) satisfy the \u0027further supply of such motor vehicles\u0027 exception u/s 17(5)(a)(A)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_MEDIUM_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the ITC eligibility on the two cars booked under demo stock but used exclusively for directors\u0027 commuting (₹ 5,00,000 GST)?",
+                              "options":  [
+                                              "Eligible since tagged in demo ledger",
+                                              "Blocked as not used for further supply",
+                                              "50% eligible for mixed corporate utility",
+                                              "Eligible up to showroom floor allocation"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Circular No. 231/25/2024-GST clarifies that demo vehicles used strictly for staff transportation or directors\u0027 commuting rather than promoting test drives/further supply fail the exception u/s 17(5)(a) and remain blocked."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_MEDIUM_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Why is ITC blocked on the display hatchback (₹ 1,80,000 GST) held under a pure booking-commission agency arrangement?",
+                              "options":  [
+                                              "Dealer does not buy or sell on own account",
+                                              "Hatchbacks under 1200cc carry special caps",
+                                              "Commission agents are exempt from GST",
+                                              "Wait period exceeds 12 months before sale"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Where a dealer merely acts as an agent helping the OEM market vehicles billed directly from OEM to retail buyers, the dealer makes no \u0027further supply of such motor vehicles\u0027 on its own account; hence Circular No. 231/25/2024-GST confirms ITC is blocked."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_MEDIUM_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine the combined ITC on the training school cars/boat (₹ 7,60,000) and workshop spares vs directors\u0027 car repairs (₹ 45,000 / ₹ 20,000):",
+                              "options":  [
+                                              "₹ 7,60,000 only (workshop spares blocked)",
+                                              "₹ 8,25,000 (all repair outlays eligible)",
+                                              "₹ 2,05,000 (training boat is blocked)",
+                                              "₹ 8,05,000 (training + customer spares)"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Dual-control driving cars (₹ 1,60,000) and navigation training boat (₹ 6,00,000) qualify under Section 17(5)(a)/(aa) training exceptions. Workshop spares/paints (₹ 45,000) are inputs for taxable outward repair service (allowed), whereas repairs on blocked directors\u0027 cars (₹ 20,000) are blocked u/s 17(5)(ab). Total = ₹ 8,05,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_MEDIUM_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute Sterling\u0027s grand total eligible ITC across all five items for September 2026:",
+                              "options":  [
+                                              "₹ 17,60,000",
+                                              "₹ 23,05,000",
+                                              "₹ 19,85,000",
+                                              "₹ 18,05,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Eligible ITC = 4 Demo SUVs (₹ 10,00,000) + Training Cars \u0026 Boat (₹ 7,60,000) + Customer Workshop Spares (₹ 45,000) = ₹ 18,05,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T3_HARD",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Insurer Reimbursement-Mode Repairs, Cargo Vessels \u0026 Vehicle Leasing",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eShieldSafe General Insurance Co. Ltd.\u003c/strong\u003e (Mumbai, Maharashtra) processes motor insurance damage claims for policyholders\u0027 5-seater passenger cars alongside marine salvage operations in October 2026:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eCashless Garage Settlement (Case A):\u003c/strong\u003e Garage directly billed ShieldSafe ₹ 1,00,000 + ₹ 18,000 GST for full approved cashless repair; invoice issued in ShieldSafe\u0027s name and paid directly to the garage.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eReimbursement Mode — Full Claim Approved (Case B):\u003c/strong\u003e Insured car owner initially paid the garage ₹ 1,18,000 (₹ 1,00,000 + ₹ 18,000 GST). The garage issued the tax invoice in \u003cem\u003eShieldSafe\u0027s name\u003c/em\u003e, and ShieldSafe reimbursed full ₹ 1,18,000 to the customer.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eReimbursement Mode — Partial Approved Claim (Case C):\u003c/strong\u003e Garage issued a single consolidated invoice for ₹ 1,00,000 + ₹ 18,000 GST in \u003cem\u003eShieldSafe\u0027s name\u003c/em\u003e, covering ₹ 60,000 (+ ₹ 10,800 GST) insured damage and ₹ 40,000 (+ ₹ 7,200 GST) voluntary luxury accessories outside policy cover. ShieldSafe approved and reimbursed only ₹ 70,800 (₹ 60,000 + ₹ 10,800 GST).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eReimbursement Mode — Customer-Name Invoice (Case D):\u003c/strong\u003e Garage billed ₹ 50,000 + ₹ 9,000 GST solely in the \u003cem\u003einsured car owner\u0027s name\u003c/em\u003e; ShieldSafe reimbursed full ₹ 59,000 as a fully insured claim.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCargo Vessel \u0026amp; Executive Sedan Leasing:\u003c/strong\u003e ShieldSafe chartered/leased a heavy cargo vessel (GST ₹ 1,20,000) specifically to transport salvaged marine cargo/machinery to port, and leased five 5-seater sedans (GST ₹ 50,000) for branch claims managers.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_HARD_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "In Case B (reimbursement mode, full ₹ 1,18,000 claim), does initial cash payment by the insured owner rather than direct insurer payment block ShieldSafe\u0027s ₹ 18,000 ITC?",
+                              "options":  [
+                                              "Blocked unless insurer pays garage directly",
+                                              "Blocked because 5-seater cars are restricted",
+                                              "Eligible as insurer is recipient paying consideration",
+                                              "Restricted to 50% under banking option"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Circular No. 217/11/2024-GST clarifies that under Section 2(93)(a), the insurer is legally liable to indemnify the repair cost up to the approved claim and therefore qualifies as the \u0027recipient\u0027. With the invoice in ShieldSafe\u0027s name, full ₹ 18,000 ITC is eligible under the Section 17(5)(ab) insurer exception even in reimbursement mode."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_HARD_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How much ITC can ShieldSafe avail on the single consolidated garage invoice in Case C where only ₹ 70,800 of ₹ 1,18,000 was reimbursed?",
+                              "options":  [
+                                              "₹ 10,800 restricted to approved reimbursement portion",
+                                              "Full ₹ 18,000 as invoice bears ShieldSafe\u0027s GSTIN",
+                                              "₹ 0 because non-insured repairs mix the bill",
+                                              "₹ 7,200 on accessories plus ₹ 10,800"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Circular No. 217/11/2024-GST specifies that where a single invoice in the insurer\u0027s name exceeds the approved insurance claim, ITC is available to the insurer strictly to the extent of GST relatable to the approved claim reimbursed (₹ 10,800)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_HARD_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the ITC eligibility on Case D (₹ 9,000 GST) where ShieldSafe reimbursed the full claim but the invoice bears the insured owner\u0027s name?",
+                              "options":  [
+                                              "₹ 0 because invoice is not in insurer\u0027s name",
+                                              "₹ 9,000 allowed via proof of NEFT reimbursement",
+                                              "₹ 4,500 after obtaining owner\u0027s indemnity NOC",
+                                              "Allowed only after GSTR-1 amendment by customer"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Circular No. 217/11/2024-GST reiterates that if the garage invoice is NOT in the name of the insurance company, Section 16(2)(a) and (aa) conditions are not fulfilled, leaving the insurer with nil ITC."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_HARD_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine ITC eligibility on the chartered cargo vessel (₹ 1,20,000 GST) vs leased 5-seater executive sedans (₹ 50,000 GST):",
+                              "options":  [
+                                              "Both blocked under leasing restriction",
+                                              "Both allowed as essential insurance operations",
+                                              "Cargo vessel blocked; sedans allowed",
+                                              "Cargo vessel ₹ 1,20,000 allowed; sedans blocked"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Section 17(5)(b)(i) blocks leasing/renting/hiring of motor vehicles, vessels or aircraft EXCEPT when used for purposes specified in clauses (a)/(aa). Since transportation of goods is an eligible purpose for vessels u/s 17(5)(aa)(ii), the cargo vessel lease (₹ 1,20,000) is eligible, while executive sedans (₹ 50,000) remain blocked."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T3_HARD_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute ShieldSafe\u0027s total eligible ITC across Cases A–D and vessel/vehicle leasing in October 2026:",
+                              "options":  [
+                                              "₹ 1,66,800",
+                                              "₹ 1,56,000",
+                                              "₹ 1,75,800",
+                                              "₹ 2,16,800"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Eligible ITC = Case A Cashless (₹ 18,000) + Case B Full Reimbursement (₹ 18,000) + Case C Partial Approved (₹ 10,800) + Case D Customer-name Invoice (₹ 0) + Cargo Vessel Charter (₹ 1,20,000) + Executive Sedans (₹ 0) = ₹ 1,66,800."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T4_EASY",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Blocked Credits: Employee Welfare, Mandatory Insurance \u0026 Gifts",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eMeridian Biotech Pvt. Ltd.\u003c/strong\u003e (Hyderabad, Telangana) records the following employee-welfare and promotional expenses during June 2026 (invoices properly reflected in GSTR-2B):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eAnnual Day Catering:\u003c/strong\u003e Hired an outdoor caterer for staff annual celebrations without any statutory mandate (GST ₹ 45,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMandatory Factory Group Insurance:\u003c/strong\u003e Paid premium for group health and accident insurance covering all manufacturing-floor workers as mandatorily required under State factory safety legislation (GST ₹ 60,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eExecutive Club Membership:\u003c/strong\u003e Paid annual corporate golf and health-club membership fees for vice presidents (GST ₹ 36,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eEmployee Leave Travel Benefits:\u003c/strong\u003e Reimbursed GST-charged domestic holiday tour packages (GST ₹ 24,000) extended as voluntary Leave Travel Concession (LTC) to senior managers.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDiwali Promotional Gift Hampers:\u003c/strong\u003e Distributed branded silver gift boxes worth ₹ 2,00,000 (ITC involved on purchase ₹ 30,000) free of cost to top prescribing doctors.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_EASY_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the ITC treatment of ₹ 45,000 GST paid for voluntary annual-day outdoor catering?",
+                              "options":  [
+                                              "Blocked under employee consumption rules",
+                                              "Allowed as staff morale welfare",
+                                              "50% eligible for factory staff",
+                                              "Allowed if recovered symbolically at ₹ 10"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 17(5)(b)(i), ITC on food and beverages and outdoor catering is blocked unless used for outward supply of the same category, composite/mixed supply element, or statutorily obligatory on the employer."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_EASY_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Is Meridian entitled to claim ₹ 60,000 ITC on mandatory group health and accident insurance for factory workers?",
+                              "options":  [
+                                              "Blocked permanently under health insurance",
+                                              "Allowed only if premium is deducted from wages",
+                                              "Allowed since obligatory under law",
+                                              "Restricted to 50% of factory headcount"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the proviso to Section 17(5)(b), ITC on goods or services specified in sub-clauses (i), (ii), and (iii) IS allowed where it is obligatory for an employer to provide the same to its employees under any law for the time being in force."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_EASY_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine ITC eligibility on executive club membership (₹ 36,000 GST) and voluntary LTC holiday packages (₹ 24,000 GST):",
+                              "options":  [
+                                              "Both blocked unless statutorily mandated",
+                                              "Club fees allowed; LTC blocked",
+                                              "LTC allowed; club fees blocked",
+                                              "Both allowed as HR business cost"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 17(5)(b)(ii) and (iii), membership of a club, health and fitness centre, and travel benefits extended to employees on vacation (such as LTC/home travel concession) are blocked unless obligatory under law."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_EASY_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Can Meridian retain ITC of ₹ 30,000 paid on the silver gift boxes distributed free to top doctors?",
+                              "options":  [
+                                              "Allowed as advertisement and brand promotion",
+                                              "Allowed up to ₹ 50,000 per recipient",
+                                              "Blocked as goods disposed of by gift",
+                                              "Blocked only if recipient is unregistered"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Section 17(5)(h), ITC is disallowed on goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples, even if distributed for business promotion."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_EASY_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the total eligible ITC available to Meridian Biotech Pvt. Ltd. from the above five items:",
+                              "options":  [
+                                              "₹ 0",
+                                              "₹ 90,000",
+                                              "₹ 60,000",
+                                              "₹ 1,05,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Only the statutorily obligatory group health \u0026 accident insurance for factory workers (₹ 60,000) qualifies for ITC under the proviso to Section 17(5)(b); all other four items are blocked."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T4_MEDIUM",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "CSR Outlays, Machinery Leasing, BOGO Schemes \u0026 Non-Resident Taxable Persons",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eCureWell Formulations Ltd.\u003c/strong\u003e (Baddi, Himachal Pradesh) and an exhibition partner \u003cstrong\u003eEuroMed Trade Expo\u003c/strong\u003e (registered as a Non-Resident Taxable Person in India) submit these tax queries for Q3 FY 2026-27:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eCorporate Social Responsibility (CSR):\u003c/strong\u003e To fulfil its mandatory statutory Companies Act CSR obligation, CureWell purchased and installed solar street lamps in nearby villages (GST paid ₹ 1,80,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eEquipment Leasing:\u003c/strong\u003e CureWell leased heavy industrial chillers and blister-packaging machinery (not motor vehicles, vessels or aircraft) from an equipment lessor (GST ₹ 90,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eConsumer \u0027Buy 2, Get 1 Free\u0027 (BOGO) Offer vs Physician Samples:\u003c/strong\u003e CureWell launched a consumer pack offering \u0027Buy 2 Cough Syrups, Get 1 Tablet Strip Free\u0027 at a single bundled retail price (input GST on the free tablet strips = ₹ 75,000). Separately, CureWell distributed free physician sample strips to clinics without any bundled sale (input GST = ₹ 40,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eNRTP Trade Expo Outlays:\u003c/strong\u003e EuroMed (NRTP) imported exhibition medical devices into India paying IGST ₹ 1,20,000 on Bill of Entry, and procured local trade-booth outdoor catering (GST ₹ 18,000) and domestic hotel/event consulting (GST ₹ 27,000).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_MEDIUM_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Is CureWell allowed ₹ 1,80,000 ITC on solar street lamps bought to discharge mandatory statutory CSR obligations?",
+                              "options":  [
+                                              "Blocked unconditionally under specific CSR exclusion",
+                                              "Allowed since CSR is compulsory under company law",
+                                              "Allowed if panchayat transfers maintenance fees",
+                                              "Eligible at 50% as community infrastructure"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 17(5)(fa), ITC is strictly blocked on goods or services or both received by a taxable person, which are used or intended to be used for activities relating to its obligations under Corporate Social Responsibility (Section 135 of the Companies Act, 2013)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_MEDIUM_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine ITC eligibility on the ₹ 90,000 GST paid for leasing industrial chillers and blister-packaging machinery:",
+                              "options":  [
+                                              "Blocked along with all asset leasing rules",
+                                              "Allowed (block excludes factory machinery)",
+                                              "Allowed only if leased for over 5 years",
+                                              "Blocked unless capitalised as owned assets"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Circular No. 172/04/2022-GST clarifies that the leasing/renting/hiring restriction in Section 17(5)(b)(i) is strictly confined to motor vehicles, vessels or aircraft covered under (a)/(aa) and does NOT bar leasing of other plant/machinery/equipment."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_MEDIUM_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How should CureWell treat input GST on its \u0027Buy 2, Get 1 Free\u0027 offer (₹ 75,000) vs physician free samples (₹ 40,000)?",
+                              "options":  [
+                                              "Both ₹ 75,000 and ₹ 40,000 are blocked",
+                                              "Both allowed as pharmaceutical marketing",
+                                              "BOGO ₹ 75,000 allowed; samples ₹ 40,000 blocked",
+                                              "Samples allowed; BOGO blocked as free gift"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Per Circular Nos. 92/11/2019-GST and 251/08/2025-GST, \u0027Buy One Get One Free\u0027 is not an individual free supply but a supply of bundled goods for a single price, preserving full ITC (₹ 75,000); standalone free physician samples (₹ 40,000) are blocked u/s 17(5)(h)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_MEDIUM_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How much total ITC can EuroMed (NRTP) claim across its imported medical devices (₹ 1,20,000), catering (₹ 18,000), and local consulting (₹ 27,000)?",
+                              "options":  [
+                                              "₹ 0 (NRTPs cannot claim any ITC)",
+                                              "₹ 1,47,000 (imports plus local consulting)",
+                                              "₹ 1,20,000 (imported goods only)",
+                                              "₹ 1,65,000 (all business expenses)"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Section 17(5)(f), ITC is blocked on goods or services or both received by a Non-Resident Taxable Person EXCEPT on goods imported by him (₹ 1,20,000 IGST)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_MEDIUM_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the combined eligible ITC solely for CureWell Formulations Ltd. across its items (excluding EuroMed):",
+                              "options":  [
+                                              "₹ 90,000",
+                                              "₹ 3,45,000",
+                                              "₹ 2,05,000",
+                                              "₹ 1,65,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "CureWell\u0027s eligible ITC = Equipment Leasing (₹ 90,000) + BOGO Tablet Strips (₹ 75,000) = ₹ 1,65,000. CSR outlays (₹ 1,80,000) and physician free samples (₹ 40,000) are blocked."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T4_HARD",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Time-Expired Medicines Destruction, Composite Supply \u0026 Section 74 Fraud Tax",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eLifeline Pharma Distributors Ltd.\u003c/strong\u003e (Ahmedabad, Gujarat) manufactures medicines and also organises medical conferences. Review its complex credit reversals and availments in January 2027:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eReturn of Time-Expired Batch (Option 1 — Fresh Supply by Alpha Medicos):\u003c/strong\u003e Registered retailer Alpha Medicos returned time-expired medicines by raising a fresh tax invoice for ₹ 4,00,000 + ₹ 48,000 GST (@ 12%). Lifeline had originally manufactured that batch using inputs carrying ₹ 22,000 ITC (availed in FY 2025-26). Lifeline destroyed the expired returned batch on 18-Jan-2027.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eReturn of Time-Expired Batch (Option 2 — Timely Statutory Credit Note for Beta):\u003c/strong\u003e Unregistered retailer Beta Medicos returned expired capsules originally billed for ₹ 1,00,000 + ₹ 12,000 GST. Lifeline issued a valid statutory credit note within the permitted cutoff date reducing ₹ 12,000 output tax, and destroyed those capsules (original input ITC attributable = ₹ 6,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMedical Exhibition Outdoor Catering:\u003c/strong\u003e Lifeline charged ₹ 15,00,000 as a single composite taxable fee for organising a pharma trade exhibition and procured specialised outdoor catering (GST ₹ 54,000) strictly as an inward element of that taxable composite supply.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eStock Theft \u0026amp; Book Write-Off:\u003c/strong\u003e Finished cough bottles destroyed/stolen in transit warehouse theft (input GST ₹ 30,000) and damaged chemical drums completely written off in books (input GST ₹ 15,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eTax Paid Pursuant to Fraud Order (FY 2023-24):\u003c/strong\u003e Supplier Omega Labs issued a supplementary invoice recovering ₹ 36,000 GST paid by Omega after a fraud/suppression adjudication order pertaining to FY 2023-24 was confirmed against Omega.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_HARD_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Upon destroying Alpha Medicos\u0027 time-expired batch returned as a fresh supply, which ITC amount must Lifeline reverse?",
+                              "options":  [
+                                              "₹ 22,000 original manufacturing input ITC",
+                                              "Both ₹ 22,000 and ₹ 48,000",
+                                              "₹ 48,000 ITC attributable to Alpha\u0027s return invoice",
+                                              "Nil reversal as destruction is mandatory by drug law"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Per Circular No. 72/46/2018-GST, where time-expired goods are returned as a fresh supply and subsequently destroyed by the manufacturer, Section 17(5)(h) requires reversal of ITC availed on the return invoice (₹ 48,000), NOT the ITC availed earlier at original manufacture (₹ 22,000)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_HARD_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "When Lifeline issues a timely statutory credit note for Beta Medicos (Option 2) and destroys the returned capsules, what reversal is triggered?",
+                              "options":  [
+                                              "Reverse ₹ 6,000 ITC attributable to destroyed inputs",
+                                              "₹ 12,000 output tax plus ₹ 12,000 ITC",
+                                              "Nil reversal once credit note is issued timely",
+                                              "Reverse ₹ 12,000 input credit only"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Per Circular No. 72/46/2018-GST, when the manufacturer reduces output tax via a timely statutory credit note u/s 34(1)/(2) and destroys the returned expired stock, it must reverse the input tax credit attributable to the manufacture of those destroyed goods (₹ 6,000) u/s 17(5)(h)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_HARD_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Is ₹ 54,000 GST on outdoor catering procured for the taxable medical trade exhibition eligible?",
+                              "options":  [
+                                              "Blocked unconditionally for all events",
+                                              "Blocked unless catering is billed separately",
+                                              "Allowed at 50% for pharma conference",
+                                              "Eligible as element of taxable composite supply"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the exception to Section 17(5)(b)(i), ITC on outdoor catering is allowed when used by a registered person as an inward element of a taxable composite or mixed supply."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_HARD_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Can Lifeline avail ₹ 36,000 GST recovered via supplementary invoice from Omega Labs for FY 2023-24 fraud adjudication?",
+                              "options":  [
+                                              "Yes, if Omega uploaded the invoice in GSTR-1",
+                                              "Eligible at 50% after annual reconciliation",
+                                              "Allowed once Omega\u0027s appeal is dismissed",
+                                              "Blocked as tax paid on confirmed fraud demand"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Section 17(5)(i) read with Rule 36(3), no ITC is admissible in respect of any tax paid in pursuance of an order confirming demand for fraud, wilful misstatement or suppression of facts for periods up to FY 2023-24 (Section 74)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T4_HARD_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Excluding the ₹ 54,000 eligible exhibition catering, compute total mandatory ITC reversals across Alpha return, Beta return, theft, and write-off:",
+                              "options":  [
+                                              "₹ 73,000",
+                                              "₹ 1,35,000",
+                                              "₹ 1,21,000",
+                                              "₹ 99,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Total mandatory reversals u/s 17(5)(h) = Alpha fresh-return destroyed stock (₹ 48,000) + Beta credit-note destroyed stock input credit (₹ 6,000) + Stolen stock (₹ 30,000) + Written-off drums (₹ 15,000) = ₹ 99,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T5_EASY",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Blocked Credits: Immovable Property, Works Contract \u0026 Plant and Machinery",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eOrbit Engineering Works Pvt. Ltd.\u003c/strong\u003e (Chennai, Tamil Nadu) undertakes structural construction and equipment installations at its manufacturing campus in August 2026 (all GST compliant in GSTR-2B; no depreciation on GST):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eNew Corporate Office Building:\u003c/strong\u003e Hired a works contractor to construct an independent permanent office block capitalised in its fixed assets (GST ₹ 3,60,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eHeavy Stamping Machine Foundation:\u003c/strong\u003e Procured reinforced cement and structural steel (GST ₹ 1,80,000) solely to cast the concrete foundation and structural support bolted under its new stamping press, capitalised as part of Plant and Machinery.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eFactory Roof Waterproofing Repairs:\u003c/strong\u003e Incurred repair contractor services (GST ₹ 45,000) for monsoon waterproofing of an existing production shed; the entire cost was debited strictly to the Profit \u0026amp; Loss Account as revenue maintenance without capitalisation.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCampus Compound Wall \u0026amp; Internal Paved Road:\u003c/strong\u003e Bought cement and bitumen (GST ₹ 90,000) capitalised in books as civil campus structures.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_EASY_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Why is ₹ 3,60,000 GST on the works contract for the new corporate office building disallowed?",
+                              "options":  [
+                                              "Buildings are outside GST purview",
+                                              "Office buildings have 10-year depreciation",
+                                              "Blocked works contract for immovable property",
+                                              "Allowed only after completion certificate"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Section 17(5)(c), ITC is blocked on works contract services when supplied for construction of an immovable property (other than plant and machinery), except where it is an input service for further supply of works contract service."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_EASY_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine ITC eligibility on cement and steel (₹ 1,80,000 GST) used specifically for the stamping machine\u0027s foundation and structural support:",
+                              "options":  [
+                                              "Blocked as cement is an immovable material",
+                                              "Blocked unless movable on wheels",
+                                              "Allowed as foundation/support forms Plant \u0026 Machinery",
+                                              "Restricted to steel portion only"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the Explanation to Section 17, \u0027plant and machinery\u0027 expressly includes the foundation and structural supports used to fix apparatus, equipment and machinery to earth, allowing full ₹ 1,80,000 ITC."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_EASY_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How is the ₹ 45,000 GST on factory roof waterproofing treated when charged wholly to the Profit \u0026 Loss Account?",
+                              "options":  [
+                                              "Blocked because factory sheds are buildings",
+                                              "Allowed at 50% as maintenance overhead",
+                                              "Allowed since repairs are not capitalised",
+                                              "Blocked under works contract repairs"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the Explanation to Section 17(5)(c)/(d), \u0027construction\u0027 includes re-construction, renovation, additions, alterations or repairs ONLY to the extent of capitalisation to the said immovable property; non-capitalised revenue repairs (₹ 45,000) remain eligible."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_EASY_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the credit status of ₹ 90,000 GST spent on building the capitalised compound wall and internal road?",
+                              "options":  [
+                                              "Allowed as plant perimeter infrastructure",
+                                              "Blocked as civil structures are excluded",
+                                              "Allowed if capitalised under factory block",
+                                              "Allowed at 20% annually over 5 years"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under the Explanation to Section 17, \u0027plant and machinery\u0027 explicitly excludes land, building or any other civil structures, keeping the ₹ 90,000 ITC blocked."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_EASY_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute Orbit Engineering Works Pvt. Ltd.\u0027s total eligible ITC across all four transactions:",
+                              "options":  [
+                                              "₹ 1,80,000",
+                                              "₹ 5,85,000",
+                                              "₹ 3,15,000",
+                                              "₹ 2,25,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Eligible ITC = Stamping Machine Foundation \u0026 Support (₹ 1,80,000) + Non-capitalised Revenue Shed Repairs (₹ 45,000) = ₹ 2,25,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T5_MEDIUM",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Commercial Mall Leasing Amendment, Works Sub-Contracting \u0026 Outside Pipelines",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSkyline Mall Developers \u0026amp; Infra Builders Ltd.\u003c/strong\u003e (Gurugram, Haryana) holds dual verticals: commercial mall development and EPC works contracting. Examine its Q3 FY 2026-27 expenditures:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eCommercial Mall Construction for Taxable Leasing:\u003c/strong\u003e Constructed a luxury retail shopping mall on its own account using cement, steel, and architectural works contracts (GST ₹ 45,00,000, capitalised in books). Skyline\u0027s sole business model is leasing the finished retail shops on monthly taxable GST rent without selling any unit.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eEPC Works Contract Sub-Contracting:\u003c/strong\u003e Under a ₹ 2 crore composite works contract awarded by a State Metro rail body, Skyline engaged a specialist HVAC sub-contractor (works contract GST ₹ 2,40,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eExternal Utility Pipelines:\u003c/strong\u003e Installed high-pressure industrial water and effluent pipelines extending 2 kilometres \u003cem\u003eoutside\u003c/em\u003e its bottling factory boundary wall to the municipal main (GST ₹ 1,50,000, capitalised).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eIn-Plant Boiler \u0026amp; Assembly Machinery:\u003c/strong\u003e Purchased and installed industrial steam boilers inside its bottling factory (GST ₹ 3,00,000, capitalised as Plant and Machinery without GST depreciation).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_MEDIUM_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Can Skyline claim ₹ 45,00,000 ITC on its commercial shopping mall constructed on own account solely because the leased mall generates taxable GST rent?",
+                              "options":  [
+                                              "Yes, if mall qualifies under functionality test",
+                                              "Allowed except on cement component",
+                                              "Allowed proportionately over lease tenure",
+                                              "Blocked; building cannot be construed as plant"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Following retrospective Explanation 2 to Section 17(5)(d), the expression \u0027plant or machinery\u0027 shall ALWAYS be construed as \u0027plant and machinery\u0027 (which explicitly excludes buildings and civil structures), overriding any functionality-test plea for mall buildings constructed for leasing."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_MEDIUM_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine ITC eligibility on the ₹ 2,40,000 HVAC works contract billed by the sub-contractor for the Metro project:",
+                              "options":  [
+                                              "Blocked as works contract for Metro rail",
+                                              "Blocked unless Metro body reimburses tax",
+                                              "Allowed for further supply of works contract",
+                                              "Restricted to 50% until project completion"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Section 17(5)(c) explicitly permits ITC on works contract services when received as an input service for further supply of works contract service (sub-contracting chain)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_MEDIUM_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the ITC position for ₹ 1,50,000 GST paid on utility pipelines laid 2 km outside the bottling factory premises?",
+                              "options":  [
+                                              "Allowed as essential bottling plant equipment",
+                                              "Allowed up to factory gate boundary only",
+                                              "Blocked as outside-factory pipelines are excluded",
+                                              "Allowed as non-building civil support"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the Explanation to Section 17, pipelines laid outside the factory premises are explicitly excluded from the definition of \u0027plant and machinery\u0027, rendering ₹ 1,50,000 blocked."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_MEDIUM_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compare the ₹ 3,00,000 industrial boiler inside the factory with the ₹ 45,00,000 commercial mall building:",
+                              "options":  [
+                                              "Both allowed as capitalised fixed assets",
+                                              "Boiler ₹ 3,00,000 allowed; mall building blocked",
+                                              "Both blocked unless sold after construction",
+                                              "Mall building allowed; boiler blocked"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "The industrial boiler inside the factory qualifies as eligible Plant \u0026 Machinery (₹ 3,00,000), whereas the mall building constructed on own account is expressly barred u/s 17(5)(d) read with Explanation 2."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_MEDIUM_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute Skyline\u0027s total eligible ITC across all four transactions:",
+                              "options":  [
+                                              "₹ 3,00,000",
+                                              "₹ 6,90,000",
+                                              "₹ 5,40,000",
+                                              "₹ 50,40,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Eligible ITC = EPC Sub-contracted HVAC Works Contract (₹ 2,40,000) + In-Plant Steam Boiler (₹ 3,00,000) = ₹ 5,40,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T5_HARD",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Telecom Towers Judicial Rule, OFC Ducts/Manholes \u0026 Split Capitalisation",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eWaveNet Telecom Infra Ltd.\u003c/strong\u003e (Noida, Uttar Pradesh), a passive telecom infrastructure and broadband network provider, executes major network capital projects in November 2026 (compliant invoices in GSTR-2B; GST not depreciated):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eMovable Steel Telecom Towers:\u003c/strong\u003e Procured modular pre-fabricated steel telecom towers (IGST ₹ 12,00,000) bolted onto roof-top and ground frames such that they can be unbolted, dismantled, and relocated to other sites without causing structural damage or losing market utility.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eUnderground Optical Fibre Cable (OFC) Ducts \u0026amp; Manholes:\u003c/strong\u003e Procured and laid underground PVC ducts and inspection manholes (GST ₹ 6,50,000, capitalised as P\u0026amp;M) specifically to house and safeguard high-speed optical fibre cables across metro corridors.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eBrick-and-Mortar Shelter Rooms:\u003c/strong\u003e Constructed permanent brick-and-concrete equipment shelter rooms embedded into ground plots (GST ₹ 2,00,000, capitalised as buildings).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eExternal Cooling Conduit Outside Hub:\u003c/strong\u003e Constructed an underground coolant pipeline spanning 3 km \u003cem\u003eoutside\u003c/em\u003e its main server manufacturing plant to a lakeside exchange (GST ₹ 1,80,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eRegional Hub Interior Renovation (Split Accounting):\u003c/strong\u003e Incurred ₹ 6,11,111 + GST ₹ 1,10,000 on renovating an existing regional hub building. WaveNet capitalised 60% of the expenditure (attributable GST ₹ 66,000) in its fixed-asset block and expensed the remaining 40% (attributable GST ₹ 44,000) directly to the Profit \u0026amp; Loss Account as current repairs.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_HARD_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Under settled judicial law up to April 2026, what is the ITC admissibility of ₹ 12,00,000 IGST on the bolted, easily relocatable telecom towers?",
+                              "options":  [
+                                              "Blocked unconditionally as telecom towers exclusion",
+                                              "Blocked under commercial building bar",
+                                              "Allowed only at 50% due to rooftop bolts",
+                                              "Eligible since towers are movable, not immovable"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "In Bharti Airtel Ltd. (Delhi HC, Revenue SLP dismissed by Supreme Court in 2025), applying the six-fold permanency test, pre-fabricated telecom towers fastened by nuts/bolts for easy dismantling and relocation were held to be MOVABLE goods rather than immovable property; hence Section 17(5)(d) never triggers and ₹ 12,00,000 ITC is allowed."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_HARD_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How is ₹ 6,50,000 GST on underground OFC ducts and manholes treated for ITC purposes?",
+                              "options":  [
+                                              "Blocked as outside civil structures",
+                                              "Allowed as Plant \u0026 Machinery components",
+                                              "Blocked alongside outside factory pipelines",
+                                              "Disallowed unless ducts carry power cables"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Circular No. 219/13/2024-GST clarifies that ducts and manholes used in optical fibre cable (OFC) networks are essential basic components of OFC P\u0026M (and are neither civil structures nor excluded telecom towers/outside pipelines), making ₹ 6,50,000 eligible."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_HARD_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine ITC eligibility on the permanent shelter rooms (₹ 2,00,000) and the 3-km external coolant pipeline (₹ 1,80,000):",
+                              "options":  [
+                                              "Both allowed as OFC network support",
+                                              "Both blocked (civil buildings \u0026 outside pipelines)",
+                                              "Shelter rooms blocked; external pipeline allowed",
+                                              "External pipeline blocked; shelters allowed"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Permanent brick-and-concrete shelter rooms fall under excluded buildings/civil structures, while the 3-km coolant pipeline outside factory premises falls under excluded outside-factory pipelines; both are blocked."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_HARD_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How much of the ₹ 1,10,000 GST on regional hub renovation qualifies for ITC under split accounting?",
+                              "options":  [
+                                              "₹ 0 (entire building renovation blocked)",
+                                              "₹ 66,000 (capitalised asset addition)",
+                                              "₹ 44,000 (non-capitalised P\u0026L repair portion)",
+                                              "₹ 1,10,000 (renovation outside construction)"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the Explanation to Section 17(5)(c)/(d), renovation or repairs of immovable property are blocked ONLY to the extent capitalised in books. Thus, the ₹ 66,000 capitalised share is blocked while the ₹ 44,000 revenue portion expensed to P\u0026L is eligible."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T5_HARD_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute WaveNet Telecom Infra Ltd.\u0027s grand total eligible ITC for November 2026:",
+                              "options":  [
+                                              "₹ 6,94,000",
+                                              "₹ 18,50,000",
+                                              "₹ 18,94,000",
+                                              "₹ 20,74,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Eligible ITC = Relocatable Telecom Towers (₹ 12,00,000) + OFC Ducts \u0026 Manholes (₹ 6,50,000) + Non-capitalised Revenue Renovation (₹ 44,000) = ₹ 18,94,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T6_EASY",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Common Input and Input Service Apportionment Fundamentals",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eAll-in-One Trading Pvt. Ltd.\u003c/strong\u003e (Mumbai, Maharashtra) supplies both taxable goods and exempt goods and also uses certain common services partly for non-business purposes. For July 2026 (ignore CGST/SGST bifurcation), it provides the following details:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eTotal ITC on Inputs \u0026amp; Input Services in GSTR-2B (T):\u003c/strong\u003e ₹ 10,00,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eExclusive Non-Business Inputs (T1):\u003c/strong\u003e ₹ 50,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eExclusive Exempt-Supply Inputs (T2):\u003c/strong\u003e ₹ 1,00,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eBlocked Employee Party Catering (T3):\u003c/strong\u003e ₹ 50,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eExclusive Taxable \u0026amp; Zero-Rated Inputs (T4):\u003c/strong\u003e ₹ 4,00,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eJuly 2026 Turnover:\u003c/strong\u003e Taxable supplies ₹ 60,00,000; Exempt supplies (E) ₹ 40,00,000; Total turnover in the State (F) ₹ 1,00,00,000.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_EASY_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the input tax credit amount (C1) that gets credited to All-in-One Trading\u0027s Electronic Credit Ledger:",
+                              "options":  [
+                                              "₹ 7,50,000",
+                                              "₹ 8,00,000",
+                                              "₹ 8,50,000",
+                                              "₹ 9,00,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 42(1)(e), C1 = T - (T1 + T2 + T3) = ₹ 10,00,000 - (₹ 50,000 + ₹ 1,00,000 + ₹ 50,000) = ₹ 8,00,000 credited to the Electronic Credit Ledger."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_EASY_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine the amount of Common Credit (C2) available for proportionate apportionment:",
+                              "options":  [
+                                              "₹ 3,50,000",
+                                              "₹ 6,00,000",
+                                              "₹ 4,50,000",
+                                              "₹ 4,00,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Rule 42(1)(h), Common Credit C2 = C1 - T4 = ₹ 8,00,000 - ₹ 4,00,000 = ₹ 4,00,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_EASY_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the common credit attributable towards exempt supplies (D1) to be reversed for July 2026:",
+                              "options":  [
+                                              "₹ 1,20,000",
+                                              "₹ 1,60,000",
+                                              "₹ 2,40,000",
+                                              "₹ 3,20,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 42(1)(i), D1 = (E / F) × C2 = (₹ 40,00,000 / ₹ 1,00,00,000) × ₹ 4,00,000 = 0.40 × ₹ 4,00,000 = ₹ 1,60,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_EASY_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine the ad-hoc non-business common credit reversal (D2) for July 2026:",
+                              "options":  [
+                                              "₹ 16,000",
+                                              "₹ 50,000",
+                                              "₹ 40,000",
+                                              "₹ 20,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Rule 42(1)(j), where common inputs/input services are partly used for business and partly for non-business purposes, D2 is fixed at 5% of Common Credit C2 = 5% of ₹ 4,00,000 = ₹ 20,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_EASY_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the final net eligible ITC retained by All-in-One Trading Pvt. Ltd. for July 2026 (after reversing D1 and D2):",
+                              "options":  [
+                                              "₹ 5,80,000",
+                                              "₹ 6,20,000",
+                                              "₹ 6,40,000",
+                                              "₹ 8,00,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Remaining Common Credit C3 = C2 - (D1 + D2) = ₹ 4,00,000 - (₹ 1,60,000 + ₹ 20,000) = ₹ 2,20,000. Total net eligible ITC = T4 + C3 = ₹ 4,00,000 + ₹ 2,20,000 = ₹ 6,20,000 (while ₹ 1,80,000 is reversed/added to output tax)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T6_MEDIUM",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Exempt Supply Computation, Duty Credit Scrips \u0026 OEM Warranty Replacements",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSurana Electricals \u0026amp; Appliances Ltd.\u003c/strong\u003e (Pune, Maharashtra), a non-banking corporate manufacturer of voltage stabilisers, provides complete Q4 turnover and warranty details (with Common Credit C2 = ₹ 5,00,000):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eTaxable Domestic \u0026amp; Zero-Rated Sales:\u003c/strong\u003e Taxable domestic sales ₹ 1,10,00,000 plus exports under LUT ₹ 30,00,000 (total ₹ 1,40,00,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eOutward Supply Taxable under Reverse Charge:\u003c/strong\u003e Supplied cashew nuts/specified outward goods worth ₹ 20,00,000 where recipients discharged GST under reverse charge.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSale of Corporate Bonds (Securities):\u003c/strong\u003e Sold listed debt securities for ₹ 1,00,00,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSale of Agricultural Land:\u003c/strong\u003e Sold freehold land for ₹ 35,00,000 consideration (Stamp Duty Value adopted by State authority = ₹ 39,00,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eFixed Deposit Interest \u0026amp; Duty Credit Scrips:\u003c/strong\u003e Earned ₹ 8,00,000 interest on bank fixed deposits and sold Duty Credit Scrips (RoDTEP/MEIS) for ₹ 4,00,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eFree Original-Warranty Part Replacements:\u003c/strong\u003e Replaced defective components (input GST on parts = ₹ 36,000) and rendered free repair service to retail customers strictly within the original warranty period without charging extra fee.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_MEDIUM_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What value is included in Aggregate Exempt Supplies (E) on account of securities (₹ 1,00,00,000) and land sale (₹ 35L sale / ₹ 39L SDV)?",
+                              "options":  [
+                                              "₹ 36,00,000",
+                                              "₹ 1,35,00,000",
+                                              "₹ 40,00,000",
+                                              "₹ 1,39,00,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Section 17(3) read with Explanation to Rule 42/43: value of security transactions is taken at 1% of sale value (1% × ₹ 1,00,00,000 = ₹ 1,00,000), and value of land/completed building is taken at Stamp Duty Value (₹ 39,00,000). Combined = ₹ 40,00,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_MEDIUM_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How are bank FD interest (₹ 8,00,000) and sale of Duty Credit Scrips (₹ 4,00,000) treated in determining Aggregate Exempt Supplies (E)?",
+                              "options":  [
+                                              "Both included in exempt supplies E",
+                                              "Both excluded from exempt supplies E",
+                                              "FD interest excluded; Duty Scrips included",
+                                              "FD interest included; Duty Scrips excluded"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Explanation 1 to Rule 42/43, both (i) interest/discount on deposits or loans received by a person other than a banking company/FI/NBFC and (ii) value of supply of Duty Credit Scrips (Notif. No. 35/2017-CT(R)) are excluded from Aggregate Exempt Supplies (E)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_MEDIUM_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine Surana Electricals\u0027 Aggregate Value of Exempt Supplies (E) including outward reverse-charge supplies (₹ 20,00,000):",
+                              "options":  [
+                                              "₹ 40,00,000",
+                                              "₹ 60,00,000",
+                                              "₹ 68,00,000",
+                                              "₹ 90,00,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Section 17(3), exempt supplies (E) include outward supplies on which the recipient pays tax under reverse charge (₹ 20,00,000) + 1% securities (₹ 1,00,000) + Stamp Duty Value of land (₹ 39,00,000) = ₹ 60,00,000. Exports under LUT are zero-rated taxable supplies, excluded from E."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_MEDIUM_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What GST and ITC reversal obligation arises when Surana provides free replacement parts (₹ 36,000 input GST) during the original warranty period?",
+                              "options":  [
+                                              "Reverse ₹ 36,000 ITC as exempt replacement",
+                                              "No GST payable and no ITC reversal",
+                                              "Pay GST on parts OMV without ITC impact",
+                                              "Treat replacement parts as 17(5)(h) free gift"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Per Circular No. 195/07/2023-GST, warranty consideration is already built into the original taxable price of goods; hence, free replacement of parts/service by the OEM during warranty is neither an exempt supply nor a gift, requiring zero GST and zero ITC reversal."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_MEDIUM_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Using Total Turnover F = ₹ 2,00,00,000 (₹ 1,40,00,000 taxable/LUT + ₹ 60,00,000 E), compute common credit reversal D1 on C2 = ₹ 5,00,000:",
+                              "options":  [
+                                              "₹ 1,00,000",
+                                              "₹ 2,00,000",
+                                              "₹ 1,75,000",
+                                              "₹ 1,50,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "D1 = (E / F) × C2 = (₹ 60,00,000 / ₹ 2,00,00,000) × ₹ 5,00,000 = 30% × ₹ 5,00,000 = ₹ 1,50,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T6_HARD",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Annual Common Credit True-Up, Distributor Warranty \u0026 Life Insurance Allocation",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003eExamine three advanced apportionment issues confronting \u003cstrong\u003eVansh Appliances Network\u003c/strong\u003e (distributor) and \u003cstrong\u003eAegis Life Assurance Ltd.\u003c/strong\u003e across FY 2025-26 and FY 2026-27:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eAnnual Common Credit True-Up (Vansh):\u003c/strong\u003e Across all 12 monthly GSTR-3B returns of FY 2025-26, Vansh provisionally reversed monthly common exempt credit (aggregate monthly D1) totaling ₹ 2,40,000. Upon re-computing final annual D1 using annual E and F after year-end, the final annual exempt reversal stands at ₹ 2,90,000 (shortfall = ₹ 50,000). Vansh intends to discharge this shortfall in its August 2026 return (filed on 20-Sep-2026). Separately, had provisional monthly D1 been ₹ 2,90,000 against final annual ₹ 2,40,000, Vansh would re-claim ₹ 50,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDistributor Warranty Stock Replacement + OEM Tax Credit Note:\u003c/strong\u003e Vansh replaced a defective compressor from its own tax-paid inventory for a customer free of charge under OEM warranty. To compensate Vansh, OEM issued a GST tax Credit Note within statutory time for ₹ 1,00,000 + ₹ 18,000 GST reducing the original wholesale invoice tax.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eLife Insurance Savings Allocation (Aegis Life):\u003c/strong\u003e Aegis Life Assurance collects endowment life insurance premiums of ₹ 10 crore where, per specific valuation rules, 25% of gross premium is taxable and the remaining 75% (₹ 7.5 crore) savings/investment portion allocated to the policyholder is excluded from taxable value.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSchedule III \u0026amp; Non-GST Outlays:\u003c/strong\u003e Vansh earned ₹ 12,00,000 on supply of petrol/HSD (non-taxable under State VAT), ₹ 9,00,000 from Duty-Free Shop retail sales at international airport arrival terminal, and ₹ 15,00,000 from merchanting trade (shipped directly from China to UAE without entering India).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_HARD_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How is the ₹ 50,000 annual true-up shortfall settled by Vansh in its August 2026 GSTR-3B (filed 20-Sep-2026)?",
+                              "options":  [
+                                              "Pay ₹ 50,000 without interest since before Sep return",
+                                              "Pay ₹ 50,000 plus 18% interest from 01-Apr-2026",
+                                              "Pay ₹ 50,000 plus 24% interest from April 2025",
+                                              "Carry forward shortfall into FY 2026-27 common credit"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 42(2)(a), any annual shortfall reversal must be added to output tax liability in a month not later than September following FY end, along with interest at 18% per annum starting from 1st April of the succeeding FY (01-Apr-2026) till the date of payment."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_HARD_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "In the reverse scenario (excess provisional reversal of ₹ 50,000), what is the latest statutory period and interest entitlement for re-claiming ₹ 50,000?",
+                              "options":  [
+                                              "Claim not later than September return, nil interest",
+                                              "Claim by September return with 6% interest",
+                                              "Claim any time up to 30-Nov with 18% interest",
+                                              "Apply exclusively for cash refund in RFD-01"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 42(2)(b), if aggregate monthly reversals exceed annual final D1+D2, the registered person may claim the excess back as credit in GSTR-3B not later than September following FY end, without any interest entitlement."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_HARD_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "When OEM compensates Vansh via a GST Credit Note carrying ₹ 18,000 tax for warranty parts taken from Vansh\u0027s own inventory, what is the tax impact?",
+                              "options":  [
+                                              "Neither reverses ITC since warranty is zero-rated",
+                                              "OEM reverses original input ITC; Vansh charges customer",
+                                              "Both Vansh and OEM must reverse ₹ 18,000 ITC",
+                                              "Vansh reverses ₹ 18,000 ITC; OEM reduces ₹ 18,000 tax"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Per Circular No. 195/07/2023-GST \u0026 Circular 216/10/2024-GST, where OEM issues a GST credit note u/s 34 to the distributor replenishing warranty stock, OEM adjusts its output GST liability (₹ 18,000) without reversing manufacturing ITC, and the distributor (Vansh) must reverse the corresponding ₹ 18,000 ITC."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_HARD_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Does Aegis Life have to reverse common ITC under exempt-supply rules for the ₹ 7.5 crore un-included policyholder investment allocation?",
+                              "options":  [
+                                              "Yes, treated as non-taxable Schedule III income",
+                                              "Only on surrender charges if policy lapses",
+                                              "Yes, reverse 50% under banking/insurer mandate",
+                                              "No, un-included premium portion is not exempt supply"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Circular No. 214/8/2024-GST clarifies that the portion of life insurance premium allocated to investment/savings and not included in taxable value under Rule 32(4) is neither an exempt supply nor a non-GST supply under Section 2(47); therefore, no Rule 42 ITC reversal applies."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T6_HARD_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Which combination of Vansh\u0027s other outlays must be INCLUDED in Aggregate Exempt Supplies (E)?",
+                              "options":  [
+                                              "Petrol/HSD (₹ 12L) and Merchanting Trade (₹ 15L)",
+                                              "Arrival Duty-Free Shop (₹ 9L) and Merchanting Trade (₹ 15L)",
+                                              "Petrol/HSD (₹ 12L) and Arrival Duty-Free Shop (₹ 9L)",
+                                              "All three transactions totaling ₹ 36,00,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Section 17(3) read with Explanation 3 to Rule 42/43: non-taxable petrol/HSD (₹ 12L) is exempt u/s 2(47), and arrival Duty-Free Shop supply (Schedule III para 8(a) warehousing before home consumption, ₹ 9L) is specifically included in E, whereas out-and-out China-UAE merchanting trade (Schedule III para 7) is excluded."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T7_EASY",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Capital Goods Common Credit Mechanics",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eApex Precision Fabrics Pvt. Ltd.\u003c/strong\u003e (Surat, Gujarat) manufactures both exempt grey cotton fabrics and taxable synthetic garments. On 01-Aug-2026, it purchases three new machines (ignore CGST/SGST bifurcation; GST not depreciated in books; compliant in August GSTR-2B):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eMachine A (GST ₹ 1,20,000):\u003c/strong\u003e Deployed exclusively for producing exempt cotton fabrics.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMachine B (GST ₹ 2,40,000):\u003c/strong\u003e Deployed exclusively for producing taxable synthetic garments.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMachine C (GST ₹ 3,00,000):\u003c/strong\u003e Deployed commonly for producing both taxable and exempt fabric lines.\u003c/li\u003e\u003c/ol\u003e\u003cp\u003e\u003cstrong\u003eAugust 2026 Turnover:\u003c/strong\u003e Taxable supplies ₹ 90,00,000; Exempt supplies (E) ₹ 30,00,000; Total turnover (F) ₹ 1,20,00,000.\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_EASY_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How much total capital goods ITC gets credited to Apex Precision\u0027s Electronic Credit Ledger in August 2026?",
+                              "options":  [
+                                              "₹ 2,40,000",
+                                              "₹ 5,40,000",
+                                              "₹ 3,00,000",
+                                              "₹ 6,60,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 43(1)(a)–(c): Machine A (exclusive exempt, ₹ 1,20,000) is NOT credited to ECrL; Machine B (exclusive taxable, ₹ 2,40,000) and Machine C (common capital goods \u0027A\u0027, ₹ 3,00,000) are credited to ECrL = ₹ 5,40,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_EASY_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the aggregate common capital-goods credit pool (Tc) for August 2026?",
+                              "options":  [
+                                              "₹ 6,60,000",
+                                              "₹ 5,40,000",
+                                              "₹ 4,20,000",
+                                              "₹ 3,00,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Only common capital goods credit (\u0027A\u0027 for Machine C) enters the common credit aggregate Tc = ₹ 3,00,000. Exclusive taxable Machine B (₹ 2,40,000) never enters Tc."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_EASY_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Calculate the monthly common capital-goods credit attributable to a tax period (Tm):",
+                              "options":  [
+                                              "₹ 4,000",
+                                              "₹ 5,000",
+                                              "₹ 9,000",
+                                              "₹ 11,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Useful life of capital goods is prescribed as 5 years (60 months) from invoice date. Under Rule 43(1)(e), Tm = Tc / 60 = ₹ 3,00,000 / 60 = ₹ 5,000 per month."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_EASY_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the monthly exempt reversal (Te) attributable to exempt supplies for August 2026:",
+                              "options":  [
+                                              "₹ 1,250",
+                                              "₹ 1,000",
+                                              "₹ 1,667",
+                                              "₹ 2,250"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 43(1)(g), Te = (E / F) × Tm = (₹ 30,00,000 / ₹ 1,20,00,000) × ₹ 5,000 = 25% × ₹ 5,000 = ₹ 1,250."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_EASY_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How is the monthly ₹ 1,250 (Te) settled in Apex Precision\u0027s returns across the useful life of Machine C?",
+                              "options":  [
+                                              "Lapses silently once in August only",
+                                              "Added to output tax liability every month",
+                                              "Deducted from Machine B\u0027s exclusive credit",
+                                              "Settled annually without monthly action"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 43(1)(h), Te (along with applicable interest) is added to the output tax liability of every tax period (each month) during the remaining 60-month useful life of the common capital goods, re-computed each month using that month\u0027s E/F."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T7_MEDIUM",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Banking \u0026 NBFC Special 50% Credit Option",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eZenith Banking \u0026amp; NBFC Corp.\u003c/strong\u003e (Mumbai, Maharashtra) provides lending and fee-based banking services and exercises the special \u003cstrong\u003e50% flat-credit option\u003c/strong\u003e for banks/financial institutions during FY 2026-27. Its October 2026 inward supplies (all reflected cleanly in GSTR-2B) are as follows:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eGeneral Core Operations \u0026amp; Audit Services:\u003c/strong\u003e Taxable inputs and input services strictly for business operations (none blocked): GST ₹ 4,00,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eEmployee Leisure Catering:\u003c/strong\u003e Non-obligatory staff recreational catering (blocked category): GST ₹ 60,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eDirectors\u0027 Personal Household Security:\u003c/strong\u003e Services consumed purely for non-business domestic purposes: GST ₹ 40,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eInter-Branch IT Support (Distinct Registration, Same PAN):\u003c/strong\u003e IT network platform management billed by Zenith\u0027s Bengaluru registered branch (same PAN): IGST ₹ 1,20,000.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_MEDIUM_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Before applying the 50% banking factor, which credits must first be excluded outright under the special option?",
+                              "options":  [
+                                              "General audit services (₹ 4,00,000) only",
+                                              "Zero exclusions; take 50% of gross ₹ 6,20,000",
+                                              "Inter-branch IT support (₹ 1,20,000) only",
+                                              "Non-business (₹ 40,000) and blocked catering (₹ 60,000)"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Section 17(4) read with Rule 38, a banking company/FI/NBFC exercising the 50% option must first exclude credits attributable to non-business purposes (₹ 40,000) and Section 17(5) blocked supplies (₹ 60,000) before applying the 50% allowance on remaining credits."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_MEDIUM_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How much credit is admissible on the ₹ 1,20,000 IGST charged by Zenith\u0027s own Bengaluru branch (distinct registration, same PAN)?",
+                              "options":  [
+                                              "50% (₹ 60,000)",
+                                              "100% (₹ 1,20,000)",
+                                              "Nil under related-party rules",
+                                              "Restricted by Mumbai\u0027s exempt interest ratio"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under the second proviso to Section 17(4) read with Rule 38(d), the 50% restriction does NOT apply to tax paid on supplies made by another registered person having the same PAN; full 100% (₹ 1,20,000) is admissible."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_MEDIUM_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute Zenith Banking \u0026 NBFC Corp.\u0027s total eligible ITC for October 2026 under the 50% option:",
+                              "options":  [
+                                              "₹ 2,60,000",
+                                              "₹ 3,10,000",
+                                              "₹ 3,20,000",
+                                              "₹ 3,60,000"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "After excluding non-business (₹ 40,000) and blocked catering (₹ 60,000), general credit ₹ 4,00,000 is allowed at 50% = ₹ 2,00,000 (balance ₹ 2,00,000 lapses). Plus 100% of same-PAN Bengaluru branch IGST (₹ 1,20,000) = ₹ 3,20,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_MEDIUM_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Having opted for the 50% credit mechanism in April 2026, can Zenith switch back to turnover-based proportionate apportionment in January 2027?",
+                              "options":  [
+                                              "Yes, monthly switching is allowed freely",
+                                              "No, option stays locked for remaining financial year",
+                                              "Yes, after paying 18% switching fee",
+                                              "Only if exempt interest drops below 20%"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under the first proviso to Section 17(4), the 50% option once exercised shall NOT be withdrawn during the remaining part of the financial year."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_MEDIUM_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "If Zenith opted instead for normal turnover-based apportionment next year, how is ₹ 50,00,000 interest earned on corporate loans treated in \u0027E\u0027?",
+                              "options":  [
+                                              "Excluded from E as general interest exclusion",
+                                              "Excluded unless loans are unsecured",
+                                              "Included at 1% like securities",
+                                              "Included in E because Zenith is an NBFC"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Explanation 1 to Rule 42/43 excludes interest/discount on loans/deposits from \u0027E\u0027 ONLY for persons OTHER than a banking company, financial institution, or NBFC. For an NBFC like Zenith, loan interest stays INSIDE exempt supply \u0027E\u0027."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T7_HARD",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Capital Goods Switchovers: Exempt-to-Common \u0026 Taxable-to-Common",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eXYZ Precision Manufacturing Pvt. Ltd.\u003c/strong\u003e (Coimbatore, Tamil Nadu) manufactures both taxable and exempt industrial components. On \u003cstrong\u003e01-Aug-2026\u003c/strong\u003e, it reports the following three machinery movements (all GST compliant; no depreciation on GST):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eMachine X (Exempt → Common Switch):\u003c/strong\u003e Purchased on \u003cstrong\u003e01-Oct-2025\u003c/strong\u003e (GST ₹ 1,80,000) and used exclusively for exempt supplies up to 31-Jul-2026 (4 quarters or part thereof from invoice date). Shifted to common use for both taxable and exempt supplies on 01-Aug-2026.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMachine Y (Taxable → Common Switch):\u003c/strong\u003e Purchased on \u003cstrong\u003e01-Aug-2022\u003c/strong\u003e (GST ₹ 1,20,000) and already claimed in full back in August 2022 for exclusive taxable production (48 months used; 12 months of 60-month life remaining). Shifted to common use on 01-Aug-2026.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMachine Z (Brand-New Common Purchase):\u003c/strong\u003e Purchased on \u003cstrong\u003e01-Aug-2026\u003c/strong\u003e (GST ₹ 3,00,000) specifically for common use for both taxable and exempt supplies.\u003c/li\u003e\u003c/ol\u003e\u003cp\u003e\u003cstrong\u003eAugust 2026 Turnover:\u003c/strong\u003e Taxable supplies ₹ 60,00,000; Exempt supplies (E) ₹ 40,00,000; Total turnover (F) ₹ 1,00,00,000.\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_HARD_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Upon shifting Machine X (from exclusive exempt to common use on 01-Aug-2026), compute fresh credit \u0027A\u0027 credited to ECrL and the one-time ineligible credit (Tie) added to output tax:",
+                              "options":  [
+                                              "\u0027A\u0027 = ₹ 1,80,000; Tie = ₹ 36,000",
+                                              "\u0027A\u0027 = ₹ 1,44,000; Tie = ₹ 0",
+                                              "\u0027A\u0027 = ₹ 1,80,000; Tie = ₹ 27,000",
+                                              "\u0027A\u0027 = ₹ 1,50,000; Tie = ₹ 30,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 43(1)(c) proviso, when exempt-exclusive Machine X switches to common use, full tax \u0027A\u0027 (₹ 1,80,000) is credited to ECrL and added to Tc, while ineligible credit Tie = 5% per quarter or part thereof (01-Oct-2025 to 31-Jul-2026 = 4 quarters = 20% × ₹ 1,80,000 = ₹ 36,000) is added to August output tax liability."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_HARD_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "When Machine Y (48 months used exclusively for taxable supply) shifts to common use on 01-Aug-2026, what amount enters common pool Tc?",
+                              "options":  [
+                                              "₹ 0 (already over 3 years old)",
+                                              "₹ 1,20,000 (full tax paid originally on Machine Y)",
+                                              "₹ 24,000 (12/60 remaining life proportion)",
+                                              "₹ 96,000 (48/60 depreciation equivalent)"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 43(1)(d), where capital goods earlier used exclusively for taxable supplies (within 5-year useful life) shift to common use, the ENTIRE input tax originally credited (\u0027A\u0027 = ₹ 1,20,000, NOT merely remaining 12-month proportion) is added to Tc (without re-crediting ECrL)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_HARD_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute Aggregate Common Capital-Goods Credit (Tc) and Monthly Common Credit (Tm) for August 2026:",
+                              "options":  [
+                                              "Tc = ₹ 4,80,000; Tm = ₹ 8,000",
+                                              "Tc = ₹ 3,00,000; Tm = ₹ 5,000",
+                                              "Tc = ₹ 5,04,000; Tm = ₹ 8,400",
+                                              "Tc = ₹ 6,00,000; Tm = ₹ 10,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Tc = Machine X (₹ 1,80,000) + Machine Y (₹ 1,20,000) + Machine Z (₹ 3,00,000) = ₹ 6,00,000. Monthly Tm = Tc / 60 = ₹ 6,00,000 / 60 = ₹ 10,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_HARD_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Calculate the monthly exempt-supply common credit reversal (Te) for August 2026:",
+                              "options":  [
+                                              "₹ 3,200",
+                                              "₹ 4,000",
+                                              "₹ 6,000",
+                                              "₹ 2,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Te = (E / F) × Tm = (₹ 40,00,000 / ₹ 1,00,00,000) × ₹ 10,000 = 40% × ₹ 10,000 = ₹ 4,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T7_HARD_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine (i) total fresh ITC credited to ECrL and (ii) total amount (Tie + Te) added to output tax liability in August 2026:",
+                              "options":  [
+                                              "ECrL = ₹ 6,00,000; Added to output = ₹ 40,000",
+                                              "ECrL = ₹ 3,00,000; Added to output = ₹ 4,000",
+                                              "ECrL = ₹ 4,80,000; Added to output = ₹ 36,000",
+                                              "ECrL = ₹ 4,80,000; Added to output = ₹ 40,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Fresh ITC credited in Aug 2026 = Machine X (₹ 1,80,000) + Machine Z (₹ 3,00,000) = ₹ 4,80,000 (Machine Y\u0027s ₹ 1,20,000 was already credited in Aug 2022). Total added to output tax = Tie (₹ 36,000) + Te (₹ 4,000) = ₹ 40,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T8_EASY",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Credit in Special Circumstances: New \u0026 Voluntary Registration",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eQuanto Tech Components Pvt. Ltd.\u003c/strong\u003e (Bengaluru, Karnataka) obtained voluntary GST registration on \u003cstrong\u003e15-Jul-2026\u003c/strong\u003e even though its turnover was below the statutory threshold. On the day immediately preceding registration grant (\u003cstrong\u003e14-Jul-2026\u003c/strong\u003e), it held the following stock and assets:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eRaw Materials in Stock:\u003c/strong\u003e Purchase invoices dated January 2026 (within 1 year): GST ₹ 80,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eInputs in Semi-Finished \u0026amp; Finished Goods:\u003c/strong\u003e Invoices dated October 2025 (within 1 year): GST ₹ 70,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCNC Lathe Capital Machinery:\u003c/strong\u003e Purchased on 10-Feb-2026: GST ₹ 1,20,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eOld Stock of Packing Cartons:\u003c/strong\u003e Invoice dated 01-Jun-2025 (more than 1 year old on 14-Jul-2026): GST ₹ 30,000.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_EASY_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the total eligible opening ITC available to Quanto Tech upon obtaining voluntary registration on 15-Jul-2026:",
+                              "options":  [
+                                              "₹ 1,50,000",
+                                              "₹ 80,000",
+                                              "₹ 1,80,000",
+                                              "₹ 2,70,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 18(1)(b) read with Section 18(2), a person taking voluntary registration can claim ITC ONLY on inputs held in stock, semi-finished goods, and finished goods on the preceding day (raw materials ₹ 80,000 + inputs in WIP/FG ₹ 70,000 = ₹ 1,50,000). Capital goods (₹ 1,20,000) and invoices \u003e 1 year old (₹ 30,000) are ineligible."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_EASY_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Which electronic form and statutory time limit apply for declaring special-circumstance opening ITC?",
+                              "options":  [
+                                              "Form GST ITC-03 within 60 days",
+                                              "Form GSTR-3B without separate filing",
+                                              "Form GST ITC-02 within 15 days",
+                                              "Form GST ITC-01 within 30 days"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Rule 40(1)(b), the electronic declaration specifying details of inputs/capital goods held in stock must be furnished in FORM GST ITC-01 within 30 days from becoming eligible (unless extended by Commissioner)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_EASY_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Above what threshold of aggregate special opening ITC claim must details in the declaration be certified by a practicing Chartered Accountant or Cost Accountant?",
+                              "options":  [
+                                              "Exceeding ₹ 2,00,000",
+                                              "Exceeding ₹ 1,00,000",
+                                              "Exceeding ₹ 5,00,000",
+                                              "Mandatory irrespective of amount"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 40(1)(d), where the aggregate ITC claim (CGST + SGST/UTGST + IGST) exceeds ₹ 2,00,000, the declaration in ITC-01 must be duly certified by a practicing Chartered Accountant or Cost Accountant."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_EASY_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Why is ₹ 1,20,000 GST on the CNC Lathe machine purchased in Feb 2026 disallowed to Quanto Tech?",
+                              "options":  [
+                                              "Voluntary registration excludes capital goods",
+                                              "Lathes are blocked immovable property",
+                                              "Machine was over 3 months old",
+                                              "Mandatory 5% monthly reduction zeroes it"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Section 18(1)(a) and (b) (mandatory new registration \u0026 voluntary registration) allow credit ONLY on inputs held in stock/SFG/FG, NOT on capital goods; capital goods credit is permitted only on composition-to-regular (18(1)(c)) and exempt-to-taxable (18(1)(d)) switches."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_EASY_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Had Quanto Tech switched from the Composition Scheme to Regular Scheme instead, at what rate would capital goods credit be reduced?",
+                              "options":  [
+                                              "10% per financial year used",
+                                              "5 percentage points per quarter or part thereof",
+                                              "1/60th per remaining calendar month",
+                                              "No capital goods allowed in composition switch"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 40(1)(a), for Section 18(1)(c)/(d) transitions, ITC on capital goods is reduced by 5 percentage points per quarter of a year or part thereof from the date of invoice."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T8_MEDIUM",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Composition Exit Reversal \u0026 Supply of Used Capital Goods",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eB\u0026amp;D Agro Processors Ltd.\u003c/strong\u003e (Indore, Madhya Pradesh) furnishes details of two capital-asset transitions in FY 2025-26 and FY 2026-27:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eOpting into Composition Scheme (w.e.f. 01-Apr-2026):\u003c/strong\u003e As on 31-Mar-2026, B\u0026amp;D held ₹ 2,50,000 balance in its Electronic Credit Ledger alongside closing stock of inputs carrying ₹ 90,000 GST (invoices available) and Capital Machine M1 (bought on 01-Apr-2024 for ₹ 3,00,000 ITC — used exactly 24 months out of 60-month prescribed life, leaving 36 months remaining).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eOutward Sale of Pressing Machine P1 (prior to exit):\u003c/strong\u003e Sold Pressing Machine P1 on 20-Feb-2026 for transaction value ₹ 7,00,000 (GST @ 18% = ₹ 1,26,000). B\u0026amp;D had originally purchased P1 on 10-Jan-2025 and availed ₹ 2,00,000 ITC (5 quarters/part quarters elapsed from invoice to sale: Q1 Jan–Mar 25 to Q5 Jan–Feb 26).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSale of Worn-out Dies \u0026amp; Moulds as Scrap:\u003c/strong\u003e Sold ITC-availed industrial dies and moulds (purchased 6 months ago for ₹ 1,00,000 ITC) as metal scrap for ₹ 50,000 (GST @ 18% = ₹ 9,000).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_MEDIUM_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the ITC reversal required on Capital Machine M1 (₹ 3,00,000 ITC, 24 months used) upon opting into Composition Scheme on 01-Apr-2026:",
+                              "options":  [
+                                              "₹ 1,80,000",
+                                              "₹ 1,20,000",
+                                              "₹ 2,40,000",
+                                              "₹ 3,00,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 18(4) read with Rule 44(1)(b), ITC reversal on capital goods is computed on remaining useful life in months (taking total life = 5 years = 60 months): ₹ 3,00,000 × (36 remaining months / 60) = ₹ 1,80,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_MEDIUM_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Taking inputs (₹ 90,000) and Machine M1 (₹ 1,80,000) against ₹ 2,50,000 ECrL balance, what cash outflow arises and in which form is it declared?",
+                              "options":  [
+                                              "Surplus ₹ 20,000 refunded via ITC-01",
+                                              "Pay ₹ 20,000 cash in Form GST ITC-03",
+                                              "Pay ₹ 2,70,000 cash in Form ITC-03",
+                                              "Zero cash; ₹ 20,000 carried to composition"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Total amount payable u/s 18(4) = ₹ 90,000 (inputs) + ₹ 1,80,000 (M1) = ₹ 2,70,000, declared in FORM GST ITC-03. After debiting the ₹ 2,50,000 ECrL balance, the remaining ₹ 20,000 must be paid through the Electronic Cash Ledger (had ECrL exceeded ₹ 2,70,000, any surplus ECrL balance would lapse)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_MEDIUM_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "If B\u0026D had held ₹ 3,00,000 in its ECrL instead of ₹ 2,50,000 upon opting into composition (₹ 2,70,000 liability), what happens to the ₹ 30,000 excess?",
+                              "options":  [
+                                              "Refunded directly to bank account",
+                                              "Adjusts future composition quarterly tax",
+                                              "Lapses permanently from credit ledger",
+                                              "Transferred to sister company via ITC-02"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under the proviso to Section 18(4), after payment/debit of the equivalent input \u0026 capital goods credit, the balance of input tax credit, if any, lying in the Electronic Credit Ledger SHALL LAPSE."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_MEDIUM_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the tax/amount payable by B\u0026D upon selling Pressing Machine P1 on 20-Feb-2026 (5 quarters used; ₹ 1,26,000 tax on sale price):",
+                              "options":  [
+                                              "₹ 1,26,000 (tax on transaction value)",
+                                              "₹ 2,00,000 (original ITC availed)",
+                                              "₹ 1,50,000 (ITC reduced by 5% per quarter)",
+                                              "₹ 24,000 (differential penalty amount)"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Section 18(6) read with Rule 40(2), on supply of ITC-availed capital goods, the supplier must pay the HIGHER of: (a) ITC reduced by 5% per quarter/part = ₹ 2,00,000 - (5 × 5% × ₹ 2,00,000) = ₹ 1,50,000, OR (b) GST on transaction value (₹ 1,26,000). Higher = ₹ 1,50,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_MEDIUM_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How much GST is payable when B\u0026D sells ITC-availed industrial dies and moulds as scrap for ₹ 50,000?",
+                              "options":  [
+                                              "₹ 90,000 (pro-rata reduced ITC)",
+                                              "Nil, scrap of moulds is exempt",
+                                              "₹ 1,00,000 (entire input credit reversed)",
+                                              "₹ 9,000 (tax on transaction value only)"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under the second proviso to Section 18(6), where refractory bricks, moulds and dies, jigs and fixtures are supplied as scrap, the taxable person may pay tax solely on the transaction value (18% × ₹ 50,000 = ₹ 9,000)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T8_HARD",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Demerger ITC Apportionment, Legal Heir Transfer \u0026 Same-State Multi-Registration",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eAarav Conglomerate Ltd.\u003c/strong\u003e operates factories in \u003cstrong\u003eRajasthan\u003c/strong\u003e and \u003cstrong\u003eGujarat\u003c/strong\u003e. Under a statutory NCLT demerger scheme, it spins off its Rajasthan Solar Division into a newly incorporated entity \u003cstrong\u003eHelios Energy Pvt. Ltd.\u003c/strong\u003e (Rajasthan) with specific provision for transfer of liabilities. Examine the exact asset and credit position:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eAsset Values as on Appointed Date of Demerger:\u003c/strong\u003e Rajasthan Solar Division assets = ₹ 40 crore (inclusive of ₹ 10 crore non-ITC land/buildings); Rajasthan Packaging Division retained assets = ₹ 60 crore; Gujarat Manufacturing assets = ₹ 100 crore.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eUnutilised ECrL Balance as on Date of Filing Form GST ITC-02:\u003c/strong\u003e Rajasthan unit holds CGST ₹ 3,00,000, SGST ₹ 3,00,000, and IGST ₹ 4,00,000 (Total ₹ 10,00,000); Gujarat unit holds IGST ₹ 6,00,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eTwo Related Scenarios:\u003c/strong\u003e (a) Separately, Aarav opens a new distinct retail business vertical within Rajasthan and seeks to transfer part of its unutilised Rajasthan credit to that new Rajasthan GSTIN; (b) One of Aarav\u0027s sole-proprietor dealers passes away and his son continues the business as legal heir.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_HARD_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine the statutory asset ratio applicable for apportioning unutilised ITC to Helios Energy Pvt. Ltd. upon demerger:",
+                              "options":  [
+                                              "20% (₹ 40 Cr / ₹ 200 Cr all-India assets)",
+                                              "40% (₹ 40 Cr / ₹ 100 Cr Rajasthan State assets)",
+                                              "33.33% (₹ 30 Cr / ₹ 90 Cr excluding land)",
+                                              "30% (₹ 30 Cr / ₹ 100 Cr excluding land)"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Circular No. 133/3/2020-GST clarifies that under the proviso to Rule 41(1): (i) the asset ratio is calculated at the STATE level (Rajasthan only: ₹ 40 Cr + ₹ 60 Cr = ₹ 100 Cr, excluding Gujarat), and (ii) value of assets includes ALL assets of the demerged unit whether or not ITC was availed thereon (so ₹ 40 Cr / ₹ 100 Cr = 40%)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_HARD_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the exact maximum ITC transferable to Helios Energy Pvt. Ltd. and as on which date is the ECrL balance measured?",
+                              "options":  [
+                                              "₹ 3,20,000 measured on NCLT order date",
+                                              "₹ 6,40,000 measured on appointed date of demerger",
+                                              "₹ 4,00,000 measured on filing date of ITC-02",
+                                              "₹ 4,00,000 measured on appointed date of demerger"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Circular No. 133/3/2020-GST clarifies that the asset ratio is computed as on the appointed date of demerger (40%), but applied to the total unutilised ITC balance lying in ECrL as on the DATE OF FILING FORM GST ITC-02 (40% × ₹ 10,00,000 = ₹ 4,00,000)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_HARD_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Must Aarav split the ₹ 4,00,000 transfer strictly as 40% across CGST, SGST, and IGST individually, or may it transfer the entire ₹ 4,00,000 solely from Rajasthan\u0027s IGST balance?",
+                              "options":  [
+                                              "Free to apportion ₹ 4,00,000 solely from IGST head",
+                                              "Mandatory 40% cut per individual tax head",
+                                              "CGST and SGST must move equally before IGST",
+                                              "IGST cannot be transferred in intra-State demerger"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Circular No. 133/3/2020-GST clarifies that the 40% formula applies to TOTAL unutilised ITC across all tax heads combined (₹ 4,00,000), and the transferor is free to determine the head-wise split (even 100% from IGST ₹ 4,00,000) subject to balance availability in the chosen heads."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_HARD_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Which form and time limit apply when Aarav transfers part of its Rajasthan ITC to its newly opened distinct vertical registration within Rajasthan?",
+                              "options":  [
+                                              "Form GST ITC-02 within 60 days",
+                                              "Form GST ITC-02A within 30 days",
+                                              "Form GST ITC-03 within 30 days",
+                                              "Direct tax invoice without special form"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 41A, a registered person obtaining separate registration for multiple places of business within a State/UT transfers unutilised ITC (in the asset ratio) by furnishing FORM GST ITC-02A within 30 days of obtaining such separate registrations."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T8_HARD_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "When a deceased sole proprietor\u0027s legal heir continues the business, when must Form GST ITC-02 be filed to transfer unutilised ITC?",
+                              "options":  [
+                                              "Before applying for cancellation of deceased\u0027s GSTIN",
+                                              "Only after final cancellation of deceased\u0027s GSTIN",
+                                              "In ITC-01 without Chartered Accountant certification",
+                                              "Transfer is barred upon proprietor\u0027s death"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Circular No. 96/15/2019-GST clarifies that change in constitution upon death of a sole proprietor qualifies u/s 18(3); the legal heir (transferee) / executor must file FORM GST ITC-02 (backed by CA/CMA certificate) BEFORE filing the application for cancellation of the deceased proprietor\u0027s registration."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T9_EASY",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Input Service Distributor Core Apportionment Mechanics",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eSarani Weavers Ltd.\u003c/strong\u003e operates its Head Office in Mumbai (Maharashtra) and three manufacturing/sales branches: \u003cstrong\u003eNashik (Maharashtra)\u003c/strong\u003e making taxable supplies, \u003cstrong\u003eBengaluru (Karnataka)\u003c/strong\u003e making taxable supplies, and \u003cstrong\u003eGoa\u003c/strong\u003e making exclusively exempt supplies (unregistered). During May 2026, Mumbai HO receives a common brand-advertising invoice from an agency billed to Mumbai HO carrying \u003cstrong\u003eCGST ₹ 90,000 + SGST ₹ 90,000 (Total ₹ 1,80,000)\u003c/strong\u003e for all three operational branches.\u003c/p\u003e\u003cp\u003e\u003cstrong\u003ePreceding Financial Year Operational Turnovers:\u003c/strong\u003e Nashik ₹ 50,00,000; Bengaluru ₹ 30,00,000; Goa ₹ 20,00,000 (Total ₹ 1,00,00,000).\u003c/p\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_EASY_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Is Mumbai HO permitted to skip ISD registration if its own outward service turnover is below ₹ 20 lakh?",
+                              "options":  [
+                                              "Yes, exempt up to ₹ 20 lakh threshold",
+                                              "No, ISD registration is mandatory with zero threshold",
+                                              "Optional, regular Mumbai GSTIN handles distribution",
+                                              "Required only for inter-State credit transfers"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Section 24(viii) read with Section 20(1) (mandatory from 01-Apr-2025), any office receiving common input services for distinct persons is mandatorily required to obtain separate ISD registration with zero turnover threshold."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_EASY_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Must the turnover of the unregistered, exclusively exempt Goa unit (₹ 20,00,000) be included in the ISD distribution formula?",
+                              "options":  [
+                                              "Included in denominator and share apportioned to Goa",
+                                              "Excluded because Goa is unregistered",
+                                              "Excluded because Goa makes only exempt sales",
+                                              "Allocated solely between Nashik and Bengaluru"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 20 read with Rule 39(1)(b), total turnover includes ALL operational recipient units to which the input service is attributable (whether registered or not, and whether taxable or exempt). Goa receives its 20% share (₹ 36,000), which cannot be availed by Goa."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_EASY_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "In what tax nature and amount will Mumbai ISD distribute the CGST + SGST credit to Nashik (same State) vs Bengaluru (different State)?",
+                              "options":  [
+                                              "Nashik: CGST ₹ 45k + SGST ₹ 45k; Bengaluru: IGST ₹ 54k",
+                                              "Nashik: IGST ₹ 90,000; Bengaluru: IGST ₹ 54,000",
+                                              "Nashik: CGST ₹ 45k + SGST ₹ 45k; Bengaluru: CGST ₹ 27k + SGST ₹ 27k",
+                                              "Nashik: CGST ₹ 56,250 + SGST ₹ 56,250; Bengaluru: IGST ₹ 67,500"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Using turnover ratios Nashik 50%, Bengaluru 30%, Goa 20%: Nashik (same State as Mumbai ISD) receives CGST ₹ 45,000 + SGST ₹ 45,000 u/r 39(1)(g), while Bengaluru (different State) receives IGST ₹ 54,000 (30% × ₹ 1,80,000) u/r 39(1)(h)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_EASY_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the due date and return form for Mumbai ISD to furnish and distribute May 2026 credits?",
+                              "options":  [
+                                              "Form GSTR-3B by 20-Jun-2026",
+                                              "Form GSTR-6 by 13-Jun-2026",
+                                              "Form GSTR-6 by 11-Jun-2026",
+                                              "Form GSTR-1 by 10-Jun-2026"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "An ISD must distribute credit available for distribution in the same month by issuing an ISD invoice and filing its monthly return in FORM GSTR-6 on or before the 13th day of the succeeding month (13-Jun-2026)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_EASY_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Is Sarani Weavers\u0027 Mumbai ISD required to file an Annual Return after year-end?",
+                              "options":  [
+                                              "Yes, GSTR-9 by 31st December",
+                                              "Yes, GSTR-9A reconciliation statement",
+                                              "No, an ISD is exempt from annual return",
+                                              "Required only if distributed ITC exceeds ₹ 2 Cr"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Section 44, Input Service Distributors are explicitly excluded from the requirement of furnishing an annual return."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T9_MEDIUM",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Mandatory ISD Distribution of Reverse-Charge Services \u0026 IGST Transfers",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eNexus Enterprises ISD\u003c/strong\u003e (New Delhi) acts as mandatory ISD for two registered branches: \u003cstrong\u003eUnit A (New Delhi — same State as ISD)\u003c/strong\u003e and \u003cstrong\u003eUnit B (Jaipur, Rajasthan)\u003c/strong\u003e. Unit B commenced commercial operations only in Q3 FY 2026-27 (zero turnover in FY 2025-26), so Q3 turnover serves as the last available quarter for February 2027 distribution: Unit A turnover = ₹ 60,00,000 (excluding ₹ 10,00,000 State Excise Duty on liquor); Unit B turnover = ₹ 40,00,000. In February 2027, examine these common invoices:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eEnterprise Cloud Software:\u003c/strong\u003e Common invoice received with IGST ₹ 2,00,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCommon Reverse-Charge Legal Advisory:\u003c/strong\u003e Advocate fees common to both units attract ₹ 1,00,000 GST under reverse charge (which cannot be discharged directly under the ISD GSTIN).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCommon Blocked Staff Catering:\u003c/strong\u003e Catering invoice common to both branches carrying CGST ₹ 25,000 + SGST ₹ 25,000 (₹ 50,000 total).\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_MEDIUM_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Determine the turnover distribution ratio between Unit A (Delhi) and Unit B (Jaipur) for February 2027:",
+                              "options":  [
+                                              "60% : 40% (State Excise Duty excluded from denominator)",
+                                              "100% : 0% (Unit B lacked prior FY turnover)",
+                                              "70% : 40% (63.64% : 36.36% including Excise Duty)",
+                                              "50% : 50% equal split when new unit opens"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Where a recipient unit had zero turnover in the previous FY, Rule 39 uses turnover of the last available quarter (Q3). Under the Explanation to Section 20, turnover EXCLUDES Central/State Excise Duty and VAT (₹ 10,00,000), leaving Unit A ₹ 60,00,000 and Unit B ₹ 40,00,000 = 60% : 40%."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_MEDIUM_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "In what tax head does Unit A (located in New Delhi, the SAME State as Nexus ISD) receive its 60% share of the ₹ 2,00,000 IGST software invoice?",
+                              "options":  [
+                                              "CGST ₹ 60,000 + SGST ₹ 60,000",
+                                              "Either CGST/SGST or IGST at ISD\u0027s choice",
+                                              "IGST ₹ 1,20,000",
+                                              "CGST ₹ 1,20,000 only"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 39(1)(i), input tax credit on account of integrated tax (IGST) MUST ALWAYS be distributed as IGST to every recipient, even when the recipient unit is located in the same State as the ISD (Unit A receives IGST ₹ 1,20,000; Unit B receives IGST ₹ 80,000)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_MEDIUM_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How is the ₹ 1,00,000 reverse-charge legal consultancy GST lawfully routed and distributed when an ISD GSTIN cannot itself pay RCM in cash?",
+                              "options":  [
+                                              "Same-State Unit A pays RCM cash and transfers via invoice to ISD",
+                                              "ISD skips legal invoice; Unit A claims 100%",
+                                              "Jaipur Unit B pays entire cash and retains ₹ 1,00,000",
+                                              "Advocate collects forward charge from ISD"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 20(1) read with Rules 39(1A) and 54(1A), reverse-charge services received on behalf of distinct persons MUST be distributed via ISD: a same-State regular registration (Unit A Delhi) discharges RCM tax in cash, issues a Rule 54(1A) transfer invoice (CGST ₹ 50,000 + SGST ₹ 50,000) to Nexus ISD, which then distributes CGST ₹ 30k + SGST ₹ 30k to Unit A and IGST ₹ 40k to Unit B."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_MEDIUM_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How must Nexus ISD handle the common blocked staff catering invoice (₹ 50,000 CGST+SGST)?",
+                              "options":  [
+                                              "Ignore completely in GSTR-6 return",
+                                              "Distribute separately as ineligible (60:40)",
+                                              "Convert into eligible IGST via transfer",
+                                              "Retain unallocated in ISD ledger"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Rule 39(1)(e), the ISD must separately distribute both eligible and ineligible credit (including blocked credits u/s 17(5)) to each recipient unit in the 60:40 ratio, marking them clearly as ineligible in ISD invoices and GSTR-6."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_MEDIUM_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "After Unit A transfers the ₹ 1,00,000 RCM credit to Nexus ISD, what eligible credits arrive back at Unit A and Unit B from software (₹ 2L IGST) and legal fees (₹ 1L CGST/SGST)?",
+                              "options":  [
+                                              "Unit A: IGST ₹ 1,80k; Unit B: IGST ₹ 1,20k",
+                                              "Unit A: IGST ₹ 1,20k + CGST ₹ 30k + SGST ₹ 30k; Unit B: IGST ₹ 1,20k",
+                                              "Unit A: CGST ₹ 90k + SGST ₹ 90k; Unit B: IGST ₹ 1,20k",
+                                              "Unit A: ₹ 0; Unit B: IGST ₹ 3,00,000"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Unit A (Delhi, same State): 60% software IGST = IGST ₹ 1,20,000 + 60% RCM legal (CGST ₹ 50k + SGST ₹ 50k) = CGST ₹ 30,000 + SGST ₹ 30,000. Unit B (Jaipur, inter-State): 40% software IGST (₹ 80,000) + 40% legal IGST (₹ 40,000) = Total IGST ₹ 1,20,000."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T9_HARD",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "ISD Credit/Debit Notes, Excess Credit Recovery \u0026 Cross-Charge Boundary",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eZenith Chemical Industries Ltd. ISD\u003c/strong\u003e (Mumbai, Maharashtra) serves two registered Maharashtra units: \u003cstrong\u003eChemical Division\u003c/strong\u003e (75% turnover ratio) and \u003cstrong\u003eAgro Division\u003c/strong\u003e (25% turnover ratio). Track its credit-note adjustments, audit errors, and HO internal support charges:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eOriginal Distribution (May 2026):\u003c/strong\u003e ISD distributed ₹ 2,00,000 IGST (₹ 1,50,000 to Chemical; ₹ 50,000 to Agro).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSupplier Credit Note \u0026amp; Fresh Credit (July 2026):\u003c/strong\u003e The supplier issued a Credit Note reducing IGST by ₹ 1,20,000 on the May 2026 invoice. Meanwhile, total fresh eligible IGST available for distribution in July 2026 was only ₹ 60,000 (75% Chemical = ₹ 45,000; 25% Agro = ₹ 15,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eSubsequent Debit Note (September 2026):\u003c/strong\u003e A vendor raised a ₹ 80,000 IGST Debit Note in September 2026.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eAudit Excess Distribution Error:\u003c/strong\u003e GST audit noticed an accidental excess credit distribution of ₹ 1,00,000 (without mala fide fraud) exclusively to Chemical Division in an earlier return.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eHO Internal Payroll Support:\u003c/strong\u003e Mumbai HO incurred no external vendor bills for routine in-house payroll/legal staff time dedicated to running Chemical Division.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_HARD_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Calculate the net credit note reduction and resulting negative balances in July 2026 GSTR-6 for Chemical Division and Agro Division:",
+                              "options":  [
+                                              "Chemical: -₹ 45,000; Agro: -₹ 15,000",
+                                              "Chemical: -₹ 90,000; Agro: -₹ 30,000",
+                                              "Chemical: ₹ 0 (carried to August); Agro: -₹ 15,000",
+                                              "Chemical: +₹ 45,000; Agro: +₹ 15,000"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 39(1)(j)/(k), the ₹ 1,20,000 Credit Note reduces credit in the EXACT original May distribution ratio (75% Chemical = ₹ 90,000; 25% Agro = ₹ 30,000). Setting this against July fresh share (₹ 45,000 and ₹ 15,000) yields net negative balances: Chemical = -₹ 45,000 and Agro = -₹ 15,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_HARD_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How are the resulting negative amounts (-₹ 45,000 and -₹ 15,000) given effect under GST compliance?",
+                              "options":  [
+                                              "Added to output tax liability of Chemical and Agro Divisions",
+                                              "Carried forward inside ISD GSTR-6 until positive",
+                                              "Paid directly in cash by Mumbai ISD registration",
+                                              "Adjusted only at year-end GSTR-9 filing"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Rule 39(1)(k), where the amount reduced on account of a credit note exceeds the credit available for distribution to that recipient in that month, the negative amount shall be ADDED to the output tax liability of that recipient unit."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_HARD_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "From whom must the tax authorities recover the ₹ 1,00,000 wrongly distributed excess credit, and what separate consequence hits the ISD?",
+                              "options":  [
+                                              "Tax recovered from ISD; zero penalty on units",
+                                              "Rectifiable freely without interest or penalty",
+                                              "Recovered 50% each from ISD and Chemical Division",
+                                              "Tax + interest recovered from Chemical Division; penalty on ISD"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Section 21, excess credit distributed by an ISD is recovered from the RECIPIENT unit (Chemical Division) along with interest u/s 73/74/74A, whereas Section 122(1)(ix) imposes a separate penalty on the ISD for distributing credit in contravention of Section 20."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_HARD_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "In which tax period is the September 2026 vendor Debit Note (₹ 80,000 IGST) distributed by Zenith ISD?",
+                              "options":  [
+                                              "May 2026 via retrospective GSTR-6 amendment",
+                                              "October 2026 after supplier GSTR-3B verification",
+                                              "September 2026 GSTR-6 in the month of debit note",
+                                              "Deferred until FY 2026-27 annual reconciliation"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 39(1)(i)/(l), additional ITC on account of a debit note issued by a supplier must be distributed by the ISD in the SAME month in which the debit note is included in GSTR-6 (September 2026)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T9_HARD_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How must Mumbai HO route (a) common third-party vendor bills vs (b) internally generated HO payroll/support services between distinct registrations?",
+                              "options":  [
+                                              "Use Cross-Charge for both external bills and payroll",
+                                              "Mandatory ISD for both external bills and internal payroll",
+                                              "Mandatory ISD for external bills; Cross-Charge for internal services",
+                                              "Cross-Charge is completely banned under new ISD rules"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "From 01-Apr-2025, Section 20 mandates ISD mechanism for distributing ITC on common third-party input service invoices (including RCM services), whereas internally generated support services (HO staff/overhead cross-support between distinct persons u/s 25(4)) continue to be billed through a distinct-person tax invoice (Cross-Charge)."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T10_EASY",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Mandatory Order of Utilisation of Input Tax Credit",
+        "difficulty":  "easy",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eManor Trading Co.\u003c/strong\u003e (Pune, Maharashtra) provides the following summary of output GST liabilities and Electronic Credit Ledger (ECrL) balances for August 2026:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eForward Charge Output Liabilities:\u003c/strong\u003e IGST ₹ 2,00,000; CGST ₹ 1,50,000; SGST ₹ 1,50,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eReverse Charge Inward Liability (Legal Services):\u003c/strong\u003e CGST ₹ 20,000; SGST ₹ 20,000 (Total ₹ 40,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eAvailable ECrL Balances (Eligible ITC):\u003c/strong\u003e IGST ₹ 3,20,000; CGST ₹ 90,000; SGST ₹ 90,000.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_EASY_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Which ITC head MUST be exhausted completely first before utilising CGST or SGST credit toward any tax head?",
+                              "options":  [
+                                              "CGST credit first",
+                                              "IGST credit first",
+                                              "SGST credit first",
+                                              "Highest balance head chosen freely"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "Under Sections 49A and 49B read with Rule 88A, ITC of Integrated Tax (IGST) must first be fully exhausted towards payment of IGST, and thereafter towards CGST and SGST/UTGST, before utilising CGST or SGST credit."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_EASY_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "After paying ₹ 2,00,000 Output IGST, in what ratio must Manor apply the balance ₹ 1,20,000 IGST credit between Output CGST and Output SGST?",
+                              "options":  [
+                                              "100% strictly to CGST first, then SGST",
+                                              "100% strictly to SGST first, then CGST",
+                                              "Mandatory equal 50:50 split across heads",
+                                              "In any order or proportion chosen by Manor"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Rule 88A read with Circular No. 98/17/2019-GST, balance IGST credit after paying IGST output tax may be utilised towards payment of CGST and SGST/UTGST in ANY order and in ANY proportion (e.g., ₹ 60,000 CGST + ₹ 60,000 SGST to leave zero forward-charge cash)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_EASY_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "How must the ₹ 40,000 Reverse Charge liability (CGST ₹ 20,000 + SGST ₹ 20,000) be discharged?",
+                              "options":  [
+                                              "Set off against IGST credit in ECrL",
+                                              "Set off equally from CGST and SGST ECrL",
+                                              "Paid mandatorily through Electronic Cash Ledger",
+                                              "Exempt from immediate payment until GSTR-9"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Section 49(4) read with Section 2(82) (\u0027output tax\u0027 excludes RCM), input tax credit in ECrL can ONLY pay output tax; reverse-charge liability MUST be discharged exclusively through the Electronic Cash Ledger."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_EASY_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "If a taxpayer has surplus CGST credit and a cash shortfall under SGST output tax, can CGST credit pay SGST output tax?",
+                              "options":  [
+                                              "No, CGST-SGST cross-utilisation is strictly barred",
+                                              "Yes, after exhausting IGST credit",
+                                              "Allowed up to 10% via PMT-09 transfer",
+                                              "Permitted only for intra-State manufacturers"
+                                          ],
+                              "answer":  0,
+                              "explanation":  "Under Section 49(5)(e) and (f), cross-utilisation between CGST and SGST/UTGST is strictly prohibited (CGST pays CGST then IGST; SGST pays SGST then IGST)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_EASY_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute the minimum total cash payable by Manor Trading Co. for August 2026 under optimal ITC utilisation:",
+                              "options":  [
+                                              "₹ 0",
+                                              "₹ 1,60,000",
+                                              "₹ 70,000",
+                                              "₹ 40,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "IGST ITC ₹ 3,20,000 pays Output IGST (₹ 2,00,000) + ₹ 60,000 CGST + ₹ 60,000 SGST. Balance CGST output (₹ 90,000) and SGST output (₹ 90,000) are wiped out cleanly by CGST ITC (₹ 90,000) and SGST ITC (₹ 90,000). Only RCM liability (₹ 40,000) is payable in cash."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T10_MEDIUM",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "1% Mandatory Cash Payment Restriction \u0026 Electronic Credit Ledger Blocking",
+        "difficulty":  "medium",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eShree Ganesh Components Ltd.\u003c/strong\u003e (Ahmedabad, Gujarat) provides December 2026 outward turnover and compliance facts:\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eDecember 2026 Outward Turnovers:\u003c/strong\u003e Taxable domestic supplies ₹ 80,00,000 (output GST @ 18% = ₹ 14,40,000); Exempt supplies ₹ 15,00,000; Zero-rated exports under LUT ₹ 25,00,000.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eAvailable Eligible ECrL Balance:\u003c/strong\u003e ₹ 18,00,000 (no head-wise mismatch).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eException Check Profile:\u003c/strong\u003e Each director and the company paid ₹ 90,000 income-tax in each of the last two FYs; zero-rated ITC refund received in preceding FY was ₹ 60,000; cumulative forward-charge cash output tax paid up to November 2026 was 0.4% of output liability (though the company also paid ₹ 1,20,000 reverse-charge tax in cash).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eECrL Blocking Notice:\u003c/strong\u003e Separately, a Joint Commissioner blocked ₹ 2.5 crore credit lying in a supplier\u0027s ECrL upon forming reasons to believe it arose from fake invoices without goods receipt.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_MEDIUM_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Is Shree Ganesh subject to the 99% Electronic Credit Ledger utilisation cap for December 2026?",
+                              "options":  [
+                                              "No, income-tax paid exceeds ₹ 50,000",
+                                              "No, exports under LUT exempt the entire entity",
+                                              "No, ₹ 1,20,000 RCM cash clears the 1% threshold",
+                                              "Yes, taxable value exceeds ₹ 50L and no exception met"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Rule 86B, where monthly taxable supply (other than exempt \u0026 zero-rated supplies = ₹ 80,00,000) exceeds ₹ 50 lakh, max ECrL utilisation is capped at 99% of output tax unless an exception applies: IT paid (₹ 90k \u003c= ₹ 1L) and ZRS refund (₹ 60k \u003c= ₹ 1L) fail thresholds, and forward-charge output cash (excluding RCM cash u/s 2(82)) is only 0.4% (\u003c= 1%)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_MEDIUM_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute (i) maximum ITC utilisable from ECrL and (ii) mandatory minimum cash payable on December 2026 output tax (₹ 14,40,000):",
+                              "options":  [
+                                              "ITC ₹ 14,40,000; Cash ₹ 0",
+                                              "ITC ₹ 13,80,000; Cash ₹ 60,000",
+                                              "ITC ₹ 14,25,600; Cash ₹ 18,000",
+                                              "ITC ₹ 14,25,600; Cash ₹ 14,400"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Maximum ECrL utilisation under Rule 86B = 99% × ₹ 14,40,000 = ₹ 14,25,600; mandatory minimum Electronic Cash Ledger payment = 1% × ₹ 14,40,000 = ₹ 14,400."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_MEDIUM_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Had Shree Ganesh received ₹ 1,50,000 refund of unutilised ITC on LUT exports in the preceding financial year, what would change?",
+                              "options":  [
+                                              "Cap tightens further to 95% ITC only",
+                                              "Refund must be repaid before using ECrL",
+                                              "1% cash mandate still applies above ₹ 75 lakh",
+                                              "Exempted from 99% cap; full ₹ 14,40,000 ITC allowed"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Under Rule 86B first proviso (b), receipt of refund exceeding ₹ 1,00,000 on account of zero-rated supplies without payment of tax (or inverted duty structure) in the preceding FY exempts the taxpayer from the 99% ECrL cap."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_MEDIUM_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Is the Joint Commissioner empowered under monetary limits to block ₹ 2.5 crore of suspected fraudulent ITC in ECrL?",
+                              "options":  [
+                                              "No, only Commissioner blocks above ₹ 1 crore",
+                                              "No, Assistant Commissioner handles up to ₹ 5 Cr",
+                                              "Yes, JC/ADC monetary limit spans ₹ 1 Cr to ₹ 5 Cr",
+                                              "Blocking above ₹ 1 crore needs GST Council nod"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 86A monetary delegation guidelines, AC/DC may block ECrL up to ₹ 1 crore, Joint/Additional Commissioner (JC/ADC) from above ₹ 1 crore up to ₹ 5 crore, and Commissioner above ₹ 5 crore."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_MEDIUM_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "What is the maximum statutory duration for which a provisional ECrL block remains valid from the date of imposition?",
+                              "options":  [
+                                              "6 months maximum",
+                                              "2 years pending adjudication",
+                                              "1 year from imposition date",
+                                              "3 years matching general adjudication period"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Under Rule 86A(3), any restriction blocking utilisation of Electronic Credit Ledger balance automatically ceases to have effect after the expiry of a period of 1 year from the date of imposing such restriction."
+                          }
+                      ]
+    },
+    {
+        "case_id":  "IDT_AI_MCQ_CH07_T10_HARD",
+        "case_chapter":  [
+                             "Input Tax Credit"
+                         ],
+        "topic":  "Comprehensive ITC Pool, Utilisation Hierarchy \u0026 Net Cash GST Liability",
+        "difficulty":  "hard",
+        "caseText":  "\u003cp\u003e\u003cstrong\u003eEarthovia Infra \u0026amp; Mobility Ltd.\u003c/strong\u003e (Pune, Maharashtra) reports opening ECrL balances on 01-Jan-2027 as \u003cstrong\u003eIGST ₹ 40,000, CGST ₹ 50,000, SGST ₹ 50,000\u003c/strong\u003e. Examine its January 2027 transactions (18% GST rate unless stated; compliant in GSTR-2B unless noted; GST not depreciated):\u003c/p\u003e\u003col\u003e\u003cli\u003e\u003cstrong\u003eOutward Supplies:\u003c/strong\u003e (a) Inter-State taxable machinery supply ₹ 30,00,000 (IGST @ 18% = ₹ 5,40,000); (b) Intra-State taxable spares supply ₹ 15,00,000 (CGST 9% + SGST 9% = ₹ 1,35,000 + ₹ 1,35,000); (c) Zero-rated export under LUT ₹ 20,00,000. (No 1% mandatory cash exceptions apply).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eInward Raw Materials (Intra-State):\u003c/strong\u003e Purchased locally for ₹ 15,00,000 (CGST ₹ 1,35,000 + SGST ₹ 1,35,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eInter-State GTA Freight under 5% RCM:\u003c/strong\u003e Paid ₹ 2,00,000 freight (IGST @ 5% = ₹ 10,000 under RCM; self-invoice issued, absent from GSTR-2B).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eFactory Canteen Building Construction:\u003c/strong\u003e Intra-State works contract for building a new factory staff canteen (capitalised in books): ₹ 5,00,000 (CGST ₹ 45,000 + SGST ₹ 45,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003e15-Seater Staff Shuttle Minibus (Inter-State):\u003c/strong\u003e Bought a 15-seater bus for daily employee factory shuttle commute: ₹ 10,00,000 (IGST ₹ 1,80,000).\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMachinery in Two Lots (Inter-State):\u003c/strong\u003e Single invoice dated 10-Jan-2027 for ₹ 5,00,000 (IGST ₹ 90,000); first lot arrived 22-Jan-2027 while the second lot is scheduled for 06-Feb-2027.\u003c/li\u003e\u003c/ol\u003e",
+        "questions":  [
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_HARD_1",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Does the 99% ECrL cap restrict Earthovia\u0027s credit utilisation in January 2027 given gross outward turnover of ₹ 65,00,000?",
+                              "options":  [
+                                              "Yes, total outward supply ₹ 65L exceeds ₹ 50L",
+                                              "Yes, unless company pays ₹ 10,000 RCM first",
+                                              "No, taxable value excluding LUT exports is ₹ 45L",
+                                              "Restricted to 99% on inter-State IGST only"
+                                          ],
+                              "answer":  2,
+                              "explanation":  "Rule 86B excludes both exempt supplies and zero-rated supplies (₹ 20,00,000 LUT export) from the ₹ 50 lakh monthly taxable-value test. Since taxable supplies equal ₹ 45,00,000 (₹ 30L + ₹ 15L \u003c= ₹ 50L), Rule 86B does NOT apply."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_HARD_2",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute Earthovia\u0027s total eligible ITC pool (Opening + January 2027 Eligible Credits) head-wise before output set-off:",
+                              "options":  [
+                                              "IGST ₹ 2,20,000; CGST ₹ 1,85,000; SGST ₹ 1,85,000",
+                                              "IGST ₹ 2,30,000; CGST ₹ 2,30,000; SGST ₹ 2,30,000",
+                                              "IGST ₹ 3,20,000; CGST ₹ 1,85,000; SGST ₹ 1,85,000",
+                                              "IGST ₹ 2,30,000; CGST ₹ 1,85,000; SGST ₹ 1,85,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "IGST Pool = Op ₹ 40,000 + RCM GTA ₹ 10,000 + 15-Seater Staff Bus ₹ 1,80,000 (\u003e 13 capacity allowed u/s 17(5)(a)) = ₹ 2,30,000 (2-lot machine ₹ 90,000 deferred to Feb). CGST Pool = Op ₹ 50,000 + Raw Materials ₹ 1,35,000 = ₹ 1,85,000 (Canteen WCS ₹ 45k blocked u/s 17(5)(c)). SGST Pool = Op ₹ 50,000 + Raw Materials ₹ 1,35,000 = ₹ 1,85,000."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_HARD_3",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Following statutory set-off priority, how are surplus CGST and SGST credits (₹ 50,000 each after paying intra-State output) utilised?",
+                              "options":  [
+                                              "Only CGST ₹ 50,000 pays IGST; SGST ₹ 50,000 carries forward",
+                                              "Both CGST ₹ 50,000 and SGST ₹ 50,000 pay Output IGST",
+                                              "Both carry forward as IGST cannot use intra-State ITC",
+                                              "SGST ₹ 50,000 must pay RCM IGST first"
+                                          ],
+                              "answer":  1,
+                              "explanation":  "After IGST ITC (₹ 2,30,000) reduces Output IGST to ₹ 3,10,000: CGST ITC (₹ 1,85,000) clears Output CGST (₹ 1,35,000) and its ₹ 50,000 surplus sets off IGST (leaving ₹ 2,60,000). Since CGST ITC is now exhausted (nil), SGST ITC (₹ 1,85,000) clears Output SGST (₹ 1,35,000) and its ₹ 50,000 surplus validly sets off IGST u/s 49(5)(d), leaving ₹ 2,10,000 IGST."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_HARD_4",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute Earthovia\u0027s net forward-charge cash tax payable (IGST, CGST, SGST) after optimal ITC set-off:",
+                              "options":  [
+                                              "IGST ₹ 2,60,000; CGST ₹ 0; SGST ₹ 0",
+                                              "IGST ₹ 3,10,000; CGST ₹ 0; SGST ₹ 0",
+                                              "IGST ₹ 2,20,000; CGST ₹ 0; SGST ₹ 0",
+                                              "IGST ₹ 2,10,000; CGST ₹ 0; SGST ₹ 0"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Output Forward Tax = IGST ₹ 5,40,000 + CGST ₹ 1,35,000 + SGST ₹ 1,35,000 = ₹ 8,10,000. Total ITC Pool = ₹ 2,30,000 + ₹ 1,85,000 + ₹ 1,85,000 = ₹ 6,00,000. Net Forward-Charge Cash Payable = ₹ 2,10,000 (wholly under IGST)."
+                          },
+                          {
+                              "question_id":  "IDT_AI_MCQ_CH07_T10_HARD_5",
+                              "chapter_name":  "Input Tax Credit",
+                              "question":  "Compute Earthovia\u0027s grand total Electronic Cash Ledger outlay (Forward-Charge + Reverse-Charge GTA) for January 2027:",
+                              "options":  [
+                                              "₹ 2,10,000",
+                                              "₹ 3,20,000",
+                                              "₹ 2,70,000",
+                                              "₹ 2,20,000"
+                                          ],
+                              "answer":  3,
+                              "explanation":  "Grand Total Cash Outlay = Net Forward-Charge IGST Cash (₹ 2,10,000) + Reverse-Charge GTA IGST payable exclusively in cash (₹ 10,000) = ₹ 2,20,000."
+                          }
+                      ]
     }
 ];
