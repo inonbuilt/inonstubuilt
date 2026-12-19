@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA Final IDT MCQs Only Exam | 3D Interactive Exam | Calcium Notes</title>
+
+    <!-- Meta Data -->
+    <meta name="title" content="CA Final IDT MCQs Only Exam (23 Questions | 40 Minutes) | Calcium Notes">
+    <meta name="description"
+        content="Attempt a timed 40-minute, 23-question CA Final IDT MCQ exam across your selected chapters with instant evaluation and statutory explanations.">
+
+    <link rel="stylesheet" href="../pidt.css?v=20261215">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YYJ8R39EXM"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-YYJ8R39EXM');
+    </script>
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7657462226177124"
+        crossorigin="anonymous"></script>
+
+    <style>
+        .mcq-header-badge {
+            background: #eff6ff;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            padding: 5px 12px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 700;
+            display: inline-block;
+            margin-top: 10px;
+            max-width: 90%;
+            word-break: break-word;
+        }
+
+        .scope-tag-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            justify-content: center;
+            margin: 10px 0;
+        }
+
+        .scope-tag {
+            background: #f1f5f9;
+            color: #334155;
+            border: 1px solid #cbd5e1;
+            padding: 2px 8px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .cf-loading-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(243, 246, 251, 0.94);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            gap: 14px;
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #0f172a;
+        }
+
+        .cf-spinner {
+            width: 42px;
+            height: 42px;
+            border: 4px solid #cbd5e1;
+            border-top-color: #2563eb;
+            border-radius: 50%;
+            animation: cfSpin 0.8s linear infinite;
+        }
+
+        @keyframes cfSpin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="cf-loading-overlay" class="cf-loading-overlay">
+        <div class="cf-spinner"></div>
+        <div style="font-size: 16px; font-weight: 700;">Preparing 23 MCQs (40 Minutes)...</div>
+        <div id="cf-loading-sub" style="font-size: 13px; color: #64748b;">Loading selected chapters</div>
+    </div>
+
+    <button id="prev-btn" class="nav-btn" title="Previous Page">&#10094;</button>
+    <button id="next-btn" class="nav-btn" title="Next Page">&#10095;</button>
+
+    <div class="book-wrapper">
+        <div class="book-container">
+            <div class="book" id="book"></div>
+        </div>
+
+        <div class="controls">
+            <div class="hint">Click and drag pages left or right to flip &bull; Or use &larr; &rarr; keys</div>
+            <button id="home-btn" class="finish-exam-btn"
+                style="display:none; background:#0f172a; color:white; margin-top:15px;"
+                onclick="window.location.href='./130317.html'">Select Chapters Again</button>
+        </div>
+    </div>
+
+    <!-- Cloudflare MCQ Engine & Shared Book/Review Scripts (No local MCQ DB) -->
+    <script src="../idt-review.js?v=20261219c"></script>
+    <script src="../idt-book-engine.js?v=20261215"></script>
+    <script src="./130317_1.js?v=20261219c"></script>
+</body>
+
+</html>

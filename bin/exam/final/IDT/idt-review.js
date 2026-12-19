@@ -578,7 +578,7 @@ function formatMarksLabel(val) {
     return Number.isInteger(clean) ? String(clean) : clean.toFixed(1);
 }
 
-function computeIdtPaperWeightage({ selectedMCQs, selectedDescriptive, part1TotalMarks, fixedChapterDef }) {
+function computeIdtPaperWeightage({ selectedMCQs, selectedDescriptive, part1TotalMarks, fixedChapterDef, isMcqOnly = false }) {
     const map = {};
     IDT_CHAPTER_CATALOG.forEach(ch => {
         map[ch.num] = {
@@ -595,11 +595,17 @@ function computeIdtPaperWeightage({ selectedMCQs, selectedDescriptive, part1Tota
 
     const cases = Array.isArray(selectedMCQs) ? selectedMCQs : [];
     const caseCount = cases.length;
+    const totalMcqQs = cases.reduce((sum, b) => sum + (Array.isArray(b.questions) ? b.questions.length : 0), 0);
     const perCaseMarks = caseCount > 0 ? (part1TotalMarks / caseCount) : 0;
+    const uniformPerQMarks = totalMcqQs > 0 ? (part1TotalMarks / totalMcqQs) : 1;
 
+    let runningMcqNum = 0;
+    let scenarioNum = 0;
     cases.forEach((block, bIdx) => {
         const qs = Array.isArray(block.questions) ? block.questions : [];
         const caseFallbackCh = resolveIdtChapterInfo(block, fixedChapterDef);
+        const hasCaseText = !block.isStandalone && block.caseText && String(block.caseText).trim() !== "";
+        if (hasCaseText) scenarioNum++;
 
         if (qs.length === 0) {
             const entry = map[caseFallbackCh.num];
@@ -608,19 +614,25 @@ function computeIdtPaperWeightage({ selectedMCQs, selectedDescriptive, part1Tota
             return;
         }
 
-        const perQMarks = perCaseMarks / qs.length;
+        const defaultPerQMarks = isMcqOnly ? uniformPerQMarks : (perCaseMarks / qs.length);
         const caseChaptersUsed = new Set();
 
         qs.forEach(q => {
+            runningMcqNum++;
+            const perQMarks = (isMcqOnly && q.marks != null) ? Number(q.marks) : defaultPerQMarks;
             const qCh = (q.chapter_name || q.chapter)
                 ? resolveIdtChapterInfo(q, fixedChapterDef)
                 : caseFallbackCh;
             map[qCh.num].mcqMarks += perQMarks;
-            caseChaptersUsed.add(qCh.num);
+            if (isMcqOnly && !hasCaseText) {
+                map[qCh.num].refs.push(`Q${runningMcqNum}`);
+            } else {
+                caseChaptersUsed.add(qCh.num);
+            }
         });
 
         caseChaptersUsed.forEach(chNum => {
-            map[chNum].refs.push(`CS ${bIdx + 1}`);
+            map[chNum].refs.push(`CS ${hasCaseText ? scenarioNum : (bIdx + 1)}`);
         });
     });
 
@@ -1062,6 +1074,7 @@ function renderIdtReviewMode(config) {
         userAnswersMap = {},
         fixedChapterDef = null,
         activeChapters = null,
+        isMcqOnly = false,
         actions = []
     } = config || {};
 
@@ -1087,11 +1100,14 @@ function renderIdtReviewMode(config) {
     let scoredMcqMarks = 0;
     const cases = Array.isArray(selectedMCQs) ? selectedMCQs : [];
     const perCaseMarks = cases.length > 0 ? (part1TotalMarks / cases.length) : 0;
+    const allMcqCount = cases.reduce((sum, b) => sum + (Array.isArray(b.questions) ? b.questions.length : 0), 0);
+    const uniformMcqMarks = allMcqCount > 0 ? (part1TotalMarks / allMcqCount) : 1;
 
     cases.forEach(block => {
         const qs = Array.isArray(block.questions) ? block.questions : [];
-        const perQMarks = qs.length > 0 ? (perCaseMarks / qs.length) : 0;
+        const defaultPerQMarks = isMcqOnly ? uniformMcqMarks : (qs.length > 0 ? (perCaseMarks / qs.length) : 0);
         qs.forEach(q => {
+            const perQMarks = (isMcqOnly && q.marks != null) ? Number(q.marks) : defaultPerQMarks;
             totalMcqQs++;
             const userIdx = userAnswersMap[q.question_id];
             if (userIdx !== undefined && userIdx !== null) {
@@ -1109,7 +1125,8 @@ function renderIdtReviewMode(config) {
         selectedMCQs,
         selectedDescriptive,
         part1TotalMarks,
-        fixedChapterDef
+        fixedChapterDef,
+        isMcqOnly
     });
 
     const scopeTagsHtml = Array.isArray(activeChapters) && activeChapters.length > 0
@@ -1159,16 +1176,26 @@ function renderIdtReviewMode(config) {
 
     let part1Html = '';
     if (cases.length > 0) {
+        let runningMcqIdx = 0;
+        let scenarioCounter = 0;
         const scenariosHtml = cases.map((block, bIdx) => {
             const caseCh = resolveIdtChapterInfo(block, fixedChapterDef);
             const qs = Array.isArray(block.questions) ? block.questions : [];
-            const perQMarks = qs.length > 0 ? (perCaseMarks / qs.length) : 0;
+            const defaultPerQMarks = isMcqOnly ? uniformMcqMarks : (qs.length > 0 ? (perCaseMarks / qs.length) : 0);
+            const caseTotalMarks = isMcqOnly
+                ? qs.reduce((sum, q) => sum + (q.marks != null ? Number(q.marks) : defaultPerQMarks), 0)
+                : perCaseMarks;
+            const hasCaseText = !block.isStandalone && block.caseText && String(block.caseText).trim() !== "";
+            if (hasCaseText) scenarioCounter++;
 
-            const caseBodyHtml = formatRichExamHtml(
-                (typeof prepareCaseStudyHtml === 'function') ? prepareCaseStudyHtml(block.caseText) : block.caseText
-            );
+            const caseBodyHtml = hasCaseText
+                ? formatRichExamHtml((typeof prepareCaseStudyHtml === 'function') ? prepareCaseStudyHtml(block.caseText) : block.caseText)
+                : '';
 
             const questionsHtml = qs.map((q, qIdx) => {
+                runningMcqIdx++;
+                const perQMarks = (isMcqOnly && q.marks != null) ? Number(q.marks) : defaultPerQMarks;
+                const displayQNum = isMcqOnly ? runningMcqIdx : (qIdx + 1);
                 const qCh = (q.chapter_name || q.chapter) ? resolveIdtChapterInfo(q, fixedChapterDef) : caseCh;
                 const userIdx = userAnswersMap[q.question_id];
                 let statusBadge = `<span class="status-pill status-unattempted">Not Attempted</span>`;
@@ -1221,9 +1248,9 @@ function renderIdtReviewMode(config) {
                     <div class="review-mcq-item">
                         <div class="review-mcq-top">
                             <div class="review-mcq-meta">
-                                <span class="q-badge">Q${qIdx + 1}</span>
-                                <span class="marks-pill">${formatMarksLabel(perQMarks)} Marks</span>
-                                ${qCh.num !== caseCh.num ? `<span class="chapter-pill">Ch ${qCh.num}: ${qCh.name}</span>` : ''}
+                                <span class="q-badge">Q${displayQNum}</span>
+                                <span class="marks-pill">${formatMarksLabel(perQMarks)} ${perQMarks === 1 ? 'Mark' : 'Marks'}</span>
+                                ${(qCh.num !== caseCh.num || !hasCaseText) ? `<span class="chapter-pill">Ch ${qCh.num}: ${qCh.name}</span>` : ''}
                             </div>
                             ${statusBadge}
                         </div>
@@ -1237,14 +1264,22 @@ function renderIdtReviewMode(config) {
                 `;
             }).join('');
 
+            if (!hasCaseText) {
+                return `
+                    <article class="review-card">
+                        <div class="review-mcq-list">${questionsHtml}</div>
+                    </article>
+                `;
+            }
+
             return `
                 <article class="review-card">
                     <div class="review-card-header">
                         <div class="review-card-title-group">
-                            <h3>Case Scenario ${bIdx + 1}</h3>
+                            <h3>Case Scenario ${scenarioCounter || (bIdx + 1)}</h3>
                             <span class="chapter-pill">Ch ${caseCh.num}: ${caseCh.name}</span>
                         </div>
-                        <span class="marks-pill">${formatMarksLabel(perCaseMarks)} Marks</span>
+                        <span class="marks-pill">${formatMarksLabel(caseTotalMarks)} Marks</span>
                     </div>
                     <div class="review-case-body">${caseBodyHtml}</div>
                     <div class="review-mcq-list">${questionsHtml}</div>
@@ -1351,32 +1386,40 @@ function renderIdtReviewMode(config) {
             </div>
 
             <div class="review-jump-links">
-                <a href="#review-ai-checker">AI Answer Checker Prompt</a>
+                ${!isMcqOnly ? `<a href="#review-ai-checker">AI Answer Checker Prompt</a>` : ''}
                 <a href="#review-weightage">Chapter Weightage</a>
-                ${cases.length > 0 ? `<a href="#review-part1">Part I: MCQs (${part1TotalMarks}M)</a>` : ''}
+                ${cases.length > 0 ? `<a href="#review-part1">${isMcqOnly ? `MCQs (${part1TotalMarks}Q)` : `Part I: MCQs (${part1TotalMarks}M)`}</a>` : ''}
                 ${descGroups.length > 0 ? `<a href="#review-part2">Part II: Descriptive (${part2PoolMarks}M)</a>` : ''}
             </div>
         </header>
 
         <section class="review-score-grid">
             <div class="score-stat-card">
-                <div class="score-stat-label">Part I (MCQ) Score</div>
+                <div class="score-stat-label">${isMcqOnly ? 'MCQ Score' : 'Part I (MCQ) Score'}</div>
                 <div class="score-stat-value">${formatMarksLabel(scoredMcqMarks)} / ${part1TotalMarks} Marks</div>
                 <div class="score-stat-sub">${correctMcqQs} of ${totalMcqQs} correct (${mcqAccuracyPct}%) &bull; ${attemptedMcqQs} attempted</div>
             </div>
+            ${isMcqOnly ? `
+            <div class="score-stat-card">
+                <div class="score-stat-label">Questions Attempted</div>
+                <div class="score-stat-value">${attemptedMcqQs} / ${totalMcqQs}</div>
+                <div class="score-stat-sub">${totalMcqQs - attemptedMcqQs} unattempted &bull; Text-Only MCQ Exam</div>
+            </div>
+            ` : `
             <div class="score-stat-card">
                 <div class="score-stat-label">Part II (Descriptive)</div>
                 <div class="score-stat-value">${part2AttemptMarks} Marks Required</div>
                 <div class="score-stat-sub">${part2PoolMarks} Marks offered across ${descGroups.length} questions &bull; Self-evaluate or use AI checker below</div>
             </div>
+            `}
             <div class="score-stat-card">
                 <div class="score-stat-label">Chapters Covered</div>
                 <div class="score-stat-value">${weightage.rows.length} ${weightage.rows.length === 1 ? 'Chapter' : 'Chapters'}</div>
-                <div class="score-stat-sub">Total paper pool: ${formatMarksLabel(weightage.totalPaperMarks)} Marks (with choice)</div>
+                <div class="score-stat-sub">Total paper pool: ${formatMarksLabel(weightage.totalPaperMarks)} Marks${isMcqOnly ? '' : ' (with choice)'}</div>
             </div>
         </section>
 
-        <section id="review-ai-checker" class="ai-prompt-card">
+        ${!isMcqOnly ? `<section id="review-ai-checker" class="ai-prompt-card">` : `<section id="review-ai-checker" class="ai-prompt-card" style="display:none;">`}
             <div class="ai-prompt-header">
                 <div>
                     <div class="ai-prompt-eyebrow">100% FREE EVALUATION &bull; NO API COST</div>

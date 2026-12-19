@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA Final IDT MCQs Only Exam (30 Marks | 23 Questions | 40 Minutes) | Calcium Notes</title>
+
+    <!-- Meta Data -->
+    <meta name="title" content="CA Final IDT MCQs Only Exam (30 Marks | 23 Questions | 40 Minutes) | Calcium Notes">
+    <meta name="description"
+        content="Practice timed 40-minute, 30-mark (23 MCQs: 16x1M + 7x2M) CA Final IDT MCQ exams across any selected chapters of GST, Customs & FTP.">
+    <meta name="keywords"
+        content="CA Final IDT MCQ Exam, 23 Questions 40 Minutes, GST MCQ Test, Customs MCQ Test, Chapter Wise MCQ, Calcium Notes">
+    <meta name="author" content="Calcium Notes Team">
+
+    <link rel="stylesheet" href="../eidt.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YYJ8R39EXM"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-YYJ8R39EXM');
+    </script>
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7657462226177124"
+        crossorigin="anonymous"></script>
+
+    <style>
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            padding: 24px 20px 60px 20px;
+            box-sizing: border-box;
+        }
+
+        .mcq-gate-wrapper {
+            max-width: 960px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .back-nav {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: #2563eb;
+            font-weight: 600;
+            font-size: 14.5px;
+            margin-bottom: 20px;
+            transition: color 0.2s ease;
+        }
+
+        .back-nav:hover {
+            color: #1d4ed8;
+            text-decoration: underline;
+        }
+
+        .hero-banner {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            border-radius: 18px;
+            padding: 30px 28px;
+            color: #ffffff;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+        }
+
+        .hero-banner h1 {
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 0 10px 0;
+            line-height: 1.3;
+        }
+
+        .hero-banner p {
+            font-size: 15px;
+            color: #dbeafe;
+            margin: 0 0 18px 0;
+            line-height: 1.6;
+            max-width: 820px;
+        }
+
+        .specs-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding-top: 16px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .spec-pill {
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            border-radius: 10px;
+            padding: 8px 14px;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .custom-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 28px 32px;
+            border: 1px solid #dbe4ee;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+            margin-bottom: 25px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+            gap: 10px;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 10px;
+        }
+
+        .section-title {
+            color: #2563eb;
+            font-size: 19px;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .section-subtext {
+            font-size: 14px;
+            color: #64748b;
+            margin-bottom: 16px;
+            line-height: 1.5;
+        }
+
+        .toolbar-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+        }
+
+        .filter-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .filter-pill {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 999px;
+            padding: 6px 13px;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #334155;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .filter-pill:hover {
+            background: #eff6ff;
+            border-color: #93c5fd;
+        }
+
+        .filter-pill.active {
+            background: #2563eb;
+            border-color: #2563eb;
+            color: #ffffff;
+        }
+
+        .action-pills {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .mini-btn {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 6px 12px;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #1e293b;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .mini-btn:hover {
+            background: #f1f5f9;
+        }
+
+        .selected-badge {
+            font-size: 13px;
+            font-weight: 700;
+            color: #1d4ed8;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            padding: 5px 12px;
+            border-radius: 999px;
+        }
+
+        .chapter-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 10px;
+            max-height: 440px;
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+
+        .chapter-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 11px 13px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            user-select: none;
+        }
+
+        .chapter-item:hover {
+            border-color: #93c5fd;
+            background: #f0f9ff;
+        }
+
+        .chapter-item.checked {
+            background: #eff6ff;
+            border-color: #2563eb;
+            box-shadow: 0 2px 6px rgba(37, 99, 235, 0.1);
+        }
+
+        .chapter-item input[type="checkbox"] {
+            margin-top: 3px;
+            width: 16px;
+            height: 16px;
+            accent-color: #2563eb;
+            flex-shrink: 0;
+            cursor: pointer;
+        }
+
+        .chap-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .chap-name {
+            font-size: 13.5px;
+            font-weight: 700;
+            color: #0f172a;
+            line-height: 1.35;
+        }
+
+        .chap-meta {
+            font-size: 11.5px;
+            color: #64748b;
+            margin-top: 3px;
+        }
+
+        .instructions-list {
+            padding-left: 20px;
+            color: #475569;
+            font-size: 14px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .instructions-list li {
+            margin-bottom: 6px;
+        }
+
+        .start-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            margin-top: 10px;
+        }
+
+        .error-msg {
+            color: #dc2626;
+            font-size: 13.5px;
+            font-weight: 600;
+            display: none;
+        }
+
+        .start-btn {
+            background: #2563eb;
+            color: #ffffff;
+            border: none;
+            border-radius: 12px;
+            padding: 15px 30px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s ease, transform 0.15s ease;
+            box-shadow: 0 6px 18px rgba(37, 99, 235, 0.22);
+        }
+
+        .start-btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-1px);
+        }
+
+        @media (max-width: 600px) {
+            .custom-card {
+                padding: 20px 18px;
+            }
+
+            .hero-banner h1 {
+                font-size: 22px;
+            }
+
+            .chapter-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .start-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="mcq-gate-wrapper">
+        <a href="../eidt.html" class="back-nav">&larr; Back to IDT Exams</a>
+
+        <div class="hero-banner">
+            <h1>CA Final IDT &ndash; MCQs Only Exam</h1>
+            <p>
+                Focused objective-type practice across your chosen chapters of GST, Customs &amp; Foreign Trade Policy.
+                23 MCQs for 30 Marks (16 &times; 1 Mark + 7 &times; 2 Marks) with instant evaluation and statutory explanations.
+            </p>
+            <div class="specs-strip">
+                <div class="spec-pill">&#127919; 30 Marks</div>
+                <div class="spec-pill">&#128221; 23 MCQs (16&times;1M + 7&times;2M)</div>
+                <div class="spec-pill">&#9201; 40 Minutes</div>
+                <div class="spec-pill">&#128218; Select Any Chapters</div>
+            </div>
+        </div>
+
+        <div class="custom-card">
+            <div class="section-header">
+                <h2 class="section-title">1. Select Chapters</h2>
+                <span class="selected-badge" id="selected-count-badge">0 of 32 chapters selected</span>
+            </div>
+            <p class="section-subtext">
+                Choose as many chapters as you want (from 1 chapter up to all 32 chapters). The 23 MCQs will be drawn
+                from your selected chapters.
+            </p>
+
+            <div class="toolbar-row">
+                <div class="filter-pills" id="module-filters">
+                    <button type="button" class="filter-pill active" data-filter="all">All (32)</button>
+                    <button type="button" class="filter-pill" data-filter="Module 1">Module 1 &bull; GST</button>
+                    <button type="button" class="filter-pill" data-filter="Module 2">Module 2 &bull; GST</button>
+                    <button type="button" class="filter-pill" data-filter="Module 3">Module 3 &bull; GST</button>
+                    <button type="button" class="filter-pill" data-filter="Module 4">Module 4 &bull; Customs &amp;
+                        FTP</button>
+                    <button type="button" class="filter-pill" data-filter="core">Core High-Weightage</button>
+                </div>
+                <div class="action-pills">
+                    <button type="button" class="mini-btn" id="select-visible-btn">Select Visible</button>
+                    <button type="button" class="mini-btn" id="clear-all-btn">Clear All</button>
+                </div>
+            </div>
+
+            <div class="chapter-grid" id="chapter-grid"></div>
+        </div>
+
+        <div class="custom-card">
+            <div class="section-header">
+                <h2 class="section-title">2. Exam Instructions</h2>
+            </div>
+            <ul class="instructions-list">
+                <li><strong>Total Questions &amp; Marks:</strong> 23 Multiple Choice Questions for <strong>30 Marks</strong> (16 &times; 1 Mark = 16 Marks; 7 &times; 2 Marks = 14 Marks).</li>
+                <li><strong>Time Allowed:</strong> 40 Minutes. The exam auto-submits when the timer reaches zero.</li>
+                <li><strong>Chapter Scope:</strong> Questions are filtered to your selected chapters.</li>
+                <li><strong>Review &amp; Explanations:</strong> After submitting, you will see your score out of 30 Marks,
+                    chapter-wise breakdown, and detailed statutory explanations.</li>
+            </ul>
+
+            <div class="start-bar">
+                <div class="error-msg" id="selection-error">Please select at least 1 chapter to start the MCQ exam.
+                </div>
+                <button type="button" class="start-btn" id="start-mcq-exam-btn">Start 40-Min MCQ Exam &rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../idt-review.js?v=20261215"></script>
+    <script>
+        (function () {
+            const catalog = (typeof IDT_CHAPTER_CATALOG !== 'undefined') ? IDT_CHAPTER_CATALOG : [];
+            const selectedIds = new Set();
+            let currentFilter = 'all';
+
+            const gridEl = document.getElementById('chapter-grid');
+            const badgeEl = document.getElementById('selected-count-badge');
+            const errorEl = document.getElementById('selection-error');
+
+            // Restore previous selection or default to all chapters
+            try {
+                const saved = localStorage.getItem('idt_130317_chapters');
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    if (Array.isArray(parsed) && parsed.length > 0) {
+                        parsed.forEach(id => selectedIds.add(id));
+                    }
+                }
+            } catch (e) { }
+
+            if (selectedIds.size === 0) {
+                catalog.forEach(c => selectedIds.add(c.id));
+            }
+
+            function matchesFilter(ch) {
+                if (currentFilter === 'all') return true;
+                if (currentFilter === 'core') return !!ch.core;
+                return (ch.module || '').indexOf(currentFilter) === 0;
+            }
+
+            function updateBadge() {
+                badgeEl.textContent = `${selectedIds.size} of ${catalog.length} chapters selected`;
+                if (selectedIds.size > 0) {
+                    errorEl.style.display = 'none';
+                }
+            }
+
+            function renderGrid() {
+                const visible = catalog.filter(matchesFilter);
+                gridEl.innerHTML = visible.map(ch => {
+                    const isChecked = selectedIds.has(ch.id);
+                    return `
+                        <label class="chapter-item ${isChecked ? 'checked' : ''}" data-id="${ch.id}">
+                            <input type="checkbox" value="${ch.id}" ${isChecked ? 'checked' : ''}>
+                            <div class="chap-info">
+                                <div class="chap-name">Ch ${ch.num}: ${ch.name}</div>
+                                <div class="chap-meta">${ch.module} &bull; Weight: ${ch.weight}</div>
+                            </div>
+                        </label>
+                    `;
+                }).join('');
+
+                gridEl.querySelectorAll('.chapter-item').forEach(label => {
+                    const cb = label.querySelector('input[type="checkbox"]');
+                    cb.addEventListener('change', () => {
+                        const id = label.getAttribute('data-id');
+                        if (cb.checked) {
+                            selectedIds.add(id);
+                            label.classList.add('checked');
+                        } else {
+                            selectedIds.delete(id);
+                            label.classList.remove('checked');
+                        }
+                        updateBadge();
+                    });
+                });
+
+                updateBadge();
+            }
+
+            document.querySelectorAll('#module-filters .filter-pill').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('#module-filters .filter-pill').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    currentFilter = btn.getAttribute('data-filter');
+                    renderGrid();
+                });
+            });
+
+            document.getElementById('select-visible-btn').addEventListener('click', () => {
+                catalog.filter(matchesFilter).forEach(ch => selectedIds.add(ch.id));
+                renderGrid();
+            });
+
+            document.getElementById('clear-all-btn').addEventListener('click', () => {
+                selectedIds.clear();
+                renderGrid();
+            });
+
+            document.getElementById('start-mcq-exam-btn').addEventListener('click', () => {
+                if (selectedIds.size === 0) {
+                    errorEl.style.display = 'block';
+                    return;
+                }
+                const orderedIds = catalog.filter(c => selectedIds.has(c.id)).map(c => c.id);
+                try {
+                    localStorage.setItem('idt_130317_chapters', JSON.stringify(orderedIds));
+                } catch (e) { }
+                const param = encodeURIComponent(orderedIds.join(','));
+                window.location.href = `./130317_1.html?chapters=${param}`;
+            });
+
+            renderGrid();
+        })();
+    </script>
+</body>
+
+</html>
