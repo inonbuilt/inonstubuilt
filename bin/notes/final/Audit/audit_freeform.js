@@ -1881,3 +1881,356 @@
         init();
     }
 })();
+
+
+/* ==================== UNIVERSAL LIVE CONTENT EDITOR (FULL & QUICK NOTES) ==================== */
+(function () {
+    if (window.__caLiveEditorLoaded) return;
+    window.__caLiveEditorLoaded = true;
+
+    var STORAGE_KEY = 'calcium_live_edit_v1::' + (window.location.pathname || 'page');
+    var editActive = false;
+    var saveTimer = null;
+
+    function isQuickMode() {
+        return !!document.getElementById('ffWorld');
+    }
+
+    function getEditableTargets() {
+        if (isQuickMode()) {
+            return Array.prototype.slice.call(document.querySelectorAll('.ff-chart-node .ff-node-body'));
+        }
+        return Array.prototype.slice.call(document.querySelectorAll('.book-page'));
+    }
+
+    function saveEdits() {
+        try {
+            var data = {};
+            if (isQuickMode()) {
+                var nodes = Array.prototype.slice.call(document.querySelectorAll('.ff-chart-node'));
+                nodes.forEach(function (n, idx) {
+                    var key = n.id || ('node-' + idx);
+                    var body = n.querySelector('.ff-node-body');
+                    if (body) data[key] = body.innerHTML;
+                });
+            } else {
+                var pages = Array.prototype.slice.call(document.querySelectorAll('.book-page'));
+                pages.forEach(function (p, idx) {
+                    var key = p.id || ('page-' + idx);
+                    data[key] = p.innerHTML;
+                });
+            }
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+            var status = document.getElementById('caEditSaveBadge');
+            if (status) {
+                status.textContent = 'Saved';
+                setTimeout(function () { if (status) status.textContent = 'Editing ON'; }, 1200);
+            }
+        } catch (e) {}
+    }
+
+    function scheduleSave() {
+        clearTimeout(saveTimer);
+        saveTimer = setTimeout(saveEdits, 400);
+    }
+
+    function restoreEdits() {
+        try {
+            var raw = localStorage.getItem(STORAGE_KEY);
+            if (!raw) return;
+            var data = JSON.parse(raw);
+            if (!data || typeof data !== 'object') return;
+            if (isQuickMode()) {
+                var nodes = Array.prototype.slice.call(document.querySelectorAll('.ff-chart-node'));
+                nodes.forEach(function (n, idx) {
+                    var key = n.id || ('node-' + idx);
+                    var body = n.querySelector('.ff-node-body');
+                    if (body && typeof data[key] === 'string') body.innerHTML = data[key];
+                });
+            } else {
+                var pages = Array.prototype.slice.call(document.querySelectorAll('.book-page'));
+                pages.forEach(function (p, idx) {
+                    var key = p.id || ('page-' + idx);
+                    if (typeof data[key] === 'string') p.innerHTML = data[key];
+                });
+            }
+        } catch (e) {}
+    }
+
+    function injectEditorStyles() {
+        if (document.getElementById('caLiveEditStyles')) return;
+        var st = document.createElement('style');
+        st.id = 'caLiveEditStyles';
+        st.textContent = [
+            '#caLiveEditToggleBtn{position:fixed;right:20px;bottom:20px;z-index:9999;background:#1e3a8a;color:#fff;border:none;border-radius:999px;padding:10px 18px;font:700 13px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;box-shadow:0 6px 20px rgba(30,58,138,0.35);cursor:pointer;display:flex;align-items:center;gap:6px;}',
+            '#caLiveEditToggleBtn.active{background:#047857;}',
+            '#caLiveEditBar{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:10000;background:#0f172a;color:#f8fafc;border:1px solid #334155;border-radius:12px;padding:7px 10px;display:none;flex-wrap:wrap;align-items:center;gap:5px;box-shadow:0 10px 30px rgba(0,0,0,0.35);max-width:95vw;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;}',
+            '#caLiveEditBar.open{display:flex;}',
+            '#caLiveEditBar button{background:#1e293b;color:#f8fafc;border:1px solid #475569;border-radius:6px;padding:5px 9px;font-size:12px;font-weight:600;cursor:pointer;}',
+            '#caLiveEditBar button:hover{background:#334155;}',
+            '#caLiveEditBar .ca-ed-sep{width:1px;height:20px;background:#475569;margin:0 2px;}',
+            '#caLiveEditBar .ca-ed-danger{background:#7f1d1d;border-color:#b91c1c;}',
+            '#caLiveEditBar .ca-ed-done{background:#059669;border-color:#10b981;}',
+            '#caEditSaveBadge{font-size:11px;font-weight:700;color:#6ee7b7;padding:0 6px;}',
+            '[data-ca-editing="1"]{outline:2px dashed #3b82f6 !important;outline-offset:4px;cursor:text !important;}',
+            '.ca-custom-chart{margin:14px 0;padding:12px;background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:10px;}.ca-chart-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;}.ca-chart-box{min-width:130px;flex:1 1 130px;max-width:220px;background:#eff6ff;border:1.5px solid #2563eb;border-radius:8px;padding:8px 10px;text-align:center;}.ca-chart-box-title{font-weight:700;color:#1e3a8a;font-size:13px;margin-bottom:4px;}.ca-chart-box-sub{font-size:12px;color:#334155;}.ca-chart-arrow{font-size:20px;font-weight:700;color:#2563eb;}.ca-chart-root{max-width:280px;margin:0 auto 10px auto;background:#1e3a8a;color:#fff;border-radius:8px;padding:8px 14px;text-align:center;font-weight:700;font-size:13.5px;}.ca-chart-stem{width:2px;height:16px;background:#2563eb;margin:0 auto 6px auto;}'
+        ].join('\n');
+        document.head.appendChild(st);
+    }
+
+    function findParentTag(node, tagNames) {
+        var cur = node && node.nodeType === 3 ? node.parentElement : node;
+        while (cur && cur !== document.body) {
+            if (tagNames.indexOf(cur.tagName) !== -1) return cur;
+            cur = cur.parentElement;
+        }
+        return null;
+    }
+
+    function insertHtmlAtCursor(html) {
+        var sel = window.getSelection();
+        if (!sel || !sel.rangeCount) return;
+        var range = sel.getRangeAt(0);
+        var host = findParentTag(range.startContainer, ['DIV', 'SECTION', 'ARTICLE']);
+        if (!host) return;
+        range.deleteContents();
+        var temp = document.createElement('div');
+        temp.innerHTML = html;
+        var frag = document.createDocumentFragment();
+        var lastNode = null;
+        while (temp.firstChild) {
+            lastNode = frag.appendChild(temp.firstChild);
+        }
+        range.insertNode(frag);
+        if (lastNode) {
+            range.setStartAfter(lastNode);
+            range.collapse(true);
+            sel.removeAllRanges();
+            sel.addRange(range);
+        }
+        scheduleSave();
+    }
+
+    function insertCustomChart() {
+        var tStr = window.prompt('Chart style:\n1 = Step-by-Step Flowchart (A -> B -> C)\n2 = Top-Down Tree (Root -> Branches)\n3 = Two-Side Comparison (Left <-> Right)', '1');
+        if (!tStr) return;
+        var kind = parseInt(tStr, 10) || 1;
+        var html = '';
+        if (kind === 2) {
+            var nStr = window.prompt('How many branch boxes? (2 to 5)', '3');
+            var n = Math.max(2, Math.min(5, parseInt(nStr, 10) || 3));
+            html = '<div class="ca-custom-chart"><div class="ca-chart-root">Main Topic / Section</div><div class="ca-chart-stem"></div><div class="ca-chart-row">';
+            for (var i = 1; i <= n; i++) {
+                html += '<div class="ca-chart-box"><div class="ca-chart-box-title">Branch ' + i + '</div><div class="ca-chart-box-sub">Click to edit details</div></div>';
+            }
+            html += '</div></div><p><br></p>';
+        } else if (kind === 3) {
+            html = '<div class="ca-custom-chart"><div class="ca-chart-row">' +
+                '<div class="ca-chart-box" style="max-width:300px;"><div class="ca-chart-box-title">Concept / Rule A</div><div class="ca-chart-box-sub">Click to edit points</div></div>' +
+                '<span class="ca-chart-arrow">&harr;</span>' +
+                '<div class="ca-chart-box" style="max-width:300px;background:#ecfdf5;border-color:#059669;"><div class="ca-chart-box-title" style="color:#065f46;">Concept / Rule B</div><div class="ca-chart-box-sub">Click to edit points</div></div>' +
+                '</div></div><p><br></p>';
+        } else {
+            var sStr = window.prompt('How many steps in flowchart? (2 to 6)', '3');
+            var s = Math.max(2, Math.min(6, parseInt(sStr, 10) || 3));
+            html = '<div class="ca-custom-chart"><div class="ca-chart-row">';
+            for (var j = 1; j <= s; j++) {
+                if (j > 1) html += '<span class="ca-chart-arrow">&rarr;</span>';
+                html += '<div class="ca-chart-box"><div class="ca-chart-box-title">Step ' + j + '</div><div class="ca-chart-box-sub">Click to edit step</div></div>';
+            }
+            html += '</div></div><p><br></p>';
+        }
+        insertHtmlAtCursor(html);
+    }
+    function insertCustomTable() {
+        var rStr = window.prompt('Number of rows (including header):', '3');
+        if (!rStr) return;
+        var cStr = window.prompt('Number of columns:', '2');
+        if (!cStr) return;
+        var rows = Math.max(1, Math.min(20, parseInt(rStr, 10) || 3));
+        var cols = Math.max(1, Math.min(10, parseInt(cStr, 10) || 2));
+        var cls = isQuickMode() ? 'styled-table' : 'book-table';
+        var html = '<table class="' + cls + '"><thead><tr>';
+        for (var c = 0; c < cols; c++) html += '<th>Heading ' + (c + 1) + '</th>';
+        html += '</tr></thead><tbody>';
+        for (var r = 1; r < rows; r++) {
+            html += '<tr>';
+            for (var c2 = 0; c2 < cols; c2++) html += '<td>Enter text</td>';
+            html += '</tr>';
+        }
+        html += '</tbody></table><p><br></p>';
+        insertHtmlAtCursor(html);
+    }
+
+    function addTableRow() {
+        var sel = window.getSelection();
+        if (!sel || !sel.rangeCount) return;
+        var tr = findParentTag(sel.getRangeAt(0).startContainer, ['TR']);
+        var tbl = findParentTag(sel.getRangeAt(0).startContainer, ['TABLE']);
+        if (!tbl) { window.alert('Place your cursor inside a table first.'); return; }
+        var colCount = (tr ? tr.children.length : (tbl.rows[0] ? tbl.rows[0].cells.length : 2));
+        var newTr = document.createElement('tr');
+        for (var i = 0; i < colCount; i++) {
+            var td = document.createElement('td');
+            td.textContent = 'New cell';
+            newTr.appendChild(td);
+        }
+        if (tr && tr.parentElement) tr.parentElement.insertBefore(newTr, tr.nextSibling);
+        else (tbl.tBodies[0] || tbl).appendChild(newTr);
+        scheduleSave();
+    }
+
+    function addTableCol() {
+        var sel = window.getSelection();
+        if (!sel || !sel.rangeCount) return;
+        var tbl = findParentTag(sel.getRangeAt(0).startContainer, ['TABLE']);
+        if (!tbl) { window.alert('Place your cursor inside a table first.'); return; }
+        Array.prototype.slice.call(tbl.rows).forEach(function (row, idx) {
+            var cell = document.createElement(idx === 0 && row.parentElement.tagName === 'THEAD' ? 'th' : 'td');
+            cell.textContent = idx === 0 ? 'Column' : 'Cell';
+            row.appendChild(cell);
+        });
+        scheduleSave();
+    }
+
+    function deleteTableRow() {
+        var sel = window.getSelection();
+        if (!sel || !sel.rangeCount) return;
+        var tr = findParentTag(sel.getRangeAt(0).startContainer, ['TR']);
+        if (!tr) { window.alert('Place your cursor inside a table row to delete.'); return; }
+        tr.remove();
+        scheduleSave();
+    }
+
+    function colorSelection(cls) {
+        var sel = window.getSelection();
+        if (!sel || sel.isCollapsed) { window.alert('Select some text first.'); return; }
+        var range = sel.getRangeAt(0);
+        var span = document.createElement('span');
+        span.className = cls;
+        try {
+            range.surroundContents(span);
+        } catch (e) {
+            span.textContent = sel.toString();
+            range.deleteContents();
+            range.insertNode(span);
+        }
+        scheduleSave();
+    }
+
+    function deleteCurrentBlock() {
+        var sel = window.getSelection();
+        if (!sel || !sel.rangeCount) return;
+        var blk = findParentTag(sel.getRangeAt(0).startContainer, ['TABLE', 'P', 'UL', 'OL', 'H2', 'H3', 'H4', 'DIV']);
+        if (!blk || blk.classList.contains('book-page') || blk.classList.contains('ff-node-body')) {
+            window.alert('Place your cursor inside a paragraph, list, heading, or table to delete it.');
+            return;
+        }
+        if (blk.tagName === 'TABLE' && !window.confirm('Delete this entire table?')) return;
+        blk.remove();
+        scheduleSave();
+    }
+
+    function toggleEditMode(forceState) {
+        editActive = (typeof forceState === 'boolean') ? forceState : !editActive;
+        var targets = getEditableTargets();
+        targets.forEach(function (el) {
+            el.contentEditable = editActive ? 'true' : 'false';
+            el.setAttribute('data-ca-editing', editActive ? '1' : '0');
+        });
+        var btn = document.getElementById('caLiveEditToggleBtn');
+        var bar = document.getElementById('caLiveEditBar');
+        if (btn) {
+            btn.classList.toggle('active', editActive);
+            btn.innerHTML = editActive ? '&#10003; Editing ON' : '&#9998; Edit Content';
+        }
+        if (bar) bar.classList.toggle('open', editActive);
+        if (!editActive) saveEdits();
+    }
+
+    function buildUI() {
+        injectEditorStyles();
+        if (document.getElementById('caLiveEditToggleBtn')) return;
+
+        var btn = document.createElement('button');
+        btn.id = 'caLiveEditToggleBtn';
+        btn.type = 'button';
+        btn.innerHTML = '&#9998; Edit Content';
+        btn.title = 'Edit text, delete sections, add tables or color words (auto-saved in browser)';
+        btn.onclick = function () { toggleEditMode(); };
+        document.body.appendChild(btn);
+
+        var bar = document.createElement('div');
+        bar.id = 'caLiveEditBar';
+        bar.innerHTML = [
+            '<span id="caEditSaveBadge">Editing ON</span>',
+            '<span class="ca-ed-sep"></span>',
+            '<button type="button" data-cmd="bold" title="Bold"><b>B</b></button>',
+            '<button type="button" data-cmd="italic" title="Italic"><i>I</i></button>',
+            '<button type="button" data-cmd="insertUnorderedList" title="Bullet List">&bull; List</button>',
+            '<button type="button" data-act="h3" title="Add Subheading">+ Heading</button>',
+            '<span class="ca-ed-sep"></span>',
+            '<button type="button" data-act="table" title="Insert Table">+ Table</button>',
+            '<button type="button" data-act="chart" title="Insert Editable Flowchart / Diagram">+ Chart</button>',
+            '<button type="button" data-act="row" title="Add Row to Table">+ Row</button>',
+            '<button type="button" data-act="col" title="Add Column to Table">+ Col</button>',
+            '<button type="button" data-act="delrow" title="Delete Current Row">- Row</button>',
+            '<span class="ca-ed-sep"></span>',
+            '<button type="button" data-kw="kw-red" style="color:#fca5a5;">Red</button>',
+            '<button type="button" data-kw="kw-blue" style="color:#93c5fd;">Blue</button>',
+            '<button type="button" data-kw="kw-green" style="color:#6ee7b7;">Green</button>',
+            '<button type="button" data-kw="kw-purple" style="color:#c4b5fd;">Purple</button>',
+            '<span class="ca-ed-sep"></span>',
+            '<button type="button" data-act="delblock" class="ca-ed-danger" title="Delete current paragraph/list/table">Del Block</button>',
+            '<button type="button" data-act="reset" class="ca-ed-danger" title="Restore original notes">Reset</button>',
+            '<button type="button" data-act="done" class="ca-ed-done">Done</button>'
+        ].join('');
+        document.body.appendChild(bar);
+
+        bar.addEventListener('mousedown', function (e) { e.preventDefault(); });
+        bar.addEventListener('click', function (e) {
+            var b = e.target.closest('button');
+            if (!b) return;
+            var cmd = b.getAttribute('data-cmd');
+            var act = b.getAttribute('data-act');
+            var kw = b.getAttribute('data-kw');
+            if (cmd) { document.execCommand(cmd, false, null); scheduleSave(); return; }
+            if (kw) { colorSelection(isQuickMode() ? kw.replace('kw-', 'k-') : kw); return; }
+            if (act === 'h3') insertHtmlAtCursor('<h3>New Heading</h3>');
+            else if (act === 'table') insertCustomTable();
+            else if (act === 'chart') insertCustomChart();
+            else if (act === 'row') addTableRow();
+            else if (act === 'col') addTableCol();
+            else if (act === 'delrow') deleteTableRow();
+            else if (act === 'delblock') deleteCurrentBlock();
+            else if (act === 'reset') {
+                if (window.confirm('Reset all custom edits on this chapter back to original?')) {
+                    localStorage.removeItem(STORAGE_KEY);
+                    window.location.reload();
+                }
+            } else if (act === 'done') toggleEditMode(false);
+        });
+
+        document.addEventListener('input', function (e) {
+            if (editActive && e.target && e.target.getAttribute && e.target.getAttribute('data-ca-editing') === '1') {
+                scheduleSave();
+            }
+        });
+
+        // Prevent canvas pan/drag in Quick Mode while typing/selecting inside an editable card
+        ['pointerdown', 'mousedown'].forEach(function (evt) {
+            document.addEventListener(evt, function (e) {
+                if (editActive && e.target && e.target.closest && e.target.closest('[data-ca-editing="1"]')) {
+                    e.stopPropagation();
+                }
+            }, true);
+        });
+    }
+
+    window.addEventListener('load', function () {
+        setTimeout(function () {
+            restoreEdits();
+            buildUI();
+        }, 120);
+    });
+})();
