@@ -402,30 +402,56 @@
             startY = (parseFloat(banner.style.top) || 320) + banner.offsetHeight + 68;
         }
 
-        // Balance columns using shortest-column-first placement so tall tables (like CARO 21 clauses) never overlap!
-        var colY = [];
-        for (var c = 0; c < cols; c++) colY.push(startY);
+        var isSeqFlow = document.body && document.body.getAttribute('data-sequential-flow') === '1';
 
-        nodes.forEach(function (n) {
-            n.style.width = colW + 'px';
-            var h = n.offsetHeight || 360;
-            // pick shortest column
-            var bestCol = 0;
-            for (var c2 = 1; c2 < cols; c2++) {
-                if (colY[c2] < colY[bestCol]) bestCol = c2;
+        if (isSeqFlow) {
+            // Strict number-wise row-by-row grid (01 -> 02 -> 03, then next row)
+            var rowY = startY;
+            for (var r = 0; r < nodes.length; r += cols) {
+                var rowMaxH = 0;
+                for (var c = 0; c < cols && (r + c) < nodes.length; c++) {
+                    var n = nodes[r + c];
+                    n.style.width = colW + 'px';
+                    var h = n.offsetHeight || 360;
+                    if (h > rowMaxH) rowMaxH = h;
+                    var x = marginX + c * (colW + gapX);
+                    var y = rowY;
+                    if (!forceReset && state.nodePos[n.id]) {
+                        n.style.left = state.nodePos[n.id].x + 'px';
+                        n.style.top = state.nodePos[n.id].y + 'px';
+                    } else {
+                        n.style.left = Math.round(x) + 'px';
+                        n.style.top = Math.round(y) + 'px';
+                    }
+                }
+                rowY += rowMaxH + gapY + 14;
             }
-            var x = marginX + bestCol * (colW + gapX);
-            var y = colY[bestCol];
-            colY[bestCol] += h + gapY;
+        } else {
+            // Balance columns using shortest-column-first placement so tall tables (like CARO 21 clauses) never overlap!
+            var colY = [];
+            for (var c = 0; c < cols; c++) colY.push(startY);
 
-            if (!forceReset && state.nodePos[n.id]) {
-                n.style.left = state.nodePos[n.id].x + 'px';
-                n.style.top = state.nodePos[n.id].y + 'px';
-            } else {
-                n.style.left = Math.round(x) + 'px';
-                n.style.top = Math.round(y) + 'px';
-            }
-        });
+            nodes.forEach(function (n) {
+                n.style.width = colW + 'px';
+                var h = n.offsetHeight || 360;
+                // pick shortest column
+                var bestCol = 0;
+                for (var c2 = 1; c2 < cols; c2++) {
+                    if (colY[c2] < colY[bestCol]) bestCol = c2;
+                }
+                var x = marginX + bestCol * (colW + gapX);
+                var y = colY[bestCol];
+                colY[bestCol] += h + gapY;
+
+                if (!forceReset && state.nodePos[n.id]) {
+                    n.style.left = state.nodePos[n.id].x + 'px';
+                    n.style.top = state.nodePos[n.id].y + 'px';
+                } else {
+                    n.style.left = Math.round(x) + 'px';
+                    n.style.top = Math.round(y) + 'px';
+                }
+            });
+        }
 
         updateWorldBounds();
         drawConnectors();
@@ -482,21 +508,56 @@
 
         var parts = ['<defs><marker id="ffArrowHead" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M1,1 L8,4.5 L1,8 Z" fill="#3b82f6"/></marker></defs>'];
 
-        if (banner) {
-            parts.push('<path d="M ' + rb.botX + ' ' + rb.botY + ' L ' + bb.topX + ' ' + bb.topY + '" stroke="#1d4ed8" stroke-width="3.5" fill="none" marker-end="url(#ffArrowHead)"/>');
-        }
+        var isSeqFlow = document.body && document.body.getAttribute('data-sequential-flow') === '1';
 
-        nodes.forEach(function (n, idx) {
-            var nb = boxCenter(n);
-            var col = colors[idx % colors.length];
-            var srcX = bb.botX;
-            var srcY = bb.botY;
-            var midY = srcY + (nb.topY - srcY) * 0.55;
-            var d = 'M ' + srcX + ' ' + srcY + ' C ' + srcX + ' ' + midY + ', ' + nb.topX + ' ' + midY + ', ' + nb.topX + ' ' + (nb.topY - 4);
-            parts.push('<path d="' + d + '" stroke="' + col + '" stroke-width="2.6" stroke-opacity="0.72" fill="none"/>');
-            parts.push('<circle cx="' + nb.topX + '" cy="' + (nb.topY - 2) + '" r="5" fill="' + col + '"/>');
-            parts.push('<circle cx="' + srcX + '" cy="' + srcY + '" r="4.5" fill="#1e3a8a"/>');
-        });
+        if (isSeqFlow) {
+            if (banner) {
+                parts.push('<path d="M ' + rb.botX + ' ' + rb.botY + ' L ' + bb.topX + ' ' + bb.topY + '" stroke="#1d4ed8" stroke-width="3" fill="none" marker-end="url(#ffArrowHead)"/>');
+            }
+            if (nodes.length > 0) {
+                var n0 = boxCenter(nodes[0]);
+                var startEl = banner ? bb : rb;
+                var midY0 = startEl.botY + (n0.topY - startEl.botY) * 0.5;
+                parts.push('<path d="M ' + startEl.botX + ' ' + startEl.botY + ' L ' + startEl.botX + ' ' + midY0 + ' L ' + n0.topX + ' ' + midY0 + ' L ' + n0.topX + ' ' + (n0.topY - 6) + '" stroke="#2563eb" stroke-width="2.6" fill="none" marker-end="url(#ffArrowHead)"/>');
+            }
+            for (var i = 0; i < nodes.length - 1; i++) {
+                var aEl = nodes[i], bEl = nodes[i + 1];
+                var ax = parseFloat(aEl.style.left) || 0, ay = parseFloat(aEl.style.top) || 0;
+                var aw = aEl.offsetWidth, ah = aEl.offsetHeight;
+                var bx = parseFloat(bEl.style.left) || 0, by = parseFloat(bEl.style.top) || 0;
+                var bw = bEl.offsetWidth, bh = bEl.offsetHeight;
+                var col = colors[i % colors.length];
+                // Same row (next card is to the right)
+                if (bx > ax + aw * 0.5 && Math.abs(by - ay) < 120) {
+                    var yMid = Math.round(ay + Math.min(ah, bh) * 0.35);
+                    parts.push('<path d="M ' + (ax + aw) + ' ' + yMid + ' L ' + (bx - 6) + ' ' + yMid + '" stroke="' + col + '" stroke-width="2.6" fill="none" marker-end="url(#ffArrowHead)"/>');
+                } else {
+                    // Row wrap: route cleanly through the gap between rows
+                    var startX = Math.round(ax + aw / 2);
+                    var startY = Math.round(ay + ah);
+                    var endX = Math.round(bx + bw / 2);
+                    var endY = Math.round(by - 6);
+                    var channelY = Math.round(startY + Math.max(24, (by - startY) * 0.5));
+                    parts.push('<path d="M ' + startX + ' ' + startY + ' L ' + startX + ' ' + channelY + ' L ' + endX + ' ' + channelY + ' L ' + endX + ' ' + endY + '" stroke="' + col + '" stroke-width="2.6" fill="none" marker-end="url(#ffArrowHead)"/>');
+                }
+            }
+        } else {
+            if (banner) {
+                parts.push('<path d="M ' + rb.botX + ' ' + rb.botY + ' L ' + bb.topX + ' ' + bb.topY + '" stroke="#1d4ed8" stroke-width="3.5" fill="none" marker-end="url(#ffArrowHead)"/>');
+            }
+
+            nodes.forEach(function (n, idx) {
+                var nb = boxCenter(n);
+                var col = colors[idx % colors.length];
+                var srcX = bb.botX;
+                var srcY = bb.botY;
+                var midY = srcY + (nb.topY - srcY) * 0.55;
+                var d = 'M ' + srcX + ' ' + srcY + ' C ' + srcX + ' ' + midY + ', ' + nb.topX + ' ' + midY + ', ' + nb.topX + ' ' + (nb.topY - 4);
+                parts.push('<path d="' + d + '" stroke="' + col + '" stroke-width="2.6" stroke-opacity="0.72" fill="none"/>');
+                parts.push('<circle cx="' + nb.topX + '" cy="' + (nb.topY - 2) + '" r="5" fill="' + col + '"/>');
+                parts.push('<circle cx="' + srcX + '" cy="' + srcY + '" r="4.5" fill="#1e3a8a"/>');
+            });
+        }
 
         svg.innerHTML = parts.join('');
         renderMinimap();
