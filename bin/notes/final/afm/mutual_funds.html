@@ -1,280 +1,2639 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Primary SEO Meta Tags -->
-    <title>Chapter 8: Mutual Funds - Quick Revision Notes &amp; Formulas Cheat Sheet | CA Final AFM | Calcium Notes | Freeform Chart</title>
-    <meta name="title" content="Chapter 8: Mutual Funds - Quick Revision Notes &amp; Formulas Cheat Sheet | CA Final AFM | Calcium Notes">
-    <meta name="description" content="Fast-track exam revision cheat sheet for CA Final AFM Chapter 8: Mutual Funds. Covers NAV, Holding Period &amp; Annualized Returns, Dividend Reinvestment, Dividend Equalization, Entry/Exit Load, Sharpe, Treynor, Jensen Alpha &amp; Tracking Error.">
-    <meta name="keywords" content="Mutual Funds, CA Final AFM Chapter 8, AFM Quick Revision Notes, NAV Formula, Holding Period Return, Dividend Reinvestment, Dividend Equalization, Sharpe Ratio, Treynor Ratio, Jensen Alpha, Tracking Error, Calcium Notes">
+    <title>Chapter 8: Mutual Funds &ndash; CA Final AFM Full Notes | Calcium Notes</title>
+    <meta name="title" content="Chapter 8: Mutual Funds &ndash; CA Final AFM Full Notes | Calcium Notes">
+    <meta name="description" content="Complete CA Final AFM Chapter 8 Mutual Funds full notes: MF vs Individual Return, Opportunity Cost, HPR vs Annualized Return, Close-Ended Schemes, Dividend Payout vs Reinvestment, Closing Units, Taxation, Effective Yield, Front-End & Back-End Load, NAV Computation, Cash Balance, Dividend Equalization, Expense Ratio, Sharpe, Treynor, Jensen's Alpha & Tracking Error.">
+    <meta name="keywords" content="CA Final AFM, Mutual Funds, NAV Computation, Dividend Equalization, Expense Ratio, Sharpe Ratio, Treynor Ratio, Jensen Alpha, Tracking Error, Dividend Reinvestment, Calcium Notes">
     <meta name="author" content="Calcium Notes">
-    <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/afm/mutual_funds.html">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://www.calciumnotes.com/bin/notes/final/afm/mutual_funds_full.html">
 
     <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:type" content="article">
-    <meta property="og:url" content="https://www.calciumnotes.com/bin/notes/final/afm/mutual_funds.html">
-    <meta property="og:title" content="Chapter 8: Mutual Funds - Quick Revision Notes | CA Final AFM | Calcium Notes">
-    <meta property="og:description" content="Interactive Freeform Chart for CA Final AFM Chapter 8: NAV, Returns, Dividend Reinvestment, Equalization, Sharpe/Treynor/Jensen &amp; Tracking Error.">
+    <meta property="og:url" content="https://www.calciumnotes.com/bin/notes/final/afm/mutual_funds_full.html">
+    <meta property="og:title" content="Chapter 8: Mutual Funds | CA Final AFM Full Notes | Calcium Notes">
+    <meta property="og:description" content="Complete CA Final AFM Chapter 8 Mutual Funds study notes with worked examples, tables, and exam formulas.">
     <meta property="og:image" content="https://www.calciumnotes.com/og-image.png">
     <meta property="og:site_name" content="Calcium Notes">
     <meta property="og:locale" content="en_IN">
 
     <!-- Twitter / X Cards -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://www.calciumnotes.com/bin/notes/final/afm/mutual_funds.html">
-    <meta name="twitter:title" content="Chapter 8: Mutual Funds - Quick Revision Notes | CA Final AFM | Calcium Notes">
-    <meta name="twitter:description" content="Interactive Freeform Chart for CA Final AFM Chapter 8: NAV, Returns, Loads, Performance Ratios &amp; Tracking Error.">
+    <meta name="twitter:url" content="https://www.calciumnotes.com/bin/notes/final/afm/mutual_funds_full.html">
+    <meta name="twitter:title" content="Chapter 8: Mutual Funds | CA Final AFM Full Notes | Calcium Notes">
+    <meta name="twitter:description" content="Complete CA Final AFM Chapter 8 Mutual Funds study notes with worked examples, tables, and exam formulas.">
     <meta name="twitter:image" content="https://www.calciumnotes.com/og-image.png">
 
     <!-- Schema.org Educational & FAQ Structured Data -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "LearningResource",
-        "name": "CA Final AFM Chapter 8: Mutual Funds (Quick Revision)",
-        "description": "Fast-track exam revision cheat sheet for CA Final AFM Chapter 8: Mutual Funds.",
-        "learningResourceType": "Revision Cheat Sheet",
-        "educationalLevel": "CA Final",
-        "inLanguage": "en",
-        "isAccessibleForFree": true,
-        "author": { "@type": "Organization", "name": "Calcium Notes", "url": "https://www.calciumnotes.com" },
-        "publisher": {
-            "@type": "Organization",
-            "name": "Calcium Notes",
-            "url": "https://www.calciumnotes.com",
-            "logo": { "@type": "ImageObject", "url": "https://www.calciumnotes.com/fevicol.png" }
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LearningResource",
+          "name": "Chapter 8: Mutual Funds — CA Final AFM Full Notes",
+          "description": "Comprehensive CA Final AFM Chapter 8 notes covering Mutual Fund returns, NAV computation, dividend equalization, performance evaluation (Sharpe, Treynor, Jensen), and tracking error.",
+          "educationalLevel": "CA Final",
+          "learningResourceType": "Study Guide",
+          "inLanguage": "en-IN",
+          "isAccessibleForFree": true,
+          "author": { "@type": "Organization", "name": "Calcium Notes", "url": "https://www.calciumnotes.com" },
+          "isPartOf": { "@type": "Course", "name": "CA Final Paper 2: Advanced Financial Management (AFM)" }
         },
-        "isPartOf": {
-            "@type": "Course",
-            "name": "CA Final Advanced Financial Management (AFM)",
-            "url": "https://www.calciumnotes.com/bin/notes/notes/afmnotes.html"
-        }
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.calciumnotes.com" },
-            { "@type": "ListItem", "position": 2, "name": "CA Notes Portal", "item": "https://www.calciumnotes.com/bin/notes/notes.html" },
-            { "@type": "ListItem", "position": 3, "name": "AFM Notes Hub", "item": "https://www.calciumnotes.com/bin/notes/notes/afmnotes.html" },
-            { "@type": "ListItem", "position": 4, "name": "Chapter 8: Mutual Funds", "item": "https://www.calciumnotes.com/bin/notes/final/afm/mutual_funds.html" }
-        ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "How is Mutual Fund Holding Period Return (HPR) calculated?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "HPR = [(NAV_1 - NAV_0) + Dividend + Capital Gains Distributed] / NAV_0. For Dividend Reinvestment Plan, compute total units = Initial Units + Reinvested Units, then Ending Value = Total Units * NAV_1."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "What is the Breakeven Return (r2) needed to match a Direct Equity investment after MF expenses?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "r2 = [r1 / (1 - Initial Expense)] + Recurring Annual Expense %, where r1 is the investor's expected return."
-                }
-            }
-        ]
+            { "@type": "ListItem", "position": 2, "name": "CA Final AFM Full Notes", "item": "https://www.calciumnotes.com/bin/notes/notes/afmfullnotes.html" },
+            { "@type": "ListItem", "position": 3, "name": "Chapter 8: Mutual Funds", "item": "https://www.calciumnotes.com/bin/notes/final/afm/mutual_funds_full.html" }
+          ]
+        }
+      ]
     }
     </script>
 
     <link rel="icon" href="../../../../fevicol.png" type="image/png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:wght@400;700&family=Patrick+Hand&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="afm_freeform.css">
+    <meta name="theme-color" content="#0d47a1">
+
+    <!-- Google Analytics & AdSense -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YYJ8R39EXM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-YYJ8R39EXM');
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7657462226177124" crossorigin="anonymous"></script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
     <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
         onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '\\(', right: '\\)', display: false}, {left: '\\[', right: '\\]', display: true}]});"></script>
+    <link rel="stylesheet" href="../Audit/audit_book_preview.css">
+    <style>
+      .book-page .page-meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: #475569;
+        border-bottom: 2px solid #cbd5e1;
+        padding-bottom: 8px;
+        margin-bottom: 18px;
+        text-transform: uppercase;
+      }
+      .book-page h1 {
+        font-size: 24px;
+        font-weight: 800;
+        color: #0d47a1;
+        margin: 8px 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 2px solid #1e3a8a;
+      }
+      .book-page h2 {
+        font-size: 18.5px;
+        font-weight: 800;
+        color: #1e3a8a;
+        background: linear-gradient(90deg, #eff6ff 0%, rgba(239,246,255,0) 100%);
+        border-left: 4px solid #1e3a8a;
+        border-bottom: 1.5px solid #bfdbfe;
+        padding: 7px 12px;
+        margin: 20px 0 12px 0;
+        border-radius: 0 6px 6px 0;
+        line-height: 1.35;
+      }
+      .book-page h3 {
+        font-size: 16px;
+        font-weight: 700;
+        color: #0f172a;
+        margin: 14px 0 8px 0;
+      }
+      .book-page p {
+        margin: 6px 0 10px 0;
+        line-height: 1.6;
+      }
+      .book-page ul, .book-page ol {
+        margin: 6px 0 12px 22px;
+      }
+      .book-page li {
+        margin-bottom: 4px;
+        line-height: 1.55;
+      }
+      .book-page .formula-box {
+        background: #f8fafc;
+        border-left: 4px solid #1e3a8a;
+        border-radius: 0 6px 6px 0;
+        padding: 8px 14px;
+        margin: 8px 0 12px 0;
+        overflow-x: auto;
+      }
+      body.pv-theme-night .book-page .formula-box {
+        background: #1e293b;
+        border-left-color: #60a5fa;
+      }
+      .book-page code {
+        font-family: 'Consolas', 'Courier New', monospace;
+        font-size: 13.5px;
+        background: #f1f5f9;
+        color: #0f172a;
+        padding: 2px 6px;
+        border-radius: 4px;
+        border: 1px solid #cbd5e1;
+      }
+      .book-page table.book-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0 16px 0;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 13.5px;
+        line-height: 1.45;
+      }
+      .book-page table.book-table th,
+      .book-page table.book-table td {
+        border: 1px solid #cbd5e1;
+        padding: 8px 10px;
+        text-align: left;
+        vertical-align: top;
+      }
+      .book-page table.book-table th {
+        background: #eff6ff;
+        color: #1e3a8a;
+        font-weight: 700;
+      }
+      .book-page table.book-table tbody tr:nth-child(even) td {
+        background: #f8fafc;
+      }
+      .book-page table.book-table tbody tr:hover td {
+        background: rgba(219, 234, 254, 0.45);
+        transition: background 0.15s ease;
+      }
+      body.pv-theme-night .book-page .page-meta { color: #94a3b8; border-bottom-color: #334155; }
+      body.pv-theme-night .book-page h1 { color: #93c5fd; border-bottom-color: #3b82f6; }
+      body.pv-theme-night .book-page h2 { color: #93c5fd; background: rgba(30,58,138,0.28); border-left-color: #60a5fa; border-bottom-color: #1e40af; }
+      body.pv-theme-night .book-page h3 { color: #e2e8f0; }
+      body.pv-theme-night .book-page code { background: #1e293b; color: #e2e8f0; border-color: #334155; }
+      body.pv-theme-night .book-page table.book-table th { background: #1e293b; color: #93c5fd; border-color: #475569; }
+      body.pv-theme-night .book-page table.book-table td { border-color: #475569; }
+      body.pv-theme-night .book-page table.book-table tbody tr:nth-child(even) td { background: rgba(30,41,59,0.45); }
+      body.pv-theme-night .book-page table.book-table tbody tr:hover td { background: rgba(30,58,138,0.35); }
+      /* Charts Concept Book Styles */
+      .book-page .chart-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 12px 0 16px 0;
+        padding: 12px;
+        background: #f8fafc;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+      }
+      .book-page .chart-row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin: 6px 0;
+      }
+      .book-page .chart-col {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+      }
+      .book-page .box-root {
+        background: #fee2e2;
+        border: 1.5px solid #dc2626;
+        color: #7f1d1d;
+        padding: 8px 12px;
+        border-radius: 6px;
+        text-align: center;
+        font-weight: 700;
+        font-size: 13.5px;
+        max-width: 260px;
+      }
+      .book-page .box-mid {
+        background: #fef3c7;
+        border: 1.5px solid #d97706;
+        color: #78350f;
+        padding: 7px 10px;
+        border-radius: 6px;
+        text-align: center;
+        font-size: 13px;
+        max-width: 220px;
+      }
+      .book-page .box-leaf {
+        background: #dbeafe;
+        border: 1.5px solid #2563eb;
+        color: #1e3a8a;
+        padding: 7px 10px;
+        border-radius: 6px;
+        text-align: center;
+        font-size: 13px;
+        max-width: 240px;
+      }
+      .book-page .box-green {
+        background: #dcfce7;
+        border: 1.5px solid #16a34a;
+        color: #14532d;
+        padding: 7px 10px;
+        border-radius: 6px;
+        text-align: center;
+        font-size: 13px;
+        max-width: 240px;
+      }
+      .book-page .arrow-down, .book-page .arrow-right {
+        font-size: 1.15em;
+        color: #475569;
+        font-weight: 700;
+      }
+      .book-page .note {
+        background: #fefce8;
+        border-left: 4px solid #eab308;
+        padding: 8px 12px;
+        margin: 10px 0;
+        border-radius: 0 6px 6px 0;
+        font-size: 13.5px;
+      }
+      .book-page .formula {
+        font-family: "Times New Roman", serif;
+        font-style: italic;
+        background: #f1f5f9;
+        padding: 5px 10px;
+        border-radius: 4px;
+        border: 1px solid #cbd5e1;
+        display: inline-block;
+        margin: 4px 0;
+      }
+      .book-page ol[type="a"] {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 22px;
+        list-style-position: inside;
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 6px;
+        padding: 8px 14px;
+        margin: 8px 0 12px 0;
+      }
+      .book-page ol[type="a"] li {
+        margin-bottom: 0;
+        font-weight: 600;
+      }
+      body.pv-theme-night .book-page .chart-container { background: #0f172a; border-color: #334155; }
+      body.pv-theme-night .book-page .box-root { background: rgba(220,38,38,0.22); border-color: #ef4444; color: #fecaca; }
+      body.pv-theme-night .book-page .box-mid { background: rgba(217,119,6,0.22); border-color: #f59e0b; color: #fde68a; }
+      body.pv-theme-night .book-page .box-leaf { background: rgba(37,99,235,0.22); border-color: #60a5fa; color: #bfdbfe; }
+      body.pv-theme-night .book-page .box-green { background: rgba(22,163,74,0.22); border-color: #4ade80; color: #bbf7d0; }
+      body.pv-theme-night .book-page .arrow-down, body.pv-theme-night .book-page .arrow-right { color: #94a3b8; }
+      body.pv-theme-night .book-page .note { background: rgba(234,179,8,0.14); border-left-color: #eab308; color: #fef08a; }
+      body.pv-theme-night .book-page .formula { background: #1e293b; border-color: #334155; color: #e2e8f0; }
+      body.pv-theme-night .book-page ol[type="a"] { background: #1e293b; border-color: #334155; }
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YYJ8R39EXM"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-YYJ8R39EXM');
-    </script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7657462226177124" crossorigin="anonymous"></script>
+      /* Test Your Understanding (Interactive MCQs) */
+      .tyu-score-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        background: #eff6ff;
+        border: 1px solid #bfdbfe;
+        border-radius: 8px;
+        padding: 10px 14px;
+        margin: 10px 0 16px 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+        font-size: 13px;
+        color: #1e3a8a;
+      }
+      .tyu-reset-btn {
+        background: #1e3a8a;
+        color: #ffffff;
+        border: none;
+        border-radius: 6px;
+        padding: 5px 12px;
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .tyu-reset-btn:hover { background: #1d4ed8; }
+      .tyu-card {
+        border: 1px solid #cbd5e1;
+        border-radius: 10px;
+        padding: 14px 16px;
+        margin-bottom: 14px;
+        background: #ffffff;
+      }
+      .tyu-q-head {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 6px;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      }
+      .tyu-q-num {
+        background: #1e3a8a;
+        color: #ffffff;
+        font-size: 12px;
+        font-weight: 800;
+        padding: 2px 8px;
+        border-radius: 999px;
+      }
+      .tyu-q-topic {
+        font-size: 12px;
+        font-weight: 700;
+        color: #475569;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+      }
+      .tyu-q-text {
+        margin: 4px 0 10px 0;
+        font-weight: 600;
+      }
+      .tyu-options {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 8px;
+        margin-bottom: 8px;
+      }
+      .tyu-opt {
+        text-align: left;
+        background: #f8fafc;
+        border: 1.5px solid #cbd5e1;
+        border-radius: 8px;
+        padding: 8px 12px;
+        font-size: 13.5px;
+        color: #0f172a;
+        cursor: pointer;
+        transition: all 0.15s ease;
+      }
+      .tyu-opt:hover { border-color: #2563eb; background: #eff6ff; }
+      .tyu-opt.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; font-weight: 700; }
+      .tyu-opt.wrong { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
+      .tyu-feedback {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+        font-size: 12.5px;
+        font-weight: 700;
+        margin: 4px 0 6px 0;
+      }
+      .tyu-ans summary {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+        font-size: 12.5px;
+        font-weight: 700;
+        color: #1d4ed8;
+        cursor: pointer;
+        user-select: none;
+      }
+      .tyu-ans-body {
+        margin-top: 8px;
+        padding: 10px 12px;
+        background: #f8fafc;
+        border-left: 3px solid #16a34a;
+        border-radius: 0 6px 6px 0;
+        font-size: 13.5px;
+      }
+      body.pv-theme-night .tyu-score-bar { background: rgba(30,58,138,0.28); border-color: #1e40af; color: #93c5fd; }
+      body.pv-theme-night .tyu-card { background: #0f172a; border-color: #334155; }
+      body.pv-theme-night .tyu-q-topic { color: #94a3b8; }
+      body.pv-theme-night .tyu-opt { background: #1e293b; border-color: #475569; color: #e2e8f0; }
+      body.pv-theme-night .tyu-opt.correct { background: rgba(22,163,74,0.25); border-color: #4ade80; color: #bbf7d0; }
+      body.pv-theme-night .tyu-opt.wrong { background: rgba(220,38,38,0.25); border-color: #f87171; color: #fecaca; }
+      body.pv-theme-night .tyu-ans summary { color: #93c5fd; }
+      body.pv-theme-night .tyu-ans-body { background: #1e293b; border-left-color: #4ade80; }
+    </style>
 </head>
+<body data-chapter-slug="mutual_funds_full" data-chapter-title="Chapter 8: Mutual Funds">
 
-<body class="ff-bg-dot">
-    <div class="ff-viewport" id="ffViewport">
-        <div class="ff-world" id="ffWorld">
-            <svg class="ff-connectors-svg" id="ffConnectorsSvg"></svg>
+    <!-- Left macOS Preview Sidebar -->
+    <aside class="pv-sidebar" id="pvSidebar" aria-label="Preview Sidebar">
+        <div class="pv-sidebar-header">
+            <div class="pv-sidebar-tabs">
+                <button type="button" class="pv-sidebar-tab active" data-tab="thumbs" onclick="PreviewApp.setSidebarTab('thumbs')">Thumbnails</button>
+                <button type="button" class="pv-sidebar-tab" data-tab="toc" onclick="PreviewApp.setSidebarTab('toc')">Contents</button>
+                <button type="button" class="pv-sidebar-tab" data-tab="notes" onclick="PreviewApp.setSidebarTab('notes')">Notes</button>
+            </div>
+            <button type="button" class="pv-btn" onclick="PreviewApp.toggleSidebar(false)" title="Close Sidebar">&#10005;</button>
+        </div>
+        <div class="pv-sidebar-body" id="pvSidebarBody"></div>
+    </aside>
 
-            <div class="ff-root-node" id="ffRootNode">
-                <div class="ff-root-pill">&#9889; CA Final Paper 2 (AFM) &bull; Chapter 08 &bull; Freeform One-Page Chapter Chart</div>
-                <h1>Mutual Funds</h1>
-                <div class="ff-root-meta">Interactive Master Revision Board &bull; 7 Connected Chart Branches &bull; Drag, Pan, Zoom, Draw Ink &amp; Drop Sticky Notes Anywhere</div>
-                <div class="ff-root-flow-pills">
-                    <button type="button" class="ff-root-chip" data-jump-node="sec-nav"><span>01</span><span>1. NAV &amp; Return Basics</span></button>
-                    <button type="button" class="ff-root-chip" data-jump-node="sec-plans"><span>02</span><span>2. Plans, Loads &amp; Breakeven Return</span></button>
-                    <button type="button" class="ff-root-chip" data-jump-node="sec-equalization"><span>03</span><span>3. Dividend Equalization &amp; Bonus</span></button>
-                    <button type="button" class="ff-root-chip" data-jump-node="sec-eval"><span>04</span><span>4. Performance &amp; Tracking Error</span></button>
-                    <button type="button" class="ff-root-chip" data-jump-node="sec-sidepocket"><span>05</span><span>5. Side Pocketing &amp; ETFs</span></button>
-                    <button type="button" class="ff-root-chip" data-jump-node="sec-solved"><span>06</span><span>6. Solved Dividend Reinvestment</span></button>
-                    <button type="button" class="ff-root-chip" data-jump-node="sec-traps"><span>07</span><span>7. High-Yield Exam Traps</span></button>
+    <!-- Book Header & Movable/Adjustable Excel-Style Preview Ribbon Nav -->
+    <div class="book-toolbar" id="pvToolbar">
+        <!-- Drag & Adjust Grip Bar -->
+        <div class="pv-nav-grip-bar" id="pvNavDragHandle" title="Drag anywhere to move navigation bar • Double-click to dock to top">
+            <div style="display:flex; align-items:center; gap:6px; font-weight:600;">
+                <span style="letter-spacing:1px; color:#64748b;">&#8942;&#8942;</span>
+                <span>Preview Book Nav (Drag to Move &bull; Drag Edges to Resize)</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:4px;" onpointerdown="event.stopPropagation()">
+                <button type="button" class="pv-btn pill active" id="btnNavPin" style="height:22px; font-size:11px; padding:0 7px;" onclick="PreviewApp.toggleNavPin()" title="Pin / Unpin Navigation Bar">&#128204; Pinned</button>
+                <button type="button" class="pv-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.setNavPreset('compact')" title="Narrow Floating Bar">Compact</button>
+                <button type="button" class="pv-btn" style="height:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.setNavPreset('wide')" title="Full Width Bar">Wide</button>
+                <button type="button" class="pv-btn" id="btnNavDock" style="height:22px; font-size:11px; padding:0 6px; display:none;" onclick="PreviewApp.resetNavPosition()" title="Dock back to top">&#8679; Dock Top</button>
+                <button type="button" class="pv-btn" id="btnNavCollapse" style="height:22px; min-width:22px; font-size:11px; padding:0 6px;" onclick="PreviewApp.toggleNavCollapse()" title="Collapse / Expand Nav">&#9652;</button>
+            </div>
+        </div>
+
+        <!-- Excel-Style Ribbon Tab Strip -->
+        <div class="pv-ribbon-tabs-bar" id="pvRibbonTabsBar">
+            <div class="pv-ribbon-tabs" role="tablist" aria-label="Preview Nav Tabs">
+                <button type="button" class="pv-ribbon-tab active" data-ribbon-tab="home" onclick="PreviewApp.setRibbonTab('home')">Home</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="draw" onclick="PreviewApp.setRibbonTab('draw')">Draw</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="insert" onclick="PreviewApp.setRibbonTab('insert')">Insert</button>
+                <button type="button" class="pv-ribbon-tab" data-ribbon-tab="view" onclick="PreviewApp.setRibbonTab('view')">View</button>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px; padding-bottom:4px; flex-wrap:wrap;">
+                <a href="../../notes/afmfullnotes.html" class="site-nav-link" style="font-size:11.5px;">&larr; Hub</a>
+                <a href="securitization_full.html" class="site-nav-link" style="font-size:11.5px;">&larr; Ch 7</a>
+                <a href="derivatives_valuation_full.html" class="site-nav-link" style="font-size:11.5px;">Ch 9 &rarr;</a>
+                <a href="mutual_funds.html" class="site-nav-link" style="font-size:11.5px;">Quick Chart &rarr;</a>
+                <span id="pvSaveStatus" title="All markup, notes, bookmarks, signatures & settings are saved locally in your browser" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif; font-size:11px; font-weight:600; color:#15803d; background:#dcfce7; border:1px solid #bbf7d0; border-radius:999px; padding:2px 8px; white-space:nowrap;">&#10003; Saved locally</span>
+            </div>
+        </div>
+
+        <div class="pv-toolbar-body" id="pvToolbarBody">
+
+            <!-- ================= TAB 1: HOME ================= -->
+            <div class="pv-ribbon-panel active" data-ribbon-panel="home">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-sidebar-btn" onclick="PreviewApp.toggleSidebar()" title="Thumbnails &amp; Notes Sidebar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+                            <span>Sidebar</span>
+                        </button>
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.prevPage()" title="Previous Page">&#8249;</button>
+                            <select id="pageSelect" onchange="goToPage(this.value)" style="border:none; background:transparent; font-size:12px; font-weight:600; color:#0f172a; padding:2px 4px; max-width:175px; cursor:pointer;">
+                                <option value="index">Index: Table of Contents</option>
+                                <option value="1">Page 1</option>
+                                <option value="2">Page 2</option>
+                                <option value="3">Page 3</option>
+                                <option value="4">Page 4</option>
+                                <option value="5">Page 5</option>
+                                <option value="6">Page 6 (Test Your Understanding)</option>
+                                <option value="7">Page 7 (Test Your Understanding)</option>
+                                <option value="8">Page 8 (Test Your Understanding)</option>
+                                <option value="9">Page 9 (Test Your Understanding)</option>
+                            </select>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.nextPage()" title="Next Page">&#8250;</button>
+                        </div>
+                        <span id="pageIndicatorTop" style="color: var(--heading-color); font-weight: bold; font-size: 11.5px;">Index</span>
+                    </div>
+                    <div class="pv-ribbon-group-label">Pages</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-tool="cursor" onclick="PreviewApp.setTool('cursor')" title="Read &amp; Select Text (V)">Read</button>
+                            <button type="button" class="pv-btn" data-tool="select" onclick="PreviewApp.setTool('select')" title="Select &amp; Move Objects (S)">Select</button>
+                            <button type="button" class="pv-btn" data-tool="pencil" onclick="PreviewApp.setTool('pencil')" title="Pencil (P)">Pencil</button>
+                            <button type="button" class="pv-btn" data-tool="pen" onclick="PreviewApp.setTool('pen')" title="Pen (D)">Pen</button>
+                            <button type="button" class="pv-btn" data-tool="highlighter" onclick="PreviewApp.setTool('highlighter')" title="Freehand Highlighter (H)">Highlight</button>
+                            <button type="button" class="pv-btn" data-tool="texthl" onclick="PreviewApp.setTool('texthl')" title="Text Highlighter (A)">Text HL</button>
+                            <button type="button" class="pv-btn" data-tool="eraser" onclick="PreviewApp.setTool('eraser')" title="Eraser (E)">Eraser</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Quick Markup</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:4px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#fff176" style="background:#fff176;" title="Yellow Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#f48fb1" style="background:#f48fb1;" title="Pink Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#81d4fa" style="background:#81d4fa;" title="Blue Highlighter"></button>
+                            <input type="color" class="pv-color-custom" value="#0d47a1" title="Custom Color">
+                        </div>
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn pv-undo-btn" onclick="PreviewApp.undo()" title="Undo (Ctrl/Cmd + Z)" disabled>&#8630;</button>
+                            <button type="button" class="pv-btn pv-redo-btn" onclick="PreviewApp.redo()" title="Redo (Ctrl/Cmd + Shift + Z)" disabled>&#8631;</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Color &amp; Undo</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(-0.15)" title="Zoom Out (-)">&#8722;</button>
+                            <span class="pv-zoom-label" onclick="PreviewApp.setZoom(1)" title="Reset Zoom">100%</span>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(0.15)" title="Zoom In (+)">+</button>
+                        </div>
+                        <button type="button" class="pv-btn pill pv-magnifier-btn" onclick="PreviewApp.toggleMagnifier()" title="Magnifier Glass (M)">&#128269; Loupe</button>
+                        <button type="button" class="pv-btn pv-search-btn" onclick="PreviewApp.toggleSearch()" title="Find in Book (Ctrl/Cmd + F)">Find</button>
+                        <button type="button" class="pv-btn pv-bookmark-btn" onclick="PreviewApp.toggleCurrentBookmark()" title="Bookmark Page (B)">&#128278;</button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Reader Tools</div>
                 </div>
             </div>
 
-            <div class="ff-flow-banner" id="ffFlowBanner">
-                <div class="ff-flow-banner-title"><span>Master Chapter Flow Roadmap</span><span>Click Any Step to Zoom</span></div>
-                <div class="ff-flow-track">
-                    <button type="button" class="ff-flow-step" data-jump-node="sec-nav">01. NAV &amp; HPR</button>
-                    <span class="ff-flow-arrow">&rarr;</span>
-                    <button type="button" class="ff-flow-step" data-jump-node="sec-plans">02. Loads &amp; r2</button>
-                    <span class="ff-flow-arrow">&rarr;</span>
-                    <button type="button" class="ff-flow-step" data-jump-node="sec-equalization">03. Equalization</button>
-                    <span class="ff-flow-arrow">&rarr;</span>
-                    <button type="button" class="ff-flow-step" data-jump-node="sec-eval">04. Tracking Error</button>
-                    <span class="ff-flow-arrow">&rarr;</span>
-                    <button type="button" class="ff-flow-step" data-jump-node="sec-sidepocket">05. Side Pocketing</button>
-                    <span class="ff-flow-arrow">&rarr;</span>
-                    <button type="button" class="ff-flow-step" data-jump-node="sec-solved">06. Solved Case</button>
-                    <span class="ff-flow-arrow">&rarr;</span>
-                    <button type="button" class="ff-flow-step" data-jump-node="sec-traps">07. Exam Traps</button>
+            <!-- ================= TAB 2: DRAW ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="draw">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-tool="cursor" onclick="PreviewApp.setTool('cursor')" title="Read &amp; Text Select (V)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3l14 9-7 1.5L9 20z"/></svg>
+                                <span>Read</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="select" onclick="PreviewApp.setTool('select')" title="Select, Move &amp; Resize (S)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" stroke-dasharray="3 3"/><circle cx="4" cy="4" r="2" fill="currentColor"/><circle cx="20" cy="20" r="2" fill="currentColor"/></svg>
+                                <span>Select</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="pencil" onclick="PreviewApp.setTool('pencil')" title="Pencil - Fine Sketching (P)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>
+                                <span>Pencil</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="pen" onclick="PreviewApp.setTool('pen')" title="Pen - Smooth Ink Writing (D)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><circle cx="11" cy="11" r="2"/></svg>
+                                <span>Pen</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="highlighter" onclick="PreviewApp.setTool('highlighter')" title="Freehand Highlighter (H)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l-6 6v3h9l3-3"/><path d="M22 12l-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/></svg>
+                                <span>Highlight</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="texthl" onclick="PreviewApp.setTool('texthl')" title="Text Highlighter - Drag over words (A)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h16"/><path d="M7 16l5-12 5 12"/><path d="M9 12h6"/></svg>
+                                <span>Text HL</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="eraser" onclick="PreviewApp.setTool('eraser')" title="Eraser (E)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20H7L3 16c-.8-.8-.8-2 0-2.8L13.4 2.8c.8-.8 2-.8 2.8 0l5 5c.8.8.8 2 0 2.8L12 20"/><path d="M6 11l7 7"/></svg>
+                                <span>Eraser</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Pens &amp; Highlighters</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:5px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Ink Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="AFM Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red Ink"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green Ink"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#fff176" style="background:#fff176;" title="Yellow Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#a5d6a7" style="background:#a5d6a7;" title="Mint Green Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#f48fb1" style="background:#f48fb1;" title="Pink Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#81d4fa" style="background:#81d4fa;" title="Sky Blue Highlighter"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#ce93d8" style="background:#ce93d8;" title="Purple Highlighter"></button>
+                            <input type="color" class="pv-color-custom" value="#0d47a1" title="Custom Color Picker">
+                        </div>
+                        <div class="pv-prop-group" title="Stroke Thickness / Tip Size">
+                            <span>Size</span>
+                            <input type="range" class="pv-stroke-slider" min="1" max="32" value="3">
+                            <span class="pv-stroke-val" style="min-width:24px; font-weight:700;">3px</span>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Ink Colors &amp; Size</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn pv-undo-btn" onclick="PreviewApp.undo()" title="Undo (Ctrl/Cmd + Z)" disabled>&#8630; Undo</button>
+                            <button type="button" class="pv-btn pv-redo-btn" onclick="PreviewApp.redo()" title="Redo (Ctrl/Cmd + Shift + Z)" disabled>Redo &#8631;</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">History</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn danger" onclick="PreviewApp.clearCurrentPage()">&#128465;&#65039; Clear Page</button>
+                        <button type="button" class="pv-btn danger" onclick="PreviewApp.clearAllAnnotations()">&#9888;&#65039; Clear All</button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Reset</div>
                 </div>
             </div>
 
-            <!-- NODE 01 -->
-            <article class="ff-chart-node ff-node-accent-0" id="sec-nav" data-title="1. NAV &amp; Return Basics">
-                <div class="ff-node-header ff-movable" title="Drag header to move card on Freeform board">
-                    <span class="ff-node-num">01</span>
-                    <h2 class="ff-node-title">1. Net Asset Value (NAV) &amp; Return Formulas</h2>
-                </div>
-                <div class="ff-node-body">
-                    <div class="callout callout-blue">
-                        <div class="callout-title">Core NAV &amp; Holding Period Return (HPR)</div>
-                        <p>$$\text{NAV} = \frac{\text{Market Value of Investments} + \text{Cash \&amp; Receivables} - \text{Liabilities \&amp; Accrued Expenses}}{\text{Number of Outstanding Units}}$$</p>
-                        <p>$$\text{HPR} = \frac{(\text{NAV}_1 - \text{NAV}_0) + \text{Dividend} + \text{Capital Gains Distributed}}{\text{NAV}_0}$$</p>
+            <!-- ================= TAB 3: INSERT ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="insert">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" data-shape="rect" onclick="PreviewApp.setShape('rect')" title="Rectangle">&#9645; Rect</button>
+                            <button type="button" class="pv-btn" data-shape="roundrect" onclick="PreviewApp.setShape('roundrect')" title="Rounded Box">&#9634; Box</button>
+                            <button type="button" class="pv-btn" data-shape="ellipse" onclick="PreviewApp.setShape('ellipse')" title="Circle / Oval">&#9711; Circle</button>
+                            <button type="button" class="pv-btn" data-shape="line" onclick="PreviewApp.setShape('line')" title="Straight Line">&#9585; Line</button>
+                            <button type="button" class="pv-btn" data-shape="arrow" onclick="PreviewApp.setShape('arrow')" title="Arrow">&#8599; Arrow</button>
+                            <button type="button" class="pv-btn" data-shape="callout" onclick="PreviewApp.setShape('callout')" title="Speech Callout">&#128172; Callout</button>
+                        </div>
+                        <div class="pv-prop-group" title="Shape Fill Style">
+                            <span>Fill</span>
+                            <select class="pv-fill-select" onchange="PreviewApp.setFillMode(this.value)">
+                                <option value="none">None</option>
+                                <option value="tint">Tint</option>
+                                <option value="white">White</option>
+                            </select>
+                        </div>
                     </div>
-                    <ul>
-                        <li><strong>Annualized Return:</strong> \(\text{HPR} \times \frac{12}{\text{Months}}\) (simple) or \((1 + \text{HPR})^{12/m} - 1\) (compounded / CAGR).</li>
-                    </ul>
+                    <div class="pv-ribbon-group-label">Shapes &amp; Callouts (R)</div>
                 </div>
-            </article>
 
-            <!-- NODE 02 -->
-            <article class="ff-chart-node ff-node-accent-1" id="sec-plans" data-title="2. Plans, Loads &amp; Breakeven Return">
-                <div class="ff-node-header ff-movable" title="Drag header to move card on Freeform board">
-                    <span class="ff-node-num">02</span>
-                    <h2 class="ff-node-title">2. Plans, Entry/Exit Loads &amp; Breakeven Return (\(r_2\))</h2>
-                </div>
-                <div class="ff-node-body">
-                    <div class="callout callout-blue">
-                        <div class="callout-title">Loads &amp; Fund Manager Required Return (\(r_2\))</div>
-                        <p><strong>Sale Price (with Entry Load):</strong> \(\text{NAV} \times (1 + \text{Entry Load})\) &bull; <strong>Repurchase Price (Exit Load):</strong> \(\text{NAV} \times (1 - \text{Exit Load})\)</p>
-                        <p>$$r_2 = \frac{r_1}{1 - \text{Initial Expense Ratio}} + \text{Recurring Annual Expense \%}$$</p>
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" data-tool="text" onclick="PreviewApp.setTool('text')" title="Add Text Box (T)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+                                <span>Text Box</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="note" onclick="PreviewApp.setTool('note')" title="Add Sticky Note (N)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+                                <span>Sticky Note</span>
+                            </button>
+                            <button type="button" class="pv-btn" data-tool="signature" onclick="PreviewApp.openSignatureModal()" title="Signatures (G)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 19c2-4 4-8 6-8s1 6 3 6 3-5 5-5 2 4 4 4"/><line x1="3" y1="21" x2="21" y2="21"/></svg>
+                                <span>Signature</span>
+                            </button>
+                        </div>
                     </div>
-                    <ul>
-                        <li><strong>3 Plans:</strong> <em>Growth</em> (no payout, NAV grows), <em>Dividend Payout</em> (cash paid), <em>Dividend Reinvestment</em> (new units allotted at ex-dividend NAV).</li>
-                    </ul>
+                    <div class="pv-ribbon-group-label">Text, Notes &amp; Sign</div>
                 </div>
-            </article>
 
-            <!-- NODE 03 -->
-            <article class="ff-chart-node ff-node-accent-2" id="sec-equalization" data-title="3. Dividend Equalization &amp; Bonus">
-                <div class="ff-node-header ff-movable" title="Drag header to move card on Freeform board">
-                    <span class="ff-node-num">03</span>
-                    <h2 class="ff-node-title">3. Dividend Equalization Reserve &amp; Bonus Units</h2>
-                </div>
-                <div class="ff-node-body">
-                    <ul>
-                        <li><strong>Purpose of Equalization:</strong> Prevents dilution of existing unitholders' distributable surplus when new units are issued or redeemed mid-period.</li>
-                        <li><strong>At New Issue:</strong> New investor pays \(\text{Face Value} + \text{Accumulated Income/Unit}\) (credited to Equalization Reserve).</li>
-                        <li><strong>Bonus Units (e.g., 1:4):</strong> Total units increase by 25%, NAV drops proportionately &mdash; total investor wealth unchanged, only tax/unit base changes!</li>
-                    </ul>
-                </div>
-            </article>
-
-            <!-- NODE 04 -->
-            <article class="ff-chart-node ff-node-accent-3" id="sec-eval" data-title="4. Performance &amp; Tracking Error">
-                <div class="ff-node-header ff-movable" title="Drag header to move card on Freeform board">
-                    <span class="ff-node-num">04</span>
-                    <h2 class="ff-node-title">4. Performance Ratios &amp; Tracking Error</h2>
-                </div>
-                <div class="ff-node-body">
-                    <div class="callout callout-blue">
-                        <div class="callout-title">Tracking Error (Index Funds &amp; ETFs)</div>
-                        <p>$$\text{Tracking Error (TE)} = \sqrt{\frac{\sum (R_{\text{fund}, t} - R_{\text{benchmark}, t})^2}{n - 1}}$$</p>
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-bookmark-btn" onclick="PreviewApp.toggleCurrentBookmark()" title="Bookmark Current Page (B)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                            <span>Bookmark</span>
+                        </button>
                     </div>
-                    <ul>
-                        <li><strong>Sharpe:</strong> \(\frac{R_p - R_f}{\sigma_p}\) &bull; <strong>Treynor:</strong> \(\frac{R_p - R_f}{\beta_p}\) &bull; <strong>Jensen's Alpha:</strong> \(R_p - [R_f + \beta_p(R_m - R_f)]\).</li>
-                        <li><strong>Information Ratio:</strong> \(\frac{R_p - R_b}{\text{TE}}\). Lower TE = closer tracking of Nifty/Sensex.</li>
-                    </ul>
+                    <div class="pv-ribbon-group-label">Page Mark</div>
                 </div>
-            </article>
 
-            <!-- NODE 05 -->
-            <article class="ff-chart-node ff-node-accent-4" id="sec-sidepocket" data-title="5. Side Pocketing &amp; ETFs">
-                <div class="ff-node-header ff-movable" title="Drag header to move card on Freeform board">
-                    <span class="ff-node-num">05</span>
-                    <h2 class="ff-node-title">5. Side Pocketing, ETFs &amp; Direct vs. Regular</h2>
-                </div>
-                <div class="ff-node-body">
-                    <ul>
-                        <li><strong>Side Pocketing (Segregated Portfolio):</strong> Separates illiquid/downgraded debt instruments from liquid portfolio so existing investors aren't hurt by distressed redemptions &amp; new investors don't get a windfall recovery.</li>
-                        <li><strong>Direct vs. Regular Plan:</strong> Direct has lower Total Expense Ratio (TER) (no distributor trail commission) &rarr; Higher NAV.</li>
-                    </ul>
-                </div>
-            </article>
-
-            <!-- NODE 06 -->
-            <article class="ff-chart-node ff-node-accent-5" id="sec-solved" data-title="6. Solved Dividend Reinvestment">
-                <div class="ff-node-header ff-movable" title="Drag header to move card on Freeform board">
-                    <span class="ff-node-num">06</span>
-                    <h2 class="ff-node-title">6. Solved Dividend Reinvestment Illustration</h2>
-                </div>
-                <div class="ff-node-body">
-                    <div class="callout callout-amber">
-                        <div class="callout-title">Quick Example</div>
-                        <p>Invested ₹ 1,00,000 at \(\text{NAV}_0 = \text{₹}\,10\) (10,000 units). Year 1 Dividend = ₹ 2/unit reinvested at ex-div NAV ₹ 20. Ending \(\text{NAV}_1 = \text{₹}\,24\).</p>
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-palette" style="display:inline-flex; align-items:center; gap:4px;">
+                            <button type="button" class="pv-color-swatch active" data-color="#111111" style="background:#111111;" title="Black"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#0d47a1" style="background:#0d47a1;" title="Blue"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#c62828" style="background:#c62828;" title="Red"></button>
+                            <button type="button" class="pv-color-swatch" data-color="#2e7d32" style="background:#2e7d32;" title="Green"></button>
+                            <input type="color" class="pv-color-custom" value="#c62828" title="Custom Color">
+                        </div>
+                        <div class="pv-prop-group">
+                            <span>Size</span>
+                            <input type="range" class="pv-stroke-slider" min="1" max="32" value="3">
+                            <span class="pv-stroke-val" style="min-width:24px; font-weight:700;">3px</span>
+                        </div>
                     </div>
-                    <ul>
-                        <li><strong>Step 1 (Div Cash):</strong> \(10,000 \times 2 = \text{₹}\,20,000\).</li>
-                        <li><strong>Step 2 (New Units):</strong> \(\frac{20,000}{20} = 1,000\text{ units} \implies \text{Total Units} = 11,000\).</li>
-                        <li><strong>Step 3 (Ending Value &amp; HPR):</strong> \(11,000 \times 24 = \text{₹}\,2,64,000 \implies \text{HPR} = \mathbf{164\%}\).</li>
-                    </ul>
+                    <div class="pv-ribbon-group-label">Shape Style</div>
                 </div>
-            </article>
+            </div>
 
-            <!-- NODE 07 -->
-            <article class="ff-chart-node ff-node-accent-6" id="sec-traps" data-title="7. High-Yield Exam Traps">
-                <div class="ff-node-header ff-movable" title="Drag header to move card on Freeform board">
-                    <span class="ff-node-num">07</span>
-                    <h2 class="ff-node-title">7. High-Yield Mutual Funds Exam Traps</h2>
+            <!-- ================= TAB 4: VIEW ================= -->
+            <div class="pv-ribbon-panel" data-ribbon-panel="view">
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group" title="Page Layout Mode">
+                            <button type="button" class="pv-btn active" id="viewContinuousBtn" onclick="PreviewApp.setViewMode('continuous')" title="Continuous Scroll">Scroll</button>
+                            <button type="button" class="pv-btn" id="viewSingleBtn" onclick="PreviewApp.setViewMode('single')" title="Single Page">1-Page</button>
+                            <button type="button" class="pv-btn" id="viewTwoUpBtn" onclick="PreviewApp.setViewMode('two-up')" title="Two-Page Book Spread">2-Page</button>
+                        </div>
+                        <button type="button" class="pv-btn pv-sidebar-btn" onclick="PreviewApp.toggleSidebar()" title="Thumbnails, Contents &amp; Notes Sidebar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+                            <span>Sidebar</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Book Views</div>
                 </div>
-                <div class="ff-node-body">
-                    <ul>
-                        <li><strong>Valuation of Unquoted/Illiquid Shares:</strong> Value at cost or fair value per SEBI norms; add accrued interest on bonds up to valuation date.</li>
-                        <li><strong>Cash Held for Dividend Payable:</strong> Deduct declared unpaid dividend from Net Assets if calculating ex-dividend NAV.</li>
-                        <li><strong>Exit Load on Redemption:</strong> Always reduce redemption proceeds by Exit Load % before computing net investor return!</li>
-                    </ul>
-                </div>
-            </article>
 
-            <div class="ff-float-layer" id="ffFloatLayer"></div>
-            <svg class="ff-svg-ink" id="ffSvgInkLayer"></svg>
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(-0.15)" title="Zoom Out (-)">&#8722;</button>
+                            <span class="pv-zoom-label" onclick="PreviewApp.setZoom(1)" title="Click to reset to 100%">100%</span>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.stepZoom(0.15)" title="Zoom In (+)">+</button>
+                            <button type="button" class="pv-btn" onclick="PreviewApp.fitWidth()" title="Zoom to Fit Width">Fit</button>
+                        </div>
+                        <button type="button" class="pv-btn pill pv-magnifier-btn" onclick="PreviewApp.toggleMagnifier()" title="Magnifier Glass / Loupe (M)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                            <span>Magnifier Glass</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Zoom &amp; Loupe</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <div class="pv-btn-group">
+                            <button type="button" class="pv-btn active" data-theme-btn="white" onclick="PreviewApp.setTheme('white')">&#9728;&#65039; Crisp White</button>
+                            <button type="button" class="pv-btn" data-theme-btn="sepia" onclick="PreviewApp.setTheme('sepia')">&#128220; Warm Sepia</button>
+                            <button type="button" class="pv-btn" data-theme-btn="night" onclick="PreviewApp.setTheme('night')">&#127769; Night Reader</button>
+                        </div>
+                    </div>
+                    <div class="pv-ribbon-group-label">Paper Theme</div>
+                </div>
+
+                <div class="pv-ribbon-group">
+                    <div class="pv-ribbon-group-items">
+                        <button type="button" class="pv-btn pv-search-btn" onclick="PreviewApp.toggleSearch()" title="Find in Book (Ctrl/Cmd + F)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            <span>Find in Book</span>
+                        </button>
+                    </div>
+                    <div class="pv-ribbon-group-label">Search</div>
+                </div>
+            </div>
+
+            <!-- Find / Search Bar -->
+            <div class="pv-search-bar" id="pvSearchBar">
+                <input type="text" class="pv-search-input" id="pvSearchInput" placeholder="Find in Ch 8 Mutual Funds (e.g. NAV, Equalization, Sharpe, Tracking Error, Expense Ratio)..." oninput="PreviewApp.runSearch(this.value)">
+                <span class="pv-search-count" id="pvSearchCount">0 / 0</span>
+                <button type="button" class="pv-btn" onclick="PreviewApp.stepSearch(-1)" title="Previous Match">&#9650;</button>
+                <button type="button" class="pv-btn" onclick="PreviewApp.stepSearch(1)" title="Next Match">&#9660;</button>
+                <button type="button" class="pv-btn" onclick="PreviewApp.toggleSearch(false)" title="Close Search">&#10005;</button>
+            </div>
+        </div>
+
+        <!-- Nav Edge & Corner Resizers -->
+        <div class="pv-nav-resizer pv-nav-resizer-l" id="pvNavResizeL" title="Drag to adjust nav width"></div>
+        <div class="pv-nav-resizer pv-nav-resizer-r" id="pvNavResizeR" title="Drag to adjust nav width"></div>
+        <div class="pv-nav-resizer pv-nav-resizer-br" id="pvNavResizeBR" title="Drag to adjust nav width &amp; height">&#9698;</div>
+    </div>
+
+    <!-- Book Stage (populated cleanly on load) -->
+    <main id="pvBookStage"></main>
+
+    <!-- Single Page Mode Pager -->
+    <div class="pv-single-pager" id="pvSinglePager">
+        <button type="button" class="pv-btn pill" onclick="PreviewApp.prevPage()">&larr; Prev Page</button>
+        <span id="pvSinglePageLabel" style="font-weight:700; color:#0f172a;">Index</span>
+        <button type="button" class="pv-btn pill" onclick="PreviewApp.nextPage()">Next Page &rarr;</button>
+    </div>
+
+    <!-- Floating Text Selection Markup Popover -->
+    <div class="pv-sel-popover" id="pvSelPopover">
+        <span style="font-size:11px; color:#cbd5e1; margin-right:2px;">Mark:</span>
+        <button type="button" class="pv-sel-dot" style="background:#fff176;" onclick="PreviewApp.highlightSelection('#fff176','highlight')" title="Yellow Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#a5d6a7;" onclick="PreviewApp.highlightSelection('#a5d6a7','highlight')" title="Green Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#f48fb1;" onclick="PreviewApp.highlightSelection('#f48fb1','highlight')" title="Pink Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#81d4fa;" onclick="PreviewApp.highlightSelection('#81d4fa','highlight')" title="Blue Highlight"></button>
+        <button type="button" class="pv-sel-dot" style="background:#ce93d8;" onclick="PreviewApp.highlightSelection('#ce93d8','highlight')" title="Purple Highlight"></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.highlightSelection('#c62828','underline')" title="Underline"><u>U</u></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.highlightSelection('#c62828','strike')" title="Strikethrough"><s>S</s></button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.addNoteForSelection()" title="Attach Sticky Note">Note</button>
+        <button type="button" class="pv-sel-btn" onclick="PreviewApp.copySelection()" title="Copy Text">Copy</button>
+    </div>
+
+    <!-- Floating Sticky Note Editor -->
+    <div class="pv-note-editor" id="pvNoteEditor">
+        <div class="pv-note-editor-head">
+            <span id="pvNoteTitle">Sticky Note</span>
+            <div style="display:flex; align-items:center; gap:5px;">
+                <button type="button" class="pv-sel-dot" style="background:#fef08a; border-color:#ca8a04; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#fef08a','#eab308')" title="Yellow"></button>
+                <button type="button" class="pv-sel-dot" style="background:#bfdbfe; border-color:#2563eb; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#bfdbfe','#3b82f6')" title="Blue"></button>
+                <button type="button" class="pv-sel-dot" style="background:#bbf7d0; border-color:#16a34a; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#bbf7d0','#22c55e')" title="Green"></button>
+                <button type="button" class="pv-sel-dot" style="background:#fbcfe8; border-color:#db2777; width:14px; height:14px;" onclick="PreviewApp.recolorActiveNote('#fbcfe8','#ec4899')" title="Pink"></button>
+                <button type="button" class="pv-btn" style="height:20px; min-width:20px; padding:0 4px; color:#b91c1c;" onclick="PreviewApp.deleteActiveNote()" title="Delete Note">&#128465;</button>
+                <button type="button" class="pv-btn" style="height:20px; min-width:20px; padding:0 4px;" onclick="PreviewApp.closeNoteEditor()" title="Close">&#10005;</button>
+            </div>
+        </div>
+        <textarea id="pvNoteTextarea" placeholder="Write your CA Final AFM revision note, formula reminder, or shortcut here..."></textarea>
+    </div>
+
+    <!-- Magnifier Glass Lens + HUD -->
+    <div class="pv-magnifier-lens" id="pvMagnifierLens">
+        <div class="pv-magnifier-stage" id="pvMagnifierStage"></div>
+        <div class="pv-magnifier-glass-glare"></div>
+        <div class="pv-magnifier-crosshair"></div>
+        <div class="pv-magnifier-badge" id="pvMagnifierBadge">2.2x</div>
+    </div>
+    <div class="pv-mag-hud" id="pvMagHud">
+        <span>&#128269; Magnifier</span>
+        <button type="button" onclick="PreviewApp.setMagPower(1.6)">1.6x</button>
+        <button type="button" class="active" onclick="PreviewApp.setMagPower(2.2)">2.2x</button>
+        <button type="button" onclick="PreviewApp.setMagPower(3.0)">3.0x</button>
+        <button type="button" onclick="PreviewApp.setMagPower(4.0)">4.0x</button>
+        <span style="opacity:0.4;">|</span>
+        <button type="button" onclick="PreviewApp.setMagSize(160)">S</button>
+        <button type="button" onclick="PreviewApp.setMagSize(220)">M</button>
+        <button type="button" onclick="PreviewApp.setMagSize(300)">L</button>
+        <button type="button" onclick="PreviewApp.toggleMagnifier(false)" style="background:#dc2626;">Close (Esc)</button>
+    </div>
+
+    <!-- Signature Studio Modal -->
+    <div class="pv-modal-backdrop" id="pvSigModal">
+        <div class="pv-modal">
+            <div class="pv-modal-header">
+                <span>&#9997;&#65039; Preview Signature Studio</span>
+                <button type="button" class="pv-btn" onclick="PreviewApp.closeSignatureModal()">&#10005;</button>
+            </div>
+            <div class="pv-modal-body">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; gap:8px; flex-wrap:wrap;">
+                    <div class="pv-btn-group">
+                        <button type="button" class="pv-btn active" id="sigTabDraw" onclick="PreviewApp.setSigTab('draw')">Trackpad / Draw</button>
+                        <button type="button" class="pv-btn" id="sigTabType" onclick="PreviewApp.setSigTab('type')">Type Name</button>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:6px;">
+                        <button type="button" class="pv-color-swatch active" style="background:#111111;" onclick="PreviewApp.setSigColor('#111111', this)"></button>
+                        <button type="button" class="pv-color-swatch" style="background:#0d47a1;" onclick="PreviewApp.setSigColor('#0d47a1', this)"></button>
+                        <button type="button" class="pv-color-swatch" style="background:#c62828;" onclick="PreviewApp.setSigColor('#c62828', this)"></button>
+                        <button type="button" class="pv-btn" onclick="PreviewApp.clearSigPad()">Clear</button>
+                    </div>
+                </div>
+
+                <div id="sigDrawWrap">
+                    <canvas id="pvSigCanvas" class="pv-sig-pad" width="440" height="170"></canvas>
+                </div>
+                <div id="sigTypeWrap" style="display:none;">
+                    <input type="text" id="pvSigTypeInput" placeholder="Type your signature name..." style="width:100%; padding:10px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:15px; margin-bottom:10px;">
+                    <div id="pvSigTypePreview" style="height:110px; border:1.5px dashed #94a3b8; border-radius:10px; background:#f8fafc; display:flex; align-items:center; justify-content:center; font-family:'Brush Script MT','Segoe Script','Apple Chancery',cursive; font-size:42px; color:#111111;">Your Signature</div>
+                </div>
+
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+                    <span style="font-size:11.5px; color:#64748b;">Saved signatures can be stamped anywhere on the book.</span>
+                    <button type="button" class="pv-btn pill active" onclick="PreviewApp.saveAndPlaceSignature()">Save &amp; Stamp</button>
+                </div>
+
+                <div id="pvSigSavedSection" style="margin-top:14px; border-top:1px solid #e2e8f0; padding-top:10px;">
+                    <div style="font-size:12px; font-weight:700; color:#334155;">Saved Signatures (click to place on page):</div>
+                    <div class="pv-sig-saved-list" id="pvSigSavedList"></div>
+                </div>
+            </div>
         </div>
     </div>
 
-    <script src="afm_freeform.js"></script>
-</body>
+    <!-- ================= INDEX PAGE ================= -->
+    <div class="book-page" id="page-index">
+        <div class="book-header">
+            <span>Chapter 8: Mutual Funds</span>
+            <span>Table of Contents &bull; Index</span>
+        </div>
 
+        <h1 class="chapter-title">Chapter 8: Mutual Funds</h1>
+        <div class="chapter-subtitle">Chapter Index &bull; Click any topic to jump directly</div>
+
+        <ul class="index-list">
+            <li class="index-item main">
+                <a href="#page-1" class="index-link">
+                    <span>Introduction to Mutual Funds</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-1" class="index-link">
+                    <span>Overview:</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-1" class="index-link">
+                    <span>1. MF Return vs Individual Return</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-1" class="index-link">
+                    <span>2. MF Return vs Individual Return - Opportunity Cost</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-1" class="index-link">
+                    <span>3. Holding Period Return vs Annual Return</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-1" class="index-link">
+                    <span>4. Return for close-ended Schemes</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-1" class="index-link">
+                    <span>5. Return computation - Days vs Months</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 1</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-2" class="index-link">
+                    <span>6. Total Yield of Investor</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-2" class="index-link">
+                    <span>7. Period of holding</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-2" class="index-link">
+                    <span>8. Dividend Payout vs Dividend Reinvestment Plan</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-2" class="index-link">
+                    <span>9. Computation of closing units</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-2" class="index-link">
+                    <span>10. Taxation Impact</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-2" class="index-link">
+                    <span>11. Effective Yield</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-2" class="index-link">
+                    <span>12. Front-end Load and Back-end Load</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 2</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-3" class="index-link">
+                    <span>13. Exit Load vs Lower return from MF</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-3" class="index-link">
+                    <span>14. Net Asset Value</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-3" class="index-link">
+                    <span>15. Computation of NAV when Opening net assets details are given and detailed break-up of assets and liabilities are not available:</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-3" class="index-link">
+                    <span>16. Impact of fresh unit purchase/redemption on NAV</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-3" class="index-link">
+                    <span>17. Impact of Dividend Declaration on NAV</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-3" class="index-link">
+                    <span>18. Cash Balance Computation to value NAV</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 3</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-4" class="index-link">
+                    <span>19. Valuation of equity shares and bonds for NAV computation</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-4" class="index-link">
+                    <span>20. Dividends out of realized earnings</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-4" class="index-link">
+                    <span>21. Dividend income on equity shares</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-4" class="index-link">
+                    <span>22. Mutual Fund NAV Computation - Cash and equity component</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-4" class="index-link">
+                    <span>23. Impact of Dividend Equalization</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 4</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-5" class="index-link">
+                    <span>24. Income available for distribution</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-5" class="index-link">
+                    <span>25. Expense Ratio</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-5" class="index-link">
+                    <span>26. MF Performance Evaluation - Sharpe Ratio (or) Reward to Variability Ratio</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-5" class="index-link">
+                    <span>27. MF Performance Evaluation - Treynor Ratio (or) Reward to Volatility Ratio</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-5" class="index-link">
+                    <span>28. MF Performance Evaluation - Jensen's Alpha</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-5" class="index-link">
+                    <span>29. MF Performance Evaluation - Negative Values</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-5" class="index-link">
+                    <span>30. Tracking error</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 5</span>
+                </a>
+            </li>
+            <li class="index-item main">
+                <a href="#page-6" class="index-link">
+                    <span>Test Your Understanding (23 Practice MCQs)</span>
+                    <span class="index-dots"></span>
+                    <span class="index-page-num">Page 6</span>
+                </a>
+            </li>
+        </ul>
+
+        <div class="book-footer">
+            <span>CA Final &bull; Paper 2: Advanced Financial Management (AFM)</span>
+            <span>Index</span>
+        </div>
+    </div>
+
+<!-- PAGE 1 -->
+<div class="book-page" id="page-1">
+  <div class="page-meta">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Page 1 of 9</span>
+  </div>
+<h1>Chapter 8 - Mutual Funds</h1>
+
+<h2>Introduction to Mutual Funds</h2>
+<div class="chart-container">
+    <div class="box-root">MF Introduction (Financial Doctor for Managing Investor Money)</div>
+    <div class="arrow-down">&#8595;</div>
+    <div class="chart-row" style="align-items: flex-start;">
+      <div class="box-mid"><strong>Sponsor</strong><br>(entity that establishes MF and gives initial capital)</div>
+      <div class="box-mid"><strong>Trustee</strong><br>(Ensures MF operates in the best interest of investors)</div>
+      <div class="chart-col">
+        <div class="box-mid"><strong>AMC</strong><br>(Manages the fund investments)</div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf">Incurs expenses and recovers it as part of Expense ratio</div>
+      </div>
+      <div class="chart-col">
+        <div class="box-mid"><strong>Investors / unit-holders</strong></div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf">Person who gives money and owner</div>
+      </div>
+    </div>
+  </div>
+<p><strong>Introduction to Mutual Funds:</strong></p>
+  <ul>
+    <li>Mutual fund is a financial instrument for long-term wealth creation as well as short-term investments</li>
+    <li>MF pools money from large number of investors + Invests them as per investment objective + Create returns for investors in form of NAV appreciation/Dividends</li>
+  </ul>
+
+
+<h2>Overview:</h2>
+    <ul>
+      <li>MF Return vs Individual Return</li>
+      <li>Holding period return vs Annualized Return</li>
+      <li>Dividend Payout Plan vs Dividend Reinvestment Plan</li>
+      <li>Computation of Annualized Return - Direct and Reverse Working</li>
+      <li>Reverse-working of units - Dividend Reinvestment Plan and Growth Plan</li>
+      <li>NAV computation</li>
+      <li>Dividend Equalization</li>
+      <li>MF - Performance Evaluation</li>
+      <li>Tracking Error</li>
+    </ul>
+
+<h2>1. MF Return vs Individual Return</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">MF Return vs Individual Return (Return to be earned by MF to give same return which an investor would get on his own)</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="chart-row">
+          <div class="box-mid">With Opportunity Cost</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Do cost benefit analysis to check which is better</div>
+        </div>
+        <div class="chart-row">
+          <div class="box-mid">Without Opportunity Cost</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">MF Return = [Individual Return / (1 &minus; IER)] + AER</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="note">
+    <strong>Note:</strong>
+    <ul>
+      <li><strong>Initial Expense ratio (IER)</strong> = One-time expense incurred to start a mutual fund during New Fund Offer (NFO)</li>
+      <li><strong>Annual expense ratio or Recurring expense ratio (AER)</strong> = Incurred every year to meet the regular expenses of the mutual fund such as salaries, rent, commission etc.</li>
+      <li>A person is required to spend time while investing on his own. However, investing through mutual fund will save this time and hence the same can give extra income to investor. If a question gives data on this, then we should prepare a cost-benefit analysis of own investing vs MF investing [Formula based calculation will not be possible]</li>
+    </ul>
+  </div>
+    <div class="formula-box">$$\text{MF Return} = \frac{\text{Own Return}}{1 - \text{Initial Expense Ratio}} + \text{Annual Expense Ratio}$$</div>
+    
+
+<h2>2. MF Return vs Individual Return - Opportunity Cost</h2>
+    <p>A person is required to spend time while investing on his own. However, investing through mutual fund will save this time and hence the same can give extra income to investor. If a question gives data on this, then we should prepare a cost-benefit analysis of own investing vs MF investing [Formula based calculation will not be possible]</p>
+    
+
+<h2>3. Holding Period Return vs Annual Return</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Return is function of Dividend and Capital Appreciation for an investor</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="chart-row">
+          <div class="box-mid">Holding Period Return</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Same Formula as below</div>
+        </div>
+        <div class="chart-row">
+          <div class="box-mid">Annual Return</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Above formula multiplied with (12/m)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="note">
+    <strong>Note:</strong>
+    <ul>
+      <li>NAV<sub>1</sub> = NAV at end of the period; NAV<sub>0</sub> = NAV at beginning of the period</li>
+      <li>D<sub>1</sub> = Dividends paid; CG<sub>1</sub> = Capital gains paid</li>
+      <li><strong>Relationship between Holding period Return and Annual Return:</strong> HPR is the return for the holding period without annualizing the same. We can compute Annual return by using (12/m) in the formula.</li>
+      <li><strong>Annual Return = Holding Period Return &times; (12/m)</strong></li>
+    </ul>
+  </div>
+    <div class="formula-box">$$\text{Holding Period Return} = \frac{(\text{NAV}_1 - \text{NAV}_0) + D_1 + CG_1}{\text{NAV}_0} \times 100$$</div>
+    <p>What i received - what i gave / what i gave</p>
+    <div class="formula-box">$$\text{Annual Return} = \text{Holding Period Return} \times \frac{12}{M}$$</div>
+    
+
+<h2>4. Return for close-ended Schemes</h2>
+<div class="chart-container">
+    <div class="box-root">Types of MF Schemes</div>
+    <div class="arrow-down">&#8595;</div>
+    <div class="chart-row" style="align-items: flex-start;">
+      <div class="chart-col">
+        <div class="box-mid"><strong>Open-ended Scheme</strong><br>(Entry and exit at any time)</div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf">Return computed using formula of Concept 2</div>
+      </div>
+      <div class="chart-col">
+        <div class="box-mid"><strong>Close-ended scheme</strong><br>(entry and exit at specified time)</div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf">Listed in stock market (to facilitate purchase and sale)</div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf">Purchase and sale cannot happen at NAV</div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-green">Replace NAV<sub>1</sub> and NAV<sub>0</sub> with adjusted price in formula</div>
+      </div>
+    </div>
+  </div>
+<div class="note"><strong>Note:</strong> Close-ended = Entry during NFO and exit on specified date = Listed in stock markets = Buying/selling will happen at market price which can deviate from NAV (Fair value).</div>
+    <p>A closed-ended fund is an investment fund with a fixed number of units, which are traded on the open market like stocks.</p>
+    <ul>
+      <li>The Net Asset Value (NAV) of a closed-ended fund may differ from its market price, often trading at a premium or discount to the NAV.</li>
+      <li>Therefore, when calculating returns or assessing performance, the opening and closing NAV should be adjusted to account for any premium or discount, as the market price may not directly reflect the NAV.</li>
+    </ul>
+    
+
+<h2>5. Return computation - Days vs Months</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Days or Months Calculation for Annual Return</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="chart-row">
+          <div class="box-mid">Question specifies that a year consist of 360/365 days</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Do return computation on number of days</div>
+        </div>
+        <div class="chart-row">
+          <div class="box-mid">No such information</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Do computation on months basis</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="note">
+    <strong>Note:</strong>
+    <ul>
+      <li>Number of days = Redemption date &minus; Investment date</li>
+      <li>Date of investment/redemption may be considered/ignored in number of days based on assumption. Investment made on March 1 and redeemed on March 31 can be taken as 31 days / 30 days / 29 days based on assumption. [ICAI hasn't been consistent in including/excluding date of investment]</li>
+    </ul>
+  </div>
+    <p>If a question specifies that a year consists of 365 or 360 days, use this figure in the numerator to annualize the return based on the exact number of investment days (Basically use days to compute annual return). In cases without such information, calculate the return based on the investment period in months.</p>
+    <ul>
+      <li>The number of investment days is calculated as the difference between the redemption date and the investment date. The investment date itself may be included or excluded in the count, depending on your chosen assumption. [ICAI hasn't been consistent in including/excluding date of investment]</li>
+    </ul>
+  <div class="book-footer">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Page 1</span>
+  </div>
+</div>
+<!-- PAGE 2 -->
+<div class="book-page" id="page-2">
+  <div class="page-meta">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Page 2 of 9</span>
+  </div>
+<h2>6. Total Yield of Investor</h2>
+    <p>An MF investor can invest in different schemes and returns for each investment can be computed using the above formula. For total yield we should consider the below formula:</p>
+    <div class="formula-box">$$\text{Total Yield} = \frac{\text{Capital Gain} + \text{Dividend}}{\text{Total Amount Invested}} \times 100$$</div>
+    
+
+<h2>7. Period of holding</h2>
+    <p>Period of holding can be computed using annual return and holding period return</p>
+    <div class="formula-box">$$\text{Period of Holding} = \frac{\text{Holding Period Return}}{\text{Annual Return}} \times 365\text{ days (or } 12\text{ months)}$$</div>
+    
+
+<h2>8. Dividend Payout vs Dividend Reinvestment Plan</h2>
+<div class="chart-container">
+    <div class="box-root">Dividend Declared by MF [Dividend Rate &times; Face value]</div>
+    <div class="arrow-down">&#8595;</div>
+    <div class="chart-row" style="align-items: flex-start;">
+      <div class="chart-col">
+        <div class="box-mid"><strong>Dividend Payout Plan</strong></div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf">Paid in Cash<br>Return computed using formula of Concept 2</div>
+      </div>
+      <div class="chart-col">
+        <div class="box-mid"><strong>Dividend Reinvestment Plan</strong></div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf">Dividend is re-invested and given extra units<br>HPR = [(Closing value &minus; Opening value) / Opening value] &times; 100</div>
+      </div>
+    </div>
+  </div>
+    <p>In a dividend payout plan, the investor will get dividend in Rupees and in case of dividend reinvestment plan dividend will get reinvested and we will get additional units (Dividend Amount/Re-investment NAV). Return for dividend payout plan would be computed as per the above formula. Return for dividend re-investment plan would be computed as per the below formula:</p>
+    <div class="formula-box">$$\text{Holding Period Return} = \frac{\text{Closing Value} - \text{Opening Investment}}{\text{Opening Investment}} \times 100$$</div>
+    <div class="formula-box">$$\text{Annual Return} = \frac{\text{Closing Value} - \text{Opening Investment}}{\text{Opening Investment}} \times \frac{12}{m} \times 100$$</div>
+    <p><strong>Note:</strong> Dividend rate is to be applied on face value of units to calculate dividend earned by the investor. This will also help in computing the number of units re-invested in dividend reinvestment plan</p>
+    
+
+<h2>9. Computation of closing units</h2>
+    <p>Closing units of MF investor will not be equal to opening units in case of dividend re-investment or bonus issue. Following formats can be used for computing closing units:</p>
+    <h3>Dividend Reinvestment Plan:</h3>
+    <table class="book-table">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Unit held (A)</th>
+          <th>Dividend %</th>
+          <th>Amount (B) (A × Face value × Dividend %)</th>
+          <th>Reinvestment NAV (C)</th>
+          <th>New units (D = B/C)</th>
+          <th>Total units (A + D)</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <h3>Bonus Plan:</h3>
+    <table class="book-table">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Unit held (A)</th>
+          <th>Bonus ratio</th>
+          <th>Bonus units (B = A × Bonus ratio)</th>
+          <th>Total units (A + B)</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    
+
+<h2>10. Taxation Impact</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Taxation Impact</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="box-leaf">Cost of Acquisition of bonus units is 0</div>
+        <div class="box-leaf">STT is not tax deductible expense for computing capital gain</div>
+      </div>
+    </div>
+  </div>
+    <p>Cost of acquisition of bonus units will be taken as zero. Securities Transaction Tax is not allowed as tax deductible expense while computing long-term capital gain and short-term capital gain</p>
+
+<h2>11. Effective Yield</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Effective Yield</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="box-mid">Return computed as Annual return through formula ignores Time value of Money and hence not fully accurate</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="box-leaf">Compute return as IRR of the investor<br>(Day 0: Outflow | Maturity: Inflow)</div>
+    </div>
+  </div>
+    <p>Effective yield is normally computed using the below formula:</p>
+    <div class="formula-box">$$\text{Annual Return} = \frac{\text{Closing Value} - \text{Opening Investment}}{\text{Opening Investment}} \times \frac{12}{m} \times 100$$</div>
+    <p>However, the same can also be computed using IRR method if there is a single inflow and single outflow scenario and number of years map to a whole number.</p>
+    
+<h3>Example:</h3>
+    <p>Compute effective yield using annual return method and IRR method from following information:</p>
+    <ul>
+      <li>Amount invested on day 0 = Rs.2,00,000</li>
+      <li>Amount received at end of year 5 = Rs.2,39,003</li>
+    </ul>
+    <p><strong>Return under Annual Return Method:</strong></p>
+    <table class="book-table">
+      <thead>
+        <tr>
+          <th>Particulars</th>
+          <th>Calculation</th>
+          <th>Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Amount received on maturity</td>
+          <td>5,915.93 × 40.40</td>
+          <td>2,39,003</td>
+        </tr>
+        <tr>
+          <td>Less: Amount invested</td>
+          <td></td>
+          <td>(2,00,000)</td>
+        </tr>
+        <tr>
+          <td>Return in Rs. for 5 years</td>
+          <td></td>
+          <td>39,003</td>
+        </tr>
+        <tr>
+          <td>Return per year</td>
+          <td>39,003 / 5</td>
+          <td>7,800.60</td>
+        </tr>
+        <tr>
+          <td>Return in %</td>
+          <td>(7800.60 / 2,00,000) × 100</td>
+          <td>3.90%</td>
+        </tr>
+      </tbody>
+    </table>
+    <p><strong>Return under IRR Method:</strong></p>
+    <table class="book-table">
+      <thead>
+        <tr>
+          <th>Year</th>
+          <th>Cash flow</th>
+          <th>PVF@3%</th>
+          <th>DCF</th>
+          <th>PVF@4%</th>
+          <th>DCF</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>0</td>
+          <td>-2,00,000</td>
+          <td>1</td>
+          <td>(2,00,000)</td>
+          <td>1</td>
+          <td>(2,00,000)</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>2,39,003</td>
+          <td>0.863</td>
+          <td>2,06,260</td>
+          <td>0.822</td>
+          <td>1,96,461</td>
+        </tr>
+        <tr>
+          <td>NPV</td>
+          <td></td>
+          <td></td>
+          <td>6,260</td>
+          <td></td>
+          <td>(3,539)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>IRR = L1 + (NPV at L1 / (NPV at L1 - NPV at L2)) × (L2 - L1) = 3 + (6,260 / (6,260 - (-3,539))) × (4 - 3) = 3 + 0.64 = 3.64%</p>
+
+<h2>12. Front-end Load and Back-end Load</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Load in MF</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="chart-row">
+          <div class="box-mid">Front-end Load (or) Entry Load</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Collected extra on entry and hence increases purchase price</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-green">(Public offer price &minus; NAV) / NAV</div>
+        </div>
+        <div class="chart-row">
+          <div class="box-mid">Back-end Load (or) exit load</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Collected on exit and hence decreases redemption price</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-green">(NAV &minus; Redemption Price) / NAV</div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <div class="formula-box">$$\text{Front-end Load} = \frac{\text{Public Offer Price} - \text{NAV}}{\text{NAV}}$$</div>
+    <div class="formula-box">$$\text{Back-end Load} = \frac{\text{NAV} - \text{Redemption Price}}{\text{NAV}}$$</div>
+    <p><strong>Note:</strong></p>
+    <ul>
+      <li>Front-end load is otherwise called as entry load and is added to opening NAV</li>
+      <li>Back-end load is otherwise called as exit load and is deducted from closing NAV</li>
+    </ul>
+  <div class="book-footer">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Page 2</span>
+  </div>
+</div>
+<!-- PAGE 3 -->
+<div class="book-page" id="page-3">
+  <div class="page-meta">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Page 3 of 9</span>
+  </div>
+<h2>13. Exit Load vs Lower return from MF</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Exit strategy of under-performing MF</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="chart-row">
+          <div class="box-mid">No exit Load</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Exit Immediately</div>
+        </div>
+        <div class="chart-row">
+          <div class="box-mid">Exit Load exist</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Check proportionate % loss in return as compared to exit load and decide</div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <p>An individual invested in a mutual fund (MF) might come across a fresh purchasing opportunity that promises improved returns. Nonetheless, the MF investor could potentially incur an exit load if they choose to exit their current investment prematurely. In this particular situation, it becomes essential to evaluate the cost of the exit load in comparison to the potential loss in returns. Based on this assessment, a decision can be made regarding whether it's prudent to sell the mutual fund investment.</p>
+
+
+<h2>14. Net Asset Value</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">NAV (Fair value per unit of MF)</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="chart-row">
+          <div class="box-mid">Asset and Liabilities details available</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Formula 1</div>
+        </div>
+        <div class="chart-row">
+          <div class="box-mid">Asset and Liabilities details not available</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Formula 2</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="note">
+    <strong>Note for Formula 1:</strong>
+    <ul>
+      <li>Assets of mutual fund include equity investment, debt investment, money market instrument, cash balance, receivables and other assets.</li>
+      <li>Liabilities of mutual fund include outstanding expenses, amount payable on shares and other payables.</li>
+    </ul>
+    <strong>Note for Formula 2:</strong> Net assets will increase due to factors like portfolio appreciation, dividends received, income earned, and fresh inflows. Conversely, net assets will decrease due to portfolio depreciation, expenses, and redemptions.<br>
+    <strong>Unit of MF vs Share of company:</strong> For computing NAV, we will use number of units as denominator. The funds received by MF may get invested in equity shares. Number of shares allotted to MF will not impact the denominator.
+  </div>
+    <p>Net Asset Value (NAV) is the fair value per unit of Mutual Fund (MF). It basically signifies the realizable value that the investor will get for each unit.</p>
+    <div class="formula-box">$$\text{NAV} = \frac{\text{Market Value of Assets} - \text{Value of Liabilities}}{\text{Number of Units}}$$</div>
+    <p>Assets of mutual fund include equity investment, debt investment, money market instrument, cash balance, receivables and other assets</p>
+    <p>Liabilities of mutual fund include outstanding expenses, amount payable on shares and other payables</p>
+
+<h2>15. Computation of NAV when Opening net assets details are given and detailed break-up of assets and liabilities are not available:</h2>
+    <p>In some questions, detailed information on assets and liabilities may not be provided, but the opening net assets will be available. Net assets will increase due to factors like portfolio appreciation, dividends received, income earned, and fresh inflows. Conversely, net assets will decrease due to portfolio depreciation, expenses, and redemptions. NAV will be computed in this manner:</p>
+    <div class="formula-box">$$\text{Closing NAV} = \frac{\text{Opening Networth} + \text{Items Increasing Networth} - \text{Items Reducing Networth}}{\text{Opening Units} + \text{New Units Issued} - \text{Redemptions}}$$</div>
+    
+
+<h2>16. Impact of fresh unit purchase/redemption on NAV</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Impact of events on NAV</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="chart-row">
+          <div class="box-mid">Fresh Purchase / Redemption</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">No impact as Numerator and denominator is impacted equally</div>
+        </div>
+        <div class="chart-row">
+          <div class="box-mid">Dividend Declaration</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">NAV falls by the amount of Dividend per unit</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="note">
+    <strong>Note:</strong>
+    <ul>
+      <li>Dividend declaration will lead to fall in NAV by the amount of Dividend per unit. This is because net assets of the MF will decline by the amount of dividend (Either due to liability creation or due to cash payment).</li>
+      <li>Any reinvestment of dividends will happen at revised NAV post fall. This is because dividends are declared, NAV falls and post that dividend is reinvested.</li>
+    </ul>
+  </div>
+    <p>NAV of mutual fund does not change due to fresh inflow/redemption. This is because units change proportionately with change in Networth. NAV will change if there is a change in value of underlying assets of Mutual Fund</p>
+
+<h2>17. Impact of Dividend Declaration on NAV</h2>
+    <p>NAV will fall by the amount of dividend once the same is declared by Mutual Fund</p>
+
+<h2>18. Cash Balance Computation to value NAV</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Tracking of cash inflows and outflows</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="chart-row">
+          <div class="box-mid">Not possible</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Record cash as an asset if given for NAV computation – else ignore it</div>
+        </div>
+        <div class="chart-row">
+          <div class="box-mid">Possible</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Prepare Cash book and compute closing cash and consider in NAV</div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <p>If it is possible to track inflows and outflows of a mutual fund then we are required to compute closing cash balance by adding inflows and deducting outflows from opening cash balance. Closing cash balance will form part of assets for computing NAV.</p>
+    <table class="book-table">
+      <thead>
+        <tr>
+          <th>Particulars</th>
+          <th>Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Opening Cash Balance (A)</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td><strong>Add: Receipts:</strong></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Inflow from unit holders</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Sale of shares</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Dividend received</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Interest received</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Other income</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Total Receipts (B)</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td><strong>Less: Payments:</strong></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Purchase of shares</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Expenses paid</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Redemption of units</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Dividends paid</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Total Payments (C)</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Closing Cash Balance (A + B - C)</td>
+          <td>XXX</td>
+        </tr>
+      </tbody>
+    </table>
+  <div class="book-footer">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Page 3</span>
+  </div>
+</div>
+<!-- PAGE 4 -->
+<div class="book-page" id="page-4">
+  <div class="page-meta">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Page 4 of 9</span>
+  </div>
+<h2>19. Valuation of equity shares and bonds for NAV computation</h2>
+<div class="chart-container">
+    <div class="box-root">Valuation of Assets</div>
+    <div class="arrow-down">&#8595;</div>
+    <div class="chart-row" style="align-items: flex-start;">
+      <div class="chart-col">
+        <div class="box-mid"><strong>Equity shares</strong></div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf">Amount invested &times; (Closing index value / Index on date of investment)</div>
+      </div>
+      <div class="chart-col">
+        <div class="box-mid"><strong>Bonds</strong> (Current yield formula)</div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf">Interest in Rs. / Current Yield in %</div>
+      </div>
+    </div>
+  </div>
+    <p><strong>Valuation of equity shares:</strong> Closing value of equity investments can be computed based on index value. It is computed using below formula:</p>
+    <div class="formula-box">$$\text{Closing Value of Equity} = \text{Amount Invested} \times \frac{\text{Closing Index Value}}{\text{Index Value on Date of Investment}}$$</div>
+    <p><strong>Valuation of bonds:</strong> We can use the formula of current yield to value the bond if the interest rate on bond and investor expectation (yield) is given in question</p>
+    <div class="formula-box">$$\text{Current Yield} = \frac{\text{Interest of Bond}}{\text{Value of Bond}}$$</div>
+    
+
+<h2>20. Dividends out of realized earnings</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Dividends out of realized earnings</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="box-leaf">Dividends distributed = Realized earnings &times; Specific %<br>Realized earnings = Dividend/interest income of MF + Realized capital gain</div>
+    </div>
+  </div>
+    <p>An MF may declare dividend as a proportion of realized earnings. Realized earnings = Interest earned + Dividends earned + Realized capital gain</p>
+    
+
+<h2>21. Dividend income on equity shares</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Dividend income of MF on its investments</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="chart-row">
+          <div class="box-mid">Original Shares</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Applicable and will be received</div>
+        </div>
+        <div class="chart-row">
+          <div class="box-mid">Rights shares / Bonus shares</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Will not be applicable in case dividend declared before allotment of bonus/rights shares</div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <ul>
+      <li>Mutual Funds allocate investments across a range of equity shares, and any dividends declared by these companies contribute to the mutual fund's earnings.</li>
+      <li>When a company issues bonus shares, additional shares are granted to the mutual fund if such an event occurs. However, in the event of a dividend declaration prior to the bonus record date, the dividend income will be applicable only on the original shares held by the mutual fund and not the newly allotted bonus shares.</li>
+    </ul>
+    
+
+<h2>22. Mutual Fund NAV Computation - Cash and equity component</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Break-up of NAV</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="chart-row">
+          <div class="box-mid">Cash component</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Will decline by expense per unit</div>
+        </div>
+        <div class="chart-row">
+          <div class="box-mid">Equity Component</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Will increase or decrease based on market change</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="note">
+    <strong>Note:</strong>
+    <ul>
+      <li>Annual expense is Rs.4 per unit and hence proportionate expense for 3 months is Rs.1 per unit.</li>
+      <li>% change in equity = Beta &times; % change in market = 1.50 &times; 8 = 12.00%.</li>
+    </ul>
+  </div>
+<p>Cash component of MF will decline by expense per unit whereas equity component will change based on movement of market. Beta can be used to find the percentage change in equity component when NIFTY change is given.</p>
+    <div class="formula-box">$$\%\text{ Change in Equity} = \beta \times \%\text{ Change in Market}$$</div>
+    
+<h3>Example:</h3>
+    <p>ABC Mutual Fund has NAV of Rs.25(consisting 90% equity and remaining cash). Annual expense is Rs.4 per unit. The share market declined by 8% over next three months. Beta of ABC Mutual Fund is 1.5 Times. How much is the NAV of ABC Mutual Fund at end of three months?</p>
+    <p><strong>Answer:</strong></p>
+    <table class="book-table">
+      <thead>
+        <tr>
+          <th>Particulars</th>
+          <th>Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1. Opening NAV</td>
+          <td>25.00</td>
+        </tr>
+        <tr>
+          <td>Represented by equity</td>
+          <td>22.50 [25.00 × 90%]</td>
+        </tr>
+        <tr>
+          <td>Represented by cash</td>
+          <td>2.50 [25.00 × 10%]</td>
+        </tr>
+        <tr>
+          <td>2. Closing NAV</td>
+          <td>21.30 [19.80 + 1.50]</td>
+        </tr>
+        <tr>
+          <td>Represented by equity</td>
+          <td>19.80 [22.50 - 12%]</td>
+        </tr>
+        <tr>
+          <td>Represented by cash</td>
+          <td>1.50 [2.50 - 1.00]</td>
+        </tr>
+      </tbody>
+    </table>
+    <p><strong>Note:</strong></p>
+    <ul>
+      <li>Annual expense is Rs.4 per unit and hence proportionate expense for 3 months is Rs.1 per unit</li>
+      <li>% change in equity = Beta × % change in market = 1.50 × 8 = 12.00%</li>
+    </ul>
+
+<h2>23. Impact of Dividend Equalization</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">MF reports daily NAV</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="chart-row">
+          <div class="box-mid">Yes</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">No need to do dividend equalization adjustment</div>
+        </div>
+        <div class="chart-row">
+          <div class="box-mid">No (Practical world this option is not there)</div>
+          <div class="arrow-right">&#8594;</div>
+          <div class="box-leaf">Purchase NAV = Opening NAV + Entry Load + Dividend equalization per unit<br>Redemption NAV = Opening NAV &minus; Exit Load + Dividend Equalization per unit</div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <ul>
+      <li>A mutual fund earns income periodically. However, if the NAV is not computed periodically, then there will be a need to adjust NAV to the extent of Dividend equalization.</li>
+    </ul>
+    <div class="formula-box">$$\text{Dividend Equalization per Unit} = \frac{\text{Total Income Earned}}{\text{Number of Units}}$$</div>
+    <p><strong>Adjustment in issue price:</strong> An investor entering into a mutual fund will have to pay issue price. Issue price = Opening NAV + Dividend equalization adjustment + Entry load</p>
+    <p><strong>Adjustment in re-purchase Price:</strong> An investor exiting mutual fund will be paid re-purchase price. Re-purchase price = Opening NAV + Dividend equalization - Exit Load.</p>
+    <p>Equalization amount received from MF investor on purchase is added to income of MF. Similarly, equalization amount paid to MF investor on redemption is deducted from income of MF</p>
+  <div class="book-footer">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Page 4</span>
+  </div>
+</div>
+<!-- PAGE 5 -->
+<div class="book-page" id="page-5">
+  <div class="page-meta">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Page 5 of 9</span>
+  </div>
+<h2>24. Income available for distribution</h2>
+    <p>Dividends paid by a mutual fund should be from the income available for distribution and the same is computed using the following format:</p>
+    <table class="book-table">
+      <thead>
+        <tr>
+          <th>Particulars</th>
+          <th>No of units (lacs)</th>
+          <th>Per unit</th>
+          <th>Amount (in lacs)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Income of Month 1</td>
+          <td>Opening units</td>
+          <td>XXX</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Add: Inflow from MF buyers (Dividend equalization received on MF issue)</td>
+          <td>Units issued</td>
+          <td>XXX</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Total income till Month 1</td>
+          <td>XXX</td>
+          <td>XXX</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Income of Month 2</td>
+          <td>XXX</td>
+          <td>XXX</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Total income till Month 2</td>
+          <td>XXX</td>
+          <td>XXX</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Less: Redemption in Month 2 (Dividend equalization paid on MF redemption)</td>
+          <td>(XXX)</td>
+          <td>XXX</td>
+          <td>(XXX)</td>
+        </tr>
+        <tr>
+          <td>Revised income till Month 2</td>
+          <td>XXX</td>
+          <td>XXX</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Income of Month 3</td>
+          <td>XXX</td>
+          <td>XXX</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Income available for distribution</td>
+          <td>XXX</td>
+          <td>XXX</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td>Less: Dividend distributed</td>
+          <td>XXX</td>
+          <td>XXX</td>
+          <td>XXX</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>XXX</td>
+          <td>XXX</td>
+          <td>XXX</td>
+        </tr>
+      </tbody>
+    </table>
+
+<h2>25. Expense Ratio</h2>
+<div class="chart-container">
+    <div class="box-root">Expense Ratio (Office expenses, rent, fund management expenses etc.)</div>
+    <div class="arrow-down">&#8595;</div>
+    <div class="chart-row">
+      <div class="box-leaf">Expense ratio = [Annual Expense per unit / Opening (or) Closing (or) Average NAV] &times; 100</div>
+      <div class="box-leaf">Expense per unit = Total Expenses / Number of units</div>
+    </div>
+  </div>
+    <div class="formula-box">$$\text{Expense Ratio (Closing NAV)} = \frac{\text{Annual Expense per Unit}}{\text{Closing NAV}} \times 100$$</div>
+    <div class="formula-box">$$\text{Expense Ratio (Opening NAV)} = \frac{\text{Annual Expense per Unit}}{\text{Opening NAV}} \times 100$$</div>
+    <div class="formula-box">$$\text{Expense Ratio (Average NAV)} = \frac{\text{Annual Expense per Unit}}{\text{Average NAV}} \times 100$$</div>
+    
+
+<h2>26. MF Performance Evaluation - Sharpe Ratio (or) Reward to Variability Ratio</h2>
+<div class="chart-container">
+    <div class="box-root">MF Performance Evaluation</div>
+    <div class="arrow-down">&#8595;</div>
+    <div class="chart-row" style="align-items: flex-start;">
+      <div class="chart-col">
+        <div class="box-mid"><strong>Undiversified MF</strong></div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf"><strong>Sharpe Ratio</strong> (Reward to Variability)<br>(Actual return &minus; Risk free) / Standard Deviation</div>
+        <div class="box-green">Higher the better</div>
+      </div>
+      <div class="chart-col">
+        <div class="box-mid"><strong>Diversified MF</strong></div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf"><strong>Treynor Ratio</strong> (Reward to Volatility)<br>(Actual return &minus; Risk free) / Beta</div>
+        <div class="box-green">Higher the better</div>
+      </div>
+      <div class="chart-col">
+        <div class="box-mid"><strong>Either of them</strong></div>
+        <div class="arrow-down">&#8595;</div>
+        <div class="box-leaf"><strong>Jensen Alpha</strong><br>Actual return &minus; Required return as per CAPM</div>
+        <div class="box-green">Higher Positive Alpha is Better</div>
+      </div>
+    </div>
+  </div>
+    <p>This is used for undiversified portfolio. Higher Sharpe Ratio is better.</p>
+    <div class="formula-box">$$\text{Sharpe Ratio} = \frac{R_p - R_f}{\sigma_p}$$</div>
+
+<h2>27. MF Performance Evaluation - Treynor Ratio (or) Reward to Volatility Ratio</h2>
+    <p>This is used for diversified portfolio. Higher Treynor Ratio is better.</p>
+    <div class="formula-box">$$\text{Treynor Ratio} = \frac{R_p - R_f}{\beta_p}$$</div>
+    
+
+<h2>28. MF Performance Evaluation - Jensen's Alpha</h2>
+    <p>Alpha = Actual return - Required return as per CAPM. Higher positive Alpha is better</p>
+    
+
+<h2>29. MF Performance Evaluation - Negative Values</h2>
+    <p>Sharpe/Treynor/Alpha can be negative if the return of security is lower than risk-free return</p>
+
+<h2>30. Tracking error</h2>
+<div class="chart-container">
+    <div class="chart-row">
+      <div class="box-root">Tracking error</div>
+      <div class="arrow-right">&#8594;</div>
+      <div class="chart-col">
+        <div class="box-mid">Applicable for MF which tracks any index. Example: Nifty Index MF</div>
+        <div class="box-leaf">Computes the amount of variation in performance as compared to the index</div>
+      </div>
+    </div>
+  </div>
+<div class="note">
+    <strong>Note:</strong>
+    <ul>
+      <li>Differential return = Index fund return &minus; benchmark return</li>
+      <li>Deviation = Differential return &minus; average differential return</li>
+      <li>Variance = Total of deviation&sup2; column / (n &minus; 1) = 1.26 / (5 &minus; 1) = 0.315</li>
+      <li>Standard deviation (Tracking error) = &radic;0.315 = 0.5612%</li>
+    </ul>
+  </div>
+    <p>Tracking error is the deviation of security return as compared to a benchmark return. Standard deviation of differential return is called tracking error. Differential return = MF return - Benchmark return</p>
+    <div class="formula-box">$$\text{Variance} = \frac{\sum (d - \bar{d})^2}{n - 1}$$</div>
+  <div class="book-footer">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Page 5</span>
+  </div>
+</div>
+<!-- PAGE 6 (Test Your Understanding) -->
+<div class="book-page" id="page-6">
+  <div class="page-meta">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Test Your Understanding &bull; Page 6 of 9</span>
+  </div>
+<h2>Test Your Understanding (23 Practice MCQs)</h2>
+<div class="tyu-score-bar">
+  <span>Fresh practice numbers &amp; scenarios &bull; Click an option to check your understanding</span>
+  <div style="display:flex; align-items:center; gap:10px;">
+    <strong id="tyuScoreDisplay">Score: 0 / 23</strong>
+    <button type="button" class="tyu-reset-btn" onclick="resetTYU()">Reset Quiz</button>
+  </div>
+</div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q1</span>
+    <span class="tyu-q-topic">MF Return vs Individual Return</span>
+  </div>
+  <p class="tyu-q-text">Mr. Aarav can earn a return of 14% on his own. Initial expense ratio of Zenith Mutual Fund is 4% and annual expense ratio is 1.5%. How much should Zenith Mutual Fund earn to give Aarav a return of 14%?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 15.50%</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 16.08%</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 16.58%</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 15.96%</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. 16.08%</strong></p>
+      <p>MF Return = 0.14 / (1 &minus; 0.04) + 0.015 = 0.145833 + 0.015 = 0.160833 = <strong>16.08%</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q2</span>
+    <span class="tyu-q-topic">MF Return vs Individual Return (Opportunity Cost)</span>
+  </div>
+  <p class="tyu-q-text">Ms. Priya can earn 16% on her own, whereas Apex Mutual Fund gives her a return of 14%. Her portfolio value is Rs. 80 lacs. Priya is a practicing Chartered Accountant currently earning professional income of Rs. 36 lacs and spends 10% of her time managing her portfolio. If she devotes this time to her profession, her income will increase proportionately. What is her net gain or loss in investing in the MF?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> Net loss of Rs. 1.60 lacs</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> Net gain of Rs. 2.40 lacs</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> Net gain of Rs. 4.00 lacs</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> Net gain of Rs. 1.60 lacs</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. Net gain of Rs. 2.40 lacs</strong></p>
+      <p>Loss in MF investment = 80 lacs &times; (16% &minus; 14%) = (Rs. 1,60,000). Increase in professional income = 36 lacs &times; (10 / 90) = Rs. 4,00,000. Net benefit = 4,00,000 &minus; 1,60,000 = <strong>Rs. 2,40,000 (Net gain of Rs. 2.40 lacs)</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="2">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q3</span>
+    <span class="tyu-q-topic">Holding Period Return vs Annual Return</span>
+  </div>
+  <p class="tyu-q-text">Opening NAV = Rs. 25; Closing NAV at end of Month 4 = Rs. 27. Dividend paid in Month 1 = Rs. 1.50; Dividend paid in Month 2 = Rs. 0.75; Dividend declared but not yet paid in Month 4 = Rs. 0.75. What is the annualized return of the investor?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 20.00%</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 51.00%</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 60.00%</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 68.00%</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: c. 60.00%</strong></p>
+      <p>Total Dividends (paid + declared) = 1.50 + 0.75 + 0.75 = Rs. 3.00. Annual Return = [(27 &minus; 25 + 3) / 25] &times; (12 / 4) &times; 100 = (5 / 25) &times; 3 &times; 100 = <strong>60.00%</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q4</span>
+    <span class="tyu-q-topic">Annualizing Holding Period Return</span>
+  </div>
+  <p class="tyu-q-text">Holding period return for 4 months is 5.5%. How much is the annualized return?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 11.00%</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 16.50%</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 22.00%</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 5.50%</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. 16.50%</strong></p>
+      <p>Annual Return = HPR &times; (12 / m) = 5.5% &times; (12 / 4) = <strong>16.50%</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="0">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q5</span>
+    <span class="tyu-q-topic">Return for Close-Ended Schemes</span>
+  </div>
+  <p class="tyu-q-text">NAV as on 1.1.2024 was Rs. 20 (trading at a 5% premium). NAV as on 31.12.2024 is Rs. 24 (trading at a 5% discount). Dividend and capital gain distributions during the year are Rs. 1.00 and Rs. 2.00 respectively. What is the annual return?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 22.86%</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 35.00%</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 25.00%</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 20.45%</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: a. 22.86%</strong></p>
+      <p>Opening Market Price = 20 &times; 1.05 = Rs. 21.00. Closing Market Price = 24 &times; 0.95 = Rs. 22.80. Annual Return = [(22.80 &minus; 21.00 + 1.00 + 2.00) / 21.00] &times; 100 = (4.80 / 21.00) &times; 100 = <strong>22.86%</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q6</span>
+    <span class="tyu-q-topic">Total Yield of Investor</span>
+  </div>
+  <p class="tyu-q-text">Mr. Rohan invested in three schemes of Horizon Mutual Fund: Scheme P (Invested Rs. 3,00,000; Dividend Rs. 9,000; Capital Gain Rs. 15,000), Scheme Q (Invested Rs. 4,00,000; Dividend Rs. 20,000; Capital Loss Rs. 28,000), and Scheme R (Invested Rs. 5,00,000; Dividend Rs. 18,000; Capital Gain Rs. 20,000). What is the total yield of the investor?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 3.92%</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 4.50%</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 5.10%</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 4.25%</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. 4.50%</strong></p>
+      <p>Total Invested = 3,00,000 + 4,00,000 + 5,00,000 = Rs. 12,00,000. Net Capital Gain = 15,000 &minus; 28,000 + 20,000 = Rs. 7,000. Total Dividend = 9,000 + 20,000 + 18,000 = Rs. 47,000. Total Yield = [(7,000 + 47,000) / 12,00,000] &times; 100 = 54,000 / 12,00,000 &times; 100 = <strong>4.50%</strong>.</p>
+    </div>
+  </details>
+</div>
+  <div class="book-footer">
+    <span>CA Final AFM &bull; Test Your Understanding (Q1&ndash;Q6)</span>
+    <span>Page 6</span>
+  </div>
+</div>
+<!-- PAGE 7 (Test Your Understanding) -->
+<div class="book-page" id="page-7">
+  <div class="page-meta">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Test Your Understanding &bull; Page 7 of 9</span>
+  </div>
+<div class="tyu-card" data-ans="0">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q7</span>
+    <span class="tyu-q-topic">Period of Holding</span>
+  </div>
+  <p class="tyu-q-text">Holding period return = 3.0%. Annual return = 15%. Number of days in a year = 365. What is the period of holding of the investment?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 73 days</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 75 days</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 90 days</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 60 days</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: a. 73 days</strong></p>
+      <p>Period of Holding = (HPR / Annual Return) &times; 365 = (3.0 / 15) &times; 365 = <strong>73 days</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q8</span>
+    <span class="tyu-q-topic">Dividend Payout vs Dividend Reinvestment Plan</span>
+  </div>
+  <p class="tyu-q-text">Ms. Kavya invested Rs. 1,50,000 when NAV was Rs. 15 per unit. The fund declared income distribution of Rs. 1.50 per unit and capital gain distribution of Rs. 0.50 per unit. On the ex-dividend date, NAV was Rs. 20 per unit. Closing NAV at year-end is Rs. 24. How much is the extra gain under the Dividend Reinvestment Plan compared to the Dividend Payout Plan?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> Rs. 2,000</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> Rs. 4,000</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> Rs. 6,000</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> Rs. 24,000</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. Rs. 4,000</strong></p>
+      <p>Opening Units = 1,50,000 / 15 = 10,000 units. Total Distribution = 10,000 &times; (1.50 + 0.50) = Rs. 20,000.<br>Payout Plan Total = 20,000 + (10,000 &times; 24) = Rs. 2,60,000.<br>Reinvestment Plan: New Units = 20,000 / 20 = 1,000 &rArr; Total Units = 11,000 &rArr; Value = 11,000 &times; 24 = Rs. 2,64,000.<br>Extra Gain = 2,64,000 &minus; 2,60,000 = <strong>Rs. 4,000</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="2">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q9</span>
+    <span class="tyu-q-topic">Computation of Closing Units (Dividend Reinvestment)</span>
+  </div>
+  <p class="tyu-q-text">Mr. Vikram invested Rs. 2,00,000 on 1.4.2021 (NAV Rs. 25; Face Value Rs. 10). Crest Mutual Fund declared a 25% dividend on 1.4.2022 (reinvested at NAV Rs. 25) and a 20% dividend on 1.4.2023 (reinvested at NAV Rs. 44). What are the closing units?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 8,800 units</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 9,000 units</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 9,200 units</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 9,400 units</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: c. 9,200 units</strong></p>
+      <p>Opening Units = 2,00,000 / 25 = 8,000 units.<br>1.4.2022: Div = 8,000 &times; (25% &times; 10) = Rs. 20,000 &rArr; New Units = 20,000 / 25 = 800 &rArr; Balance = 8,800 units.<br>1.4.2023: Div = 8,800 &times; (20% &times; 10) = Rs. 17,600 &rArr; New Units = 17,600 / 44 = 400 &rArr; Closing Units = <strong>9,200 units</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="2">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q10</span>
+    <span class="tyu-q-topic">Computation of Closing Units (Bonus Plan)</span>
+  </div>
+  <p class="tyu-q-text">Ms. Meera invested Rs. 1,20,000 on 1.4.2020 when NAV was Rs. 20 per unit. Bonus ratios declared were 1:3 on 1.10.2020, 1:4 on 1.4.2022, and 1:5 on 1.4.2023. Compute the closing number of units.</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 10,000 units</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 11,500 units</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 12,000 units</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 12,500 units</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: c. 12,000 units</strong></p>
+      <p>Opening Units = 1,20,000 / 20 = 6,000.<br>1.10.2020 (1:3 Bonus): 6,000 + 2,000 = 8,000 units.<br>1.4.2022 (1:4 Bonus): 8,000 + 2,000 = 10,000 units.<br>1.4.2023 (1:5 Bonus): 10,000 + 2,000 = <strong>12,000 units</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q11</span>
+    <span class="tyu-q-topic">Front-end Load</span>
+  </div>
+  <p class="tyu-q-text">The NAV of Summit Equity Fund is Rs. 40 and the public offer price is Rs. 41.60. What is the front-end load percentage?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 3.85%</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 4.00%</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 1.60%</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 4.20%</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. 4.00%</strong></p>
+      <p>Front-end Load = (Public Offer Price &minus; NAV) / NAV = (41.60 &minus; 40) / 40 = 1.60 / 40 = <strong>4.00%</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q12</span>
+    <span class="tyu-q-topic">Exit Load Calculation</span>
+  </div>
+  <p class="tyu-q-text">Three funds report annualized returns: Fund Alpha = 11%, Fund Beta = &minus;8%, Fund Gamma = 16%. An investor puts Rs. 50,000 into Fund Alpha for 1 year, which charges a 2% exit load. How much exit load is deducted upon redemption?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> Rs. 1,000</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> Rs. 1,110</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> Rs. 1,100</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> Rs. 555</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. Rs. 1,110</strong></p>
+      <p>Closing Value before exit load = 50,000 &times; 1.11 = Rs. 55,500. Exit Load (2% on redemption value) = 55,500 &times; 2% = <strong>Rs. 1,110</strong>.</p>
+    </div>
+  </details>
+</div>
+  <div class="book-footer">
+    <span>CA Final AFM &bull; Test Your Understanding (Q7&ndash;Q12)</span>
+    <span>Page 7</span>
+  </div>
+</div>
+<!-- PAGE 8 (Test Your Understanding) -->
+<div class="book-page" id="page-8">
+  <div class="page-meta">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Test Your Understanding &bull; Page 8 of 9</span>
+  </div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q13</span>
+    <span class="tyu-q-topic">Closing NAV Computation</span>
+  </div>
+  <p class="tyu-q-text">On Day 0, Orion Mutual Fund has 2,00,000 units at NAV Rs. 40. On Day 60, 50,000 new units are allotted at NAV Rs. 50. Portfolio appreciation is Rs. 15,00,000, dividend received is Rs. 4,00,000, expenses paid are Rs. 6,00,000, and dividend distributed is Rs. 3,00,000. What is the Closing NAV?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> Rs. 44.50</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> Rs. 46.00</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> Rs. 48.00</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> Rs. 45.20</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. Rs. 46.00</strong></p>
+      <p>Closing Networth = (2,00,000 &times; 40) + (50,000 &times; 50) + 15,00,000 + 4,00,000 &minus; 6,00,000 &minus; 3,00,000 = 80 + 25 + 15 + 4 &minus; 6 &minus; 3 = Rs. 1,15,00,000.<br>Closing Units = 2,00,000 + 50,000 = 2,50,000.<br>Closing NAV = 1,15,00,000 / 2,50,000 = <strong>Rs. 46.00</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q14</span>
+    <span class="tyu-q-topic">Valuation of Equity Shares for NAV</span>
+  </div>
+  <p class="tyu-q-text">Equity shares worth Rs. 30 lacs were purchased when the Nifty index was 15,000. On the NAV valuation date, the Nifty index is 18,000. What is the closing value of the equity shares?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> Rs. 34 lacs</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> Rs. 36 lacs</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> Rs. 38 lacs</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> Rs. 40 lacs</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. Rs. 36 lacs</strong></p>
+      <p>Closing Value = 30 lacs &times; (18,000 / 15,000) = <strong>Rs. 36 lacs</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="2">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q15</span>
+    <span class="tyu-q-topic">Valuation of Listed Bonds for NAV</span>
+  </div>
+  <p class="tyu-q-text">Titan Debt Fund holds 12% listed bonds with Face Value Rs. 25 crores (acquisition cost Rs. 28 crores). Current market yield for similar bonds is 10%. What is the value of the bonds for NAV computation?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> Rs. 25 crores</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> Rs. 28 crores</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> Rs. 30 crores</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> Rs. 33.60 crores</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: c. Rs. 30 crores</strong></p>
+      <p>Annual Interest = 25 crores &times; 12% = Rs. 3.00 crores. Value of Bond = Interest / Current Yield = 3.00 / 0.10 = <strong>Rs. 30 crores</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="0">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q16</span>
+    <span class="tyu-q-topic">Dividends out of Realized Earnings</span>
+  </div>
+  <p class="tyu-q-text">Nova Mutual Fund sold shares costing Rs. 60 lacs for Rs. 70 lacs, and another lot costing Rs. 50 lacs for Rs. 46 lacs. It earned dividend income of Rs. 9 lacs, has unrealized capital appreciation of Rs. 18 lacs, and incurred expenses of Rs. 3 lacs. What is the maximum amount that can be distributed as dividend?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> Rs. 12 lacs</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> Rs. 15 lacs</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> Rs. 30 lacs</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> Rs. 16 lacs</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: a. Rs. 12 lacs</strong></p>
+      <p>Realized Capital Gain = (70 &minus; 60) + (46 &minus; 50) = 10 &minus; 4 = Rs. 6 lacs. Add Dividend Income Rs. 9 lacs = Rs. 15 lacs. Less Expenses Rs. 3 lacs = <strong>Rs. 12 lacs</strong> (unrealized appreciation of Rs. 18 lacs cannot be distributed).</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="2">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q17</span>
+    <span class="tyu-q-topic">Dividend Income on Equity Shares</span>
+  </div>
+  <p class="tyu-q-text">Vertex Mutual Fund holds 20,000 shares (FV Rs. 10, CMP Rs. 30) of Kiran Ltd. On 10th December 2024, Kiran Ltd. declared a 40% dividend in its AGM, with the ex-dividend date fixed as 18th January 2025. How much dividend income should be recognized in Vertex Mutual Fund's NAV as on 31st December 2024?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> Rs. 80,000</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> Rs. 2,40,000</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> Rs. 0 (Nil)</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> Rs. 40,000</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: c. Rs. 0 (Nil)</strong></p>
+      <p>Dividend income is recognized only on the ex-dividend date. Since the ex-dividend date (18 Jan 2025) falls after 31 Dec 2024, dividend income recognized on 31.12.2024 is <strong>Rs. 0 (Nil)</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="2">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q18</span>
+    <span class="tyu-q-topic">Dividend Equalization (Fresh Issue)</span>
+  </div>
+  <p class="tyu-q-text">Opening NAV in April = Rs. 30. Dividend equalization per unit for the month of April = Rs. 1.50. Mr. Arjun invests in the mutual fund on May 1 at opening NAV. What amount should he pay per unit?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> Rs. 28.50</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> Rs. 30.00</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> Rs. 31.50</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> Rs. 33.00</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: c. Rs. 31.50</strong></p>
+      <p>Issue Price = Opening NAV + Dividend Equalization = 30.00 + 1.50 = <strong>Rs. 31.50</strong>.</p>
+    </div>
+  </details>
+</div>
+  <div class="book-footer">
+    <span>CA Final AFM &bull; Test Your Understanding (Q13&ndash;Q18)</span>
+    <span>Page 8</span>
+  </div>
+</div>
+<!-- PAGE 9 (Test Your Understanding) -->
+<div class="book-page" id="page-9">
+  <div class="page-meta">
+    <span>CA Final AFM &bull; Chapter 8: Mutual Funds</span>
+    <span>Test Your Understanding &bull; Page 9 of 9</span>
+  </div>
+<div class="tyu-card" data-ans="3">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q19</span>
+    <span class="tyu-q-topic">Dividend Equalization (Redemption)</span>
+  </div>
+  <p class="tyu-q-text">Opening NAV in April = Rs. 30. Dividend equalization for April and May are Rs. 1.50 and Rs. 2.50 respectively. Ms. Sneha exits the mutual fund on May 31. How much should she receive per unit?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> Rs. 30.00</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> Rs. 31.50</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> Rs. 32.50</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> Rs. 34.00</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: d. Rs. 34.00</strong></p>
+      <p>Redemption Price = Opening NAV + Cumulative Dividend Equalization = 30.00 + 1.50 + 2.50 = <strong>Rs. 34.00</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q20</span>
+    <span class="tyu-q-topic">Expense Ratio</span>
+  </div>
+  <p class="tyu-q-text">Annual expenses of Vanguard India Fund = Rs. 45 lacs; Number of units = 1.5 crore; NAV on closing date = Rs. 24. What is the annual expense ratio (based on closing NAV)?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 1.00%</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 1.25%</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 1.50%</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 0.80%</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. 1.25%</strong></p>
+      <p>Expense per unit = 45,00,000 / 1,50,00,000 = Rs. 0.30. Expense Ratio = (0.30 / 24) &times; 100 = <strong>1.25%</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q21</span>
+    <span class="tyu-q-topic">Sharpe vs Treynor Ratio</span>
+  </div>
+  <p class="tyu-q-text">Funds P, Q, and R have Sharpe Ratios of 1.40, 1.85, and 1.20, and Treynor Ratios of 7.5, 8.5, and 11.0 respectively. Which funds should be selected by an investor seeking a diversified fund and an undiversified fund respectively?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> Fund P & Fund Q</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> Fund R & Fund Q</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> Fund Q & Fund R</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> Fund R & Fund P</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. Fund R & Fund Q</strong></p>
+      <p>For a diversified portfolio, Treynor Ratio is used (highest is <strong>Fund R</strong> at 11.0). For an undiversified portfolio, Sharpe Ratio is used (highest is <strong>Fund Q</strong> at 1.85).</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="1">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q22</span>
+    <span class="tyu-q-topic">Jensen's Alpha & Sharpe Ratio</span>
+  </div>
+  <p class="tyu-q-text">Risk-free rate of return = 8%; Beta of Atlas Mutual Fund = 1.2; Jensen's Alpha = 3.6%; Market return = 13%; Standard Deviation = 12%. What is the Sharpe Ratio of Atlas Mutual Fund?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 0.50</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 0.80</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 0.96</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 1.13</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: b. 0.80</strong></p>
+      <p>CAPM Expected Return = 8% + 1.2 &times; (13% &minus; 8%) = 14.0%. Actual Return = 14.0% + 3.6% = 17.6%. Sharpe Ratio = (17.6% &minus; 8%) / 12% = 9.6 / 12 = <strong>0.80</strong>.</p>
+    </div>
+  </details>
+</div>
+<div class="tyu-card" data-ans="2">
+  <div class="tyu-q-head">
+    <span class="tyu-q-num">Q23</span>
+    <span class="tyu-q-topic">Tracking Error</span>
+  </div>
+  <p class="tyu-q-text">Nifty Pulse Index Fund and Nifty 50 report the following 4-month returns: Month 1 (Fund 5%, Nifty 4%), Month 2 (Fund 2%, Nifty 3%), Month 3 (Fund &minus;1%, Nifty &minus;2%), Month 4 (Fund 6%, Nifty 5%). What is the Tracking Error?</p>
+  <div class="tyu-options">
+      <button type="button" class="tyu-opt" data-idx="0"><strong>a.</strong> 0.50%</button>
+      <button type="button" class="tyu-opt" data-idx="1"><strong>b.</strong> 0.87%</button>
+      <button type="button" class="tyu-opt" data-idx="2"><strong>c.</strong> 1.00%</button>
+      <button type="button" class="tyu-opt" data-idx="3"><strong>d.</strong> 3.00%</button>
+  </div>
+  <div class="tyu-feedback" aria-live="polite"></div>
+  <details class="tyu-ans">
+    <summary>Show Answer &amp; Working</summary>
+    <div class="tyu-ans-body">
+      <p><strong>Correct Option: c. 1.00%</strong></p>
+      <p>Differential returns (d) = [+1, &minus;1, +1, +1]; Average d = +0.50%. Deviations (d &minus; 0.50) = [+0.5, &minus;1.5, +0.5, +0.5]; Squared = [0.25, 2.25, 0.25, 0.25]; Sum = 3.00. Variance = 3.00 / (4 &minus; 1) = 1.00. Tracking Error = &radic;1.00 = <strong>1.00%</strong>.</p>
+    </div>
+  </details>
+</div>
+  <div class="book-footer">
+    <span>CA Final AFM &bull; Test Your Understanding (Q19&ndash;Q23)</span>
+    <span>Page 9</span>
+  </div>
+</div>
+
+    <!-- Bottom Chapter Navigation Links -->
+    <div class="chapter-nav-row">
+        <a href="securitization_full.html" class="chapter-nav-btn">&larr; Prev: Ch 7 Securitization</a>
+        <a href="../../notes/afmfullnotes.html" class="chapter-nav-btn">AFM Chapters Index</a>
+        <a href="mutual_funds.html" class="chapter-nav-btn">Quick Revision Chart</a>
+        <a href="derivatives_valuation_full.html" class="chapter-nav-btn">Next: Ch 9 Derivatives &rarr;</a>
+    </div>
+
+    <script>
+      (function () {
+        function updateTYUScore() {
+          var cards = document.querySelectorAll('#pvBookStage .tyu-card');
+          if (!cards.length) cards = document.querySelectorAll('.tyu-card');
+          var correct = 0;
+          cards.forEach(function (c) {
+            if (c.dataset.solved === '1') correct++;
+          });
+          var el = document.getElementById('tyuScoreDisplay');
+          if (el) el.textContent = 'Score: ' + correct + ' / ' + cards.length;
+        }
+        document.addEventListener('click', function (e) {
+          var btn = e.target.closest('.tyu-opt');
+          if (!btn) return;
+          var card = btn.closest('.tyu-card');
+          if (!card) return;
+          var chosen = parseInt(btn.dataset.idx, 10);
+          var ans = parseInt(card.dataset.ans, 10);
+          var opts = card.querySelectorAll('.tyu-opt');
+          opts.forEach(function (o) { o.classList.remove('correct', 'wrong'); });
+          var fb = card.querySelector('.tyu-feedback');
+          if (chosen === ans) {
+            btn.classList.add('correct');
+            card.dataset.solved = '1';
+            if (fb) { fb.textContent = '✓ Correct!'; fb.style.color = '#15803d'; }
+          } else {
+            btn.classList.add('wrong');
+            opts[ans].classList.add('correct');
+            card.dataset.solved = '0';
+            if (fb) { fb.textContent = '✗ Incorrect — check the working below.'; fb.style.color = '#b91c1c'; }
+          }
+          updateTYUScore();
+        });
+        window.resetTYU = function () {
+          document.querySelectorAll('.tyu-card').forEach(function (c) {
+            delete c.dataset.solved;
+            c.querySelectorAll('.tyu-opt').forEach(function (o) { o.classList.remove('correct', 'wrong'); });
+            var fb = c.querySelector('.tyu-feedback');
+            if (fb) fb.textContent = '';
+            var det = c.querySelector('details.tyu-ans');
+            if (det) det.open = false;
+          });
+          updateTYUScore();
+        };
+      })();
+    </script>
+    <script src="afm_book_preview.js"></script>
+</body>
 </html>
