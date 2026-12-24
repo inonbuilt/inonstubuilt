@@ -13678,5 +13678,13001 @@ const pf1_21_130317 = [
                               "explanation":  "Per Circular No. 72/46/2018-GST, destroying fresh-return expired stock reverses the return invoice ITC (₹ 60,000). Composite expo catering qualifies u/s 17(5)(b)(i) (+₹ 48,000), while FY 2023-24 confirmed Section 74 fraud tax is strictly barred u/s 17(5)(i) (₹ 0)."
                           }
                       ]
-    }
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S1_EASY",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Threshold Limit (Sec 22), Special Category States, Distinct Persons, Voluntary Registration & PAN Requirement",
+        "difficulty": "easy",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Aarav Traders</strong> is a sole proprietorship firm based in Pune, Maharashtra, dealing exclusively in intra-State taxable readymade garments. During FY 2026-27, the proprietor evaluates the following compliance matters:</p><ol><li>Aggregate turnover from intra-State garment sales in Maharashtra reaches ₹ 32,00,000, and Aarav has no other business or branch in any other State.</li><li>Aarav plans to open an additional garment showroom in Imphal (Manipur) next quarter and make taxable supplies from there.</li><li>Aarav opens a second warehouse in Nagpur (Maharashtra) under the same PAN and wishes to know whether it must compulsorily obtain a separate GST registration for Nagpur.</li><li>To pass on ITC to corporate buyers, Aarav considers applying for GST registration voluntarily even when turnover is ₹ 12,00,000.</li><li>While filing Form GST REG-01 as a proprietorship, Aarav asks whether a Permanent Account Number (PAN) is mandatory.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_EASY_1",
+                "chapter_name": "Registration",
+                "question": "In situation (1), is Aarav Traders liable to obtain GST registration in Maharashtra at a turnover of ₹ 32,00,000?",
+                "options": [
+                    "Yes, because threshold limit in Maharashtra is ₹ 20 lakh",
+                    "No, because exclusive intra-State goods threshold is ₹ 40 lakh",
+                    "Yes, because readymade garments attract compulsory registration",
+                    "No, because threshold limit in Maharashtra is ₹ 50 lakh"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 22(1) read with Notification No. 10/2019-CT dated 07.03.2019, a supplier engaged exclusively in intra-State supply of non-notified goods in Maharashtra enjoys an enhanced threshold limit of ₹ 40 lakh. Hence, at ₹ 32 lakh, Aarav is not liable to register."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_EASY_2",
+                "chapter_name": "Registration",
+                "question": "In situation (2), if Aarav makes taxable supplies from Imphal (Manipur), what will be the applicable threshold limit for registration?",
+                "options": [
+                    "₹ 40 lakh across India",
+                    "₹ 20 lakh across India",
+                    "₹ 10 lakh across India",
+                    "₹ 20 lakh for Manipur and ₹ 40 lakh for Maharashtra"
+                ],
+                "answer": 2,
+                "explanation": "Under Section 22(1) read with Explanation (iii), Manipur is one of the four Special Category States (Manipur, Mizoram, Nagaland, Tripura) where the threshold limit is ₹ 10 lakh. If a person has a branch making taxable supplies in a Special Category State, the overall threshold reduces to ₹ 10 lakh."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_EASY_3",
+                "chapter_name": "Registration",
+                "question": "In situation (3), how can Aarav handle GST registration for the new Nagpur warehouse in Maharashtra?",
+                "options": [
+                    "He must compulsorily take a separate GSTIN for Nagpur",
+                    "He can add Nagpur as an Additional Place of Business or opt for separate registration",
+                    "He can use his Pune GSTIN without declaring Nagpur on the portal",
+                    "Centralized registration is automatically granted across India"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 25(2) read with Rule 11, normally a single registration is granted per State/UT (declaring one PPoB and others as APoB), though the taxpayer has an option to obtain separate registration for multiple places of business within the same State."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_EASY_4",
+                "chapter_name": "Registration",
+                "question": "In situation (4), if Aarav obtains voluntary registration at ₹ 12,00,000 turnover, what is his tax liability?",
+                "options": [
+                    "He need not pay tax until turnover crosses ₹ 40 lakh",
+                    "He must pay GST on taxable supplies from the effective date of registration",
+                    "He pays tax only at 1% under composition automatically",
+                    "He is treated as an unregistered person under Section 2(107)"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 25(3), a person who obtains voluntary registration is treated as a taxable person under Section 2(107), and all provisions of the Act applicable to a registered person apply—meaning he must collect and pay tax regardless of turnover."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_EASY_5",
+                "chapter_name": "Registration",
+                "question": "In situation (5), is PAN mandatory for Aarav Traders to obtain normal GST registration?",
+                "options": [
+                    "No, Aadhaar alone is sufficient without PAN",
+                    "Yes, PAN is mandatory under Section 25(6)",
+                    "No, TAN can be used by any proprietorship firm",
+                    "Only if annual turnover exceeds ₹ 1 crore"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 25(6), every person must have a Permanent Account Number (PAN) issued under the Income-tax Act, 1961 to be eligible for GST registration (exceptions exist only for TDS deductors using TAN and NRTPs using other prescribed documents)."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S2_EASY",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Aggregate Turnover Inclusions/Exclusions, Persons Not Liable (Sec 23), Agriculturist & Compulsory Registration (Sec 24)",
+        "difficulty": "easy",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Greenfield Agro &amp; Fuel Enterprises</strong> (located in Punjab) conducts the following activities during FY 2026-27:</p><ol><li>Sells petrol (non-taxable under GST) worth ₹ 30,00,000 and taxable engine oil worth ₹ 15,00,000 within Punjab.</li><li>Receives Goods Transport Agency (GTA) services worth ₹ 2,00,000 on which tax is payable by Greenfield under Reverse Charge Mechanism (RCM).</li><li>Charges IGST/CGST/SGST of ₹ 2,70,000 separately on its taxable engine oil invoices.</li><li>Greenfield's neighbour, Mr. Balwant (an individual), is exclusively engaged in cultivating and selling wheat from his agricultural land for ₹ 48,00,000.</li><li>A small stationery trader in Delhi with ₹ 6,00,000 turnover makes an inter-State taxable sale of notebooks worth ₹ 50,000 to a buyer in Haryana.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_EASY_1",
+                "chapter_name": "Registration",
+                "question": "In activity (1), are petrol sales of ₹ 30,00,000 included in computing Greenfield's aggregate turnover?",
+                "options": [
+                    "No, because petrol is non-taxable under GST",
+                    "Yes, because exempt supply under Section 2(47) includes non-taxable supply",
+                    "Only 50% of non-taxable supply is included",
+                    "Yes, only if petrol is exported outside India"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 2(6) read with Section 2(47), 'aggregate turnover' includes all taxable supplies and exempt supplies, and 'exempt supply' explicitly includes non-taxable supply like petrol. Thus, ₹ 30 lakh + ₹ 15 lakh = ₹ 45 lakh (exceeding ₹ 40 lakh)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_EASY_2",
+                "chapter_name": "Registration",
+                "question": "In activity (2), how is the ₹ 2,00,000 inward GTA service (taxable under RCM) treated in Greenfield's aggregate turnover?",
+                "options": [
+                    "Included in Greenfield's aggregate turnover",
+                    "Excluded from Greenfield's aggregate turnover",
+                    "Included only if freight exceeds ₹ 5 lakh",
+                    "Included at 5% tax value"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 2(6), 'aggregate turnover' explicitly excludes the value of inward supplies on which a person is liable to pay tax on reverse charge basis."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_EASY_3",
+                "chapter_name": "Registration",
+                "question": "In activity (3), is the ₹ 2,70,000 GST charged on engine oil invoices included in aggregate turnover?",
+                "options": [
+                    "Yes, gross invoice value is always taken",
+                    "No, CGST, SGST, UTGST, IGST and cess are excluded",
+                    "Only IGST is excluded, CGST/SGST are included",
+                    "Included only for composition eligibility"
+                ],
+                "answer": 1,
+                "explanation": "Section 2(6) explicitly excludes Central tax (CGST), State tax (SGST), Union territory tax (UTGST), Integrated tax (IGST), and cess from the computation of aggregate turnover."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_EASY_4",
+                "chapter_name": "Registration",
+                "question": "In activity (4), is Mr. Balwant liable to obtain GST registration for selling ₹ 48,00,000 of self-cultivated wheat?",
+                "options": [
+                    "Yes, because turnover exceeds ₹ 40 lakh",
+                    "No, an agriculturist supplying produce out of cultivation of land is not liable under Section 23(1)(b)",
+                    "Yes, because wheat is an agricultural commodity above ₹ 20 lakh",
+                    "Only if sold to a registered mill"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 23(1)(b) read with Section 2(7), an agriculturist (individual or HUF cultivating land) is not liable to registration to the extent of supply of produce out of cultivation of land, irrespective of turnover."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_EASY_5",
+                "chapter_name": "Registration",
+                "question": "In activity (5), is the Delhi stationery trader liable to register for making a ₹ 50,000 inter-State sale of notebooks?",
+                "options": [
+                    "No, because aggregate turnover is below ₹ 40 lakh",
+                    "No, because notebooks are under ₹ 20 lakh",
+                    "Yes, compulsory registration applies under Section 24(i) for inter-State taxable supply of goods",
+                    "Yes, only if the buyer is unregistered"
+                ],
+                "answer": 2,
+                "explanation": "Under Section 24(i), persons making any inter-State taxable supply of goods (other than notified handicraft/handmade goods) are compulsorily required to obtain GST registration irrespective of turnover."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S3_EASY",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Effective Date of Registration (Rule 10), Time Limit to Apply (Sec 25), Deemed Registration (Sec 26), Display of GSTIN (Rule 18) & GSTIN Structure",
+        "difficulty": "easy",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Vikas Consultancy Services</strong> (based in Jaipur, Rajasthan) provides taxable management consultancy services. During FY 2026-27, the following events occur:</p><ol><li>Vikas Consultancy's aggregate turnover crosses ₹ 20,00,000 on 10th August 2026.</li><li>It submits the GST registration application in Form GST REG-01 on 28th August 2026 and receives the registration certificate in Form GST REG-06 on 4th September 2026.</li><li>The Rajasthan State tax authority approves the registration under SGST Act, and Vikas wonders if a separate approval is needed under CGST Act.</li><li>Upon receiving the 15-digit GSTIN, Vikas checks what the first 2 digits and the next 10 characters represent, and where the certificate must be displayed.</li><li>Vikas also plans to open an Additional Place of Business (APoB) in Udaipur (Rajasthan) and asks about display requirements there.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_EASY_1",
+                "chapter_name": "Registration",
+                "question": "In event (1), within how many days from 10th August 2026 must Vikas Consultancy apply for registration under Section 25(1)?",
+                "options": [
+                    "Within 15 days",
+                    "Within 30 days",
+                    "Within 45 days",
+                    "At least 5 days prior to crossing ₹ 20 lakh"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 25(1), every person liable to be registered under Section 22 or 24 must apply for registration within 30 days from the date on which he becomes liable to registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_EASY_2",
+                "chapter_name": "Registration",
+                "question": "In event (2), what is the effective date of registration of Vikas Consultancy?",
+                "options": [
+                    "28th August 2026 (date of application)",
+                    "4th September 2026 (date of grant of certificate)",
+                    "10th August 2026 (date on which it became liable)",
+                    "1st September 2026 (first day of next month)"
+                ],
+                "answer": 2,
+                "explanation": "Under Rule 10(2), where an applicant submits the registration application within 30 days from the date he becomes liable to registration, the effective date of registration is the date on which he becomes liable (10th August 2026)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_EASY_3",
+                "chapter_name": "Registration",
+                "question": "In event (3), is a separate registration approval required under the CGST Act once granted under the Rajasthan SGST Act?",
+                "options": [
+                    "Yes, a separate CGST application must be filed",
+                    "No, grant of registration under SGST Act is deemed to be grant under CGST Act under Section 26(1)",
+                    "Yes, unless the turnover exceeds ₹ 1 crore",
+                    "Only if inter-State supplies are made"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 26(1), the grant of registration or UIN under the SGST Act or UTGST Act is deemed to be a grant of registration or UIN under the CGST Act, provided the application has not been rejected under the CGST Act."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_EASY_4",
+                "chapter_name": "Registration",
+                "question": "In event (4), in the 15-digit GSTIN format, what do the first 2 digits and the next 10 characters represent?",
+                "options": [
+                    "Entity code and Aadhaar number",
+                    "State code and PAN",
+                    "Zone code and TAN",
+                    "State code and Registration serial number"
+                ],
+                "answer": 1,
+                "explanation": "A 15-digit GSTIN consists of: 2-digit State Code + 10-character PAN + 1-character Entity Code + 1 default/blank character + 1 Check sum character."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_EASY_5",
+                "chapter_name": "Registration",
+                "question": "In event (5), what are the display requirements under Rule 18 at the Principal Place of Business (PPoB) and Additional Place of Business (APoB)?",
+                "options": [
+                    "Display certificate only at PPoB; GSTIN on name board is optional",
+                    "Display registration certificate at a prominent location and GSTIN on the name board at entry of both PPoB and every APoB",
+                    "Display only GSTIN on invoices; physical display is not required",
+                    "Display certificate only at APoB if turnover exceeds ₹ 50 lakh"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 18, every registered person must display his certificate of registration in a prominent location at his PPoB and at every APoB, and must also display his GSTIN on the name board exhibited at the entry of his PPoB and every APoB."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S4_EASY",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "CTP & NRTP Basics (Sec 27), Advance Deposit, Validity Period, SEZ Separate Registration & UIN (Sec 25(9))",
+        "difficulty": "easy",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Global Expo &amp; Diplomatic Services</strong> examines five registration scenarios during FY 2026-27:</p><ol><li>Mehta Crafts (registered in Gujarat) sets up a temporary stall for 12 days at an exhibition in Pragati Maidan, New Delhi, where it has no fixed place of business.</li><li>A German machinery manufacturer with no fixed place of business or residence in India sends a representative to sell machinery at a 20-day trade fair in Mumbai.</li><li>Both Mehta Crafts (in Delhi) and the German manufacturer (in Mumbai) seek to know when they must apply for registration and how much advance tax they must deposit.</li><li>A textile company in Tamil Nadu has one manufacturing unit inside a Special Economic Zone (SEZ) in Chennai and another unit outside the SEZ in Coimbatore.</li><li>The Embassy of France in New Delhi purchases office furniture and cars in India and seeks a mechanism to claim refund of GST paid on notified inward supplies.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_EASY_1",
+                "chapter_name": "Registration",
+                "question": "In scenario (1), in what capacity must Mehta Crafts register in New Delhi?",
+                "options": [
+                    "Non-Resident Taxable Person (NRTP)",
+                    "Casual Taxable Person (CTP)",
+                    "Input Service Distributor (ISD)",
+                    "Normal taxpayer with 30-day window"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 2(20), a person who occasionally undertakes taxable transactions in the course or furtherance of business in a State/UT where he has no fixed place of business is a Casual Taxable Person (CTP)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_EASY_2",
+                "chapter_name": "Registration",
+                "question": "In scenario (2), what is the status of the German manufacturer and is an Indian PAN mandatory for it?",
+                "options": [
+                    "Casual Taxable Person; Indian PAN is mandatory",
+                    "Non-Resident Taxable Person; may be granted registration on other prescribed documents without Indian PAN",
+                    "Exempt from registration if sales are below ₹ 40 lakh",
+                    "Unique Identity Number (UIN) holder"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 2(77), a person with no fixed place of business or residence in India occasionally undertaking taxable supplies is an NRTP. Under Section 25(7), an NRTP may be granted registration on the basis of other prescribed documents (e.g., tax ID / passport) without an Indian PAN."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_EASY_3",
+                "chapter_name": "Registration",
+                "question": "In scenario (3), when must a CTP or NRTP apply for registration and what is the advance deposit requirement?",
+                "options": [
+                    "Within 30 days of commencement; no advance deposit needed",
+                    "At least 5 days prior to commencement of business; advance deposit equal to estimated tax liability",
+                    "At least 15 days prior; flat deposit of ₹ 50,000",
+                    "Within 7 working days after exhibition ends"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 25(1) proviso and Section 27(2), a CTP or NRTP must apply at least 5 days prior to commencement of business and make an advance deposit equivalent to the estimated tax liability for the period sought."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_EASY_4",
+                "chapter_name": "Registration",
+                "question": "In scenario (4), can the Tamil Nadu textile company operate both its SEZ unit and non-SEZ unit under a single Tamil Nadu GSTIN?",
+                "options": [
+                    "Yes, because both are in Tamil Nadu",
+                    "No, under second proviso to Section 25(1), an SEZ unit/developer must apply for a separate registration distinct from its non-SEZ unit in the same State",
+                    "Yes, if turnover is below ₹ 1.5 crore",
+                    "Only if both manufacture the same product"
+                ],
+                "answer": 1,
+                "explanation": "Under the second proviso to Section 25(1), a person having a unit in an SEZ or being an SEZ developer must apply for a separate registration, distinct from his place of business located outside the SEZ in the same State/UT."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_EASY_5",
+                "chapter_name": "Registration",
+                "question": "In scenario (5), what registration/number is granted to the Embassy of France, and is it treated as a 'registered person'?",
+                "options": [
+                    "Normal GSTIN; treated as a registered taxable person",
+                    "Unique Identity Number (UIN); not considered a registered person under Section 2(94)",
+                    "Temporary Suo-motu registration under Section 25(8)",
+                    "NRTP registration valid for 90 days"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 25(9), consulates, embassies, and UN agencies are granted a centralized Unique Identity Number (UIN) for claiming refunds on notified inward supplies. Under Section 2(94), a UIN holder is NOT a 'registered person' and not a taxable person."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S5_EASY",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Amendment of Registration (Sec 28): Core vs Non-Core Fields, Time Limits, Change in PAN & Inter-State Relocation",
+        "difficulty": "easy",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Kiran Hardware Solutions</strong> (registered in Bengaluru, Karnataka) undergoes several administrative and structural changes during FY 2026-27:</p><ol><li>Changes its registered mobile number and primary e-mail ID on the GST portal.</li><li>Changes its trade/legal name (without any change in PAN) and shifts its Principal Place of Business from Indiranagar (Bengaluru) to Koramangala (Bengaluru).</li><li>The proper officer notices a discrepancy in the core amendment application and wishes to reject it without hearing Kiran Hardware.</li><li>Kiran (sole proprietor) admits his brother as a partner and converts the business into a partnership firm 'Kiran &amp; Bros', resulting in a new PAN.</li><li>The new firm later decides to shut down Bengaluru operations permanently and relocate its entire business to Hyderabad, Telangana.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_EASY_1",
+                "chapter_name": "Registration",
+                "question": "In change (1), how is the amendment of mobile number and e-mail ID processed?",
+                "options": [
+                    "Requires prior approval of the Proper Officer within 15 days",
+                    "Non-core field: registration certificate stands amended upon submission on the Common Portal",
+                    "Requires fresh registration in Form GST REG-01",
+                    "Requires physical verification under Rule 25"
+                ],
+                "answer": 1,
+                "explanation": "Mobile numbers and e-mail IDs are non-core fields under Section 28 read with Rule 19. No approval of the proper officer is required; the certificate stands amended upon submission on the Common Portal."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_EASY_2",
+                "chapter_name": "Registration",
+                "question": "In change (2), within how many days of the change in legal name and Bengaluru PPoB must Kiran apply for core amendment?",
+                "options": [
+                    "Within 7 days",
+                    "Within 15 days",
+                    "Within 30 days",
+                    "Within 60 days"
+                ],
+                "answer": 1,
+                "explanation": "Legal name (without PAN change) and Principal Place of Business (within the same State) are core fields. Under Section 28 read with Rule 19, the registered person must submit the amendment application within 15 days of the change."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_EASY_3",
+                "chapter_name": "Registration",
+                "question": "In change (3), can the proper officer reject the amendment application without giving an opportunity of being heard?",
+                "options": [
+                    "Yes, if documents appear incomplete",
+                    "No, the second proviso to Section 28(2) mandates an opportunity of being heard before rejection",
+                    "Yes, for core fields only",
+                    "Yes, if the taxpayer is a sole proprietor"
+                ],
+                "answer": 1,
+                "explanation": "Under the second proviso to Section 28(2), the proper officer shall not reject an application for amendment in registration particulars without giving the person an opportunity of being heard."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_EASY_4",
+                "chapter_name": "Registration",
+                "question": "In change (4), when Kiran converts the proprietorship into a partnership firm with a new PAN, what must be done?",
+                "options": [
+                    "File a core amendment for change of constitution",
+                    "File a non-core amendment on the portal",
+                    "Apply for fresh registration because GSTIN is PAN-based",
+                    "Continue using the old GSTIN after intimating the bank"
+                ],
+                "answer": 2,
+                "explanation": "GST registration is PAN-based. Whenever a change in constitution of business results in a change of PAN, an amendment application cannot be filed; the new entity must apply for fresh registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_EASY_5",
+                "chapter_name": "Registration",
+                "question": "In change (5), how should the firm handle shifting its place of business from Karnataka to Telangana?",
+                "options": [
+                    "Amend the PPoB state from Karnataka to Telangana in the existing GSTIN",
+                    "Voluntarily cancel the Karnataka registration and apply for fresh registration in Telangana",
+                    "Add Telangana as an Additional Place of Business under Karnataka GSTIN",
+                    "Notify the GST Council for State-code transfer"
+                ],
+                "answer": 1,
+                "explanation": "GST registrations are State-specific. An amendment application cannot be filed for change of State; the taxpayer must cancel the existing Karnataka registration and apply for fresh registration in Telangana."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S6_EASY",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Cancellation of Registration (Sec 29): Voluntary Cancellation, Suo-Motu Grounds, Non-Filing Periods, Opportunity of Hearing & Prior Dues",
+        "difficulty": "easy",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Delta Trading Co.</strong> (registered in Chennai, Tamil Nadu) and its peer businesses face cancellation-related issues during FY 2026-27:</p><ol><li>Delta Trading Co. permanently discontinues its business on 30th September 2026 and applies for voluntary cancellation on 10th October 2026.</li><li>A voluntary registrant in Madurai obtained registration on 1st January 2026 but has not commenced business even by 15th August 2026.</li><li>A monthly return filer under Section 39(1) in Coimbatore fails to furnish returns continuously for 6 months.</li><li>A composition dealer under Section 10 fails to furnish his annual return for FY 2025-26 even after 3 months from the due date.</li><li>After Delta's registration is cancelled on 25th October 2026, the department determines ₹ 80,000 tax dues for August 2026 on 15th December 2026.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_EASY_1",
+                "chapter_name": "Registration",
+                "question": "In situation (1), within how many days of discontinuing business must Delta apply for cancellation, and within how many days should the PO pass the cancellation order?",
+                "options": [
+                    "Apply within 15 days; PO order within 15 days",
+                    "Apply within 30 days; PO order within 30 days from submission of application",
+                    "Apply within 60 days; PO order within 90 days",
+                    "Apply within 7 days; PO order within 7 working days"
+                ],
+                "answer": 1,
+                "explanation": "Under Rules 20 and 22, a registered person seeking cancellation must apply within 30 days of the event warranting cancellation, and the proper officer must issue the cancellation order within 30 days from the date of submission of the application."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_EASY_2",
+                "chapter_name": "Registration",
+                "question": "In situation (2), why is the Madurai voluntary registrant liable to suo-motu cancellation under Section 29(2)(d)?",
+                "options": [
+                    "Because voluntary registrants must cross ₹ 20 lakh in 3 months",
+                    "Because a voluntary registrant has not commenced business within 6 months from the date of registration",
+                    "Because voluntary registration is valid only for 90 days",
+                    "Because voluntary registrants cannot claim ITC"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 29(2)(d), the proper officer may cancel the registration of a person who has taken voluntary registration under Section 25(3) and has not commenced business within 6 months from the date of registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_EASY_3",
+                "chapter_name": "Registration",
+                "question": "In situation (3), can the proper officer cancel the Coimbatore monthly filer's registration without issuing a Show Cause Notice?",
+                "options": [
+                    "Yes, non-filing for 6 months allows immediate cancellation without notice",
+                    "No, under the first proviso to Section 29(2) and Rule 22, the PO must give a SCN and opportunity of being heard",
+                    "Yes, if tax dues exceed ₹ 1 lakh",
+                    "Only if the taxpayer is a company"
+                ],
+                "answer": 1,
+                "explanation": "Under the first proviso to Section 29(2), the proper officer shall not cancel registration without giving the person an opportunity of being heard (via SCN, with 7 days to reply under Rule 22)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_EASY_4",
+                "chapter_name": "Registration",
+                "question": "In situation (4), is the composition dealer liable to suo-motu cancellation of registration?",
+                "options": [
+                    "No, cancellation applies only after 2 years of non-filing",
+                    "Yes, under Section 29(2)(b) for not furnishing the annual return beyond 3 months from the due date",
+                    "No, composition dealers are exempt from cancellation",
+                    "Only if turnover exceeds ₹ 1.5 crore"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 29(2)(b), the proper officer may cancel the registration of a composition taxpayer (Section 10) who has not furnished the return for a financial year beyond 3 months from the due date of furnishing the said return."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_EASY_5",
+                "chapter_name": "Registration",
+                "question": "In situation (5), does cancellation on 25th October 2026 extinguish Delta's liability for ₹ 80,000 tax dues of August 2026 determined in December 2026?",
+                "options": [
+                    "Yes, no tax can be demanded after cancellation",
+                    "No, under Section 29(3), cancellation does not affect liability for any period prior to cancellation",
+                    "Yes, unless determined before the cancellation date",
+                    "Only 50% of the tax is recoverable"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 29(3), cancellation of registration shall not affect the liability of the person to pay tax and other dues for any period prior to the date of cancellation, whether determined before or after the date of cancellation."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S7_EASY",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Revocation of Cancellation (Sec 30), Aadhaar Authentication Exemptions (Sec 25(6D)), Bank Account Details (Rule 10A) & Compulsory Registration (Sec 24)",
+        "difficulty": "easy",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Surya Public Sector &amp; Tech Services</strong> reviews five compliance rules across its group entities during FY 2026-27:</p><ol><li>A private vendor's registration was cancelled suo-motu by the proper officer on 1st June 2026, and the vendor wants to apply for revocation.</li><li>A State Government department applies for GST registration and checks whether Aadhaar authentication under Section 25(6B)/(6C) applies to it.</li><li>A newly registered proprietorship firm receives its GSTIN on 5th July 2026 without entering bank details in Part B of REG-01 and plans to file its first GSTR-1 on 11th August 2026.</li><li>A Public Sector Undertaking (PSU) in Bhopal awards a works contract of ₹ 45,00,000 and is required to deduct TDS under Section 51, though it already holds a regular GSTIN.</li><li>An e-commerce operator (ECO) in Bengaluru collects TCS under Section 52 on goods sold through its platform.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_EASY_1",
+                "chapter_name": "Registration",
+                "question": "In situation (1), within what normal time limit from the date of service of the cancellation order can the vendor apply for revocation under Section 30 read with Rule 23?",
+                "options": [
+                    "Within 30 days",
+                    "Within 60 days",
+                    "Within 90 days",
+                    "Within 180 days"
+                ],
+                "answer": 2,
+                "explanation": "Under Rule 23(1), a person whose registration is cancelled suo-motu may apply for revocation of cancellation within 90 days from the date of service of the cancellation order (extendable by up to 180 days by Commissioner/authorized officer)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_EASY_2",
+                "chapter_name": "Registration",
+                "question": "In situation (2), is the State Government department required to undergo Aadhaar authentication for GST registration?",
+                "options": [
+                    "Yes, Aadhaar of the department head is mandatory",
+                    "No, State/Central Government departments are exempt under Section 25(6D) read with Notification No. 03/2021-CT",
+                    "Yes, unless turnover is below ₹ 20 lakh",
+                    "Only biometric Aadhaar authentication applies"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 25(6D) read with Notification No. 03/2021-CT dated 23.02.2021, Aadhaar authentication does not apply to a person who is not a citizen of India, Department/establishment of Central/State Government, Local authority, Statutory body, PSU, or UIN applicant."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_EASY_3",
+                "chapter_name": "Registration",
+                "question": "In situation (3), by what date must the newly registered firm furnish its bank account details under Rule 10A?",
+                "options": [
+                    "Within 90 days from 5th July 2026",
+                    "Within 30 days from 5th July 2026 (i.e., 4th August 2026) or before furnishing GSTR-1/IFF, whichever is earlier",
+                    "Only at the time of filing Annual Return GSTR-9",
+                    "Bank details are optional for proprietorship firms"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 10A, a registered person must furnish bank account details within 30 days from the date of grant of registration or before furnishing details of outward supplies in GSTR-1/IFF, whichever is earlier."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_EASY_4",
+                "chapter_name": "Registration",
+                "question": "In situation (4), since the Bhopal PSU already holds a regular GSTIN, must it take a separate registration for deducting TDS under Section 51?",
+                "options": [
+                    "No, one GSTIN per State covers TDS deduction too",
+                    "Yes, under Section 24(vi), persons required to deduct tax under Section 51 must register compulsorily even if separately registered",
+                    "No, unless works contract exceeds ₹ 1 crore",
+                    "Only if the contractor is unregistered"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 24(vi), persons required to deduct tax under Section 51 must obtain compulsory registration, whether or not separately registered under the Act (and may use TAN in lieu of PAN under Section 25(6) proviso)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_EASY_5",
+                "chapter_name": "Registration",
+                "question": "In situation (5), is the Bengaluru ECO liable to compulsory registration under Section 24?",
+                "options": [
+                    "Only if its commission income exceeds ₹ 20 lakh",
+                    "Yes, every ECO required to collect TCS under Section 52 must compulsorily register under Section 24(x)",
+                    "No, ECOs enjoy the ₹ 40 lakh goods threshold",
+                    "Only if it sells its own goods"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 24, every Electronic Commerce Operator (ECO) required to collect tax at source under Section 52 is compulsorily required to obtain registration irrespective of turnover."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S1_MEDIUM",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Notification 10/2019-CT Exceptions, Interest/Discount Explanation, State-wise Thresholds (Telangana, Uttarakhand, Himachal Pradesh, Assam)",
+        "difficulty": "medium",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Himalayan &amp; Deccan Enterprises</strong> evaluates threshold limits for five independent sole proprietors engaged exclusively in intra-State supplies during FY 2026-27:</p><ol><li><strong>Mr. Kabir (Shimla, Himachal Pradesh)</strong> sells intra-State wooden furniture worth ₹ 28,00,000 and earns ₹ 6,00,000 as interest on fixed deposits and loans extended.</li><li><strong>Ms. Ritu (Dehradun, Uttarakhand)</strong> sells intra-State garments worth ₹ 24,00,000.</li><li><strong>Mr. Tarun (Hyderabad, Telangana)</strong> sells intra-State plastic toys worth ₹ 22,00,000.</li><li><strong>Mr. Mohan (Lucknow, Uttar Pradesh)</strong> manufactures and sells intra-State ice cream worth ₹ 23,00,000.</li><li><strong>Mr. Dev (Jaipur, Rajasthan)</strong> manufactures and sells intra-State fly ash bricks (Heading 6815) worth ₹ 25,00,000.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_MEDIUM_1",
+                "chapter_name": "Registration",
+                "question": "Is Mr. Kabir (Himachal Pradesh) liable to register, considering his ₹ 28,00,000 furniture sales and ₹ 6,00,000 interest income?",
+                "options": [
+                    "Yes, because earning interest makes him a supplier of both goods and services with ₹ 20 lakh limit",
+                    "No, because interest/discount exempt services are ignored for exclusive-goods status and HP threshold is ₹ 40 lakh (total ₹ 34 lakh)",
+                    "Yes, because Himachal Pradesh has a ₹ 10 lakh Special Category State limit",
+                    "Yes, because Himachal Pradesh has a ₹ 20 lakh limit for goods"
+                ],
+                "answer": 1,
+                "explanation": "Under Explanation to Section 22(1), a person is considered engaged exclusively in supply of goods even if he supplies exempt services by way of interest/discount on deposits/loans. Himachal Pradesh is NOT in the ₹ 10 lakh or ₹ 20 lakh list under Notification 10/2019-CT, so its threshold is ₹ 40 lakh. Aggregate turnover = ₹ 34 lakh (< ₹ 40 lakh)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_MEDIUM_2",
+                "chapter_name": "Registration",
+                "question": "Is Ms. Ritu (Uttarakhand) liable to obtain GST registration at ₹ 24,00,000 turnover of garments?",
+                "options": [
+                    "No, because exclusive goods threshold in Uttarakhand is ₹ 40 lakh",
+                    "Yes, because Uttarakhand is excluded from ₹ 40 lakh limit under Notification 10/2019-CT (threshold is ₹ 20 lakh)",
+                    "Yes, because Uttarakhand has a ₹ 10 lakh threshold",
+                    "No, because garments are exempt up to ₹ 30 lakh"
+                ],
+                "answer": 1,
+                "explanation": "Under Notification No. 10/2019-CT, persons making intra-State supplies in Arunachal Pradesh, Uttarakhand, Meghalaya, Sikkim, Telangana, Puducherry (plus the 4 Special Category States u/s 22) are excluded from the ₹ 40 lakh exemption. Thus, Uttarakhand's threshold is ₹ 20 lakh, making Ms. Ritu liable."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_MEDIUM_3",
+                "chapter_name": "Registration",
+                "question": "What is the registration status of Mr. Tarun (Telangana) supplying plastic toys worth ₹ 22,00,000?",
+                "options": [
+                    "Not liable, as toys enjoy ₹ 40 lakh threshold nationwide",
+                    "Liable to register, as Telangana's threshold limit is ₹ 20 lakh",
+                    "Not liable, as Telangana is a ₹ 40 lakh State",
+                    "Liable only if he sells inter-State"
+                ],
+                "answer": 1,
+                "explanation": "Telangana is specifically excluded from Notification No. 10/2019-CT. Hence, the applicable threshold limit in Telangana is ₹ 20 lakh even for exclusive supply of goods. At ₹ 22 lakh, Mr. Tarun is liable."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_MEDIUM_4",
+                "chapter_name": "Registration",
+                "question": "Is Mr. Mohan (Uttar Pradesh) eligible for the ₹ 40 lakh threshold for supplying ice cream worth ₹ 23,00,000?",
+                "options": [
+                    "Yes, because Uttar Pradesh has a ₹ 40 lakh threshold",
+                    "No, ice cream (2105 00 00) is an excluded item under Notification 10/2019-CT, so threshold is ₹ 20 lakh",
+                    "No, ice cream attracts compulsory registration from ₹ 1",
+                    "Yes, because he sells only intra-State"
+                ],
+                "answer": 1,
+                "explanation": "Notification No. 10/2019-CT excludes suppliers of ice cream (2105 00 00), pan masala (2106 90 20), tobacco (Ch 24), fly ash bricks/blocks (6815), bricks of fossil meals (6901 00 10), building bricks (6904 10 00), and earthen/roofing tiles (6905 10 00). Thus, Mr. Mohan's threshold is ₹ 20 lakh."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_MEDIUM_5",
+                "chapter_name": "Registration",
+                "question": "Is Mr. Dev (Rajasthan) liable to register for supplying fly ash bricks (Heading 6815) worth ₹ 25,00,000?",
+                "options": [
+                    "No, Rajasthan threshold is ₹ 40 lakh",
+                    "Yes, fly ash bricks (6815) are excluded from the ₹ 40 lakh exemption, so ₹ 20 lakh threshold applies",
+                    "No, fly ash bricks are exempt from GST",
+                    "Only if he sells to government contractors"
+                ],
+                "answer": 1,
+                "explanation": "Fly ash bricks, fly ash aggregate, and fly ash blocks (Heading 6815) are excluded from Notification No. 10/2019-CT. Consequently, Mr. Dev is governed by the ₹ 20 lakh limit under Section 22(1) and is liable to register."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S2_MEDIUM",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Inter-State Services (Notif 10/2017-IT), Handicraft/Handmade Goods (Notif 03/2018-IT & 56/2018-CT), Long-Running Exhibitions (Circular 71/45/2018)",
+        "difficulty": "medium",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Artisan &amp; Advisory Collective</strong> tracks five cross-border domestic operations during FY 2026-27:</p><ol><li><strong>Apex Legal Consultants (Delhi)</strong> provides inter-State architectural consultancy services worth ₹ 16,00,000 to clients in Maharashtra and Karnataka (total aggregate turnover ₹ 16,00,000).</li><li><strong>Kala Crafts (Madhya Pradesh)</strong> makes inter-State supplies of notified handicraft goods worth ₹ 14,00,000 to Uttar Pradesh, holds a PAN, and generates e-way bills.</li><li><strong>Mr. Soham (a craftsman from Gujarat)</strong> sets up a temporary 15-day stall in Mumbai (Maharashtra) with no fixed place of business there to sell inter-State notified handmade leather articles (total turnover ₹ 12,00,000), holding a PAN and generating e-way bills.</li><li><strong>Soham's friend, Mr. Vikram (Gujarat)</strong>, sets up a temporary 15-day stall in Mumbai to sell machine-made plastic kitchenware (NOT handicraft/handmade) worth ₹ 4,00,000.</li><li><strong>Mega Decor Ltd. (registered in Mumbai)</strong> participates in a long-running furniture exhibition in Bengaluru (Karnataka) lasting 210 days (more than 180 days), having an allotment letter for the stall premises.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_MEDIUM_1",
+                "chapter_name": "Registration",
+                "question": "In operation (1), must Apex Legal Consultants register compulsorily under Section 24(i) for inter-State services of ₹ 16,00,000?",
+                "options": [
+                    "Yes, any inter-State taxable supply triggers compulsory registration",
+                    "No, Notification No. 10/2017-IT exempts inter-State suppliers of taxable services up to ₹ 20 lakh (₹ 10 lakh in SCS)",
+                    "No, because architectural services enjoy ₹ 40 lakh limit",
+                    "Yes, because clients are in two different States"
+                ],
+                "answer": 1,
+                "explanation": "Under Notification No. 10/2017-IT dated 13.10.2017, persons making inter-State supplies of taxable services with all-India aggregate turnover not exceeding ₹ 20 lakh (₹ 10 lakh for Manipur, Mizoram, Nagaland, Tripura) are exempt from registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_MEDIUM_2",
+                "chapter_name": "Registration",
+                "question": "In operation (2), is Kala Crafts liable to register for inter-State supply of notified handicraft goods worth ₹ 14,00,000?",
+                "options": [
+                    "Yes, inter-State supply of goods always requires compulsory registration",
+                    "No, exempt under Notification No. 03/2018-IT as turnover is up to ₹ 20 lakh with PAN and e-way bill",
+                    "No, because handicraft threshold is ₹ 40 lakh",
+                    "Yes, unless sales are only to registered dealers"
+                ],
+                "answer": 1,
+                "explanation": "Under Notification No. 03/2018-IT dated 22.10.2018, persons making inter-State taxable supplies of notified handicraft/handmade goods up to ₹ 20 lakh (₹ 10 lakh in SCS) are exempt from registration if they obtain a PAN and generate an e-way bill."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_MEDIUM_3",
+                "chapter_name": "Registration",
+                "question": "In operation (3), must Mr. Soham register as a Casual Taxable Person (CTP) in Maharashtra for his 15-day handmade leather stall?",
+                "options": [
+                    "Yes, every CTP must compulsorily register regardless of turnover",
+                    "No, CTPs making inter-State supplies of notified handmade/handicraft goods up to ₹ 20 lakh are exempt under Notification No. 56/2018-CT",
+                    "Yes, because e-way bill cannot be generated without Maharashtra GSTIN",
+                    "No, because Maharashtra threshold is ₹ 40 lakh for all CTPs"
+                ],
+                "answer": 1,
+                "explanation": "Under Notification No. 56/2018-CT dated 23.10.2018, CTPs making inter-State taxable supplies of notified handicraft/handmade goods availing Notification 03/2018-IT (aggregate turnover ≤ ₹ 20 lakh/₹ 10 lakh, holding PAN and generating e-way bill) are exempt from compulsory CTP registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_MEDIUM_4",
+                "chapter_name": "Registration",
+                "question": "In operation (4), is Mr. Vikram required to register as a CTP in Maharashtra for selling machine-made plastic kitchenware worth ₹ 4,00,000?",
+                "options": [
+                    "No, because turnover is below ₹ 20 lakh",
+                    "Yes, compulsory CTP registration applies under Section 24(ii) as goods are not notified handicraft/handmade",
+                    "No, because exhibition is only for 15 days",
+                    "Only if he sells to B2B buyers"
+                ],
+                "answer": 1,
+                "explanation": "The Notification 56/2018-CT exemption applies only to notified handicraft/handmade goods. Since Mr. Vikram sells machine-made plastic kitchenware, he must compulsorily register as a CTP in Maharashtra under Section 24(ii) at least 5 days prior to commencement."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_MEDIUM_5",
+                "chapter_name": "Registration",
+                "question": "In operation (5), how should Mega Decor Ltd. register in Karnataka for the 210-day exhibition?",
+                "options": [
+                    "As a CTP for 90 days + 90 days + 30 days grace",
+                    "As a normal taxable person using the allotment letter as proof of place of business, without advance tax deposit",
+                    "As an NRTP in Karnataka",
+                    "No registration needed as Mumbai GSTIN covers exhibitions"
+                ],
+                "answer": 1,
+                "explanation": "Per Circular No. 71/45/2018-GST dated 26.10.2018, for long-running exhibitions (> 180 days), the person cannot be treated as a CTP (maximum validity 90+90=180 days) and must obtain normal registration using the allotment/consent letter as address proof, with no advance tax deposit required."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S3_MEDIUM",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "E-Commerce Registration Matrix: Sec 9(5) ECO, Service Supplier via ECO (Notif 65/2017-CT), Intra-State Goods via ECO (Notif 34/2023-CT), Inter-State Goods via ECO, OIDAR & Online Money Gaming",
+        "difficulty": "medium",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>DigiMart &amp; CloudPlay Ecosystem</strong> comprises five digital-commerce participants during FY 2026-27:</p><ol><li><strong>QuickServe App</strong> facilitates housekeeping services provided by unregistered plumbers/cleaners and is liable to pay tax under Section 9(5).</li><li><strong>Ms. Ananya (Pune, Maharashtra)</strong> provides online nutrition coaching services (other than Sec 9(5)) worth ₹ 15,00,000 across India through a TCS-collecting ECO.</li><li><strong>Kaveri Jewels (Bengaluru, Karnataka)</strong> has aggregate turnover of ₹ 18,00,000 (preceding and current FY) and sells imitation jewellery exclusively within Karnataka through a TCS-collecting ECO, after obtaining a PAN-validated enrolment number on the common portal.</li><li><strong>Sameer Handicrafts (Delhi)</strong> sells machine-made brass lamps worth ₹ 9,00,000 to buyers in UP and Haryana through an ECO required to collect TCS under Section 52.</li><li><strong>SpinWin Ltd. (incorporated in Malta)</strong> supplies online money gaming from outside India to individual players in India (turnover ₹ 8,00,000).</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_MEDIUM_1",
+                "chapter_name": "Registration",
+                "question": "In participant (1), is QuickServe App required to register under GST?",
+                "options": [
+                    "Only if its commission exceeds ₹ 20 lakh",
+                    "Yes, compulsorily under Section 24(ix) as an ECO required to pay tax under Section 9(5)",
+                    "No, because actual service providers are unregistered",
+                    "Only if it also sells goods"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 24, every Electronic Commerce Operator required to pay tax under Section 9(5) must compulsorily register under GST irrespective of turnover."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_MEDIUM_2",
+                "chapter_name": "Registration",
+                "question": "In participant (2), must Ms. Ananya obtain GST registration for supplying ₹ 15,00,000 nutrition coaching services via ECO?",
+                "options": [
+                    "Yes, every supplier through a TCS-collecting ECO must register compulsorily",
+                    "No, under Notification No. 65/2017-CT, service suppliers (other than Sec 9(5)) via ECO are exempt up to ₹ 20 lakh (₹ 10 lakh in SCS)",
+                    "Yes, because she supplies to clients in other States",
+                    "No, because online coaching is completely exempt"
+                ],
+                "answer": 1,
+                "explanation": "Under Notification No. 65/2017-CT dated 15.11.2017, persons supplying services (other than Sec 9(5) services) through a TCS-collecting ECO are exempt from compulsory registration if their all-India aggregate turnover does not exceed ₹ 20 lakh (₹ 10 lakh in SCS)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_MEDIUM_3",
+                "chapter_name": "Registration",
+                "question": "In participant (3), is Kaveri Jewels exempt from registration under Notification No. 34/2023-CT, and what happens to its enrolment number if it later obtains GST registration?",
+                "options": [
+                    "Not exempt; enrolment number continues alongside GSTIN",
+                    "Exempt as it satisfies intra-State/single-State/threshold/enrolment conditions; enrolment number ceases to be valid from effective date of registration",
+                    "Exempt only up to ₹ 10 lakh; enrolment number remains valid permanently",
+                    "Not exempt because jewellery is excluded from Notification 34/2023-CT"
+                ],
+                "answer": 1,
+                "explanation": "Under Notification No. 34/2023-CT dated 31.07.2023, intra-State goods suppliers through a TCS-collecting ECO within the Sec 22(1) threshold (preceding & current FY) are exempt if they do not make inter-State supplies or supply in >1 State, hold PAN, and obtain an enrolment number. Upon subsequent registration u/s 25, the enrolment number ceases to be valid from the effective date of registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_MEDIUM_4",
+                "chapter_name": "Registration",
+                "question": "In participant (4), can Sameer Handicrafts avail the ₹ 40 lakh or Notification 34/2023-CT exemption for selling brass lamps to UP and Haryana via ECO?",
+                "options": [
+                    "Yes, if it obtains an enrolment number",
+                    "No, because it makes inter-State supplies of goods through ECO, triggering compulsory registration under Section 24",
+                    "Yes, because turnover is ₹ 9 lakh (< ₹ 20 lakh)",
+                    "No, only because brass lamps are notified"
+                ],
+                "answer": 1,
+                "explanation": "Notification No. 34/2023-CT strictly prohibits inter-State supply of goods. Since Sameer Handicrafts makes inter-State supplies of machine-made brass lamps through a TCS-collecting ECO, it must compulsorily register under Section 24."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_MEDIUM_5",
+                "chapter_name": "Registration",
+                "question": "In participant (5), is SpinWin Ltd. (Malta) liable to register in India for supplying online money gaming worth ₹ 8,00,000?",
+                "options": [
+                    "No, because turnover is below ₹ 20 lakh",
+                    "Yes, compulsorily under Section 24 for supplying online money gaming from outside India to a person in India",
+                    "No, because it has no fixed establishment in India",
+                    "Only if players are GST-registered businesses"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 24, every person supplying online money gaming from a place outside India to a person in India is mandatorily required to obtain registration irrespective of turnover (special procedure under Rule 14)."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S4_MEDIUM",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Exclusive RCM Outward Supplies (Notif 5/2017-CT) vs Metal Scrap Exception, RCM Recipient Liability, APMC Commission Agent (Circular 57/31/2018) & Agriculturist Combo",
+        "difficulty": "medium",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Vidarbha Logistics &amp; Mandi Associates</strong> examines five rural and industrial supply cases during FY 2026-27:</p><ol><li><strong>Bharat Freight GTA</strong> (turnover ₹ 28,00,000) is exclusively engaged in supplying GTA services where the entire tax (5% RCM) is payable by recipients under Section 9(3).</li><li><strong>Loha Scrap Traders</strong> (turnover ₹ 16,00,000) is exclusively engaged in supplying metal scrap (Chapter 72) where tax is payable by the registered recipient under Section 9(3) RCM.</li><li><strong>Nirmaan Builders</strong> (turnover ₹ 7,00,000) receives GTA freight services of ₹ 40,000 on which Nirmaan is liable to pay GST under RCM.</li><li><strong>Mr. Gopal</strong> acts as an APMC commission agent selling agricultural produce on behalf of farmers (agriculturists u/s 23(1)(a)), issuing invoices in his own name, and also procures legal services from an advocate liable to RCM.</li><li><strong>Mr. Harish</strong> (an individual agriculturist in Punjab) earned ₹ 35,00,000 from selling self-cultivated wheat and ₹ 8,00,000 from trading in pre-packaged and labelled puffed rice.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_MEDIUM_1",
+                "chapter_name": "Registration",
+                "question": "In case (1), is Bharat Freight GTA liable to register at ₹ 28,00,000 turnover?",
+                "options": [
+                    "Yes, because turnover exceeds ₹ 20 lakh for services",
+                    "No, exempt under Notification No. 5/2017-CT as it makes exclusively 100% RCM outward supplies",
+                    "Yes, because GTA services require compulsory registration",
+                    "Only if recipients are unregistered"
+                ],
+                "answer": 1,
+                "explanation": "Under Notification No. 5/2017-CT dated 19.06.2017 (issued u/s 23(2)), persons engaged exclusively in making supplies of goods/services on which total tax is payable by the recipient under Section 9(3) RCM are exempt from registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_MEDIUM_2",
+                "chapter_name": "Registration",
+                "question": "In case (2), is Loha Scrap Traders exempt under Notification No. 5/2017-CT for supplying exclusively metal scrap (Chapter 72) under RCM?",
+                "options": [
+                    "Yes, because 100% of its outward supplies are under RCM",
+                    "No, suppliers of metal scrap (Chapters 72 to 81) are specifically excluded from the Notification 5/2017-CT exemption",
+                    "No, only because its turnover exceeds ₹ 10 lakh",
+                    "Yes, until turnover crosses ₹ 40 lakh"
+                ],
+                "answer": 1,
+                "explanation": "Under Notification No. 5/2017-CT as amended, although tax on supply of metal scrap (Chapters 72 to 81) is payable by the recipient under RCM, the exemption from registration is NOT applicable to suppliers of metal scrap. (Note: threshold u/s 22 still applies if not otherwise triggered—here ₹ 16 lakh is below ₹ 40 lakh, wait: Loha is NOT exempt under Notif 5/2017-CT, meaning it is governed by normal threshold/registration rules rather than blanket Sec 23(2) exemption!)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_MEDIUM_3",
+                "chapter_name": "Registration",
+                "question": "In case (3), must Nirmaan Builders register despite having an aggregate turnover of only ₹ 7,00,000?",
+                "options": [
+                    "No, turnover is below ₹ 20 lakh/₹ 40 lakh",
+                    "Yes, under Section 24(iii), persons required to pay tax under RCM on inward supplies must register compulsorily",
+                    "No, unless inward GTA freight exceeds ₹ 5 lakh",
+                    "Only if Nirmaan Builders is a private limited company"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 24(iii), any person required to pay tax under reverse charge on inward supplies received is compulsorily required to obtain registration irrespective of aggregate turnover."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_MEDIUM_4",
+                "chapter_name": "Registration",
+                "question": "In case (4), why is Mr. Gopal (APMC agent) required to obtain compulsory registration?",
+                "options": [
+                    "Because he issues invoices in his own name on behalf of agriculturists under Schedule I Para 3",
+                    "Not as an APMC agent (farmers are non-taxable & agricultural produce agency is exempt), but because he is liable to pay RCM on inward legal services",
+                    "Because all commission agents must register regardless of principal's status",
+                    "He is completely exempt from registration in all respects"
+                ],
+                "answer": 1,
+                "explanation": "Per Circular No. 57/31/2018-GST, an APMC agent selling on behalf of an agriculturist (non-taxable person) is NOT liable u/s 24(vii) and agency services for agricultural produce are exempt u/s 23(1)(a); HOWEVER, if he is liable to pay RCM on any other inward service (like legal services), he must compulsorily register u/s 24(iii)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_MEDIUM_5",
+                "chapter_name": "Registration",
+                "question": "In case (5), is Mr. Harish liable to register in Punjab with ₹ 35,00,000 self-cultivated wheat and ₹ 8,00,000 traded puffed rice?",
+                "options": [
+                    "No, because wheat is excluded from aggregate turnover",
+                    "Yes, because trading in puffed rice removes exclusive agriculturist immunity and aggregate turnover (₹ 43 lakh) exceeds ₹ 40 lakh",
+                    "No, because traded puffed rice is only ₹ 8 lakh (< ₹ 40 lakh)",
+                    "Yes, because threshold for puffed rice is ₹ 20 lakh"
+                ],
+                "answer": 1,
+                "explanation": "Since Mr. Harish also trades in pre-packaged and labelled puffed rice, he is not covered exclusively under Section 23(1)(b). Both wheat (₹ 35 lakh) and puffed rice (₹ 8 lakh) are included in aggregate turnover (₹ 43 lakh), which exceeds Punjab's ₹ 40 lakh goods threshold."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S5_MEDIUM",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Aadhaar Authentication (Rule 8(4A), Rule 9, Rule 10B, Rule 25): Submission Date, 7 vs 30 Days Deemed Approval, Physical Verification & Existing Registrants",
+        "difficulty": "medium",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Veritas Compliance Partners</strong> tracks five GST registration and verification timelines during FY 2026-27:</p><ol><li><strong>Alpha Traders</strong> submits Part B of Form GST REG-01 on 1st October 2026 and opts for Aadhaar authentication, completing the Aadhaar OTP authentication on 10th October 2026.</li><li><strong>Beta Services</strong> completes Aadhaar authentication on 5th October 2026, is NOT flagged for risk/site visit, and the proper officer takes no action and issues no SCN.</li><li><strong>Gamma Distributors</strong> does NOT opt for Aadhaar authentication while applying on 2nd October 2026; the proper officer conducts physical verification before grant of registration.</li><li>In Gamma's case, the proper officer inspects the premises on 20th October 2026 and needs to upload the Rule 25 verification report with photographs before the 30-day period expires on 1st November 2026.</li><li><strong>Delta Corp</strong> (an already registered company) wants to file a refund application in Form RFD-01 and an application for revocation of cancellation, but its Managing Director and Authorised Signatory have not completed Aadhaar authentication.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_MEDIUM_1",
+                "chapter_name": "Registration",
+                "question": "In case (1), what is the official date of submission of Alpha Traders' registration application under Rule 8(4A)?",
+                "options": [
+                    "1st October 2026 (Part B submission date)",
+                    "10th October 2026 (earlier of Aadhaar authentication date or 15 days from Part B submission)",
+                    "16th October 2026 (15 days from Part B submission)",
+                    "17th October 2026"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 8(4A), where an applicant opts for Aadhaar authentication, the date of submission of the application is the earlier of: (a) date of authentication of Aadhaar number (10th Oct), or (b) 15 days from submission of Part B of Form GST REG-01 (16th Oct)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_MEDIUM_2",
+                "chapter_name": "Registration",
+                "question": "In case (2), when is Beta Services' registration application deemed to be approved?",
+                "options": [
+                    "Within 3 working days from 5th October 2026",
+                    "Within 7 working days from 5th October 2026",
+                    "Within 30 calendar days from 5th October 2026",
+                    "Never deemed approved without physical verification"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 9, where Aadhaar authentication is successfully validated and no SCN is issued (and not flagged for site visit), the registration application is deemed to be approved within 7 working days from the date of submission."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_MEDIUM_3",
+                "chapter_name": "Registration",
+                "question": "In case (3), what is the time limit for the proper officer to grant registration or issue SCN to Gamma Distributors (non-Aadhaar applicant)?",
+                "options": [
+                    "7 working days",
+                    "15 working days",
+                    "30 days from submission of application, after physical verification of PPoB",
+                    "45 days from submission"
+                ],
+                "answer": 2,
+                "explanation": "Under the proviso to Rule 9(1), where an applicant does not opt for Aadhaar authentication (or fails validation, or is flagged for risk/PO deems fit), registration shall be granted within 30 days of submission only after physical verification of PPoB (or SCN issued within 30 days)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_MEDIUM_4",
+                "chapter_name": "Registration",
+                "question": "In case (4), by when must the proper officer upload the Rule 25(2) physical verification report on the common portal?",
+                "options": [
+                    "Within 15 working days following 20th October 2026",
+                    "At least 5 working days prior to the completion of the 30-day period",
+                    "Within 7 working days after grant of registration",
+                    "Within 30 days after grant of registration"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 25(2), where physical verification is required BEFORE grant of registration, the verification report with photographs must be uploaded at least 5 working days prior to completion of the 30-day period specified in proviso to Rule 9(1). (15 working days applies to post-registration verification under Rule 25(1))."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_MEDIUM_5",
+                "chapter_name": "Registration",
+                "question": "In case (5), under Rule 10B, for which purposes is Aadhaar authentication of Delta Corp's MD/WTD and Authorised Signatory mandatory?",
+                "options": [
+                    "Only for filing GSTR-3B",
+                    "For filing revocation of cancellation (Rule 23), refund in RFD-01 (Rule 89), and IGST export refund (Rule 96)",
+                    "Only for amending core fields",
+                    "Not required for companies, only for individuals"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 10B, an existing registered person must undergo Aadhaar authentication (for a company: MD or any WTD + Authorised Signatory) to be eligible for filing revocation of cancellation (Rule 23), refund in Form RFD-01 (Rule 89), and refund of IGST paid on exported goods (Rule 96)."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S6_MEDIUM",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Fast Track Registration: Rule 9A (Low-Risk Applicants) & Rule 14A (Small Taxpayers B2B ≤ ₹ 2.5 Lakh, Single State Registration & Withdrawal)",
+        "difficulty": "medium",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>SwiftStart SME Consultants</strong> advises five applicants on fast-track GST registration under Rules 9A and 14A during FY 2026-27:</p><ol><li><strong>Aarohi Ltd.</strong> applies for normal registration under Rule 8 and is identified on the common portal as 'low risk' based on data analysis and risk parameters.</li><li><strong>Kiran Garments</strong> applies under Rule 14A with expected monthly output tax liability of ₹ 2,10,000 on B2B supplies and ₹ 6,00,000 on B2C supplies, and completes Aadhaar authentication.</li><li><strong>Horizon Traders</strong> has three branches in Gujarat under the same PAN and wishes to obtain three separate Rule 14A registrations in Gujarat.</li><li><strong>Nikhil</strong> (registered under Rule 14A) has filed all due returns (at least 1 tax period) and has no pending Section 29 cancellation proceedings; he applies for withdrawal from Rule 14A as his B2B tax will cross ₹ 2.5 lakh.</li><li>Nikhil's Rule 14A withdrawal order is approved by the proper officer on 18th November 2026.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_MEDIUM_1",
+                "chapter_name": "Registration",
+                "question": "In case (1), within what time is Aarohi Ltd. granted registration electronically under Rule 9A?",
+                "options": [
+                    "Within 7 working days",
+                    "Within 3 working days from the date of submission of application",
+                    "Within 15 working days",
+                    "Within 30 calendar days"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 9A (overriding Rule 9), any person applying under Rule 8, Rule 12, or Rule 17 who is identified as 'low risk' on the common portal based on data analysis and risk parameters is granted registration electronically within 3 working days from submission."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_MEDIUM_2",
+                "chapter_name": "Registration",
+                "question": "In case (2), is Kiran Garments eligible for Rule 14A fast-track registration despite ₹ 6,00,000 monthly B2C tax liability?",
+                "options": [
+                    "No, total B2B + B2C output tax exceeds ₹ 2.5 lakh",
+                    "Yes, Rule 14A tests only output tax liability on B2B supplies (₹ 2.10 lakh ≤ ₹ 2.5 lakh), granting registration within 3 working days",
+                    "No, Rule 14A applies only to service providers",
+                    "Yes, but only after mandatory site visit under Rule 25"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 14A, only total output tax liability on supplies made to registered persons (B2B supplies: CGST+SGST/UTGST+IGST+cess) is tested against the ₹ 2.5 lakh per month cap. B2C liability is irrelevant. Upon successful Aadhaar authentication, registration is granted electronically within 3 working days without physical verification."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_MEDIUM_3",
+                "chapter_name": "Registration",
+                "question": "In case (3), can Horizon Traders obtain three separate Rule 14A registrations in Gujarat under the same PAN?",
+                "options": [
+                    "Yes, Rule 11 allows multiple registrations in a State under Rule 14A",
+                    "No, under Rule 14A only a single registration per State/UT is permitted against the same PAN (overriding Rule 11)",
+                    "Yes, if combined B2B tax is under ₹ 2.5 lakh",
+                    "Only if one is an SEZ unit"
+                ],
+                "answer": 1,
+                "explanation": "Rule 14A explicitly restricts a taxpayer to only one registration per State/UT under the same PAN, overriding Rule 11's option for separate registrations for multiple places of business within a State."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_MEDIUM_4",
+                "chapter_name": "Registration",
+                "question": "In case (4), what happens if cancellation proceedings under Section 29 are initiated AFTER Nikhil files his Rule 14A withdrawal application and remain pending?",
+                "options": [
+                    "Withdrawal is deemed approved after 7 working days under Rule 9(5)",
+                    "Withdrawal application shall be rejected by the PO, and deemed approval under Rule 9(5) does not apply",
+                    "Both proceedings run independently and withdrawal is auto-approved",
+                    "Withdrawal is allowed after paying ₹ 2.5 lakh penalty"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 14A, if cancellation proceedings under Section 29 are initiated after filing the withdrawal application and are pending, the proper officer shall reject the withdrawal application and deemed approval under Rule 9(5) shall not apply."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_MEDIUM_5",
+                "chapter_name": "Registration",
+                "question": "In case (5), from which date can Nikhil report B2B output tax liability exceeding ₹ 2.5 lakh?",
+                "options": [
+                    "From 18th November 2026 (date of order)",
+                    "From 1st December 2026 (first day of the succeeding month in which the withdrawal order is issued)",
+                    "From 1st November 2026 (start of the month of order)",
+                    "From 1st April 2027 (next financial year)"
+                ],
+                "answer": 1,
+                "explanation": "Once withdrawal from Rule 14A is allowed by order (18th Nov 2026), the taxpayer can furnish B2B output tax liability exceeding ₹ 2.5 lakh only from the first day of the succeeding month in which the order is issued (1st Dec 2026), and not for any prior period."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S7_MEDIUM",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Multiple Registrations & Composition Bar (Rule 11), Transfer of Business (Sec 22(3) & Circular 96/15/2019), Amalgamation (Sec 22(4)), Territorial Waters (Sec 25)",
+        "difficulty": "medium",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Apex Corporate Restructurings</strong> handles five structural and jurisdictional GST issues during FY 2026-27:</p><ol><li><strong>Mehta &amp; Sons</strong> obtains two separate GST registrations in Maharashtra—one for its Mumbai garment unit and another for its Pune shoe unit—and transfers garments from Mumbai to Pune.</li><li>Mehta &amp; Sons wants to pay tax under the normal scheme for its Mumbai unit and under the composition scheme (Section 10) for its Pune unit.</li><li><strong>Mr. Rajesh</strong> (sole proprietor of Rajesh Electronics, registered in Delhi) passes away on 12th August 2026, and his son continues the business as a going concern by way of succession.</li><li><strong>Beta Ltd.</strong> and <strong>Gamma Ltd.</strong> amalgamate into <strong>Alpha-Beta Ltd.</strong> pursuant to an NCLT order dated 10th September 2026, for which the Registrar of Companies (RoC) issues the certificate of incorporation on 25th September 2026.</li><li>An offshore drilling company extracts and supplies taxable goods from the territorial waters of India, 8 nautical miles off the coast of Gujarat (nearest baseline point is in Gujarat).</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_MEDIUM_1",
+                "chapter_name": "Registration",
+                "question": "In issue (1), how is the stock transfer of garments from Mehta's Mumbai registration to its Pune registration treated?",
+                "options": [
+                    "Exempt intra-State movement within the same PAN",
+                    "Taxable supply between distinct persons; Mumbai unit must issue a tax invoice and pay GST",
+                    "Covered by delivery challan only without tax",
+                    "Allowed only with Commissioner's permission"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 25(4) read with Rule 11, separately registered places of business in the same State are distinct persons. Transfer of taxable goods from Mumbai unit to Pune unit requires raising a tax invoice and paying GST."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_MEDIUM_2",
+                "chapter_name": "Registration",
+                "question": "In issue (2), can Mehta & Sons opt for composition levy for Pune while keeping Mumbai under the normal scheme?",
+                "options": [
+                    "Yes, because each registration is an independent unit",
+                    "No, if a person pays tax under the normal scheme for one place of business, he cannot opt for composition for any other place of business",
+                    "Yes, if combined turnover is under ₹ 1.5 crore",
+                    "Only if Pune unit deals exclusively in exempt goods"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 11, if a person is paying tax for one of his places of business under the normal scheme, he cannot opt for composition levy for any other place of business; if one becomes ineligible, all become ineligible."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_MEDIUM_3",
+                "chapter_name": "Registration",
+                "question": "In issue (3), from which date is Mr. Rajesh's son liable to be registered under GST?",
+                "options": [
+                    "Only when his own turnover crosses ₹ 40 lakh after 12th August 2026",
+                    "With effect from 12th August 2026 (date of transfer/succession on death of sole proprietor)",
+                    "From 1st April 2027",
+                    "He can continue using his deceased father's GSTIN permanently"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 22(3) read with Circular No. 96/15/2019-GST dated 28.03.2019, transfer/change in ownership due to death of a sole proprietor to a successor as a going concern makes the successor liable to be registered with effect from the date of such transfer/succession."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_MEDIUM_4",
+                "chapter_name": "Registration",
+                "question": "In issue (4), from which date is Alpha-Beta Ltd. (transferee) liable to be registered upon amalgamation?",
+                "options": [
+                    "10th September 2026 (date of NCLT order)",
+                    "25th September 2026 (date on which RoC issues certificate of incorporation giving effect to the order)",
+                    "1st April 2026 (appointed date in scheme)",
+                    "Only after crossing ₹ 40 lakh post-amalgamation"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 22(4), in case of amalgamation or demerger pursuant to an order of High Court/Tribunal, the transferee is liable to be registered with effect from the date on which the Registrar of Companies (RoC) issues a certificate of incorporation giving effect to such order."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_MEDIUM_5",
+                "chapter_name": "Registration",
+                "question": "In issue (5), where must the offshore drilling company obtain GST registration for supplies from territorial waters?",
+                "options": [
+                    "Centralized registration in New Delhi",
+                    "In Gujarat (coastal State where the nearest point of the appropriate baseline is located)",
+                    "Exempt from registration as territorial waters are outside India",
+                    "As an NRTP in Maharashtra"
+                ],
+                "answer": 1,
+                "explanation": "Under the Explanation to Section 25(1), every person who makes a supply from the territorial waters of India shall obtain registration in the coastal State or Union territory where the nearest point of the appropriate baseline is located."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S8_MEDIUM",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Suo-Motu Registration (Sec 25(8)/Rule 16), TDS/TCS Registration (Rule 12), Amendment Timelines & Commissioner Order (Sec 28/Rule 19)",
+        "difficulty": "medium",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Metro Compliance &amp; Enforcement Review</strong> examines five procedural cases during FY 2026-27:</p><ol><li>Pursuant to an inspection on 5th June 2026, the proper officer finds <strong>Karan Enterprises</strong> liable to register but unregistered, and grants temporary suo-motu registration on 5th June 2026.</li><li>Karan Enterprises files an appeal against the temporary registration, and the Appellate Authority upholds its liability to register via an order dated 20th September 2026.</li><li><strong>A State PSU</strong> with its Principal Place of Business in Lucknow (UP) needs to deduct TDS under Section 51 in Jaipur (Rajasthan), where it has no physical presence.</li><li><strong>Zenith Pvt. Ltd.</strong> applies for a core field amendment on 1st August 2026, and the proper officer neither approves it nor issues a SCN within 15 working days.</li><li>Zenith Pvt. Ltd. requests that a particular amendment take effect from a date earlier than the date of submission of the amendment application on the common portal.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S8_MEDIUM_1",
+                "chapter_name": "Registration",
+                "question": "In case (1), if Karan Enterprises does NOT appeal, within what time must it submit a formal registration application, and from when will the GSTIN be effective?",
+                "options": [
+                    "Within 30 days; effective from formal application date",
+                    "Within 90 days from 5th June 2026; effective from 5th June 2026 (date of temporary registration order)",
+                    "Within 60 days; effective from date of grant",
+                    "Within 15 days; effective from 1st April 2026"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 16, a person granted temporary suo-motu registration must apply for regular registration within 90 days from the date of temporary registration (unless appealed). The GSTIN thereafter granted is effective from the date of the order granting temporary registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S8_MEDIUM_2",
+                "chapter_name": "Registration",
+                "question": "In case (2), within how many days from the Appellate Authority's order dated 20th September 2026 must Karan Enterprises apply for registration?",
+                "options": [
+                    "Within 90 days",
+                    "Within 30 days from 20th September 2026",
+                    "Within 15 days",
+                    "Within 7 working days"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 16, where an appeal is filed against temporary suo-motu registration and the Appellate Authority upholds liability, the application for registration must be submitted within 30 days from the date of issuance of the Appellate Authority's order."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S8_MEDIUM_3",
+                "chapter_name": "Registration",
+                "question": "In case (3), how does the UP-based PSU fill Part A and Part B of the Rule 12 TDS registration application for Rajasthan, and does Rule 10A bank-detail relaxation apply?",
+                "options": [
+                    "Both Part A and Part B must show UP; Rule 10A relaxation applies",
+                    "Part A mentions Rajasthan (where TDS is deducted) and Part B mentions UP (PPoB); Rule 10A relaxation does NOT apply",
+                    "Part A mentions UP and Part B mentions Rajasthan; Rule 10A applies",
+                    "It cannot register in Rajasthan without a physical office there"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 12, when registering for TDS/TCS in a State without physical presence, Part A mentions that State (Rajasthan) and Part B mentions the PPoB State (UP). Further, Rule 10A's 30-day relaxation for bank details is NOT available for Rule 12 (TDS/TCS) or Rule 16 (suo-motu) registrations."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S8_MEDIUM_4",
+                "chapter_name": "Registration",
+                "question": "In case (4), what is the consequence of the proper officer taking no action on Zenith's core amendment application within 15 working days?",
+                "options": [
+                    "The application is deemed rejected",
+                    "The certificate of registration stands amended to the extent applied for and is made available on the common portal",
+                    "Zenith must file a fresh REG-01",
+                    "The matter transfers to the Appellate Authority"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 19, if the proper officer fails to take action within 15 working days from submission of the amendment application (or within 7 working days from receipt of reply to SCN), the registration certificate stands amended to the extent applied for."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S8_MEDIUM_5",
+                "chapter_name": "Registration",
+                "question": "In case (5), can Zenith's registration particulars stand amended from a date earlier than the date of submission of the amendment application?",
+                "options": [
+                    "Yes, automatically for all core fields",
+                    "No, except with an order of the Commissioner for reasons to be recorded in writing and subject to specified conditions",
+                    "Yes, up to 30 days prior without any order",
+                    "Never permitted under any circumstances"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 19, any particulars of the registration application shall not stand amended with effect from a date earlier than the date of submission of the amendment application on the common portal, except with the order of the Commissioner for reasons recorded in writing."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S9_MEDIUM",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Suspension of Registration (Rule 21A): Voluntary vs Suo-Motu Suspension, Effects (Supply/Returns/Refunds), Deemed Revocation & Post-Revocation Invoices",
+        "difficulty": "medium",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Starlight Textiles Pvt. Ltd.</strong> (registered in Surat, Gujarat) experiences suspension of GST registration during FY 2026-27 under two distinct scenarios:</p><ol><li>On 10th July 2026, Starlight's sister concern <strong>Moonlight Ltd.</strong> applies for voluntary cancellation of registration with effect from 25th July 2026.</li><li>For Starlight itself, data analysis reveals major anomalies between GSTR-1 and GSTR-3B, so the proper officer suspends Starlight's registration suo-motu under Rule 21A(2A) and sends an e-mail intimation/notice.</li><li>During the suspension period, Starlight wants to supply taxable goods, file GSTR-3B, and claim a pending export refund under Section 54.</li><li>Starlight's registration was suspended due to contravention of Rule 10A (non-furnishing of bank details), and Starlight subsequently updates its bank account details on the portal before cancellation order is passed.</li><li>Once the proper officer revokes Starlight's suspension, Starlight needs to regularise supplies made during the suspension period.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S9_MEDIUM_1",
+                "chapter_name": "Registration",
+                "question": "In scenario (1), from which date is Moonlight Ltd.'s registration deemed to be suspended?",
+                "options": [
+                    "10th July 2026 (date of submission of application)",
+                    "25th July 2026 (later of submission date or date from which cancellation is sought)",
+                    "1st August 2026",
+                    "Only after cancellation order is passed"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 21A(1), where a registered person applies for cancellation, registration is deemed suspended from the date of submission of application OR the date from which cancellation is sought, whichever is later (25th July 2026)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S9_MEDIUM_2",
+                "chapter_name": "Registration",
+                "question": "In scenario (2), within how many days must Starlight explain why its registration should not be cancelled upon receiving the Rule 21A(2A) intimation?",
+                "options": [
+                    "7 days",
+                    "15 days",
+                    "30 days",
+                    "60 days"
+                ],
+                "answer": 2,
+                "explanation": "Under Rule 21A(2A), where anomalies or Rule 10A contraventions lead to suspension, the intimation highlights the differences and asks the person to explain within 30 days why registration should not be cancelled."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S9_MEDIUM_3",
+                "chapter_name": "Registration",
+                "question": "In scenario (3), what is Starlight permitted to do during suo-motu suspension?",
+                "options": [
+                    "Issue tax invoices and file GSTR-3B as usual",
+                    "Cannot make any taxable supply (cannot issue tax invoice/charge tax), not required to file Sec 39 returns, and cannot be granted Sec 54 refund",
+                    "Cannot make taxable supplies, but can claim Sec 54 refund",
+                    "Must file nil GSTR-3B and can claim refund"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 21A(3) and (3A), a suspended person shall NOT make any taxable supply (shall not issue tax invoice/charge tax), shall NOT be required to furnish Section 39 returns, and where suspended on department's own motion, shall NOT be granted any refund under Section 54 during suspension."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S9_MEDIUM_4",
+                "chapter_name": "Registration",
+                "question": "In scenario (4), what happens when Starlight complies with Rule 10A before cancellation is ordered?",
+                "options": [
+                    "It must still apply for revocation under Section 30",
+                    "Suspension is deemed to be revoked upon compliance with Rule 10A",
+                    "Registration remains suspended for 90 days",
+                    "It must pay ₹ 10,000 fee for lifting suspension"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 21A(4) third proviso, where registration was suspended under sub-rule (2A) for contravention of Rule 10A and has not yet been cancelled under Rule 22, suspension is deemed to be revoked upon compliance with Rule 10A."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S9_MEDIUM_5",
+                "chapter_name": "Registration",
+                "question": "In scenario (5), which provisions apply to supplies made during the suspension period once suspension is revoked?",
+                "options": [
+                    "Supplies are permanently exempt from tax",
+                    "Section 31(3)(a) (revised tax invoices) and Section 40 (first return)",
+                    "Section 16(4) blocked credit rules",
+                    "Section 29(5) stock reversal"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 21A(5), where any order having the effect of revocation of suspension is passed, the provisions of Section 31(3)(a) [issuance of revised tax invoices] and Section 40 [first return] apply to supplies made during the suspension period."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S10_MEDIUM",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Rule 21 Contraventions (QRMP, GSTR-1>3B, Rule 86B, Fake Invoices), Dropping SCN on Return Filing, Voluntary Cancellation vs Revocation & Extension",
+        "difficulty": "medium",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Eastern Trade &amp; Audit Review</strong> examines five cancellation and revocation proceedings during FY 2026-27:</p><ol><li><strong>A QRMP taxpayer</strong> (filing quarterly returns under proviso to Section 39(1)) fails to furnish returns for 2 continuous tax periods (quarters).</li><li><strong>A trader</strong> furnishes outward supplies in Form GSTR-1 for October 2026 far exceeding the outward supplies declared in his valid GSTR-3B return under Section 39, and also violates Rule 86B.</li><li>Another taxpayer receives a SCN for non-filing of 6 continuous monthly returns; instead of filing a written reply, he furnishes all pending returns and pays full tax, interest, and late fee.</li><li>A sole proprietor voluntarily applied for and obtained cancellation of his GST registration upon closing one unit, and 20 days later decides to restart and apply for revocation under Section 30.</li><li>A taxpayer whose registration was cancelled suo-motu misses the 90-day revocation window due to severe medical hospitalisation and seeks an extension.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S10_MEDIUM_1",
+                "chapter_name": "Registration",
+                "question": "In case (1), is the QRMP taxpayer liable to suo-motu cancellation under Section 29(2)(c) read with Rule 21(i)?",
+                "options": [
+                    "No, cancellation applies only after 6 quarters",
+                    "Yes, failing to furnish returns for a continuous period of 2 tax periods under QRMP triggers cancellation",
+                    "No, QRMP taxpayers are exempt from cancellation",
+                    "Only if annual turnover exceeds ₹ 5 crore"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 21(i) read with Section 29(2)(c), a registered person required to file quarterly returns under the proviso to Section 39(1) (QRMP) is liable to cancellation if he has not furnished returns for a continuous period of 2 tax periods."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S10_MEDIUM_2",
+                "chapter_name": "Registration",
+                "question": "In case (2), are GSTR-1 > GSTR-3B mismatch and Rule 86B violation valid grounds for cancellation under Rule 21?",
+                "options": [
+                    "No, only non-filing of returns is a ground for cancellation",
+                    "Yes, both Rule 21(f) [GSTR-1/1A exceeding GSTR-3B] and Rule 21(g) [Rule 86B violation] are prescribed contraventions for cancellation",
+                    "Only Rule 86B violation is a ground, not GSTR-1 mismatch",
+                    "Neither is a ground; only penalty applies"
+                ],
+                "answer": 1,
+                "explanation": "Rule 21 specifically prescribes both clause (f) [furnishing outward supplies in GSTR-1/GSTR-1A in excess of valid return u/s 39] and clause (g) [violation of Rule 86B] as contraventions making registration liable to cancellation."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S10_MEDIUM_3",
+                "chapter_name": "Registration",
+                "question": "In case (3), what must the proper officer do when the taxpayer files all pending returns and pays full tax, interest, and late fee instead of replying to the SCN?",
+                "options": [
+                    "Still cancel the registration for not replying to SCN",
+                    "Drop the proceedings and pass an order in the prescribed form",
+                    "Suspend the registration for 6 months",
+                    "Impose a mandatory 100% penalty before dropping"
+                ],
+                "answer": 1,
+                "explanation": "Under the proviso to Rule 22(4), where a person served with a SCN for non-filing of returns (6 months / 2 quarters / composition 3 months) furnishes all pending returns and makes full payment of tax dues with interest and late fee instead of replying, the proper officer shall drop the proceedings and pass an order."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S10_MEDIUM_4",
+                "chapter_name": "Registration",
+                "question": "In case (4), can the sole proprietor apply for revocation under Section 30 for a registration cancelled on his own voluntary request?",
+                "options": [
+                    "Yes, within 90 days",
+                    "No, revocation under Section 30 applies only when registration is cancelled suo-motu by the proper officer, not on voluntary request",
+                    "Yes, with Commissioner's approval",
+                    "Yes, within 30 days"
+                ],
+                "answer": 1,
+                "explanation": "Section 30(1) allows revocation of cancellation ONLY where registration is cancelled by the proper officer on his own motion (suo-motu). Where registration is cancelled on the request of the taxpayer or his legal heir (or for UIN holders / GSTPs), revocation cannot be applied for."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S10_MEDIUM_5",
+                "chapter_name": "Registration",
+                "question": "In case (5), by how much and by whom can the 90-day period for filing revocation be extended on sufficient cause?",
+                "options": [
+                    "Up to 30 days by the Proper Officer",
+                    "Up to 180 days by the Commissioner or an officer not below the rank of Additional/Joint Commissioner",
+                    "Up to 90 days by the Assistant Commissioner",
+                    "No extension is possible beyond 90 days"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 23(1), the 90-day period for applying for revocation may, on sufficient cause shown and reasons recorded in writing, be extended by the Commissioner (or an authorized officer not below Additional/Joint Commissioner) for a further period not exceeding 180 days."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S1_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Aggregate Turnover Computation (Sec 2(6)): Multi-State Branches, Distinct-Person Stock Transfer, RCM Inward/Outward, Job-Worker Dispatch & Agent Supplies",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Bharati Precision Manufacturing Ltd.</strong> (having its Head Office in Pune, Maharashtra and a branch in Ahmedabad, Gujarat under the same PAN) provides the following data for FY 2026-27 (values exclusive of GST unless stated):</p><ol><li>Pune unit made intra-State taxable supplies of ₹ 22,00,000 (excluding IGST/CGST/SGST of ₹ 3,96,000) and outward supplies taxable under RCM (sponsorship/GTA) of ₹ 4,00,000.</li><li>Pune unit transferred semi-finished goods worth ₹ 6,00,000 (without consideration) to its Ahmedabad branch for further processing, and Ahmedabad branch made exempt supplies of ₹ 5,00,000.</li><li>Pune unit received inward GTA services of ₹ 3,00,000 and advocate services of ₹ 1,50,000 on which Bharati paid GST under RCM.</li><li>Pune unit sent raw material to <strong>M/s Kedar Job-Works</strong> (a registered job worker); after completion of job work, goods worth ₹ 9,00,000 were supplied directly from Kedar's premises to Bharati's customers (Kedar charged ₹ 1,20,000 as job-work charges).</li><li>Separately, <strong>M/s Bestfords Associates</strong> acts as a mercantile agent invoicing in its own name: it supplied goods worth ₹ 32,00,000 on behalf of principals and ₹ 10,00,000 on its own account.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1) and (3), how do outward RCM supplies (₹ 4,00,000), GST charged (₹ 3,96,000), and inward RCM services (₹ 4,50,000) affect Bharati's aggregate turnover?",
+                "options": [
+                    "Include ₹ 4,00,000 outward RCM and ₹ 4,50,000 inward RCM; exclude ₹ 3,96,000 GST",
+                    "Include ₹ 4,00,000 outward RCM; exclude ₹ 3,96,000 GST and ₹ 4,50,000 inward RCM",
+                    "Exclude both outward RCM and inward RCM; include ₹ 3,96,000 GST",
+                    "Exclude all three items from aggregate turnover"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 2(6), 'aggregate turnover' includes all outward supplies (including outward supplies taxable under RCM = ₹ 4,00,000), while explicitly excluding GST/cess (₹ 3,96,000) and inward supplies on which tax is payable under RCM (₹ 3,00,000 + ₹ 1,50,000 = ₹ 4,50,000)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), how are the ₹ 6,00,000 free stock transfer to Ahmedabad and ₹ 5,00,000 exempt supplies of Ahmedabad treated in Bharati's aggregate turnover?",
+                "options": [
+                    "Both are excluded as stock transfer has no consideration and exempt supplies are non-taxable",
+                    "Both ₹ 6,00,000 (inter-State supply between distinct persons) and ₹ 5,00,000 (all-India exempt supply) are included",
+                    "Only ₹ 5,00,000 is included; ₹ 6,00,000 is excluded",
+                    "Only ₹ 6,00,000 is included; ₹ 5,00,000 is excluded"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 2(6), aggregate turnover is computed on an all-India basis for the same PAN and includes exempt supplies (₹ 5,00,000) as well as inter-State supplies between distinct persons having the same PAN even without consideration (₹ 6,00,000)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (4), in whose aggregate turnover is the ₹ 9,00,000 direct supply from Kedar's premises included, and what is included in Kedar's aggregate turnover?",
+                "options": [
+                    "₹ 9,00,000 in Kedar's turnover; ₹ 1,20,000 in Bharati's turnover",
+                    "₹ 9,00,000 in Bharati's (principal's) turnover u/s 22 Expl (ii); ₹ 1,20,000 job-work charges in Kedar's turnover",
+                    "₹ 9,00,000 in both Bharati's and Kedar's turnover",
+                    "Neither includes ₹ 9,00,000 as it is a job-work movement"
+                ],
+                "answer": 1,
+                "explanation": "Under Explanation (ii) to Section 22, supply of goods after completion of job work directly from a registered job worker's premises is treated as supply by the principal (Bharati), so ₹ 9,00,000 is included in Bharati's aggregate turnover, while Kedar's turnover includes only its job-work service charges of ₹ 1,20,000."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_HARD_4",
+                "chapter_name": "Registration",
+                "question": "Compute the total aggregate turnover of Bharati Precision Manufacturing Ltd. for FY 2026-27 across items (1) to (4):",
+                "options": [
+                    "₹ 42,00,000",
+                    "₹ 46,00,000",
+                    "₹ 50,50,000",
+                    "₹ 37,00,000"
+                ],
+                "answer": 1,
+                "explanation": "Bharati's aggregate turnover = Taxable intra-State (₹ 22,00,000) + Outward RCM (₹ 4,00,000) + Distinct-person stock transfer (₹ 6,00,000) + Ahmedabad exempt supply (₹ 5,00,000) + Direct job-work dispatch (₹ 9,00,000) = ₹ 46,00,000. (Excludes ₹ 3,96,000 GST and ₹ 4,50,000 inward RCM)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S1_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), what is the aggregate turnover of M/s Bestfords Associates under Explanation (i) to Section 22?",
+                "options": [
+                    "₹ 10,00,000 (only own-account supplies)",
+                    "₹ 32,00,000 (only principal supplies)",
+                    "₹ 42,00,000 (own-account + supplies made on behalf of all principals)",
+                    "₹ 22,00,000"
+                ],
+                "answer": 2,
+                "explanation": "Under Explanation (i) to Section 22, 'aggregate turnover' includes all supplies made by the taxable person, whether on his own account (₹ 10,00,000) or made on behalf of all his principals (₹ 32,00,000) = ₹ 42,00,000."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S2_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Special Category State Non-Taxable vs Taxable Supply, Liaison Office, Import Direct Sale from Port (Fixed Establishment Test)",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Uday &amp; Metro Ventures</strong> analyses five multi-State registration footprints during FY 2026-27:</p><ol><li><strong>Uday Enterprises</strong> supplies taxable goods and services worth ₹ 14,00,000 from Maharashtra and supplies alcoholic liquor for human consumption (non-taxable) worth ₹ 11,00,000 from Nagaland.</li><li><strong>Raghav Garments</strong> makes intra-State taxable supplies of readymade garments worth ₹ 28,00,000 from Assam and ₹ 11,00,000 from Tripura.</li><li><strong>Vanguard Corp (registered in Delhi)</strong> maintains a pure liaison/marketing office in Bengaluru (Karnataka) from which NO taxable supply is made (only market research for Delhi HO).</li><li><strong>Mr. X (registered in Delhi)</strong> imports machinery landed at Mumbai sea port (Maharashtra) and sells it directly from Mumbai port to a Mumbai buyer without having any fixed establishment in Maharashtra.</li><li><strong>SecureGuard Services (registered in Delhi)</strong> executes a 2-year on-site security &amp; facility management contract in Chennai (Tamil Nadu) by establishing a local site office with permanent human and technical resources.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1), what is Uday Enterprises' applicable threshold limit and in which State(s) must it register?",
+                "options": [
+                    "Threshold ₹ 10 lakh; register in both Maharashtra and Nagaland",
+                    "Threshold ₹ 20 lakh (not reduced to ₹ 10 lakh as Nagaland supply is non-taxable); register ONLY in Maharashtra (aggregate turnover ₹ 25 lakh)",
+                    "Threshold ₹ 40 lakh; no registration required anywhere",
+                    "Threshold ₹ 20 lakh; register in both Maharashtra and Nagaland"
+                ],
+                "answer": 1,
+                "explanation": "Threshold reduces to ₹ 10 lakh ONLY when taxable supplies are made from a Special Category State (Nagaland). Since alcoholic liquor is non-taxable, threshold remains ₹ 20 lakh. Aggregate turnover (₹ 14L + ₹ 11L = ₹ 25L) exceeds ₹ 20L, so Uday must register ONLY in Maharashtra (from where taxable supply is made), not in Nagaland."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), what is Raghav Garments' applicable threshold limit and registration requirement?",
+                "options": [
+                    "₹ 40 lakh; not liable as ₹ 28L + ₹ 11L = ₹ 39L < ₹ 40L",
+                    "₹ 10 lakh; liable to register in BOTH Assam and Tripura",
+                    "₹ 20 lakh; liable in Assam only",
+                    "₹ 10 lakh; liable in Tripura only"
+                ],
+                "answer": 1,
+                "explanation": "Since Raghav makes taxable supplies of garments from Tripura (a Special Category State u/s 22), the all-India threshold limit reduces to ₹ 10 lakh. Aggregate turnover (₹ 39 lakh) exceeds ₹ 10 lakh, so Raghav must register in BOTH Assam and Tripura."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (3), what is the GST registration status of Vanguard Corp's Bengaluru liaison/marketing office?",
+                "options": [
+                    "Must register in Karnataka as it has a physical office there",
+                    "Not required to register in Karnataka as no taxable supply is made from there; treated as unregistered in Karnataka",
+                    "Must register as a Casual Taxable Person in Karnataka",
+                    "Must add Bengaluru as APoB under Delhi GSTIN"
+                ],
+                "answer": 1,
+                "explanation": "Registration is required only in the State(s) 'from where taxable supply is made'. Since the Bengaluru liaison office makes no taxable supply, Vanguard is not required to register in Karnataka and is treated as 'unregistered' there."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), must Mr. X (Delhi) obtain GST registration in Maharashtra for selling imported goods directly from Mumbai sea port?",
+                "options": [
+                    "Yes, because goods are physically located at Mumbai port",
+                    "No, Mr. X has no fixed establishment in Mumbai; he can bill from his Delhi registration",
+                    "Yes, as a Casual Taxable Person in Maharashtra",
+                    "Yes, under Section 24(i)"
+                ],
+                "answer": 1,
+                "explanation": "As illustrated in ICAI Chapter 8 (Example 16), where a Delhi-registered importer sells imported goods directly from Mumbai sea port without having a fixed establishment in Mumbai, he is not required to obtain registration in Maharashtra."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S2_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), why is SecureGuard Services required to obtain registration in Tamil Nadu for its 2-year Chennai contract?",
+                "options": [
+                    "Because every service recipient in Tamil Nadu requires supplier registration there",
+                    "Because it has a 'fixed establishment' (sufficient degree of permanence with human and technical resources u/s 2(50)) in Chennai from where taxable services are supplied",
+                    "Because all security services require registration in every State",
+                    "Because it is a Casual Taxable Person for 2 years"
+                ],
+                "answer": 1,
+                "explanation": "In respect of services (like security, repair, erection, construction), registration in a State is required if the supplier has a 'fixed establishment' (Section 2(50): sufficient degree of permanence and suitable human/technical resources) in that State from where taxable supply is made."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S3_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Notification 10/2019-CT Complex Thresholds: Goods + Interest vs Goods + Taxable Service, Notified Excluded Goods (Bricks/Tiles/Tobacco) & Multi-State Limits",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Pan-India Retail &amp; Brick Works</strong> evaluates registration liability for five intra-State businesses during FY 2026-27:</p><ol><li><strong>Shree Traders (Jaipur, Rajasthan)</strong> makes intra-State sales of electrical appliances worth ₹ 33,00,000, earns ₹ 4,00,000 as bank FD interest, and earns ₹ 1,50,000 as taxable equipment repair charges.</li><li><strong>Narmada Clay Works (Bhopal, MP)</strong> manufactures and sells intra-State building bricks (Heading 6904 10 00) worth ₹ 18,00,000 and earthen roofing tiles (Heading 6905 10 00) worth ₹ 6,00,000.</li><li><strong>Kamakhya Garments (Guwahati, Assam)</strong> sells intra-State garments worth ₹ 36,00,000 and has no other business.</li><li><strong>Shillong Hardware (Shillong, Meghalaya)</strong> sells intra-State hardware goods worth ₹ 24,00,000.</li><li><strong>Puducherry Electronics (Puducherry)</strong> sells intra-State laptops worth ₹ 22,00,000.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1), is Shree Traders (Rajasthan) eligible for the ₹ 40 lakh threshold?",
+                "options": [
+                    "Yes, because aggregate turnover is ₹ 38.50 lakh (< ₹ 40 lakh)",
+                    "No, because supplying ₹ 1,50,000 of taxable repair services disqualifies it from 'exclusively in supply of goods', reducing threshold to ₹ 20 lakh (liable)",
+                    "Yes, because repair charges are below ₹ 5 lakh",
+                    "No, because bank FD interest exceeds ₹ 3 lakh"
+                ],
+                "answer": 1,
+                "explanation": "Explanation to Section 22(1) ignores ONLY exempt services by way of interest/discount. Supplying even ₹ 1,50,000 of taxable repair services means Shree Traders is NOT engaged exclusively in supply of goods. Hence ₹ 20 lakh threshold applies, and at ₹ 38.50 lakh it is liable."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), is Narmada Clay Works (MP) liable to register with ₹ 18,00,000 building bricks and ₹ 6,00,000 roofing tiles?",
+                "options": [
+                    "No, MP has ₹ 40 lakh threshold for goods",
+                    "Yes, both building bricks (6904 10 00) and earthen/roofing tiles (6905 10 00) are excluded from Notification 10/2019-CT; ₹ 20 lakh limit applies (total ₹ 24 lakh)",
+                    "No, because each item individually is below ₹ 20 lakh",
+                    "Yes, because bricks attract compulsory registration from ₹ 1"
+                ],
+                "answer": 1,
+                "explanation": "Notification No. 10/2019-CT excludes building bricks (6904 10 00) and earthen or roofing tiles (6905 10 00). Thus, MP's ₹ 40 lakh threshold is unavailable; ₹ 20 lakh applies, and combined turnover of ₹ 24 lakh triggers registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (3), is Kamakhya Garments (Assam) liable to register at ₹ 36,00,000 intra-State garment turnover?",
+                "options": [
+                    "Yes, Assam is a Special Category State with ₹ 10 lakh limit",
+                    "Yes, Assam has a ₹ 20 lakh limit",
+                    "No, Assam is excluded from Explanation (iii) to Sec 22 and NOT excluded from Notification 10/2019-CT, so its exclusive-goods threshold is ₹ 40 lakh",
+                    "Yes, because garments are excluded goods"
+                ],
+                "answer": 2,
+                "explanation": "Under Explanation (iii) to Section 22, Assam is NOT one of the 4 Special Category States, and under Notification No. 10/2019-CT, Assam is NOT in the ₹ 20 lakh exclusion list. Thus, Assam enjoys the ₹ 40 lakh threshold for exclusive intra-State supply of goods."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), what is the registration status of Shillong Hardware (Meghalaya) at ₹ 24,00,000 goods turnover?",
+                "options": [
+                    "Not liable, as Meghalaya threshold is ₹ 40 lakh",
+                    "Liable, as Meghalaya is excluded from Notification 10/2019-CT, making its threshold ₹ 20 lakh",
+                    "Liable, as Meghalaya has ₹ 10 lakh threshold",
+                    "Not liable, as hardware is exempt in North-East"
+                ],
+                "answer": 1,
+                "explanation": "Meghalaya is NOT in the ₹ 10 lakh list u/s 22 Expl (iii), but IS in the exclusion list under Notification No. 10/2019-CT (along with Arunachal Pradesh, Uttarakhand, Sikkim, Telangana, Puducherry). Hence its threshold is ₹ 20 lakh, making Shillong Hardware liable."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S3_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), is Puducherry Electronics liable to register at ₹ 22,00,000 intra-State laptop sales?",
+                "options": [
+                    "No, Union Territories have ₹ 40 lakh threshold",
+                    "Yes, Puducherry is excluded from Notification 10/2019-CT, so ₹ 20 lakh threshold applies",
+                    "No, electronics enjoy ₹ 40 lakh nationwide",
+                    "Yes, because laptops attract ₹ 10 lakh limit"
+                ],
+                "answer": 1,
+                "explanation": "Puducherry is explicitly listed in clause (c) of Notification No. 10/2019-CT as excluded from the ₹ 40 lakh exemption. Thus, the ₹ 20 lakh threshold applies in Puducherry."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S4_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Job-Work Premises & Direct Dispatch Rules (Sec 22 Expl (ii)), Unregistered vs Registered Job Worker, Principal's APoB & Job-Worker Turnover",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Precision Auto Components Ltd.</strong> (registered in Chennai, Tamil Nadu) outsources machining operations to two job workers in Tamil Nadu during FY 2026-27:</p><ol><li><strong>Job Worker A (unregistered)</strong> processes castings belonging to Precision Auto; Precision Auto wishes to dispatch finished castings directly from Job Worker A's premises to buyers without bringing them back to Chennai.</li><li><strong>Job Worker B (registered)</strong> processes non-notified gear assemblies belonging to Precision Auto and dispatches ₹ 25,00,000 worth of finished gears directly to Precision Auto's buyers, charging Precision Auto ₹ 3,50,000 as job-work charges.</li><li>Job Worker B also performs independent job-work for other clients worth ₹ 18,00,000 during FY 2026-27.</li><li>Precision Auto also sends certain <em>notified</em> goods to an unregistered job worker and wishes to dispatch them directly from that job worker's premises.</li><li>In a separate case, an unregistered job worker in Karnataka exclusively performs job-work services (not under RCM) with aggregate job-work receipts of ₹ 19,00,000 and dispatches ₹ 30,00,000 of principal's goods directly after principal declares his premises as APoB.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1), what must Precision Auto do before dispatching non-notified goods directly from unregistered Job Worker A's premises?",
+                "options": [
+                    "Nothing, direct dispatch is always allowed without formality",
+                    "Declare Job Worker A's premises as its Additional Place of Business (APoB) before removing goods directly",
+                    "Force Job Worker A to take compulsory registration u/s 24",
+                    "Treat the dispatch as Job Worker A's outward supply"
+                ],
+                "answer": 1,
+                "explanation": "As stated in ICAI Chapter 8 (Analysis of Section 22 Expl (ii)), if the job worker is unregistered (and goods are not notified goods), the principal must declare the job worker's premises as his Additional Place of Business (APoB) to supply goods directly from there."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), does Precision Auto need to declare registered Job Worker B's premises as APoB, and whose turnover includes the ₹ 25,00,000?",
+                "options": [
+                    "Must declare APoB; ₹ 25,00,000 included in Job Worker B's turnover",
+                    "No APoB declaration needed as Job Worker B is registered; ₹ 25,00,000 is included in Precision Auto's (principal's) aggregate turnover",
+                    "No APoB needed; ₹ 25,00,000 excluded from both turnovers",
+                    "Must declare APoB; ₹ 25,00,000 included in Precision Auto's turnover"
+                ],
+                "answer": 1,
+                "explanation": "Where the job worker is registered (or principal supplies notified goods), goods can be supplied directly without declaring APoB, and under Explanation (ii) to Section 22, the ₹ 25,00,000 value is treated as supply by the principal (Precision Auto) and included in Precision Auto's aggregate turnover."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (2) and (3), what is Job Worker B's aggregate turnover for FY 2026-27?",
+                "options": [
+                    "₹ 46,50,000",
+                    "₹ 21,50,000 (₹ 3,50,000 + ₹ 18,00,000)",
+                    "₹ 43,00,000",
+                    "₹ 25,00,000"
+                ],
+                "answer": 1,
+                "explanation": "Under Explanation (ii) to Section 22, the ₹ 25,00,000 value of goods supplied directly after job work is NOT included in the job worker's aggregate turnover. Job Worker B's aggregate turnover consists solely of its job-work service charges: ₹ 3,50,000 + ₹ 18,00,000 = ₹ 21,50,000."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), can Precision Auto supply notified goods directly from an unregistered job worker's premises without declaring APoB?",
+                "options": [
+                    "No, APoB declaration is always mandatory if job worker is unregistered",
+                    "Yes, if the principal supplies notified goods, direct supply from job worker's premises is permitted",
+                    "Only if value is below ₹ 50,000",
+                    "Only with prior permission of the GST Council"
+                ],
+                "answer": 1,
+                "explanation": "As noted in ICAI Chapter 8, if the job worker is a registered person OR the principal supplies notified goods, goods can be supplied directly from the premises of the job worker."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S4_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), is the Karnataka unregistered job worker (₹ 19,00,000 job-work receipts + ₹ 30,00,000 principal's goods dispatched) liable to register?",
+                "options": [
+                    "Yes, because ₹ 19L + ₹ 30L = ₹ 49L exceeds ₹ 20L",
+                    "No, because job-work is a service (₹ 20L threshold), and the ₹ 30L principal's goods belong to the principal's turnover, leaving job worker at ₹ 19L",
+                    "Yes, because job-work attracts compulsory registration u/s 24",
+                    "No, because job-work services enjoy ₹ 40L threshold"
+                ],
+                "answer": 1,
+                "explanation": "Job-work is a service under Schedule II, so the ₹ 20 lakh threshold applies. The ₹ 30 lakh value of goods belongs to the principal's turnover, not the job worker's. Since the job worker's own turnover is ₹ 19 lakh (< ₹ 20 lakh), he is not liable to register."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S5_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Sec 24 vs Sec 23 Interaction: Inter-State Handicrafts/CTP (Notif 03/2018-IT & 56/2018-CT), Metal Scrap RCM, Intra-State ECO Goods (Notif 34/2023-CT) & OIDAR",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>OmniChannel &amp; Industrial Traders</strong> evaluates five complex Section 23/24 boundary cases during FY 2026-27:</p><ol><li><strong>A Jaipur artisan</strong> makes inter-State supplies of notified handicraft goods worth ₹ 17,00,000 to Delhi, holds a PAN, but deliberately ships goods WITHOUT generating an e-way bill.</li><li><strong>A Tripura-based craftsman</strong> sets up a temporary stall in Assam (CTP) to sell inter-State notified handmade bamboo products; his all-India aggregate turnover reaches ₹ 12,00,000 (he holds PAN and generates e-way bills).</li><li><strong>CopperTech Recyclers (Pune)</strong> is exclusively engaged in supplying copper/iron scrap (Chapter 74/72) worth ₹ 42,00,000 to registered factories where tax is payable under Section 9(3) RCM.</li><li><strong>SilkRoute Jewels (Chennai, Tamil Nadu)</strong> had turnover of ₹ 38,00,000 in FY 2025-26 and ₹ 25,00,000 in FY 2026-27, and sells imitation jewellery within Tamil Nadu through an ECO (Sec 52) after obtaining a PAN-validated enrolment number; it later applies for and gets GSTIN on 15th November 2026.</li><li><strong>CloudData Inc. (USA)</strong> supplies OIDAR services from the USA to (a) an unregistered individual in Bengaluru for ₹ 4,00,000 and (b) an IT company registered under GST in Hyderabad for ₹ 15,00,000.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1), can the Jaipur artisan claim exemption under Notification No. 03/2018-IT at ₹ 17,00,000 turnover?",
+                "options": [
+                    "Yes, because turnover is below ₹ 20 lakh and goods are notified handicrafts",
+                    "No, because Notification 03/2018-IT requires BOTH PAN and generation of e-way bill; failing e-way bill triggers compulsory registration u/s 24(i)",
+                    "Yes, e-way bill is only needed above ₹ 20 lakh",
+                    "No, only because Delhi is a Union Territory"
+                ],
+                "answer": 1,
+                "explanation": "Notification No. 03/2018-IT exempts inter-State handicraft suppliers up to ₹ 20 lakh ONLY if they fulfil both conditions: obtaining a PAN AND generating an e-way bill. Failing e-way bill generation forfeits the exemption."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), is the Tripura craftsman exempt from CTP registration in Assam under Notification No. 56/2018-CT at ₹ 12,00,000 turnover?",
+                "options": [
+                    "Yes, because Notification 56/2018-CT allows up to ₹ 20 lakh everywhere",
+                    "No, because for Special Category States (Tripura), the Notification 03/2018-IT / 56/2018-CT limit is ₹ 10 lakh, which ₹ 12,00,000 exceeds",
+                    "Yes, because Assam's threshold is ₹ 40 lakh",
+                    "No, because bamboo products are never notified"
+                ],
+                "answer": 1,
+                "explanation": "Under Notification No. 56/2018-CT read with Notification No. 03/2018-IT, the aggregate value limit is ₹ 10 lakh in case of Special Category States of Mizoram, Tripura, Manipur, and Nagaland. Since the craftsman is from Tripura and turnover is ₹ 12 lakh (> ₹ 10 lakh), he is liable to register."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (3), is CopperTech Recyclers exempt from registration under Notification No. 5/2017-CT?",
+                "options": [
+                    "Yes, because 100% of its outward supplies are under Section 9(3) RCM",
+                    "No, suppliers of metal scrap (Chapters 72 to 81) are excluded from Notification 5/2017-CT, and since ₹ 42 lakh exceeds ₹ 40 lakh, it must register",
+                    "No, only because its turnover is above ₹ 20 lakh",
+                    "Yes, if recipients are registered companies"
+                ],
+                "answer": 1,
+                "explanation": "Notification No. 5/2017-CT explicitly excludes suppliers of metal scrap (Chapters 72 to 81) from the RCM-outward exemption. Since CopperTech's turnover (₹ 42 lakh) exceeds the ₹ 40 lakh threshold, it is liable to register."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), was SilkRoute Jewels eligible for Notification No. 34/2023-CT before 15th Nov 2026, and what happens to its enrolment number on 15th Nov 2026?",
+                "options": [
+                    "Not eligible as preceding FY was ₹ 38L; enrolment remains valid",
+                    "Eligible (both FY 2025-26 ₹ 38L and FY 2026-27 ₹ 25L ≤ ₹ 40L, intra-State TN only); enrolment number ceases to be valid from effective date of registration",
+                    "Not eligible because jewellery is excluded from Notif 34/2023-CT",
+                    "Eligible, and enrolment number converts automatically into a second GSTIN"
+                ],
+                "answer": 1,
+                "explanation": "Under Notification No. 34/2023-CT, intra-State goods suppliers through ECO with preceding AND current FY turnover ≤ Sec 22(1) threshold (₹ 40L in TN) are eligible upon obtaining an enrolment number. Once granted registration u/s 25, the enrolment number ceases to be valid from the effective date of registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S5_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), which OIDAR supply by CloudData Inc. (USA) triggers its compulsory registration under Section 24(xi)?",
+                "options": [
+                    "Only the ₹ 15,00,000 supply to the registered IT company",
+                    "Only the ₹ 4,00,000 supply to the unregistered individual (person in India other than a registered person)",
+                    "Both supplies equally",
+                    "Neither, as total Indian turnover is ₹ 19 lakh (< ₹ 20 lakh)"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 24, compulsory registration applies to every person supplying OIDAR services from a place outside India to a person in India, OTHER THAN a registered person (i.e. non-taxable online recipient like the unregistered individual). For the registered IT company, RCM applies."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S6_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Rule 14A Small Taxpayer Fast-Track Registration: Eligibility, Single-State Override, Withdrawal Prerequisites, Pending Sec 29 Rejection & Effective Date",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Navratna Micro-Enterprises</strong> operates under Rule 14A across multiple scenarios during FY 2026-27:</p><ol><li><strong>Unit A (Delhi)</strong> has monthly B2B output tax (CGST+SGST+IGST) of ₹ 2,40,000 and monthly B2C output tax of ₹ 9,00,000, and applies under Rule 14A with Aadhaar authentication.</li><li><strong>Unit B (Maharashtra)</strong> holds a Rule 14A registration in Mumbai and wants a second Rule 14A registration for its Pune branch, plus a separate Rule 14A registration in Karnataka.</li><li><strong>Unit C (Gujarat)</strong>, registered under Rule 14A, changes its Authorised Signatory and finds its B2B tax will cross ₹ 2.5 lakh; it files a withdrawal application WITHOUT first amending the Authorised Signatory details and having filed 0 returns so far.</li><li><strong>Unit D (Rajasthan)</strong> satisfies all prerequisites (all due returns filed, ≥ 1 tax period, particulars updated, no pending Sec 29) and files a Rule 14A withdrawal application on 5th October 2026; on 10th October 2026, the PO initiates Section 29 cancellation proceedings.</li><li><strong>Unit E (Tamil Nadu)</strong> gets its Rule 14A withdrawal order approved on 22nd October 2026 and wants to issue B2B invoices with ₹ 3,20,000 tax for October 2026.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1), is Unit A eligible for Rule 14A registration and within how many days is it granted?",
+                "options": [
+                    "Ineligible because total output tax (₹ 11.40L) exceeds ₹ 2.5L",
+                    "Eligible because B2B output tax (₹ 2.40L) ≤ ₹ 2.5L; granted electronically within 3 working days upon Aadhaar authentication",
+                    "Eligible only after Rule 25 physical verification",
+                    "Ineligible because Delhi is a UT with legislature"
+                ],
+                "answer": 1,
+                "explanation": "Rule 14A tests only total output tax liability on supplies to registered persons (B2B) against the ₹ 2.5 lakh/month limit, ignoring B2C tax. Registration is granted electronically within 3 working days on Aadhaar authentication without site visit."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), which of Unit B's proposed Rule 14A registrations are permissible?",
+                "options": [
+                    "Both Pune (Maharashtra) and Karnataka",
+                    "Karnataka is permissible (one per State), but Pune (Maharashtra) is barred because Rule 14A allows only ONE registration per State/UT under the same PAN",
+                    "Neither, Rule 14A allows only one registration across all of India",
+                    "Pune is permissible under Rule 11, Karnataka is barred"
+                ],
+                "answer": 1,
+                "explanation": "Rule 14A overrides Rule 11 and permits only ONE registration per State/UT against the same PAN. However, since GST registration is State-wise, Unit B can hold one Rule 14A registration in Maharashtra and one in Karnataka."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (3), why is Unit C barred from filing the Rule 14A withdrawal application?",
+                "options": [
+                    "Only because it has not completed 1 year",
+                    "Because it has not furnished minimum 1 tax period's return (and all due returns) AND has not amended changed registration particulars before filing withdrawal",
+                    "Because Authorised Signatory cannot be changed under Rule 14A",
+                    "Only because B2B tax exceeded ₹ 2.5 lakh"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 14A, withdrawal is allowed ONLY if the taxpayer has furnished at least 1 tax period's return and all due returns till withdrawal date, no Sec 29 cancellation is pending, AND any change in registration particulars has been amended BEFORE filing withdrawal."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), what is the fate of Unit D's Rule 14A withdrawal application after Section 29 cancellation proceedings are initiated on 10th October 2026?",
+                "options": [
+                    "Deemed approved under Rule 9(5) after 7 working days",
+                    "Rejected by the proper officer, and deemed approval provisions under Rule 9(5) do NOT apply",
+                    "Kept in abeyance until Unit D pays ₹ 2.5 lakh security",
+                    "Automatically approved on 1st November 2026"
+                ],
+                "answer": 1,
+                "explanation": "Rule 14A explicitly provides that where cancellation proceedings u/s 29 are initiated by the PO after filing the withdrawal application and are pending, the withdrawal application shall be rejected by the PO and deemed approval u/r 9(5) shall not apply."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S6_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), can Unit E report ₹ 3,20,000 B2B output tax for October 2026 after receiving its withdrawal approval order on 22nd October 2026?",
+                "options": [
+                    "Yes, for the entire month of October 2026",
+                    "Yes, for supplies made from 22nd October to 31st October 2026",
+                    "No, it can furnish B2B output tax exceeding ₹ 2.5 lakh ONLY from 1st November 2026 (first day of succeeding month)",
+                    "Only after filing GSTR-9"
+                ],
+                "answer": 2,
+                "explanation": "Under Rule 14A, once withdrawal is allowed (22nd Oct 2026), the registered person can furnish B2B output tax exceeding ₹ 2.5 lakh ONLY from the first day of the succeeding month in which the order is issued (1st Nov 2026), and not for any prior period."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S7_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Risk-Based Biometric Aadhaar (Rule 8(4A)), 15-Day Submission Rule, Rule 9(1) Proviso Verification, SCN/Reply Timelines & Rule 25 Report Deadlines",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Sentinel Risk &amp; Verification Cases</strong> examines five registration applications filed during FY 2026-27:</p><ol><li><strong>Aryan Pvt. Ltd.</strong> submits Part B of Form GST REG-01 on 1st September 2026 and opts for Aadhaar authentication, but its MD completes Aadhaar OTP authentication only on 20th September 2026.</li><li><strong>Kaveri Traders</strong> opts for Aadhaar authentication on 5th September 2026, is flagged on the common portal based on data analysis and risk parameters for biometric-based Aadhaar authentication, and completes OTP only without visiting the Facilitation Centre.</li><li><strong>Vikas Associates</strong> completes Aadhaar authentication, is NOT flagged by portal risk parameters, yet the Proper Officer (PO) independently deems it fit to carry out physical verification of its PPoB.</li><li><strong>Surya Enterprises</strong> does not opt for Aadhaar authentication on 1st October 2026; the PO conducts physical verification on 22nd October 2026 (30-day window ends 31st October 2026) and issues a SCN on 28th October 2026; Surya replies on 4th November 2026.</li><li><strong>Meera Ltd.</strong> was granted registration after Aadhaar authentication on 10th October 2026; subsequently, the PO conducts post-registration physical verification on 18th October 2026.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1), what is the official date of submission of Aryan Pvt. Ltd.'s application under Rule 8(4A)?",
+                "options": [
+                    "1st September 2026",
+                    "16th September 2026 (15 days from Part B submission, being earlier than 20th September)",
+                    "20th September 2026 (date of actual Aadhaar authentication)",
+                    "Application is auto-rejected on 16th September 2026"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 8(4A), the date of submission is the EARLIER of: (a) date of Aadhaar authentication (20th Sept), or (b) 15 days from submission of Part B of REG-01 (1st Sept + 15 days = 16th Sept). Hence 16th September 2026."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), is Kaveri Traders' application deemed complete and eligible for ARN acknowledgement without visiting the Facilitation Centre?",
+                "options": [
+                    "Yes, OTP authentication completes the application",
+                    "No, under first proviso to Rule 8(4A), risk-flagged applicants must complete biometric Aadhaar authentication, photograph, and original document verification at a notified Facilitation Centre before acknowledgement is issued",
+                    "Yes, 7-working-day deemed approval still applies",
+                    "Only if it is a company"
+                ],
+                "answer": 1,
+                "explanation": "Under the first proviso to Rule 8(4A), an applicant identified on the portal based on data analysis and risk parameters must undergo biometric-based Aadhaar authentication, photograph capture, and original document verification at a notified Facilitation Centre; acknowledgement is issued only after completion."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (3), what approval is required for the PO to carry out physical verification when Vikas Associates passed Aadhaar authentication and wasn't portal-flagged, and what timeline applies?",
+                "options": [
+                    "No approval needed; 7 working days applies",
+                    "Approval of an officer authorised by the Commissioner not below the rank of Assistant Commissioner; 30-day timeline applies",
+                    "Approval of the GST Council; 60-day timeline applies",
+                    "Approval of Inspector; 15-day timeline applies"
+                ],
+                "answer": 1,
+                "explanation": "Under clause (iii) of proviso to Rule 9(1), where the PO deems it fit to carry out physical verification, it requires approval of an officer authorised by the Commissioner not below the rank of Assistant Commissioner, and registration is granted within 30 days after physical verification."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), by when must the PO upload the pre-registration Rule 25(2) report, and within what time must the PO act on Surya's 4th November reply?",
+                "options": [
+                    "Report within 15 working days of 22nd Oct; act within 30 days of reply",
+                    "Report at least 5 working days prior to 31st October 2026; act within 7 working days from 4th November 2026 (else deemed approved)",
+                    "Report within 7 working days of 22nd Oct; act within 15 working days",
+                    "Report within 5 calendar days of 22nd Oct; act within 30 days"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 25(2), pre-registration physical verification reports must be uploaded at least 5 working days prior to completion of the 30-day period. After SCN reply (4th Nov), the PO has 7 working days to take action, failing which the application is deemed approved."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S7_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), within what time must the PO upload the post-registration physical verification report for Meera Ltd. under Rule 25(1)?",
+                "options": [
+                    "At least 5 working days prior to 30 days",
+                    "Within 15 working days following 18th October 2026 (date of verification)",
+                    "Within 7 working days following 18th October 2026",
+                    "Within 30 calendar days following 10th October 2026"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 25(1), where physical verification is conducted AFTER grant of registration, the verification report along with documents including photographs must be uploaded on the common portal within 15 working days following the date of such verification."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S8_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Existing Registrant Aadhaar / Non-Allotment (Rule 10B), 30-Day Post-Allotment Window, Sec 25(6A) Invalidity & Sec 25(6D) Exemptions",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Legacy &amp; Institutional Registrants</strong> reviews five Aadhaar-compliance cases under Section 25(6A)–(6D) and Rule 10B during FY 2026-27:</p><ol><li><strong>Mr. Arjun</strong> (an already registered sole proprietor) has NOT been assigned an Aadhaar number yet, and wants to file a refund application in Form RFD-01.</li><li>Arjun furnishes his Aadhaar Enrolment ID slip along with a valid Voter Identity Card; subsequently, his Aadhaar number is allotted to him on 1st October 2026.</li><li>Arjun fails to undergo Aadhaar authentication even by 15th November 2026 and does not furnish any alternate viable identification.</li><li><strong>M/s Horizon Partnership</strong> (an existing registered partnership firm with 4 partners) wants to apply for revocation of cancellation under Rule 23 and asks whose Aadhaar authentication is required under Rule 10B.</li><li><strong>A Statutory Body</strong> established by an Act of Parliament and a <strong>foreign citizen</strong> (individual director) check whether Section 25(6A)/(6B)/(6C) Aadhaar requirements apply to them.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S8_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1), what documents must Mr. Arjun furnish under Rule 10B to file Form RFD-01 when Aadhaar is not yet assigned?",
+                "options": [
+                    "Only PAN card and GSTIN certificate",
+                    "Aadhaar Enrolment ID slip AND one of: Bank passbook with photo, Voter ID, Passport, or Driving Licence",
+                    "Only Aadhaar Enrolment ID slip",
+                    "No alternate documents are permitted; RFD-01 is permanently blocked"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 10B, if Aadhaar is not assigned to an existing registered person, he must furnish: (a) Aadhaar Enrolment ID slip, AND (b) Bank passbook with photograph / Voter ID / Passport / Driving Licence."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S8_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), within what time from 1st October 2026 (Aadhaar allotment date) must Arjun undergo Aadhaar authentication?",
+                "options": [
+                    "Within 15 days",
+                    "Within 30 days of allotment of the Aadhaar number",
+                    "Within 90 days",
+                    "Before filing next Annual Return"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 10B proviso, once the Aadhaar number is allotted to such person, he must undergo authentication of the Aadhaar number within 30 days of the allotment."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S8_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (3), what is the legal consequence under the second proviso to Section 25(6A) of Arjun's failure to authenticate Aadhaar or furnish alternate identification?",
+                "options": [
+                    "Late fee of ₹ 100 per day applies",
+                    "Registration allotted to Arjun is deemed to be INVALID and other provisions of the Act apply as if he does not have a registration",
+                    "Only refund is withheld; registration remains valid",
+                    "Registration is suspended for 30 days only"
+                ],
+                "answer": 1,
+                "explanation": "Under the second proviso to Section 25(6A), in case of failure to undergo authentication or furnish proof of possession of Aadhaar or alternate viable means of identification, the registration allotted shall be deemed to be INVALID and the Act applies as if such person does not have a registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S8_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), whose Aadhaar numbers must M/s Horizon Partnership authenticate under Rule 10B before filing revocation of cancellation?",
+                "options": [
+                    "All 4 partners mandatorily",
+                    "Any ONE partner AND the Authorised Signatory",
+                    "Only the Authorised Signatory",
+                    "Only the Managing Partner, not the Authorised Signatory"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 10B, a partnership firm must undergo Aadhaar authentication of ANY partner AND of the Authorised Signatory to be eligible for Rule 23 revocation, Rule 89 refund, or Rule 96 IGST export refund."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S8_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), are the Statutory Body and the foreign citizen exempt from Aadhaar authentication under Section 25(6D)?",
+                "options": [
+                    "Neither is exempt",
+                    "Both are exempt under Notification No. 03/2021-CT",
+                    "Only Statutory Body is exempt; foreign citizen must get Aadhaar",
+                    "Only foreign citizen is exempt"
+                ],
+                "answer": 1,
+                "explanation": "Notification No. 03/2021-CT dated 23.02.2021 (u/s 25(6D)) exempts: a person who is not a citizen of India, Government departments, Local authority, Statutory body, PSU, and UIN applicants."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S9_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "CTP & NRTP Complexities (Sec 27, Rules 13 & 15): Net Advance Tax (Circular 71/45/2018), 90+90 Extension, NRTP Documentation & Long Exhibition",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>ExpoWorld &amp; Foreign Exhibitors</strong> handles five temporary-supply cases during FY 2026-27:</p><ol><li><strong>Aroma Foods (registered in Kerala)</strong> plans to set up a 60-day food stall in Hyderabad (Telangana) starting 1st November 2026; estimated gross output GST is ₹ 3,60,000, while eligible ITC on exhibition purchases is ₹ 90,000.</li><li>Aroma Foods obtains CTP registration valid for 60 days from 1st November 2026; due to public demand, the exhibition is extended by 40 more days, and Aroma applies for extension 2 days AFTER the 60-day validity expires.</li><li><strong>EuroTech GmbH (a German company)</strong> with no fixed place of business or residence in India participates in a 25-day Mumbai machinery expo, while <strong>Mr. Hans (an individual German citizen)</strong> also sells art pieces at the same expo.</li><li>Both EuroTech GmbH and Mr. Hans ask whether they can opt for composition levy (Section 10) or make taxable supplies immediately upon submitting the application before certificate issuance.</li><li><strong>Royal Carpets (registered in UP)</strong> participates in a 195-day heritage bazaar in Goa with an allotment letter for the stall.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S9_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1), by when must Aroma Foods apply as a CTP in Telangana and what amount of advance tax must it deposit?",
+                "options": [
+                    "By 31st October 2026; ₹ 3,60,000",
+                    "On or before 27th October 2026 (at least 5 days prior); ₹ 2,70,000 (net of ₹ 90,000 due eligible ITC)",
+                    "Within 30 days of 1st Nov 2026; ₹ 2,70,000",
+                    "On or before 27th October 2026; ₹ 3,60,000 (ITC cannot be netted)"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 25(1) proviso, a CTP must apply at least 5 days prior to commencement (by 27th Oct 2026). Per Circular No. 71/45/2018-GST, the advance deposit u/s 27(2) is calculated AFTER considering due eligible ITC: ₹ 3,60,000 − ₹ 90,000 = ₹ 2,70,000."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S9_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), is Aroma Foods' extension application valid, and what is the maximum extension possible under Section 27(1)?",
+                "options": [
+                    "Valid; extendable up to 180 days",
+                    "Invalid because extension application must be made BEFORE the end of the validity period granted (max extension up to 90 days beyond initial 90 days)",
+                    "Valid; PO can extend retrospectively for 40 days",
+                    "Extension is never permitted for CTPs"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 27(1) read with Rule 15, an extension (for a further period not exceeding 90 days) must be applied for BEFORE the end of the validity of registration granted, accompanied by additional advance tax deposit."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S9_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (3), what documents must EuroTech GmbH and Mr. Hans submit for NRTP registration without an Indian PAN?",
+                "options": [
+                    "Both must obtain an Indian PAN first",
+                    "EuroTech GmbH: its foreign country Tax Identification Number / unique number (or PAN if available); Mr. Hans: self-attested valid passport, signed/verified by an Indian-resident Authorised Signatory having valid PAN",
+                    "Both submit only passport copies without any Indian signatory",
+                    "EuroTech uses Form GST REG-01; Mr. Hans uses UIN"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 13, an individual NRTP submits a self-attested copy of his valid passport verified by an Indian-resident authorised signatory having valid PAN, whereas a foreign business entity submits its foreign TIN/unique number (or PAN if available)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S9_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), can EuroTech GmbH or Mr. Hans opt for composition levy, and when can they start making taxable supplies?",
+                "options": [
+                    "Can opt for composition; can supply immediately upon getting TRN",
+                    "Cannot opt for composition levy; can make taxable supplies ONLY after issuance of the registration certificate",
+                    "Mr. Hans can opt for composition; EuroTech cannot",
+                    "Can supply upon paying advance deposit even before certificate issuance"
+                ],
+                "answer": 1,
+                "explanation": "Both CTPs and NRTPs are barred from opting for composition levy, and under Section 27(1), they shall make taxable supplies ONLY after the issuance of the certificate of registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S9_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), how must Royal Carpets register in Goa for the 195-day bazaar?",
+                "options": [
+                    "As a CTP for 90 days + 90 days + 15 days",
+                    "As a normal taxable person using the allotment letter as proof of place of business, without advance tax deposit, and surrender upon closure",
+                    "Under UP GSTIN without Goa registration",
+                    "As an NRTP in Goa"
+                ],
+                "answer": 1,
+                "explanation": "Per Circular No. 71/45/2018-GST, for exhibitions exceeding 180 days (195 days), the person cannot register as CTP and must obtain normal registration using the allotment/consent letter as PoB proof, with no advance tax deposit required."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S10_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "30-Day Effective Date Boundary, Suo-Motu Registration (Rule 16), Multiple Registrations & Composition Cross-Ineligibility (Rule 11) & Rule 10A",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Dakshin Multi-Unit Retailers</strong> deals with five registration timing and multi-unit issues during FY 2026-27:</p><ol><li><strong>Alpha Services (Kerala)</strong> crosses ₹ 20,00,000 turnover on 1st November 2026, applies for registration on 3rd December 2026 (Day 32), and is granted registration on 10th December 2026.</li><li><strong>Beta Traders (Karnataka)</strong> crosses ₹ 40,00,000 on 15th July 2026, applies on 14th August 2026 (Day 30), and is granted registration on 22nd August 2026.</li><li>During an inspection on 10th June 2026, the PO grants temporary suo-motu registration to <strong>Gamma Stores</strong>; Gamma appeals and the Appellate Authority upholds liability on 15th September 2026; Gamma applies on 5th October 2026 and gets GSTIN on 12th October 2026.</li><li><strong>Delta Mills</strong> has two separate registrations in Rajasthan (₹ 80,00,000) and Punjab (₹ 55,00,000) under the same PAN, both under composition scheme (1%); later, Rajasthan unit starts making inter-State supplies, becoming ineligible for composition.</li><li><strong>Epsilon Corp</strong> gets normal registration on 1st September 2026 without bank details and plans to file GSTR-1 on 18th September 2026.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S10_HARD_1",
+                "chapter_name": "Registration",
+                "question": "What are the effective dates of registration for Alpha Services (1) and Beta Traders (2)?",
+                "options": [
+                    "Alpha: 1st Nov 2026; Beta: 22nd Aug 2026",
+                    "Alpha: 10th Dec 2026 (date of grant, applied after 30 days); Beta: 15th July 2026 (date of liability, applied within 30 days)",
+                    "Alpha: 3rd Dec 2026; Beta: 14th Aug 2026",
+                    "Both effective from date of grant"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 10, applying within 30 days of liability makes registration effective from the date of liability (Beta: 15th July 2026). Applying after 30 days makes registration effective from the date of grant of registration (Alpha: 10th Dec 2026)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S10_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (3), did Gamma Stores apply within time after the Appellate Authority's order, and from which date is its regular GSTIN effective?",
+                "options": [
+                    "Time-barred (15 days limit); effective 12th Oct 2026",
+                    "Within time (within 30 days of 15th Sept order); effective from 10th June 2026 (date of temporary registration order)",
+                    "Within time (90 days from 15th Sept); effective 15th Sept 2026",
+                    "Within time; effective 5th Oct 2026"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 16, after an Appellate Authority upholds liability, application must be filed within 30 days (5th Oct is within 30 days of 15th Sept), and the GSTIN granted is effective from the date of the PO's order granting temporary registration (10th June 2026)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S10_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (4), before Rajasthan became ineligible, on what amount was composition tax payable in Rajasthan, and what happens to Punjab unit when Rajasthan becomes ineligible?",
+                "options": [
+                    "1% on ₹ 1.35 Cr in Rajasthan; Punjab continues in composition",
+                    "1% on ₹ 80 lakh (turnover in Rajasthan); Punjab ALSO becomes ineligible for composition levy",
+                    "1% on ₹ 55 lakh; Punjab continues if turnover < ₹ 1.5 Cr",
+                    "1% on ₹ 80 lakh; only Rajasthan exits composition"
+                ],
+                "answer": 1,
+                "explanation": "Composition eligibility uses aggregate turnover (₹ 80L + ₹ 55L = ₹ 1.35 Cr ≤ ₹ 1.5 Cr), but tax is paid on 'turnover in State' (₹ 80L in Rajasthan). Under Rule 11, if one place of business becomes ineligible for composition, ALL other registered places of business under the same PAN also become ineligible."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S10_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (5), by which date must Epsilon Corp furnish its bank account details under Rule 10A?",
+                "options": [
+                    "1st October 2026 (30 days from grant)",
+                    "Before furnishing GSTR-1 on 18th September 2026 (earlier of 30 days or before GSTR-1/IFF)",
+                    "30th September 2026",
+                    "18th October 2026"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 10A, bank account details must be furnished within 30 days from grant of registration (1st Oct) OR before furnishing GSTR-1/IFF (18th Sept), whichever is EARLIER."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S10_HARD_5",
+                "chapter_name": "Registration",
+                "question": "If Gamma Stores (suo-motu registration u/r 16) also wanted the 30-day Rule 10A relaxation for bank details, would it be available?",
+                "options": [
+                    "Yes, Rule 10A applies to all registrations",
+                    "No, Rule 10A relaxation is NOT available for suo-motu registration (Rule 16) or TDS/TCS registration (Rule 12)",
+                    "Yes, if turnover is below ₹ 50 lakh",
+                    "Only if it opts for QRMP"
+                ],
+                "answer": 1,
+                "explanation": "Rule 10A explicitly excludes persons granted TDS/TCS registration under Rule 12 or suo-motu registration under Rule 16; they must furnish bank account details at the time of filing the registration application."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S11_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Amount Payable on Cancellation (Sec 29(5) & (6) r/w Rule 44): Inputs Stock, Missing Invoices (Market Price), Capital Goods Remaining Useful Life & Final Return Stage",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Vardhaman Agro-Tech Pvt. Ltd.</strong> (registered in Nagpur, Maharashtra) applies for cancellation of GST registration effective from 1st November 2026. On 31st October 2026 (day immediately preceding cancellation), it holds the following assets on which ITC had been availed:</p><ol><li><strong>Raw Material Inputs (with invoices):</strong> Original ITC availed = ₹ 1,20,000; Output tax payable on such inputs if supplied = ₹ 1,35,000.</li><li><strong>Finished Goods Stock (containing inputs):</strong> Original ITC on inputs contained = ₹ 80,000; Output tax payable on such finished goods = ₹ 72,000.</li><li><strong>Packing Material Inputs (tax invoices lost/unavailable):</strong> Prevailing market price on date of cancellation = ₹ 2,00,000 (GST rate 18%).</li><li><strong>Machinery M1 (Capital Goods):</strong> Purchased with original ITC of ₹ 6,00,000; used for <strong>4 years, 6 months, and 15 days</strong> up to 31st October 2026; Transaction value under Section 15 if sold = ₹ 3,00,000 (GST @ 18%).</li><li>Vardhaman's accountant asks whether this entire reversal must be debited BEFORE submitting the cancellation application, or at the Final Return stage.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S11_HARD_1",
+                "chapter_name": "Registration",
+                "question": "Compute the amount payable under Section 29(5) for Raw Material Inputs (1) and Finished Goods Stock (2):",
+                "options": [
+                    "Inputs ₹ 1,20,000; Finished Goods ₹ 72,000 (Total ₹ 1,92,000)",
+                    "Inputs ₹ 1,35,000; Finished Goods ₹ 80,000 (Total ₹ 2,15,000)",
+                    "Inputs ₹ 1,20,000; Finished Goods ₹ 80,000 (Total ₹ 2,00,000)",
+                    "Inputs ₹ 1,35,000; Finished Goods ₹ 72,000 (Total ₹ 2,07,000)"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 29(5), for inputs and inputs contained in semi-finished/finished goods, the person must pay ITC availed OR output tax payable on such goods, WHICHEVER IS HIGHER: Raw Material = max(₹ 1,20,000, ₹ 1,35,000) = ₹ 1,35,000; Finished Goods = max(₹ 80,000, ₹ 72,000) = ₹ 80,000. Total = ₹ 2,15,000."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S11_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (3), how is the ITC to be reversed on Packing Material Inputs where tax invoices are NOT available?",
+                "options": [
+                    "₹ 0 (no reversal without invoice)",
+                    "Based on prevailing market price on the date of cancellation = 18% of ₹ 2,00,000 = ₹ 36,000",
+                    "Flat 5% of turnover",
+                    "Historical cost estimated by CA"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 44, if tax invoices for inputs held in stock are not available, the ITC to be reversed is calculated based on the prevailing market price of such goods on the date of cancellation (18% × ₹ 2,00,000 = ₹ 36,000)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S11_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (4), what is the remaining useful life in months of Machinery M1 (used 4 years, 6 months, 15 days) and the pro-rata ITC?",
+                "options": [
+                    "6 months; ₹ 60,000",
+                    "5 months (ignoring part of a month); ₹ 6,00,000 × 5/60 = ₹ 50,000",
+                    "5.5 months; ₹ 55,000",
+                    "18 months; ₹ 1,80,000"
+                ],
+                "answer": 1,
+                "explanation": "Taking useful life as 5 years (60 months), use of 4 years 6 months 15 days leaves 5 months and ~15 days; ignoring part of a month (per ICAI Example 54), remaining useful life = 5 months. Pro-rata ITC = ₹ 6,00,000 × 5/60 = ₹ 50,000."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S11_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), what is the final amount payable for Machinery M1 under the proviso to Section 29(5)?",
+                "options": [
+                    "₹ 50,000 (pro-rata ITC)",
+                    "₹ 54,000 (tax on transaction value u/s 15 = 18% × ₹ 3,00,000, being higher than ₹ 50,000)",
+                    "₹ 6,00,000 (full original ITC)",
+                    "₹ 4,000 (difference)"
+                ],
+                "answer": 1,
+                "explanation": "Under the proviso to Section 29(5), for capital goods, the person must pay pro-rata remaining-life ITC (₹ 50,000) OR tax on transaction value u/s 15 (18% × ₹ 3,00,000 = ₹ 54,000), WHICHEVER IS HIGHER = ₹ 54,000."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S11_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), must Vardhaman debit the ECrL/ECashL for ₹ 3,05,000 BEFORE applying for cancellation?",
+                "options": [
+                    "Yes, portal blocks cancellation application without prior debit",
+                    "No, debiting ECrL/ECashL is NOT a prerequisite for applying for cancellation; it can be done at the time of submission of Final Return",
+                    "Yes, within 7 days of applying",
+                    "No, it can be paid in 12 monthly instalments after Final Return"
+                ],
+                "answer": 1,
+                "explanation": "As clarified in ICAI Chapter 8, the requirement to debit the electronic credit and/or cash ledger under Section 29(5) is NOT a prerequisite for applying for cancellation of registration; it can also be done at the time of submission of the Final Return."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S12_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Revocation of Cancellation (Sec 30 / Rule 23): Prospective vs Retrospective Cancellation Return-Filing Windows, SCN Reply & Deemed CGST/SGST Revocation",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Naman &amp; Co.</strong> (registered in Bengaluru, Karnataka) examines two distinct suo-motu cancellation and revocation cases for non-filing of monthly returns from January 2026 onwards:</p><ol><li><strong>Case A (Prospective Cancellation):</strong> Proper Officer passes cancellation order on <strong>1st June 2026</strong> cancelling registration with effect from <strong>1st June 2026</strong>; Naman applies for revocation, and the revocation order is passed on <strong>31st July 2026</strong>.</li><li><strong>Case B (Retrospective Cancellation):</strong> Proper Officer passes cancellation order on <strong>1st June 2026</strong> cancelling registration retrospectively with effect from <strong>1st January 2026</strong>; Naman applies for revocation, and the revocation order is passed on <strong>31st July 2026</strong>.</li><li>In a third case, the PO is unsatisfied with a revocation application and intends to reject it without issuing a SCN.</li><li>Once the Karnataka SGST authority revokes cancellation of registration, Naman checks if a separate revocation order is needed from the CGST officer.</li><li>Meanwhile, a GST Practitioner (GSTP) whose enrolment was cancelled attempts to apply for revocation under Section 30.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S12_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In Case A (Prospective cancellation w.e.f. 1st June 2026), which returns must be filed BEFORE applying for revocation, and which WITHIN 30 days of the 31st July revocation order?",
+                "options": [
+                    "All Jan–July returns within 30 days of 31st July",
+                    "Jan–May returns (till 1st June) BEFORE applying for revocation; June–July returns WITHIN 30 days of 31st July (by 30th Aug 2026)",
+                    "Jan–July returns BEFORE applying for revocation",
+                    "Only June–July returns within 90 days"
+                ],
+                "answer": 1,
+                "explanation": "Where cancellation is effective from the date of order (1st June), returns due till 1st June (Jan–May) must be filed with tax, interest, penalty, and late fee BEFORE applying for revocation. Returns for 1st June to 31st July must be filed within 30 days of revocation order (by 30th Aug 2026)."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S12_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In Case B (Retrospective cancellation w.e.f. 1st Jan 2026), how does the return-filing requirement change?",
+                "options": [
+                    "Jan–May returns must still be filed before applying for revocation",
+                    "Application for revocation can be filed WITHOUT prior returns; ALL returns from 1st Jan 2026 to 31st July 2026 must be filed within 30 days of 31st July (by 30th Aug 2026)",
+                    "Returns for Jan–May are waived permanently",
+                    "Returns must be filed within 90 days of 31st July"
+                ],
+                "answer": 1,
+                "explanation": "Where registration is cancelled with retrospective effect (1st Jan 2026), the portal does not allow filing returns for any period from 1st Jan onwards prior to revocation. Thus, revocation can be applied for first, subject to filing ALL returns from 1st Jan to 31st July within 30 days of the revocation order."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S12_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (3), what procedure must the PO follow before rejecting a revocation application, and what are the timelines?",
+                "options": [
+                    "Can reject directly within 15 days",
+                    "Must issue SCN; applicant has 7 working days to furnish clarification; PO must dispose within 30 days of receipt of clarification",
+                    "Must issue SCN; applicant has 30 days to reply; PO disposes within 90 days",
+                    "Must refer to Commissioner first"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 30(2) proviso read with Rule 23, before rejecting a revocation application, the PO must issue a SCN. The applicant has 7 working days from service of SCN to furnish clarification, and the PO must dispose of the application within 30 days of receipt of clarification."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S12_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), is a separate revocation order required under the CGST Act once revoked under the Karnataka SGST Act?",
+                "options": [
+                    "Yes, a separate CGST order is mandatory",
+                    "No, under Section 30(3), revocation under SGST/UTGST Act is deemed to be revocation under CGST Act",
+                    "Only if IGST dues exist",
+                    "Only if turnover exceeds ₹ 1.5 crore"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 30(3), the revocation of cancellation of registration under the SGST Act or UTGST Act shall be deemed to be a revocation of cancellation of registration under the CGST Act."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S12_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), can a GST Practitioner (or UIN holder) apply for revocation of cancellation under Section 30?",
+                "options": [
+                    "Yes, within 90 days",
+                    "No, UIN holders and GST Practitioners cannot apply for revocation of cancelled registration",
+                    "Only GST Practitioners can, not UIN holders",
+                    "Yes, with Additional Commissioner's permission"
+                ],
+                "answer": 1,
+                "explanation": "As noted in ICAI Chapter 8 ('Points to be noted' under Section 30), UIN holders (UN bodies, embassies, etc.), GST Practitioners, and persons whose registration was cancelled on their own/legal heir's request cannot apply for revocation."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S13_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Rule 21A Suspension & Deemed Revocation Nuances, Rule 21 Contraventions (Sec 171, Sec 16, Fake Invoices, 3rd/4th Proviso Rule 23) & Post-Suspension Billing",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Vanguard Compliance &amp; Litigation</strong> handles five suspension and cancellation triggers during FY 2026-27:</p><ol><li><strong>A trader</strong> issues tax invoices without any underlying supply of goods/services and also avails ITC in violation of Section 16; another trader violates anti-profiteering provisions under Section 171.</li><li><strong>A monthly filer</strong>'s registration is suspended under Rule 21A for non-filing of 6 continuous months' returns; BEFORE the PO passes a cancellation order under Rule 22, the taxpayer files all pending returns.</li><li><strong>A composition dealer</strong>'s registration was suspended for not filing annual return beyond 3 months from due date, and the PO HAS ALREADY passed the final cancellation order under Rule 22; the dealer now files all pending returns.</li><li>During suo-motu suspension of <strong>Beta Ltd.</strong>, Beta makes supplies without issuing tax invoices and also claims a pending ₹ 4,00,000 ITC refund under Section 54.</li><li>When Beta Ltd.'s suspension is later revoked by the PO, Beta needs to issue GST-compliant invoices and report those supplies made during the suspension period.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S13_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1), which clauses of Rule 21 make these traders liable to cancellation?",
+                "options": [
+                    "Only Section 29(2)(e) fraud",
+                    "Rule 21(b) [invoice without supply], Rule 21(e) [ITC in violation of Sec 16], and Rule 21(c) [violation of Sec 171]",
+                    "Only Rule 21(a) [no business from declared place]",
+                    "Anti-profiteering u/s 171 is not a ground for cancellation"
+                ],
+                "answer": 1,
+                "explanation": "Rule 21 explicitly lists: (b) issuing invoice/bill without supply, (c) violating Section 171 (anti-profiteering), and (e) availing ITC in violation of Section 16 or rules made thereunder."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S13_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), what is the effect of the monthly filer submitting all pending returns BEFORE cancellation under Rule 22?",
+                "options": [
+                    "Must still apply for revocation u/s 30",
+                    "Suspension of registration is DEEMED TO BE REVOKED upon furnishing all pending GST returns",
+                    "Suspension continues for 30 more days",
+                    "PO must still conduct physical verification first"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 21A(4) second proviso, where registration was suspended due to non-filing of returns (6 months monthly / 2 periods QRMP / 3 months beyond due date for composition) and has NOT been cancelled under Rule 22, suspension is deemed to be revoked upon furnishing all pending returns."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S13_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (3), does deemed revocation of suspension under Rule 21A(4) apply to the composition dealer after the Rule 22 cancellation order is already passed?",
+                "options": [
+                    "Yes, filing returns automatically revokes cancellation too",
+                    "No, deemed revocation of suspension applies ONLY if registration has not already been cancelled under Rule 22; he must apply for revocation u/s 30",
+                    "Yes, within 30 days of cancellation",
+                    "No, composition dealers can never revoke cancellation"
+                ],
+                "answer": 1,
+                "explanation": "Rule 21A(4) deemed revocation of suspension is expressly subject to the condition that 'the registration has not been cancelled by the proper officer under rule 22'. Once cancelled, the taxpayer must follow Section 30 / Rule 23 revocation."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S13_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), can Beta Ltd. be granted the ₹ 4,00,000 Section 54 refund during suo-motu suspension?",
+                "options": [
+                    "Yes, refunds are unaffected by suspension",
+                    "No, under Rule 21A(3A), where cancellation is initiated by the Department on its own motion and registration is suspended, no refund u/s 54 shall be granted during suspension",
+                    "Yes, up to 50% provisionally",
+                    "Only if bank details were furnished"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 21A(3A), in cases where cancellation is initiated by the Department on its own motion and registration is suspended, such person shall NOT be granted any refund under Section 54 during the period of suspension."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S13_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), how does Beta Ltd. regularise the supplies made during the suspension period once suspension is revoked?",
+                "options": [
+                    "By issuing credit notes",
+                    "By issuing revised tax invoices u/s 31(3)(a) and reporting them in the first return u/s 40",
+                    "By treating them as exempt supplies",
+                    "By paying tax without issuing any invoice"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 21A(5), where any order having the effect of revocation of suspension is passed, the provisions of Section 31(3)(a) [revised tax invoices] and Section 40 [first return] apply to supplies made during the suspension period."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S14_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Amendment of Registration (Sec 28 / Rule 19) & Restructuring: Core Stakeholders, SCN 7-Working-Day Reply, Retrospective Commissioner Order, PAN Change & Amalgamation",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Meridian Infra &amp; Partners</strong> executes five corporate and registration amendments during FY 2026-27:</p><ol><li>Adds a new Managing Director and an Additional Place of Business in the same State on 1st August 2026, and changes its day-to-day manager's mobile number.</li><li>Files the core amendment on 10th August 2026; the PO finds documents incomplete and issues a SCN on 22nd August 2026; Meridian replies on 28th August 2026, and the PO takes NO action for the next 10 working days.</li><li>Meridian seeks to have a core amendment take effect from 1st April 2026 (prior to the 10th August 2026 submission date).</li><li><strong>Varun Enterprises (sole proprietorship)</strong> admits Arun as a partner forming <strong>Varun Arun &amp; Co. (partnership firm)</strong> with a new PAN; simultaneously, <strong>Apex Pvt. Ltd.</strong> converts into <strong>Apex Public Ltd.</strong> (or changes name without PAN change).</li><li><strong>Zenith Ltd.</strong> demerges its chemical division into <strong>ChemCo Ltd.</strong> pursuant to a High Court order dated 5th October 2026, and RoC issues the certificate of incorporation on 20th October 2026.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S14_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1), classify the three changes into Core vs Non-Core fields:",
+                "options": [
+                    "All three are core fields",
+                    "Addition of MD (stakeholder) and APoB (same State) are CORE fields; mobile number is NON-CORE field",
+                    "Only APoB is core; MD and mobile are non-core",
+                    "Only MD is core; APoB and mobile are non-core"
+                ],
+                "answer": 1,
+                "explanation": "Core fields are: legal name (no PAN change), addition/deletion of stakeholders (partners, directors, karta, etc.), and PPoB/APoB (other than change in State). Mobile numbers, e-mails, and day-to-day functionaries are non-core fields."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S14_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), what is the consequence of the PO taking no action for 10 working days after Meridian's 28th August reply to the SCN?",
+                "options": [
+                    "Amendment application is deemed rejected",
+                    "Certificate of registration stands amended to the extent applied for (since PO failed to act within 7 working days from receipt of SCN reply)",
+                    "Meridian must file a fresh application",
+                    "PO gets an automatic 30-day extension"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 19, if the PO fails to take action within 15 working days from submission OR within 7 working days from receipt of reply to the SCN, the certificate of registration stands amended to the extent applied for."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S14_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (3), under what authority can Meridian's amendment take effect from 1st April 2026 (prior to 10th August 2026 submission)?",
+                "options": [
+                    "Automatically from date of event without any order",
+                    "Only with an order of the Commissioner for reasons recorded in writing and subject to specified conditions",
+                    "With an order of the Assistant Commissioner",
+                    "Never allowed before submission date"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 19, particulars shall not stand amended from a date earlier than the date of submission of the amendment application, EXCEPT with the order of the Commissioner for reasons to be recorded in writing and subject to specified conditions."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S14_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), how must Varun Arun & Co. (new PAN) vs a name change without PAN change be handled?",
+                "options": [
+                    "Both can file core amendment",
+                    "Varun Arun & Co. must apply for FRESH registration (new PAN); name change without PAN change is a CORE amendment",
+                    "Both must apply for fresh registration",
+                    "Varun Arun & Co. files non-core amendment"
+                ],
+                "answer": 1,
+                "explanation": "GSTIN is PAN-based: any change in constitution resulting in a change in PAN requires a fresh registration application. Change in legal name without change in PAN is a core field amendment."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S14_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), from which date is ChemCo Ltd. liable to be registered upon the High Court-ordered demerger?",
+                "options": [
+                    "5th October 2026 (High Court order date)",
+                    "20th October 2026 (date on which RoC issues certificate of incorporation giving effect to the order)",
+                    "1st April 2026",
+                    "Only when turnover exceeds ₹ 40 lakh"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 22(4), in case of amalgamation or demerger pursuant to an order of a High Court/Tribunal, the transferee is liable to be registered with effect from the date on which the RoC issues a certificate of incorporation giving effect to such order."
+            }
+        ]
+    },
+    {
+        "case_id": "IDT_AI_MCQ_CH08_S15_HARD",
+        "case_chapter": [
+            "Registration"
+        ],
+        "topic": "Comprehensive Integration: SEZ Unit, ISD Separate Registration, TDS TAN Option, UIN Grant/Non-Cancellation (Rules 17 & 20) & Deemed Rejection (Sec 26(2))",
+        "difficulty": "hard",
+        "caseText": "<p><strong>Case Scenario:</strong> <strong>Bharat Global Infrastructure &amp; Diplomatic Mission</strong> reviews five specialized registration provisions during FY 2026-27:</p><ol><li><strong>Suvarna Industries</strong> operates two manufacturing units in Uttar Pradesh—one inside Noida SEZ and one outside SEZ in Kanpur—and also has a Marketing Division in Noida acting as an Input Service Distributor (ISD) for all its Indian branches.</li><li><strong>A State Government PSU</strong> in Madhya Pradesh is required to deduct TDS under Section 51 but does not have a PAN yet (it holds a valid TAN under the Income-tax Act, 1961).</li><li><strong>The World Health Organization (WHO) India Office</strong> (a specialized UN agency) applies for a UIN on 1st October 2026 (or upon MEA recommendation) and later wishes to cancel its UIN under Rule 20.</li><li><strong>Kaveri Traders</strong>' registration application in Maharashtra is rejected by the Maharashtra SGST officer within the prescribed time under Section 25(10), and Kaveri argues the CGST application still stands deemed approved.</li><li><strong>An offshore online gaming platform</strong> (based in Cyprus) supplies online money gaming to players in India and asks whether Form GST REG-01 (Rules 8–10) applies to it.</li></ol>",
+        "questions": [
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S15_HARD_1",
+                "chapter_name": "Registration",
+                "question": "In (1), how many GST registrations must Suvarna Industries obtain in Uttar Pradesh?",
+                "options": [
+                    "1 registration covering Kanpur, Noida SEZ, and ISD",
+                    "3 separate registrations: Kanpur (non-SEZ), Noida SEZ (2nd proviso to Sec 25(1)), and Noida ISD (2nd proviso to Rule 8(1))",
+                    "2 registrations: Kanpur + Noida SEZ (ISD shares Kanpur GSTIN)",
+                    "2 registrations: UP normal (covering SEZ) + ISD"
+                ],
+                "answer": 1,
+                "explanation": "Under second proviso to Section 25(1), an SEZ unit must take a separate registration distinct from non-SEZ units in the same State. Under Section 24(ix) and second proviso to Rule 8(1), an ISD must take a separate registration even if already registered in the same State. Thus, 3 separate registrations."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S15_HARD_2",
+                "chapter_name": "Registration",
+                "question": "In (2), can the State PSU obtain TDS registration under Section 51 using TAN instead of PAN?",
+                "options": [
+                    "No, PAN is mandatory without exception",
+                    "Yes, under the proviso to Section 25(6), a person required to deduct tax u/s 51 may have a TAN in lieu of PAN",
+                    "Only if it is a Central Government ministry",
+                    "Only for 90 days temporarily"
+                ],
+                "answer": 1,
+                "explanation": "Under the proviso to Section 25(6), a person required to deduct tax under Section 51 may have, in lieu of a PAN, a Tax Deduction and Collection Account Number (TAN) issued under the Income-tax Act, 1961 to be eligible for registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S15_HARD_3",
+                "chapter_name": "Registration",
+                "question": "In (3), within how many days is the UIN certificate (Form GST REG-06) issued under Rule 17, and can WHO apply for cancellation of UIN under Rule 20?",
+                "options": [
+                    "Within 7 working days; yes, can apply under Rule 20",
+                    "Within 3 working days from submission of application; NO, a UIN holder cannot apply for cancellation under Rule 20",
+                    "Within 30 days; yes, within 30 days of closure",
+                    "Within 3 working days; yes, with MEA approval"
+                ],
+                "answer": 1,
+                "explanation": "Under Rule 17, the PO assigns a UIN and issues Form GST REG-06 within 3 working days from submission of application (or MEA recommendation). Under Rule 20, a person to whom a UIN has been granted under Rule 17 CANNOT apply for cancellation of registration."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S15_HARD_4",
+                "chapter_name": "Registration",
+                "question": "In (4), is Kaveri Traders' argument valid that its CGST registration is still deemed approved despite SGST rejection?",
+                "options": [
+                    "Yes, CGST and SGST officers act independently",
+                    "No, under Section 26(2), any rejection of registration application under SGST/UTGST Act is deemed to be a rejection under the CGST Act",
+                    "Yes, if no CGST SCN was issued",
+                    "Only if turnover exceeds ₹ 40 lakh"
+                ],
+                "answer": 1,
+                "explanation": "Under Section 26(2), notwithstanding anything contained in Section 25(10), any rejection of an application for registration or UIN under the SGST Act or UTGST Act shall be deemed to be a rejection under the CGST Act."
+            },
+            {
+                "question_id": "IDT_AI_MCQ_CH08_S15_HARD_5",
+                "chapter_name": "Registration",
+                "question": "In (5), does the normal Form GST REG-01 procedure (Rules 8, 9, 10) apply to the Cyprus-based supplier of online money gaming?",
+                "options": [
+                    "Yes, REG-01 applies to all compulsory registrations",
+                    "No, suppliers of online money gaming from outside India (Sec 14A IGST Act) follow the special form and procedure under Rule 14",
+                    "No, because online money gaming is exempt from registration",
+                    "Yes, under Rule 14A fast-track"
+                ],
+                "answer": 1,
+                "explanation": "As noted in ICAI Chapter 8 (Procedure for registration — Rules 8, 9 & 10 exclusions), the REG-01 procedure does NOT apply to NRTPs, TDS/TCS persons (Rule 12), OIDAR suppliers (Sec 14 IGST), or suppliers of online money gaming from outside India (Sec 14A IGST), who are governed by Rule 14."
+            }
+        ]
+    },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S1_EASY",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Invoice Time Limits (Sec 31(1), (2), (4), (5), (6) & Rule 47): Goods, Services, Banking & Cessation",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Apex Industrial &amp; Financial Services</strong> (registered in Mumbai) tracks five invoicing timelines during FY 2026-27:</p><ol><li>Removed taxable machinery from its Mumbai factory on 12th September 2026 for dispatch to a buyer in Pune.</li><li>Completed IT consulting services for a corporate client on 5th October 2026.</li><li>Its group NBFC (<strong>Apex FinCorp</strong>) completed loan-processing services for a borrower on 10th October 2026.</li><li>Provided continuous annual housekeeping services where the contract specifies payment is due on the 10th of every month.</li><li>Entered into a ₹ 18,00,000 website development contract, but the client mutually terminated the contract on 15th November 2026 when ₹ 10,00,000 worth of work was completed.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_EASY_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), by when must Apex issue the tax invoice for the machinery removed on 12th September 2026?",
+        "options": [
+          "Within 30 days from 12th September 2026",
+          "Before or at the time of removal of goods (on or before 12th September 2026)",
+          "Within 7 days of delivery in Pune",
+          "At the end of September 2026"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(1)(a), where supply of taxable goods involves movement of goods, the tax invoice must be issued before or at the time of removal of goods for supply to the recipient."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_EASY_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), within what period from 5th October 2026 must the tax invoice for IT consulting services be issued under Rule 47?",
+        "options": [
+          "15 days",
+          "30 days (on or before 4th November 2026)",
+          "45 days",
+          "Before or at the time of supply only"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(2) read with Rule 47, a registered person supplying taxable services (other than insurer/banking/FI/NBFC) must issue a tax invoice within 30 days from the date of supply of service."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_EASY_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), what is the time limit for Apex FinCorp (an NBFC) to issue the tax invoice from 10th October 2026?",
+        "options": [
+          "30 days",
+          "45 days",
+          "60 days",
+          "15 days"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Rule 47, in case of an insurer, banking company, financial institution, or NBFC, the time limit for issuing a tax invoice is 45 days from the date of supply of service."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_EASY_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), by when must the invoice for continuous housekeeping services be issued when the due date (10th of each month) is ascertainable from the contract?",
+        "options": [
+          "Within 30 days after the 10th of each month",
+          "On or before the due date of payment (10th of every month)",
+          "Only upon actual receipt of payment",
+          "At the end of the financial year"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(5)(a), in case of continuous supply of services where the due date of payment is ascertainable from the contract, the invoice must be issued on or before the due date of payment."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_EASY_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), when and for what amount must the invoice be issued when the website contract ceases on 15th November 2026?",
+        "options": [
+          "Within 30 days of 15th Nov for ₹ 18,00,000",
+          "On 15th November 2026 (at the time supply ceases) for ₹ 10,00,000 (extent of supply made)",
+          "No invoice required since contract was terminated",
+          "On 30th November 2026 for ₹ 10,00,000"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(6), where supply of services ceases under a contract before completion, the invoice shall be issued at the time when the supply ceases and to the extent of the supply made before such cessation."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S2_EASY",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Sale or Return (Sec 31(7)), Rule 46 Particulars, HSN Digits (Notif 12/2017-CT), Copies (Rule 48) & Export Endorsement",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Jaipur Crafts &amp; Exports</strong> (preceding FY aggregate turnover ₹ 4.20 crore) undertakes five invoicing transactions during FY 2026-27:</p><ol><li>Sent 20 wooden chairs on 'sale or return' approval basis to a Udaipur showroom on 5th April 2026; 5 chairs remain unsold and unapproved as of October 2026.</li><li>Issued an over-the-counter tax invoice of ₹ 58,000 to an unregistered retail buyer.</li><li>Prepared tax invoices for local B2B and B2C sales of wooden furniture and checks how many HSN digits are mandatory.</li><li>Prepared physical tax invoices (non-e-invoice) for taxable goods and separately for taxable repair services.</li><li>Exported handicrafts to France under Letter of Undertaking (LUT) without payment of IGST to an unregistered foreign buyer for ₹ 3,00,000.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_EASY_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), by which date must Jaipur Crafts issue a tax invoice for the 5 unapproved chairs sent on 5th April 2026?",
+        "options": [
+          "Only when actually sold by Udaipur showroom",
+          "On 5th October 2026 (6 months from removal)",
+          "Within 30 days of 5th April 2026",
+          "On 31st March 2027"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(7), for goods sent on approval for sale or return, the invoice must be issued before/at the time of supply OR 6 months from the date of removal, whichever is earlier (5th October 2026)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_EASY_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), since the B2C invoice value (₹ 58,000) is ₹ 50,000 or more, what additional recipient details are mandatory under Rule 46?",
+        "options": [
+          "Recipient's PAN and Aadhaar number",
+          "Name and address of recipient, delivery address, and name of State and its code",
+          "Only the State name is required",
+          "No recipient details are ever required for unregistered buyers"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 46, if the recipient is unregistered and value of supply is ₹ 50,000 or more, the invoice must contain the name and address of the recipient, delivery address, and name of the State and its code."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_EASY_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), with preceding FY aggregate turnover of ₹ 4.20 crore (≤ ₹ 5 crore), how many HSN digits are required under Notification No. 12/2017-CT?",
+        "options": [
+          "6 digits for both B2B and B2C",
+          "4 digits for B2B; optional for B2C",
+          "2 digits for B2B; 4 digits for B2C",
+          "8 digits for all supplies"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 12/2017-CT, where preceding FY aggregate turnover is up to ₹ 5 crore, 4-digit HSN is mandatory for B2B supplies and optional for B2C supplies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_EASY_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), in how many copies must physical invoices be prepared under Rule 48 for goods vs. services?",
+        "options": [
+          "Duplicate for goods; Triplicate for services",
+          "Triplicate for goods; Duplicate for services",
+          "Triplicate for both goods and services",
+          "Single copy for both"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 48, tax invoices are prepared in TRIPLICATE for taxable goods (recipient, transporter, supplier) and in DUPLICATE for taxable services (recipient, supplier)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_EASY_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), for the export invoice under LUT, what replaces the 'name of State and its code' under the third proviso to Rule 46?",
+        "options": [
+          "Port code only",
+          "Name of the country of destination",
+          "Exporter's home State code",
+          "No destination detail is needed"
+        ],
+        "answer": 1,
+        "explanation": "Under the third proviso to Rule 46, for export invoices (carrying the LUT/IGST-payment endorsement), where the recipient is unregistered and value is ₹ 50,000 or more, the name of the country of destination is mentioned instead of State name and code."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S3_EASY",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "E-Invoicing Basics (Rule 48(4), ₹ 5 Cr Threshold, Exemptions & IRN) & Dynamic QR Code (₹ 500 Cr)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Metro Commerce Group</strong> (aggregate turnover ₹ 12 crore in FY 2023-24; ₹ 4 crore in FY 2025-26) evaluates e-invoicing and Dynamic QR Code compliance during FY 2026-27:</p><ol><li>Checks whether e-invoicing applies in FY 2026-27 given that FY 2025-26 turnover was only ₹ 4 crore.</li><li>Issues B2B invoices to registered buyers, B2C invoices to retail consumers, and export invoices.</li><li>Its group company, <strong>Metro National Bank</strong>, has ₹ 80 crore turnover and issues B2B banking service invoices.</li><li>Metro Commerce generates an e-invoice with IRN and QR code and transports goods without carrying a physical paper copy of the invoice.</li><li>Checks the aggregate turnover threshold for mandatory Dynamic QR Code on B2C invoices.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_EASY_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), is Metro Commerce required to issue e-invoices in FY 2026-27?",
+        "options": [
+          "No, because preceding FY (2025-26) turnover was ₹ 4 crore (≤ ₹ 5 crore)",
+          "Yes, because aggregate turnover exceeded ₹ 5 crore in ANY preceding FY from 2017-18 onwards (FY 2023-24 = ₹ 12 crore)",
+          "Only if current FY turnover crosses ₹ 5 crore",
+          "E-invoicing is optional below ₹ 20 crore"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 13/2020-CT r/w Rule 48(4), e-invoicing applies if aggregate turnover in ANY preceding financial year from 2017-18 onwards exceeds ₹ 5 crore."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_EASY_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), for which supplies must Metro Commerce generate e-invoices on the IRP?",
+        "options": [
+          "Only B2B supplies",
+          "B2B supplies and Exports (not B2C supplies)",
+          "B2B, B2C, and Exports",
+          "Only Exports"
+        ],
+        "answer": 1,
+        "explanation": "Presently, notified persons must prepare e-invoices for B2B supplies (to registered persons) and for exports; B2C supplies are not covered under e-invoicing."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_EASY_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), must Metro National Bank (turnover ₹ 80 crore) issue e-invoices?",
+        "options": [
+          "Yes, because turnover exceeds ₹ 5 crore",
+          "No, banking companies/insurers/FIs/NBFCs are exempt from e-invoicing (with prescribed declaration on invoice)",
+          "Yes, for B2B corporate loans only",
+          "Only if turnover exceeds ₹ 500 crore"
+        ],
+        "answer": 1,
+        "explanation": "Insurers, banking companies, financial institutions including NBFCs, SEZ units, GTAs, passenger transport suppliers, multiplexes, and Government departments/local authorities are exempt from e-invoicing."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_EASY_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), is carrying a physical copy of the tax invoice mandatory during transit when an e-invoice with IRN has been generated?",
+        "options": [
+          "Yes, physical triplicate copy is always mandatory",
+          "No, per Circular No. 160/16/2021-GST, producing the QR code with embedded IRN electronically suffices",
+          "Yes, unless value is below ₹ 50,000",
+          "Only for inter-State movement"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 160/16/2021-GST dated 20.09.2021, there is no requirement to carry a physical copy of the tax invoice where an e-invoice has been generated; electronic production of the QR code with embedded IRN suffices."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_EASY_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), what is the aggregate turnover threshold for mandatory Dynamic QR Code on B2C invoices under Notification No. 14/2020-CT?",
+        "options": [
+          "Exceeding ₹ 5 crore",
+          "Exceeding ₹ 50 crore",
+          "Exceeding ₹ 500 crore",
+          "Exceeding ₹ 100 crore"
+        ],
+        "answer": 2,
+        "explanation": "Under Notification No. 14/2020-CT r/w sixth proviso to Rule 46, Dynamic QR Code on B2C invoices applies to registered persons whose aggregate turnover in any preceding FY from 2017-18 onwards exceeds ₹ 500 crore."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S4_EASY",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Revised Tax Invoice (Sec 31(3)(a)), Consolidated Invoice < ₹ 200 (Sec 31(3)(b)), Bill of Supply (Sec 31(3)(c)) & Rule 46A",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Sunrise Retail &amp; Traders</strong> handles five special invoicing situations during FY 2026-27:</p><ol><li>Applies for registration within 30 days on 29th September 2026 (liable from 3rd September 2026) and receives its registration certificate on 5th October 2026.</li><li>A small grocery store makes 150 cash sales of ₹ 80 to ₹ 150 each to unregistered walk-in customers who do not ask for an invoice.</li><li>A composition taxpayer under Section 10 sells taxable groceries and asks what document to issue.</li><li>A registered supermarket sells both taxable biscuits (₹ 400) and wholly exempt fresh milk (₹ 120) in a single bill to an unregistered retail customer.</li><li>A multiplex cinema hall sells 200 movie tickets priced at ₹ 180 each (< ₹ 200) to unregistered viewers and wants to issue one consolidated invoice at day-end.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_EASY_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), by what date can Sunrise issue Revised Tax Invoices for supplies made between 3rd September and 5th October 2026?",
+        "options": [
+          "Within 15 days (by 20th October 2026)",
+          "Within 1 month from issuance of registration certificate (on or before 5th November 2026)",
+          "Within 90 days of registration",
+          "By 30th November 2027"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(3)(a) read with Rule 53, Revised Tax Invoices for supplies made between the effective date of registration and date of issuance of registration certificate must be issued within 1 month from the date of issuance of the certificate (by 5th Nov 2026)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_EASY_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), how can the grocery store comply with Section 31(3)(b) for the 150 small sales below ₹ 200 each?",
+        "options": [
+          "Must issue 150 separate tax invoices",
+          "May not issue individual invoices; must issue a Consolidated Tax Invoice at the close of each day",
+          "No document at all is required even at day-end",
+          "Must issue a Bill of Supply for each sale"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(3)(b) r/w fourth proviso to Rule 46, where value < ₹ 200, recipient is unregistered, and recipient does not require an invoice, a Consolidated Tax Invoice may be issued at the close of each day."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_EASY_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), what document must the composition taxpayer issue, and what mandatory legend must appear at the top?",
+        "options": [
+          "Tax Invoice charging 1% GST",
+          "Bill of Supply stating 'composition taxable person, not eligible to collect tax on supplies'",
+          "Delivery Challan",
+          "Receipt Voucher"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(3)(c) r/w Rule 49, a composition taxpayer or supplier of exempted goods/services issues a Bill of Supply (not a tax invoice), and a composition dealer must print 'composition taxable person, not eligible to collect tax on supplies' at the top."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_EASY_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), what single document can the supermarket issue to the unregistered buyer under Rule 46A?",
+        "options": [
+          "Consolidated Receipt Voucher",
+          "A single 'Invoice-cum-bill of supply'",
+          "Payment Voucher",
+          "Credit Note"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 46A, where a registered person supplies taxable as well as exempted goods or services to an unregistered person, a single 'invoice-cum-bill of supply' may be issued."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_EASY_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), can the multiplex cinema hall issue a consolidated day-end invoice for ₹ 180 tickets under Section 31(3)(b)?",
+        "options": [
+          "Yes, because ticket value is below ₹ 200",
+          "No, the consolidated < ₹ 200 option is NOT available to multiplex cinema ticket suppliers",
+          "Yes, if viewers pay in cash",
+          "Only on weekdays"
+        ],
+        "answer": 1,
+        "explanation": "Fourth proviso to Rule 46 expressly excludes a supplier engaged in making supply of services by way of admission to exhibition of cinematograph films in multiplex screens from the consolidated < ₹ 200 invoice facility."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S5_EASY",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Receipt Voucher (Sec 31(3)(d)), Refund Voucher (Sec 31(3)(e)), Self-Invoice & Payment Voucher (Sec 31(3)(f)-(g), Rule 47A)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Om Furnishings &amp; Logistics</strong> (registered in Jaipur, Rajasthan) records five advance and reverse-charge transactions during FY 2026-27:</p><ol><li>Receives ₹ 2,00,000 advance from a customer on 5th July 2026 for a custom dining table, where the exact GST rate and inter/intra-State nature are not determinable on 5th July.</li><li>On 20th July 2026, the customer cancels the order; no supply is made and no tax invoice is issued, so Om refunds ₹ 2,00,000 + GST.</li><li>Receives GTA freight services on 1st August 2026 from an <em>unregistered</em> transporter, attracting 5% RCM under Section 9(3).</li><li>Makes payment to the unregistered transporter on 10th August 2026.</li><li>Receives security services from an entity registered <em>solely</em> for deducting TDS under Section 51 (no regular GST registration), attracting RCM.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_EASY_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), what document must Om issue on 5th July 2026, and at what tax rate & nature must tax be paid when both are undeterminable?",
+        "options": [
+          "Tax Invoice; 12% intra-State",
+          "Receipt Voucher; 18% and treated as inter-State supply",
+          "Bill of Supply; 5% intra-State",
+          "Payment Voucher; 18% intra-State"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(3)(d) r/w Rule 50, a Receipt Voucher is issued on advance receipt; where rate of tax is not determinable, tax is paid @ 18%, and where nature of supply is not determinable, it is treated as inter-State supply."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_EASY_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), what document must Om issue when refunding the advance on 20th July 2026?",
+        "options": [
+          "Credit Note under Section 34",
+          "Refund Voucher under Section 31(3)(e) read with Rule 51",
+          "Debit Note",
+          "Revised Tax Invoice"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(3)(e) r/w Rule 51, where a Receipt Voucher was issued on advance but subsequently no supply is made and no tax invoice is issued, a Refund Voucher is issued against the refund."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_EASY_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), within what period from 1st August 2026 must Om issue a self-invoice under Section 31(3)(f) read with Rule 47A?",
+        "options": [
+          "Within 7 days",
+          "Within 30 days from the date of receipt of the supply (by 31st August 2026)",
+          "Within 45 days",
+          "Only at the time of payment"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(3)(f) read with Rule 47A, a registered person liable to pay tax under Section 9(3)/9(4) receiving supplies from an unregistered supplier must issue a self-invoice within 30 days from the date of receipt of the supply."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_EASY_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), what document must Om issue on 10th August 2026 at the time of paying the unregistered transporter?",
+        "options": [
+          "Receipt Voucher",
+          "Payment Voucher under Section 31(3)(g) read with Rule 52",
+          "Delivery Challan",
+          "Self-Debit Note"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(3)(g) r/w Rule 52, a registered person liable to pay tax under RCM u/s 9(3)/9(4) must issue a Payment Voucher at the time of making payment to the supplier (whether supplier is registered or unregistered)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_EASY_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), for Section 31(3)(f) self-invoicing purposes, how is a supplier registered solely for TDS under Section 51 treated?",
+        "options": [
+          "Treated as a regular registered supplier (no self-invoice needed)",
+          "Included in 'supplier who is not registered' — self-invoice u/s 31(3)(f) IS required",
+          "Exempt from RCM",
+          "Treated as a composition dealer"
+        ],
+        "answer": 1,
+        "explanation": "Under the Explanation to Section 31(3)(f), 'supplier who is not registered' explicitly includes a supplier who is registered solely for the purpose of deduction of tax under Section 51."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S6_EASY",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Delivery Challan (Rule 55), SKD/CKD Lots, Rule 55A & Special Documents (Rule 54: Bank/GTA/Passenger/Multiplex)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Bharat Gases &amp; Transport Services</strong> handles five movement and service-documentation cases during FY 2026-27:</p><ol><li>Dispatches a tanker of liquid oxygen where the exact quantity cannot be determined at removal due to temperature/pressure variations.</li><li>Sends an industrial turbine in Completely Knocked Down (CKD) condition in 4 separate truckloads over 4 days.</li><li>Transports ₹ 35,000 worth of taxable goods locally where an e-way bill is NOT required.</li><li><strong>ADFC Bank</strong> provides locker rent, account maintenance, and loan processing services to a customer during July 2026.</li><li><strong>Bharat Roadways (a GTA)</strong> transports 500 bags of cement and issues a Consignment Note.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_EASY_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), on what document does Bharat Gases remove the liquid oxygen, and when is the tax invoice issued?",
+        "options": [
+          "Bill of Supply at removal; no tax invoice needed",
+          "Delivery Challan (triplicate) at removal; Tax Invoice issued after delivery once quantity is measured",
+          "Receipt Voucher at removal",
+          "Proforma invoice only"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 55, for supply of liquid gas where quantity at removal is unknown, goods are moved on a Delivery Challan (in triplicate) with provisional quantity, and the Tax Invoice is issued after delivery."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_EASY_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), for CKD transportation in 4 truckloads, when is the complete invoice issued and which truck carries the original invoice?",
+        "options": [
+          "4 separate invoices for each truck; original in 1st truck",
+          "Complete invoice before 1st dispatch; Delivery Challans + certified copy of invoice with subsequent trucks; ORIGINAL invoice with the LAST consignment",
+          "Invoice only after 4th truck arrives",
+          "Only Delivery Challans for all 4 trucks"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 55(5), for SKD/CKD/batches/lots: complete invoice is issued before 1st dispatch; each subsequent consignment moves with a delivery challan referencing the invoice + duly certified copy of invoice; and the ORIGINAL invoice accompanies the LAST consignment."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_EASY_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), when an e-way bill is not required, what must the person-in-charge of the conveyance carry under Rule 55A?",
+        "options": [
+          "Nothing is required",
+          "A copy of the tax invoice or bill of supply",
+          "Only the driver's driving licence",
+          "A copy of GSTR-1"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 55A, where the person-in-charge of a conveyance is not required to carry an e-way bill, he shall carry a copy of the tax invoice or bill of supply issued under Rules 46, 46A, or 49."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_EASY_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), what special relaxation does ADFC Bank enjoy under Rule 54(2)?",
+        "options": [
+          "Exempt from issuing any document",
+          "May issue a consolidated monthly statement/advice without serial number and without customer's address",
+          "Must issue separate serially numbered invoices for every fee",
+          "Need not mention GST amount"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 54(2), an insurer, banking company, FI, or NBFC may issue a consolidated tax invoice/statement/advice at month-end for services supplied during the month, and serial number and recipient address are optional."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_EASY_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), which details are mandatory on the GTA Consignment Note under Rule 54(3)?",
+        "options": [
+          "Only freight amount and date",
+          "Gross weight, consignor/consignee names, vehicle registration no., goods details, origin/destination, and GSTIN of person liable to pay tax",
+          "Only consignee's Aadhaar number",
+          "Only HSN code and serial number"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 54(3), a GTA consignment note must contain gross weight, names of consignor & consignee, goods carriage registration number, details of goods, origin & destination, GSTIN of person liable to pay tax, and other Rule 46 particulars."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S7_EASY",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Credit Notes & Debit Notes (Sec 34, Rule 53(1A)): Grounds, Time Limit, Financial CN & Supplementary Invoice",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Ganesh &amp; Anand Distributors</strong> handles five post-invoicing adjustments during FY 2026-27:</p><ol><li>Issued an invoice in June 2026 charging 18% GST instead of the applicable 5% GST on cotton fabric.</li><li>Issued an invoice in July 2026 at ₹ 50,000/MT instead of the agreed ₹ 55,000/MT and issues a supplementary invoice/debit note in September 2026.</li><li>Supplied goods in August 2026 and later grants an off-invoice secondary discount NOT deductible under Section 15(3)(b).</li><li>Issued a GST Credit Note for a supply made in FY 2025-26 and wants to know the outer statutory deadline for declaring it in GSTR-1/3B (Annual Return for FY 2025-26 is filed on 20th December 2026).</li><li>A single pricing revision affects 12 different invoices issued to the same corporate buyer during FY 2026-27.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_EASY_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), which document should be issued to rectify the excess GST charged (18% instead of 5%)?",
+        "options": [
+          "Debit Note under Section 34(3)",
+          "Credit Note under Section 34(1)",
+          "Refund Voucher",
+          "Revised Tax Invoice"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 34(1), where taxable value or tax charged in a tax invoice exceeds the taxable value or tax payable, the supplier may issue a Credit Note."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_EASY_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), in which month's return must the Debit Note issued in September 2026 be declared, and is it valid for recipient's ITC?",
+        "options": [
+          "June 2026 return; not valid for ITC",
+          "September 2026 return; valid document for recipient's ITC under Rule 36(1)(c)",
+          "Only in Annual Return GSTR-9",
+          "November 2026 return"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 34(4), a debit note (which includes a supplementary invoice) must be declared in the return for the month in which it is issued (September 2026), and under Rule 36(1)(c) it is a valid document for ITC."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_EASY_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), how can the supplier pass on the non-deductible secondary discount under Circular No. 92/11/2019-GST?",
+        "options": [
+          "Issue a GST Credit Note and reduce output tax",
+          "Issue a financial/commercial credit note (without GST) without reducing GST output tax liability",
+          "Issue a Debit Note",
+          "Cannot pass on any discount"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 92/11/2019-GST, where a post-supply discount is not deductible u/s 15(3)(b), the supplier cannot reduce GST liability via a Sec 34 Credit Note, but may issue a commercial/financial credit note without GST."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_EASY_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), what is the last date to declare a Credit Note relating to a FY 2025-26 supply under Section 34(2)?",
+        "options": [
+          "20th December 2026 (Annual Return date)",
+          "30th November 2026 (earlier of 30th November following FY end or date of Annual Return)",
+          "31st December 2026",
+          "30th September 2026"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 34(2), a credit note must be declared in the return for the month of issue, but not later than 30th November following the end of the FY of supply (30th Nov 2026) or the date of furnishing the relevant annual return (20th Dec 2026), whichever is EARLIER."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_EASY_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), can a single Credit Note or Debit Note be issued against multiple tax invoices?",
+        "options": [
+          "No, strictly 1-to-1 per invoice",
+          "Yes, a single Credit/Debit Note may be issued against more than one invoice",
+          "Only for Credit Notes, not Debit Notes",
+          "Only if all invoices are from the same month"
+        ],
+        "answer": 1,
+        "explanation": "Section 34(1)/(3) and Rule 53(1A) permit issuing one or more credit/debit notes against one or more tax invoices for supplies made in a financial year."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S8_EASY",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Unauthorised Collection of Tax (Sec 32), Prominent Tax Indication (Sec 33) & Passenger/Multiplex Tickets (Rule 54)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Metro Travel &amp; Hospitality</strong> reviews five billing and display rules during FY 2026-27:</p><ol><li><strong>Rujuta</strong> (an unregistered salon owner below threshold) charges 18% 'GST' on her bills and collects it from customers.</li><li><strong>Dhriti Bakers</strong> (registered) sells wholly exempt fresh bread to a hotel and adds 5% 'GST' on the bill.</li><li><strong>Priya Furniture</strong> sells a sofa for a lump-sum all-inclusive price of ₹ 47,200 without separately indicating the GST component on the invoice.</li><li><strong>Golite Airlines</strong> issues a flight ticket to a passenger without a serial number and without the passenger's address.</li><li><strong>TVR Cinemas (a multiplex)</strong> sells an online movie ticket without capturing the viewer's name or address.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_EASY_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), which section prohibits Rujuta (unregistered) from collecting GST?",
+        "options": [
+          "Section 31",
+          "Section 32 (Prohibition of unauthorised collection of tax)",
+          "Section 33",
+          "Section 34"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 32(1), a person who is not a registered person shall not collect in respect of any supply any amount by way of tax under the CGST Act."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_EASY_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), is Dhriti Bakers (registered) permitted to collect 5% GST on wholly exempt bread?",
+        "options": [
+          "Yes, because it is registered",
+          "No, under Section 32(2), no registered person shall collect tax except in accordance with the Act/Rules; unauthorised tax collected must be deposited with Government",
+          "Yes, if the hotel agrees",
+          "Allowed up to ₹ 200 per bill"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 32(2), a registered person cannot collect tax except in accordance with the Act (collecting tax on an exempt supply is unauthorised collection)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_EASY_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), which provision is violated by Priya Furniture's lump-sum ₹ 47,200 bill that hides the GST component?",
+        "options": [
+          "Section 31(7)",
+          "Section 33 (Amount of tax to be prominently indicated in tax invoice and assessment documents)",
+          "Section 32",
+          "Rule 49"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 33, where any supply is made for a consideration, every person liable to pay tax shall prominently indicate in all assessment documents, tax invoices, and like documents the amount of tax forming part of the price."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_EASY_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), is Golite Airlines' flight ticket valid as a tax invoice without serial number and passenger address?",
+        "options": [
+          "No, both are mandatory on all tickets",
+          "Yes, under Rule 54(4), serial number and recipient address are optional for passenger transportation tickets",
+          "Only if fare is below ₹ 5,000",
+          "Only for international flights"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 54(4), a supplier of passenger transportation service may issue a ticket (deemed tax invoice) without serial number and without address of recipient."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_EASY_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), is TVR Cinemas' electronic multiplex ticket valid without the viewer's name/address?",
+        "options": [
+          "No, recipient details are mandatory above ₹ 500",
+          "Yes, under Rule 54(4A), a multiplex must issue an electronic ticket (deemed tax invoice) where recipient details are optional",
+          "Only for single-screen theatres",
+          "No, e-ticket is not a tax invoice"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 54(4A), a registered person supplying services by way of admission to exhibition of cinematograph films in multiplex screens is required to issue an electronic ticket (deemed tax invoice), and details of the recipient are optional."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S1_MEDIUM",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Continuous Supply of Goods/Services (Sec 31(4)-(5)), Exhibition Goods Abroad (Circular 108/27/2019) & Sale-or-Return Delivery Challan",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Global Pipe, Infra &amp; Export Corp</strong> executes five supply contracts during FY 2026-27:</p><ol><li>Supplies natural gas continuously via pipeline; monthly statements of account are issued on the 5th of every succeeding month, though payment arrives on the 15th.</li><li>Provides ongoing IT retainership services where the contract has NO fixed due date for payment; services for January 2027 are paid for on 10th February 2027.</li><li>Constructs a commercial tower with a 30% milestone linked to completion of RCC roof slab; the RCC slab is completed on 20th August 2026 and payment arrives on 5th September 2026.</li><li>Sends 100 units of exhibition jewellery out of India on 1st April 2026 (non-Schedule I) on a delivery challan; 60 units are sold abroad on 15th July 2026, 25 units are brought back on 10th September 2026, and 15 units remain unsold abroad on 1st October 2026.</li><li>Sends 10 paintings (artist registered in Delhi) on approval to a Mumbai art gallery on a delivery challan (no CTP registration in Mumbai).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_MEDIUM_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), by when must the tax invoice for natural gas supplied in a month be issued under Section 31(4)?",
+        "options": [
+          "On or before 15th of succeeding month (payment date)",
+          "Before or at the time each successive statement of accounts is issued (5th of succeeding month)",
+          "Within 30 days of month-end",
+          "At the end of each quarter"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(4), in continuous supply of goods involving successive statements of accounts, the invoice must be issued before or at the time each such statement is issued (5th of succeeding month)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_MEDIUM_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), by when must the IT retainership invoice be issued when the contract specifies no due date?",
+        "options": [
+          "Within 30 days of 31st January 2027",
+          "Before or at the time the supplier receives payment (on or before 10th February 2027)",
+          "On 31st March 2027",
+          "Within 45 days of January 2027"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(5)(b), in continuous supply of services where the due date is not ascertainable from the contract, the invoice must be issued before or at the time when the supplier receives payment."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_MEDIUM_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), by when must the 30% RCC milestone invoice be issued under Section 31(5)(c)?",
+        "options": [
+          "On or before 5th September 2026 (payment date)",
+          "On or before 20th August 2026 (date of completion of the linked event)",
+          "Within 30 days of 20th August 2026",
+          "Only on final handover of the tower"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(5)(c), where payment is linked to completion of an event, the invoice must be issued on or before the date of completion of that event (20th August 2026)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_MEDIUM_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), under Circular No. 108/27/2019-GST, for which units and on which dates must tax invoices be issued?",
+        "options": [
+          "100 units on 1st April 2026",
+          "60 units on 15th July 2026 (sold abroad); 15 units on 1st October 2026 (expiry of 6 months); 0 invoice for 25 units brought back",
+          "85 units on 1st October 2026",
+          "75 units on 15th July 2026"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 108/27/2019-GST, sending specified goods abroad for exhibition is not a supply at removal (move on Delivery Challan). Tax invoice is issued on the date of sale for 60 units (15th July), NO invoice for 25 units brought back within 6 months, and tax invoice on expiry of 6 months (1st Oct) for the 15 unsold units."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_MEDIUM_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), per Circular No. 22/22/2017-GST, is the Delhi artist required to register as a CTP in Mumbai before sending artworks on approval?",
+        "options": [
+          "Yes, compulsory CTP registration in Mumbai",
+          "No, artworks may be moved inter-State on a delivery challan (+ e-way bill if applicable) and invoice issued at actual supply",
+          "Yes, unless value is below ₹ 50,000",
+          "Only if sold to a museum"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 22/22/2017-GST (and Circular 10/10/2017-GST for jewellery), artists/suppliers can move artworks/goods on approval inter-State on a delivery challan (+ e-way bill) and issue the tax invoice at the time of actual supply without prior CTP registration."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S2_MEDIUM",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "E-Invoicing Traps: SEZ Unit vs SEZ Developer, Entity-Wide Exemption (Cir 186), Sec 9(3) vs 9(4), TDS-Only Buyers (Cir 198) & IRN Cancellation",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Maharaja Conglomerate Ltd.</strong> (PAN-wide preceding FY turnover ₹ 18 crore) operates multiple verticals and evaluates e-invoicing rules in FY 2026-27:</p><ol><li>Operates an <strong>SEZ Unit</strong> (turnover ₹ 12 crore) and a <strong>DTA Unit</strong> (turnover ₹ 2.5 crore) in Gujarat, plus an <strong>SEZ Developer</strong> company (turnover ₹ 9 crore).</li><li><strong>Sharma &amp; Associates</strong> (an advocate firm with preceding FY turnover ₹ 6.2 crore) supplies legal services (taxable under Sec 9(3) RCM) to a GST-registered company.</li><li><strong>Maharaja NBFC</strong> (a notified NBFC with ₹ 40 crore turnover) also sells ₹ 15 lakh of repossessed gold/bullion to a registered jeweller.</li><li>The DTA Unit supplies machinery worth ₹ 10 lakh to a <strong>State Government Department</strong> registered <em>solely</em> for deducting TDS under Section 51.</li><li>The DTA Unit generates an IRN for an invoice and auto-generates an active e-way bill; 4 hours later, it tries to cancel the IRN on the IRP due to a quantity error.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_MEDIUM_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), which of Maharaja's entities must issue e-invoices?",
+        "options": [
+          "Only SEZ Unit and SEZ Developer",
+          "DTA Unit (PAN turnover > ₹ 5 Cr) and SEZ Developer; SEZ Unit is exempt",
+          "None, because DTA turnover is only ₹ 2.5 crore",
+          "All three entities"
+        ],
+        "answer": 1,
+        "explanation": "E-invoicing threshold (₹ 5 Cr) is PAN-based, so the DTA Unit (even at ₹ 2.5 Cr) must issue e-invoices. Exemption applies ONLY to SEZ Units, NOT to SEZ Developers."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_MEDIUM_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), must Sharma & Associates (turnover ₹ 6.2 crore) generate an e-invoice for its legal services taxable under Section 9(3) RCM?",
+        "options": [
+          "No, RCM supplies are exempt from e-invoicing",
+          "Yes, e-invoicing applies to B2B supplies made by a notified person even when tax is payable by recipient u/s 9(3)",
+          "Only if the recipient's turnover exceeds ₹ 5 crore",
+          "No, advocates are in the exempted entity list"
+        ],
+        "answer": 1,
+        "explanation": "Where a notified person (> ₹ 5 Cr) issues an invoice for outward supplies taxable under Section 9(3) RCM, e-invoicing IS applicable (unlike Sec 9(4) inward RCM from unregistered suppliers or import of services)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_MEDIUM_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), must Maharaja NBFC generate an e-invoice for selling ₹ 15 lakh of repossessed gold/bullion?",
+        "options": [
+          "Yes, exemption covers only financial services, not goods",
+          "No, per Circular No. 186/18/2022-GST, the e-invoicing exemption for banks/insurers/NBFCs applies to the entity as a whole across all supplies",
+          "Yes, because bullion is a high-value good",
+          "Only if sold inter-State"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 186/18/2022-GST dated 27.12.2022, exemption from e-invoicing for banks/FIs/NBFCs/insurers is for the entity as a whole and is not restricted by the nature of supply."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_MEDIUM_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), is e-invoicing required for the DTA Unit's supply to a Government Department registered solely for Section 51 TDS?",
+        "options": [
+          "No, TDS-only Government departments are treated as unregistered",
+          "Yes, per Circular No. 198/10/2023-GST, Sec 51 TDS registrants are 'registered persons' u/s 2(94), so e-invoicing is mandatory",
+          "No, because Government departments are exempt from e-invoicing",
+          "Only if contract exceeds ₹ 50 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 198/10/2023-GST dated 17.07.2023, Government departments/PSUs registered solely for Sec 51 TDS are 'registered persons' u/s 2(94); hence notified suppliers must issue e-invoices to them."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_MEDIUM_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), can the DTA Unit cancel the IRN on the IRP 4 hours later while the connected e-way bill is active?",
+        "options": [
+          "Yes, within 24 hours without restriction",
+          "No, cancellation of IRN is not permitted if the connected e-way bill is active or verified in transit",
+          "Yes, IRN can be amended directly on IRP",
+          "Only after 72 hours"
+        ],
+        "answer": 1,
+        "explanation": "Although IRN cancellation on IRP is allowed within 24 hours, it is NOT permitted if the connected e-way bill is active or verified by an officer during transit. Amendments to uploaded invoices are done only on GST portal (GSTR-1), not on IRP."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S3_MEDIUM",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Dynamic QR Code Nuances (Circulars 146, 156 & 165): UIN Buyers, Pre-Paid, UPI Intent, Foreign Buyer (POS India), Order ID & Part-Payment",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>MegaMart Retail &amp; Cloud Corp</strong> (preceding FY aggregate turnover ₹ 650 crore) examines five Dynamic QR Code compliance cases during FY 2026-27:</p><ol><li>Supplies office furniture worth ₹ 1,20,000 to the <strong>Embassy of Japan</strong> (holding a valid UIN).</li><li>Receives full advance payment via credit card before issuing a retail invoice (pre-paid invoice) and mentions the transaction ID, date, time, and mode on the invoice.</li><li>Provides consulting services to a <strong>UK-based client</strong> where the Place of Supply is in India (non-export) and payment is received in GBP (convertible forex).</li><li>At a busy retail counter, collects payment via Dynamic QR display BEFORE the ERP generates the invoice number, linking a unique Order ID to both the QR display and the final invoice.</li><li>Receives ₹ 4,000 via a gift voucher/advance before generating the Dynamic QR Code for a ₹ 15,000 invoice.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_MEDIUM_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), does the invoice issued to the Embassy of Japan (UIN holder) require a Dynamic QR Code?",
+        "options": [
+          "No, because UIN holders are B2B registered persons",
+          "Yes, because a UIN holder is NOT a 'registered person' u/s 2(94), so the supply is treated as B2C",
+          "No, embassies are exempt from all GST invoice rules",
+          "Only if value exceeds ₹ 5 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 2(94), a person having a UIN is NOT a 'registered person'. Therefore, an invoice issued to a UIN holder is treated as a B2C invoice and requires a Dynamic QR Code (if turnover > ₹ 500 Cr)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_MEDIUM_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), is the pre-paid invoice with cross-reference of payment compliant without printing a Dynamic QR Code?",
+        "options": [
+          "No, Dynamic QR Code must still be printed",
+          "Yes, under Case-III of CBIC Circulars, pre-paid invoices carrying cross-reference of payment are deemed compliant",
+          "Only if paid in cash",
+          "Only if value is below ₹ 50,000"
+        ],
+        "answer": 1,
+        "explanation": "Per CBIC Circular No. 146/02/2021-GST (Case-III), for pre-paid invoices where payment is received before invoice issuance, providing cross-reference of payment on the invoice is deemed compliant with Dynamic QR Code requirements."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_MEDIUM_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), is Dynamic QR Code required on the invoice to the UK client (POS in India, paid in convertible forex)?",
+        "options": [
+          "Yes, because it is not an export of service",
+          "No, under Case-V, Dynamic QR Code is not required as a foreign recipient cannot use Indian UPI/QR payment systems",
+          "Yes, unless value exceeds ₹ 50,000",
+          "Only if paid in INR"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 156/12/2021-GST (Case-V), where an invoice is issued to a recipient outside India for services with POS in India and payment is received in convertible forex (or RBI-permitted INR), Dynamic QR Code is not required."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_MEDIUM_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), is using a unique Order ID instead of the invoice number in the counter-displayed Dynamic QR Code compliant?",
+        "options": [
+          "No, invoice number is strictly mandatory inside the QR code",
+          "Yes, under Case-VI, unique Order ID/sales reference linked to the invoice in the system and cross-referenced on the invoice is compliant",
+          "Only if Order ID is 16 characters",
+          "No, retail counters are exempt from Dynamic QR"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 156/12/2021-GST (Case-VI), in over-the-counter retail sales where payment precedes invoice generation, a unique Order ID linked to the invoice and cross-referenced on the invoice satisfies Dynamic QR Code compliance."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_MEDIUM_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), for what amount should the Dynamic QR Code be generated after the ₹ 4,000 voucher adjustment?",
+        "options": [
+          "₹ 15,000 total invoice value",
+          "₹ 11,000 (remaining amount payable), while showing total ₹ 15,000 and cross-reference of ₹ 4,000 on the invoice",
+          "₹ 4,000 only",
+          "Dynamic QR Code is waived for part-payments"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 165/21/2021-GST (Case-VII), when part-payment/advance/voucher adjustment is already received before Dynamic QR generation, the QR code may provide only the remaining payable amount (₹ 11,000), with total value and part-payment details shown on the invoice."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S4_MEDIUM",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Consolidated Revised Tax Invoices (CRTI) & Mandatory 'ITC Not Admissible' Legend (Sec 74/129/130)",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Ravi Textiles</strong> (registered in Jaipur, Rajasthan) applied for GST registration on 5th June 2026 (effective from 5th June 2026) and received its registration certificate on <strong>25th June 2026</strong>. During 5th June to 25th June 2026, it made the following taxable supplies:</p><ol><li>Supplies to 12 unregistered customers in Uttar Pradesh, each valued between ₹ 15,000 and ₹ 40,000.</li><li>Supply of furnishing fabric worth ₹ 3,20,000 to an unregistered event management firm in Madhya Pradesh.</li><li>Multiple intra-State supplies to unregistered customers in Rajasthan, including one supply of ₹ 4,50,000 to an unregistered interior decorator.</li><li>Supply of ₹ 1,50,000 to a GST-registered garment exporter in Delhi.</li><li>Separately, a supplier issues an invoice/debit note in pursuance of tax payable under Section 74 (or Section 129/130).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_MEDIUM_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), how can Ravi Textiles issue Revised Tax Invoices for the 12 UP unregistered customers (each ≤ ₹ 40,000) by 25th July 2026?",
+        "options": [
+          "Must issue 12 separate recipient-wise revised invoices",
+          "May issue one State-wise Consolidated Revised Tax Invoice for all 12 UP customers",
+          "Can club UP and MP together in one national consolidated invoice",
+          "No revised invoice needed for B2C"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 53(2) proviso, for inter-State B2C taxable supplies where value does NOT exceed ₹ 2,50,000, a State-wise Consolidated Revised Tax Invoice may be issued separately for all unregistered recipients in each State."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_MEDIUM_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), can Ravi Textiles include the ₹ 3,20,000 MP unregistered supply in a State-wise consolidated revised invoice?",
+        "options": [
+          "Yes, because MP is a neighbouring State",
+          "No, because inter-State B2C supply exceeds ₹ 2,50,000; a separate recipient-wise revised invoice must be issued",
+          "Yes, if MP buyer does not demand it",
+          "No, because threshold is ₹ 50,000"
+        ],
+        "answer": 1,
+        "explanation": "For inter-State B2C supplies exceeding ₹ 2,50,000, a Consolidated Revised Tax Invoice is NOT permitted; a separate recipient-wise revised tax invoice must be issued."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_MEDIUM_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), can the ₹ 4,50,000 intra-State B2C supply in Rajasthan be included in a single consolidated revised invoice for Rajasthan?",
+        "options": [
+          "No, because value exceeds ₹ 2,50,000",
+          "Yes, for ALL intra-State B2C supplies, a single consolidated revised invoice can be issued irrespective of value",
+          "No, because threshold is ₹ 50,000",
+          "Only if paid in cash"
+        ],
+        "answer": 1,
+        "explanation": "For intra-State B2C taxable supplies, a Consolidated Revised Tax Invoice may be issued irrespective of the transaction amount (the ₹ 2,50,000 cap applies only to inter-State B2C)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_MEDIUM_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), how must the ₹ 1,50,000 supply to the Delhi GST-registered exporter be documented?",
+        "options": [
+          "Included in Delhi State-wise consolidated revised invoice",
+          "Separate B2B Revised Tax Invoice showing recipient's GSTIN (so recipient can claim ITC)",
+          "Bill of Supply",
+          "Delivery Challan"
+        ],
+        "answer": 1,
+        "explanation": "Consolidated Revised Tax Invoices apply ONLY to unregistered recipients (B2C). For registered recipients (B2B), individual Revised Tax Invoices with recipient's GSTIN must be issued."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_MEDIUM_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), what mandatory words must appear prominently on an invoice/debit note issued pursuant to tax payable u/s 74, 129, or 130?",
+        "options": [
+          "'PROVISIONAL INVOICE'",
+          "'INPUT TAX CREDIT NOT ADMISSIBLE'",
+          "'REVERSE CHARGE APPLICABLE'",
+          "'COMPOSITION TAXABLE PERSON'"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 53(3), any invoice or debit note issued in pursuance of any tax payable in accordance with Section 74, Section 129, or Section 130 shall prominently contain the words 'INPUT TAX CREDIT NOT ADMISSIBLE'."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S5_MEDIUM",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Credit Notes & Time-Expired Medicines (Sec 34 & Circular 72/46/2018-GST)",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>MedLife Pharma Ltd.</strong> (manufacturer) sold medicines on <strong>1st July 2025</strong> to <strong>City Chemist</strong> (registered regular dealer) and <strong>Rural Medicals</strong> (composition dealer). Assume MedLife files its FY 2025-26 Annual Return on <strong>31st December 2026</strong>. Examine the following return/adjustment events:</p><ol><li>City Chemist returns expired medicines on <strong>20th September 2026</strong> under the Credit Note option (moving goods on a delivery challan).</li><li>City Chemist returns another batch of expired medicines on <strong>10th January 2027</strong>.</li><li>Rural Medicals (composition dealer) returns expired medicines on <strong>10th January 2027</strong> treating the return as a fresh supply.</li><li>An unregistered retail shop returns expired medicines to MedLife without charging GST.</li><li>MedLife sells a consignment of tablets to an unregistered consumer Meena for ₹ 10,000 + ₹ 1,200 GST; later reduces price by ₹ 1,000 + ₹ 120 GST via Credit Note WITHOUT refunding ₹ 120 to Meena.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_MEDIUM_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), can MedLife adjust its output tax liability on the Credit Note issued for the 20th September 2026 return?",
+        "options": [
+          "No, because 1 year from July 2025 has passed",
+          "Yes, declared before 30th November 2026, provided City Chemist has either not availed ITC or reversed the ITC availed",
+          "Yes, unconditionally without checking City Chemist's ITC",
+          "No, Credit Notes cannot be issued for expired medicines"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 72/46/2018-GST and Section 34(2), 20th Sept 2026 is before the 30th Nov 2026 deadline (earlier than 31st Dec Annual Return). MedLife can upload the CN and adjust tax liability provided City Chemist reverses/has not availed ITC."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_MEDIUM_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), for the 10th January 2027 return, what happens if MedLife issues a Credit Note vs. City Chemist treating it as a fresh supply?",
+        "options": [
+          "MedLife can adjust tax liability on the Credit Note up to 31st March 2027",
+          "Time limit (30th Nov 2026) has lapsed so MedLife CANNOT adjust tax (no portal upload needed); ideally City Chemist should issue a tax invoice treating it as a fresh supply so MedLife can claim ITC",
+          "City Chemist cannot issue a tax invoice for expired goods",
+          "MedLife must issue a Refund Voucher"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 72/46/2018-GST, after 30th Nov 2026, a CN cannot adjust tax liability and need not be uploaded on portal. Ideally, City Chemist (registered) issues a tax invoice treating it as a fresh supply (at original invoice value), enabling MedLife to avail ITC u/s 16."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_MEDIUM_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), what document does Rural Medicals (composition dealer) issue when treating the return as a fresh supply, and can MedLife claim ITC?",
+        "options": [
+          "Tax invoice; MedLife gets full ITC",
+          "Bill of Supply paying composition tax; NO ITC is available to MedLife",
+          "Delivery Challan; MedLife gets 1% ITC",
+          "Credit Note; MedLife adjusts output tax"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 72/46/2018-GST, a composition supplier returning time-expired goods as a fresh supply issues a Bill of Supply and pays composition tax, and no ITC is available to the recipient (MedLife)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_MEDIUM_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), how does an unregistered retail shop return expired medicines under the fresh-supply option?",
+        "options": [
+          "Must register under GST first",
+          "May return by issuing any commercial document without charging any tax",
+          "Must issue a GST Tax Invoice",
+          "Cannot return expired goods"
+        ],
+        "answer": 1,
+        "explanation": "An unregistered person returning time-expired goods may return them by issuing any commercial document without charging any tax."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_MEDIUM_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), can MedLife reduce its output tax liability by ₹ 120 without refunding ₹ 120 to unregistered consumer Meena?",
+        "options": [
+          "Yes, Section 34 allows unconditional reduction for B2C",
+          "No, under proviso (ii) to Section 34(2), no tax reduction is permitted if the incidence of tax has been passed on to any other person",
+          "Yes, if Meena signs a consent letter",
+          "Only 50% can be reduced"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Section 34(2), no reduction in output tax liability is permitted if the incidence of tax on such supply has been passed on to any other person (i.e., unless ₹ 120 is refunded/not collected from Meena)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S6_MEDIUM",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Delivery Challan (Rule 55), Jewellery Approval (Cir 10/10/2017), Rule 54(1)/(1A) ISD Transfer & Sec 9(4) Real Estate RCM",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Surya Builders &amp; Jewellers Group</strong> examines five specialized document rules during FY 2026-27:</p><ol><li><strong>Surya Jewellers</strong> (registered in Jaipur) carries gold jewellery worth ₹ 15,00,000 to Udaipur (same State) and Ahmedabad (another State) for customer approval without confirmed buyers.</li><li><strong>Surya Infra (a real estate promoter)</strong> purchases cement worth ₹ 4,00,000 from an unregistered dealer and capital goods worth ₹ 6,00,000 from an unregistered vendor, attracting RCM under Section 9(4).</li><li><strong>Surya Builders</strong> receives common advocate legal services (attracting RCM) at its Mumbai regular unit and transfers the credit to its Mumbai ISD (same PAN and State code) under Rule 54(1A).</li><li><strong>Surya Engineering</strong> dispatches a damaged weaving machine to a service centre in Pune for repair (not a supply).</li><li><strong>Surya Gas</strong> sends empty cylinders for refilling and later returns repaired moulds on a delivery challan; checks how many copies of a Delivery Challan are prepared.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_MEDIUM_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), per Circular No. 10/10/2017-GST, how should Surya Jewellers move the jewellery on approval and when is the tax invoice issued?",
+        "options": [
+          "Issue tax invoice at Jaipur before departure",
+          "Move on a Delivery Challan (+ e-way bill if applicable), carry invoice book, and issue tax invoice only when supply fructifies at delivery",
+          "Must take CTP registration in Gujarat first",
+          "Move on a Bill of Supply"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 10/10/2017-GST, goods taken for supply on approval within or outside the State can move on a Delivery Challan (+ e-way bill wherever applicable) and the invoice is issued when the supply fructifies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_MEDIUM_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), what invoicing/voucher obligations arise on Surya Infra for unregistered cement and capital goods u/s 9(4)?",
+        "options": [
+          "No self-invoice needed for Sec 9(4)",
+          "Must issue self-invoice u/s 31(3)(f) within 30 days of receipt (Rule 47A) and Payment Voucher u/s 31(3)(g) at payment",
+          "Only Payment Voucher is required",
+          "Only e-invoice is required"
+        ],
+        "answer": 1,
+        "explanation": "Section 31(3)(f) and (g) r/w Rule 47A apply to BOTH Section 9(3) and Section 9(4) RCM supplies received from unregistered suppliers: self-invoice within 30 days of receipt + payment voucher at payment."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_MEDIUM_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), what taxable value must Mumbai regular unit mention on the Rule 54(1A) transfer invoice to Mumbai ISD?",
+        "options": [
+          "Open market value of distribution",
+          "Same as the value of the common services",
+          "10% of the service value",
+          "Zero taxable value"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 54(1A), the taxable value in the invoice issued by the regular unit (same PAN & State code) to transfer common-service credit to the ISD shall be the same as the value of the common services."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_MEDIUM_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), why is a Delivery Challan (and NOT a tax invoice) used for sending the damaged machine for repair?",
+        "options": [
+          "Because repair of capital goods is exempt",
+          "Because it is a transportation of goods for reasons other than by way of supply under Rule 55(1)(c)",
+          "Because value is below ₹ 50,000",
+          "Because Pune is in the same State"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 55(1)(c), transportation of goods for reasons other than by way of supply (such as repair, testing, exhibition display) is accompanied by a Delivery Challan."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_MEDIUM_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), in how many copies is a Delivery Challan prepared under Rule 55?",
+        "options": [
+          "Duplicate",
+          "Triplicate (Original for consignee, Duplicate for transporter, Triplicate for consigner)",
+          "Single copy",
+          "Quadruplicate"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 55(2), the Delivery Challan shall be prepared in TRIPLICATE: Original for consignee, Duplicate for transporter, and Triplicate for consigner."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S7_MEDIUM",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Rule 46 Particulars: ECO / OIDAR / Online Money Gaming Unregistered Recipient, B2C < ₹ 50,000 & HSN 6-Digit Rule",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>NexGen Digital &amp; Retail Ltd.</strong> (preceding FY aggregate turnover ₹ 8.5 crore) reviews five Rule 46 invoice-content rules during FY 2026-27:</p><ol><li>Sells online money gaming (₹ 1,200) to an unregistered player in Bihar without capturing his street address.</li><li>An OIDAR supplier (turnover ₹ 9 crore) provides cloud storage (₹ 2,500) to an unregistered student in Kerala.</li><li>NexGen sells a smartphone worth ₹ 28,000 (< ₹ 50,000) to an unregistered walk-in customer who specifically requests his name and address on the invoice.</li><li>NexGen issues B2C retail invoices for electronics and checks whether 4-digit or 6-digit HSN is mandatory.</li><li>NexGen's ERP generates digital tax invoices authenticated under the Information Technology Act, 2000 (digital signature) and asks if a wet-ink signature is also needed.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_MEDIUM_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), what recipient detail MUST the tax invoice contain for online money gaming supplied to an unregistered player regardless of ₹ 1,200 value?",
+        "options": [
+          "Full street address and PIN code",
+          "Name of the State of the recipient (deemed to be the address on record)",
+          "No state or address needed below ₹ 50,000",
+          "Aadhaar number of the player"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 46 proviso, in cases of online money gaming, taxable service via ECO, or OIDAR services to an unregistered recipient, irrespective of value, the tax invoice MUST contain the name of the State of the recipient, which is deemed to be the address on record."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_MEDIUM_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), does the same Rule 46 'State name' rule apply to OIDAR services of ₹ 2,500 to the unregistered Kerala student?",
+        "options": [
+          "No, only above ₹ 50,000",
+          "Yes, Kerala (name of State) is mandatory irrespective of value",
+          "Only if student requests it",
+          "No, OIDAR is exempt from Rule 46"
+        ],
+        "answer": 1,
+        "explanation": "The Rule 46 proviso applies identically to OIDAR services, ECO services, and online money gaming supplied to unregistered recipients irrespective of value."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_MEDIUM_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), must NexGen record the customer's name and address on the ₹ 28,000 smartphone invoice when requested?",
+        "options": [
+          "No, barred below ₹ 50,000",
+          "Yes, if the unregistered recipient (< ₹ 50,000) requests those details, they are recorded on the tax invoice",
+          "Only State code is recorded",
+          "Only if paid by cheque"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 46, where value is less than ₹ 50,000 and the recipient is unregistered, the recipient may still request his name, address, delivery address, and State/code to be recorded on the tax invoice."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_MEDIUM_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), since NexGen's preceding FY turnover is ₹ 8.5 crore (> ₹ 5 crore), how many HSN digits are mandatory on its B2C invoices?",
+        "options": [
+          "Optional (0 digits)",
+          "4 digits",
+          "6 digits for BOTH B2B and B2C supplies",
+          "8 digits"
+        ],
+        "answer": 2,
+        "explanation": "Under Notification No. 12/2017-CT, where preceding FY aggregate turnover exceeds ₹ 5 crore, 6-digit HSN code is mandatory for BOTH B2B and B2C supplies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_MEDIUM_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), is a physical/digital signature of the supplier required on an electronic invoice issued in accordance with the IT Act, 2000?",
+        "options": [
+          "Yes, physical signature is always mandatory",
+          "No, signature/digital signature is NOT required for electronic invoices issued in accordance with the IT Act, 2000",
+          "Only for invoices above ₹ 50,000",
+          "Only for inter-State invoices"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 46 (and Rule 49 for Bill of Supply / Rule 54 for bank statements & tickets), signature or digital signature is not required in case of electronic documents issued in accordance with the IT Act, 2000."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S8_MEDIUM",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Section 31(3)(c) Bill of Supply, Non-Taxable Supply Documents, Composition Declaration & Rule 46A",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Patel &amp; Sons Traders</strong> (a composition manufacturer under Section 10) and its peer businesses deal with five Bill of Supply &amp; non-taxable document situations during FY 2026-27:</p><ol><li>Patel &amp; Sons sells manufactured snacks to a registered wholesaler and issues a Bill of Supply; the wholesaler demands a Tax Invoice to claim ITC.</li><li>A petrol pump (registered for lubricants) sells petrol (non-taxable under GST) and issues a standard cash memo/bill under State VAT/local law.</li><li>A registered bookshop (exclusively selling GST-exempt printed books) makes 80 cash sales of ₹ 120 each (< ₹ 200) to unregistered students who do not want a bill.</li><li>A regular taxpayer supplies taxable stationery (₹ 1,000) and exempt books (₹ 500) to a GST-registered school and wants to issue a single 'Invoice-cum-bill of supply' under Rule 46A.</li><li>Patel &amp; Sons (composition dealer) checks whether 'taxable value' and 'rate of tax' are shown on its Bill of Supply.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_MEDIUM_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), can Patel & Sons (composition dealer) issue a Tax Invoice to the wholesaler?",
+        "options": [
+          "Yes, if the wholesaler pays 1% extra",
+          "No, u/s 31(3)(c), a composition taxpayer MUST issue a Bill of Supply and cannot collect tax or pass on ITC",
+          "Yes, for B2B sales above ₹ 50,000",
+          "Only with Commissioner's approval"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(3)(c) r/w Rule 49, a composition taxpayer shall issue a Bill of Supply instead of a Tax Invoice, cannot collect tax, and must display 'composition taxable person, not eligible to collect tax on supplies' at the top."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_MEDIUM_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), how is the State VAT/local bill issued for non-taxable petrol treated under Rule 49?",
+        "options": [
+          "Invalid under GST",
+          "Treated as a Bill of Supply for the purposes of the CGST Act",
+          "Treated as a Tax Invoice",
+          "Treated as a Delivery Challan"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso/note to Rule 49, any tax invoice or similar document issued under any other Act in respect of any non-taxable supply shall be treated as a Bill of Supply for the purposes of the CGST Act."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_MEDIUM_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), can the bookshop issue a Consolidated Bill of Supply at day-end for the 80 sales below ₹ 200 each?",
+        "options": [
+          "No, consolidated < ₹ 200 rule applies only to Tax Invoices",
+          "Yes, under the proviso to Section 31(3)(c), the < ₹ 200 consolidated day-end option applies equally to Bill of Supply",
+          "Only if value is below ₹ 100",
+          "No, books require individual bills"
+        ],
+        "answer": 1,
+        "explanation": "Proviso to Section 31(3)(c) explicitly extends the < ₹ 200 consolidated day-end relaxation (unregistered recipient not requiring bill) to Bills of Supply as well."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_MEDIUM_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), can the regular taxpayer use Rule 46A 'Invoice-cum-bill of supply' for a supply to a GST-REGISTERED school?",
+        "options": [
+          "Yes, Rule 46A applies to both B2B and B2C",
+          "No, Rule 46A 'Invoice-cum-bill of supply' applies ONLY when supplying to an UNREGISTERED person",
+          "Yes, if total bill is below ₹ 50,000",
+          "Only for services"
+        ],
+        "answer": 1,
+        "explanation": "Rule 46A expressly permits a single 'invoice-cum-bill of supply' ONLY where a registered person supplies taxable as well as exempted goods/services to an UNREGISTERED person."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_MEDIUM_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), what value and tax details appear on Patel & Sons' Bill of Supply under Rule 49?",
+        "options": [
+          "Taxable value + 1% GST rate + tax amount",
+          "Value of supply (not taxable value) taking into account discount/abatement; NO rate or amount of tax",
+          "Only HSN code without value",
+          "IRN and Dynamic QR Code"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 49, a Bill of Supply mentions the 'value of supply' (after discount/abatement) and does NOT contain rate of tax or amount of tax."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S9_MEDIUM",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Debit Notes (Sec 34(3)-(4)), Credit Notes (Sec 34(1)-(2)) & Unauthorised Tax Collection (Sec 32 & 33)",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Anand Steels &amp; Electronics</strong> (registered in Pune) faces five billing and adjustment issues during FY 2026-27:</p><ol><li>Supplied 500 bags of cement but actually delivered 520 bags (20 bags excess) and wants to recover the price of 20 extra bags.</li><li>Received a customer request for extra customization worth ₹ 2,00,000 after the original machinery invoice was issued.</li><li>Supplied 50 TVs; 5 TVs had minor defects, so instead of taking returns, Anand grants a ₹ 50,000 + GST price reduction as goodwill.</li><li>A registered buyer who availed ITC on the original invoice refuses to reverse proportionate ITC when Anand issues a Credit Note.</li><li>Anand's retail outlet sells a mixer for ₹ 11,800 all-inclusive without showing GST separately on the cash memo.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S9_MEDIUM_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), how should Anand Steels regularise the 20 excess bags delivered?",
+        "options": [
+          "Issue a Credit Note",
+          "Issue a Debit Note / supplementary invoice u/s 34(3) for the 20 extra bags plus GST",
+          "Issue a Delivery Challan only",
+          "Adjust silently in next year's GSTR-9"
+        ],
+        "answer": 1,
+        "explanation": "Where actual quantity delivered exceeds the invoiced quantity (taxable value/tax in original invoice is less than payable), the supplier issues a Debit Note u/s 34(3) for the shortfall."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S9_MEDIUM_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), how is the ₹ 2,00,000 post-invoice customization consideration documented?",
+        "options": [
+          "Credit Note",
+          "Debit Note u/s 34(3) for ₹ 2,00,000 + GST",
+          "Payment Voucher",
+          "Bill of Supply"
+        ],
+        "answer": 1,
+        "explanation": "Additional consideration enhancing the value of an already-invoiced supply is documented by issuing a Debit Note u/s 34(3) (which is treated like a tax invoice for returns and ITC)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S9_MEDIUM_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), can Anand issue a GST Credit Note for the ₹ 50,000 + GST price reduction on the 5 defective TVs without physical return?",
+        "options": [
+          "No, goods must be physically returned for a Credit Note",
+          "Yes, Section 34(1) covers goods/services found to be 'deficient' even without physical return",
+          "Only a commercial credit note without GST is allowed",
+          "No, only a Debit Note can be issued"
+        ],
+        "answer": 1,
+        "explanation": "Section 34(1) expressly covers cases where goods or services supplied are found to be deficient (even when retained by the buyer at a reduced price)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S9_MEDIUM_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), can Anand reduce its output tax liability if the registered buyer has NOT reversed the proportionate ITC?",
+        "options": [
+          "Yes, supplier's adjustment is independent of buyer's ITC",
+          "No, under proviso (i) to Section 34(2), no output tax reduction is permitted unless the registered recipient reverses attributable ITC",
+          "Yes, up to 50%",
+          "Only if buyer is in another State"
+        ],
+        "answer": 1,
+        "explanation": "Under proviso (i) to Section 34(2), no reduction in output tax liability of the supplier is permitted if the ITC attributable to such credit note, if availed, has not been reversed by the registered recipient."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S9_MEDIUM_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), why is the ₹ 11,800 all-inclusive cash memo non-compliant?",
+        "options": [
+          "Violates Section 32",
+          "Violates Section 33, which mandates prominently indicating the tax amount forming part of the price on all tax invoices/assessment documents",
+          "Violates Rule 55",
+          "It is fully compliant below ₹ 50,000"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 33, the amount of tax forming part of the price must be prominently and separately indicated on the tax invoice and other documents."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S10_MEDIUM",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Section 31A Digital Payment, Rule 54(1) ISD Invoice, Rule 46 Export Endorsement & Rule 47A RCM Self-Invoice",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Horizon National Corp</strong> (turnover ₹ 55 crore) reviews five compliance rules during FY 2026-27:</p><ol><li>Checks the statutory provision empowering the Government to mandate prescribed electronic payment modes for specified registered persons (Section 31A).</li><li>Its ISD (an office of a banking company) distributes common credit and issues an ISD invoice without a serial number.</li><li>Its DTA unit exports software to the US on payment of IGST and needs the exact Rule 46 endorsement text.</li><li>Its DTA unit receives sponsorship services from an unregistered sports club on 5th November 2026 (invoice/self-invoice date) and pays the club on 20th December 2026.</li><li>Checks whether an ISD must issue e-invoices under Rule 48(4) when distributing credit above ₹ 5 crore.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S10_MEDIUM_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), what does Section 31A empower the Government to prescribe?",
+        "options": [
+          "Mandatory e-invoicing above ₹ 5 crore",
+          "A class of registered persons who must provide prescribed modes of electronic payment to recipients and give them the option to pay accordingly",
+          "Mandatory cash payment above ₹ 10,000",
+          "Dynamic QR Code on B2B invoices"
+        ],
+        "answer": 1,
+        "explanation": "Section 31A ('Facility of digital payment to recipient') empowers the Government to prescribe a class of registered persons who shall provide prescribed modes of electronic payment to recipients."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S10_MEDIUM_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), is the banking company's ISD invoice valid without a serial number under Rule 54(1)?",
+        "options": [
+          "No, serial number is mandatory on all ISD invoices",
+          "Yes, under the proviso to Rule 54(1), where the ISD is a banking company/FI/NBFC, any document in lieu thereof need not be serially numbered",
+          "Only if credit distributed is below ₹ 1 lakh",
+          "Only for same-State branches"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Rule 54(1), where the ISD is an office of a banking company or financial institution (including NBFC), a tax invoice includes any document in lieu thereof, whether or not serially numbered."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S10_MEDIUM_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), which endorsement must appear on the software export invoice on payment of IGST under Rule 46 third proviso?",
+        "options": [
+          "'SUPPLY MEANT FOR EXPORT... UNDER BOND OR LUT WITHOUT PAYMENT OF IGST'",
+          "'SUPPLY MEANT FOR EXPORT/ SUPPLY TO SEZ UNIT/SEZ DEVELOPER FOR AUTHORISED OPERATIONS ON PAYMENT OF INTEGRATED TAX'",
+          "'TAX PAYABLE ON REVERSE CHARGE BASIS'",
+          "'INPUT TAX CREDIT NOT ADMISSIBLE'"
+        ],
+        "answer": 1,
+        "explanation": "When exporting on payment of IGST, the third proviso to Rule 46 requires the endorsement: 'SUPPLY MEANT FOR EXPORT/ SUPPLY TO SEZ UNIT/SEZ DEVELOPER FOR AUTHORISED OPERATIONS ON PAYMENT OF INTEGRATED TAX'."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S10_MEDIUM_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), by what date must the DTA unit issue the self-invoice (Rule 47A) and the Payment Voucher (Rule 52) for sponsorship received on 5th Nov and paid on 20th Dec?",
+        "options": [
+          "Both on 20th December 2026",
+          "Self-invoice by 5th December 2026 (within 30 days of 5th Nov receipt); Payment Voucher on 20th December 2026 (at payment)",
+          "Both on 5th November 2026",
+          "Self-invoice by 20th December; Payment Voucher by 5th December"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 47A, the self-invoice u/s 31(3)(f) must be issued within 30 days from receipt of supply (by 5th Dec 2026). Under Section 31(3)(g), the Payment Voucher is issued at the time of making payment (20th Dec 2026)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S10_MEDIUM_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), is e-invoicing under Rule 48(4) applicable to invoices issued by an ISD?",
+        "options": [
+          "Yes, if distributed credit exceeds ₹ 5 crore",
+          "No, e-invoicing is NOT applicable to invoices issued by an Input Service Distributor (ISD)",
+          "Yes, for inter-State distribution only",
+          "Only if recipient is an SEZ"
+        ],
+        "answer": 1,
+        "explanation": "As stated in ICAI Chapter 9, e-invoicing under Rule 48(4) is NOT applicable to invoices issued by an Input Service Distributor (ISD)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S1_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "E-Invoicing Thresholds & Exclusions: Historical > ₹ 5 Cr, SEZ Developer vs Unit, DTA Branch, Sec 9(3)/(4), Import BOE & TDS-Only PSU",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Titan Conglomerate Ltd.</strong> had PAN-wide aggregate turnover of ₹ 6.4 crore in FY 2021-22, ₹ 3.8 crore in FY 2024-25, and ₹ 4.2 crore in FY 2025-26. During FY 2026-27, examine five transactions across its group:</p><ol><li>Its <strong>Pune DTA Unit</strong> (unit turnover ₹ 2.1 crore) supplies ₹ 8,00,000 of machinery to a <strong>PSU registered solely for TDS u/s 51</strong>.</li><li>Its <strong>Noida SEZ Unit</strong> (unit turnover ₹ 3.5 crore) exports software to the US and also makes a domestic DTA sale of ₹ 5,00,000, while its sister <strong>SEZ Developer</strong> (same PAN) bills ₹ 12,00,000 lease rent to a registered IT firm.</li><li>Its <strong>Pune DTA Unit</strong> receives GTA services from an unregistered GTA (Sec 9(3) RCM), cement from an unregistered dealer (Sec 9(4)), and imports a machine (Bill of Entry).</li><li>Its <strong>Multiplex Division</strong> (same PAN) issues B2B corporate bulk movie tickets of ₹ 1,50,000 to a registered company.</li><li>The Pune DTA Unit issues a B2B invoice of ₹ 4,00,000 WITHOUT uploading to IRP / generating IRN because its ERP crashed.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), must Pune DTA Unit generate an e-invoice for the ₹ 8,00,000 supply to the TDS-only PSU?",
+        "options": [
+          "No, FY 2025-26 turnover was ₹ 4.2 Cr (≤ ₹ 5 Cr) and PSU is TDS-only",
+          "Yes, PAN turnover exceeded ₹ 5 Cr in FY 2021-22, and per Circular 198/10/2023-GST, TDS-only PSUs are 'registered persons' u/s 2(94)",
+          "No, because Pune DTA Unit turnover is ₹ 2.1 Cr",
+          "Only if PSU is a private company"
+        ],
+        "answer": 1,
+        "explanation": "E-invoicing triggers if PAN-wide aggregate turnover exceeded ₹ 5 Cr in ANY preceding FY from 2017-18 (FY 2021-22 = ₹ 6.4 Cr). Per Circular No. 198/10/2023-GST, Sec 51 TDS-only PSUs are 'registered persons' u/s 2(94), making e-invoicing mandatory."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), which of the Noida SEZ Unit and SEZ Developer must generate e-invoices?",
+        "options": [
+          "Both SEZ Unit and SEZ Developer are exempt",
+          "SEZ Unit is exempt (must carry Notif 13/2020-CT declaration on invoice); SEZ Developer MUST issue e-invoices",
+          "SEZ Unit must issue e-invoice on DTA sale; SEZ Developer is exempt",
+          "Both must issue e-invoices"
+        ],
+        "answer": 1,
+        "explanation": "Notification No. 13/2020-CT exempts ONLY SEZ Units (across all their supplies, with mandatory declaration), NOT SEZ Developers. Thus, the SEZ Developer must issue e-invoices."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), does Pune DTA Unit generate e-invoices (Form GST INV-01) for its inward unregistered GTA (Sec 9(3)), inward unregistered cement (Sec 9(4)), or import Bill of Entry?",
+        "options": [
+          "Yes, for all three",
+          "No, e-invoicing does NOT apply to inward RCM self-invoices (Sec 9(3)/9(4) from unregistered suppliers), import of services, or Bills of Entry",
+          "Yes, for Sec 9(3) inward self-invoice only",
+          "Yes, for Bill of Entry only"
+        ],
+        "answer": 1,
+        "explanation": "E-invoicing applies to B2B/export outward supplies by notified persons (including outward supplies taxable under Sec 9(3) RCM). It does NOT apply to inward Sec 9(4)/unregistered RCM self-invoices, import of services, or import of goods (Bills of Entry)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), is the Multiplex Division exempt from e-invoicing for the ₹ 1,50,000 B2B corporate ticket sale?",
+        "options": [
+          "No, exemption is only for B2C movie tickets",
+          "Yes, person supplying services by way of admission to exhibition of cinematograph films in multiplex screens is exempt from e-invoicing",
+          "No, because it shares PAN with DTA Unit",
+          "Only if tickets are < ₹ 200 each"
+        ],
+        "answer": 1,
+        "explanation": "Multiplex cinema exhibition suppliers are an exempted category under Notification No. 13/2020-CT (and per Circular 186/18/2022-GST, entity-level exemption applies; note however that if Titan Ltd. as one legal entity has multiplex as a division, wait: ICAI specifies the 6 exempted categories—multiplex screen service supplier is exempt)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S1_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), what is the legal status of the ₹ 4,00,000 B2B invoice issued by Pune DTA Unit without IRN?",
+        "options": [
+          "Valid if uploaded within 30 days",
+          "Under Rule 48(5), any invoice issued by a notified person in any manner other than Rule 48(4) shall NOT be treated as an invoice (buyer cannot claim ITC)",
+          "Valid if signed in triplicate",
+          "Valid for intra-State supplies only"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 48(5), every invoice issued by a notified person in any manner other than the manner specified in Rule 48(4) (i.e. without IRN) shall NOT be treated as an invoice."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S2_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Dynamic QR Code Deep Dive (Circulars 146, 156, 165): ECO B2C, UPI Intent, Export vs POS-India Forex, Part-Payment & Multiplex",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>OmniRetail India Ltd.</strong> (preceding FY aggregate turnover ₹ 720 crore) examines five Dynamic QR Code edge cases in FY 2026-27:</p><ol><li>Sells ₹ 25,000 garments via an ECO app; customer pays online before invoice generation, and OmniRetail prints the ECO payment cross-reference on its invoice (though the ECO already displayed its own QR).</li><li>Displays UPI Intent / UPI Collect on its mobile app (without displaying a QR code) where merchant &amp; transaction details are captured, and customer pays AFTER invoice generation.</li><li>Exports IT services worth ₹ 12,00,000 to a US unregistered individual (zero-rated export) and checks if Dynamic QR is needed.</li><li>Its subsidiary <strong>OmniMultiplex Ltd.</strong> (turnover ₹ 580 crore) issues B2C multiplex movie tickets of ₹ 450 each without Dynamic QR Code.</li><li>OmniRetail receives ₹ 3,000 advance + ₹ 2,000 discount voucher adjustment before generating Dynamic QR for a ₹ 18,000 B2C invoice.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), does the ECO's compliance with Dynamic QR automatically exempt OmniRetail, and is OmniRetail's invoice compliant?",
+        "options": [
+          "ECO compliance automatically exempts OmniRetail",
+          "Dynamic QR applies to each supplier separately; however, since it is a pre-paid ECO supply and OmniRetail gives payment cross-reference on its invoice, it is deemed compliant (Case-IV)",
+          "Non-compliant unless OmniRetail prints its own QR too",
+          "Exempt because value < ₹ 50,000"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 146/02/2021-GST (Case-IV), Dynamic QR applies to each supplier separately, not waived by ECO compliance; however, for pre-paid ECO supplies where supplier gives payment cross-reference on the invoice, it is deemed compliant."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), is the UPI Intent / UPI Collect invoice compliant WITHOUT a Dynamic QR Code when payment is made AFTER invoice generation?",
+        "options": [
+          "Yes, UPI Intent always waives Dynamic QR",
+          "No, under Case-II, if payment is made AFTER generation/issuance of invoice, the supplier MUST provide Dynamic QR Code on the invoice",
+          "Yes, if transaction ID is added later",
+          "Only if paid via credit card"
+        ],
+        "answer": 1,
+        "explanation": "Under Case-II of CBIC Circulars, cross-reference of electronic payment without Dynamic QR suffices ONLY when payment precedes/accompanies invoice; if payment is made AFTER generation/issuance of invoice, Dynamic QR Code MUST be provided on the invoice."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), why is Dynamic QR Code NOT applicable to the ₹ 12,00,000 export invoice to an unregistered US individual?",
+        "options": [
+          "Because value exceeds ₹ 50,000",
+          "Because exports are covered under e-invoicing (treated as B2B supplies for IRN), so Dynamic QR Code is not applicable",
+          "Only because payment is in USD",
+          "Because services never need Dynamic QR"
+        ],
+        "answer": 1,
+        "explanation": "As clarified in ICAI Chapter 9 (Circular No. 146/02/2021-GST), since e-invoices (IRN) are required for exports treating them as B2B supplies, Dynamic QR Code requirement does NOT apply to exports."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), is OmniMultiplex Ltd. (turnover ₹ 580 crore) required to print Dynamic QR Code on its ₹ 450 B2C movie tickets?",
+        "options": [
+          "Yes, because turnover > ₹ 500 crore",
+          "No, multiplex cinema screen suppliers are among the 5 categories exempt from Dynamic QR Code",
+          "Yes, because e-tickets require Dynamic QR",
+          "Only if ticket value exceeds ₹ 200"
+        ],
+        "answer": 1,
+        "explanation": "Multiplex cinema exhibition suppliers (along with insurers/banks/FIs/NBFCs, GTAs, passenger transport, and OIDAR) are exempt from Dynamic QR Code on B2C invoices."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S2_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), what amount should the Dynamic QR Code encode after ₹ 3,000 advance and ₹ 2,000 voucher adjustment on the ₹ 18,000 invoice?",
+        "options": [
+          "₹ 18,000",
+          "₹ 13,000 (remaining payable), with ₹ 18,000 total value and cross-reference of ₹ 3,000 advance + ₹ 2,000 voucher on the invoice",
+          "₹ 15,000",
+          "₹ 5,000"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 165/21/2021-GST (Case-VII), Dynamic QR Code may encode only the remaining payable amount (₹ 18,000 − ₹ 3,000 − ₹ 2,000 = ₹ 13,000), while showing total invoice value and cross-reference of advance/voucher on the invoice."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S3_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Goods Sent Abroad for Exhibition (Circular 108/27/2019), Sale-or-Return (Sec 31(7)), Cessation (Sec 31(6)) & Continuous Supply",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Vanguard Precision &amp; Exports Ltd.</strong> (Mumbai) executes five complex timing transactions during FY 2026-27:</p><ol><li>Sends 200 precision instruments out of India to a Frankfurt trade fair on <strong>10th April 2026</strong> on a Delivery Challan (non-Schedule I): 80 units are sold on <strong>25th July 2026</strong>; 70 units are re-imported back to Mumbai on <strong>2nd October 2026</strong>; and 50 units remain unsold in Frankfurt on <strong>10th October 2026</strong>.</li><li>Sends 30 demo routers on 'sale or return' to a Pune dealer on <strong>1st March 2026</strong>; 12 are accepted on <strong>15th August 2026</strong>, and 18 remain undecided on <strong>1st September 2026</strong>.</li><li>Enters into a 4-month software architecture contract (₹ 24,00,000) with no ascertainable due date; receives ₹ 8,00,000 on <strong>18th July 2026</strong>; contract is mutually terminated on <strong>10th August 2026</strong> when total work completed is ₹ 15,00,000.</li><li>Supplies industrial nitrogen via pipeline; contract requires monthly statement of accounts on 3rd of next month and payment on 12th.</li><li>Transfers goods to its own branch in Gujarat (distinct person u/s 25(4)) for an overseas exhibition; checks if Circular 108/27/2019-GST applies to Schedule I transfers.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), for how many units and on what dates must Vanguard issue tax invoices under Circular No. 108/27/2019-GST?",
+        "options": [
+          "200 units on 10th April 2026",
+          "80 units on 25th July 2026; 50 units on 10th October 2026 (expiry of 6 months); 0 invoice for 70 units brought back before 10th Oct",
+          "120 units on 10th October 2026",
+          "150 units on 25th July 2026"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 108/27/2019-GST, 80 units sold abroad require tax invoice on 25th July; 70 units brought back within 6 months (2nd Oct < 10th Oct) require NO tax invoice; 50 units neither sold nor brought back within 6 months require tax invoice on 10th October 2026."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), what are the due dates for issuing invoices for the 12 accepted routers and the 18 undecided routers?",
+        "options": [
+          "All 30 routers on 1st March 2026",
+          "12 routers on or before 15th August 2026; 18 routers on 1st September 2026 (6 months from 1st March)",
+          "All 30 routers on 1st September 2026",
+          "18 routers only when sold by Pune dealer"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(7), 12 routers accepted on 15th Aug (before 6-month expiry) must be invoiced on/before 15th Aug; 18 undecided routers must be invoiced on 1st September 2026 (expiry of 6 months from 1st March)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), when and for what balance amount must the final invoice be issued upon contract cessation on 10th August 2026?",
+        "options": [
+          "Within 30 days of 10th August for ₹ 24,00,000",
+          "On 10th August 2026 (at cessation) for the remaining ₹ 7,00,000 (₹ 15,00,000 completed less ₹ 8,00,000 already invoiced on 18th July)",
+          "On 10th August 2026 for ₹ 24,00,000",
+          "No invoice on 10th August; wait for payment"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(5)(b), ₹ 8,00,000 was invoiced on/before receipt (18th July). Upon cessation on 10th August u/s 31(6), invoice must be issued on 10th August to the extent of remaining supply made before cessation (₹ 15,00,000 − ₹ 8,00,000 = ₹ 7,00,000)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), by when must the monthly nitrogen invoice be issued under Section 31(4)?",
+        "options": [
+          "On 12th of next month",
+          "Before or at the time each statement of accounts is issued (3rd of next month)",
+          "At removal of gas",
+          "Within 30 days of month-end"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(4), in continuous supply of goods with successive statements of accounts, the invoice is issued before or at the time each statement is issued (3rd of next month)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S3_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), does the non-supply Delivery Challan treatment under Circular 108/27/2019-GST apply when goods are sent to a distinct/related person satisfying Schedule I?",
+        "options": [
+          "Yes, even Schedule I transfers move without invoice",
+          "No, Circular 108/27/2019-GST expressly excludes activities satisfying Schedule I (which are deemed supplies at removal requiring tax invoice)",
+          "Yes, if value is below ₹ 5 lakh",
+          "Only if brought back within 3 months"
+        ],
+        "answer": 1,
+        "explanation": "Circular No. 108/27/2019-GST explicitly defines 'specified goods' as goods sent out of India for exhibition/consignment EXCEPT when such activity satisfies the tests laid down in Schedule I."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S4_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Time-Expired Medicines (Circular 72/46/2018-GST), Sec 34(2) Credit Note Cutoff & Secondary Discounts (Circular 92/11/2019-GST)",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Apex Pharma Ltd.</strong> sold antibiotics on <strong>15th August 2025</strong> for ₹ 5,00,000 + ₹ 60,000 GST (12%) to <strong>Zenith Wholesalers</strong> (registered regular dealer). Apex files its FY 2025-26 Annual Return on <strong>15th November 2026</strong>. Analyse five scenarios:</p><ol><li>Zenith returns expired stock worth ₹ 1,00,000 + ₹ 12,000 GST on <strong>20th November 2026</strong>, and Apex issues a Credit Note on 22nd November 2026.</li><li>Zenith instead treats the 20th November 2026 return as a <strong>fresh 'return supply'</strong>, issuing a tax invoice for ₹ 1,00,000 + ₹ 12,000 GST; Apex subsequently destroys the expired stock.</li><li>In a different batch from FY 2025-26, Apex issues a Credit Note on <strong>10th October 2026</strong> (prior to 15th Nov Annual Return) for ₹ 50,000 + ₹ 6,000 GST, but Zenith fails to reverse the ₹ 6,000 ITC.</li><li>Apex grants an off-invoice year-end volume discount of ₹ 40,000 not satisfying Section 15(3)(b) via a commercial/financial credit note.</li><li>Apex issues a Debit Note on <strong>10th December 2026</strong> for ₹ 30,000 + ₹ 3,600 GST relating to the 15th August 2025 invoice.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), can Apex adjust its output tax liability of ₹ 12,000 on the Credit Note issued on 22nd November 2026?",
+        "options": [
+          "Yes, because 22nd November 2026 is before 30th November 2026",
+          "No, because Section 34(2) cutoff is 30th Nov 2026 OR date of filing Annual Return (15th Nov 2026), whichever is EARLIER—so 15th Nov cutoff already expired!",
+          "Yes, because Zenith is a regular dealer",
+          "Yes, if reported in GSTR-9"
+        ],
+        "answer": 1,
+        "explanation": "Classic Section 34(2) trap! The outer limit is 30th November 2026 OR date of furnishing the relevant Annual Return (15th Nov 2026), whichever is EARLIER. Since Annual Return was filed on 15th Nov 2026, a CN issued on 22nd Nov 2026 CANNOT adjust output tax liability (and need not be uploaded)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), when Zenith returns expired stock via a fresh tax invoice (₹ 12,000 GST) and Apex destroys it, what is Apex's ITC consequence?",
+        "options": [
+          "Apex retains full ₹ 12,000 ITC",
+          "Apex must reverse the ₹ 12,000 ITC availed on the return supply invoice u/s 17(5)(h) (per Circular 72/46/2018-GST)",
+          "Apex reverses only original manufacturing input ITC",
+          "Zenith must reverse ₹ 12,000 ITC"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 72/46/2018-GST, where time-expired goods returned under a fresh-supply tax invoice are destroyed by the manufacturer, the manufacturer must reverse the ITC availed on the return supply invoice (₹ 12,000) u/s 17(5)(h)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), can Apex reduce its output tax by ₹ 6,000 on the 10th October 2026 Credit Note if Zenith has NOT reversed ITC?",
+        "options": [
+          "Yes, because 10th Oct is before 15th Nov",
+          "No, proviso (i) to Section 34(2) bars output tax reduction unless the registered recipient reverses attributable ITC",
+          "Yes, department will recover from Zenith directly",
+          "Only 50% reduction allowed"
+        ],
+        "answer": 1,
+        "explanation": "Under proviso (i) to Section 34(2), no reduction in output tax liability is permitted if the ITC attributable to the credit note, if availed, has not been reversed by the registered recipient."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), what is the GST impact of the ₹ 40,000 commercial/financial credit note on Apex and Zenith?",
+        "options": [
+          "Apex reduces GST liability; Zenith reverses ITC",
+          "Apex does NOT reduce GST output tax liability, and Zenith is NOT required to reverse ITC (Circular 92/11/2019-GST)",
+          "Commercial credit notes are illegal under GST",
+          "Apex must issue a Debit Note instead"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 92/11/2019-GST, a financial/commercial credit note (without GST) merely adjusts the commercial payable in books; supplier's GST liability is not reduced and recipient need not reverse ITC."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S4_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), is the 10th December 2026 Debit Note (for an Aug 2025 invoice) valid after the 15th Nov Annual Return / 30th Nov cutoff?",
+        "options": [
+          "No, Debit Notes also expire on 30th November",
+          "Yes, Section 34(4) has NO 30th November cutoff for Debit Notes; Apex declares it in Dec 2026 return and pays ₹ 3,600 GST",
+          "Only with Commissioner's condonation",
+          "Must be declared in FY 2025-26 GSTR-9"
+        ],
+        "answer": 1,
+        "explanation": "Unlike Credit Notes (Sec 34(2)), Section 34(4) imposes NO 30th November / Annual Return time limit on issuing or declaring Debit Notes. Apex declares it in the December 2026 return."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S5_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Delivery Challan Complexities (Rule 55): SKD/CKD Lots, Liquid Gas, Jewellery/Artworks Approval & Unregistered Job Worker",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>HeavyMach &amp; Heritage Exports</strong> dispatches five consignments during FY 2026-27:</p><ol><li>Dispatches a massive boiler in <strong>CKD condition in 3 lots</strong> on 1st, 3rd, and 5th August 2026; issues 3 separate partial tax invoices on each dispatch date.</li><li>Dispatches a tanker of liquid argon (provisional quantity 12,000 kg) from Odisha to West Bengal on a Delivery Challan; actual metered delivery at buyer's plant is 11,850 kg.</li><li><strong>Surya Jewellers (Jaipur)</strong> sends ₹ 20,00,000 of gold jewellery on approval to a Delhi showroom on a Delivery Challan; ₹ 12,00,000 is approved and bought on 10th July 2026, and ₹ 8,00,000 is returned unsold.</li><li>Sends raw steel to an unregistered job worker in the same State on a Delivery Challan; the job worker's premises is declared as APoB.</li><li>Transports ₹ 42,000 of taxable spares locally (no e-way bill required) without giving the driver a copy of the tax invoice or bill of supply.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), why is issuing 3 separate partial invoices for CKD lots non-compliant with Rule 55(5)?",
+        "options": [
+          "CKD goods need only a single Delivery Challan without invoice",
+          "Rule 55(5) requires issuing the COMPLETE invoice before dispatch of the 1st lot, Delivery Challans + certified invoice copies with subsequent lots, and ORIGINAL invoice with the LAST lot",
+          "Complete invoice must be issued only with the 3rd lot",
+          "CKD goods cannot move in batches"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 55(5), for SKD/CKD/batches/lots: (a) complete invoice is issued before 1st dispatch; (b) delivery challan + duly certified copy of invoice accompany subsequent lots; (c) original invoice accompanies the last lot."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), for how much quantity is the tax invoice issued after delivery of the liquid argon tanker?",
+        "options": [
+          "12,000 kg (provisional DC quantity) + Credit Note for 150 kg",
+          "11,850 kg (actual measured quantity delivered), with tax invoice issued after delivery under Rule 55(4)",
+          "12,000 kg without adjustment",
+          "No tax invoice needed if DC was issued"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 55(1)(a) & 55(4), liquid gas with unknown quantity at removal moves on a Delivery Challan (provisional qty), and the Tax Invoice is issued AFTER delivery for the actual metered quantity (11,850 kg)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), how is the ₹ 12,00,000 approved jewellery vs. ₹ 8,00,000 returned jewellery documented under Circular No. 10/10/2017-GST?",
+        "options": [
+          "Tax invoice for ₹ 20,00,000 + Credit Note for ₹ 8,00,000",
+          "Tax invoice ONLY for ₹ 12,00,000 on 10th July 2026 (no invoice for ₹ 8,00,000 returned on DC)",
+          "Bill of Supply for ₹ 12,00,000",
+          "CTP registration in Delhi was mandatory"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 10/10/2017-GST, jewellery taken for supply on approval moves on a Delivery Challan, and the tax invoice is issued ONLY at the time of actual supply for the approved quantity (₹ 12,00,000)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), is moving raw steel to a job worker on a Delivery Challan permitted under Rule 55?",
+        "options": [
+          "No, only tax invoice is permitted",
+          "Yes, transportation of goods for job work is expressly covered under Rule 55(1)(b)",
+          "Only if job worker is registered",
+          "Only for inter-State movement"
+        ],
+        "answer": 1,
+        "explanation": "Rule 55(1)(b) explicitly permits transportation of goods for job work under a Delivery Challan without issuing a tax invoice."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S5_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), which rule is violated by the driver not carrying a copy of the tax invoice or bill of supply when no e-way bill is required?",
+        "options": [
+          "Rule 48",
+          "Rule 55A (Tax invoice or bill of supply to accompany transport of goods where e-way bill is not required)",
+          "Rule 53",
+          "No rule is violated below ₹ 50,000"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 55A, even where an e-way bill is not required, the person-in-charge of the conveyance MUST carry a copy of the tax invoice or bill of supply."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S6_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Self-Invoice & Payment Voucher Traps (Sec 31(3)(f)-(g), Rule 47A), Sec 51 TDS-Only Supplier & Sec 9(4) 80% Shortfall",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Nirmaan Real Estate &amp; Logistics Ltd.</strong> (registered in Maharashtra) enters into five reverse-charge inward transactions during FY 2026-27:</p><ol><li>Receives GTA services from an <strong>unregistered</strong> GTA on <strong>2nd September 2026</strong> and makes payment on <strong>18th October 2026</strong>.</li><li>Receives GTA services from a <strong>GST-registered</strong> GTA (paying 5% under RCM) on 5th September 2026 and pays on 20th September 2026.</li><li>Receives specified RCM services from a local authority registered <strong>solely for deducting TDS under Section 51</strong> (no regular GSTIN).</li><li>Being a residential real-estate promoter, Nirmaan's FY 2026-27 purchases from registered persons fall short of the 80% threshold (only 72% from registered, 28% from unregistered), and it also buys cement from an unregistered supplier.</li><li>Issues a self-invoice on <strong>10th October 2026</strong> for the 2nd September 2026 unregistered GTA service (38 days after receipt).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1) and (5), by when was Nirmaan legally required to issue the self-invoice under Rule 47A, and when was the Payment Voucher due?",
+        "options": [
+          "Self-invoice on 18th October 2026; Payment Voucher on 2nd September 2026",
+          "Self-invoice within 30 days of receipt (by 2nd October 2026 — 10th Oct is delayed!); Payment Voucher on 18th October 2026 (at payment)",
+          "Both on 18th October 2026",
+          "Self-invoice within 45 days (17th October)"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 47A, the self-invoice u/s 31(3)(f) must be issued within 30 days from receipt of supply (by 2nd Oct 2026, so 10th Oct is late). Under Sec 31(3)(g), Payment Voucher is issued at the time of payment (18th Oct 2026)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), must Nirmaan issue a self-invoice u/s 31(3)(f) AND a Payment Voucher u/s 31(3)(g) for the GST-REGISTERED GTA?",
+        "options": [
+          "Both self-invoice and Payment Voucher",
+          "NO self-invoice (supplier is registered and issues consignment note), but Payment Voucher u/s 31(3)(g) IS required at payment",
+          "Neither is required for registered suppliers",
+          "Self-invoice is required, Payment Voucher is not"
+        ],
+        "answer": 1,
+        "explanation": "Section 31(3)(f) self-invoice applies ONLY when the supplier is unregistered. Section 31(3)(g) Payment Voucher applies to ALL RCM supplies (whether supplier is registered or unregistered) at the time of payment."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), is a self-invoice u/s 31(3)(f) required when the supplier is registered solely for TDS under Section 51?",
+        "options": [
+          "No, because it holds a GSTIN",
+          "Yes, Explanation to Sec 31(3)(f) deems a Sec 51 TDS-only registrant to be 'not registered' for self-invoicing",
+          "Only if value exceeds ₹ 2.5 lakh",
+          "No, local authorities are exempt"
+        ],
+        "answer": 1,
+        "explanation": "Explanation to Section 31(3)(f) explicitly provides that 'supplier who is not registered' includes a supplier registered solely for the purpose of TDS under Section 51."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), on which Section 9(4) RCM purchases must Nirmaan issue self-invoices and payment vouchers?",
+        "options": [
+          "Only on cement, not on 8% shortfall",
+          "On BOTH the 8% shortfall below 80% (to the extent short of 80%) AND unregistered cement (and unregistered capital goods, if any)",
+          "Neither, Sec 9(4) has no invoicing rules",
+          "Only on capital goods"
+        ],
+        "answer": 1,
+        "explanation": "Section 31(3)(f) & (g) cover BOTH Section 9(3) and Section 9(4) RCM supplies from unregistered persons—including promoter's <80% shortfall, unregistered cement, and unregistered capital goods."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S6_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "For the self-invoice issued u/s 31(3)(f) on 2nd Oct 2026, does e-invoicing under Rule 48(4) apply if Nirmaan's turnover is ₹ 80 crore?",
+        "options": [
+          "Yes, all invoices above ₹ 5 crore need IRN",
+          "No, e-invoicing does NOT apply to inward Sec 9(3)/9(4) RCM supplies received from unregistered persons",
+          "Yes, for Sec 9(3) only",
+          "Only for Sec 9(4) cement"
+        ],
+        "answer": 1,
+        "explanation": "As stated in ICAI Chapter 9, e-invoicing does NOT apply where supplies attracting RCM u/s 9(3)/9(4) are received by a notified person from unregistered persons."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S7_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Revised Tax Invoice & CRTI Matrix (Sec 31(3)(a), Rule 53), Effective Date Lag & 'ITC Not Admissible' Legend",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Sarabhai Textiles Pvt. Ltd.</strong> (Mumbai, Maharashtra) crossed the threshold on <strong>1st July 2026</strong>, applied for registration on <strong>25th July 2026</strong> (within 30 days), and was granted its registration certificate on <strong>8th August 2026</strong>. Between 1st July and 8th August 2026, it made:</p><ol><li>15 intra-State B2C sales in Maharashtra ranging from ₹ 12,000 to ₹ 3,80,000.</li><li>8 inter-State B2C sales to unregistered buyers in Gujarat, each ≤ ₹ 1,90,000.</li><li>2 inter-State B2C sales to unregistered buyers in Karnataka: ₹ 2,45,000 to Buyer X and ₹ 2,65,000 to Buyer Y.</li><li>3 B2B sales to GST-registered buyers in Pune and Surat.</li><li>Later in FY 2026-27, goods of Sarabhai in transit are detained u/s 129, and a supplier issues an invoice/debit note for tax payable u/s 129.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "What is Sarabhai's effective date of registration, and by what date must Revised Tax Invoices be issued?",
+        "options": [
+          "Effective 25th July; issue by 25th August 2026",
+          "Effective 1st July 2026; issue within 1 month of 8th August 2026 (on or before 8th September 2026)",
+          "Effective 8th August 2026; no revised invoices needed",
+          "Effective 1st July 2026; issue by 30th November 2026"
+        ],
+        "answer": 1,
+        "explanation": "Applying within 30 days makes registration effective from 1st July 2026. Under Section 31(3)(a) r/w Rule 53, Revised Tax Invoices for supplies during 1st July–8th Aug must be issued within 1 month of certificate issuance (by 8th September 2026)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "How many minimum Revised Tax Invoices are needed for (1) Maharashtra intra-State B2C and (2) Gujarat inter-State B2C?",
+        "options": [
+          "15 for Maharashtra + 8 for Gujarat = 23",
+          "1 Consolidated Revised Tax Invoice for all 15 Maharashtra intra-State B2C (even ₹ 3.80L) + 1 State-wise CRTI for all 8 Gujarat B2C (all ≤ ₹ 2.50L) = 2",
+          "2 for Maharashtra + 1 for Gujarat = 3",
+          "1 combined CRTI for both Maharashtra and Gujarat"
+        ],
+        "answer": 1,
+        "explanation": "All intra-State B2C supplies (irrespective of value) can be clubbed into 1 CRTI; all inter-State B2C supplies ≤ ₹ 2.50L in a State (Gujarat) can be clubbed into 1 State-wise CRTI."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), how must the Karnataka B2C supplies (Buyer X ₹ 2,45,000 and Buyer Y ₹ 2,65,000) be documented?",
+        "options": [
+          "Both in 1 Karnataka State-wise CRTI",
+          "Buyer X (≤ ₹ 2.50L) in Karnataka State-wise CRTI; Buyer Y (> ₹ 2.50L) MUST have a separate recipient-wise Revised Tax Invoice",
+          "Both require separate recipient-wise revised invoices",
+          "No revised invoice for B2C above ₹ 2.50L"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 53(2) proviso, inter-State B2C supplies up to ₹ 2,50,000 can be in a State-wise CRTI (Buyer X), whereas > ₹ 2,50,000 (Buyer Y) requires a separate recipient-wise Revised Tax Invoice."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), can the 3 B2B supplies to registered buyers in Pune and Surat be included in CRTIs?",
+        "options": [
+          "Yes, if below ₹ 2,50,000",
+          "No, CRTI is permitted ONLY for unregistered recipients (B2C); B2B supplies require individual Revised Tax Invoices",
+          "Yes, for Pune (intra-State) only",
+          "No, B2B buyers cannot get ITC on revised invoices"
+        ],
+        "answer": 1,
+        "explanation": "Consolidated Revised Tax Invoices apply ONLY to unregistered recipients. Registered (B2B) buyers require individual Revised Tax Invoices."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S7_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), what legend must appear on the invoice/debit note issued for tax payable u/s 129?",
+        "options": [
+          "'REVISED INVOICE'",
+          "'INPUT TAX CREDIT NOT ADMISSIBLE'",
+          "'E-INVOICE EXEMPT'",
+          "'EXPORT UNDER LUT'"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 53(3), any invoice or debit note issued in pursuance of tax payable under Section 74, 129, or 130 must prominently contain 'INPUT TAX CREDIT NOT ADMISSIBLE'."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S8_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "HSN Digits (Notif 12/2017-CT), Rule 46 Unregistered Thresholds, Online Money Gaming/OIDAR/ECO State Rule & Export Endorsements",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Apex Digital &amp; Export House</strong> (preceding FY aggregate turnover ₹ 4.90 crore) and its subsidiary <strong>Apex Global Ltd.</strong> (preceding FY turnover ₹ 12 crore) examine five Rule 46 &amp; HSN compliance cases:</p><ol><li>Apex Digital (≤ ₹ 5 Cr) issues a B2B invoice to a registered buyer and a B2C invoice of ₹ 45,000 to an unregistered buyer.</li><li>Apex Digital supplies ₹ 800 worth of OIDAR e-books to an unregistered consumer in Goa without recording her street address.</li><li>Apex Global (> ₹ 5 Cr) issues a B2C retail invoice of ₹ 62,000 to an unregistered buyer in Delhi.</li><li>Apex Global exports garments worth ₹ 4,00,000 to an unregistered UK buyer under LUT, mentioning 'Maharashtra - 27' instead of 'United Kingdom' on the export invoice.</li><li>Apex Digital receives ₹ 1,50,000 advance for a custom order where the GST rate IS determinable (12%), but the inter/intra-State nature is NOT determinable at receipt.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), how many HSN digits must Apex Digital (≤ ₹ 5 Cr) mention on its B2B vs. B2C invoice?",
+        "options": [
+          "6 digits for B2B; 4 digits for B2C",
+          "4 digits for B2B; optional (exempt) for B2C",
+          "Optional for both B2B and B2C",
+          "4 digits mandatory for both"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 12/2017-CT, registered persons with preceding FY aggregate turnover ≤ ₹ 5 crore must mention 4-digit HSN for B2B supplies, and are exempt (optional) for B2C supplies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), is Apex Digital's ₹ 800 OIDAR invoice valid without street address if it mentions 'Goa' (State name)?",
+        "options": [
+          "No, full address is required",
+          "Yes, under Rule 46 proviso for OIDAR/ECO/online money gaming to unregistered recipients, State name is mandatory irrespective of value and deemed address on record",
+          "No State name is needed below ₹ 50,000",
+          "Only PIN code is required"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 46 proviso, for OIDAR, ECO services, or online money gaming to unregistered recipients, irrespective of value, the invoice must contain the name of the State (Goa), which is deemed to be the address on record."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), what HSN digits and recipient details are mandatory on Apex Global's (> ₹ 5 Cr) ₹ 62,000 B2C invoice?",
+        "options": [
+          "4-digit HSN; no recipient details",
+          "6-digit HSN; recipient's name, address, delivery address, and State name & code (since ≥ ₹ 50,000)",
+          "6-digit HSN; only State name",
+          "4-digit HSN; recipient's PAN"
+        ],
+        "answer": 1,
+        "explanation": "Above ₹ 5 crore, 6-digit HSN is mandatory for both B2B and B2C. Since B2C value ≥ ₹ 50,000, recipient's name, address, delivery address, and State name & code are mandatory under Rule 46."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), why is Apex Global's export invoice defective under the third proviso to Rule 46?",
+        "options": [
+          "Exports do not need LUT endorsement",
+          "Instead of State name & code, an export invoice to an unregistered recipient (≥ ₹ 50,000) must mention the name of the country of destination ('United Kingdom')",
+          "Export invoices must be in duplicate only",
+          "Exports cannot be made to unregistered buyers"
+        ],
+        "answer": 1,
+        "explanation": "Under the third proviso to Rule 46, for export invoices where recipient is unregistered and value ≥ ₹ 50,000, the name of the country of destination must be mentioned instead of State name and code."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S8_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), at what rate and tax type must tax be paid on the ₹ 1,50,000 advance Receipt Voucher?",
+        "options": [
+          "18% IGST",
+          "12% IGST (known rate 12%, treated as inter-State since nature is not determinable u/r 50)",
+          "12% CGST + SGST",
+          "18% CGST + SGST"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 50 proviso, the 18% default applies only when rate is not determinable (here 12% IS known), while 'inter-State supply' applies when nature of supply is not determinable. Hence 12% IGST."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S9_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Consolidated < ₹ 200 (Sec 31(3)(b)), Rule 46A Invoice-cum-Bill of Supply, Bill of Supply (Rule 49) & Special Rule 54 Documents",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Metro Supermart &amp; Transit Ltd.</strong> operates four retail/service divisions during FY 2026-27:</p><ol><li><strong>Grocery Retail:</strong> Makes 200 cash sales of ₹ 150 each to unregistered walk-in buyers; 3 of those buyers specifically demand an invoice.</li><li><strong>Pharmacy &amp; Books Counter:</strong> Sells taxable vitamins (₹ 1,200) and exempt books (₹ 400) in one transaction to (a) Mr. Ravi (unregistered) and (b) St. Xavier's School (GST-registered).</li><li><strong>Multiplex Screen Division:</strong> Sells 500 movie tickets at ₹ 190 each (< ₹ 200) to unregistered viewers and issues one consolidated day-end invoice.</li><li><strong>Luxury Bus Division:</strong> Issues online bus tickets without serial number, without passenger address, and without digital/physical signature (issued under IT Act, 2000).</li><li><strong>Composition Sister Firm:</strong> Sells snacks on a Bill of Supply mentioning 'Taxable Value ₹ 1,000 + 1% Tax ₹ 10 = ₹ 1,010' without the mandatory composition legend.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S9_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), how must Grocery Retail handle the 200 sales of ₹ 150 each?",
+        "options": [
+          "One consolidated invoice for all 200 sales",
+          "Issue 3 individual tax invoices to the 3 buyers who demanded them, and 1 Consolidated Tax Invoice at day-end for the remaining 197 sales",
+          "Issue 200 separate invoices",
+          "No invoice needed at all"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(3)(b) r/w 4th proviso to Rule 46, consolidated day-end invoice applies only where recipient is unregistered, value < ₹ 200, AND recipient does NOT require an invoice. The 3 buyers who demanded invoices must get individual invoices."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S9_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), for which customer(s) can Rule 46A 'Invoice-cum-bill of supply' be used?",
+        "options": [
+          "Both Mr. Ravi and St. Xavier's School",
+          "ONLY Mr. Ravi (unregistered); St. Xavier's School (registered) must receive separate Tax Invoice (for vitamins) and Bill of Supply (for exempt books)",
+          "ONLY St. Xavier's School",
+          "Neither; Rule 46A is only for composition dealers"
+        ],
+        "answer": 1,
+        "explanation": "Rule 46A applies strictly to supplies made to an UNREGISTERED person (Mr. Ravi). For registered recipients (St. Xavier's School), separate Tax Invoice and Bill of Supply are required."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S9_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), is the Multiplex Division's consolidated day-end invoice for ₹ 190 tickets valid?",
+        "options": [
+          "Yes, because ticket < ₹ 200",
+          "No, 4th proviso to Rule 46 bars multiplex cinema suppliers from consolidated < ₹ 200 invoicing; Rule 54(4A) mandates issuing an electronic ticket for each supply",
+          "Yes, if viewers pay by UPI",
+          "Only for non-AC halls"
+        ],
+        "answer": 1,
+        "explanation": "4th proviso to Rule 46 excludes multiplexes from consolidated < ₹ 200 invoicing, and Rule 54(4A) requires multiplexes to issue an electronic ticket (deemed tax invoice)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S9_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), is the Luxury Bus Division's online ticket valid without serial number, passenger address, and signature?",
+        "options": [
+          "No, signature is mandatory",
+          "Yes, under Rule 54(4), serial no. & address are optional for passenger transport tickets, and signature is not required for electronic tickets issued under IT Act, 2000",
+          "No, serial number is mandatory",
+          "Only valid for airlines, not buses"
+        ],
+        "answer": 1,
+        "explanation": "Rule 54(4) applies to all passenger transportation suppliers (air, bus, etc.), making serial number and address optional, and waives signature for electronic tickets issued under the IT Act, 2000."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S9_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), identify TWO violations on the Composition Sister Firm's Bill of Supply:",
+        "options": [
+          "Missing IRN and missing Dynamic QR",
+          "(i) Collecting/showing 1% tax separately (composition dealers cannot collect tax u/s 10(4) / Rule 49), and (ii) missing mandatory legend 'composition taxable person, not eligible to collect tax on supplies'",
+          "Missing HSN and missing e-way bill",
+          "Only missing signature"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 31(3)(c) r/w Rule 49, a composition dealer's Bill of Supply cannot show rate/amount of tax (cannot collect tax) and MUST carry the legend 'composition taxable person, not eligible to collect tax on supplies' at the top."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S10_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "ISD Invoicing (Rule 54(1) & (1A)), GTA Consignment Note (Rule 54(3)), Banking Monthly Statement (Rule 54(2)) & E-Invoicing Interplay",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>National Bank &amp; Logistics Conglomerate</strong> examines five specialized Rule 54 &amp; e-invoicing interactions during FY 2026-27 (PAN turnover ₹ 120 crore):</p><ol><li><strong>National Bank (Mumbai)</strong> issues a monthly consolidated statement/advice on 31st October 2026 for locker rent, SMS alerts, and loan fees without serial number, without customer address, and without digital signature (issued under IT Act, 2000).</li><li><strong>National Bank's ISD Office (Mumbai)</strong> distributes common credit to branches via an unnumbered ISD invoice under Rule 54(1).</li><li><strong>National Logistics Regular Unit (Mumbai)</strong> discharges ₹ 2,00,000 RCM on common advocate fees and raises a Rule 54(1A) transfer invoice to National Logistics ISD (same PAN &amp; Maharashtra State code), mentioning a ₹ 20,000 'service markup' as taxable value.</li><li><strong>National GTA</strong> transports 20 MT of steel from Pune to Nagpur; its Consignment Note omits the vehicle registration number and gross weight.</li><li>National Bank sells ₹ 5,00,000 of old office laptops to a registered scrap dealer without generating an e-invoice (IRN).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S10_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), is National Bank's 31st October 2026 consolidated statement a valid tax invoice under Rule 54(2)?",
+        "options": [
+          "No, digital signature is mandatory",
+          "Yes, Rule 54(2) permits a monthly consolidated statement without serial number, recipient address, and signature (if issued per IT Act, 2000)",
+          "No, separate invoices are needed for each service",
+          "Only valid for B2C customers"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 54(2), banks/insurers/FIs/NBFCs can issue a month-end consolidated statement/advice without serial number, customer address, or signature (if electronic under IT Act, 2000)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S10_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), is National Bank's ISD allowed to issue an unnumbered ISD invoice without an IRN?",
+        "options": [
+          "No, ISD needs both serial number and IRN",
+          "Yes, proviso to Rule 54(1) allows banking/FI/NBFC ISDs to issue unnumbered documents, and e-invoicing (IRN) is not applicable to ISDs",
+          "Only IRN is needed, serial number optional",
+          "Only serial number is needed"
+        ],
+        "answer": 1,
+        "explanation": "Proviso to Rule 54(1) exempts banking/FI/NBFC ISDs from serial numbering, and e-invoicing under Rule 48(4) is not applicable to ISD invoices."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S10_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), what error did National Logistics Regular Unit commit on the Rule 54(1A) transfer invoice to ISD?",
+        "options": [
+          "It cannot transfer RCM credit to ISD",
+          "Taxable value on a Rule 54(1A) invoice MUST be the same as the value of the common services (cannot add a ₹ 20,000 markup)",
+          "ISD and regular unit must be in different States",
+          "Transfer invoice must be a Bill of Supply"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 54(1A), the taxable value in the invoice transferring common-service credit to an ISD (same PAN & State code) shall be the SAME as the value of the common services."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S10_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), is National GTA's Consignment Note compliant with Rule 54(3)?",
+        "options": [
+          "Yes, vehicle number is optional",
+          "No, Rule 54(3) mandates gross weight, vehicle registration number, consignor/consignee names, goods details, origin/destination, and GSTIN of person liable to pay tax",
+          "Yes, if freight is below ₹ 50,000",
+          "Only GSTIN is mandatory"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 54(3), gross weight of the consignment and registration number of the goods carriage are mandatory particulars on a GTA Consignment Note."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S10_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), did National Bank violate e-invoicing rules by selling old laptops to a registered dealer without IRN?",
+        "options": [
+          "Yes, e-invoicing exemption covers only banking services, not sale of laptops",
+          "No, per Circular No. 186/18/2022-GST, the banking company exemption from e-invoicing applies to the entity as a whole across all supplies",
+          "Yes, because value exceeds ₹ 50,000",
+          "Only if laptops were imported"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 186/18/2022-GST dated 27.12.2022, exemption from e-invoicing for banks/FIs/NBFCs/insurers is for the entity as a whole, covering even supplies of goods."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S11_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Section 32 Unauthorised Collection, Section 33 Prominent Tax Disclosure, Rule 46A & Consolidated < ₹ 200 Interplay",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Kaveri Bakers &amp; Hospitality</strong> examines five invoicing and tax-collection compliance traps during FY 2026-27:</p><ol><li><strong>Rujuta</strong> (unregistered beautician below threshold) collects ₹ 1,800 as 'GST' on a ₹ 10,000 bridal makeup bill.</li><li><strong>Kaveri Bakers</strong> (registered) sells wholly exempt fresh bread for ₹ 2,00,000 to a hotel and collects ₹ 10,000 as '5% GST' on the invoice.</li><li><strong>Kaveri Furniture</strong> (registered) sells a dining table for ₹ 59,000 all-inclusive to an unregistered buyer without showing GST separately on the invoice.</li><li><strong>Kaveri Mart</strong> sells ₹ 120 taxable biscuits + ₹ 60 exempt milk (total ₹ 180 &lt; ₹ 200) to an unregistered walk-in buyer who does not demand a bill.</li><li>Kaveri Mart issues a 17-character invoice serial number <code>KAV/2026-27/00001</code> in its billing software.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S11_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1) and (2), which subsections of Section 32 are violated by Rujuta and Kaveri Bakers respectively?",
+        "options": [
+          "Section 33 for both",
+          "Rujuta violates Sec 32(1) (unregistered person collecting tax); Kaveri Bakers violates Sec 32(2) (registered person collecting tax on exempt supply) and must deposit ₹ 10,000 with Government",
+          "Only Rujuta violates Sec 32; Kaveri Bakers can keep ₹ 10,000",
+          "Neither violates Sec 32"
+        ],
+        "answer": 1,
+        "explanation": "Section 32(1) prohibits unregistered persons from collecting tax; Section 32(2) prohibits registered persons from collecting tax except in accordance with the Act (e.g., on exempt supplies). Unauthorised tax collected must be deposited with the Government."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S11_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), identify TWO distinct Rule 46 / Section 33 violations on the ₹ 59,000 all-inclusive B2C furniture invoice:",
+        "options": [
+          "Only missing HSN",
+          "(i) Violates Sec 33 by not prominently indicating the tax amount separately, and (ii) since value ≥ ₹ 50,000 B2C, Rule 46 mandates recipient's name, address, delivery address, and State/code",
+          "Only missing IRN",
+          "No violation if buyer agreed to lump-sum price"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 33, tax amount must be prominently indicated separately on the invoice. Additionally, since B2C value is ₹ 59,000 (≥ ₹ 50,000), Rule 46 requires recipient's name, address, delivery address, and State/code."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S11_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), can Kaveri Mart club the ₹ 180 (< ₹ 200) mixed taxable + exempt B2C cash sale into a consolidated day-end document?",
+        "options": [
+          "No, because it contains both taxable and exempt goods",
+          "Yes, both Sec 31(3)(b) (tax invoice) and Sec 31(3)(c) proviso (bill of supply) allow consolidated day-end invoicing when value < ₹ 200 to unregistered buyer not requiring invoice (or Rule 46A invoice-cum-bill of supply)",
+          "Only if taxable portion is zero",
+          "No, Rule 46A prohibits < ₹ 200 consolidation"
+        ],
+        "answer": 1,
+        "explanation": "Both the 4th proviso to Rule 46 (tax invoice) and proviso to Sec 31(3)(c) (bill of supply) permit day-end consolidation for < ₹ 200 supplies to unregistered buyers who do not require an invoice."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S11_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), why is the serial number KAV/2026-27/00001 invalid under Rule 46?",
+        "options": [
+          "Hyphen and slash are not allowed",
+          "It is 17 characters long, exceeding the maximum 16-character limit under Rule 46",
+          "Alphabets are not allowed in serial numbers",
+          "Multiple series are prohibited"
+        ],
+        "answer": 1,
+        "explanation": "Rule 46 (and Rules 49–53) mandates a consecutive serial number NOT EXCEEDING 16 characters (alphabets, numerals, hyphen/dash, slash), unique for a FY."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S11_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "If Kaveri Mart uses multiple invoice serial number series in the same FY (e.g., separate series for bakery and furniture), is it permitted?",
+        "options": [
+          "No, strictly one series per GSTIN",
+          "Yes, Rule 46 permits consecutive serial numbers in 'one or multiple series' unique for a financial year",
+          "Only with prior permission of Proper Officer",
+          "Only if turnover exceeds ₹ 5 crore"
+        ],
+        "answer": 1,
+        "explanation": "Rule 46 explicitly permits a consecutive serial number not exceeding 16 characters 'in one or multiple series', unique for a financial year."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH09_S12_HARD",
+    "case_chapter": [
+      "Tax Invoice, Credit and Debit Notes"
+    ],
+    "topic": "Comprehensive Integration: Continuous Supply + Cessation + E-Invoice/IRN + Credit/Debit Note & Refund Voucher",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Vertex Infrastructure &amp; IT Solutions Ltd.</strong> (preceding FY turnover ₹ 24 crore; files FY 2025-26 Annual Return on <strong>10th December 2026</strong>) handles five integrated invoicing events in FY 2026-27:</p><ol><li>Enters a 6-month continuous IT maintenance contract (₹ 12,00,000) with a registered bank; payment is linked to 2 milestones (50% on Phase 1 Go-Live on 15th Aug 2026; 50% on Phase 2 Go-Live on 15th Nov 2026), but receives ₹ 3,00,000 advance on 1st July 2026.</li><li>Phase 1 Go-Live completes on <strong>15th August 2026</strong>; Vertex issues a B2B tax invoice (with IRN) for ₹ 6,00,000, and later the bank cancels Phase 2 on <strong>1st October 2026</strong> after ₹ 2,00,000 of Phase 2 work was done.</li><li>For a separate FY 2025-26 B2B supply (invoice dated 10th Jan 2026), Vertex issues a Credit Note on <strong>25th November 2026</strong> (₹ 80,000 + ₹ 14,400 GST) AND generates an IRN on IRP; the recipient reverses ₹ 14,400 ITC.</li><li>Receives ₹ 1,00,000 advance from an unregistered customer on 1st Sept 2026 (issues Receipt Voucher @ 18% IGST); customer cancels order on 15th Sept 2026 before any supply/invoice.</li><li>A buyer asks Vertex to amend the HSN code on an e-invoice already uploaded on IRP directly through the IRP portal.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S12_HARD_1",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (1), what document must Vertex issue on 1st July 2026 upon receiving ₹ 3,00,000 advance?",
+        "options": [
+          "Tax Invoice with IRN",
+          "Receipt Voucher u/s 31(3)(d) r/w Rule 50 (with GST on ₹ 3,00,000 service advance)",
+          "Bill of Supply",
+          "Payment Voucher"
+        ],
+        "answer": 1,
+        "explanation": "Section 31(5) is explicitly 'Subject to the provisions of clause (d) of sub-section (3)', meaning on receipt of advance for services, a Receipt Voucher u/s 31(3)(d) must be issued."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S12_HARD_2",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (2), when must the Phase 1 invoice and the Phase 2 cessation invoice be issued?",
+        "options": [
+          "Phase 1 within 30 days of 15th Aug; Phase 2 within 30 days of 1st Oct",
+          "Phase 1 on/before 15th August 2026 (milestone event u/s 31(5)(c)); Phase 2 on 1st October 2026 (cessation u/s 31(6)) for ₹ 2,00,000",
+          "Both on 1st October 2026",
+          "Phase 2 needs no invoice since cancelled"
+        ],
+        "answer": 1,
+        "explanation": "Phase 1 is linked to an event (15th Aug) u/s 31(5)(c) -> invoice on/before 15th Aug. Phase 2 ceased on 1st Oct u/s 31(6) -> invoice on 1st Oct for ₹ 2,00,000 work completed."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S12_HARD_3",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (3), is the 25th November 2026 Credit Note (with IRN) eligible to adjust Vertex's output tax liability?",
+        "options": [
+          "No, because FY 2025-26 ended on 31st March 2026",
+          "Yes: 25th Nov 2026 is before 30th Nov 2026 (and before 10th Dec Annual Return), B2B Credit Notes require IRN u/r 48(4), and recipient reversed ₹ 14,400 ITC",
+          "No, Credit Notes do not require IRN",
+          "Yes, even if recipient did not reverse ITC"
+        ],
+        "answer": 1,
+        "explanation": "Under Sec 34(2), 25th Nov 2026 is within the earlier of 30th Nov 2026 or 10th Dec 2026 Annual Return; B2B Credit Notes by notified persons (> ₹ 5 Cr) require IRN on IRP; and recipient reversed ITC u/s 34(2) proviso (i)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S12_HARD_4",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (4), what document must Vertex issue on 15th September 2026 when refunding ₹ 1,00,000 + ₹ 18,000 GST?",
+        "options": [
+          "Credit Note u/s 34",
+          "Refund Voucher u/s 31(3)(e) r/w Rule 51 (referencing the 1st Sept Receipt Voucher)",
+          "Debit Note",
+          "Revised Tax Invoice"
+        ],
+        "answer": 1,
+        "explanation": "Since a Receipt Voucher was issued on 1st Sept and subsequently no supply is made and no tax invoice is issued, a Refund Voucher u/s 31(3)(e) r/w Rule 51 must be issued."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH09_S12_HARD_5",
+        "chapter_name": "Tax Invoice, Credit and Debit Notes",
+        "question": "In (5), can Vertex amend the HSN code on an already-uploaded e-invoice directly on the IRP?",
+        "options": [
+          "Yes, within 7 days on IRP",
+          "No, amendment of an uploaded e-invoice is NOT possible through the IRP; it can only be done on the GST portal (while filing GSTR-1) or by cancelling IRN within 24 hours (if no active EWB) and re-issuing",
+          "Yes, at any time on IRP",
+          "Yes, via Form GST INV-02"
+        ],
+        "answer": 1,
+        "explanation": "As stated in ICAI Chapter 9, amendment of an e-invoice already uploaded on IRP is NOT possible through the IRP; amendments can only be carried out on the GST portal (in GSTR-1)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S1_EASY",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Accounts & Records Basics (Sec 35 & Rule 56): Place of Maintenance, Composition Exemption, Manual/Electronic Rules & Sec 35(6)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Kunal &amp; Swad Enterprises</strong> (registered in Chennai, Tamil Nadu) reviews five statutory accounting requirements during FY 2026-27:</p><ol><li>Kunal has its Principal Place of Business (PPoB) in Chennai and an Additional Place of Business (APoB) in Coimbatore, maintaining manual books.</li><li><strong>Swad Restaurant</strong> has opted for the Composition Scheme under Section 10 and checks which Rule 56 records it is NOT required to maintain.</li><li>Kunal notices a clerical/wrong purchase entry of ₹ 5,000 (instead of ₹ 50,000) in its manual purchase register.</li><li><strong>Infotech Solutions</strong> maintains all its GST books on cloud-based accounting software rather than physical registers.</li><li>During an audit, the Proper Officer finds ₹ 2,00,000 worth of unaccounted goods missing from Kunal's stock records.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_EASY_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), where must Kunal keep its manual books of account relating to the Coimbatore APoB?",
+        "options": [
+          "Centrally at Chennai PPoB only",
+          "At the Coimbatore APoB premises itself (accounts relating to each PoB must be kept at such PoB)",
+          "At its Chartered Accountant's office",
+          "Only at the GST Facilitation Centre"
+        ],
+        "answer": 1,
+        "explanation": "Under the first proviso to Section 35(1) r/w Rule 56(7), where more than one place of business is specified in the registration certificate, the accounts relating to each place of business must be kept at such places of business."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_EASY_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), which records under Rule 56(2) and 56(4) is Swad Restaurant (composition dealer) NOT required to maintain?",
+        "options": [
+          "Inward and outward supply register",
+          "Detailed stock of goods (opening, receipt, lost/destroyed/gifted, balance) and detailed tax payable/ITC claimed account",
+          "Bills of Supply",
+          "Books of account for 72 months"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 56(2) and 56(4), a supplier who has opted for the composition scheme is NOT required to maintain the detailed stock-of-goods movement account and detailed tax-payable/ITC-claimed account."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_EASY_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), how must Kunal correct the ₹ 5,000 wrong entry in its manual purchase register?",
+        "options": [
+          "Erase or use correction fluid and overwrite ₹ 50,000",
+          "Score out the incorrect entry under attestation and record the correct entry separately",
+          "Tear out the page and rewrite it",
+          "Leave it uncorrected until Annual Return"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 56(8), no entry in registers/accounts shall be erased, effaced, or overwritten; all incorrect entries (other than clerical) must be scored out under attestation and the correct entry recorded."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_EASY_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), is maintaining GST accounts on cloud software permissible, and how must electronic records be authenticated?",
+        "options": [
+          "No, manual registers are mandatory",
+          "Yes, permissible under 2nd proviso to Sec 35(1) r/w Rule 56(15), provided authenticated by digital signature (with backup & edit log)",
+          "Yes, without any digital signature or backup",
+          "Only if turnover exceeds ₹ 5 crore"
+        ],
+        "answer": 1,
+        "explanation": "Under the second proviso to Section 35(1) r/w Rule 56(15) and Rule 57, accounts may be maintained electronically on any device, authenticated by digital signature, with proper backup and an edit/delete log."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_EASY_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), what is the consequence under Section 35(6) for the ₹ 2,00,000 unaccounted goods?",
+        "options": [
+          "Flat penalty of ₹ 10,000 only",
+          "Proper Officer determines tax payable on unaccounted goods as if they had been supplied by Kunal (applying Sec 73/74/74A)",
+          "Registration is automatically cancelled",
+          "No tax if goods were stolen"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 35(6), where a registered person fails to account for goods/services u/s 35(1), the PO determines tax payable thereon as if such goods/services had been supplied by him, applying Section 73/74/74A mutatis mutandis."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S2_EASY",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Special Person Records (Rules 56(11)-(17), 58): Agent, Manufacturer, Works Contractor, Warehouse & Retention Period (Sec 36)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Bharat Industrial &amp; Storage Group</strong> reviews five entity-specific record-keeping and retention rules during FY 2026-27:</p><ol><li><strong>Raghav &amp; Sons</strong> acts as an agent receiving and supplying goods on behalf of multiple principals.</li><li><strong>Precision Auto Works</strong> is a registered manufacturer of steel gears.</li><li><strong>Surya Infra</strong> executes works contracts for commercial buildings.</li><li><strong>Om Cold Storage</strong> (unregistered under GST) operates a cold-storage warehouse storing goods for multiple registered traders.</li><li><strong>Vishwakarma Industries</strong> furnishes its Annual Return for FY 2025-26 on the due date, <strong>31st December 2026</strong> (no appeal or investigation pending).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_EASY_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), which special records must Raghav & Sons maintain as an agent under Rule 56(11)?",
+        "options": [
+          "Only total commission earned",
+          "Authorisation from each principal, particulars of goods/services received & supplied on behalf of each principal, accounts furnished, and tax paid",
+          "Only supplier addresses",
+          "No separate principal-wise records needed"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 56(11), every agent must maintain separate principal-wise records of authorisation, goods/services received and supplied, accounts furnished to each principal, and tax paid."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_EASY_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), what additional accounts must a manufacturer maintain under Rule 56(12)?",
+        "options": [
+          "Daily employee attendance register",
+          "Monthly production accounts showing quantitative details of raw materials/services used and goods manufactured including waste and by-products",
+          "Annual balance sheet only",
+          "Only finished goods sales register"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 56(12), every registered manufacturer must maintain monthly production accounts showing quantitative details of raw materials/services used and goods manufactured, including waste and by-products."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_EASY_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), what must Surya Infra maintain separately for each works contract under Rule 56(14)?",
+        "options": [
+          "Only total contract value",
+          "Names/addresses of contractees and suppliers, goods/services received & utilised, and payment received in respect of each works contract",
+          "Only labour attendance",
+          "Only bank statements"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 56(14), a person executing works contracts must maintain separate accounts showing names/addresses of persons on whose behalf executed, suppliers' details, goods/services received & utilised, and payment received per contract."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_EASY_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), is Om Cold Storage exempt from GST record-keeping because it is unregistered?",
+        "options": [
+          "Yes, Section 35 applies only to registered persons",
+          "No, under Section 35(2) r/w Rule 58, every warehouse/godown operator and transporter (registered or not) must enrol (ENR-01), maintain consignment/storage records, and store goods item-wise and owner-wise",
+          "Only if turnover exceeds ₹ 20 lakh",
+          "Yes, cold storage of agri produce needs no records"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 35(2) r/w Rule 58, every owner/operator of a warehouse/godown and every transporter, whether registered or not, must maintain prescribed records (enrolling via Form GST ENR-01 if unregistered) and store goods identifiable item-wise and owner-wise."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_EASY_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), until what date must Vishwakarma Industries retain its FY 2025-26 books of account under Section 36?",
+        "options": [
+          "31st March 2032 (6 years from FY end)",
+          "31st December 2032 (72 months from 31st December 2026 due date of Annual Return)",
+          "31st December 2031 (60 months)",
+          "31st December 2030"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 36, books of account must be retained until the expiry of 72 months (6 years) from the due date of furnishing the Annual Return for that year (72 months from 31st Dec 2026 = 31st Dec 2032)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S3_EASY",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "E-Way Bill Basics (Sec 68, Rule 138(1)): Consignment Value, Non-Supply Movement, Bill-to-Ship-to & Unregistered Transporter TRANSIN",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Bhanupratap &amp; Sindhi Logistics</strong> handles five goods-movement consignments during FY 2026-27:</p><ol><li><strong>Bhanupratap (Punjab)</strong> sells shoes to a Gujarat buyer for ₹ 48,000 (excluding 18% GST = ₹ 8,640; total invoice ₹ 56,640).</li><li><strong>Sindhi Textiles (Ludhiana, Punjab)</strong> sends cloth worth ₹ 48,000 on a Delivery Challan to a job worker in Jalandhar (same State, Punjab).</li><li><strong>Power Electricals (Mumbai)</strong> sends warranty replacement parts worth ₹ 70,000 on a Delivery Challan (not a supply) to Gujarat.</li><li><strong>Ashok Enterprises (Delhi)</strong> orders <strong>Bhagwati Manufacturers (Jaipur)</strong> to ship goods worth ₹ 1,20,000 directly to <strong>Chandra Retailers (Lucknow)</strong> under a Bill-to-Ship-to model.</li><li>An unregistered transporter needs to generate e-way bills on the common portal.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_EASY_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), is an e-way bill mandatory for Bhanupratap's ₹ 48,000 (+ 18% GST) shoe consignment to Gujarat?",
+        "options": [
+          "No, because taxable value (₹ 48,000) is below ₹ 50,000",
+          "Yes, because 'consignment value' includes GST (₹ 48,000 + ₹ 8,640 = ₹ 56,640 > ₹ 50,000)",
+          "No, shoes are exempt from e-way bill",
+          "Only if buyer is unregistered"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(1) Explanation 2, consignment value is the value declared in the invoice/BoS/DC INCLUDING CGST/SGST/UTGST/IGST/cess charged. Here ₹ 56,640 > ₹ 50,000, so e-way bill is mandatory."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_EASY_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), is an e-way bill required for Sindhi Textiles' ₹ 48,000 intra-State job-work movement in Punjab?",
+        "options": [
+          "Yes, all job-work movements require e-way bill irrespective of value",
+          "No, mandatory < ₹ 50,000 job-work rule applies ONLY to INTER-State principal-to-job-worker movements; intra-State ≤ ₹ 50,000 needs no e-way bill",
+          "Yes, because Delivery Challan always requires e-way bill",
+          "No, job work never needs e-way bill"
+        ],
+        "answer": 1,
+        "explanation": "Under the third proviso to Rule 138(1), e-way bill irrespective of value applies to INTER-State transfer of goods by principal to job worker. For intra-State job work valued ≤ ₹ 50,000, e-way bill is not mandatory."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_EASY_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), is Power Electricals required to generate an e-way bill for ₹ 70,000 warranty parts moved for reasons other than supply?",
+        "options": [
+          "No, because it is not a supply",
+          "Yes, Rule 138(1)(ii) mandates e-way bill for movement > ₹ 50,000 even for reasons other than supply (using Delivery Challan value)",
+          "Only if parts are sold later",
+          "No, warranty parts are exempt"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138(1) applies to movement of goods > ₹ 50,000 (i) in relation to a supply, (ii) for reasons other than supply, or (iii) due to inward supply from an unregistered person."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_EASY_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), how many e-way bills are required in the Bill-to-Ship-to movement from Jaipur (B) to Lucknow (C) on behalf of Delhi (A)?",
+        "options": [
+          "Two e-way bills (one for B-to-A and one for A-to-C)",
+          "Only ONE e-way bill (generated by either A or B)",
+          "Three e-way bills",
+          "None, Bill-to-Ship-to is exempt"
+        ],
+        "answer": 1,
+        "explanation": "Per CBIC Press Release dated 23.04.2018, in a Bill-to-Ship-to model, though two tax invoices are issued, only ONE e-way bill is required for the physical movement from B to C, generated by either A or B."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_EASY_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), what 15-digit unique ID must an unregistered transporter obtain on the e-way bill portal?",
+        "options": [
+          "GSTIN",
+          "TRANSIN (Transporter ID)",
+          "IRN",
+          "UIN"
+        ],
+        "answer": 1,
+        "explanation": "An unregistered transporter must enrol on the e-way bill portal to obtain a 15-digit Unique Transporter ID called TRANSIN."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S4_EASY",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "E-Way Bill Generation, Part A/B, 50 km Exception, Validity Period (Rule 138(10)) & Cancellation (Rule 138(9))",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Harish &amp; Babbal Freight</strong> tracks five operational e-way bill rules during FY 2026-27:</p><ol><li><strong>Harish Traders (Surat)</strong> generates an e-way bill at 10:00 AM on 1st August 2026, but the buyer cancels the order and goods are never dispatched.</li><li><strong>A registered supplier</strong> transports goods for 35 km within the same State from its factory to a transporter's godown for further transportation.</li><li><strong>A consignor</strong> dispatches normal cargo (non-ODC) for a distance of 500 km, generating the e-way bill at 11:00 PM on 14th March 2026.</li><li><strong>A registered supplier</strong> hands over goods to Railways for transport from Delhi to Mumbai.</li><li><strong>A consignor</strong> discovers a wrong HSN code in an active e-way bill 3 hours after generation (before dispatch/verification) and tries to edit the HSN code directly.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_EASY_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), within what time limit can Harish Traders cancel the unused e-way bill?",
+        "options": [
+          "Within 72 hours",
+          "Within 24 hours of generation (unless verified in transit u/r 138B)",
+          "Within 15 days",
+          "Cannot be cancelled once generated"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(9), an e-way bill may be cancelled electronically within 24 hours of generation if goods are not transported (provided it has not been verified in transit u/r 138B)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_EASY_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), is furnishing conveyance details in Part B mandatory for the 35 km intra-State movement to the transporter's godown?",
+        "options": [
+          "Yes, Part B is always mandatory",
+          "No, under 3rd proviso to Rule 138(3), Part B is optional for intra-State/UT movement up to 50 km from consignor's PoB to transporter's PoB (or transporter to consignee)",
+          "Only if value is below ₹ 1 lakh",
+          "Yes, unless moved by non-motorised vehicle"
+        ],
+        "answer": 1,
+        "explanation": "Under the 3rd proviso to Rule 138(3) (and proviso to Rule 138(5)), Part B conveyance details need not be furnished for intra-State/UT movement up to 50 km between consignor and transporter (or transporter and consignee)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_EASY_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), for how many days is the e-way bill valid for 500 km normal cargo, and when does Day 1 expire?",
+        "options": [
+          "2 days; expires at 11:00 PM on 16th March",
+          "3 days (200 km/day); Day 1 expires at midnight of 15–16 March, so 3rd day expires at midnight of 17–18 March 2026",
+          "5 days",
+          "1 day"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(10), validity for normal cargo is 1 day up to 200 km + 1 additional day per 200 km or part thereof (500 km = 3 days). Each day expires at midnight of the day immediately following generation date."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_EASY_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), who generates the e-way bill for rail transport, and must Railways carry the e-way bill during transit?",
+        "options": [
+          "Railways generates and carries it",
+          "Registered supplier/recipient generates (entering Railway Receipt No. in Part B); Railways need NOT carry EWB in transit, but cannot deliver goods without EWB",
+          "No EWB needed for Railways",
+          "Only recipient generates after delivery"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(2A) & its proviso, for rail/air/vessel transport, the registered supplier or recipient generates the EWB; Railways need not carry the EWB along with goods (carries invoice/DC/BoS) but shall NOT deliver goods unless EWB is produced at delivery."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_EASY_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), can the consignor edit/correct the wrong HSN code directly in the generated e-way bill?",
+        "options": [
+          "Yes, within 24 hours",
+          "No, an e-way bill CANNOT be edited; it must be cancelled within 24 hours and a fresh e-way bill generated",
+          "Yes, using Part B update",
+          "Yes, through GSTR-1"
+        ],
+        "answer": 1,
+        "explanation": "As noted in ICAI Chapter 10, an e-way bill cannot be edited or corrected once generated; the only option is to cancel it within 24 hours and generate a new one."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S5_EASY",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "E-Way Bill Exemptions (Rule 138(14)) & Acceptance/Rejection (Rule 138(11)-(12))",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>SafeMove &amp; Bullion Traders</strong> evaluates five movement situations during FY 2026-27 (each consignment valued above ₹ 50,000):</p><ol><li>Transports gold jewellery worth ₹ 8,00,000 from Mumbai to Pune.</li><li>Transports imitation jewellery (Heading 7117) worth ₹ 80,000 from Delhi to Jaipur.</li><li>Transports wholly exempt fresh vegetables worth ₹ 1,20,000 from Nashik to Mumbai.</li><li>Transports goods 15 km from factory to a weighbridge for weighment and back, accompanied by a Rule 55 Delivery Challan.</li><li>A supplier generates an e-way bill at 2:00 PM on 1st October 2026; the registered recipient neither accepts nor rejects it on the portal, and goods are delivered on 6th October 2026.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_EASY_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), is an e-way bill required for transporting ₹ 8,00,000 of gold jewellery (Chapter 71)?",
+        "options": [
+          "Yes, because value exceeds ₹ 50,000",
+          "No, jewellery/goldsmiths' wares (Chapter 71) are exempt from e-way bill under Rule 138(14)(a)",
+          "Only for inter-State movement",
+          "Yes, unless moved by air"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(14)(a), jewellery, goldsmiths' and silversmiths' wares (Chapter 71) — EXCEPT imitation jewellery (7117) — are exempt from e-way bill."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_EASY_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), is an e-way bill required for ₹ 80,000 of imitation jewellery (Heading 7117)?",
+        "options": [
+          "No, all jewellery is exempt",
+          "Yes, imitation jewellery (7117) is expressly EXCLUDED from the Chapter 71 e-way bill exemption",
+          "Only above ₹ 5 lakh",
+          "No, if moved by courier"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138(14)(a) Item 5 specifically excludes 'imitation jewellery (7117)' from the exemption; hence e-way bill is mandatory for ₹ 80,000 (> ₹ 50,000)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_EASY_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), is an e-way bill required for ₹ 1,20,000 of wholly exempt fresh vegetables?",
+        "options": [
+          "Yes, because value exceeds ₹ 50,000",
+          "No, exempt goods (other than de-oiled cake) under Notification 2/2017-CT(R) are exempt from e-way bill under Rule 138(14)(e)",
+          "Only for inter-State movement",
+          "Yes, unless transported in bullock cart"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(14)(e), no e-way bill is required where the goods being transported (other than de-oiled cake) are exempt from tax under Notification No. 2/2017-CT(R)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_EASY_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), is an e-way bill required for the 15 km trip to the weighbridge and back on a Delivery Challan?",
+        "options": [
+          "Yes, every non-supply movement > ₹ 50,000 needs EWB",
+          "No, under Rule 138(14)(n), transport up to 20 km to a weighbridge and back accompanied by a Rule 55 Delivery Challan is exempt",
+          "Only up to 10 km",
+          "Yes, if crossing municipal limits"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(14)(n), no e-way bill is required for transport up to 20 km from consignor's PoB to a weighbridge and back, accompanied by a Rule 55 Delivery Challan."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_EASY_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), when is the e-way bill deemed accepted by the recipient under Rule 138(12)?",
+        "options": [
+          "On 6th October 2026 (at delivery)",
+          "At 2:00 PM on 4th October 2026 (72 hours from availability, being earlier than 6th Oct delivery)",
+          "Never deemed accepted without clicking 'Accept'",
+          "After 15 days"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(12), if no acceptance/rejection is communicated, it is deemed accepted within 72 hours of details being made available on the portal (4th Oct 2:00 PM) OR time of delivery (6th Oct), whichever is EARLIER."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S6_EASY",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Documents Carried (Rule 138A), Inspection Reports (Rule 138C), Detention Reporting (Rule 138D) & EWB Blocking (Rule 138E)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Highway Transit &amp; Compliance Ltd.</strong> encounters five enforcement and blocking events during FY 2026-27:</p><ol><li>A truck carrying imported goods from customs port to factory is stopped by an officer for verification.</li><li>A vehicle is intercepted at 3:00 PM on 10th September 2026 for physical inspection of goods in transit.</li><li>During inspection, the officer detains the vehicle for 45 minutes without recording/releasing.</li><li><strong>Mr. A</strong> (a regular taxpayer) fails to file Form GSTR-1 for 2 consecutive months; <strong>Mr. B</strong> (compliant supplier) wants to supply goods to Mr. A and generate an e-way bill.</li><li>A conveyance carries 25 consignments: 20 have valid e-way bills, while 5 lack e-way bills.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_EASY_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), in addition to the e-way bill, what additional document must the driver carry for imported goods under Rule 138A?",
+        "options": [
+          "Shipping Bill",
+          "A copy of the Bill of Entry filed by the importer (with its number and date indicated in Part A)",
+          "Letter of Credit",
+          "No extra document needed"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Rule 138A(1), in case of imported goods, the person-in-charge must also carry a copy of the Bill of Entry filed by the importer and indicate its number and date in Part A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_EASY_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), within what time limits must the officer record Part A (summary) and Part B (final) inspection reports under Rule 138C?",
+        "options": [
+          "Part A within 12 hours; Part B within 24 hours",
+          "Part A within 24 hours; Part B within 3 days (extendable by up to 3 more days), counted from midnight of 10th September 2026",
+          "Part A within 3 days; Part B within 15 days",
+          "Only Part B within 7 days"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138C, Part A summary report must be recorded online within 24 hours and Part B final report within 3 days (extendable by Commissioner/authorised officer up to 3 further days), counted from midnight of the interception date."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_EASY_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), since the vehicle was detained for > 30 minutes (45 minutes), what facility can the transporter use under Rule 138D?",
+        "options": [
+          "Cancel the e-way bill automatically",
+          "Upload the detention information in the specified form on the common portal",
+          "Claim automatic ₹ 10,000 compensation",
+          "Drive away without clearance"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138D, where a vehicle has been intercepted and detained for a period exceeding 30 minutes, the transporter may upload the said information in the specified form on the common portal."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_EASY_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), under Rule 138E, whose e-way bill generation is blocked for outward supplies?",
+        "options": [
+          "Both Mr. A and Mr. B are blocked from generating any EWB",
+          "Mr. A is blocked ONLY for outward movement of goods; Mr. B (compliant) CAN still generate an EWB to supply goods to Mr. A",
+          "Mr. A is blocked only as recipient",
+          "Blocking applies only after 6 months of default"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138E, blocking applies to Part A for outward movement of goods of the defaulting GSTIN (Mr. A). Mr. B can still generate an EWB for supplying goods to Mr. A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_EASY_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), per Circular No. 49/23/2018-GST, which consignments can be detained/confiscated?",
+        "options": [
+          "All 25 consignments",
+          "ONLY the 5 consignments (and conveyance) in respect of which violation is established, not the 20 compliant consignments",
+          "None, if 80% are compliant",
+          "Only the conveyance, not the goods"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 49/23/2018-GST dated 21.06.2018, detention/confiscation can be made ONLY with respect to the 5 non-compliant consignments and the conveyance, not the 20 compliant consignments."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S1_MEDIUM",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Tea/Rubber/Coffee Auction & Private Treaty (Circulars 23/23/2017 & 47/21/2018), Transporter's Godown APoB (Circular 61/35/2018) & Retention Dispute",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Assam Tea Estates &amp; Textile Traders</strong> faces five practical accounts and storage situations during FY 2026-27:</p><ol><li><strong>Assam Tea Estates</strong> (principal) sells tea through an auctioneer (and also via private treaty), storing tea in multiple third-party auction warehouses; wants to maintain books relating to those APoBs at its PPoB.</li><li><strong>A registered textile trader</strong> in Surat uses a transporter's godown in Surat for temporary storage of purchased cloth prior to delivery to its shop.</li><li><strong>Nakshatra Exports</strong> files its FY 2024-25 Annual Return on 31st December 2025; later, a GST appeal for FY 2024-25 is finally disposed of in <strong>March 2033</strong>.</li><li>During an inspection, GST officers find ₹ 4,00,000 of taxable goods stored at an undeclared godown without any valid documents.</li><li>Officers also find a loose register belonging to Nakshatra Exports at an undeclared flat and presume it is maintained by Nakshatra.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_MEDIUM_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), per Circulars 23/23/2017 and 47/21/2018-GST, what must the principal and auctioneer do to maintain APoB books at their PPoB and claim ITC?",
+        "options": [
+          "Cannot maintain APoB books at PPoB under any circumstances",
+          "Declare warehouses as APoB (buyer too if storing there) and intimate jurisdictional PO in writing about keeping APoB books at PPoB; eligible for ITC",
+          "Obtain separate GSTIN for every warehouse",
+          "Only auctioneer can claim ITC, not principal"
+        ],
+        "answer": 1,
+        "explanation": "Per Circulars 23/23/2017-GST & 47/21/2018-GST, for tea/coffee/rubber auctions (and tea private treaties), principal & auctioneer declare warehouses as APoB and may keep APoB books at PPoB after intimating the jurisdictional PO in writing, and remain eligible for ITC."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_MEDIUM_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), per Circular No. 61/35/2018-GST, how are APoB declaration, e-way bill validity, and account-keeping handled for goods stored in the transporter's godown?",
+        "options": [
+          "Transporter must add recipient's shop as APoB",
+          "Recipient declares transporter's godown as APoB; EWB deemed concluded on reaching godown (no extension needed); recipient may keep godown books at PPoB u/r 56(7)",
+          "EWB must be extended daily while stored in godown",
+          "New EWB not needed when moving from godown to recipient's other PoB"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 61/35/2018-GST, the recipient declares the transporter's godown as APoB; EWB concludes on arrival at the godown (new EWB needed for onward movement to another PoB); and recipient can keep books at PPoB u/r 56(7)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_MEDIUM_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), until when must Nakshatra Exports retain its FY 2024-25 records under Section 36 proviso?",
+        "options": [
+          "31st December 2031 (72 months from 31st Dec 2025)",
+          "March 2034 (1 year after March 2033 final disposal of appeal, being later than 31st Dec 2031)",
+          "March 2033 (date of disposal)",
+          "31st December 2032"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Section 36, where an appeal/proceeding is pending, records must be retained for 1 year after final disposal (March 2034) OR 72 months from Annual Return due date (31st Dec 2031), whichever is LATER."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_MEDIUM_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), what action will the Proper Officer take regarding the ₹ 4,00,000 taxable goods stored at an undeclared godown without valid documents?",
+        "options": [
+          "Only impose ₹ 5,000 fine",
+          "Determine tax payable on such goods as if they had been supplied by the registered person (Rule 56(6) / Sec 35(6))",
+          "Ignore if goods are tax-paid",
+          "Confiscate only the building"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 56(6) r/w Sec 35(6), if taxable goods are stored at an undeclared place without valid documents, the PO determines tax payable on such goods as if supplied by the registered person."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_MEDIUM_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), is the officers' presumption regarding the loose register found at an undeclared flat valid?",
+        "options": [
+          "No, registers outside PPoB/APoB are inadmissible",
+          "Yes, under Rule 56(10), unless proved otherwise, any documents/books belonging to a registered person found at undeclared premises are presumed maintained by him",
+          "Only if digitally signed",
+          "Only if found at a transporter's office"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 56(10), unless proved otherwise, if any documents, registers, or books of account belonging to a registered person are found at any premises other than those mentioned in the registration certificate, they shall be presumed to be maintained by him."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S2_MEDIUM",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Consignment Value (Mixed Exempt + Taxable), Beauty Cosmetics Split Invoices (Rule 138(7)), Common Enrolment (Rule 58(1A)) & Unregistered Cause",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Beauty Cosmetics &amp; Radhey Transporters</strong> handles five consignment-value and transporter-enrolment scenarios during FY 2026-27:</p><ol><li><strong>A grocery wholesaler</strong> issues a single invoice containing ₹ 40,000 taxable biscuits (incl. 18% GST) and ₹ 35,000 wholly exempt fresh milk (total invoice ₹ 75,000).</li><li><strong>Beauty Cosmetics (Mumbai)</strong> fulfils a ₹ 1,20,000 Delhi order via two stores: Dadar store issues Invoice-1 for ₹ 55,000 and Malad store issues Invoice-2 for ₹ 65,000; both are loaded into a single truck of Radhey Transporters.</li><li><strong>A small trader (Mumbai)</strong> issues 3 separate invoices of ₹ 22,000, ₹ 20,000, and ₹ 18,000 (total ₹ 60,000) to a buyer in Surat, loaded in one truck without generating EWBs.</li><li><strong>Speedy Cargo Ltd.</strong> is a GST-registered transporter holding GSTINs in 5 States under the same PAN and obtains a Unique Common Enrolment Number under Rule 58(1A).</li><li><strong>An unregistered supplier</strong> sells ₹ 60,000 taxable goods to a known GST-registered recipient who arranges transport.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_MEDIUM_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), is an e-way bill required for the ₹ 75,000 mixed invoice (₹ 40,000 taxable + ₹ 35,000 exempt)?",
+        "options": [
+          "Yes, because total invoice ₹ 75,000 > ₹ 50,000",
+          "No, because consignment value EXCLUDES exempt supply value; taxable portion ₹ 40,000 ≤ ₹ 50,000",
+          "Yes, unless fresh milk is in cans",
+          "No, because biscuits are exempt"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(1) Explanation 2, consignment value EXCLUDES the value of exempt supply of goods where an invoice is issued for both exempt and taxable goods. Since ₹ 40,000 ≤ ₹ 50,000, no EWB is required."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_MEDIUM_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), how must Beauty Cosmetics / Radhey Transporters generate e-way bills for the ₹ 55,000 and ₹ 65,000 invoices in one truck?",
+        "options": [
+          "Club both invoices into 1 single EWB of ₹ 1,20,000",
+          "Generate 2 separate EWBs (one per invoice), and transporter may optionally generate 1 Consolidated EWB in Form GST EWB-02",
+          "Only 1 EWB for ₹ 65,000",
+          "No EWB needed as each store is a branch"
+        ],
+        "answer": 1,
+        "explanation": "Multiple invoices CANNOT be clubbed into one EWB—each invoice (> ₹ 50,000) requires its own EWB. Thereafter, the transporter may optionally generate a Consolidated EWB (Form GST EWB-02)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_MEDIUM_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), what is the transporter's obligation under Rule 138(7) for carrying 3 inter-State invoices (₹ 22k + ₹ 20k + ₹ 18k = ₹ 60k) in one truck?",
+        "options": [
+          "No EWB needed as each invoice is ≤ ₹ 50,000",
+          "Transporter MUST generate EWBs in EWB-01 for each consignment (and may generate EWB-02) since aggregate inter-State consignment value in conveyance > ₹ 50,000",
+          "Only if carried by rail",
+          "Consignor must pay penalty, transporter has no duty"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(7), where consignor/consignee has not generated EWB and aggregate consignment value in the conveyance exceeds ₹ 50,000, the road transporter MUST generate EWB in EWB-01 for inter-State supply (and may generate EWB-02)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_MEDIUM_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), once Speedy Cargo Ltd. obtains a Unique Common Enrolment Number under Rule 58(1A), can it continue using its 5 State GSTINs for e-way bills?",
+        "options": [
+          "Yes, it can use either GSTIN or Common Enrolment Number",
+          "No, under Rule 58(1A), once a transporter obtains a Unique Common Enrolment Number, it shall NOT be eligible to use any of its GSTINs for e-way bill purposes",
+          "Only for intra-State EWBs",
+          "Yes, for 90 days"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 58(1A), once a multi-State registered transporter obtains a Unique Common Enrolment Number, he is NOT eligible to use any of his GSTINs for Chapter XVI e-way bill purposes."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_MEDIUM_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), who is deemed to cause the movement of goods when an unregistered supplier supplies ₹ 60,000 goods to a known registered recipient?",
+        "options": [
+          "The unregistered supplier",
+          "The registered recipient (Explanation 1 to Rule 138(3)), who must furnish Part A/generate EWB",
+          "No EWB required for purchases from unregistered persons",
+          "Only the driver"
+        ],
+        "answer": 1,
+        "explanation": "Under Explanation 1 to Rule 138(3), where goods are supplied by an unregistered supplier to a registered recipient who is known at commencement of movement, the movement is deemed caused by such registered recipient."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S3_MEDIUM",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "E-Way Bill Validity (ODC vs Normal, Multimodal Ship), Part-A Slip 15-Day Rule, Extension (8 Hours) & Assigning EBN",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Oceanic &amp; HeavyCargo Logistics</strong> manages five transit-timing scenarios during FY 2026-27:</p><ol><li>Dispatches a single indivisible turbine exceeding Central Motor Vehicle Rules dimensional limits (Over Dimensional Cargo) for a distance of <strong>85 km</strong>.</li><li><strong>Babbal Associates</strong> moves normal goods 450 km from Cochin to Chandigarh via a multimodal route involving <strong>road + ship + air + road</strong>.</li><li>A consignor fills Part A on <strong>1st October 2026</strong> (generating an EBN), and the transporter enters Part B (vehicle number) on <strong>4th October 2026</strong>.</li><li>Due to a sudden flood/highway landslide, a consignment's e-way bill expires at <strong>12:00 midnight on 10th October 2026</strong>; the transporter extends validity at <strong>6:00 AM on 11th October 2026</strong>.</li><li>A consignor generates an EWB, updates Part B with Transporter-1's vehicle number, and later tries to assign the EBN on the portal to Transporter-2.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_MEDIUM_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), what is the e-way bill validity period for 85 km of Over Dimensional Cargo (ODC)?",
+        "options": [
+          "1 day",
+          "5 days (20 km/day: 1 day up to 20 km + 4 additional days for remaining 65 km)",
+          "4 days",
+          "2 days"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(10), for ODC (and multimodal shipments with at least one ship leg), validity is 1 day up to 20 km + 1 additional day for every 20 km or part thereof: 20 + 20 + 20 + 20 + 5 = 5 days."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_MEDIUM_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), for the 450 km multimodal shipment involving a ship leg, which distance slab applies under Rule 138(10)?",
+        "options": [
+          "200 km per day (3 days)",
+          "20 km per day (23 days), because multimodal shipment involving at least one leg by ship shares the ODC 20 km/day slab",
+          "100 km per day (5 days)",
+          "No EWB needed for ship leg"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138(10) Sl. No. 3 & 4 apply the 20 km/day validity slab to BOTH Over Dimensional Cargo AND multimodal shipments in which at least one leg involves transport by ship."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_MEDIUM_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), from which date does the e-way bill validity start, and what is the max window to update Part B on an EBN?",
+        "options": [
+          "Starts 1st October; Part B window 24 hours",
+          "Starts 4th October 2026 (first entry in Part B); EBN is valid for 15 days for updating Part B (2nd proviso to Rule 138(9))",
+          "Starts 1st October; Part B window 15 days",
+          "Starts 5th October; Part B window 72 hours"
+        ],
+        "answer": 1,
+        "explanation": "Validity starts ONLY when the first entry is made in Part B (4th Oct 2026), and is not recalculated for subsequent Part B updates. Under 2nd proviso to Rule 138(9), the EBN is valid for 15 days for updating Part B."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_MEDIUM_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), was the transporter's extension at 6:00 AM on 11th October 2026 valid?",
+        "options": [
+          "No, EWB can never be extended after expiry",
+          "Yes, validity may be extended by the transporter within 8 hours from expiry (by 8:00 AM on 11th Oct) under exceptional circumstances",
+          "No, only Commissioner can extend",
+          "Yes, within 24 hours of expiry"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(10) third proviso & FAQs, a transporter can extend EWB validity in exceptional circumstances (natural calamity, trans-shipment delay, accident, etc.) within 8 hours from the time of its expiry."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_MEDIUM_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), can the consignor assign the EBN to Transporter-2 AFTER Part B has already been updated?",
+        "options": [
+          "Yes, consignor can reassign anytime",
+          "No, under proviso to Rule 138(5A), once conveyance details are updated in Part B, the consignor/recipient who furnished Part A cannot assign EBN to another transporter (only the transporter can update/assign)",
+          "Yes, within 24 hours",
+          "Only if distance > 200 km"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Rule 138(5A), once details of conveyance have been updated by the transporter in Part B, the consignor or recipient who furnished Part A shall NOT be allowed to assign the EBN to another transporter."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S4_MEDIUM",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Rule 138(14) E-Way Bill Exemptions: De-Oiled Cake, LPG Cylinders, Nepal/Bhutan Transit, Customs Bond & Non-Taxable Fuels",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Indo-Nepal &amp; Energy Movers</strong> transports five consignments valued above ₹ 50,000 during FY 2026-27:</p><ol><li>Transports <strong>de-oiled cake</strong> (exempt from GST under Notification No. 2/2017-CT(R)) worth ₹ 1,50,000 from Indore to Jaipur.</li><li>Transports <strong>empty LPG cylinders</strong> worth ₹ 90,000 for refilling (movement for reasons other than supply).</li><li>Transports <strong>used personal household furniture</strong> worth ₹ 2,50,000 during an employee's family relocation.</li><li>Transports <strong>transit cargo</strong> worth ₹ 12,00,000 from Kolkata Port to Kathmandu (Nepal).</li><li>Transports <strong>empty cargo containers</strong> worth ₹ 4,00,000 from Delhi ICD to Mumbai Port, plus <strong>diesel</strong> worth ₹ 3,00,000.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_MEDIUM_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), is an e-way bill required for transporting ₹ 1,50,000 of exempt de-oiled cake?",
+        "options": [
+          "No, all exempt goods under Notif 2/2017-CT(R) are exempt",
+          "Yes, Rule 138(14)(e) specifically excludes 'de-oiled cake' from the exempt-goods EWB exemption",
+          "Only if transported by rail",
+          "No, agricultural products never need EWB"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138(14)(e) exempts goods exempt under Notification 2/2017-CT(R) 'other than de-oiled cake'. Thus, de-oiled cake > ₹ 50,000 requires an e-way bill."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_MEDIUM_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), is an e-way bill required for moving ₹ 90,000 of empty LPG cylinders for refilling (other than supply)?",
+        "options": [
+          "Yes, non-supply movement > ₹ 50,000 needs EWB",
+          "No, Rule 138(14)(o) exempts empty cylinders for packing LPG moved for reasons other than supply",
+          "Only if cylinders belong to HPCL/BPCL",
+          "Yes, unless distance < 50 km"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(14)(o), no e-way bill is required where empty cylinders for packing of liquefied petroleum gas are moved for reasons other than supply."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_MEDIUM_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), is an e-way bill required for ₹ 2,50,000 of used personal and household effects?",
+        "options": [
+          "Yes, above ₹ 50,000",
+          "No, exempt under Rule 138(14)(a) Item 7 (used personal and household effects)",
+          "Only if transported within same State",
+          "Yes, if moved by a GST-registered packer"
+        ],
+        "answer": 1,
+        "explanation": "Used personal and household effects are listed at S. No. 7 of Rule 138(14)(a) and are exempt from e-way bill."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_MEDIUM_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), is an e-way bill required for transit cargo from Kolkata Port to Kathmandu (Nepal)?",
+        "options": [
+          "Yes, up to the Indo-Nepal border",
+          "No, Rule 138(14)(i) exempts transit cargo from or to Nepal or Bhutan",
+          "Only if value exceeds ₹ 5 lakh",
+          "Yes, unless under customs seal"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(14)(i), no e-way bill is required where the goods being transported are transit cargo from or to Nepal or Bhutan."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_MEDIUM_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), are e-way bills required for empty cargo containers or high-speed diesel?",
+        "options": [
+          "Required for both",
+          "Not required for either: empty cargo containers are exempt u/r 138(14)(m), and high-speed diesel is exempt u/r 138(14)(f)",
+          "Required for diesel, not containers",
+          "Required for containers, not diesel"
+        ],
+        "answer": 1,
+        "explanation": "Empty cargo containers are exempt under Rule 138(14)(m), and non-taxable goods (alcoholic liquor, petroleum crude, HSD, petrol, natural gas, ATF) are exempt under Rule 138(14)(f)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S5_MEDIUM",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Rule 138E Blocking (Composition, Regular, GSTR-1, Suspended), Commissioner Unblocking & E-Invoice Auto-Population",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Delta &amp; Gamma Traders</strong> experiences five e-way bill blocking and portal-integration issues during FY 2026-27:</p><ol><li><strong>Delta Composition</strong> has not furnished its statement for payment of self-assessed tax (CMP-08) for <strong>2 consecutive quarters</strong>.</li><li><strong>Gamma Regular</strong> has filed GSTR-3B for October 2026, but has NOT furnished GSTR-1 for <strong>2 consecutive months</strong> (September &amp; October 2026).</li><li><strong>Epsilon Ltd.</strong>'s GST registration is suspended under Rule 21A; Epsilon tries to generate an EWB as a <em>recipient</em> for inward purchases from a compliant supplier.</li><li>Delta Composition applies to the Jurisdictional Commissioner showing genuine medical emergency for unblocking EWB generation; the Commissioner wishes to reject the request without hearing Delta.</li><li><strong>Omega Ltd.</strong> (turnover ₹ 15 crore) generates an e-invoice (IRN) with Transporter ID and Vehicle No. and asks if it must separately enter Part A on the EWB portal.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_MEDIUM_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1) and (2), are Delta Composition and Gamma Regular blocked from outward EWB generation under Rule 138E?",
+        "options": [
+          "Only Delta is blocked",
+          "Both are blocked: Delta for 2 consecutive quarters CMP-08 default (Rule 138E(a)), and Gamma for 2 months GSTR-1 default (Rule 138E(c))",
+          "Only Gamma is blocked",
+          "Neither is blocked until 6 months default"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138E blocks outward Part A EWB generation for: (a) composition taxpayer defaulting 2 consecutive quarters; (b) regular taxpayer defaulting 2 consecutive tax periods' returns; (c) regular taxpayer defaulting GSTR-1 for any 2 months/quarters; (d) Rule 21A suspended registration."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_MEDIUM_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), can a Rule 21A suspended GSTIN (Epsilon Ltd.) receive goods under an EWB generated as recipient/by supplier?",
+        "options": [
+          "No, suspended GSTIN cannot appear even as recipient",
+          "Yes, Rule 138E blocks ONLY outward movement of the defaulting/suspended GSTIN; it can get EWB generated as recipient or transporter",
+          "Only with Commissioner's order",
+          "Only for value < ₹ 50,000"
+        ],
+        "answer": 1,
+        "explanation": "As clarified in ICAI Chapter 10, blocking under Rule 138E applies ONLY to outward movement of the defaulting/suspended supplier GSTIN; a suspended GSTIN can still have an EWB generated as recipient or transporter."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_MEDIUM_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), can the Commissioner reject Delta's Rule 138E unblocking application without an opportunity of being heard?",
+        "options": [
+          "Yes, unblocking is purely discretionary",
+          "No, proviso to Rule 138E mandates that an order rejecting such request shall not be passed without giving a reasonable opportunity of being heard",
+          "Yes, if default exceeds 1 quarter",
+          "Only SGST Commissioner can hear"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138E, the Commissioner may allow unblocking on sufficient cause for reasons recorded in writing, and shall NOT reject the request without giving a reasonable opportunity of being heard."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_MEDIUM_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), must Omega Ltd. manually re-enter Part A on the e-way bill portal after generating an e-invoice (IRN)?",
+        "options": [
+          "Yes, IRP and EWB portals are separate",
+          "No, Part A of the e-way bill is auto-populated by the common portal from the e-invoice data (and QR code with embedded IRN suffices in lieu of physical invoice)",
+          "Only for inter-State supplies",
+          "Yes, if value > ₹ 1 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138A, where an e-invoice is issued, Part A of EWB is auto-populated from the e-invoice data, and electronic production of the QR code with embedded IRN suffices in lieu of physical invoice."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_MEDIUM_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "If an e-way bill Part A is furnished by an unregistered supplier/recipient, how are they informed, and how does a registered supplier use Part A?",
+        "options": [
+          "No intimation; Part A cannot be used in returns",
+          "Unregistered person is informed electronically (if mobile/email available); registered supplier may utilise Part A data for furnishing Form GSTR-1 (Rule 138(8))",
+          "Part A auto-populates GSTR-3B directly",
+          "Only transporter sees Part A"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(8) & its proviso, Part A data is made available to the registered supplier to utilise for Form GSTR-1, and an unregistered supplier/recipient is informed electronically if mobile/email is available."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S6_MEDIUM",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Electronic Records, Backup, Access/Passwords, Edit Logs & Carrier/C&F Agent Records (Rules 56 & 57)",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>TechBooks &amp; C&amp;F Logistics</strong> undergoes a GST departmental audit of its accounting systems during FY 2026-27:</p><ol><li><strong>TechBooks Ltd.</strong> maintains all GST ledgers in encrypted ERP files; during inspection, it refuses to share file passwords and internal item-code explanations with the audit officer.</li><li>An audit check reveals that TechBooks' ERP allows staff to edit and delete past invoice entries without maintaining any audit trail/log.</li><li><strong>Ashoka C&amp;F Agency</strong> (Kandla Port) holds custody of imported machinery parts for delivery to Precision Engineering Ltd. (registered) and claims it need not keep records since it does not own the goods.</li><li><strong>Bharat Roadways</strong> (a registered transporter with 3 branches in Chandigarh, Ludhiana, and Amritsar) maintains one consolidated register at Chandigarh without branch-wise or GSTIN details.</li><li><strong>A registered service provider</strong> (IT consultancy) maintains only bank statements and outward invoices, omitting records of goods used and input services utilised.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_MEDIUM_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), is TechBooks justified in withholding file passwords and code explanations from the Proper Officer?",
+        "options": [
+          "Yes, ERP passwords are confidential trade secrets",
+          "No, under Rule 57(3), a person storing electronic records MUST, on demand, provide file details, passwords, code explanations, and a sample print copy",
+          "Only if ordered by High Court",
+          "Only for the current financial year"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 57(3), where accounts/records are stored electronically, the registered person shall, on demand, provide file details, passwords, explanation for codes used, and a sample copy in print form."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_MEDIUM_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), which Rule 56 requirement is violated by TechBooks' ERP lacking an edit/delete log?",
+        "options": [
+          "Rule 56(18)",
+          "Rule 56(9) / Rule 57: where registers/documents are maintained electronically, a log of every entry edited or deleted MUST be maintained",
+          "Rule 58(1)",
+          "Section 36"
+        ],
+        "answer": 1,
+        "explanation": "Rule 56(9) mandates that where registers and other documents are maintained electronically, a log of every entry edited or deleted shall be maintained."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_MEDIUM_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), is Ashoka C&F Agency's claim valid that it need not keep records because it is not the owner?",
+        "options": [
+          "Yes, only owners maintain records",
+          "No, under Rule 56(17), any person having custody over goods as a carrier or C&F agent on behalf of a registered person MUST maintain true and correct records and produce them on demand",
+          "Only for exported goods",
+          "Only if value > ₹ 10 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 56(17), any person having custody over goods in the capacity of a carrier or clearing and forwarding (C&F) agent for delivery/dispatch on behalf of any registered person must maintain true and correct records of such goods."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_MEDIUM_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), what is defective in Bharat Roadways' record-keeping under Rule 58(4)(a)?",
+        "options": [
+          "Nothing, consolidated register at HO is sufficient",
+          "Under Rule 58(4)(a), a transporter must maintain records of goods transported, delivered, and stored in transit along with GSTIN of registered consignor and consignee FOR EACH OF HIS BRANCHES",
+          "Only vehicle numbers are needed",
+          "Only inter-State consignments need records"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 58(4)(a), every transporter must maintain records of goods transported, delivered, and stored in transit along with GSTIN of registered consignor and consignee for EACH of his branches."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_MEDIUM_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), which additional records must the registered service provider maintain under Rule 56(13)?",
+        "options": [
+          "Monthly factory production accounts",
+          "Accounts showing quantitative details of goods used in provision of services, details of input services utilised, and services supplied",
+          "Only GSTR-3B copies",
+          "No additional records for service providers"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 56(13), every registered person supplying services must additionally maintain accounts showing quantitative details of goods used in provision of services, details of input services utilised, and services supplied."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S7_MEDIUM",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Verification & Inspection (Rules 138B & 138C): Repeated Verification Bar, Specific Evasion Approval & Parcel Space Exclusion",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>InterState Express Carriers</strong> faces five enforcement situations on highways and railways during FY 2026-27:</p><ol><li>A truck's e-way bill and goods are physically verified in <strong>Nagpur (Maharashtra)</strong> by an authorised officer; 100 km later at <strong>Amravati (Maharashtra)</strong>, another squad stops the same truck for a second routine physical verification without any new evasion intelligence.</li><li>An officer NOT normally authorised for highway interception receives specific secret information of tax evasion by a particular truck and wants to conduct physical verification.</li><li>An officer intercepts a truck at <strong>4:00 PM on 1st October 2026</strong> and records the summary inspection report (Part A) at <strong>8:00 PM on 2nd October 2026</strong>.</li><li>A trader leases dedicated <strong>parcel space in Indian Railways</strong> to transport ₹ 1,80,000 of goods and claims the 'transported by railways' exemptions/rules apply to his leased parcel space.</li><li>The Commissioner notifies a class of transporters to embed unique <strong>RFID devices</strong> on conveyances and map e-way bills to RFID prior to movement.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S7_MEDIUM_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), is the second routine physical verification at Amravati (same State) permissible under Rule 138C(2)?",
+        "options": [
+          "Yes, every check-post can verify again",
+          "No, once physical verification is done at one place within the State/UT or another State/UT, no further physical verification shall be carried out again in the State/UT unless specific evasion information arises subsequently",
+          "Yes, if distance exceeds 50 km",
+          "Only if truck changed driver"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138C(2), where physical verification of goods on a conveyance has been done during transit at one place within the State/UT or in any other State/UT, no further physical verification shall be carried out again in the State/UT unless specific information relating to tax evasion is made available subsequently."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S7_MEDIUM_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), under Rule 138B(3), what must the officer obtain before physically verifying the specific conveyance on evasion intelligence?",
+        "options": [
+          "Court warrant",
+          "Necessary approval of the Commissioner or an officer authorised by him in this behalf",
+          "Consent of the driver",
+          "No approval needed"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138B(3), on receipt of specific information on evasion of tax, physical verification of a specific conveyance can be carried out by any other officer ONLY after obtaining necessary approval of the Commissioner or an officer authorised by him."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S7_MEDIUM_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), was the Part A summary report recorded at 8:00 PM on 2nd October 2026 within the 24-hour limit of Rule 138C(1)?",
+        "options": [
+          "No, 28 hours elapsed from 4:00 PM on 1st Oct",
+          "Yes, because under Rule 138C(1) Explanation, the 24-hour period is counted from the MIDNIGHT of 1st October 2026 (i.e., up to midnight of 2nd Oct)",
+          "No, limit is 12 hours",
+          "Yes, because limit is 3 days"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138C(1), the 24-hour (Part A) and 3-day (Part B) periods are counted from the MIDNIGHT of the date on which the vehicle was intercepted (midnight of 1st Oct -> valid till midnight of 2nd Oct)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S7_MEDIUM_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), is the trader's claim valid that leased parcel space in railways falls under 'transported by railways'?",
+        "options": [
+          "Yes, all rail movement is covered",
+          "No, ICAI Chapter 10 explicitly notes that 'transported by railways / transport of goods by rail' does NOT include cases where leasing of parcel space by railways takes place",
+          "Yes, if value < ₹ 5 lakh",
+          "Only for Central Government"
+        ],
+        "answer": 1,
+        "explanation": "As noted in ICAI Chapter 10 (Point 19), the expressions 'transported by railways', 'transportation of goods by railways', etc., do NOT include cases where leasing of parcel space by railways takes place."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S7_MEDIUM_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), where an EWB is mapped to an RFID device, how must the person-in-charge and officer handle verification?",
+        "options": [
+          "Physical paper EWB is still mandatory",
+          "Mapping EWB to RFID satisfies Rule 138A(1)(b), and verification of vehicle movement is done through RFID readers installed by Commissioner u/r 138B(2)",
+          "RFID replaces invoice/DC too",
+          "RFID is optional for notified transporters"
+        ],
+        "answer": 1,
+        "explanation": "Under Rules 138A & 138B, notified transporters must map EWB to a unique RFID embedded on the conveyance, and verification is carried out through RFID readers."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S8_MEDIUM",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Who Generates EWB (Own/Hired/Road Transporter/Air/Vessel), Part A Authorisation (ECO/Courier) & Inter-State Handicrafts",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>SwiftAir &amp; Courier Network</strong> handles five e-way bill responsibility cases during FY 2026-27 (all consignments > ₹ 50,000 unless stated):</p><ol><li><strong>A registered supplier</strong> transports goods from Delhi to Jaipur in his <strong>own truck</strong>.</li><li><strong>A registered supplier</strong> hands over goods to a <strong>road transporter</strong> without generating an e-way bill himself.</li><li><strong>A registered recipient</strong> arranges transport of goods by <strong>air cargo</strong> from Bengaluru to Kolkata.</li><li><strong>An unregistered handicraft artisan</strong> (exempt u/s 24(i)/(ii) / Notif 03/2018-IT) transports ₹ 35,000 (< ₹ 50,000) of notified handicraft goods from Jaipur to Delhi.</li><li><strong>An e-commerce supplier</strong> authorises an ECO/courier agency to furnish Part A of Form GST EWB-01 on its behalf.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S8_MEDIUM_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), who must generate the e-way bill when goods move in the registered supplier's own truck?",
+        "options": [
+          "The driver personally",
+          "The registered supplier himself (Rule 138(2)) by furnishing Part B",
+          "The recipient in Jaipur",
+          "No EWB needed for own vehicle"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(2), where goods are transported by a registered person (consignor or consignee) in his own/hired/public conveyance by road, that registered person must generate the EWB."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S8_MEDIUM_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), when goods (> ₹ 50,000) are handed to a road transporter without the supplier generating EWB, who furnishes Part A and who generates the EWB?",
+        "options": [
+          "Transporter furnishes both Part A and Part B without supplier input",
+          "Registered person furnishes transporter info in Part B + Part A (or authorises transporter for Part A), and the road transporter generates the EWB on the portal (Rule 138(3))",
+          "Recipient must generate EWB",
+          "No EWB needed"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(3), where EWB is not generated by the registered person and goods are handed over to a road transporter, the registered person furnishes transporter info and the transporter generates the EWB based on Part A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S8_MEDIUM_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), for air cargo transport, who generates the e-way bill and when can Part B (Airway Bill No.) be furnished?",
+        "options": [
+          "Airline generates EWB",
+          "Registered supplier or recipient generates EWB and may furnish Part B (Airway Bill No.) either BEFORE or AFTER commencement of movement (Rule 138(2A))",
+          "Part B must be entered strictly before flight departure",
+          "Air cargo is exempt from EWB"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(2A), for transport by rail, air, or vessel, the registered supplier or recipient generates the EWB and may furnish Part B (RR/AWB/Bill of Lading No.) either before or after commencement of movement."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S8_MEDIUM_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), is the unregistered handicraft artisan required to generate an e-way bill for ₹ 35,000 (< ₹ 50,000) inter-State movement?",
+        "options": [
+          "No, value is ≤ ₹ 50,000",
+          "Yes, under the 4th proviso to Rule 138(1), inter-State transport of handicraft goods by a Sec 24(i)/(ii) exempt person requires EWB irrespective of consignment value (using unique enrolment number)",
+          "No, because he is unregistered",
+          "Only if moving by air"
+        ],
+        "answer": 1,
+        "explanation": "Under the 4th proviso to Rule 138(1) and 4th proviso to Rule 138(3), an unregistered person exempt u/s 24(i)/(ii) making inter-State transport of handicraft goods MUST obtain an enrolment number and generate EWB irrespective of value."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S8_MEDIUM_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), can an ECO or courier agency furnish Part A of Form GST EWB-01?",
+        "options": [
+          "No, only consignor/consignee can furnish Part A",
+          "Yes, under the 2nd proviso to Rule 138(1), ECO or courier agency may furnish Part A on an authorisation received from the consignor",
+          "Only if value > ₹ 1 lakh",
+          "Only for intra-State supplies"
+        ],
+        "answer": 1,
+        "explanation": "Under the second proviso to Rule 138(1), where goods are supplied through an ECO or courier agency, Part A may be furnished by such ECO or courier agency on authorisation from the consignor."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S1_HARD",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Accounts & Records Deep Dive: Tea/Coffee/Rubber Auction + Unaccounted Goods (Sec 35(6)) + Retention + Composition vs Normal + Electronic Backup",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Nilgiri Tea &amp; Infra Group</strong> undergoes a comprehensive GST inspection during FY 2026-27:</p><ol><li><strong>Nilgiri Estates</strong> (principal) sells tea through <strong>Coonoor Auctioneers</strong> via both auction and private treaty, storing tea in 4 warehouses; both wish to keep APoB stock books at their PPoBs and claim ITC on warehouse rent.</li><li><strong>Nilgiri Infra</strong> (works contractor) keeps only a combined company-wide ledger without contract-wise supplier/payment/utilisation details.</li><li>Officers discover ₹ 5,00,000 of unaccounted raw tea leaves at an undeclared shed without any valid documents.</li><li><strong>Nilgiri Estates</strong> filed its FY 2023-24 Annual Return on 31st December 2024; an investigation under Chapter XIX for FY 2023-24 concludes on <strong>15th August 2031</strong>.</li><li>Nilgiri's cloud server crashes and it has no electronic backup to restore FY 2025-26 records within a reasonable time.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_HARD_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), how can Nilgiri Estates and Coonoor Auctioneers lawfully keep APoB books at PPoB and claim ITC for both auction and private-treaty tea?",
+        "options": [
+          "Private treaty tea cannot use warehouse APoB relaxation",
+          "Declare warehouses as APoB (buyer too if storing there) and intimate jurisdictional PO in writing; both are eligible for ITC (Circulars 23/23/2017 & 47/21/2018)",
+          "Only auctioneer can keep books at PPoB",
+          "Must keep manual books at all 4 warehouses"
+        ],
+        "answer": 1,
+        "explanation": "Circulars 23/23/2017-GST & 47/21/2018-GST extend the warehouse-as-APoB, books-at-PPoB (upon written intimation to PO), and ITC eligibility to BOTH auction of tea/coffee/rubber AND supply of tea through private treaty."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_HARD_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), which specific Rule 56(14) mandate is violated by Nilgiri Infra's combined company-wide ledger?",
+        "options": [
+          "Rule 56(12) monthly production accounts",
+          "Rule 56(14): works contractor MUST keep SEPARATE accounts for each works contract showing contractee, suppliers, goods/services received & utilised, and payments received",
+          "Rule 56(11) agent accounts",
+          "Rule 58(4) transporter accounts"
+        ],
+        "answer": 1,
+        "explanation": "Rule 56(14) mandates separate accounts for EACH works contract with contractee details, supplier details, goods/services received & utilised, and payments received."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_HARD_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), under Section 35(6) read with Rule 56(6), how will the PO treat the ₹ 5,00,000 unaccounted tea leaves at the undeclared shed?",
+        "options": [
+          "Confiscate without tax demand",
+          "Determine tax payable on ₹ 5,00,000 as if supplied by Nilgiri Estates, applying Section 73/74/74A mutatis mutandis",
+          "Allow Nilgiri to adjust in next GSTR-3B without order",
+          "Only ₹ 10,000 general penalty"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 35(6) r/w Rule 56(6), unaccounted/undeclared goods without valid documents are assessed to tax as if supplied by the registered person under Section 73/74/74A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_HARD_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), until what date must FY 2023-24 records pertaining to the Chapter XIX investigation be retained under Section 36?",
+        "options": [
+          "31st December 2030 (72 months from 31st Dec 2024)",
+          "15th August 2032 (1 year after final disposal of investigation, being later than 31st Dec 2030)",
+          "15th August 2031",
+          "31st December 2031"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 36 proviso, where a person is under investigation for an offence under Chapter XIX, records must be retained for 1 year after final disposal (15th Aug 2032) OR 72 months from Annual Return due date (31st Dec 2030), whichever is LATER."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S1_HARD_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), which specific electronic-record rule is breached by failing to maintain restorable backup?",
+        "options": [
+          "Rule 56(1)",
+          "Rule 56(15) / Rule 57(1): proper electronic back-up must be maintained and preserved so information can be restored within a reasonable period after accidents/natural causes",
+          "Rule 58(5)",
+          "Rule 138A"
+        ],
+        "answer": 1,
+        "explanation": "Rule 57(1) mandates maintaining proper electronic back-up of records so that in the event of destruction due to accidents or natural causes, information can be restored within a reasonable period."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S2_HARD",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Consignment Value Traps (Mixed Invoice, DC Value, Discount, < ₹ 50,000 Special Cases) & Bill-to-Ship-to",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Apex Multi-Trade Ltd.</strong> (Mumbai) evaluates five consignment-value and EWB-trigger borderline cases during FY 2026-27:</p><ol><li>Issues a single invoice for ₹ 43,000 taxable goods (plus 18% GST = ₹ 7,740; taxable+GST = ₹ 50,740) and ₹ 15,000 wholly exempt goods (total invoice ₹ 65,740).</li><li>Issues a single invoice for ₹ 42,000 taxable goods (plus 18% GST = ₹ 7,560; taxable+GST = ₹ 49,560) and ₹ 20,000 wholly exempt goods (total invoice ₹ 69,560).</li><li>Sends ₹ 28,000 worth of raw steel on a Delivery Challan from its Mumbai factory to an <em>inter-State</em> job worker in Vapi (Gujarat).</li><li><strong>A (Delhi)</strong> orders <strong>B (Jaipur)</strong> to ship ₹ 80,000 goods directly to <strong>C (Lucknow)</strong>; B generates an EWB for B-to-C, and A ALSO generates a second EWB for A-to-C.</li><li><strong>A registered trader</strong> transports ₹ 45,000 of goods intra-State (below ₹ 50,000) and voluntarily generates an EWB.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_HARD_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "Compare (1) and (2): in which case(s) is an e-way bill mandatory?",
+        "options": [
+          "Both (1) and (2) because total invoice > ₹ 50,000",
+          "ONLY in (1) (₹ 50,740 > ₹ 50,000); NOT in (2) (₹ 49,560 ≤ ₹ 50,000, since exempt ₹ 20,000 is excluded from consignment value)",
+          "Neither (1) nor (2) because taxable base < ₹ 50,000",
+          "ONLY in (2)"
+        ],
+        "answer": 1,
+        "explanation": "Consignment value includes GST on taxable goods but EXCLUDES exempt supply value. In (1), ₹ 43,000 + ₹ 7,740 = ₹ 50,740 (> ₹ 50,000) -> EWB mandatory. In (2), ₹ 42,000 + ₹ 7,560 = ₹ 49,560 (≤ ₹ 50,000) -> EWB NOT mandatory."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_HARD_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), is an e-way bill required for the ₹ 28,000 inter-State transfer to the Vapi job worker, and who can generate it?",
+        "options": [
+          "Not required as value ≤ ₹ 50,000",
+          "Mandatory irrespective of value under 3rd proviso to Rule 138(1); generated by either Mumbai principal or Vapi job worker (if registered)",
+          "Mandatory only if job worker is unregistered",
+          "Only Vapi job worker can generate"
+        ],
+        "answer": 1,
+        "explanation": "Under the 3rd proviso to Rule 138(1), where goods are sent by a principal in one State to a job worker in another State, EWB must be generated either by principal or registered job worker irrespective of value."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_HARD_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), is generating two separate EWBs (B-to-C and A-to-C) in a Bill-to-Ship-to transaction required?",
+        "options": [
+          "Yes, two invoices always require two EWBs",
+          "No, only ONE EWB is required for the physical movement from B to C (generated by either A or B)",
+          "Yes, unless A and B are in the same State",
+          "No EWB is needed in Bill-to-Ship-to"
+        ],
+        "answer": 1,
+        "explanation": "Per CBIC Press Release dated 23.04.2018, though two tax invoices are issued in Bill-to-Ship-to, only ONE e-way bill is required for movement from B to C, generated by either A or B."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_HARD_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), is a registered person or transporter permitted to generate an EWB voluntarily for a ₹ 45,000 consignment?",
+        "options": [
+          "No, portal blocks generation below ₹ 50,000",
+          "Yes, under the 1st proviso to Rule 138(3), a registered person or transporter may, at his option, generate and carry an EWB even if value < ₹ 50,000",
+          "Only for inter-State movement",
+          "Only for unregistered buyers"
+        ],
+        "answer": 1,
+        "explanation": "Under the first proviso to Rule 138(3), the registered person or transporter may, at his option, generate and carry the e-way bill even if consignment value is less than ₹ 50,000."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S2_HARD_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "If in (3) the ₹ 28,000 job-work movement had been INTRA-State (Mumbai to Pune within Maharashtra), would an EWB be mandatory?",
+        "options": [
+          "Yes, 3rd proviso covers intra-State job work too",
+          "No, 3rd proviso applies ONLY to inter-State principal-to-job-worker transfers; intra-State ≤ ₹ 50,000 does not require EWB",
+          "Yes, because Delivery Challan is used",
+          "Only if distance > 50 km"
+        ],
+        "answer": 1,
+        "explanation": "The 3rd proviso to Rule 138(1) applies strictly to inter-State transfer of goods by principal to job worker."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S3_HARD",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "E-Way Bill Validity Computations (200 km vs 20 km ODC/Ship), Midnight Rule, Extension & Consolidated EWB Validity",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>TransIndia Multimodal Carriers</strong> computes exact e-way bill expiry times for five dispatches:</p><ol><li><strong>Normal Cargo (580 km):</strong> Part A entered at 10:00 AM on 10th Oct 2026; Part B (truck no.) entered for the first time at <strong>00:05 hrs on 12th Oct 2026</strong>.</li><li><strong>Normal Cargo (390 km):</strong> Part B entered at <strong>23:55 hrs on 12th Oct 2026</strong>.</li><li><strong>Over Dimensional Cargo (50 km):</strong> Part B entered at 2:00 PM on 14th Oct 2026.</li><li><strong>Consolidated EWB (Form GST EWB-02):</strong> Contains EWB-1 (valid till midnight of 15–16 Oct) and EWB-2 (valid till midnight of 18–19 Oct); generated on 14th Oct for 700 km.</li><li>On EWB-1, a highway bridge collapses at 11:00 PM on 15th Oct; transporter updates Part B for detour and extends EWB-1 validity at <strong>9:00 AM on 16th Oct 2026</strong> (9 hours after midnight expiry).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_HARD_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), for 580 km normal cargo with Part B entered at 00:05 hrs on 12th Oct 2026, when does the EWB expire?",
+        "options": [
+          "Midnight of 13–14 Oct 2026",
+          "Midnight of 15–16 Oct 2026 (3 days from 12th Oct: Day 1 ends midnight 13–14, Day 2 ends 14–15, Day 3 ends 15–16 Oct)",
+          "Midnight of 14–15 Oct 2026",
+          "00:05 hrs on 15th Oct 2026"
+        ],
+        "answer": 1,
+        "explanation": "Validity starts from first Part B entry (12th Oct, not 10th Oct Part A). 580 km = 3 days (200+200+180). Day 1 ends midnight of 13–14 Oct; Day 2 ends 14–15 Oct; Day 3 ends midnight of 15–16 Oct 2026."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_HARD_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), for 390 km normal cargo with Part B entered at 23:55 hrs on 12th Oct 2026, when does the 2-day validity expire?",
+        "options": [
+          "23:55 hrs on 14th Oct 2026",
+          "Midnight of 14–15 Oct 2026 (Day 1 ends midnight 13–14 Oct; Day 2 ends midnight 14–15 Oct)",
+          "Midnight of 13–14 Oct 2026",
+          "Midnight of 15–16 Oct 2026"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(10) & CBIC FAQs, each day is counted as the period expiring at midnight of the day immediately following generation date: Day 1 ends midnight 13–14 Oct, Day 2 ends midnight 14–15 Oct."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_HARD_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), how many days' validity does 50 km of Over Dimensional Cargo get?",
+        "options": [
+          "1 day",
+          "3 days (20 km + 20 km + 10 km)",
+          "2 days",
+          "5 days"
+        ],
+        "answer": 1,
+        "explanation": "For ODC, validity is 1 day up to 20 km + 1 day per 20 km or part thereof: 50 km = 1 + 1 + 1 = 3 days."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_HARD_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), does the Consolidated EWB (EWB-02) give EWB-1 an extended 4-day validity matching 700 km?",
+        "options": [
+          "Yes, EWB-02 overrides individual EWB validity",
+          "No, Consolidated EWB has NO independent validity period; each individual consignment must reach destination within its own individual EWB validity (EWB-1 by midnight 15–16 Oct)",
+          "Yes, shortest validity applies to all",
+          "Yes, longest validity applies to all"
+        ],
+        "answer": 1,
+        "explanation": "As clarified in ICAI Chapter 10, a Consolidated EWB (Form GST EWB-02) has NO independent validity period; each individual consignment must reach destination within its own individual EWB validity."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S3_HARD_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), was the transporter's extension of EWB-1 at 9:00 AM on 16th Oct 2026 (9 hours after midnight expiry) valid?",
+        "options": [
+          "Yes, extension allowed within 24 hours",
+          "No, validity may be extended ONLY within 8 hours from the time of expiry (i.e., by 8:00 AM on 16th Oct)",
+          "Yes, within 12 hours",
+          "Only Commissioner can extend"
+        ],
+        "answer": 1,
+        "explanation": "Validity of an e-way bill may be extended by the transporter in exceptional circumstances ONLY within 8 hours from the time of its expiry (12:00 midnight + 8 hours = 8:00 AM)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S4_HARD",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Rule 138(14) Exemption Nuances: Imitation Jewellery vs Gold, De-Oiled Cake vs Exempt, Customs Bond/Port-ICD, CSD/NPCIL & Weighbridge",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Customs, Bullion &amp; Defence Logistics</strong> moves six consignments each valued at ₹ 3,00,000 during FY 2026-27:</p><ol><li>Gold bangles (Chapter 71) vs. Imitation jewellery (Heading 7117) moved from Mumbai to Pune.</li><li>Imported machinery moved from Nhava Sheva Customs Port to Pune ICD for customs clearance, and separately from Pune ICD to Mumbai Port under customs bond.</li><li>Goods supplied by Canteen Stores Department (CSD) to Unit Run Canteens (exempt u/Notif 7/2017-CT(R)), and heavy water supplied by Dept. of Atomic Energy to NPCIL (exempt u/Notif 26/2017-CT(R)).</li><li>Non-motorised bullock cart carrying ₹ 1,50,000 of taxable cotton bales vs. motorised tractor carrying ₹ 1,50,000 of de-oiled cake.</li><li>Goods moved 24 km from factory to a weighbridge and back on a Delivery Challan.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_HARD_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), which movement requires an e-way bill?",
+        "options": [
+          "Both gold bangles and imitation jewellery",
+          "ONLY imitation jewellery (Heading 7117); gold bangles (Chapter 71) are exempt u/r 138(14)(a)",
+          "ONLY gold bangles",
+          "Neither"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138(14)(a) exempts Chapter 71 jewellery EXCEPT imitation jewellery (7117). Thus, imitation jewellery > ₹ 50,000 requires EWB."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_HARD_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), is an e-way bill required for port-to-ICD customs clearance or ICD-to-port under customs bond?",
+        "options": [
+          "Required for both",
+          "NOT required for either: port-to-ICD/CFS for customs clearance is exempt u/r 138(14)(c), and ICD/CFS-to-port under customs bond is exempt u/r 138(14)(h)",
+          "Required for port-to-ICD only",
+          "Required for ICD-to-port only"
+        ],
+        "answer": 1,
+        "explanation": "Both movements are exempt: Rule 138(14)(c) exempts customs port/airport/LCS to ICD/CFS for customs clearance, and Rule 138(14)(h) exempts movement under customs bond from ICD/CFS to customs port/airport/LCS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_HARD_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), are CSD supplies to Unit Run Canteens and DAE heavy-water supplies to NPCIL exempt from e-way bill?",
+        "options": [
+          "No, only Ministry of Defence movement is exempt",
+          "Yes, both are expressly exempt under Rule 138(14)(j) (Notif 7/2017-CT(R) & Notif 26/2017-CT(R))",
+          "Only CSD is exempt",
+          "Only NPCIL is exempt"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138(14)(j) expressly exempts goods exempt under Notification 7/2017-CT(R) (CSD/URC) and Notification 26/2017-CT(R) (heavy water & nuclear fuels to NPCIL)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_HARD_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), which movement requires an e-way bill?",
+        "options": [
+          "Bullock cart carrying cotton bales",
+          "Motorised tractor carrying de-oiled cake (non-motorised conveyance is exempt u/r 138(14)(b), while de-oiled cake is excluded from exempt-goods exemption u/r 138(14)(e))",
+          "Both",
+          "Neither"
+        ],
+        "answer": 1,
+        "explanation": "Non-motorised conveyance is exempt u/r 138(14)(b); de-oiled cake is excluded from Rule 138(14)(e), so motorised transport of ₹ 1,50,000 de-oiled cake requires EWB."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S4_HARD_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), is the 24 km trip to a weighbridge and back on a Delivery Challan exempt from e-way bill?",
+        "options": [
+          "Yes, all weighbridge trips are exempt",
+          "No, Rule 138(14)(n) exemption applies ONLY up to a distance of 20 km (24 km exceeds 20 km)",
+          "Yes, up to 50 km",
+          "Only if intra-State"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138(14)(n) exempts movement to a weighbridge and back accompanied by a Rule 55 DC ONLY up to a distance of 20 km."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S5_HARD",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Rule 138(9) Cancellation vs 138B Verification, Rule 138C Inspection Deadlines & Partial Detention (Circular 49/23/2018)",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Dakshin Highway Enforcement</strong> examines five transit-interception cases during FY 2026-27:</p><ol><li><strong>Alpha Traders</strong> generates an EWB at 9:00 AM on 5th Oct 2026; the truck is intercepted and verified u/r 138B at 2:00 PM on 5th Oct 2026; at 4:00 PM (within 24 hours), Alpha tries to cancel the EWB on the portal.</li><li><strong>Beta Logistics'</strong> truck is intercepted at <strong>11:00 AM on 10th Oct 2026</strong>; Part A is uploaded at <strong>5:00 PM on 11th Oct 2026</strong>, and Part B final report is uploaded at <strong>11:00 PM on 13th Oct 2026</strong> (without extension).</li><li>In another interception, the Commissioner grants a <strong>4-day extension</strong> beyond 3 days for recording the Part B final report.</li><li>A truck carrying 15 consignments (12 with valid EWBs, 3 without EWBs) is detained, and the officer orders confiscation of all 15 consignments.</li><li>A truck is detained for 40 minutes at a highway check-point; the transporter uploads detention details u/r 138D, and 50 km ahead another squad demands a second physical verification without any new evasion intelligence.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_HARD_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), can Alpha Traders cancel the EWB at 4:00 PM (within 24 hours) after it was verified in transit u/r 138B?",
+        "options": [
+          "Yes, 24-hour window overrides verification",
+          "No, under 1st proviso to Rule 138(9), an EWB CANNOT be cancelled if it has been verified in transit u/r 138B",
+          "Yes, with transporter's consent",
+          "Only if goods are returned"
+        ],
+        "answer": 1,
+        "explanation": "First proviso to Rule 138(9) expressly bars cancellation of an e-way bill if it has been verified in transit in accordance with Rule 138B, even within 24 hours."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_HARD_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), were Part A (5:00 PM on 11th Oct) and Part B (11:00 PM on 13th Oct) uploaded within Rule 138C(1) time limits?",
+        "options": [
+          "Part A late; Part B on time",
+          "BOTH are within time: 24 hours and 3 days are counted from MIDNIGHT of 10th Oct (Part A valid till midnight 11–12 Oct; Part B valid till midnight 13–14 Oct)",
+          "Both are late",
+          "Part A on time; Part B late"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138C(1), 24 hours (Part A) and 3 days (Part B) are counted from midnight of the interception date (10th Oct): Part A valid till midnight 11–12 Oct (5 PM 11th Oct is valid); Part B valid till midnight 13–14 Oct (11 PM 13th Oct is valid)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_HARD_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), is the Commissioner's 4-day extension for recording Part B valid under Rule 138C(1) proviso?",
+        "options": [
+          "Yes, Commissioner can extend up to 7 days",
+          "No, Rule 138C(1) proviso caps the extension for recording Part B final report at a further period NOT EXCEEDING 3 DAYS",
+          "Yes, up to 15 days",
+          "No extension at all is permitted"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Rule 138C(1), the Commissioner (or authorised officer) may extend the time for recording Part B final report for a further period NOT exceeding 3 days."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_HARD_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), is the officer's order confiscating all 15 consignments valid?",
+        "options": [
+          "Yes, one violation taints the entire truck",
+          "No, per Circular No. 49/23/2018-GST, detention/confiscation can be made ONLY for the 3 non-compliant consignments (and conveyance), not the 12 compliant consignments",
+          "Only 50% can be confiscated",
+          "Neither conveyance nor goods can be detained"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 49/23/2018-GST, only the goods and conveyance in respect of which violation is established (the 3 consignments without EWB) can be detained/confiscated."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S5_HARD_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), can the second squad conduct a routine second physical verification without new evasion intelligence?",
+        "options": [
+          "Yes, in a different district",
+          "No, Rule 138C(2) bars further physical verification within the State/UT once verified in transit, unless specific evasion information is received subsequently",
+          "Yes, if 30 minutes elapsed",
+          "Only if transporter didn't upload Rule 138D"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138C(2) prohibits a second physical verification in the State/UT unless specific information relating to evasion of tax is made available subsequently."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S6_HARD",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Rule 138E Blocking Deep Dive, Rule 138(11)-(12) Acceptance & Rule 58(1A) Common Enrolment",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Meridian Supply Chain</strong> faces five portal-control and acceptance cases during FY 2026-27:</p><ol><li><strong>A composition dealer</strong> fails to file CMP-08 for 1 quarter, while a <strong>QRMP regular taxpayer</strong> fails to file GSTR-1 for 2 quarters (Oct–Dec &amp; Jan–Mar).</li><li><strong>A regular taxpayer</strong> whose registration is suspended u/r 21A has a compliant vendor ship ₹ 90,000 raw materials to it; the vendor generates EWB showing the suspended GSTIN as recipient.</li><li>An EWB is made available on the portal to a registered recipient at <strong>10:00 AM on 1st October 2026</strong>; goods are delivered at <strong>4:00 PM on 2nd October 2026</strong> (30 hours later), and the recipient tries to reject the EWB at 6:00 PM on 3rd October 2026.</li><li><strong>A multi-State transporter</strong> registered in Maharashtra and Gujarat obtains a Unique Common Enrolment Number u/r 58(1A), then generates an EWB in Maharashtra using its Maharashtra GSTIN.</li><li>The State GST Commissioner grants unblocking permission under Rule 138E to a defaulting taxpayer; the CGST officer argues separate CGST Commissioner permission is needed.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_HARD_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), which taxpayer(s) face Rule 138E outward EWB blocking?",
+        "options": [
+          "Both composition and QRMP",
+          "ONLY the QRMP regular taxpayer (2 quarters GSTR-1 default u/r 138E(c)); composition dealer is blocked only after 2 consecutive quarters default (u/r 138E(a))",
+          "ONLY the composition dealer",
+          "Neither"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138E(a) triggers for composition taxpayers after 2 consecutive quarters' default (1 quarter is not blocked). Rule 138E(c) triggers for regular taxpayers defaulting GSTR-1 for 2 months OR 2 quarters."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_HARD_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), is the compliant vendor's EWB showing the Rule 21A suspended GSTIN as recipient valid?",
+        "options": [
+          "No, suspended GSTIN cannot appear on any EWB",
+          "Yes, Rule 138E bars outward movement OF the suspended GSTIN, not inward receipt by it from a compliant supplier",
+          "Only if value < ₹ 50,000",
+          "Only with Commissioner's order"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138E, blocking applies to Part A for outward movement of the defaulting/suspended GSTIN; a suspended GSTIN can still receive goods with EWB generated by a compliant supplier."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_HARD_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), can the recipient reject the EWB at 6:00 PM on 3rd October 2026 (after 2nd October delivery)?",
+        "options": [
+          "Yes, within 72 hours (until 10:00 AM on 4th Oct)",
+          "No, under Rule 138(12), deemed acceptance occurs at 72 hours OR time of delivery (4:00 PM on 2nd Oct), whichever is EARLIER",
+          "Yes, anytime within 7 days",
+          "Only if goods are defective"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(12), deemed acceptance occurs at 72 hours OR the time of delivery of goods, whichever is EARLIER. Since delivery occurred on 2nd Oct at 4:00 PM, it was deemed accepted then."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_HARD_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), is the multi-State transporter allowed to use its Maharashtra GSTIN for EWB after obtaining a Unique Common Enrolment Number?",
+        "options": [
+          "Yes, within Maharashtra",
+          "No, Rule 58(1A) bars using any GSTIN for Chapter XVI e-way bill purposes once a Unique Common Enrolment Number is obtained",
+          "Only for intra-State consignments",
+          "Yes, for 30 days"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 58(1A), once a transporter obtains a Unique Common Enrolment Number, he shall NOT be eligible to use any of his GSTINs for e-way bill purposes."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S6_HARD_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), is the CGST officer's argument valid that separate CGST Commissioner permission is required under Rule 138E?",
+        "options": [
+          "Yes, dual permission is mandatory",
+          "No, under Rule 138E, permission granted or rejected by the SGST/UTGST Commissioner is DEEMED to be granted or rejected by the CGST Commissioner",
+          "Only if IGST is involved",
+          "Only for turnover > ₹ 5 crore"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138E expressly provides that permission granted or rejected by the Commissioner of State tax or UT tax shall be deemed to be granted or rejected by the CGST Commissioner."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S7_HARD",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Multimodal Transport, Part-B Updates, Railways Parcel Space vs Normal Rail, & Transshipment",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Cochin-Chandigarh Multimodal Corp</strong> moves a ₹ 4,00,000 consignment from Cochin (Kerala) to Chandigarh through 4 stages: Road (Cochin factory to Cochin Port, 25 km) &rarr; Ship (Cochin Port to Mumbai Port) &rarr; Road (Mumbai Port to Mumbai Airport, 30 km) &rarr; Air (Mumbai to Delhi) &rarr; Road (Delhi to Chandigarh, 250 km). Examine five operational points:</p><ol><li>How many e-way bills are required across all 5 legs, and how is Part B updated?</li><li>Which validity slab (200 km/day vs. 20 km/day) applies to this entire multimodal EWB?</li><li>In a separate dispatch, goods are sent by <strong>normal Indian Railways freight</strong> (consignor enters RR No. in Part B after movement starts); Railways loses the EWB copy and delivers goods without EWB verification.</li><li>In another dispatch, a trader leases <strong>parcel space in Railways</strong> and claims the rail-transport EWB rules (Rule 138(2A) proviso) apply.</li><li>During the Delhi-to-Chandigarh road leg, the truck breaks down and goods are shifted to a replacement truck without updating Part B before further movement.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S7_HARD_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), how are the 5 multimodal legs handled on the e-way bill portal?",
+        "options": [
+          "5 separate EWBs required",
+          "1 single EWB, updating Part B (mode of transport + vehicle/BL/AWB no.) at each transshipment/mode change using 'Update Vehicle Number' within validity",
+          "2 EWBs (one for sea/air, one for road)",
+          "No EWB needed for ship/air legs"
+        ],
+        "answer": 1,
+        "explanation": "Per ICAI Example 15 (Babbal Associates), a single EWB handles multiple modes of transportation (road, ship, air, road) by updating Part B at each stage."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S7_HARD_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), which validity slab applies under Rule 138(10) because one leg involves transport by ship?",
+        "options": [
+          "200 km/day normal slab",
+          "20 km/day slab (1 day per 20 km or part thereof), because multimodal shipment with at least one ship leg uses the 20 km/day slab",
+          "100 km/day",
+          "Unlimited validity during ship leg"
+        ],
+        "answer": 1,
+        "explanation": "Rule 138(10) Sl. No. 3 & 4 apply the 20 km/day slab to BOTH ODC and multimodal shipments in which at least one leg involves transport by ship."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S7_HARD_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), identify what is permissible and what is a violation in the normal Indian Railways dispatch:",
+        "options": [
+          "Entering RR No. after movement starts is invalid; delivery without EWB is valid",
+          "Entering RR No. in Part B after commencement is VALID (Rule 138(2A)); however, Railways delivering goods without EWB being produced at delivery VIOLATES proviso to Rule 138(2A)",
+          "Both are violations",
+          "Railways must carry EWB in transit"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(2A), for rail/air/vessel, Part B can be furnished before or after commencement of movement, and Railways need not carry EWB during transit, but SHALL NOT deliver goods unless EWB is produced at delivery."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S7_HARD_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), is the trader's claim valid for leased parcel space in Railways?",
+        "options": [
+          "Yes, leased parcel space is rail transport",
+          "No, ICAI Chapter 10 explicitly excludes leasing of parcel space by railways from 'transported by railways / transport of goods by rail'",
+          "Only for perishable goods",
+          "Only for intra-State"
+        ],
+        "answer": 1,
+        "explanation": "Point 19 of ICAI Chapter 10 clarifies that 'transported by railways' etc. does NOT include leasing of parcel space by railways."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S7_HARD_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), what rule is violated by moving the replacement truck before updating Part B?",
+        "options": [
+          "Rule 138(5): before transfer from one conveyance to another and further movement, Part B MUST be updated on the portal",
+          "No violation if distance < 200 km",
+          "Only need to update within 24 hours after delivery",
+          "Rule 138(14)"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 138(5), where goods are transferred from one conveyance to another, the transporter/consignor/recipient MUST update conveyance details in Part B BEFORE such transfer and further movement."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S8_HARD",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Transporter's Godown APoB (Circular 61/35/2018), Warehouse Item-wise Storage (Rule 58) & 50 km Part-B Exception",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Surat Textile &amp; Storage Hub</strong> examines five warehousing and short-haul Part-B scenarios during FY 2026-27:</p><ol><li><strong>A Surat textile trader</strong> buys ₹ 2,00,000 of grey cloth from Ahmedabad and instructs the transporter to store it in the transporter's Surat godown (declared as the trader's APoB) for 10 days before moving it 8 km to the trader's Surat shop.</li><li>During those 10 days in the transporter's godown, the EWB's 2-day validity expires; the trader wonders if he must extend the EWB and whether he needs a fresh EWB for the final 8 km move to his shop.</li><li>The transporter's godown mixes grey cloth of 5 different owners in one bulk pile without owner-wise or item-wise segregation.</li><li>A consignor in Mumbai moves ₹ 90,000 goods <strong>40 km within Maharashtra</strong> to a transporter's godown without filling Part B; another consignor moves ₹ 90,000 goods <strong>40 km inter-State</strong> (Mumbai to Vapi, Gujarat) to a transporter's godown without filling Part B.</li><li>The Surat trader wants to maintain the books of account for goods stored in the transporter's godown at his Surat PPoB rather than at the transporter's godown.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S8_HARD_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1) and (2), per Circular No. 61/35/2018-GST, must the EWB be extended during the 10-day storage, and is a fresh EWB needed for the 8 km move to the shop?",
+        "options": [
+          "Must extend EWB; no fresh EWB needed for 8 km",
+          "No extension needed (transportation concludes on reaching transporter's godown/APoB); YES, a fresh valid EWB IS required when goods (> ₹ 50,000) move from transporter's godown to recipient's other PoB",
+          "Must extend EWB AND generate fresh EWB",
+          "Neither extension nor fresh EWB needed"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 61/35/2018-GST, once goods reach the transporter's godown (declared as recipient's APoB), transportation under the first EWB concludes (no extension needed); however, a valid EWB IS required whenever goods move from that godown to any other PoB."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S8_HARD_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), which Rule 58 requirement is violated by commingling 5 owners' cloth?",
+        "options": [
+          "Rule 58(1)",
+          "Rule 58(4)(b) / Rule 58(5): warehouse/godown operator MUST store goods so they can be identified item-wise and owner-wise and facilitate physical verification",
+          "Rule 56(14)",
+          "Rule 138(10)"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 58(4)(b) & (5), the owner/operator of a warehouse/godown must store goods in such manner that they can be identified item-wise and owner-wise."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S8_HARD_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), for which 40 km movement to the transporter's godown is Part B optional?",
+        "options": [
+          "Both intra-State and inter-State",
+          "ONLY the 40 km INTRA-State movement within Maharashtra; the 40 km INTER-State movement (Mumbai to Vapi) REQUIRES Part B (exception applies only within the State/UT)",
+          "Neither",
+          "Only inter-State"
+        ],
+        "answer": 1,
+        "explanation": "Under the 3rd proviso to Rule 138(3) and proviso to Rule 138(5), Part B is optional ONLY for distance up to 50 km WITHIN THE STATE/UT."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S8_HARD_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), can the Surat trader maintain books for goods stored at the transporter's godown (APoB) at his Surat PPoB?",
+        "options": [
+          "No, books must be kept physically inside the transporter's godown",
+          "Yes, Circular No. 61/35/2018-GST r/w Rule 56(7) expressly permits the recipient taxpayer to maintain books for goods stored at the transporter's godown at his PPoB",
+          "Only if transporter is unregistered",
+          "Only with Commissioner's order"
+        ],
+        "answer": 1,
+        "explanation": "Circular No. 61/35/2018-GST clarifies that under Rule 56(7), the recipient taxpayer may maintain books of account relating to goods stored at the transporter's godown (his APoB) at his PPoB."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S8_HARD_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "What separate obligation falls on the transporter as warehouse keeper under Section 35(2) r/w Rule 58?",
+        "options": [
+          "None, recipient's APoB declaration shifts all duties to recipient",
+          "Transporter must maintain books of account for the period goods remain in warehouse, including dispatch, movement, receipt, and disposal",
+          "Only keep EWB printouts",
+          "Must register under composition"
+        ],
+        "answer": 1,
+        "explanation": "Circular No. 61/35/2018-GST confirms the transporter, as warehouse keeper, must still maintain records u/s 35(2) r/w Rule 58 (period goods remain, dispatch, movement, receipt, disposal)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S9_HARD",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Accounts Format, Manual/Electronic Attestation, Advances/RCM/Import-Export Records & Composition vs Regular Rules",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Nova Imports &amp; Engineering Pvt. Ltd.</strong> (a regular taxpayer in Mumbai) and <strong>Swad Traders</strong> (composition dealer in Pune) face five accounting-compliance checks during FY 2026-27:</p><ol><li>Nova Imports maintains manual stock books where volumes are NOT serially numbered, and a clerk uses whitener to correct a wrong ₹ 85,000 entry.</li><li>Nova Imports receives ₹ 3,00,000 advance for a service contract, adjusts ₹ 1,20,000 in Q2, and receives ₹ 2,00,000 GTA RCM service, but omits maintaining a separate advance-adjustment account and RCM register.</li><li>Nova Imports keeps digital records accessible at its Mumbai PPoB and Pune APoB via cloud, and an officer demands hard-copy printouts duly authenticated by Nova.</li><li>Swad Traders (composition dealer) does not maintain a stock-lost/destroyed/free-sample register u/r 56(2) or an ITC-claimed register u/r 56(4).</li><li>An officer demands that Nova Imports produce its Income-tax / Companies Act books of account maintained under other laws during GST verification.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S9_HARD_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), identify TWO Rule 56 violations in Nova Imports' manual stock books:",
+        "options": [
+          "Manual books are banned above ₹ 5 Cr",
+          "(i) Manual books must be serially numbered per volume (Rule 56(7)/56(16)), and (ii) entries cannot be erased/effaced/overwritten—must be scored out under attestation (Rule 56(8))",
+          "Only whitener is banned; serial numbering is optional",
+          "No violation for stock books"
+        ],
+        "answer": 1,
+        "explanation": "Each volume of manual books must be serially numbered, and no entry shall be erased, effaced, or overwritten (must be scored out under attestation)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S9_HARD_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), which Rule 56 records did Nova Imports omit?",
+        "options": [
+          "Only Rule 56(14) works contract records",
+          "Rule 56(3) separate account of advances received/paid/adjusted, and Rule 56(1) RCM supplies along with relevant documents (invoices, payment vouchers, etc.)",
+          "Only Rule 56(11) agent records",
+          "Advances need no separate account"
+        ],
+        "answer": 1,
+        "explanation": "Rule 56(1) & 56(3) mandate maintaining a true and correct account of RCM supplies with relevant documents and a separate account of advances received, paid, and adjustments made thereto."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S9_HARD_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), is Nova Imports legally required to produce hard-copy authenticated printouts of digital records, and is cloud accessibility at APoB valid?",
+        "options": [
+          "Digital records need not be printed",
+          "Yes, digital records accessible at every related PoB satisfy Rule 56(7)/(18), and under Rule 57(2) Nova MUST produce authenticated hard-copy (or readable electronic) records on demand",
+          "Cloud records are invalid at APoB",
+          "Only PDF without authentication is needed"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 56(18), digital records must be accessible at every related PoB, and under Rule 57(2), the registered person must produce relevant records duly authenticated by him in hard copy or electronically readable format on demand."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S9_HARD_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), is Swad Traders (composition dealer) in violation for not maintaining Rule 56(2) stock movement and Rule 56(4) tax/ITC registers?",
+        "options": [
+          "Yes, all registered persons must keep them",
+          "No, Rule 56(2) and Rule 56(4) expressly exempt suppliers opting for the composition scheme",
+          "Only exempt from Rule 56(4), not 56(2)",
+          "Exempt only if turnover < ₹ 20 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Rule 56(2) and Rule 56(4) explicitly exclude a supplier who has opted for the composition scheme."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S9_HARD_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), must Nova Imports produce books maintained under other laws (Income-tax / Companies Act) on demand by the GST officer?",
+        "options": [
+          "No, GST officers can inspect only GST registers",
+          "Yes, Rule 56(18) / Sec 35 mandates that every registered person shall, on demand, produce the books of accounts which he is required to maintain under ANY law for the time being in force",
+          "Only with Income-tax Commissioner's consent",
+          "Only if turnover > ₹ 10 crore"
+        ],
+        "answer": 1,
+        "explanation": "As noted in ICAI Chapter 10 (Analysis III), every registered person shall, on demand, produce the books of accounts which he is required to maintain under any law for the time being in force."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH10_S10_HARD",
+    "case_chapter": [
+      "Accounts and Records; E-way Bill"
+    ],
+    "topic": "Comprehensive Integration: Sec 35(3)-(4) Commissioner Powers, Rule 138(13) Pan-India Validity, Rule 138A Documents in Lieu & Rule 138(7) Road Transporter",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Pan-India Logistics &amp; Policy Review</strong> examines five cross-cutting GST accounts and e-way bill provisions during FY 2026-27:</p><ol><li>A class of small traditional artisans cannot maintain standard Section 35 accounts; another high-risk bullion sector requires extra stock-tracking registers.</li><li><strong>Om Prakash Traders (Chandigarh UT)</strong> generates an EWB for goods destined to <strong>Shimla (Himachal Pradesh)</strong> passing through Punjab; Punjab check-post demands a separate Punjab transit EWB.</li><li>Due to severe internet/portal outage in a notified border district, the Commissioner issues a notification u/r 138A(5) waiving EWB carrying for 10 days.</li><li>A road transporter loads 4 consignments from 4 different unregistered/non-EWB consignors in one truck for an inter-State trip (each invoice ₹ 20,000; aggregate value ₹ 80,000).</li><li>A registered manufacturer (Section 35 + Rule 56(12)) manufactures steel pipes generating 5% steel scrap/by-product and records only finished pipes in its monthly production account, omitting scrap/by-products.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S10_HARD_1",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (1), which subsections of Section 35 empower the Commissioner to (a) relax accounting manner for artisans and (b) mandate additional accounts for bullion?",
+        "options": [
+          "Section 35(1) and 35(2)",
+          "Section 35(4) (relaxation for reasons recorded in writing) and Section 35(3) (notify additional accounts/documents)",
+          "Section 36 and Section 68",
+          "Only GST Council can do this, not Commissioner"
+        ],
+        "answer": 1,
+        "explanation": "Section 35(3) empowers the Commissioner to notify additional accounts/documents, while Section 35(4) empowers the Commissioner (for reasons recorded in writing) to permit simplified/alternative accounts."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S10_HARD_2",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (2), is Punjab's demand for a separate Punjab transit e-way bill valid?",
+        "options": [
+          "Yes, each transit State requires its own EWB",
+          "No, under Rule 138(13), an EWB generated under CGST/any State/UT GST Rules is valid in EVERY State and Union Territory",
+          "Yes, if transit exceeds 100 km in Punjab",
+          "Only for Union Territories"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(13), an e-way bill generated in any State or UT (like Chandigarh) is valid across every State and Union Territory in India."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S10_HARD_3",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (3), when the Commissioner invokes Rule 138A(5) waiving EWB carrying, what documents must the person-in-charge carry instead?",
+        "options": [
+          "No documents at all",
+          "Tax invoice / bill of supply / bill of entry, OR a delivery challan (where transported for reasons other than supply)",
+          "Only driver's Aadhaar",
+          "Only Form GST ENR-01"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138A(5), where circumstances warrant, the Commissioner may require carrying tax invoice/bill of supply/bill of entry, or delivery challan (for non-supply movement) instead of EWB."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S10_HARD_4",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (4), what is the road transporter's legal duty under Rule 138(7) when aggregate inter-State consignment value in the truck is ₹ 80,000 (> ₹ 50,000)?",
+        "options": [
+          "No duty since each invoice is ₹ 20,000 (≤ ₹ 50,000)",
+          "Road transporter MUST generate Form GST EWB-01 for each consignment (and may optionally generate Consolidated EWB-02) prior to movement",
+          "Only consignors are liable",
+          "Applies only to intra-State trips"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 138(7), for inter-State supply where consignors/consignees haven't generated EWB and aggregate value in the conveyance > ₹ 50,000, the road transporter must generate EWB-01 (and may generate EWB-02)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH10_S10_HARD_5",
+        "chapter_name": "Accounts and Records; E-way Bill",
+        "question": "In (5), why is omitting the 5% steel scrap and by-products from monthly production accounts a violation of Rule 56(12)?",
+        "options": [
+          "Scrap is exempt so no record needed",
+          "Rule 56(12) mandates monthly production accounts showing quantitative details of raw materials/services used AND goods manufactured INCLUDING WASTE AND BY-PRODUCTS",
+          "Only annual scrap record is needed",
+          "Only if scrap is sold inter-State"
+        ],
+        "answer": 1,
+        "explanation": "Rule 56(12) expressly requires a manufacturer's monthly production accounts to show quantitative details of goods manufactured 'including the waste and by products thereof'."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S1_EASY",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Electronic Cash Ledger Basics (Sec 49(1), Rule 87): Challan PMT-06, CPIN/CIN, OTC ₹ 10,000 Limit & Unregistered Temp ID",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Rohan &amp; Meera Traders</strong> (registered in Chennai) makes five GST payment transactions during FY 2026-27:</p><ol><li>Generates a single challan in Form GST PMT-06 on 1st August 2026 covering CGST, SGST, interest, and late fee, obtaining a 14-digit CPIN.</li><li>Plans to pay ₹ 18,000 Over-the-Counter (OTC) in cash at an authorised bank branch for a single tax period.</li><li>Deposits tax via NEFT using a mandate form generated along with the challan on 1st August 2026, and waits for the 17-digit CIN.</li><li>Paid tax via IMPS and the bank debited the account, but CIN is not reflected on the GST portal even after 5 days.</li><li>An unregistered person (<strong>Suresh Enterprises</strong>) needs to make a pre-deposit under GST provisions.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_EASY_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), for how many days is the Form GST PMT-06 challan (CPIN) valid from generation?",
+        "options": [
+          "7 days",
+          "15 days",
+          "30 days",
+          "90 days"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Rule 87(2), a challan in Form GST PMT-06 (and its 14-digit CPIN) generated on the common portal is valid for a period of 15 days."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_EASY_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), can Rohan deposit ₹ 18,000 Over-the-Counter (OTC) in cash at an authorised bank for a single tax period?",
+        "options": [
+          "Yes, OTC cash deposit has no limit",
+          "No, OTC payment (cash/cheque/DD) is restricted to ₹ 10,000 per challan per tax period (subject to specified exceptions)",
+          "Yes, up to ₹ 50,000",
+          "No, OTC payments are completely abolished"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 87(3)(iv), Over-the-Counter payment through authorised banks by cash, cheque, or DD is permitted only for deposits up to ₹ 10,000 per challan per tax period (except Govt departments, PO recovery, or enforcement deposits)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_EASY_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), what is the validity of the NEFT/RTGS/IMPS mandate form, and what does the 17-digit CIN represent?",
+        "options": [
+          "7 days; 14-digit CPIN + 3-digit State code",
+          "15 days; 14-digit CPIN + 3-digit Bank Code (indicating credit to Government account)",
+          "30 days; 15-digit GSTIN + 2-digit check code",
+          "15 days; 17-digit RBI reference"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 87(5), the NEFT/RTGS/IMPS mandate form is valid for 15 days from challan generation. CIN is a 17-digit number (14-digit CPIN + 3-digit Bank Code) generated once amount is credited to the Government account."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_EASY_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), which form should be filed on the common portal to represent against missing CIN after bank debit?",
+        "options": [
+          "Form GST PMT-04",
+          "Form GST PMT-07",
+          "Form GST PMT-09",
+          "Form GST PMT-03"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 87(8), where the bank account is debited but no CIN is generated or communicated to the portal, the person may represent electronically in Form GST PMT-07."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_EASY_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), how does an unregistered person like Suresh Enterprises make a GST payment?",
+        "options": [
+          "Using manual paper challan at RBI",
+          "On the basis of a temporary identification number generated through the common portal (Rule 87(4))",
+          "Using his supplier's GSTIN",
+          "Cannot make any payment until full GSTIN is granted"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 87(4), any payment required to be made by an unregistered person shall be made on the basis of a temporary identification number generated through the common portal."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S2_EASY",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Electronic Cash Ledger Heads & Form GST PMT-09 Transfers (Sec 49(10), Rule 87(13)-(14)) & TDS/TCS Credit",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Priya Fabrics Pvt. Ltd.</strong> (registered in Mumbai and Pune under the same PAN) manages its Electronic Cash Ledger (Form GST PMT-05) during FY 2026-27:</p><ol><li>Accidentally deposits ₹ 5,000 under the minor head 'Interest' of CGST instead of the minor head 'Fee' of CGST.</li><li>Has ₹ 40,000 excess unutilised balance under IGST (Tax) in its Mumbai GSTIN and wants to transfer it to CGST (Tax) of its Pune GSTIN (a distinct person u/s 25(4)).</li><li>Mumbai GSTIN has an unpaid ₹ 10,000 late-fee liability sitting in its Electronic Liability Register at the time of attempting the Pune transfer.</li><li>A customer deducts ₹ 25,000 TDS u/s 51 and files Form GSTR-7; Priya expects the ₹ 25,000 to appear automatically in its Electronic Cash Ledger without any action.</li><li>Priya transfers ₹ 12,000 from CGST Cash Ledger to SGST Cash Ledger using Form GST PMT-09.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_EASY_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), how can Priya rectify the ₹ 5,000 erroneous deposit from CGST 'Interest' to CGST 'Fee'?",
+        "options": [
+          "Claim refund first and re-deposit",
+          "Transfer intra-head/inter-head on the common portal using Form GST PMT-09",
+          "Adjust directly in GSTR-3B without any form",
+          "Cannot be transferred between minor heads"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 49(10)(a) read with Rule 87(13), a registered person can transfer any amount available in the Electronic Cash Ledger between any major or minor heads using Form GST PMT-09."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_EASY_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), to which tax heads of a distinct person (Pune GSTIN) can Mumbai GSTIN transfer cash ledger balance via Form GST PMT-09?",
+        "options": [
+          "IGST, CGST, SGST, or Cess",
+          "Only IGST or CGST of the distinct person (Section 49(10)(b) / Rule 87(14))",
+          "Only SGST of the distinct person",
+          "Transfers between distinct persons are completely barred"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 49(10)(b) read with Rule 87(14), cash ledger balance can be transferred to the Electronic Cash Ledger for CGST or IGST (not SGST/UTGST/Cess) of a distinct person u/s 25(4)/(5)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_EASY_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), is Mumbai GSTIN allowed to transfer ₹ 40,000 to Pune GSTIN while having an unpaid ₹ 10,000 liability in its Electronic Liability Register?",
+        "options": [
+          "Yes, if ₹ 30,000 remains",
+          "No, proviso to Section 49(10)(b) / Rule 87(14) bars distinct-person transfer if the transferor has ANY unpaid liability in its Electronic Liability Register",
+          "Yes, because ₹ 10,000 is only late fee",
+          "Only with Proper Officer's permission"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Section 49(10)(b) and Rule 87(14), no transfer to a distinct person shall be allowed if the registered person has any unpaid liability in his Electronic Liability Register."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_EASY_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), is Priya's expectation correct that TDS deducted u/s 51 credits automatically upon deductor's GSTR-7 filing?",
+        "options": [
+          "Yes, it credits automatically",
+          "No, the deductee must accept/reject the entries and file the statement on the portal; only accepted-and-filed entries credit to Electronic Cash Ledger (Rule 87(9))",
+          "Yes, after 15 days",
+          "TDS credits to Electronic Credit Ledger, not Cash Ledger"
+        ],
+        "answer": 1,
+        "explanation": "As noted in ICAI Chapter 11, TDS (Sec 51) or TCS (Sec 52) does not credit automatically; the deductee/supplier must accept the entries and file the statement for credit to reflect in his Electronic Cash Ledger."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_EASY_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), when ₹ 12,000 is transferred from CGST Cash Ledger to SGST Cash Ledger, which section governs the inter-governmental fund transfer?",
+        "options": [
+          "Section 53",
+          "Section 53A (Transfer of certain amounts from CGST to SGST/UTGST account)",
+          "Section 50",
+          "Section 51"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 53A, where any amount is transferred from the CGST Electronic Cash Ledger to the SGST/UTGST Electronic Cash Ledger, the Central Government transfers an equal amount to the State/UT tax account."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S3_EASY",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Electronic Credit Ledger (Sec 49(4)-(5), 49A, 49B, Rule 88A) & Circular 172/04/2022-GST",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Kunal Traders</strong> (registered in Delhi) reviews five Electronic Credit Ledger (Form GST PMT-02) utilisation rules during FY 2026-27:</p><ol><li>Holds ₹ 50,000 IGST credit and has ₹ 30,000 IGST, ₹ 15,000 CGST, and ₹ 15,000 SGST output tax liabilities.</li><li>Holds ₹ 10,000 CGST credit and ₹ 12,000 SGST credit (IGST credit = ₹ 0) with ₹ 8,000 output IGST liability, ₹ 10,000 output CGST, and ₹ 8,000 output SGST.</li><li>Has ₹ 18,000 Reverse Charge (RCM) tax payable on GTA services and tries to pay it using its ECrL balance.</li><li>Has ₹ 5,000 interest and ₹ 2,000 late fee payable in GSTR-3B and tries to pay them via ECrL.</li><li>Receives a Section 73 demand order for ₹ 60,000 output tax (plus ₹ 6,000 penalty) and wants to pay the ₹ 60,000 output tax component via ECrL.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_EASY_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), how must Kunal utilise the ₹ 50,000 IGST credit?",
+        "options": [
+          "Pay ₹ 15,000 CGST and ₹ 15,000 SGST first, then ₹ 20,000 IGST",
+          "Exhaust ₹ 30,000 against Output IGST first, then utilise remaining ₹ 20,000 towards Output CGST and/or SGST in any order and any proportion",
+          "Must split ₹ 20,000 equally (₹ 10,000 CGST + ₹ 10,000 SGST)",
+          "IGST credit cannot pay CGST or SGST"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 49(5)(a) r/w Rule 88A, IGST credit must first be utilised towards Output IGST, and the remaining balance may be utilised towards Output CGST and/or SGST/UTGST in any order and any proportion."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_EASY_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), after paying ₹ 10,000 CGST and ₹ 8,000 SGST, can the remaining ₹ 4,000 SGST credit be used towards Output IGST?",
+        "options": [
+          "No, SGST credit can never pay IGST",
+          "Yes, because CGST credit is now completely exhausted (zero), balance SGST credit can be used towards Output IGST",
+          "Only 50% of SGST credit can pay IGST",
+          "No, must pay CGST output first"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 49(5)(c) proviso, SGST credit can be utilised towards Output IGST provided the balance of CGST credit is not available (i.e., CGST credit is zero)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_EASY_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), why can Kunal NOT pay the ₹ 18,000 RCM tax using Electronic Credit Ledger?",
+        "options": [
+          "Because GTA rate is 5%",
+          "Because ECrL can only pay 'output tax' u/s 49(4), and Section 2(82) explicitly excludes tax payable on reverse charge basis from 'output tax'",
+          "Because RCM must be paid by the GTA",
+          "Only IGST ECrL can pay RCM"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 49(4) and Section 2(82), 'output tax' excludes tax payable under reverse charge; hence RCM tax must be paid only via Electronic Cash Ledger (Rule 85(4))."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_EASY_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), can interest (₹ 5,000) and late fee (₹ 2,000) be paid from Electronic Credit Ledger?",
+        "options": [
+          "Yes, if ECrL has sufficient balance",
+          "No, per Section 49(4) and Circular 172/04/2022-GST, ECrL can be used ONLY for output tax, never for interest, penalty, fees, or other amounts",
+          "Only interest can be paid, not late fee",
+          "Only late fee can be paid"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 49(4) and Circular No. 172/04/2022-GST, ECrL cannot be used for paying interest, penalty, fees, or any other amount."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_EASY_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), per Circular No. 172/04/2022-GST, can the ₹ 60,000 output tax payable under a Section 73 proceeding be paid via ECrL?",
+        "options": [
+          "No, demand orders must be paid strictly in cash",
+          "Yes, any payment towards 'output tax' (whether self-assessed or payable as a consequence of any proceeding) can be made via ECrL (while ₹ 6,000 penalty must be paid in cash)",
+          "Only 50% via ECrL",
+          "Only if appeal is filed"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 172/04/2022-GST dated 06.07.2022, any payment towards output tax, whether self-assessed or payable pursuant to any proceeding under GST law, can be made by utilising ECrL."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S4_EASY",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Electronic Liability Register (Sec 49(7)-(9), Rule 85) & Transfer of ITC (Sec 53 & Sec 18 IGST)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Apex Alloys Ltd.</strong> (registered in Maharashtra) reviews its Electronic Liability Register (Form GST PMT-01) and inter-government ITC settlement rules:</p><ol><li>Has three unpaid items: (i) ₹ 40,000 self-assessed tax of August 2026 (previous period), (ii) ₹ 60,000 self-assessed tax of September 2026 (current period), and (iii) ₹ 1,00,000 demand confirmed u/s 73.</li><li>Pays GST on its outward supplies and later claims a refund, contending it has NOT passed on tax incidence to buyers without producing any evidence.</li><li>Notices a discrepancy in its Electronic Liability Register on the common portal.</li><li>Utilises ₹ 50,000 CGST credit towards payment of Output IGST in its valid GSTR-3B return.</li><li>Utilises ₹ 70,000 IGST credit towards payment of Output Maharashtra SGST in its valid GSTR-3B return.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_EASY_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), in what mandatory chronological order must Apex discharge its liabilities under Section 49(8)?",
+        "options": [
+          "Current period -> Previous period -> Sec 73 demand",
+          "Previous period (₹ 40,000) -> Current period (₹ 60,000) -> Sec 73 demand (₹ 1,00,000)",
+          "Sec 73 demand -> Previous period -> Current period",
+          "In any order chosen by Apex"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 49(8), every taxable person must discharge dues in the mandatory order: (a) self-assessed tax & dues of previous tax periods -> (b) current tax period -> (c) any other amount including Sec 73/74/74A demand."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_EASY_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), what is the statutory presumption under Section 49(9)?",
+        "options": [
+          "Tax incidence is presumed borne by the supplier",
+          "Every person who has paid tax under the Act is DEEMED to have passed on the full incidence of such tax to the recipient, unless the contrary is proved",
+          "Only 50% is presumed passed on",
+          "No presumption exists under GST"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 49(9), every person who has paid tax on goods/services shall, unless the contrary is proved by him, be deemed to have passed on the full incidence of such tax to the recipient."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_EASY_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), which form is used to communicate a discrepancy in the Electronic Liability Register (or Cash/Credit Ledger) to the jurisdictional officer?",
+        "options": [
+          "Form GST PMT-01",
+          "Form GST PMT-04",
+          "Form GST PMT-07",
+          "Form GST PMT-09"
+        ],
+        "answer": 1,
+        "explanation": "Under Rules 85(7), 86(6), and 87(12), any discrepancy noticed in the Electronic Liability Register, Credit Ledger, or Cash Ledger is communicated in Form GST PMT-04."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_EASY_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), under Section 53 of the CGST Act, what happens when ₹ 50,000 CGST credit is utilised to pay Output IGST?",
+        "options": [
+          "Nothing happens between government accounts",
+          "CGST collection stands reduced by ₹ 50,000, and the Central Government transfers ₹ 50,000 from CGST account to IGST account",
+          "Maharashtra transfers ₹ 50,000 to Centre",
+          "IGST account transfers ₹ 50,000 to CGST"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 53, on utilisation of CGST ITC for IGST dues in a valid Sec 39 return, CGST collected stands reduced by ₹ 50,000 and the Central Government transfers ₹ 50,000 from CGST account to IGST account."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_EASY_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), under Section 18 of the IGST Act, what happens when ₹ 70,000 IGST credit is utilised to pay Output Maharashtra SGST?",
+        "options": [
+          "IGST reduces by ₹ 70,000 and Central Government transfers ₹ 70,000 to Maharashtra State Government account",
+          "Maharashtra transfers ₹ 70,000 to Centre",
+          "No transfer takes place",
+          "Transferred to CGST account"
+        ],
+        "answer": 0,
+        "explanation": "Under Section 18 of the IGST Act, when IGST ITC is utilised towards SGST dues, IGST is reduced by that amount and apportioned/transferred by the Central Government to the appropriate State Government (Maharashtra)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S5_EASY",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Interest on Delayed Payment of Tax (Sec 50 & Rule 88B): Rate, Net Cash Liability & Wrong ITC Availment vs Utilisation",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Vikas Electronics</strong> (monthly return filer; due date 20th of next month) experiences five interest-related events during FY 2026-27:</p><ol><li>Files GSTR-3B for August 2026 belatedly on 30th September 2026 (10 days late, before any Sec 73/74/74A proceedings): gross output tax ₹ 2,00,000, paid ₹ 1,50,000 via ECrL and ₹ 50,000 via Electronic Cash Ledger (cash deposited on 30th Sept).</li><li>Computes the statutory rate of interest applicable u/s 50(1) (Notification No. 13/2017-CT).</li><li>Deposits ₹ 50,000 in Electronic Cash Ledger on 18th October 2026 (before 20th Oct due date for Sept 2026), keeps it lying untouched in cash ledger, and files Sept 2026 GSTR-3B late on 25th October 2026 debiting that ₹ 50,000.</li><li>Wrongly avails ₹ 1,00,000 ITC in GSTR-3B, but never utilises it (its ECrL balance never falls below ₹ 1,00,000 before reversal).</li><li>Wants to pay the interest due u/s 50 using surplus CGST credit in its Electronic Credit Ledger.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_EASY_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), on what amount is interest u/s 50(1) proviso payable for the 10-day delay in filing August 2026 GSTR-3B?",
+        "options": [
+          "Gross tax ₹ 2,00,000",
+          "Net cash portion ₹ 50,000 paid by debiting Electronic Cash Ledger",
+          "ECrL portion ₹ 1,50,000",
+          "Nil, because delay is ≤ 15 days"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Section 50(1) r/w Rule 88B(1), where a Sec 39 return is filed belatedly (before commencement of Sec 73/74/74A proceedings), interest is payable ONLY on the portion of tax paid by debiting the Electronic Cash Ledger (₹ 50,000)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_EASY_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), what is the notified rate of interest per annum under Section 50(1) (Notification No. 13/2017-CT)?",
+        "options": [
+          "12% p.a.",
+          "18% p.a.",
+          "24% p.a.",
+          "15% p.a."
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 13/2017-CT dated 28.06.2017, the notified rate of interest under Section 50(1) is 18% per annum."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_EASY_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), is interest payable on the ₹ 50,000 deposited in Electronic Cash Ledger on 18th October (before 20th Oct due date) and debited on 25th October?",
+        "options": [
+          "Yes, for 5 days (21st–25th Oct)",
+          "No, under proviso to Rule 88B(1), amounts credited in Cash Ledger on/before due date and lying there till debit at belated filing are excluded from interest calculation",
+          "Yes, for 7 days",
+          "Only 50% interest"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Rule 88B(1), any amount credited in the Electronic Cash Ledger on or before the due date and lying in the ledger from the due date till its debit at belated return filing shall NOT be considered for interest."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_EASY_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), is Vikas liable to pay interest u/s 50(3) for wrongly availing ₹ 1,00,000 ITC without ever utilising it?",
+        "options": [
+          "Yes, @ 24% from date of availment",
+          "No, Section 50(3) levies interest ONLY where ITC has been wrongly availed AND UTILISED",
+          "Yes, @ 18% from date of availment",
+          "Only 50% interest"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 50(3) r/w Rule 88B(3), interest is payable only when ITC is wrongly availed AND utilised (i.e., ECrL balance falls below the wrongly availed amount)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_EASY_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), can Vikas pay interest u/s 50 using its Electronic Credit Ledger?",
+        "options": [
+          "Yes, if IGST credit is available",
+          "No, interest must be paid strictly via Electronic Cash Ledger (Rule 85(4) / Sec 49(3)-(4))",
+          "Yes, up to 50%",
+          "Only for Sec 50(3) interest"
+        ],
+        "answer": 1,
+        "explanation": "Interest, penalty, fees, and other amounts cannot be paid through ECrL; they must be paid by debiting the Electronic Cash Ledger (Rule 85(4))."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S6_EASY",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "TDS Basics (Sec 51): Deductors, ₹ 2,50,000 Contract Threshold, Value Excluding Tax, Rate & Deposit Due Date",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>State Public Works Department (PWD)</strong> (located in Bhopal, MP) awards contracts during FY 2026-27:</p><ol><li>Awards a road maintenance contract to a local Bhopal contractor for ₹ 3,00,000 (excluding 18% GST = ₹ 54,000; total ₹ 3,54,000), billed in 4 quarterly invoices of ₹ 75,000 + GST each.</li><li>Awards a separate stationery supply contract to a Bhopal vendor for ₹ 2,30,000 (excluding 18% GST = ₹ 41,400; total ₹ 2,71,400).</li><li>Deducts TDS on a contractor's payment made on 14th September 2026.</li><li>The contractor accepts the TDS entry in his portal return; a system-generated TDS Certificate (Form GSTR-7A) is generated.</li><li><strong>NHAI</strong> (set up by an Act of Parliament with 100% Government control) awards a ₹ 50,00,000 highway contract.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_EASY_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), must PWD deduct TDS on each ₹ 75,000 quarterly invoice, and on what value & at what rate (intra-State MP)?",
+        "options": [
+          "No TDS since each invoice ≤ ₹ 2,50,000",
+          "Yes, contract value (₹ 3,00,000 excl. GST) > ₹ 2,50,000; deduct 1% CGST + 1% SGST on ₹ 75,000 (excl. GST) = ₹ 1,500 per invoice",
+          "Deduct 2% on ₹ 88,500 (incl. GST)",
+          "Deduct only on the last invoice"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 51(1), TDS applies where total value of taxable supply under a contract exceeds ₹ 2,50,000 (excluding GST/cess). Even if individual invoices are < ₹ 2,50,000, TDS @ 1% CGST + 1% SGST (intra-State) is deducted on ₹ 75,000."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_EASY_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), is TDS applicable on the ₹ 2,30,000 (+ ₹ 41,400 GST = ₹ 2,71,400) stationery contract?",
+        "options": [
+          "Yes, because total invoice value ₹ 2,71,400 > ₹ 2,50,000",
+          "No, because Explanation to Sec 51(1) excludes GST & cess; contract value ₹ 2,30,000 ≤ ₹ 2,50,000",
+          "Yes, for Government departments threshold is ₹ 1 lakh",
+          "Only 1% CGST applies"
+        ],
+        "answer": 1,
+        "explanation": "Under the Explanation to Section 51(1), value of supply for TDS excludes CGST, SGST, UTGST, IGST, and cess. Since ₹ 2,30,000 ≤ ₹ 2,50,000, no TDS applies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_EASY_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), by what date must PWD deposit the TDS deducted on 14th September 2026 with the Government under Section 51(2)?",
+        "options": [
+          "20th October 2026",
+          "10th October 2026 (within 10 days after the end of the month in which deduction is made)",
+          "30th September 2026",
+          "15th October 2026"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 51(2), TDS deducted must be paid to the Government within 10 days after the end of the month in which deduction is made (by 10th October 2026)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_EASY_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), within how many days of crediting the amount to the Government / filing GSTR-7 & acceptance is Form GSTR-7A generated?",
+        "options": [
+          "Within 3 days",
+          "Within 5 days",
+          "Within 15 days",
+          "Within 30 days"
+        ],
+        "answer": 1,
+        "explanation": "As noted in ICAI Chapter 11, Form GSTR-7A (system-generated TDS certificate) is generated within 5 days of crediting the amount to the Government once GSTR-7 is filed and deductee accepts."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_EASY_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), why is NHAI required to deduct TDS under Section 51(1)(d)?",
+        "options": [
+          "It is a private company",
+          "It is an authority/board set up by an Act of Parliament with ≥ 51% Government participation by way of equity or control (Notification 50/2018-CT)",
+          "Only because contract > ₹ 10 lakh",
+          "NHAI is exempt from TDS"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 50/2018-CT r/w Circular 76/50/2018-GST, an authority/board set up by an Act of Parliament/State Legislature or established by Government with ≥ 51% equity/control is a notified TDS deductor."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S7_EASY",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "TDS Location Matrix (Proviso to Sec 51(1)), PSU-to-PSU Exemption, Metal Scrap TDS & Refund Bar (Sec 51(8))",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>BHEL &amp; Kiran Metals</strong> examines five TDS applicability and refund scenarios during FY 2026-27:</p><ol><li><strong>BHEL (a PSU)</strong> supplies turbines worth ₹ 30,00,000 to <strong>NTPC Ltd. (another PSU)</strong>.</li><li><strong>Mohan Enterprises</strong> (a regular private registered business) purchases metal scrap (Chapter 74) worth ₹ 4,00,000 under a single contract from another registered supplier <strong>Kiran Metals</strong>.</li><li>A State Government department registered in <strong>Maharashtra</strong> hires a <strong>Delhi</strong> event company to organise a conference in <strong>Delhi</strong> (Location of Supplier = Delhi, Place of Supply = Delhi, Recipient Registration = Maharashtra) for ₹ 6,00,000.</li><li>A deductor deducts ₹ 10,000 excess TDS by mistake; the ₹ 10,000 has already been credited to the Electronic Cash Ledger of the supplier (deductee).</li><li>A deductor fails to remit deducted TDS to the Government by the 10th of the succeeding month.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_EASY_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), must NTPC Ltd. (PSU) deduct TDS on the ₹ 30,00,000 turbine supply from BHEL (PSU)?",
+        "options": [
+          "Yes, at 2% IGST",
+          "No, supply from one PSU to another PSU (whether or not distinct persons) is exempt from TDS",
+          "Only 1% CGST applies",
+          "Yes, if contract > ₹ 2.50 lakh"
+        ],
+        "answer": 1,
+        "explanation": "TDS is not liable to be deducted when goods/services are supplied from one PSU to another PSU, whether or not a distinct person."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_EASY_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), must Mohan Enterprises (private registered business) deduct TDS on ₹ 4,00,000 metal scrap purchased from registered Kiran Metals?",
+        "options": [
+          "No, only Government/PSUs deduct TDS",
+          "Yes, any registered person receiving supplies of metal scrap (Chapters 72 to 81) from another registered person is a notified TDS deductor under Notification No. 50/2018-CT",
+          "Only if Mohan's turnover > ₹ 5 crore",
+          "No, metal scrap is only under RCM"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 50/2018-CT clause (d), any registered person receiving supplies of metal scrap (Chapters 72 to 81) from another registered person is mandated to deduct TDS u/s 51."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_EASY_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), must the Maharashtra Government department deduct TDS when both Supplier Location and Place of Supply are in Delhi?",
+        "options": [
+          "Yes, @ 2% IGST",
+          "Yes, @ 1% CGST + 1% SGST",
+          "No, under proviso to Section 51(1), NO TDS is deducted when Location of Supplier AND Place of Supply are in a State/UT different from Recipient's registration State",
+          "Only if paid in cash"
+        ],
+        "answer": 2,
+        "explanation": "Under the proviso to Section 51(1), no TDS shall be deducted if the Location of Supplier and the Place of Supply are in a State/UT different from the State/UT of registration of the recipient."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_EASY_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), can the deductor claim refund of the ₹ 10,000 excess TDS u/s 54 after it is already credited to the supplier's Electronic Cash Ledger?",
+        "options": [
+          "Yes, deductor can always claim refund",
+          "No, under proviso to Section 51(8), no refund to the deductor shall be granted if the amount deducted has been credited to the Electronic Cash Ledger of the deductee",
+          "Only 50% refunded to deductor",
+          "Neither deductor nor deductee can claim refund"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Section 51(8), no refund to the deductor shall be granted if the amount deducted has already been credited to the Electronic Cash Ledger of the deductee (the deductee may claim refund u/s 54)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_EASY_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), what is the consequence if the deductor fails to remit deducted TDS on time?",
+        "options": [
+          "Only ₹ 100 late fee",
+          "Liable to pay interest u/s 50(1) (@ 18% p.a.) in addition to the TDS amount, and default is determined u/s 73/74/74A (Sec 51(6)-(7))",
+          "No interest if paid within 30 days",
+          "Deductee must pay the interest"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 51(6) & (7), failure to pay deducted TDS attracts interest u/s 50(1) in addition to the tax deducted, with default determination u/s 73/74/74A."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S1_MEDIUM",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Rule 88B(3) Wrongly Availed & Utilised ITC + Circular 192/04/2023-GST (Combined ECrL vs Cess Exclusion)",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Zenith Precision Ltd.</strong> wrongly availed <strong>₹ 2,00,000 of IGST credit</strong> in its GSTR-3B for April 2026 (filed on due date 20th May 2026) and reversed it on 20th August 2026. Examine its Electronic Credit Ledger (ECrL) balances under two scenarios:</p><ol><li><strong>Scenario A:</strong> Throughout May–August 2026, IGST head balance dropped to ₹ 60,000, while CGST balance was ₹ 1,00,000 and SGST balance was ₹ 1,00,000 (Combined IGST+CGST+SGST = ₹ 2,60,000).</li><li><strong>Scenario B:</strong> In June 2026 GSTR-3B (filed 18th July 2026; due date 20th July 2026), IGST = ₹ 50,000, CGST = ₹ 40,000, SGST = ₹ 40,000 (Combined = ₹ 1,30,000), AND Compensation Cess credit = ₹ 90,000.</li><li>In Scenario B, determine the exact extent of utilisation of wrongly availed IGST credit.</li><li>In Scenario B, determine the exact starting date for interest calculation u/r 88B(3) Explanation (2)(a).</li><li>Separately, Zenith's wrong-tax refund claim from ECrL is rejected, and an erroneous refund sanctioned earlier is repaid in cash via DRC-03; identify the re-credit forms.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_MEDIUM_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In Scenario A (1), is Zenith liable for interest u/s 50(3) even though IGST head individually fell to ₹ 60,000 (< ₹ 2,00,000)?",
+        "options": [
+          "Yes, interest applies on ₹ 1,40,000 IGST shortfall",
+          "No, per Circular No. 192/04/2023-GST, total ECrL balance under IGST+CGST+SGST taken together (₹ 2,60,000) never fell below ₹ 2,00,000, so zero interest",
+          "Yes, on full ₹ 2,00,000",
+          "Only if CGST fell to zero"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 192/04/2023-GST dated 17.07.2023, for wrong availment of IGST credit, total ITC in ECrL under IGST, CGST, and SGST taken together is tested. Since ₹ 2,60,000 ≥ ₹ 2,00,000, zero interest applies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_MEDIUM_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In Scenario B (2), can the ₹ 90,000 Compensation Cess credit be added to ₹ 1,30,000 to avoid interest?",
+        "options": [
+          "Yes, total is ₹ 2,20,000 so zero interest",
+          "No, per Circular No. 192/04/2023-GST, Compensation Cess credit CANNOT be taken into account as it can only pay Compensation Cess",
+          "Only 50% of Cess credit counts",
+          "Yes, if Cess was paid in cash"
+        ],
+        "answer": 1,
+        "explanation": "Circular No. 192/04/2023-GST clarifies that Compensation Cess credit cannot be used to pay CGST/SGST/IGST and hence CANNOT be included in the ECrL balance for Rule 88B(3)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_MEDIUM_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In Scenario B (3), to what extent is the ₹ 2,00,000 wrongly availed IGST credit deemed utilised?",
+        "options": [
+          "₹ 1,50,000",
+          "₹ 70,000 (₹ 2,00,000 minus combined IGST+CGST+SGST balance of ₹ 1,30,000)",
+          "₹ 2,00,000",
+          "₹ 0"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 88B(3) Explanation (1), the extent of utilisation is the amount by which the combined ECrL balance (₹ 1,30,000) falls below the wrongly availed ITC (₹ 2,00,000), i.e., ₹ 70,000."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_MEDIUM_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In Scenario B (4), from which date does interest u/r 88B(3) run on ₹ 70,000 when June 2026 GSTR-3B was filed on 18th July 2026 (due date 20th July 2026)?",
+        "options": [
+          "20th May 2026",
+          "18th July 2026 (earlier of due date 20th July or actual filing date 18th July u/r 88B(3) Expl (2)(a))",
+          "20th July 2026",
+          "1st July 2026"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 88B(3) Explanation (2)(a), where ECrL balance falls below wrongly availed ITC due to tax payment through a return, date of utilisation is the EARLIER of the return due date (20th July) or actual filing date (18th July)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_MEDIUM_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), which forms are used by the PO to re-credit ECrL for (a) rejected refund claim and (b) erroneous refund repaid in cash via DRC-03?",
+        "options": [
+          "PMT-04 for both",
+          "Form GST PMT-03 for rejected refund (Rule 86(4)/(4A)), and Form GST PMT-03A for erroneous refund repaid via DRC-03 (Rule 86(4B))",
+          "PMT-09 for both",
+          "PMT-03A for rejected refund; PMT-03 for DRC-03"
+        ],
+        "answer": 1,
+        "explanation": "Rule 86(4)/(4A) uses Form GST PMT-03 for re-credit on rejection/wrong tax, whereas Rule 86(4B) uses Form GST PMT-03A for re-credit when erroneous refund u/s 54(3)/Rule 96(3) is deposited back in cash via DRC-03."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S2_MEDIUM",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Section 50(1) Proviso Exceptions (Sec 73/74/74A Proceedings), Rule 88B(1) Cash Deposit Exclusion & Rule 88B(2)",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Surya Manufacturing Ltd.</strong> (monthly filer; due date 20th of next month) evaluates three delayed-payment situations for FY 2026-27:</p><ol><li><strong>July 2026 Return:</strong> Output tax ₹ 5,00,000 (₹ 3,80,000 paid via ECrL; ₹ 1,20,000 paid via Cash Ledger). Return is filed late on 30th August 2026 (10 days delay), <em>before</em> any Sec 73/74/74A proceedings.</li><li><strong>August 2026 Return:</strong> Output tax ₹ 4,00,000 (₹ 3,00,000 paid via ECrL; ₹ 1,00,000 paid via Cash Ledger). Department initiates <strong>Section 74A proceedings</strong> on 15th October 2026, and Surya files August 2026 GSTR-3B on 25th October 2026.</li><li><strong>September 2026 Return:</strong> Output tax ₹ 3,00,000 (₹ 2,00,000 ECrL; ₹ 1,00,000 Cash). Surya deposits ₹ 1,00,000 into Cash Ledger on 19th October 2026 (due date 20th Oct), leaves it untouched, and files GSTR-3B on 30th October 2026.</li><li><strong>Short-paid Tax (Other Case):</strong> Surya declared ₹ 50,000 less output tax in May 2026 GSTR-3B and pays ₹ 50,000 voluntarily via DRC-03 on 20th August 2026.</li><li>Checks the exact day from which interest u/s 50(2) is counted for July 2026 return (due 20th August 2026, paid 30th August 2026).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_MEDIUM_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), on what tax base is interest @ 18% p.a. calculated for the July 2026 belated return?",
+        "options": [
+          "₹ 5,00,000",
+          "₹ 1,20,000 (net cash portion only)",
+          "₹ 3,80,000",
+          "₹ 0"
+        ],
+        "answer": 1,
+        "explanation": "Since July 2026 GSTR-3B was filed before any Sec 73/74/74A proceedings, Section 50(1) proviso restricts interest to the net cash portion (₹ 1,20,000)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_MEDIUM_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), on what tax base is interest calculated for August 2026 GSTR-3B filed AFTER commencement of Section 74A proceedings?",
+        "options": [
+          "₹ 1,00,000 (net cash portion)",
+          "₹ 4,00,000 (GROSS tax, because net-cash proviso does NOT apply where return is furnished after commencement of Sec 73/74/74A proceedings)",
+          "₹ 3,00,000",
+          "₹ 0"
+        ],
+        "answer": 1,
+        "explanation": "The proviso to Section 50(1) and Rule 88B(1) explicitly exclude returns furnished AFTER commencement of proceedings u/s 73/74/74A. Thus, interest applies on gross tax (₹ 4,00,000)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_MEDIUM_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), how much interest is payable on ₹ 1,00,000 deposited on 19th October and debited on 30th October?",
+        "options": [
+          "10 days interest on ₹ 1,00,000",
+          "₹ 0 (excluded under Rule 88B(1) proviso as cash was credited on/before 20th Oct due date and remained in Cash Ledger till debit)",
+          "10 days interest on ₹ 3,00,000",
+          "11 days interest"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 88B(1) proviso, cash credited in Electronic Cash Ledger on or before the due date and lying there until debit at belated filing is excluded from interest."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_MEDIUM_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), under Rule 88B(2), is the ₹ 50,000 short-paid tax (paid via DRC-03, not in GSTR-3B) eligible for net-cash-only benefit if ECrL had balance?",
+        "options": [
+          "Yes, net-cash applies to DRC-03 too",
+          "No, Rule 88B(2) applies to all other cases (outside belated Sec 39 return), calculating interest on the entire ₹ 50,000 unpaid tax from due date till payment",
+          "No interest on voluntary DRC-03",
+          "Interest @ 12% only"
+        ],
+        "answer": 1,
+        "explanation": "Rule 88B(1) net-cash relief applies ONLY to tax declared in a belated Section 39 return. In all other cases (Rule 88B(2)), interest is calculated on the unpaid tax amount from due date till payment."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_MEDIUM_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), for July 2026 return (due 20th Aug, filed 30th Aug), for how many days is interest payable u/s 50(2)?",
+        "options": [
+          "11 days (20th to 30th Aug)",
+          "10 days (calculated from 21st August—the day succeeding due date—to 30th August)",
+          "9 days",
+          "30 days"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 50(2), interest is calculated from the day succeeding the due date (21st Aug) till date of payment (30th Aug) = 10 days."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S3_MEDIUM",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "TDS Nuances (Sec 51, Notif 50/2018-CT, Circular 76/50/2018): 51% Rider, Societies, Metal Scrap Exception & Location Matrix",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Public Infra &amp; Scrap Supply Chain</strong> examines five TDS applicability scenarios under Section 51 during FY 2026-27 (each contract value ₹ 5,00,000 excl. GST):</p><ol><li><strong>A Statutory Board</strong> set up by a State Legislature where Government holds only <strong>40% equity/control</strong> (private sector 60%) awards a ₹ 5,00,000 IT contract.</li><li><strong>A Society</strong> established by the Central Government under the Societies Registration Act, 1860 awards a ₹ 5,00,000 catering contract.</li><li><strong>A State Government Department</strong> supplies ₹ 5,00,000 of taxable services to a <strong>PSU</strong> (both notified deductors u/s 51(1)(a)-(d)).</li><li><strong>A Municipal Corporation</strong> purchases ₹ 5,00,000 of iron scrap (Chapter 72) from a <strong>GST-registered scrap dealer</strong>.</li><li><strong>A PSU registered in Karnataka</strong> buys machinery from a <strong>Pune (Maharashtra) supplier</strong> where delivery is ex-factory Pune (Location of Supplier = Maharashtra, Place of Supply = Maharashtra).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_MEDIUM_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), must the Statutory Board (with 40% Government equity/control) deduct TDS u/s 51?",
+        "options": [
+          "Yes, because it was set up by an Act of State Legislature",
+          "No, per Circular No. 76/50/2018-GST, the 51% or more Government participation rider applies to BOTH bodies set up by Act of Parliament/Legislature AND bodies established by Government",
+          "Yes, if contract > ₹ 2.50 lakh",
+          "Only 1% CGST applies"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 76/50/2018-GST dated 31.12.2018, the rider of 51% or more participation by way of equity or control applies to BOTH (i) bodies set up by an Act of Parliament/State Legislature and (ii) bodies established by any Government."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_MEDIUM_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), is the Society established by the Central Government under Societies Registration Act, 1860 required to deduct TDS?",
+        "options": [
+          "No, societies are exempt",
+          "Yes, under clause (b) of Notification No. 50/2018-CT, a society established by CG/SG/Local Authority under Societies Registration Act, 1860 is a notified deductor",
+          "Only if it has > 51% profit",
+          "No, catering is exempt from TDS"
+        ],
+        "answer": 1,
+        "explanation": "Notification No. 50/2018-CT clause (b) specifically notifies a society established by the Central Government, State Government, or a Local Authority under the Societies Registration Act, 1860."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_MEDIUM_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), must the PSU deduct TDS on the ₹ 5,00,000 taxable supply from the State Government Department?",
+        "options": [
+          "Yes, @ 2%",
+          "No, supply between one person to another person specified u/s 51(1)(a)–(d) is exempt from TDS (except metal scrap recipients u/Notif 50/2018-CT(d))",
+          "Yes, only CGST 1%",
+          "Only if inter-State"
+        ],
+        "answer": 1,
+        "explanation": "Supplies taking place between one person and another person specified under Section 51(1)(a), (b), (c), and (d) are exempt from TDS, except registered persons receiving metal scrap."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_MEDIUM_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), must the Municipal Corporation deduct TDS on ₹ 5,00,000 iron scrap purchased from a registered dealer?",
+        "options": [
+          "No, inter-deductor exemption applies",
+          "Yes, the inter-deductor exemption expressly EXCLUDES clause (d) of Notif 50/2018-CT (registered person receiving metal scrap Ch 72–81 from another registered person)",
+          "No, iron scrap is exempt from TDS",
+          "Only if scrap value > ₹ 10 lakh"
+        ],
+        "answer": 1,
+        "explanation": "The exclusion for metal scrap recipients u/Notif 50/2018-CT clause (d) overrides the general inter-deductor exemption; any registered person receiving Ch 72–81 metal scrap from another registered person (> ₹ 2.5L) must deduct TDS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_MEDIUM_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), must the Karnataka PSU deduct TDS when Location of Supplier and Place of Supply are both in Maharashtra?",
+        "options": [
+          "Yes, @ 2% IGST",
+          "No, under proviso to Section 51(1), since Location of Supplier (MH) and Place of Supply (MH) are both in a State different from Recipient's registration State (KA), NO TDS is deducted",
+          "Yes, @ 1% CGST + 1% SGST",
+          "Only if PSU has a branch in MH"
+        ],
+        "answer": 1,
+        "explanation": "Under proviso to Section 51(1), State A + State A + Recipient State B = NO TDS."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S4_MEDIUM",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Electronic Cash Ledger Modes (UPI/IMPS/SWIFT/OTC Exceptions), RBI e-Scroll & Section 53/18 IGST Transfers",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>GlobalPlay &amp; State Treasury</strong> examines five payment-mode and settlement scenarios during FY 2026-27:</p><ol><li><strong>A Proper Officer</strong> recovers ₹ 1,50,000 outstanding GST dues by way of cash/demand draft during an enforcement/attachment proceeding and deposits it Over-the-Counter (OTC) at an authorised bank.</li><li><strong>SpinWin Ltd. (Cyprus)</strong>, supplying online money gaming from outside India to Indian players (Sec 14A IGST), deposits GST via international SWIFT transfer.</li><li><strong>Arjun Industries</strong> pays ₹ 80,000 via UPI; its bank account is debited, the bank fails to communicate CIN to GSTN, but RBI's e-Scroll matches the Form GST PMT-06 challan details.</li><li><strong>A registered taxpayer</strong> pays ₹ 10,000 penalty and ₹ 5,000 late fee via UPI; checks which minor heads in PMT-05 receive them.</li><li><strong>A taxpayer in Gujarat</strong> utilises ₹ 90,000 IGST credit to pay Output Gujarat SGST and ₹ 40,000 CGST credit to pay Output IGST.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_MEDIUM_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), does the ₹ 10,000 OTC deposit cap under Rule 87(3)(iv) block the Proper Officer from depositing ₹ 1,50,000?",
+        "options": [
+          "Yes, ₹ 10,000 cap applies to everyone",
+          "No, proviso (b)/(c) to Rule 87(3)(iv) exempts Proper Officer recovery/attachment/enforcement/ad-hoc deposits from the ₹ 10,000 OTC cap",
+          "Only up to ₹ 50,000 is exempt",
+          "Only cheque is exempt, not cash"
+        ],
+        "answer": 1,
+        "explanation": "Provisos (a), (b), and (c) to Rule 87(3)(iv) exempt Government Departments, Proper Officer recovery/attachment deposits, and enforcement/investigation/ad-hoc deposits from the ₹ 10,000 OTC limit."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_MEDIUM_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), is SWIFT international money transfer permitted under Rule 87(3) for offshore online money gaming suppliers?",
+        "options": [
+          "No, only Indian bank accounts can pay GST",
+          "Yes, second proviso to Rule 87(3) permits offshore OIDAR (Sec 14 IGST) and online money gaming (Sec 14A IGST) suppliers to deposit via SWIFT (from notified date)",
+          "Only for OIDAR, not online money gaming",
+          "Only via credit card"
+        ],
+        "answer": 1,
+        "explanation": "The second proviso to Rule 87(3) permits offshore OIDAR (Sec 14 IGST) and online money gaming (Sec 14A IGST) suppliers to make deposits through international money transfer via SWIFT."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_MEDIUM_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), how can Arjun Industries' Electronic Cash Ledger be updated when the bank fails to communicate CIN?",
+        "options": [
+          "Must pay ₹ 80,000 again",
+          "Updated on the basis of RBI's e-Scroll where its details conform with Form GST PMT-06 challan (proviso to Rule 87(8))",
+          "Only after 90 days",
+          "Only via Form GST PMT-09"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Rule 87(8), where the bank fails to communicate CIN, the Electronic Cash Ledger may be updated based on the RBI e-Scroll if details conform with Form GST PMT-06."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_MEDIUM_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), how are UPI/IMPS deposits structured in Rule 87(3) and PMT-05?",
+        "options": [
+          "UPI/IMPS only from authorised banks; single uncategorised pool",
+          "UPI/IMPS from ANY bank (Rule 87(3)(ia)-(ib)); credited to respective Major Head (IGST/CGST/SGST/Cess) and Minor Heads (Penalty / Fee)",
+          "UPI is barred above ₹ 10,000",
+          "Credited to Electronic Credit Ledger"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 87(3)(ia)-(ib), UPI and IMPS can be used from ANY bank (unlike net-banking/cards which require authorised banks), and are credited major-head and minor-head wise in PMT-05."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_MEDIUM_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), what are the exact government fund transfers triggered u/s 18 IGST Act and Sec 53 CGST Act?",
+        "options": [
+          "₹ 90,000 CGST -> Gujarat; ₹ 40,000 Gujarat -> IGST",
+          "₹ 90,000 from IGST account to Gujarat State account (Sec 18 IGST); ₹ 40,000 from CGST account to IGST account (Sec 53 CGST)",
+          "Net ₹ 50,000 from Gujarat to IGST",
+          "No transfers for credit utilisation"
+        ],
+        "answer": 1,
+        "explanation": "Under Sec 18 IGST Act, ₹ 90,000 IGST credit used for Gujarat SGST transfers ₹ 90,000 from IGST to Gujarat; under Sec 53 CGST Act, ₹ 40,000 CGST credit used for IGST transfers ₹ 40,000 from CGST to IGST."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S5_MEDIUM",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Electronic Credit Ledger Utilisation Traps & Order of Discharge (Sec 49(8), Circular 172/04/2022-GST)",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Meera &amp; Arjun Textiles</strong> (registered in Ahmedabad, Gujarat) evaluates five payment-of-liability scenarios in FY 2026-27:</p><ol><li>Holds ECrL balances: IGST ₹ 80,000; CGST ₹ 30,000; SGST ₹ 30,000. Output tax: IGST ₹ 40,000; CGST ₹ 50,000; SGST ₹ 50,000. Meera wants to use IGST balance ₹ 40,000 ONLY for CGST, and pay SGST via SGST ECrL + Cash.</li><li>Has an erroneous IGST refund of ₹ 50,000 earlier sanctioned in <strong>cash</strong> by the department; now wants to repay that ₹ 50,000 using its ECrL balance.</li><li>Has ₹ 1,20,000 self-assessed tax unpaid for August 2026 and ₹ 90,000 for September 2026, plus ₹ 60,000 Section 74A demand; tries to pay September 2026 first.</li><li>Has ₹ 25,000 Section 10 composition tax payable and tries to pay it using ECrL balance from pre-composition period.</li><li>Deposits ₹ 50,000 via RTGS at 4:00 PM on 20th October 2026 (due date), which is credited to the Government account at the authorised bank on 21st October 2026.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_MEDIUM_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), is Meera permitted to apply the remaining ₹ 40,000 IGST credit (after ₹ 40,000 Output IGST) solely towards Output CGST?",
+        "options": [
+          "No, must split 50:50 between CGST and SGST",
+          "Yes, under Rule 88A and Circular 98/17/2019-GST, remaining IGST credit can be applied towards CGST and/or SGST in ANY order and ANY proportion (leaving CGST cash = Nil and SGST cash = ₹ 20,000; or vice versa)",
+          "No, must pay SGST first",
+          "Only if SGST credit is zero"
+        ],
+        "answer": 1,
+        "explanation": "Rule 88A & Circular 98/17/2019-GST allow remaining IGST credit (after Output IGST) to be applied towards CGST and/or SGST in any order and any proportion."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_MEDIUM_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), per Circular No. 172/04/2022-GST, can Meera repay the ₹ 50,000 cash-sanctioned erroneous refund using ECrL?",
+        "options": [
+          "Yes, via DRC-03 using ECrL",
+          "No, ECrL cannot be used for paying back erroneous refund sanctioned in cash (must be paid via Electronic Cash Ledger, which triggers PMT-03A re-credit if eligible)",
+          "Yes, if IGST credit is available",
+          "Only 50% in cash"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 172/04/2022-GST, ECrL can be used ONLY for output tax and CANNOT be used for payment of erroneous refund sanctioned in cash."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_MEDIUM_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), can Meera discharge September 2026 (₹ 90,000) before discharging August 2026 (₹ 1,20,000)?",
+        "options": [
+          "Yes, current month has priority",
+          "No, Section 49(8)(a) mandates discharging self-assessed tax & dues of PREVIOUS tax periods (August) before current period (September)",
+          "Only if August has no interest",
+          "Yes, if ₹ 60,000 Sec 74A demand is paid first"
+        ],
+        "answer": 1,
+        "explanation": "Section 49(8) mandates chronological discharge: previous tax periods -> current tax period -> other demands."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_MEDIUM_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), can Section 10 composition tax (₹ 25,000) be paid using Electronic Credit Ledger?",
+        "options": [
+          "Yes, if ECrL has balance",
+          "No, Rule 85(4) mandates that amount payable under Section 10 (composition) MUST be paid by debiting the Electronic Cash Ledger",
+          "Only for manufacturers",
+          "Only 1% via ECrL"
+        ],
+        "answer": 1,
+        "explanation": "Rule 85(4) expressly requires TDS (Sec 51), TCS (Sec 52), RCM, Section 10 composition tax, interest, penalty, fee, and other amounts to be paid by debiting the Electronic Cash Ledger."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_MEDIUM_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), what is the deemed date of deposit in the Electronic Cash Ledger under Explanation (a) to Section 49?",
+        "options": [
+          "20th October 2026 (date of RTGS initiation)",
+          "21st October 2026 (date of credit to the account of the Government in the authorised bank)",
+          "19th October 2026",
+          "Date of filing GSTR-3B"
+        ],
+        "answer": 1,
+        "explanation": "Under Explanation (a) to Section 49, the date of credit to the account of the Government in the authorised bank (21st Oct) is deemed to be the date of deposit in the Electronic Cash Ledger."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S6_MEDIUM",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Rule 86A Blocking Limits, Rule 85(5)-(6) Liability Reduction, Rule 88 UIN & E-FPB Role",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Vanguard Alloys Ltd.</strong> (Maharashtra) encounters five ledger-administration events during FY 2026-27:</p><ol><li>An Assistant Commissioner blocks ₹ 80,00,000 in Vanguard's ECrL u/r 86A on 1st June 2026 on grounds of fake invoices without receipt of goods; no cancellation/unblocking order is passed by 15th June 2027.</li><li>A ₹ 4,00,000 demand debited in Vanguard's Electronic Liability Register (Part-II) is reduced by ₹ 2,50,000 by the Appellate Authority.</li><li>Vanguard pays tax, interest, and reduced penalty specified in a Show Cause Notice within the statutory window, reducing the penalty originally debited in PMT-01.</li><li>Vanguard initiates an RTGS challan payment; asks which entity acts as the Electronic Focal Point Branch (E-FPB) for NEFT/RTGS/IMPS transactions.</li><li>Vanguard checks whether each debit/credit in Cash/Credit Ledger and Liability Register receives a unique transaction ID.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_MEDIUM_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), what is the status of the Rule 86A block on ₹ 80,00,000 ECrL on 15th June 2027?",
+        "options": [
+          "Remains blocked indefinitely until adjudication ends",
+          "Ceased to have effect on 1st June 2027 (after expiry of 1 year from the date of imposing the restriction u/r 86A(3))",
+          "Extends automatically for another year",
+          "Block was invalid as AC cannot block ₹ 80 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 86A(3), any blocking restriction ceases to have effect after the expiry of 1 year from the date of imposing such restriction (and AC/above is competent up to ₹ 1 Cr)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_MEDIUM_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), how is the ₹ 2,50,000 appellate relief reflected in Vanguard's Electronic Liability Register?",
+        "options": [
+          "Credited to Electronic Credit Ledger",
+          "The demand debited in Electronic Liability Register stands reduced by ₹ 2,50,000 and is credited accordingly under Rule 85(5)",
+          "Refunded in cash automatically",
+          "Remains unchanged until Tribunal order"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 85(5), any amount of demand debited in the Electronic Liability Register stands reduced to the extent of relief given by the Appellate Authority/Tribunal/Court, and the register is credited accordingly."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_MEDIUM_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), how is the SCN penalty reduction reflected under Rule 85(6)?",
+        "options": [
+          "Cannot be reduced once debited",
+          "Penalty stands reduced partly or fully upon payment of specified tax, interest & penalty, and Electronic Liability Register is credited accordingly",
+          "Transferred to Cash Ledger via PMT-09",
+          "Credited to PMT-02"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 85(6), penalty imposed/liable stands reduced partly or fully upon payment of specified tax, interest, and penalty in the SCN/demand order, and the Electronic Liability Register is credited accordingly."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_MEDIUM_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), which institution acts as the E-FPB for NEFT/RTGS/IMPS GST transactions?",
+        "options": [
+          "State Bank of India",
+          "Reserve Bank of India (RBI)",
+          "GSTN",
+          "NPCI"
+        ],
+        "answer": 1,
+        "explanation": "As stated in ICAI Chapter 11, for NEFT/RTGS/IMPS transactions, the Reserve Bank of India (RBI) acts as the Electronic Focal Point Branch (E-FPB)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_MEDIUM_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), what does Rule 88 mandate for every debit/credit in the Electronic Cash/Credit Ledger and Liability Register?",
+        "options": [
+          "No tracking ID for cash ledger",
+          "A Unique Identification Number (UIN) is generated at the common portal for each debit/credit, and indicated in the corresponding entry in Electronic Liability Register",
+          "Only manual voucher numbers",
+          "Only for amounts > ₹ 10,000"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 88, a unique identification number is generated at the common portal for every debit or credit to the Cash/Credit Ledger and indicated in the corresponding entry in the Electronic Liability Register."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S7_MEDIUM",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "TDS Rate/Value/Time Calculations, Ministry of Defence Exemption (Notif 57/2018) & Sec 20 IGST Act",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Defence &amp; Metro Infra Projects</strong> executes five government procurement contracts during FY 2026-27:</p><ol><li>A Central Government department in <strong>Delhi</strong> awards a ₹ 4,00,000 (excl. 18% GST) supply contract to a <strong>Mumbai</strong> supplier (Place of Supply = Delhi).</li><li>A prescribed Ministry of Defence authority covered under <strong>Notification No. 57/2018-CT</strong> vs. a non-prescribed Defence unit awards a ₹ 6,00,000 contract.</li><li>A State PWD pays ₹ 1,00,000 (excluding GST) as part-payment on 25th October 2026 against a ₹ 3,50,000 contract, and deducts ₹ 2,000 TDS, remitting it on 18th November 2026.</li><li>The supplier accepts the ₹ 2,000 TDS entry in his portal return, and asks how he can use it.</li><li>A deductor registered solely u/s 51 (no regular GSTIN) applies for registration u/r 12 and receives registration in 3 working days; later ceases to be liable for TDS.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_MEDIUM_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), what TDS rate and tax head apply when Supplier is in Mumbai and Place of Supply & Recipient are in Delhi?",
+        "options": [
+          "1% CGST + 1% Delhi SGST",
+          "2% IGST (Section 20 of IGST Act) on ₹ 4,00,000 = ₹ 8,000",
+          "No TDS because supplier is in Mumbai",
+          "1% IGST"
+        ],
+        "answer": 1,
+        "explanation": "Where Location of Supplier (Mumbai) and Place of Supply (Delhi) are in different States and Recipient is in Delhi, it is an inter-State supply attracting 2% IGST TDS under Section 20 of the IGST Act."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_MEDIUM_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), which Ministry of Defence authorities are required to deduct TDS under Notification No. 57/2018-CT?",
+        "options": [
+          "All Ministry of Defence units",
+          "ONLY the specified authorities prescribed under Notification No. 57/2018-CT; remaining Ministry of Defence authorities are exempt",
+          "None of the Defence authorities",
+          "Only units with turnover > ₹ 5 crore"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 57/2018-CT dated 23.10.2018, TDS provisions apply to certain prescribed authorities of the Ministry of Defence, while remaining authorities are exempt."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_MEDIUM_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), by when was the ₹ 2,000 TDS due, and for how many days is Section 50(1) interest payable for remitting on 18th November 2026?",
+        "options": [
+          "Due 20th Nov; 0 days interest",
+          "Due 10th November 2026; 8 days interest (11th Nov to 18th Nov) @ 18% p.a. u/s 51(6) r/w Sec 50(1)",
+          "Due 31st Oct; 18 days interest",
+          "Due 10th Nov; no interest for Govt dept"
+        ],
+        "answer": 1,
+        "explanation": "TDS deducted in October 2026 is due by 10th November 2026 (Sec 51(2)). Remitting on 18th Nov attracts 8 days' interest @ 18% p.a. u/s 51(6) r/w Sec 50(1)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_MEDIUM_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), in which ledger is the ₹ 2,000 TDS credited, and can it be used to pay interest/penalty/RCM?",
+        "options": [
+          "Electronic Credit Ledger; only for output tax",
+          "Electronic Cash Ledger; YES, can be used for paying tax, interest, penalty, fee, RCM, or any other amount",
+          "Electronic Liability Register",
+          "Only for IGST output tax"
+        ],
+        "answer": 1,
+        "explanation": "TDS claimed by the deductee is credited to his Electronic Cash Ledger (Sec 51(5) / Rule 87(9)), which can be used to pay any tax (incl. RCM), interest, penalty, fee, or other amount."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_MEDIUM_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), how is the TDS registration cancelled when the deductor is no longer liable u/s 51?",
+        "options": [
+          "Cannot be cancelled",
+          "PO may cancel the registration on written request or enquiry, following Rule 22 cancellation procedure (Rule 12(3))",
+          "Automatically lapses after 1 year",
+          "Converted to composition"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 12(3), on written request or enquiry/proceeding, if PO is satisfied the person is no longer liable to deduct TDS u/s 51, PO may cancel registration following Rule 22 procedure."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S8_MEDIUM",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Cash Ledger Refund Re-Credit (Rule 87(10)-(11)), Credit Ledger Refund Re-Credit (Rule 86(3)-(4A)) & PMT-09 Scope",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Starlight Exports Ltd.</strong> files multiple refund applications and cash-ledger transfers during FY 2026-27:</p><ol><li>Claims ₹ 1,50,000 refund of excess balance lying in its Electronic Cash Ledger; on scrutiny, ₹ 60,000 is rejected by the Proper Officer, and Starlight gives an undertaking that it will NOT file an appeal.</li><li>Claims ₹ 2,00,000 refund of unutilised IGST ITC on zero-rated exports; ₹ 80,000 is rejected by the PO, and Starlight's appeal against the rejection is finally dismissed.</li><li>Claims refund of ₹ 45,000 paid as tax wrongly/in excess by debiting its Electronic Credit Ledger; the claim is found admissible.</li><li>Checks how 'deemed rejection' of refund is defined in Explanations to Rules 86 and 87.</li><li>Transfers ₹ 25,000 from CGST (Interest) to IGST (Tax) in its own Cash Ledger using Form GST PMT-09.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S8_MEDIUM_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), how is the rejected ₹ 60,000 restored to Starlight's Electronic Cash Ledger?",
+        "options": [
+          "Starlight credits it itself via PMT-09",
+          "Re-credited to Electronic Cash Ledger by the Proper Officer via an order in Form GST PMT-03 (Rule 87(11))",
+          "Credited to Electronic Credit Ledger",
+          "Forfeited to Government"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 87(11), where a refund claimed from Electronic Cash Ledger is rejected (fully or partly), the rejected amount is re-credited to the Electronic Cash Ledger by the PO in Form GST PMT-03."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S8_MEDIUM_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), how is the ₹ 80,000 rejected ITC refund restored to Starlight's Electronic Credit Ledger?",
+        "options": [
+          "Re-credited by PO via Form GST PMT-03 (Rule 86(4)) once appeal is finally rejected",
+          "Re-credited via Form GST PMT-03A",
+          "Refunded in cash",
+          "Permanently lapsed"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 86(4), upon final rejection of refund of unutilised ITC, the rejected portion is re-credited to Electronic Credit Ledger by PO in Form GST PMT-03."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S8_MEDIUM_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), how is the ₹ 45,000 admissible refund of wrongly/excess-paid tax originally debited from ECrL granted?",
+        "options": [
+          "Paid in cash to bank account",
+          "Re-credited to Electronic Credit Ledger by the Proper Officer via an order in Form GST PMT-03 (Rule 86(4A))",
+          "Credited via Form GST PMT-03A",
+          "Adjusted in GSTR-1"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 86(4A), where refund of tax wrongly paid/paid in excess (debited from ECrL) is found admissible, it is re-credited to ECrL by the PO in Form GST PMT-03."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S8_MEDIUM_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), when is a refund deemed to be rejected for triggering re-credit under Rules 86 and 87?",
+        "options": [
+          "Immediately on SCN issuance",
+          "If the appeal is finally rejected OR if the claimant gives an undertaking to the PO that he shall not file an appeal",
+          "After 30 days of order even if appeal is pending",
+          "Only by High Court order"
+        ],
+        "answer": 1,
+        "explanation": "Explanations to Rules 86 and 87 clarify that refund is deemed rejected if the appeal is finally rejected OR if the claimant gives an undertaking to the PO not to file an appeal."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S8_MEDIUM_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), is transferring ₹ 25,000 from CGST (Interest) to IGST (Tax) in one's own Cash Ledger valid via Form GST PMT-09?",
+        "options": [
+          "No, only within the same major head",
+          "Yes, Rule 87(13) permits intra-head and inter-head transfers across any major or minor head via PMT-09",
+          "No, Interest cannot be converted to Tax",
+          "Only if Electronic Liability Register is zero"
+        ],
+        "answer": 1,
+        "explanation": "Rule 87(13) permits transferring any amount in Electronic Cash Ledger from any major/minor head to any other major/minor head via Form GST PMT-09."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S9_MEDIUM",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Direct ECrL Entry Prohibition (Rule 86(5)), GSTR-7 vs 7A, Commission on Challan & Credit/Debit Card Rules",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Metro Retail Pvt. Ltd.</strong> (registered in Karnataka) checks five procedural payment rules during FY 2026-27:</p><ol><li>Notices a missing ₹ 15,000 ITC from an old invoice and asks if an officer can manually type a direct credit entry into Electronic Credit Ledger (PMT-02).</li><li>Pays ₹ 1,00,000 tax via credit card through an authorised bank, which charges ₹ 900 bank convenience/commission fee; Metro deducts ₹ 900 from the tax challan.</li><li>Generates an e-challan on 1st September 2026 and pays it at an authorised bank on 18th September 2026 (17 days later).</li><li>Checks which 5 minor heads exist under each major head in the Electronic Cash Ledger.</li><li>Checks whether manual paper challans can be used for paying GST in a remote district.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S9_MEDIUM_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), can an officer or taxpayer make a direct manual entry in the Electronic Credit Ledger?",
+        "options": [
+          "Yes, with Assistant Commissioner's approval",
+          "No, under Rule 86(5), save as provided in Chapter IX, no entry shall be made directly in the Electronic Credit Ledger under any circumstance",
+          "Yes, via PMT-04",
+          "Yes, up to ₹ 50,000"
+        ],
+        "answer": 1,
+        "explanation": "Rule 86(5) strictly prohibits making any direct entry in the Electronic Credit Ledger under any circumstance except as provided in Chapter IX."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S9_MEDIUM_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), who must bear the ₹ 900 bank commission/convenience fee on the challan payment?",
+        "options": [
+          "Government (deducted from GST)",
+          "Metro Retail (the person making such payment), per Explanation to Rule 87(3)",
+          "Authorised bank absorbs it",
+          "Shared 50:50 between Metro and Government"
+        ],
+        "answer": 1,
+        "explanation": "The Explanation to Rule 87(3) explicitly clarifies that the commission, if any, payable in respect of payment of any amount indicated in the challan shall be borne by the person making such payment."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S9_MEDIUM_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), can the 1st September 2026 challan be paid on 18th September 2026?",
+        "options": [
+          "Yes, valid for 30 days",
+          "No, Form GST PMT-06 challan is valid only for 15 days (expired on 16th September 2026); a fresh challan must be generated",
+          "Yes, if paid by NEFT",
+          "Yes, with ₹ 100 late fee"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Rule 87(2), Form GST PMT-06 challan is valid for 15 days from generation."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S9_MEDIUM_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), what are the five minor heads under each major head (IGST, CGST, SGST/UTGST, Cess) in Electronic Cash Ledger?",
+        "options": [
+          "Input, Output, RCM, TDS, TCS",
+          "Tax, Interest, Penalty, Fee, Others",
+          "Tax, Cess, Surcharge, Fine, Fee",
+          "Cash, Credit, Liability, Refund, Interest"
+        ],
+        "answer": 1,
+        "explanation": "Each major head (IGST, CGST, SGST/UTGST, Cess) is divided into 5 minor heads: Tax, Interest, Penalty, Fee, and Others."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S9_MEDIUM_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), are manual/physical paper challans permitted under GST in remote districts?",
+        "options": [
+          "Yes, up to ₹ 10,000",
+          "No, manual/physical challans are NOT allowed under GST; challans must be generated online on the common portal (PMT-06)",
+          "Yes, for composition dealers",
+          "Yes, with DC permission"
+        ],
+        "answer": 1,
+        "explanation": "Manual or physical challans are not allowed under the GST regime; all challans (Form GST PMT-06) must be generated online on the GST Common Portal."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S10_MEDIUM",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Comprehensive Payment Set-Off + Rule 86B + Net Cash Interest + PMT-09",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Alpha Motors Pvt. Ltd.</strong> (Mumbai, Maharashtra) reports for October 2026 (due date 20th November 2026): Taxable domestic supplies ₹ 45,00,000; Output IGST ₹ 3,00,000, CGST ₹ 1,20,000, SGST ₹ 1,20,000; RCM GTA liability CGST ₹ 15,000 + SGST ₹ 15,000. Eligible ECrL: IGST ₹ 1,80,000; CGST ₹ 1,50,000; SGST ₹ 1,50,000. Alpha files October 2026 GSTR-3B belatedly on 30th November 2026 (10 days late, no Sec 73/74/74A proceedings) and deposits the required cash on 30th November 2026.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S10_MEDIUM_1",
+        "chapter_name": "Payment of Tax",
+        "question": "Does Rule 86B (99% ECrL cap) apply to Alpha Motors in October 2026?",
+        "options": [
+          "Yes, mandatory 1% cash applies",
+          "No, because monthly taxable supplies (₹ 45,00,000) do NOT exceed ₹ 50,00,000",
+          "Yes, because RCM is payable",
+          "Only on IGST"
+        ],
+        "answer": 1,
+        "explanation": "Rule 86B applies only when the value of taxable supply (other than exempt and zero-rated) in a month EXCEEDS ₹ 50 lakh. Here it is ₹ 45 lakh."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S10_MEDIUM_2",
+        "chapter_name": "Payment of Tax",
+        "question": "After optimal ECrL utilisation, what is Alpha's net Forward-Charge cash tax payable?",
+        "options": [
+          "IGST ₹ 1,20,000",
+          "IGST ₹ 60,000 (IGST ₹ 1.80L clears ₹ 1.80L IGST leaving ₹ 1.20L; CGST ₹ 1.50L clears ₹ 1.20L CGST + ₹ 30k IGST; SGST ₹ 1.50L clears ₹ 1.20L SGST + ₹ 30k IGST -> ₹ 60,000 IGST cash)",
+          "Nil",
+          "₹ 90,000"
+        ],
+        "answer": 1,
+        "explanation": "IGST ₹ 1.80L -> Output IGST (leaves ₹ 1.20L IGST). CGST ₹ 1.50L -> ₹ 1.20L CGST + ₹ 30k IGST (leaves ₹ 90k IGST). SGST ₹ 1.50L (now CGST is 0) -> ₹ 1.20L SGST + ₹ 30k IGST = ₹ 60,000 net forward-charge IGST cash."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S10_MEDIUM_3",
+        "chapter_name": "Payment of Tax",
+        "question": "How must the ₹ 30,000 RCM GTA liability (CGST ₹ 15,000 + SGST ₹ 15,000) be discharged?",
+        "options": [
+          "Using ECrL",
+          "Strictly through Electronic Cash Ledger (total cash tax = ₹ 60,000 IGST + ₹ 15,000 CGST + ₹ 15,000 SGST = ₹ 90,000)",
+          "Exempt below ₹ 50,000",
+          "Adjusted against next month's IGST credit"
+        ],
+        "answer": 1,
+        "explanation": "RCM tax is not 'output tax' u/s 2(82) and must be paid strictly via Electronic Cash Ledger (Rule 85(4)). Total cash tax = ₹ 90,000."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S10_MEDIUM_4",
+        "chapter_name": "Payment of Tax",
+        "question": "On what amount is Section 50(1) interest @ 18% p.a. calculated for the 10-day delay (21st–30th Nov)?",
+        "options": [
+          "Gross tax ₹ 5,70,000",
+          "Net cash tax ₹ 90,000 (₹ 60,000 forward IGST + ₹ 30,000 RCM paid via Cash Ledger)",
+          "Only ₹ 60,000",
+          "₹ 4,80,000"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 50(1) proviso r/w Rule 88B(1), interest for belated Sec 39 return is calculated on the portion of tax paid by debiting the Electronic Cash Ledger (₹ 90,000)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S10_MEDIUM_5",
+        "chapter_name": "Payment of Tax",
+        "question": "If Alpha mistakenly deposited ₹ 60,000 under CGST (Tax) instead of IGST (Tax) on 30th Nov, how can it fix this without fresh cash?",
+        "options": [
+          "Cannot fix, must pay ₹ 60,000 again",
+          "Transfer ₹ 60,000 from CGST (Tax) to IGST (Tax) using Form GST PMT-09",
+          "Use ECrL instead",
+          "Adjust in GSTR-1"
+        ],
+        "answer": 1,
+        "explanation": "Form GST PMT-09 (Rule 87(13)) allows instant transfer of ₹ 60,000 from CGST (Tax) to IGST (Tax) in the Electronic Cash Ledger."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S1_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Rule 88B(3) + Circular 192/04/2023-GST Complex Chronology: Availment, Utilisation via Return vs DRC-03, Combined ECrL & Cess",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Titan Precision Ltd.</strong> wrongly availed <strong>₹ 3,00,000 IGST ITC</strong> in April 2026 GSTR-3B (filed on 20th May 2026). Track its ECrL balances across May–September 2026 until reversal on 20th September 2026:</p><ol><li>On 20th May 2026 (after April GSTR-3B filing): IGST = ₹ 1,20,000; CGST = ₹ 1,00,000; SGST = ₹ 1,00,000; Cess = ₹ 80,000.</li><li>In May 2026 GSTR-3B (due date 20th June 2026, filed early on <strong>17th June 2026</strong>): after paying May tax, ECrL balances drop to: IGST = ₹ 40,000; CGST = ₹ 90,000; SGST = ₹ 90,000; Cess = ₹ 1,20,000.</li><li>On <strong>5th July 2026</strong> (non-return debit via DRC-03 for a separate demand), CGST is debited by ₹ 50,000, leaving IGST = ₹ 40,000; CGST = ₹ 40,000; SGST = ₹ 90,000; Cess = ₹ 1,20,000.</li><li>In June 2026 GSTR-3B (due date 20th July 2026, filed late on <strong>25th July 2026</strong>), ECrL drops further to IGST = ₹ 0; CGST = ₹ 20,000; SGST = ₹ 20,000.</li><li>On 20th September 2026, Titan reverses ₹ 3,00,000 IGST ITC.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), was any part of the ₹ 3,00,000 wrongly availed IGST ITC utilised on 20th May 2026?",
+        "options": [
+          "Yes, ₹ 1,80,000 (₹ 3,00,000 − ₹ 1,20,000 IGST)",
+          "No, combined IGST+CGST+SGST balance = ₹ 3,20,000 (≥ ₹ 3,00,000), so zero utilisation on 20th May 2026 (Circular 192/04/2023-GST)",
+          "Yes, ₹ 3,00,000",
+          "No, only because Cess is ₹ 80,000"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 192/04/2023-GST, combined IGST+CGST+SGST balance (₹ 3,20,000) ≥ ₹ 3,00,000, so zero utilisation occurred on 20th May."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), on 17th June 2026, what is the extent of utilisation and the exact date from which interest starts on that tranche?",
+        "options": [
+          "₹ 0 (because Cess ₹ 1,20,000 makes total ₹ 3,40,000)",
+          "₹ 80,000 (₹ 3,00,000 − ₹ 2,20,000 combined IGST+CGST+SGST, excluding Cess); interest starts from 17th June 2026 (earlier of 20th June due date or 17th June filing date)",
+          "₹ 80,000 starting 20th June 2026",
+          "₹ 2,60,000 starting 17th June 2026"
+        ],
+        "answer": 1,
+        "explanation": "Cess (₹ 1,20,000) is excluded per Circular 192/04/2023-GST. Combined IGST+CGST+SGST = ₹ 2,20,000, so ₹ 80,000 is utilised. Under Rule 88B(3) Expl (2)(a), date of utilisation is earlier of due date (20th June) or actual filing date (17th June)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), on 5th July 2026 (DRC-03 debit of ₹ 50,000 CGST), what is the additional utilisation and its start date under Rule 88B(3) Expl (2)(b)?",
+        "options": [
+          "₹ 50,000 starting 20th July 2026",
+          "Additional ₹ 50,000 (total utilised ₹ 1,30,000) starting 5th July 2026 (date of debit in ECrL for non-return cases)",
+          "₹ 0 (CGST debit doesn't affect IGST)",
+          "₹ 50,000 starting 1st July 2026"
+        ],
+        "answer": 1,
+        "explanation": "Combined balance drops from ₹ 2,20,000 to ₹ 1,70,000, so additional ₹ 50,000 is utilised. Under Rule 88B(3) Expl (2)(b), for non-return debits (DRC-03), date of utilisation is the actual date of debit (5th July 2026)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), when June 2026 GSTR-3B (due 20th July) is filed late on 25th July 2026, from which date does interest run on the further ₹ 1,30,000 utilisation (combined balance ₹ 40,000)?",
+        "options": [
+          "25th July 2026 (actual filing date)",
+          "20th July 2026 (earlier of 20th July due date or 25th July actual filing date u/r 88B(3) Expl (2)(a))",
+          "1st July 2026",
+          "20th August 2026"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 88B(3) Expl (2)(a), date of utilisation is the EARLIER of the return due date (20th July) or actual filing date (25th July) — hence 20th July 2026!"
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S1_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), when Titan reverses ₹ 3,00,000 on 20th September 2026, on what maximum cumulative amount was Section 50(3) interest attracted?",
+        "options": [
+          "₹ 3,00,000",
+          "₹ 2,60,000 (₹ 3,00,000 − lowest combined balance ₹ 40,000), calculated tranche-wise from respective utilisation dates till 20th Sept 2026",
+          "₹ 1,40,000",
+          "₹ 0"
+        ],
+        "answer": 1,
+        "explanation": "Since combined IGST+CGST+SGST never fell below ₹ 40,000, maximum utilised amount = ₹ 3,00,000 − ₹ 40,000 = ₹ 2,60,000 (in tranches: ₹ 80k from 17th June, ₹ 50k from 5th July, ₹ 1,30k from 20th July till 20th Sept)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S2_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Section 50(1) Proviso Traps: Pre-Deposited Cash Ledger Balance (Rule 88B(1)), Sec 74A Proceedings & Section 50(2) Exact Day Count",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Vardhaman Infra Ltd.</strong> (monthly filer; due date 20th of next month) analyses four delayed tax filings in FY 2026-27 (interest rate 18% p.a.):</p><ol><li><strong>August 2026 Return (Due 20th Sept 2026):</strong> Output tax ₹ 6,00,000 (ECrL ₹ 4,00,000; Cash ₹ 2,00,000). Vardhaman deposited ₹ 1,20,000 into Cash Ledger on <strong>19th Sept 2026</strong> (untouched till filing), deposited balance ₹ 80,000 on <strong>30th Sept 2026</strong>, and filed GSTR-3B on <strong>30th Sept 2026</strong> (no Sec 73/74/74A proceedings).</li><li><strong>September 2026 Return (Due 20th Oct 2026):</strong> Output tax ₹ 5,00,000 (ECrL ₹ 3,50,000; Cash ₹ 1,50,000). Department commences <strong>Section 74A proceedings</strong> on 2nd November 2026; Vardhaman files Sept GSTR-3B on 10th November 2026.</li><li><strong>October 2026 Return (Due 20th Nov 2026):</strong> Belatedly filed on 25th Nov 2026; Vardhaman pays ₹ 1,00,000 Cash tax + ₹ 20,000 RCM Cash tax, and also pays ₹ 5,000 late fee.</li><li><strong>Short-Declared Invoice:</strong> An invoice from June 2026 (tax ₹ 1,00,000, due 20th July 2026) was omitted from June GSTR-3B and paid via DRC-03 on 19th August 2026 using ECrL.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), on what amount and for how many days is interest payable for August 2026 return filed on 30th September 2026?",
+        "options": [
+          "₹ 2,00,000 for 10 days",
+          "₹ 80,000 for 10 days (21st–30th Sept), because ₹ 1,20,000 was credited in Cash Ledger on/before 20th Sept due date and lay untouched till debit (Rule 88B(1) proviso)",
+          "₹ 6,00,000 for 10 days",
+          "₹ 0"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 88B(1) proviso, ₹ 1,20,000 deposited on 19th Sept (on/before 20th Sept due date) and lying in Cash Ledger till 30th Sept debit is excluded. Interest applies ONLY on ₹ 80,000 for 10 days (21st–30th Sept)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), on what amount and for how many days is interest payable for September 2026 return filed on 10th November 2026 (after Sec 74A proceedings commenced)?",
+        "options": [
+          "₹ 1,50,000 for 21 days",
+          "₹ 5,00,000 (GROSS tax) for 21 days (21st Oct to 10th Nov), because Sec 74A proceedings commenced before filing",
+          "₹ 3,50,000 for 21 days",
+          "₹ 1,50,000 for 20 days"
+        ],
+        "answer": 1,
+        "explanation": "Since Sept 2026 GSTR-3B was filed AFTER commencement of Sec 74A proceedings, the net-cash proviso u/s 50(1) does NOT apply. Interest applies on gross ₹ 5,00,000 for 21 days (11 days in Oct + 10 days in Nov)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), does Section 50(1) interest apply on the ₹ 5,000 late fee, or on the ₹ 20,000 RCM tax?",
+        "options": [
+          "On both late fee and RCM tax",
+          "On ₹ 1,20,000 (₹ 1,00,000 forward cash + ₹ 20,000 RCM cash tax); NOT on ₹ 5,000 late fee",
+          "Only on ₹ 1,00,000 forward cash",
+          "Only on late fee"
+        ],
+        "answer": 1,
+        "explanation": "Section 50(1) levies interest on delayed payment of 'tax' (₹ 1,00,000 forward cash + ₹ 20,000 RCM cash), NOT on late fee."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), for the omitted June 2026 invoice paid via DRC-03 on 19th August 2026 using ECrL, is interest payable on ₹ 1,00,000 under Rule 88B(2)?",
+        "options": [
+          "No, because paid via ECrL",
+          "Yes, Rule 88B(1) net-cash relief applies ONLY to tax declared in a belated Sec 39 return; under Rule 88B(2), interest applies on ₹ 1,00,000 for 30 days (21st July–19th Aug)",
+          "No, because paid within 30 days",
+          "Only 50% interest"
+        ],
+        "answer": 1,
+        "explanation": "Rule 88B(1) net-cash relief is restricted to tax declared in a belated Section 39 return. For all other cases (Rule 88B(2), such as DRC-03 payment of omitted tax), interest applies on the entire ₹ 1,00,000 unpaid tax from 21st July to 19th Aug (30 days)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S2_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "Compute the exact interest payable in (1) (₹ 80,000 for 10 days @ 18% p.a. on 365-day basis):",
+        "options": [
+          "₹ 395",
+          "₹ 395 (rounded: 80,000 × 18% × 10 / 365 = ₹ 394.52)",
+          "₹ 986",
+          "₹ 2,959"
+        ],
+        "answer": 1,
+        "explanation": "80,000 × 18% × (10 / 365) = ₹ 394.52 (approx ₹ 395)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S3_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "TDS Deep Dive (Sec 51): Metal Scrap Multi-Party Matrix, Contract Split vs Single Contract, Location Trap & Excess TDS Refund",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>MetalWorks &amp; State Infra Corp</strong> enters into five procurement contracts in FY 2026-27:</p><ol><li><strong>A State PSU (Mumbai)</strong> buys ₹ 4,00,000 (excl. GST) of steel scrap (Chapter 72) from <strong>BHEL (another PSU, Pune)</strong>.</li><li><strong>Kiran Traders (registered private dealer in Delhi)</strong> buys ₹ 3,00,000 (incl. 18% GST = ₹ 3,00,000; base value ₹ 2,54,237.29) of copper scrap (Chapter 74) from registered <strong>Rohan Metals (Delhi)</strong>.</li><li><strong>A Municipal Board (Jaipur)</strong> awards a ₹ 2,80,000 (excl. GST) civil repair contract to a <strong>Jaipur</strong> contractor: ₹ 1,50,000 is taxable @ 18%, and ₹ 1,30,000 is wholly exempt supply under the same contract.</li><li><strong>A Central Govt Dept (Chennai)</strong> hires an <strong>Ahmedabad (Gujarat)</strong> caterer for a training event in <strong>Ahmedabad</strong> (Location of Supplier = GJ, Place of Supply = GJ, Recipient = TN) for ₹ 5,00,000.</li><li>A deductor deducts ₹ 8,000 TDS on a ₹ 4,00,000 contract, remits it, and files GSTR-7; the deductee accepts and credits ₹ 8,000 to his Electronic Cash Ledger, after which the deductor discovers an error and claims ₹ 8,000 refund u/s 54.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), must the State PSU (Mumbai) deduct TDS on ₹ 4,00,000 steel scrap bought from BHEL (another PSU)?",
+        "options": [
+          "No, PSU-to-PSU supplies are unconditionally exempt from TDS",
+          "No TDS is required on the PSU-to-PSU supply (PSU-to-PSU exemption under Notification No. 50/2018-CT), even though metal scrap supplies between other registered persons attract TDS",
+          "Only 1% CGST applies",
+          "Only if value > ₹ 10 lakh"
+        ],
+        "answer": 0,
+        "explanation": "ICAI Chapter 11 (Analysis: 'Categories of persons not liable to deduct TDS') lists two distinct exemptions: (i) PSU to another PSU (no metal-scrap carve-out listed), and (ii) between persons u/s 51(1)(a)-(d) except clause (d) metal scrap. Thus, PSU-to-PSU is exempt from TDS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), must Kiran Traders deduct TDS on copper scrap (base value ₹ 2,54,237.29; incl. GST ₹ 3,00,000), and on what amount?",
+        "options": [
+          "No, because base value is below ₹ 3,00,000",
+          "Yes, base value excluding GST (₹ 2,54,237.29) > ₹ 2,50,000; deduct 1% CGST + 1% SGST on ₹ 2,54,237.29 (excl. GST)",
+          "Deduct 2% on ₹ 3,00,000",
+          "No TDS for private dealers"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 50/2018-CT(d), registered persons buying Ch 72–81 metal scrap from registered suppliers must deduct TDS if contract value excl. GST > ₹ 2,50,000. Here ₹ 2,54,237.29 > ₹ 2,50,000, so 1% CGST + 1% SGST applies on ₹ 2,54,237.29."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), is TDS applicable when the ₹ 2,80,000 contract consists of ₹ 1,50,000 taxable supply and ₹ 1,30,000 exempt supply?",
+        "options": [
+          "Yes, 2% on ₹ 2,80,000",
+          "No, Section 51(1) applies where total value of TAXABLE supply under a contract exceeds ₹ 2,50,000; here taxable supply is only ₹ 1,50,000 (≤ ₹ 2,50,000)",
+          "Yes, 2% on ₹ 1,50,000",
+          "Exempt supply is included in ₹ 2,50,000 limit"
+        ],
+        "answer": 1,
+        "explanation": "Section 51(1) applies to 'taxable goods or services or both, where the total value of such supply, under a contract, exceeds ₹ 2,50,000'. Since taxable supply is ₹ 1,50,000 (≤ ₹ 2,50,000), no TDS applies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), why is NO TDS deducted by the Chennai Central Govt Dept for the Ahmedabad event?",
+        "options": [
+          "Central Govt is exempt from TDS",
+          "Under proviso to Sec 51(1), Location of Supplier (GJ) and Place of Supply (GJ) are both in a State different from Recipient's registration State (TN)",
+          "Catering is exempt from TDS",
+          "Value is below ₹ 10 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Proviso to Section 51(1) bars TDS when Location of Supplier and Place of Supply are in a State/UT different from Recipient's registration State."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S3_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), can the deductor obtain refund of the ₹ 8,000 excess TDS u/s 54 after it is credited to the deductee's Electronic Cash Ledger?",
+        "options": [
+          "Yes, deductor gets refund directly",
+          "No, proviso to Section 51(8) bars refund to deductor once credited to deductee's Electronic Cash Ledger; only the deductee can claim refund u/s 54",
+          "Neither can claim refund",
+          "Only 50% refunded"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Section 51(8), no refund to the deductor shall be granted if the deducted amount has been credited to the Electronic Cash Ledger of the deductee."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S4_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "PMT-09 Distinct-Person Transfer Trap (Sec 49(10) & 53A), Unpaid Liability Register & Erroneous Refund DRC-03 Re-Credit (PMT-03A)",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Bharat Multi-State Corp</strong> (registered in Delhi, Maharashtra, and Karnataka under same PAN) manages cash and credit ledgers during FY 2026-27:</p><ol><li>Delhi GSTIN has ₹ 1,00,000 unutilised CGST (Tax) in Cash Ledger and zero unpaid liability in PMT-01; wants to transfer ₹ 40,000 to Maharashtra GSTIN's <strong>SGST</strong> Cash Ledger and ₹ 60,000 to Karnataka GSTIN's <strong>IGST</strong> Cash Ledger via PMT-09.</li><li>Delhi GSTIN also transfers ₹ 30,000 from its own CGST (Tax) Cash Ledger to its own Delhi SGST (Tax) Cash Ledger via PMT-09.</li><li>Karnataka GSTIN had received an erroneous IGST refund of ₹ 1,20,000 u/s 54(3) (unutilised ITC); upon audit, Karnataka deposits ₹ 1,20,000 + ₹ 15,000 interest via <strong>FORM GST DRC-03</strong> by debiting its Electronic Cash Ledger.</li><li>Maharashtra GSTIN claims ₹ 90,000 refund from Cash Ledger (debited u/r 87(10)); PO rejects ₹ 35,000, and Maharashtra files an appeal which is still pending.</li><li>Delhi GSTIN notices a ₹ 20,000 clerical mismatch in its Electronic Cash Ledger (PMT-05).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), which distinct-person PMT-09 transfer(s) are legally permitted u/s 49(10)(b) r/w Rule 87(14)?",
+        "options": [
+          "Both Maharashtra SGST and Karnataka IGST",
+          "ONLY ₹ 60,000 to Karnataka's IGST Cash Ledger; ₹ 40,000 to Maharashtra's SGST Cash Ledger is BARRED (distinct-person transfer is allowed ONLY to CGST or IGST)",
+          "Neither is permitted",
+          "Only Maharashtra SGST"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 49(10)(b) r/w Rule 87(14), transfer to a distinct person is permitted ONLY to the Electronic Cash Ledger for CGST or IGST (NOT SGST/UTGST/Cess)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), is transferring ₹ 30,000 from Delhi's own CGST Cash Ledger to Delhi's own SGST Cash Ledger allowed, and which section triggers?",
+        "options": [
+          "Not allowed between CGST and SGST",
+          "Allowed u/s 49(10)(a) r/w Rule 87(13) via PMT-09; triggers Section 53A transfer of ₹ 30,000 from Central Government to Delhi State/UT tax account",
+          "Triggers Section 53",
+          "Allowed only if liability register is zero"
+        ],
+        "answer": 1,
+        "explanation": "Within the same GSTIN, PMT-09 allows transfer between any major/minor heads (including CGST to SGST), triggering Section 53A fund transfer from Centre to State/UT."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), after Karnataka deposits ₹ 1,20,000 erroneous refund + ₹ 15,000 interest in cash via DRC-03, what amount is re-credited to ECrL and in which form?",
+        "options": [
+          "₹ 1,35,000 via PMT-03",
+          "₹ 1,20,000 (equivalent to erroneous refund deposited, excluding interest) re-credited to ECrL by PO via FORM GST PMT-03A (Rule 86(4B))",
+          "₹ 1,20,000 via PMT-09",
+          "₹ 0 (permanently lost)"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 86(4B), when erroneous refund u/s 54(3) or Rule 96(3) is deposited back with interest/penalty via DRC-03 through Cash Ledger, an amount equivalent to the erroneous refund (₹ 1,20,000) is re-credited to ECrL by PO in FORM GST PMT-03A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), can the PO re-credit the rejected ₹ 35,000 to Maharashtra's Cash Ledger while the appeal is still pending?",
+        "options": [
+          "Yes, immediately upon rejection order",
+          "No, under Explanation 2 to Rule 87, refund is deemed rejected only if the appeal is FINALLY rejected or claimant gives an undertaking not to file an appeal",
+          "Yes, 50% provisionally",
+          "Only via PMT-09"
+        ],
+        "answer": 1,
+        "explanation": "Under Explanations to Rules 86 and 87, re-credit via PMT-03 occurs only when refund is deemed rejected—i.e., appeal is finally rejected or claimant gives an undertaking not to file an appeal."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S4_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), which form must Delhi GSTIN file for the ₹ 20,000 discrepancy in Electronic Cash Ledger?",
+        "options": [
+          "Form GST PMT-07",
+          "Form GST PMT-04 (Rule 87(12))",
+          "Form GST PMT-03",
+          "Form GST PMT-09"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 87(12), any discrepancy in Electronic Cash Ledger is communicated to the jurisdictional officer in Form GST PMT-04 (PMT-07 is for missing CIN after bank debit)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S5_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Section 49(8) Chronological Order + Sec 73/74/74A Demand Payment via ECrL vs Cash (Circular 172) + Rule 86A",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Apex Heavy Industries Ltd.</strong> (Pune) has the following liabilities and ledger balances in November 2026:</p><ol><li>Electronic Liability Register (PMT-01) shows: (a) ₹ 80,000 self-assessed tax + ₹ 4,000 interest of September 2026; (b) ₹ 1,50,000 self-assessed output tax of October 2026; and (c) ₹ 2,00,000 Section 74A demand (comprising ₹ 1,40,000 output tax + ₹ 35,000 interest + ₹ 25,000 penalty).</li><li>Apex wants to pay ONLY the ₹ 1,50,000 October 2026 return first and defer September 2026.</li><li>For the ₹ 2,00,000 Section 74A demand, Apex wants to discharge the ₹ 1,40,000 output tax via ECrL and ₹ 60,000 (interest + penalty) via Cash Ledger.</li><li>Meanwhile, a Joint Commissioner blocks ₹ 2,50,00,000 of Apex's ECrL u/r 86A for reasons recorded in writing (supplier found non-existent), and 4 months later, upon verification, is satisfied the conditions no longer exist.</li><li>Apex checks whether it can use ECrL to pay ₹ 30,000 output tax arising from a Section 74A order on <em>wrongly availed RCM</em> vs. <em>forward-charge output tax</em>.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1) and (2), can Apex pay October 2026 (₹ 1,50,000) before discharging September 2026 (₹ 80,000 + ₹ 4,000)?",
+        "options": [
+          "Yes, current return takes priority",
+          "No, Section 49(8) mandates discharging (a) previous period's self-assessed tax & dues (Sept) BEFORE (b) current period (Oct) and (c) Sec 74A demand",
+          "Yes, if ₹ 4,000 interest is paid first",
+          "Only if Sec 74A demand is paid first"
+        ],
+        "answer": 1,
+        "explanation": "Section 49(8) prescribes a strict mandatory chronological order: previous period self-assessed tax & dues -> current period self-assessed tax & dues -> other demands u/s 73/74/74A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), per Circular No. 172/04/2022-GST, can Apex pay ₹ 1,40,000 output tax of the Section 74A demand via ECrL?",
+        "options": [
+          "No, all Sec 74A demands must be paid in cash",
+          "Yes, output tax payable as a consequence of any proceeding can be paid via ECrL; however, ₹ 35,000 interest and ₹ 25,000 penalty MUST be paid via Cash Ledger",
+          "Yes, entire ₹ 2,00,000 can be paid via ECrL",
+          "Only 50% via ECrL"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 172/04/2022-GST, output tax payable pursuant to any proceeding can be discharged via ECrL, whereas interest, penalty, fees, and other amounts must be paid via Cash Ledger."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), can the Joint Commissioner unblock the ₹ 2.50 Cr ECrL after 4 months (before 1 year expires)?",
+        "options": [
+          "No, Rule 86A block is locked for 1 full year",
+          "Yes, under Rule 86A(2), the Commissioner or authorised officer may allow debit upon being satisfied that conditions for disallowing debit no longer exist",
+          "Only High Court can unblock before 1 year",
+          "Only after 6 months"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 86A(2), the Commissioner or authorised officer may, upon being satisfied that conditions for disallowing debit no longer exist, allow such debit at any time (and max period is 1 year u/r 86A(3))."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), if a Section 74A demand is for unpaid RCM tax (instead of forward-charge output tax), can it be paid via ECrL?",
+        "options": [
+          "Yes, Circular 172 allows all tax demands via ECrL",
+          "No, Circular 172/04/2022-GST reiterates that RCM tax is NOT 'output tax' u/s 2(82), so RCM tax (even in proceedings) CANNOT be paid via ECrL",
+          "Yes, if IGST credit is used",
+          "Only 50% via ECrL"
+        ],
+        "answer": 1,
+        "explanation": "Circular No. 172/04/2022-GST explicitly reiterates that output tax excludes RCM tax, and therefore ECrL CANNOT be used for paying any tax payable under RCM."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S5_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "Under Explanation (b) to Section 49, what is included in 'tax dues' vs. 'other dues'?",
+        "options": [
+          "'Tax dues' includes interest and penalty",
+          "'Tax dues' means tax payable under the Act (excluding interest, fee, penalty); 'other dues' means interest, penalty, fee, or any other amount",
+          "Both terms are identical",
+          "'Other dues' includes IGST"
+        ],
+        "answer": 1,
+        "explanation": "Explanation (b) to Section 49 defines 'tax dues' as tax payable (excluding interest, fee, penalty) and 'other dues' as interest, penalty, fee, or any other amount."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S6_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Comprehensive Optimal Set-Off + Rule 86B + Sec 53 / Sec 18 IGST Transfers + PMT-07",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Sovereign Engineering Ltd.</strong> (Mumbai, Maharashtra) reports for November 2026: Taxable domestic supplies ₹ 70,00,000 (none of Rule 86B exceptions apply); Output IGST ₹ 5,00,000, CGST ₹ 2,00,000, SGST ₹ 2,00,000; RCM legal fees CGST ₹ 18,000 + SGST ₹ 18,000. Eligible ECrL: IGST ₹ 6,00,000; CGST ₹ 1,80,000; SGST ₹ 1,80,000. Note: Sovereign pays ₹ 1,00,000 into Cash Ledger via IMPS on 19th Dec 2026; bank debits account, but CIN fails to communicate to GSTN.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "Does Rule 86B cap ECrL utilisation in November 2026, and what is the minimum mandatory Forward-Charge Cash payable?",
+        "options": [
+          "No cap; Cash ₹ 0",
+          "Yes (₹ 70L > ₹ 50L): max ECrL = 99% of ₹ 9,00,000 = ₹ 8,91,000; mandatory 1% Forward-Charge Cash = ₹ 9,000",
+          "Yes; mandatory 1% Cash on ₹ 9,36,000 = ₹ 9,360",
+          "No cap because RCM ₹ 36,000 exceeds 1%"
+        ],
+        "answer": 1,
+        "explanation": "Taxable supply ₹ 70L > ₹ 50L, so Rule 86B caps ECrL at 99% of output tax (₹ 8,91,000), requiring 1% forward-charge cash = ₹ 9,000 (RCM does not satisfy the 1% output-tax cash exception)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "How should the ₹ 6,00,000 IGST ECrL be exhausted FIRST, and what happens to CGST/SGST ECrL?",
+        "options": [
+          "Use ₹ 5,00,000 IGST for IGST, ₹ 50,000 for CGST, ₹ 50,000 for SGST; then ₹ 1,50,000 CGST + ₹ 1,50,000 SGST, while paying ₹ 9,000 in cash (1% of ₹ 9,00,000 total output tax under Rule 86B)",
+          "Exhaust ₹ 5,00,000 IGST -> Output IGST, and ₹ 1,00,000 IGST -> CGST/SGST in any order (e.g. ₹ 50k CGST + ₹ 50k SGST); then use ₹ 2,91,000 from CGST/SGST ECrL, paying ₹ 9,000 Forward Cash + ₹ 36,000 RCM Cash = ₹ 45,000 total cash",
+          "Use CGST/SGST first and carry forward IGST",
+          "Pay ₹ 0 cash"
+        ],
+        "answer": 1,
+        "explanation": "IGST ECrL (₹ 6,00,000) MUST be completely exhausted first (Sec 49A / Rule 88A): ₹ 5,00,000 -> Output IGST, and ₹ 1,00,000 -> Output CGST/SGST. Total ECrL used is capped at ₹ 8,91,000 (Rule 86B), so ₹ 9,000 forward cash + ₹ 36,000 RCM cash = ₹ 45,000 total cash."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "If Sovereign applies the ₹ 1,00,000 surplus IGST credit as ₹ 60,000 towards CGST and ₹ 40,000 towards SGST, what transfer occurs u/s 18 of IGST Act?",
+        "options": [
+          "₹ 1,00,000 to Maharashtra",
+          "₹ 60,000 from IGST to CGST account, and ₹ 40,000 from IGST to Maharashtra SGST account",
+          "₹ 1,00,000 to CGST",
+          "No transfer"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 18 of the IGST Act, IGST credit utilised for CGST (₹ 60,000) transfers from IGST to CGST account, and IGST credit utilised for Maharashtra SGST (₹ 40,000) transfers from IGST to Maharashtra State account."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "When IMPS debits ₹ 1,00,000 on 19th Dec 2026 but CIN fails to communicate to GSTN, what two remedies exist under Rule 87(8)?",
+        "options": [
+          "File PMT-09 only",
+          "File representation in FORM GST PMT-07, and Cash Ledger may be updated based on RBI e-Scroll if details conform with PMT-06 challan",
+          "Wait 90 days for bank refund",
+          "File PMT-04"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 87(8) & its proviso, Sovereign files Form GST PMT-07, and Cash Ledger may be updated on the basis of RBI's e-Scroll conforming with PMT-06."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S6_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "Can Sovereign use the remaining ₹ 55,000 excess Cash Ledger balance (after paying ₹ 45,000) to pay interest/late fee for another State's branch?",
+        "options": [
+          "Yes, transfer to SGST Interest of other State via PMT-09",
+          "Only by transferring to CGST or IGST Cash Ledger of the distinct person (other State branch) via PMT-09 (and then using PMT-09 there if needed), provided PMT-01 has no unpaid liability",
+          "No, cash cannot move across States",
+          "Only via refund"
+        ],
+        "answer": 1,
+        "explanation": "Section 49(10)(b) / Rule 87(14) permits PMT-09 transfer to CGST or IGST Cash Ledger of a distinct person if transferor has no unpaid liability in PMT-01."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S7_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "TDS + RCM + Self-Invoice Integration: TDS on Metal Scrap vs RCM on Metal Scrap, GSTR-7/7A & Sec 51(1) Proviso",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Kiran Metals &amp; Defence Works</strong> examines five advanced Section 51 TDS interactions during FY 2026-27:</p><ol><li><strong>A State Govt Dept (UP)</strong> purchases ₹ 4,00,000 (excl. GST) of iron scrap (Ch 72) from an <strong>unregistered</strong> scrap collector (attracting RCM u/s 9(3)).</li><li><strong>A regular registered factory (Maharashtra)</strong> purchases ₹ 3,20,000 (excl. GST) of copper scrap (Ch 74) from another <strong>registered</strong> dealer (Maharashtra) under a single contract.</li><li><strong>A Central Govt Dept (Delhi)</strong> enters into two separate independent contracts with the same vendor: Contract A for ₹ 1,80,000 and Contract B for ₹ 1,90,000 (each excl. GST).</li><li><strong>A State PSU (Gujarat)</strong> deducts ₹ 6,000 TDS on 18th October 2026, files GSTR-7 on 9th November 2026, and the deductee accepts &amp; files on 11th November 2026.</li><li><strong>A Municipal Council (Kerala)</strong> hires a <strong>Tamil Nadu</strong> architect to design a building in <strong>Kochi (Kerala)</strong> (Location of Supplier = TN, Place of Supply = KL, Recipient = KL) for ₹ 5,00,000.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), does TDS u/s 51 apply when the State Govt Dept buys metal scrap from an UNREGISTERED scrap collector?",
+        "options": [
+          "Yes, @ 2%",
+          "No, Notification No. 50/2018-CT(d) / Sec 51 applies to taxable supplies from a supplier where tax is payable by supplier (or registered metal scrap supplier); for unregistered metal scrap supplier, RCM u/s 9(3) applies, not TDS",
+          "Both TDS and RCM apply",
+          "Neither applies"
+        ],
+        "answer": 1,
+        "explanation": "Notification No. 50/2018-CT clause (d) applies to a registered person receiving metal scrap 'from other registered person' (and Sec 51(5) credits TDS to a registered deductee's cash ledger). For unregistered metal scrap, RCM applies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), what TDS amount and heads apply to the ₹ 3,20,000 intra-State Maharashtra metal scrap purchase between registered dealers?",
+        "options": [
+          "No TDS; only RCM",
+          "1% CGST (₹ 3,200) + 1% SGST (₹ 3,200) = ₹ 6,400 TDS u/s 51 (Notif 50/2018-CT(d))",
+          "2% IGST = ₹ 6,400",
+          "No TDS below ₹ 5 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 50/2018-CT(d), a registered person buying Ch 72–81 metal scrap from another registered person (> ₹ 2,50,000 contract) must deduct 1% CGST + 1% SGST (intra-State) = ₹ 6,400."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), must the Delhi Central Govt Dept deduct TDS on Contract A (₹ 1,80,000) and Contract B (₹ 1,90,000)?",
+        "options": [
+          "Yes, because combined value ₹ 3,70,000 > ₹ 2,50,000",
+          "No, Section 51(1) tests total value of supply 'under a contract' (> ₹ 2,50,000); two separate independent contracts each ≤ ₹ 2,50,000 attract NO TDS",
+          "Yes, on Contract B only",
+          "Yes, for Central Govt limit is ₹ 1 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Section 51(1) tests value 'under a contract' (> ₹ 2,50,000). Two genuinely separate contracts each ≤ ₹ 2,50,000 do not trigger TDS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), within how many days of crediting/acceptance is Form GSTR-7A generated, and by when was the ₹ 6,000 TDS due?",
+        "options": [
+          "Due 20th Nov; GSTR-7A within 15 days",
+          "Due 10th November 2026 (Sec 51(2)); GSTR-7A generated within 5 days of crediting amount to Government after GSTR-7 & acceptance",
+          "Due 31st Oct; GSTR-7A within 3 days",
+          "Due 10th Nov; GSTR-7A within 30 days"
+        ],
+        "answer": 1,
+        "explanation": "TDS deducted in October is due by 10th November (Sec 51(2)), and Form GSTR-7A is generated within 5 days of crediting to Government once GSTR-7 is filed and deductee accepts."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S7_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), must the Kerala Municipal Council deduct TDS when Supplier is in TN and Place of Supply & Recipient are in Kerala?",
+        "options": [
+          "No TDS",
+          "Yes, 2% IGST (₹ 10,000), because Place of Supply (Kerala) matches Recipient's State (Kerala) while Supplier is in TN (inter-State)",
+          "Yes, 1% CGST + 1% SGST",
+          "Municipalities are exempt from TDS"
+        ],
+        "answer": 1,
+        "explanation": "Proviso to Sec 51(1) bars TDS only when BOTH Location of Supplier AND Place of Supply are in a State different from Recipient's State. Here POS = Kerala = Recipient State, so 2% IGST TDS applies."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S8_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Rule 87(3) OTC Exceptions, SWIFT, Mandate Form 15-Day Expiry, E-FPB & Unregistered Temp ID",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Enforcement &amp; Cross-Border Payments</strong> reviews five payment-mechanism edge cases during FY 2026-27:</p><ol><li><strong>A State Govt Department</strong> deposits ₹ 45,000 TDS Over-the-Counter (OTC) by cheque at an authorised bank.</li><li><strong>A registered trader</strong> tries to deposit ₹ 15,000 tax OTC in cash at an authorised bank for one tax period.</li><li><strong>An offshore OIDAR provider (USA)</strong> supplying to Indian unregistered users (Sec 14 IGST) deposits GST via SWIFT international transfer.</li><li><strong>A taxpayer</strong> generates a PMT-06 challan + RTGS mandate form on <strong>1st October 2026</strong> and submits the mandate form to its bank on <strong>18th October 2026</strong>.</li><li><strong>An unregistered person</strong> facing a penalty order u/s 129 needs to pay ₹ 50,000 into the Electronic Cash Ledger.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S8_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "Compare (1) and (2): which OTC deposit > ₹ 10,000 is permissible under Rule 87(3)(iv)?",
+        "options": [
+          "Both (1) and (2)",
+          "ONLY (1) (Government Departments are exempt from the ₹ 10,000 OTC cap u/r 87(3)(iv) proviso (a)); (2) is BARRED (> ₹ 10,000)",
+          "ONLY (2)",
+          "Neither"
+        ],
+        "answer": 1,
+        "explanation": "Rule 87(3)(iv) caps OTC deposits at ₹ 10,000 per challan per tax period, EXCEPT for Government Departments (proviso (a)), PO recovery (proviso (b)), and enforcement/ad-hoc deposits (proviso (c))."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S8_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), which rule authorises the offshore OIDAR provider to pay GST via SWIFT?",
+        "options": [
+          "Rule 86(4)",
+          "Second proviso to Rule 87(3) (permitting SWIFT for Sec 14 OIDAR and Sec 14A online money gaming)",
+          "Rule 88A",
+          "SWIFT is not permitted under GST"
+        ],
+        "answer": 1,
+        "explanation": "Second proviso to Rule 87(3) permits offshore OIDAR (Sec 14 IGST) and online money gaming (Sec 14A IGST) suppliers to deposit via SWIFT."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S8_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), can the bank accept the RTGS mandate form on 18th October 2026 (17 days after 1st October challan generation)?",
+        "options": [
+          "Yes, mandate form is valid for 30 days",
+          "No, under proviso to Rule 87(5), the NEFT/RTGS/IMPS mandate form is valid for ONLY 15 days from challan generation (expired 16th Oct)",
+          "Yes, if CPIN is renewed",
+          "Only for NEFT, not RTGS"
+        ],
+        "answer": 1,
+        "explanation": "Under proviso to Rule 87(5), the mandate form is valid for 15 days from the date of generation of the challan."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S8_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), how does the unregistered person pay ₹ 50,000 penalty into the Electronic Cash Ledger?",
+        "options": [
+          "Using manual paper challan",
+          "On the basis of a temporary identification number generated through the common portal (Rule 87(4))",
+          "Using the transporter's GSTIN",
+          "Cannot pay without regular GSTIN"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 87(4), an unregistered person makes payment on the basis of a temporary identification number generated through the common portal."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S8_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "How many Electronic Focal Point Branches (E-FPBs) can each authorised bank nominate for pan-India GST collection?",
+        "options": [
+          "One per State",
+          "Only ONE branch as its E-FPB for pan-India transactions",
+          "One per district",
+          "Unlimited branches"
+        ],
+        "answer": 1,
+        "explanation": "As noted in ICAI Chapter 11, each authorised bank nominates only ONE branch as its E-FPB for pan-India transactions (opening accounts under each major head for all governments)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S9_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Electronic Liability Register (Rule 85): Return vs Proceeding Debits, Appellate Relief, SCN Penalty Reduction & Direct ECrL Bar",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Meridian Pharma Ltd.</strong> reviews five Electronic Liability Register (PMT-01) and ECrL (PMT-02) entries during FY 2026-27:</p><ol><li>PMT-01 is split into Part-I and Part-II; Meridian checks which liabilities appear in Part-I vs. Part-II.</li><li>A ₹ 5,00,000 tax + ₹ 50,000 penalty demand is debited in PMT-01; upon appeal, the Appellate Authority reduces the tax demand by ₹ 2,00,000 and waives ₹ 20,000 penalty.</li><li>In a separate SCN for ₹ 1,00,000 tax + ₹ 1,00,000 penalty u/s 74/74A, Meridian pays tax + interest + 25% penalty within the statutory 30-day window.</li><li>A consultant suggests passing a manual journal entry directly in PMT-02 to add ₹ 40,000 missed ITC without filing a return/order.</li><li>Meridian notices interest accruing daily on an unpaid demand in PMT-01.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S9_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), how are liabilities categorised into Part-I and Part-II of PMT-01?",
+        "options": [
+          "Part-I: IGST; Part-II: CGST/SGST",
+          "Part-I: Return-related liabilities; Part-II: Other than return-related liabilities (e.g., PO demand orders)",
+          "Part-I: Cash; Part-II: Credit",
+          "Part-I: Tax; Part-II: Interest & Penalty"
+        ],
+        "answer": 1,
+        "explanation": "Electronic Liability Register (PMT-01) is displayed in two parts: Part-I (Return related liabilities) and Part-II (Other than return related liabilities)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S9_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), how is the ₹ 2,20,000 total appellate relief recorded under Rule 85(5)?",
+        "options": [
+          "Credited to Electronic Cash Ledger",
+          "The demand debited in PMT-01 stands reduced by ₹ 2,20,000 and PMT-01 is credited accordingly (with a UIN u/r 88(3))",
+          "Credited to Electronic Credit Ledger",
+          "Requires a fresh refund application"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 85(5), demand debited in PMT-01 stands reduced to the extent of relief by Appellate Authority/Tribunal/Court, and PMT-01 is credited accordingly."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S9_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), what happens to the balance 75% penalty in PMT-01 upon timely payment u/r 85(6)?",
+        "options": [
+          "Remains payable until audit",
+          "Stands reduced partly/fully and PMT-01 is credited accordingly under Rule 85(6)",
+          "Converted to late fee",
+          "Refunded in cash"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 85(6), penalty imposed/liable stands reduced partly or fully if the taxable person pays the specified tax, interest, and reduced penalty, and PMT-01 is credited accordingly."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S9_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), why is the consultant's suggestion to pass a manual entry in PMT-02 illegal?",
+        "options": [
+          "Only Commissioner can type in PMT-02",
+          "Rule 86(5) prohibits any direct entry in ECrL under any circumstance except as provided in Chapter IX",
+          "Allowed only via PMT-09",
+          "Allowed only for CGST"
+        ],
+        "answer": 1,
+        "explanation": "Rule 86(5) strictly bars direct entries in the Electronic Credit Ledger under any circumstance except as provided in Chapter IX."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S9_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), which clause of Rule 85(2) debits accruing interest in PMT-01?",
+        "options": [
+          "Rule 85(2)(a)",
+          "Rule 85(2)(d): any amount of interest that may accrue from time to time",
+          "Rule 85(2)(b)",
+          "Rule 85(4)"
+        ],
+        "answer": 1,
+        "explanation": "Rule 85(2)(d) debits PMT-01 with 'any amount of interest that may accrue from time to time'."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S10_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Section 49(12) & Rule 86B + Section 50(3) Wrong IGST Utilisation + Section 53/18 Settlement",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Delta Steel &amp; Infra Ltd.</strong> (Gujarat) reports December 2026 taxable supplies of ₹ 80,00,000 (output IGST ₹ 4,00,000, CGST ₹ 3,00,000, SGST ₹ 3,00,000; total output tax ₹ 10,00,000). Opening ECrL: IGST ₹ 2,00,000; CGST ₹ 4,00,000; SGST ₹ 4,00,000. Delta's MD paid ₹ 1,40,000 income tax in the preceding FY, while Delta Ltd. paid ₹ 80,000 income tax; cumulative forward-charge cash tax up to Nov 2026 was 0.8%. Also, in Dec 2026, Delta discovers it had wrongly availed ₹ 1,00,000 IGST credit in Sept 2026, and combined IGST+CGST+SGST ECrL never fell below ₹ 5,00,000.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S10_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "Does Rule 86B (enabled u/s 49(12)) restrict Delta's ECrL utilisation in December 2026?",
+        "options": [
+          "No, because MD paid ₹ 1,40,000 income tax (> ₹ 1 lakh)",
+          "Yes, Rule 86B(a) requires the REGISTERED PERSON (Delta Ltd., which paid only ₹ 80,000 ≤ ₹ 1L) or proprietor/karta/MD/two partners (> ₹ 1L in EACH of last 2 FYs, not just 1 FY!) to qualify—so max ECrL = ₹ 9,90,000, min cash = ₹ 10,000",
+          "No, because cumulative cash 0.8% + Dec 1% > 1%",
+          "No, because CGST+SGST ECrL exceeds output tax"
+        ],
+        "answer": 1,
+        "explanation": "Rule 86B(a) requires > ₹ 1 lakh income tax in EACH of the last two financial years; here only 1 year is > ₹ 1L for MD and Delta Ltd. paid ₹ 80k. Cumulative forward cash (0.8%) ≤ 1%. Hence Rule 86B caps ECrL at 99% (₹ 9,90,000), requiring ₹ 10,000 cash."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S10_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "How should Delta utilise its ECrL (IGST ₹ 2L, CGST ₹ 4L, SGST ₹ 4L) to clear ₹ 4L IGST, ₹ 3L CGST, ₹ 3L SGST with minimum cash (₹ 10,000)?",
+        "options": [
+          "Use ₹ 2L IGST + ₹ 1L CGST + ₹ 1L SGST for IGST; ₹ 3L CGST for CGST; ₹ 2.90L SGST for SGST (paying ₹ 10k SGST cash)",
+          "Use ₹ 2L IGST -> IGST (leaves ₹ 2L IGST); ₹ 4L CGST -> ₹ 3L CGST + ₹ 1L IGST (leaves ₹ 1L IGST); ₹ 3.90L SGST -> ₹ 2.90L SGST + ₹ 1L IGST (or ₹ 3L SGST + ₹ 90k IGST), paying ₹ 10,000 cash",
+          "Use ₹ 4L CGST for CGST+SGST",
+          "Pay ₹ 1,00,000 cash"
+        ],
+        "answer": 1,
+        "explanation": "IGST ₹ 2L -> IGST (leaves ₹ 2L IGST). CGST ₹ 4L -> ₹ 3L CGST + ₹ 1L IGST (exhausting CGST, leaving ₹ 1L IGST). SGST -> ₹ 3L SGST + ₹ 90k IGST (using ₹ 3.90L SGST), leaving ₹ 10,000 IGST cash (or ₹ 10k SGST cash if ₹ 1L IGST cleared first)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S10_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "When CGST ₹ 1,00,000 and SGST ₹ 90,000 are used to pay Output IGST, which section transfers ₹ 1,00,000 from CGST to IGST?",
+        "options": [
+          "Section 53A",
+          "Section 53 of the CGST Act",
+          "Section 18 of the IGST Act",
+          "Section 51"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 53 of the CGST Act, when CGST ITC is utilised to pay IGST dues, Central Government transfers an equal amount from CGST account to IGST account."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S10_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "What is Delta's Section 50(3) interest liability on the ₹ 1,00,000 wrongly availed IGST credit from Sept 2026?",
+        "options": [
+          "18% p.a. from Sept to Dec 2026",
+          "₹ 0 (Nil), because combined IGST+CGST+SGST balance never fell below ₹ 5,00,000 (> ₹ 1,00,000), so it was never utilised (Circular 192/04/2023-GST)",
+          "24% p.a. from Sept to Dec 2026",
+          "18% on ₹ 1,00,000 for 30 days"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 192/04/2023-GST and Rule 88B(3), since combined IGST+CGST+SGST balance never fell below ₹ 1,00,000, the wrongly availed ITC was never utilised and attracts zero interest."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S10_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "Which statutory section empowers the Government to impose the 99% ECrL cap under Rule 86B?",
+        "options": [
+          "Section 49(4)",
+          "Section 49(12)",
+          "Section 50(1)",
+          "Section 53"
+        ],
+        "answer": 1,
+        "explanation": "Section 49(12) empowers the Government to specify the maximum proportion of output tax liability that may be discharged through the Electronic Credit Ledger (implemented via Rule 86B)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S11_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Section 49(9) Unjust Enrichment Presumption + TDS/TCS Acceptance & PMT-03/03A + Interest on Non-Remitted TDS",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>National Metro Rail Corp (NMRC)</strong> (a PSU in Delhi) and its contractor <strong>BuildRight Ltd.</strong> face five payment/TDS/refund disputes in FY 2026-27:</p><ol><li>NMRC deducts ₹ 1,20,000 TDS on 22nd August 2026, but forgets to remit it until <strong>25th September 2026</strong> (instead of 10th Sept due date).</li><li>Once NMRC files GSTR-7, BuildRight forgets to accept/file the TDS entry on the portal and complains that ₹ 1,20,000 is missing from its Electronic Cash Ledger.</li><li>BuildRight later claims a ₹ 50,000 refund of excess GST paid, without proving it did not pass on the tax incidence to NMRC.</li><li>BuildRight repays a ₹ 40,000 erroneous IGST refund (earlier sanctioned u/r 96(3)) via DRC-03 from its Cash Ledger.</li><li>NMRC supplies ₹ 20,00,000 of surplus track material to <strong>DMRC (another PSU)</strong>.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S11_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), for how many days must NMRC pay interest u/s 51(6) r/w Sec 50(1) on the ₹ 1,20,000 TDS?",
+        "options": [
+          "5 days",
+          "15 days (from 11th September—day after 10th Sept due date—to 25th September 2026)",
+          "34 days (from 22nd Aug)",
+          "No interest for PSUs"
+        ],
+        "answer": 1,
+        "explanation": "TDS for August 2026 was due by 10th September 2026 (Sec 51(2)). Paying on 25th September attracts 15 days' interest @ 18% p.a. u/s 51(6) r/w Sec 50(1)-(2)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S11_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), why is ₹ 1,20,000 not reflected in BuildRight's Electronic Cash Ledger?",
+        "options": [
+          "TDS credits to Electronic Credit Ledger",
+          "Deductee must accept/reject and file the TDS statement on the portal; only accepted-and-filed entries credit to Electronic Cash Ledger (Rule 87(9))",
+          "Credits only after Annual Return",
+          "NMRC must issue physical cheque"
+        ],
+        "answer": 1,
+        "explanation": "TDS does not auto-credit upon GSTR-7 filing; BuildRight (deductee) must accept and file the TDS details on the portal for credit to reflect in its Electronic Cash Ledger."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S11_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), what is the statutory hurdle facing BuildRight's ₹ 50,000 refund claim under Section 49(9)?",
+        "options": [
+          "No hurdle; refund is automatic",
+          "Under Section 49(9), BuildRight is DEEMED to have passed on the full incidence of tax to NMRC unless BuildRight proves the contrary",
+          "Only NMRC can claim refund",
+          "Section 49(9) applies only to imports"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 49(9), a person who has paid tax is deemed to have passed on the full incidence to the recipient unless the contrary is proved by him."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S11_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), how is the ₹ 40,000 erroneous Rule 96(3) refund repaid via DRC-03 restored to BuildRight's ECrL?",
+        "options": [
+          "Via Form GST PMT-03",
+          "Via Form GST PMT-03A by order of the Proper Officer (Rule 86(4B))",
+          "Via Form GST PMT-09",
+          "Cannot be re-credited"
+        ],
+        "answer": 1,
+        "explanation": "Rule 86(4B) covers erroneous refunds sanctioned u/s 54(3) OR Rule 96(3) deposited back via DRC-03 through Cash Ledger, re-crediting ECrL via Form GST PMT-03A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S11_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), must DMRC deduct TDS on the ₹ 20,00,000 supply from NMRC?",
+        "options": [
+          "Yes, @ 2%",
+          "No, supply from one PSU (NMRC) to another PSU (DMRC) is exempt from TDS",
+          "Only 1% CGST",
+          "Only if inter-State"
+        ],
+        "answer": 1,
+        "explanation": "Supplies from one PSU to another PSU (whether or not distinct persons) are exempt from TDS under Section 51."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH11_S12_HARD",
+    "case_chapter": [
+      "Payment of Tax"
+    ],
+    "topic": "Comprehensive Integration: Multi-Ledger Reconciliation, PMT-06/07/09, Sec 50(1)/(3) & Sec 51 Location/Contract Matrix",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Apex Infrastructure &amp; Trading Co.</strong> (registered in Chennai, Tamil Nadu) reviews five year-end compliance issues for FY 2026-27:</p><ol><li>Had ₹ 30,000 CGST (Penalty) lying unutilised in Cash Ledger and zero unpaid liability in PMT-01; wants to transfer ₹ 30,000 to its Bengaluru branch's <strong>CGST (Tax)</strong> Cash Ledger via PMT-09.</li><li>Filed January 2027 GSTR-3B (due 20th Feb 2027) late on <strong>28th Feb 2027</strong>: output tax ₹ 2,50,000 (ECrL ₹ 1,50,000; Cash ₹ 1,00,000 deposited on <strong>19th Feb 2027</strong> and untouched till 28th Feb).</li><li>Wrongly availed ₹ 80,000 CGST ITC in July 2026; ECrL balance (IGST+CGST+SGST) dropped to ₹ 50,000 on 20th Oct 2026 (Sept GSTR-3B due &amp; filed date) and was reversed on 19th Nov 2026.</li><li>Received a ₹ 3,00,000 (excl. GST) works contract from a <strong>Board set up by Tamil Nadu Legislature with 60% Government equity</strong> (Chennai supplier, Chennai PoS, Chennai Board).</li><li>Paid ₹ 25,000 via UPI on 28th Feb 2027; bank debited ₹ 25,000, CIN was not generated, and RBI e-Scroll matched PMT-06.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S12_HARD_1",
+        "chapter_name": "Payment of Tax",
+        "question": "In (1), is transferring ₹ 30,000 from Chennai's CGST (Penalty) to Bengaluru's CGST (Tax) valid via Form GST PMT-09?",
+        "options": [
+          "No, Penalty cannot transfer to Tax across distinct persons",
+          "Yes, Section 49(10)(b) r/w Rule 87(14) permits transferring ANY amount (tax, interest, penalty, fee, others) from Cash Ledger to CGST or IGST Cash Ledger of a distinct person if PMT-01 has no unpaid liability",
+          "Only to IGST of Bengaluru",
+          "No, distinct-person transfer is barred"
+        ],
+        "answer": 1,
+        "explanation": "Section 49(10)(b) & Rule 87(14) expressly allow transferring any amount of tax, interest, penalty, fee, or other amount to the CGST or IGST Cash Ledger of a distinct person when PMT-01 has no unpaid liability."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S12_HARD_2",
+        "chapter_name": "Payment of Tax",
+        "question": "In (2), how much Section 50(1) interest is payable on the January 2027 return filed on 28th Feb 2027?",
+        "options": [
+          "8 days interest on ₹ 1,00,000",
+          "₹ 0 (Nil), because ₹ 1,00,000 was credited in Cash Ledger on 19th Feb (on/before 20th Feb due date) and lay there till 28th Feb debit (Rule 88B(1) proviso)",
+          "8 days interest on ₹ 2,50,000",
+          "9 days interest on ₹ 1,00,000"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 88B(1) proviso, cash deposited on/before the due date and lying in Cash Ledger till belated return debit is excluded from interest."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S12_HARD_3",
+        "chapter_name": "Payment of Tax",
+        "question": "In (3), on what amount and for how many days is Section 50(3) interest payable (20th Oct to 19th Nov 2026)?",
+        "options": [
+          "₹ 80,000 for 30 days",
+          "₹ 30,000 (₹ 80,000 − ₹ 50,000) for 30 days (21st Oct to 19th Nov 2026)",
+          "₹ 50,000 for 30 days",
+          "₹ 0"
+        ],
+        "answer": 1,
+        "explanation": "Extent of utilisation = ₹ 80,000 − ₹ 50,000 = ₹ 30,000, utilised on 20th Oct and reversed on 19th Nov (11 days in Oct + 19 days in Nov = 30 days)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S12_HARD_4",
+        "chapter_name": "Payment of Tax",
+        "question": "In (4), must the Tamil Nadu Board (60% Govt equity) deduct TDS, and at what rate?",
+        "options": [
+          "No, boards are exempt",
+          "Yes, 1% CGST + 1% SGST (₹ 3,000 + ₹ 3,000 = ₹ 6,000), since ≥ 51% Govt participation satisfies Notif 50/2018-CT & Circular 76/50/2018-GST and contract > ₹ 2.50L",
+          "2% IGST",
+          "No, unless 100% Govt equity"
+        ],
+        "answer": 1,
+        "explanation": "With 60% (≥ 51%) Govt participation, the statutory board is a notified TDS deductor, and intra-State contract > ₹ 2,50,000 attracts 1% CGST + 1% SGST."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH11_S12_HARD_5",
+        "chapter_name": "Payment of Tax",
+        "question": "In (5), what action resolves the missing CIN on the ₹ 25,000 UPI payment?",
+        "options": [
+          "File PMT-04 only",
+          "File Form GST PMT-07; Cash Ledger is updated via matching RBI e-Scroll u/r 87(8) proviso",
+          "File PMT-09",
+          "Re-pay ₹ 25,000"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 87(8), file Form GST PMT-07, and Cash Ledger may be updated on the basis of RBI's e-Scroll conforming with PMT-06."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S1_EASY",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "E-Commerce Definitions (Sec 2(44)-(45)), Business Models & TCS Basics (Sec 52(1))",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Fitan &amp; Slipkart Digital Commerce</strong> examines five foundational e-commerce concepts during FY 2026-27:</p><ol><li><strong>Fitan Watches Ltd.</strong> sells its own manufactured watches exclusively through its own hosted website <code>www.fitan.in</code>.</li><li><strong>ABC Ltd.</strong> (a watch dealer) sells watches through <strong>Slipkart</strong> (an online marketplace ECO) where Slipkart collects payment from buyers and remits net proceeds to ABC Ltd.</li><li><strong>BookWorld</strong> sells GST-exempt printed books worth ₹ 5,00,000 through Slipkart.</li><li><strong>A</strong> is an ECO supplying goods through its portal strictly in the capacity of an <em>agent</em> of B.</li><li><strong>X</strong> books a hotel room in Udaipur for ₹ 25,000 through an ECO portal, where the terms stipulate payment directly at the hotel at check-in (ECO collects zero consideration).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_EASY_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), must Fitan Watches Ltd. collect TCS under Section 52 on sales through its own website?",
+        "options": [
+          "Yes, @ 0.5%",
+          "No, TCS u/s 52 applies only to supplies made through ECO by OTHER suppliers; own-account website sales attract zero TCS",
+          "Yes, @ 1%",
+          "Only for inter-State sales"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(1), TCS is collected on net value of taxable supplies made through an ECO 'by other suppliers'. When a person sells his own products through his own website, no TCS applies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_EASY_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), at what rate must Slipkart collect TCS on ABC Ltd.'s intra-State vs. inter-State watch sales?",
+        "options": [
+          "1% CGST + 1% SGST; 2% IGST",
+          "0.25% CGST + 0.25% SGST (0.5% total) for intra-State; 0.5% IGST for inter-State",
+          "0.5% CGST + 0.5% SGST; 1% IGST",
+          "2% flat"
+        ],
+        "answer": 1,
+        "explanation": "The notified TCS rate under Section 52(1) is 0.25% CGST + 0.25% SGST/UTGST (0.5% total) for intra-State supplies, and 0.5% IGST (u/s 20 IGST Act) for inter-State supplies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_EASY_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), must Slipkart collect TCS on ₹ 5,00,000 worth of GST-exempt printed books?",
+        "options": [
+          "Yes, @ 0.5%",
+          "No, Section 52(1) applies only to 'net value of TAXABLE supplies'; exempt supplies attract zero TCS",
+          "Only if books are sold inter-State",
+          "Only @ 0.25%"
+        ],
+        "answer": 1,
+        "explanation": "TCS is collected only on the 'net value of taxable supplies'. Since printed books are exempt from GST, zero TCS is collected."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_EASY_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), must A (acting in the capacity of an agent of B) collect TCS under Section 52(1)?",
+        "options": [
+          "Yes, @ 0.5%",
+          "No, Section 52(1) applies to 'every electronic commerce operator, NOT BEING AN AGENT'",
+          "Yes, @ 1%",
+          "Only if B is unregistered"
+        ],
+        "answer": 1,
+        "explanation": "Section 52(1) expressly excludes an agent ('not being an agent'). Hence an ECO acting as an agent is not liable to collect TCS u/s 52."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_EASY_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), must the ECO collect TCS on X's ₹ 25,000 hotel booking paid directly at check-in?",
+        "options": [
+          "Yes, @ 0.5% on ₹ 25,000",
+          "No, Section 52(1) triggers ONLY where consideration is to be collected by the ECO",
+          "Yes, @ 0.25%",
+          "Only if the hotel is unregistered"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(1), TCS applies only where 'the consideration with respect to such supplies is to be collected by the operator'. Direct pay-at-hotel bookings trigger no TCS."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S2_EASY",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Section 9(5) Notified Services: Radio-Taxi/Cab, Hotel, Housekeeping, Restaurant, Omnibus & Local Delivery",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>UrbanConnect App</strong> (an ECO located in Bengaluru) facilitates six service categories during FY 2026-27:</p><ol><li><strong>Cab Ride:</strong> Unregistered driver Mr. Raju provides passenger transport by motorcab through UrbanConnect.</li><li><strong>Housekeeping:</strong> <strong>AB Pvt. Ltd.</strong> (turnover ₹ 18 lakh, unregistered u/s 22(1)) provides plumbing/housekeeping services through UrbanConnect; separately, <strong>Dhruvtara Enterprises</strong> (registered, turnover ₹ 35 lakh) also provides carpentry through UrbanConnect.</li><li><strong>Restaurant Service:</strong> A standalone non-hotel restaurant (turnover ₹ 15 lakh, unregistered) supplies food through UrbanConnect.</li><li><strong>Omnibus Passenger Transport:</strong> <strong>SwiftBus Pvt. Ltd.</strong> (a company incorporated under Companies Act, 2013) provides omnibus passenger transport through UrbanConnect.</li><li><strong>Local Delivery:</strong> An unregistered local delivery rider (turnover ₹ 8 lakh) provides local delivery services through UrbanConnect.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_EASY_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), who is liable to pay GST on Mr. Raju's motorcab passenger transport service through UrbanConnect?",
+        "options": [
+          "Exempt since Mr. Raju is unregistered",
+          "UrbanConnect (ECO) is liable u/s 9(5) regardless of Mr. Raju's registration/turnover",
+          "Mr. Raju must register u/s 24",
+          "Passenger under RCM"
+        ],
+        "answer": 1,
+        "explanation": "Passenger transport by radio-taxi, motorcab, maxicab, motorcycle (or other motor vehicle except omnibus) is notified u/s 9(5) unconditionally—ECO pays GST regardless of whether the driver is registered."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_EASY_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), who pays GST on housekeeping services supplied by (a) unregistered AB Pvt. Ltd. (₹ 18L) vs. (b) registered Dhruvtara Enterprises (₹ 35L)?",
+        "options": [
+          "UrbanConnect pays for both",
+          "UrbanConnect pays u/s 9(5) for AB Pvt. Ltd. (not liable u/s 22(1)); Dhruvtara Enterprises pays GST itself (and UrbanConnect collects TCS u/s 52)",
+          "Both suppliers pay GST themselves",
+          "AB Pvt. Ltd. is exempt"
+        ],
+        "answer": 1,
+        "explanation": "For housekeeping (and hotel accommodation / local delivery), ECO is liable u/s 9(5) ONLY when the supplier is not liable for registration u/s 22(1). When registered/liable u/s 22(1) (Dhruvtara), the supplier pays GST and ECO collects TCS u/s 52."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_EASY_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), who pays GST on restaurant service supplied by the unregistered standalone restaurant through UrbanConnect?",
+        "options": [
+          "Exempt since restaurant turnover is ₹ 15 lakh",
+          "UrbanConnect (ECO) is liable u/s 9(5) (since not located at 'specified premises')",
+          "Restaurant must register u/s 24",
+          "UrbanConnect collects 0.5% TCS only"
+        ],
+        "answer": 1,
+        "explanation": "Restaurant service (other than at 'specified premises') is unconditionally notified u/s 9(5), so ECO pays GST even if the restaurant is unregistered."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_EASY_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), who is liable to pay GST on omnibus passenger transport provided by SwiftBus Pvt. Ltd. (a company) through UrbanConnect?",
+        "options": [
+          "UrbanConnect (ECO) u/s 9(5)",
+          "SwiftBus Pvt. Ltd. (the company itself), because omnibus passenger transport by a COMPANY is excluded from Sec 9(5)",
+          "Passengers under RCM",
+          "Exempt from GST"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 17/2017-CT(R), passenger transport by omnibus is notified u/s 9(5) 'except where the person supplying such service through ECO is a company'. Thus SwiftBus Pvt. Ltd. pays GST itself."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_EASY_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), who pays GST on local delivery services provided by the unregistered rider (turnover ₹ 8 lakh) through UrbanConnect?",
+        "options": [
+          "The rider u/s 24",
+          "UrbanConnect (ECO) u/s 9(5), since the rider is not liable for registration u/s 22(1)",
+          "Exempt from GST",
+          "Customer under RCM"
+        ],
+        "answer": 1,
+        "explanation": "Local delivery services through ECO are notified u/s 9(5) (point F) except where the supplier is liable for registration u/s 22(1). Since ₹ 8L < ₹ 20L, ECO pays GST u/s 9(5)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S3_EASY",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Section 52 Compliances: GSTR-8 Due Date, Net Value Formula, Negative Month, Cash-Only TCS & GSTR-9B",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>BazaarHub ECO Ltd.</strong> (registered in Delhi) manages TCS compliances under Section 52 for FY 2026-27:</p><ol><li>In July 2026, Supplier A sells taxable goods worth ₹ 10,00,000 through BazaarHub and faces sales returns of ₹ 2,00,000 in July 2026; Supplier B sells ₹ 1,00,000 and faces returns of ₹ 1,40,000 in July 2026.</li><li>BazaarHub collects TCS for July 2026 and checks the due date for depositing TCS and filing Form GSTR-8.</li><li>BazaarHub wants to discharge its July 2026 TCS liability using its Electronic Credit Ledger (ITC from office rent/software).</li><li>In August 2026, BazaarHub has ZERO supplies through its portal, zero TCS liability, and zero rejected entries in Table 4 of GSTR-8.</li><li>BazaarHub checks the due date for filing its Annual TCS Statement (Form GSTR-9B) for FY 2026-27.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_EASY_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), on what net values must BazaarHub collect TCS for Supplier A and Supplier B in July 2026?",
+        "options": [
+          "Net combined ₹ 7,60,000",
+          "Supplier A: ₹ 8,00,000; Supplier B: ₹ 0 (negative ₹ 40,000 is ignored in current and future months)",
+          "Supplier A: ₹ 10,00,000; Supplier B: −₹ 40,000 carried forward",
+          "Supplier A: ₹ 8,00,000; Supplier B: −₹ 40,000 adjusted in Aug"
+        ],
+        "answer": 1,
+        "explanation": "Net value of taxable supplies is computed GSTIN-wise monthly. For Supplier A: ₹ 10L − ₹ 2L = ₹ 8L. For Supplier B: excess returns (−₹ 40,000) cannot be declared as negative and are ignored in both current and future months."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_EASY_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), by what date must July 2026 TCS be deposited and Form GSTR-8 filed?",
+        "options": [
+          "20th August 2026",
+          "10th August 2026 (within 10 days after the end of July 2026)",
+          "11th August 2026",
+          "13th August 2026"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(3) and 52(4), TCS must be deposited and Form GSTR-8 furnished within 10 days after the end of the month (by 10th August 2026)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_EASY_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), can BazaarHub pay its TCS liability using Electronic Credit Ledger (ITC)?",
+        "options": [
+          "Yes, if IGST credit is available",
+          "No, TCS must be paid strictly in CASH via Electronic Cash Ledger (Rule 85(4))",
+          "Yes, up to 50%",
+          "Only for CGST TCS"
+        ],
+        "answer": 1,
+        "explanation": "Payment of TCS by an ECO is NOT allowed through Input Tax Credit; TCS has to be paid in cash only."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_EASY_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), is BazaarHub required to file a Nil Form GSTR-8 for August 2026?",
+        "options": [
+          "Yes, GSTR-8 is mandatory every month even if Nil",
+          "No, filing GSTR-8 is NOT mandatory for a tax period with zero TCS liability and no auto-populated rejected entries in Table 4",
+          "Yes, else ₹ 10,000 late fee applies",
+          "Only if turnover > ₹ 5 crore"
+        ],
+        "answer": 1,
+        "explanation": "As clarified in ICAI Chapter 12 (GSTN FAQs), filing Nil GSTR-8 is not mandatory when there is no TCS liability and no rejected transactions auto-populated in Table 4."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_EASY_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), by when must the Annual TCS Statement (Form GSTR-9B) for FY 2026-27 be filed under Section 52(5)?",
+        "options": [
+          "30th November 2027",
+          "Before 31st December 2027 (following the end of FY 2026-27)",
+          "31st March 2028",
+          "30th September 2027"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(5), the annual statement in Form GSTR-9B must be furnished before the 31st day of December following the end of the financial year."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S4_EASY",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Restaurant Services via ECO (Circular 167/23/2021-GST & Circular 240/34/2024-GST)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>FoodieApp Ltd.</strong> (a GST-registered ECO in Mumbai) facilitates food delivery for <strong>Spice Garden</strong> (a standalone restaurant not located at specified premises). During October 2026:</p><ol><li>FoodieApp collects ₹ 10,00,000 for restaurant meals supplied by Spice Garden through FoodieApp, and wonders whether to ALSO collect 0.5% TCS on ₹ 10,00,000.</li><li>FoodieApp already holds a regular GSTIN u/r 8 for charging platform commission; asks if it must take a separate registration u/r 12 for Section 9(5) restaurant tax.</li><li>FoodieApp has ₹ 80,000 eligible ITC on cloud servers/marketing services used for its platform and tries to use that ITC to pay the 5% GST on ₹ 10,00,000 restaurant service u/s 9(5).</li><li>FoodieApp checks whether it must proportionately reverse ITC u/s 17(1)/(2) on account of Section 9(5) restaurant supplies.</li><li>Spice Garden checks whether the ₹ 10,00,000 supplied via FoodieApp is included in Spice Garden's 'aggregate turnover' u/s 2(6).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_EASY_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), must FoodieApp collect 0.5% TCS u/s 52 on the ₹ 10,00,000 restaurant service?",
+        "options": [
+          "Yes, both 5% GST and 0.5% TCS",
+          "No, per Circular No. 167/23/2021-GST and Sec 52(1) Explanation, ECO does NOT collect TCS or report Sec 9(5) services in GSTR-8",
+          "Only 0.25% CGST TCS",
+          "Only if Spice Garden is registered"
+        ],
+        "answer": 1,
+        "explanation": "Section 52(1) Explanation excludes Sec 9(5) services from 'net value of taxable supplies'; hence no TCS is collected and no GSTR-8 is filed for Sec 9(5) restaurant services."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_EASY_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), must FoodieApp obtain a separate registration for paying Section 9(5) tax on restaurant services?",
+        "options": [
+          "Yes, Form GST REG-07 is required for Sec 9(5)",
+          "No, per Circular No. 167/23/2021-GST, since ECO is already registered u/r 8, no separate registration is needed for Sec 9(5) (separate REG-07 is only for Sec 52 TCS)",
+          "Yes, a separate ISD registration",
+          "Yes, one per restaurant"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 167/23/2021-GST, ECOs already registered u/r 8 do not need separate registration for paying tax u/s 9(5) (separate Rule 12 registration is only for Sec 52 TCS)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_EASY_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), can FoodieApp use its ₹ 80,000 platform ITC to pay the Section 9(5) GST on restaurant services?",
+        "options": [
+          "Yes, ECrL can pay any output tax",
+          "No, per Circular No. 167/23/2021-GST & 240/34/2024-GST, the entire Sec 9(5) tax liability MUST be paid in CASH only (ECrL can be used for ECO's own commission/services)",
+          "Yes, up to 99%",
+          "Only IGST ITC can be used"
+        ],
+        "answer": 1,
+        "explanation": "Circular No. 167/23/2021-GST r/w Circular 240/34/2024-GST mandates that ECO must pay the full Sec 9(5) tax liability in CASH only (cannot utilise ITC)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_EASY_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), is FoodieApp required to reverse proportionate ITC u/s 17(1)/(2) on account of Section 9(5) supplies?",
+        "options": [
+          "Yes, Sec 9(5) supplies are treated as exempt for ECO",
+          "No, Circular No. 167/23/2021-GST & 240/34/2024-GST clarify that ECO is NOT required to reverse ITC u/s 17(1)/(2) on account of Sec 9(5) supplies",
+          "Yes, 50% reversal applies",
+          "Only on capital goods"
+        ],
+        "answer": 1,
+        "explanation": "Circular No. 167/23/2021-GST r/w Circular 240/34/2024-GST clarifies that ECOs are NOT required to reverse ITC u/s 17(1)/(2) on account of Sec 9(5) supplies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_EASY_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), is the ₹ 10,00,000 supplied through FoodieApp included in Spice Garden's 'aggregate turnover' u/s 2(6)?",
+        "options": [
+          "No, because FoodieApp pays the GST u/s 9(5)",
+          "Yes, per Circular No. 167/23/2021-GST, restaurant supplies made through ECO are included in the restaurant's aggregate turnover u/s 2(6)",
+          "Only 50% is included",
+          "Included only if Spice Garden is registered"
+        ],
+        "answer": 1,
+        "explanation": "Circular No. 167/23/2021-GST clarifies that the restaurant must include supplies made through ECO in its aggregate turnover u/s 2(6) for threshold and other purposes."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S5_EASY",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Multiple ECOs / ONDC Model (Circular 194/06/2023-GST), Rule 12 Registration & Notice u/s 52(12)-(14)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>ONDC-Style Open Network</strong> examines five multi-ECO and enforcement provisions during FY 2026-27:</p><ol><li><strong>Customer X</strong> orders via <strong>Buyer-side ECO (Zitcom)</strong>, which is integrated with <strong>Seller-side ECO (Techsuper)</strong>, which has the agreement with <strong>Hillpoint Residency (registered hotel)</strong> and finally releases payment to Hillpoint.</li><li>In a second transaction, <strong>Buyer-side ECO</strong> collects payment from Customer Y and remits it directly to a <strong>Supplier</strong> who is itself an ECO (no separate seller-side ECO).</li><li><strong>Techsuper (ECO)</strong> needs TCS registration u/s 52 in Rajasthan where it has no physical presence (its Head Office is in Bengaluru, Karnataka).</li><li>A <strong>Deputy Commissioner</strong> serves a notice u/s 52(12) on Techsuper requiring details of stock held by sellers in Techsuper's godowns.</li><li>Techsuper fails to furnish the information required by the Deputy Commissioner's notice.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_EASY_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), per Circular No. 194/06/2023-GST, which ECO is liable to collect TCS u/s 52?",
+        "options": [
+          "Zitcom (Buyer-side ECO)",
+          "Techsuper (Seller-side ECO who finally releases payment to Hillpoint Residency)",
+          "Both Zitcom and Techsuper",
+          "Neither"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 194/06/2023-GST (Issue 1), where multiple ECOs are involved and supplier-side ECO is not itself the supplier, the supplier-side ECO (Techsuper) who finally releases payment to the supplier collects TCS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_EASY_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), per Circular No. 194/06/2023-GST (Issue 2), who collects TCS when the supplier itself is an ECO?",
+        "options": [
+          "The supplier-ECO",
+          "The Buyer-side ECO while making payment to the supplier",
+          "No TCS applies",
+          "Both collect 0.25%"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 194/06/2023-GST (Issue 2), where the supplier-side ECO is itself the supplier, TCS is collected by the Buyer-side ECO."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_EASY_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), how does Techsuper apply for TCS registration in Rajasthan (without physical presence) under Rule 12?",
+        "options": [
+          "Cannot register in Rajasthan without an office there",
+          "Files Form GST REG-07 mentioning Rajasthan in Part A and Bengaluru (HO) in Part B; granted in Form GST REG-06 within 3 working days",
+          "Uses Karnataka GSTIN for Rajasthan TCS",
+          "Files Form GST REG-01"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 12, an ECO without physical presence in a State mentions that State (Rajasthan) in Part A of Form GST REG-07 and its HO State (Karnataka) in Part B; registration is granted within 3 working days."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_EASY_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), within how many working days must Techsuper furnish the information sought u/s 52(12)?",
+        "options": [
+          "7 working days",
+          "15 working days from the date of service of notice (Section 52(13))",
+          "30 days",
+          "10 days"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(13), every ECO served with a notice u/s 52(12) must furnish the required information within 15 working days of service."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_EASY_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), what specific penalty is leviable u/s 52(14) (in addition to Sec 122) for failing to furnish notice details?",
+        "options": [
+          "Up to ₹ 10,000",
+          "Up to ₹ 25,000",
+          "Up to ₹ 50,000",
+          "Up to ₹ 1,00,000"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(14), failure to furnish information required by a Sec 52(12) notice attracts a penalty which may extend to ₹ 25,000 (without prejudice to Sec 122)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S6_EASY",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "GSTR-8 Rectification (Sec 52(6)), Late Fee (Sec 47), 3-Year Cap (Sec 52(15)), Rule 78 Matching & Composition via ECO",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>KartZone ECO Ltd.</strong> manages five Section 52 compliance checks during FY 2026-27:</p><ol><li>Discovers an omission in its July 2026 GSTR-8 on its own (not due to scrutiny/audit) and rectifies it in November 2026 GSTR-8 (Annual Statement GSTR-9B for FY 2026-27 is not yet filed).</li><li>Delays filing its October 2026 GSTR-8 by 30 days.</li><li>Checks the maximum time limit u/s 52(15) up to which GSTR-8 can be furnished from its due date.</li><li>Checks which two fields of GSTR-8 are matched with the supplier's GSTR-1/1A under Rule 78.</li><li>A composition taxpayer (u/s 10) wants to supply (a) manufactured handicrafts and (b) repair services through KartZone.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_EASY_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), what is the outer time limit for rectifying omissions/errors in GSTR-8 for FY 2026-27 u/s 52(6)?",
+        "options": [
+          "31st March 2027",
+          "Earlier of 30th November 2027 or actual date of furnishing Annual Statement (GSTR-9B), subject to Sec 50(1) interest",
+          "31st December 2027 always",
+          "3 years from due date"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(6) proviso, rectification is allowed up to 30th November following the end of the FY or actual date of furnishing GSTR-9B, whichever is earlier, subject to Sec 50(1) interest."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_EASY_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), what is the late fee per day and maximum cap under Section 47 for delayed GSTR-8?",
+        "options": [
+          "₹ 50/day (₹ 25+₹ 25), max ₹ 2,000",
+          "₹ 200/day (₹ 100 CGST + ₹ 100 SGST/UTGST), capped at ₹ 10,000 (₹ 5,000 CGST + ₹ 5,000 SGST/UTGST)",
+          "₹ 100/day, max ₹ 5,000",
+          "No late fee for GSTR-8"
+        ],
+        "answer": 1,
+        "explanation": "Late fee for GSTR-8 under Section 47 is ₹ 100 CGST + ₹ 100 SGST/UTGST per day, subject to a maximum of ₹ 5,000 CGST + ₹ 5,000 SGST/UTGST (₹ 10,000 total)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_EASY_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), what is the maximum time limit u/s 52(15) to furnish Form GSTR-8 from its due date?",
+        "options": [
+          "1 year",
+          "3 years from the due date of furnishing the statement (unless extended by Government notification)",
+          "5 years",
+          "No time limit"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(15), an ECO shall not be allowed to furnish GSTR-8 after the expiry of 3 years from its due date (unless extended by notification)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_EASY_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), which two details in GSTR-8 are matched with the supplier's GSTR-1/1A under Rule 78?",
+        "options": [
+          "HSN code and invoice serial number",
+          "(a) State of place of supply, and (b) net taxable value",
+          "TCS amount and bank account",
+          "Buyer's PAN and address"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 78, GSTR-8 is matched with GSTR-1 (as amended in GSTR-1A) on: (a) State of place of supply, and (b) net taxable value."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_EASY_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), which supply by the composition taxpayer is permitted through KartZone?",
+        "options": [
+          "Both goods and services",
+          "ONLY intra-State supply of GOODS (Notif 36/2023-CT); services through ECO are barred u/s 10(2)(d)",
+          "Only services",
+          "Neither goods nor services"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 10(2)(d), a composition taxpayer cannot supply services through an ECO, but can make intra-State supply of goods through an ECO (under Notif 36/2023-CT special procedure)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S1_MEDIUM",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Starkart-Style Comprehensive ECO Computation: Own Sales + Listing Fees + Handling/Cancellation + TCS & Net Cash",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Starkart Ltd.</strong> (Delhi) operates a marketplace portal and also sells its own goods. In January 2027 (all amounts excl. 18% GST; opening ITC = Nil): (a) <strong>Infocom Ltd. (UP)</strong> sells a ₹ 50,000 laptop and ₹ 10,000 printer via Starkart to Pulkit (Rajasthan); (b) <strong>Starkart</strong> sells a ₹ 30,000 mobile phone on its own account to Pulkit; (c) <strong>Secure World (Gujarat)</strong> sells a ₹ 1,00,000 CCTV system via Starkart to Pulkit; and (d) Starkart charges a <strong>10% listing fee</strong> to Infocom (₹ 6,000) and Secure World (₹ 10,000).</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_MEDIUM_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Compute the TCS to be collected by Starkart from Infocom Ltd. (UP) and Secure World (Gujarat) in January 2027:",
+        "options": [
+          "Infocom ₹ 600; Secure World ₹ 1,000",
+          "Infocom ₹ 300 (0.5% IGST on ₹ 60,000); Secure World ₹ 500 (0.5% IGST on ₹ 1,00,000)",
+          "Infocom ₹ 354; Secure World ₹ 590",
+          "Zero TCS"
+        ],
+        "answer": 1,
+        "explanation": "Both supplies are inter-State (UP->RJ and GJ->RJ), attracting 0.5% IGST TCS on net taxable value (excl. GST): Infocom = 0.5% × ₹ 60,000 = ₹ 300; Secure World = 0.5% × ₹ 1,00,000 = ₹ 500."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_MEDIUM_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "What is Starkart's own GST output liability (mobile phone ₹ 30,000 + listing fees ₹ 16,000) AND total liability including TCS?",
+        "options": [
+          "Own GST ₹ 5,400; Total ₹ 6,200",
+          "Own GST = ₹ 5,400 (mobile) + ₹ 2,880 (listing fee @ 18% on ₹ 16,000) = ₹ 8,280; Total incl. ₹ 800 TCS = ₹ 9,080",
+          "Own GST ₹ 8,280; Total ₹ 8,280",
+          "Own GST ₹ 2,880; Total ₹ 3,680"
+        ],
+        "answer": 1,
+        "explanation": "Starkart pays 18% IGST on own mobile sale (₹ 5,400) + 18% IGST on listing fees (₹ 2,880) = ₹ 8,280, plus ₹ 800 TCS = ₹ 9,080 total."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_MEDIUM_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Compute the net GST payable in CASH by Infocom Ltd. (UP) after ITC on listing fee and TCS credit:",
+        "options": [
+          "₹ 10,800",
+          "₹ 9,420 (Gross ₹ 10,800 − Listing ITC ₹ 1,080 − TCS ₹ 300)",
+          "₹ 9,720",
+          "₹ 10,500"
+        ],
+        "answer": 1,
+        "explanation": "Infocom gross GST = 18% × ₹ 60,000 = ₹ 10,800; less listing fee ITC (18% × ₹ 6,000 = ₹ 1,080) = ₹ 9,720; less TCS credited to Cash Ledger (₹ 300) = ₹ 9,420 net cash."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_MEDIUM_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Compute the net GST payable in CASH by Secure World (Gujarat) after ITC and TCS credit:",
+        "options": [
+          "₹ 18,000",
+          "₹ 15,700 (Gross ₹ 18,000 − Listing ITC ₹ 1,800 − TCS ₹ 500)",
+          "₹ 16,200",
+          "₹ 17,500"
+        ],
+        "answer": 1,
+        "explanation": "Secure World gross GST = ₹ 18,000; less listing ITC (18% × ₹ 10,000 = ₹ 1,800) = ₹ 16,200; less TCS (₹ 500) = ₹ 15,700 net cash."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_MEDIUM_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Does Starkart collect TCS on its own ₹ 30,000 mobile phone sale?",
+        "options": [
+          "Yes, ₹ 150",
+          "No, TCS u/s 52 applies only to supplies by OTHER suppliers, not own-account sales",
+          "Only if sold intra-State",
+          "Yes, ₹ 300"
+        ],
+        "answer": 1,
+        "explanation": "Own-account sales by an ECO do not attract TCS u/s 52(1)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S2_MEDIUM",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Specified Premises Definition (₹ 7,500/day, Opt-In Window, New Registration 15 Days) & Restaurant u/s 9(5)",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Royal Hospitality Group</strong> operates four restaurants/hotels and sells meals through <strong>ZomSwig App (ECO)</strong> during FY 2026-27:</p><ol><li><strong>Palace Hotel (Jaipur):</strong> In FY 2025-26, its highest room tariff was ₹ 8,200/day; its in-house restaurant supplies meals worth ₹ 4,00,000 via ZomSwig in FY 2026-27.</li><li><strong>Budget Inn (Pune):</strong> In FY 2025-26, all rooms were ≤ ₹ 5,000/day, but Budget Inn filed a declaration on <strong>15th February 2026</strong> (between 1st Jan and 31st Mar 2026) declaring its premises as 'specified premises' for FY 2026-27.</li><li><strong>New Vista Hotel (Goa):</strong> Applies for fresh GST registration on 1st June 2026 (acknowledgement received 1st June) and files a declaration on <strong>12th June 2026</strong> declaring the premises as 'specified premises'.</li><li><strong>StreetSpice Eatery (Delhi):</strong> Not located in any hotel; supplies meals worth ₹ 2,00,000 via ZomSwig and ₹ 50,000 worth of packaged bottled water/cold drinks (non-restaurant goods) in the SAME customer order.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_MEDIUM_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), who is liable to pay GST on Palace Hotel's ₹ 4,00,000 restaurant meals supplied via ZomSwig?",
+        "options": [
+          "ZomSwig (ECO) u/s 9(5)",
+          "Palace Hotel itself (and ZomSwig collects TCS u/s 52), because tariff > ₹ 7,500/day in preceding FY makes it 'specified premises', excluded from Sec 9(5)",
+          "Exempt from GST",
+          "Customer under RCM"
+        ],
+        "answer": 1,
+        "explanation": "Since Palace Hotel provided hotel accommodation > ₹ 7,500/unit/day in FY 2025-26, it is 'specified premises' for FY 2026-27. Restaurant service at specified premises is excluded from Sec 9(5), so Palace Hotel pays GST and ECO collects TCS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_MEDIUM_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), does Budget Inn's 15th Feb 2026 declaration make it 'specified premises' for FY 2026-27?",
+        "options": [
+          "No, only tariff > ₹ 7,500 counts",
+          "Yes, under clause (b) of 'specified premises' definition, a registered hotelier filing a declaration between 1st Jan and 31st March of preceding FY becomes 'specified premises'",
+          "Only for 6 months",
+          "Only if turnover > ₹ 5 crore"
+        ],
+        "answer": 1,
+        "explanation": "Under clause (b) of 'specified premises', a registered person supplying hotel accommodation who files a declaration between 1st Jan and 31st March of preceding FY becomes 'specified premises' for the next FY."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_MEDIUM_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), is New Vista Hotel's 12th June 2026 declaration valid to become 'specified premises'?",
+        "options": [
+          "No, new registrants must wait 1 full year",
+          "Yes, under clause (c), a person applying for registration (or APoB amendment) can file the declaration within 15 days of obtaining acknowledgement (12th June is within 15 days of 1st June)",
+          "Only within 7 days",
+          "Only if tariff > ₹ 10,000"
+        ],
+        "answer": 1,
+        "explanation": "Under clause (c) of 'specified premises' (and Explanation 2), a person applying for registration (or APoB amendment) may file the declaration within 15 days of obtaining acknowledgement for the registration application."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_MEDIUM_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), per Circular No. 167/23/2021-GST, how should billing and tax be handled when StreetSpice sells restaurant meals (₹ 2L) AND non-restaurant goods (₹ 50k) in the same order?",
+        "options": [
+          "ZomSwig pays Sec 9(5) tax on entire ₹ 2,50,000",
+          "ZomSwig pays Sec 9(5) tax & issues separate bill for restaurant service (₹ 2L); StreetSpice pays GST & issues invoice for non-restaurant goods (₹ 50k), and ZomSwig collects TCS on ₹ 50k",
+          "StreetSpice pays GST on entire ₹ 2,50,000",
+          "ZomSwig collects TCS on entire ₹ 2,50,000"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 167/23/2021-GST (Point H), ECO raises a separate bill & pays Sec 9(5) tax on restaurant service, while the supplier invoices & pays GST on non-restaurant goods/services (with ECO collecting TCS on the non-restaurant part)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_MEDIUM_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "How does ZomSwig report the ₹ 2,00,000 Section 9(5) restaurant service in its GSTR-3B?",
+        "options": [
+          "As inward supply liable to RCM",
+          "As 'Outward Taxable Supplies' in Form GSTR-3B (paid in cash only)",
+          "Only in GSTR-8",
+          "Not reported in GSTR-3B"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 167/23/2021-GST (Point E), ECOs are not recipients of restaurant service and report Sec 9(5) supplies as 'Outward Taxable Supplies' in GSTR-3B (paid in cash)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S3_MEDIUM",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Foreign ECO without Physical Presence (Sec 9(5)/5(5) Provisos), Omnibus Company vs Non-Company & Local Delivery",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>GlobalRide &amp; QuickDrop Apps</strong> examines five Section 9(5) / 5(5) liability and foreign-ECO scenarios during FY 2026-27:</p><ol><li><strong>EuroCab App</strong> (incorporated in Netherlands) has no physical presence in India, but has a marketing representative Mr. K in Mumbai; EuroCab facilitates motorcab rides in India.</li><li><strong>AsiaStay App</strong> (Singapore) has neither physical presence nor any representative in India, and facilitates unregistered homestay bookings in Goa.</li><li><strong>MetroBus Partners</strong> (a partnership firm, NOT a company) provides passenger transport by an <strong>omnibus</strong> through an ECO.</li><li><strong>CityExpress Logistics Pvt. Ltd.</strong> (registered, turnover ₹ 45 lakh) provides local delivery services through an ECO.</li><li><strong>Mr. Ravi</strong> (unregistered bike rider, turnover ₹ 6 lakh) provides local delivery services through an ECO.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_MEDIUM_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), who is liable to pay GST u/s 9(5)/5(5) on Indian motorcab rides facilitated by EuroCab App?",
+        "options": [
+          "The Indian motorcab drivers",
+          "Mr. K (any person representing EuroCab in the taxable territory for any purpose) under first proviso to Sec 9(5)/5(5)",
+          "Exempt since EuroCab is foreign",
+          "Passengers under RCM"
+        ],
+        "answer": 1,
+        "explanation": "Under the first proviso to Section 9(5) and 5(5), where an ECO has no physical presence in the taxable territory, any person representing such ECO for any purpose in the taxable territory is liable to pay tax."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_MEDIUM_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), what must AsiaStay App (no physical presence and no representative in India) do under the second proviso to Section 9(5)/5(5)?",
+        "options": [
+          "Nothing, exempt from Indian GST",
+          "Must appoint a person in the taxable territory for the purpose of paying tax, and such appointed person is liable to pay tax",
+          "Guests pay GST under RCM",
+          "Homestays pay GST u/s 24"
+        ],
+        "answer": 1,
+        "explanation": "Under the second proviso to Section 9(5)/5(5), where an ECO has neither physical presence nor a representative in the taxable territory, it must appoint a person in the taxable territory to pay tax."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_MEDIUM_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), who pays GST on omnibus passenger transport provided by MetroBus Partners (a partnership firm)?",
+        "options": [
+          "MetroBus Partners",
+          "The ECO u/s 9(5), because the exclusion from Sec 9(5) applies ONLY where the supplier is a 'company' (incorporated under Companies Act)",
+          "Exempt from GST",
+          "Passengers under RCM"
+        ],
+        "answer": 1,
+        "explanation": "Point (E) of Notification No. 17/2017-CT(R) excludes omnibus transport ONLY where the supplier is a 'company' (incorporated under Companies Act). A partnership firm is not a company, so ECO pays tax u/s 9(5)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_MEDIUM_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4) and (5), who pays GST on local delivery services by registered CityExpress (₹ 45L) vs. unregistered Mr. Ravi (₹ 6L)?",
+        "options": [
+          "ECO pays for both",
+          "CityExpress pays GST itself (and ECO collects TCS u/s 52); for Mr. Ravi (not liable u/s 22(1)), ECO pays GST u/s 9(5)",
+          "Both suppliers pay GST themselves",
+          "Mr. Ravi is exempt"
+        ],
+        "answer": 1,
+        "explanation": "Local delivery (Point F) is notified u/s 9(5) EXCEPT where the supplier is liable for registration u/s 22(1). Thus, CityExpress pays GST (with TCS by ECO), while ECO pays u/s 9(5) for Mr. Ravi."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_MEDIUM_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Under Section 9(5), who is required to issue the tax invoice for notified services where ECO is liable to pay tax?",
+        "options": [
+          "The underlying driver/rider/restaurant",
+          "The ECO only (all provisions of the Act apply to ECO as if he is the supplier)",
+          "Both ECO and underlying supplier",
+          "No invoice required"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 9(5), all provisions of the Act apply to the ECO as if he is the supplier liable for paying tax; hence the invoice for notified services is issued by the ECO only."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S4_MEDIUM",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Special Procedures for Composition (Notif 36/2023-CT) & Unregistered Goods Suppliers (Notif 34 & 37/2023-CT)",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>DesiCraft Portal (ECO)</strong> onboards two special categories of goods sellers during FY 2026-27:</p><ol><li><strong>Shree Snacks</strong> (registered under <strong>Section 10 Composition Scheme</strong> in Maharashtra) wants to sell packaged snacks intra-State within Maharashtra and also inter-State to Gujarat via DesiCraft.</li><li><strong>Meera Handloom</strong> (unregistered in Gujarat; preceding FY turnover ₹ 18 lakh, current FY ₹ 10 lakh) obtains a PAN-validated enrolment number and sells intra-State fabrics within Gujarat via DesiCraft.</li><li>DesiCraft checks whether it must collect 0.5% TCS on Shree Snacks (composition) vs. Meera Handloom (unregistered enrolment holder).</li><li>Meera Handloom later crosses ₹ 40 lakh and obtains regular GSTIN on 10th December 2026.</li><li>An officer asks how DesiCraft reports Meera Handloom's supplies in Form GSTR-8.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_MEDIUM_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), what must DesiCraft do under Notification No. 36/2023-CT for Shree Snacks (composition dealer)?",
+        "options": [
+          "Allow both Maharashtra and Gujarat sales",
+          "Block inter-State supply to Gujarat (Notif 36/2023-CT bars inter-State supply by composition dealers via ECO), allow intra-State Maharashtra sales, collect TCS u/s 52(1), and report in GSTR-8",
+          "Exempt Shree Snacks from TCS",
+          "Pay 1% tax u/s 9(5)"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 36/2023-CT dated 04.08.2023, ECOs must NOT allow inter-State supply by composition dealers, MUST collect TCS u/s 52(1) on their intra-State goods supplies, and furnish details in Form GSTR-8."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_MEDIUM_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2) and (3), must DesiCraft collect TCS u/s 52(1) on Meera Handloom's intra-State goods supplies under Notification No. 37/2023-CT?",
+        "options": [
+          "Yes, 0.5% TCS on all goods suppliers",
+          "No, under Notification No. 37/2023-CT, ECO shall NOT collect TCS on goods supplied by an unregistered enrolment-number holder (while still reporting details in GSTR-8)",
+          "Only 0.25% CGST TCS",
+          "Yes, above ₹ 10 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 37/2023-CT dated 04.08.2023, for unregistered persons allotted an enrolment number u/Notif 34/2023-CT, ECO shall: verify enrolment no., disallow inter-State supply, NOT collect TCS u/s 52(1), and report supplies in GSTR-8."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_MEDIUM_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), what happens to Meera Handloom's enrolment number on 10th December 2026 when regular GSTIN is granted?",
+        "options": [
+          "Remains valid alongside GSTIN",
+          "Ceases to be valid from the effective date of registration u/s 25 (Notif 34/2023-CT)",
+          "Valid till 31st March 2027",
+          "Converts to UIN"
+        ],
+        "answer": 1,
+        "explanation": "Under condition (viii) of Notification No. 34/2023-CT, the enrolment number ceases to be valid from the effective date of registration u/s 25."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_MEDIUM_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), in which table of Form GSTR-8 does DesiCraft report supplies made by unregistered suppliers (Meera Handloom)?",
+        "options": [
+          "Table 3",
+          "Table 3.1 (Details of supplies made by unregistered suppliers)",
+          "Table 5",
+          "Not reported in GSTR-8"
+        ],
+        "answer": 1,
+        "explanation": "Table 3.1 of Form GSTR-8 captures details of supplies made by unregistered suppliers (and Table 4.1 captures amendments thereto)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_MEDIUM_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Can Shree Snacks (composition dealer) also supply catering/repair services through DesiCraft?",
+        "options": [
+          "Yes, up to ₹ 5 lakh",
+          "No, Section 10(2)(d) bars a composition taxpayer from supplying SERVICES through an ECO",
+          "Yes, if intra-State",
+          "Only with TCS"
+        ],
+        "answer": 1,
+        "explanation": "Section 10(2)(d) prohibits a composition taxpayer from making supplies of services through an ECO."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S5_MEDIUM",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Time of TCS Collection (Supply vs Consideration Month), Imports/RCM Exclusions & Excess Cash Refund",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Vanguard Marketplace ECO</strong> handles five TCS timing and exclusion cases during FY 2026-27:</p><ol><li>A registered seller supplies ₹ 2,00,000 of goods through Vanguard on <strong>30th October 2026</strong>, and Vanguard collects the customer's COD payment on <strong>3rd November 2026</strong>.</li><li>A seller supplies ₹ 3,00,000 of raw cotton/metal scrap (taxable under <strong>RCM</strong> by registered buyer) through Vanguard.</li><li>A foreign supplier ships ₹ 5,00,000 of goods directly from China to an Indian buyer (import of goods) listed on Vanguard.</li><li>A seller's Electronic Cash Ledger accumulates ₹ 45,000 excess TCS credit because most of its output tax is paid via ITC.</li><li>Vanguard collects ₹ 10,000 TCS in October 2026, pays only ₹ 6,000 by 10th November 2026, and tries to file October 2026 GSTR-8.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_MEDIUM_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), in which month's GSTR-8 must Vanguard report and collect TCS for the 30th October supply (COD collected 3rd Nov)?",
+        "options": [
+          "November 2026",
+          "October 2026 (TCS is linked to month of supply through ECO where consideration is to be collected by ECO, irrespective of actual collection date)",
+          "Split 50:50",
+          "No TCS on COD"
+        ],
+        "answer": 1,
+        "explanation": "Per ICAI Chapter 12 (Example 11), TCS is collected and reported in the statement for the month in which supply took place through ECO (October 2026), even if consideration is collected in November."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_MEDIUM_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2) and (3), is TCS u/s 52 required on (a) RCM supplies and (b) import of goods/services?",
+        "options": [
+          "Required on RCM, not imports",
+          "NOT required on either RCM supplies or import of goods/services",
+          "Required on both",
+          "Required on imports only"
+        ],
+        "answer": 1,
+        "explanation": "As noted in ICAI Chapter 12, TCS is NOT required to be collected on supplies taxable under RCM or on import of goods (Customs Act) or import of services (RCM)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_MEDIUM_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), what can the seller do with the ₹ 45,000 excess TCS balance lying in its Electronic Cash Ledger?",
+        "options": [
+          "Lapses at year-end",
+          "Claim refund of the excess balance in Electronic Cash Ledger u/s 54(1)",
+          "Transfer to ECrL",
+          "Cannot be refunded"
+        ],
+        "answer": 1,
+        "explanation": "If the supplier is unable to use the TCS amount lying in his Electronic Cash Ledger, he may claim refund of the excess balance u/s 54(1)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_MEDIUM_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), can Vanguard file October 2026 GSTR-8 after paying only ₹ 6,000 out of ₹ 10,000 TCS?",
+        "options": [
+          "Yes, balance ₹ 4,000 can be paid next month",
+          "No, the ECO can file Form GSTR-8 ONLY when the full TCS liability has been discharged",
+          "Yes, with 18% interest",
+          "Yes, if ₹ 100 late fee is paid"
+        ],
+        "answer": 1,
+        "explanation": "As noted in ICAI Chapter 12, the ECO can file Form GSTR-8 only when full TCS liability has been discharged."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_MEDIUM_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "What penal/interest consequences hit an ECO that omits collecting TCS u/s 52?",
+        "options": [
+          "No interest, only ₹ 1,000 fee",
+          "Interest u/s 50(1) (via Sec 52(6) omission) AND penalty u/s 122(vi)",
+          "Only late fee u/s 47",
+          "Only ₹ 25,000 u/s 52(14)"
+        ],
+        "answer": 1,
+        "explanation": "As noted in ICAI Chapter 12 (Point G), non-collection of TCS is an omission attracting interest u/s 52(6) r/w Sec 50(1) and penalty u/s 122(vi)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S6_MEDIUM",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Inventory Model vs Marketplace Model, GSTR-8 Rectification after Scrutiny & Rule 78 Matching Extension",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Sitcom &amp; Zykom Commerce</strong> evaluates five operational and compliance scenarios during FY 2026-27:</p><ol><li><strong>Sitcom Technologies Ltd.</strong> buys laptops from vendors, stores them in its own warehouse, and sells them on its own website under its own billing (Inventory Model).</li><li><strong>Zykom App</strong> facilitates <strong>Sudhakar Salon Services</strong> (non-9(5) service, unregistered, turnover ₹ 14 lakh) and <strong>Metro Salon Pvt. Ltd.</strong> (registered, turnover ₹ 32 lakh).</li><li>During a departmental audit u/s 65, tax authorities detect an omission in Sitcom's marketplace GSTR-8; Sitcom tries to rectify it as a voluntary Section 52(6) correction.</li><li>The due date for furnishing Form GSTR-1 u/s 37 is extended by notification for a flood-hit State; checks impact on Rule 78 GSTR-8/GSTR-1 matching.</li><li>A seller rejects an incorrect TCS entry in its TDS/TCS credit received table, causing it to auto-populate in Table 4 of Zykom's GSTR-8 for a month with zero fresh TCS.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_MEDIUM_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), must Sitcom Technologies collect TCS u/s 52 on its Inventory-Model sales?",
+        "options": [
+          "Yes, @ 0.5%",
+          "No, Sitcom is selling on its own account (not supplies by other suppliers), so zero TCS applies (only normal GST on outward sales)",
+          "Only on vendor purchases",
+          "Yes, @ 1%"
+        ],
+        "answer": 1,
+        "explanation": "Per Illustration 2 in ICAI Chapter 12, in an Inventory Model where Sitcom buys goods and sells on its own account under its own billing, TCS u/s 52 does not apply."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_MEDIUM_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), on which salon supplier must Zykom App collect TCS u/s 52?",
+        "options": [
+          "Both Sudhakar and Metro Salon",
+          "ONLY Metro Salon Pvt. Ltd. (registered); Sudhakar Salon (₹ 14L < ₹ 20L, exempt u/Notif 65/2017-CT) is unregistered so zero TCS",
+          "ONLY Sudhakar Salon",
+          "Neither, salon services are u/s 9(5)"
+        ],
+        "answer": 1,
+        "explanation": "Per Example 14 in ICAI Chapter 12, non-9(5) service suppliers via ECO up to ₹ 20L (₹ 10L SCS) are exempt u/Notif 65/2017-CT; since Sudhakar is unregistered, Zykom collects zero TCS on Sudhakar, and collects TCS on registered Metro Salon."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_MEDIUM_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), can Sitcom rectify the audit-detected omission as a self-discovered Section 52(6) rectification?",
+        "options": [
+          "Yes, anytime before 30th Nov",
+          "No, Section 52(6) rectification applies ONLY to omissions/errors discovered 'other than as a result of scrutiny, audit, inspection or enforcement activity'",
+          "Yes, with 24% interest",
+          "Only via GSTR-9B"
+        ],
+        "answer": 1,
+        "explanation": "Section 52(6) expressly excludes omissions/incorrect particulars discovered as a result of scrutiny, audit, inspection, or enforcement activity by tax authorities."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_MEDIUM_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), what happens to the Rule 78 matching date when GSTR-1 due date is extended?",
+        "options": [
+          "Matching date stays fixed",
+          "Under the first proviso to Rule 78, the date of matching GSTR-8 with GSTR-1 is extended accordingly",
+          "Matching is waived",
+          "Extended by 1 year automatically"
+        ],
+        "answer": 1,
+        "explanation": "Under the first proviso to Rule 78, where the time limit for furnishing Form GSTR-1 u/s 37 is extended, the date of matching shall be extended accordingly."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_MEDIUM_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), when there is zero fresh TCS liability and ONLY rejected entries auto-populated in Table 4 of GSTR-8, is filing GSTR-8 mandatory?",
+        "options": [
+          "Yes, always mandatory when Table 4 has rejected entries",
+          "No, per ICAI Chapter 12 (Footnote 8), it is not necessary to file Form GSTR-8 for a tax period in which there are only rejected documents in Table 4 and no TCS liability",
+          "Mandatory only in March",
+          "Mandatory if rejected value > ₹ 1 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Per ICAI Chapter 12 (Footnote 8 / GSTN FAQs), it is not necessary to file Form GSTR-8 for a tax period in which there are only rejected documents in Table 4 and there is no TCS liability."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S7_MEDIUM",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Specified Actionable Claims / Online Money Gaming (Sec 2(105) Proviso), Rule 12 Cancellation & Commissioner Extension",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>PlayWin Digital &amp; State ECO</strong> reviews five statutory provisions during FY 2026-27:</p><ol><li><strong>PlayWin</strong> operates a digital platform organising/arranging online money gaming (a specified actionable claim) for players in India.</li><li><strong>A State GST Commissioner</strong> extends the due date for filing monthly GSTR-8 for a class of ECOs in that State; checks whether CGST Commissioner's separate notification is needed.</li><li><strong>An ECO</strong> registered u/r 12 (Form GST REG-07) ceases marketplace operations and applies in writing for cancellation of its TCS registration.</li><li>An ECO collects ₹ 50,000 TCS in March 2027 but wants to file March 2027 GSTR-8 in June 2030 (more than 3 years after 10th April 2027 due date).</li><li>An ECO collects TCS on a supply of ₹ 1,00,000 + ₹ 18,000 GST (total invoice ₹ 1,18,000) and computes 0.5% TCS on ₹ 1,18,000.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S7_MEDIUM_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), how is PlayWin treated under the proviso to Section 2(105) of the CGST Act?",
+        "options": [
+          "Merely an intermediary charging commission",
+          "Deemed to be the SUPPLIER of such specified actionable claims, liable to pay GST on the entire supply as if he is the supplier",
+          "Only liable for 0.5% TCS",
+          "Exempt u/s 23"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Section 2(105), a person who owns, operates, or manages a digital platform for supply of specified actionable claims (online money gaming) is deemed to be the supplier liable to pay GST."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S7_MEDIUM_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), is a separate CGST Commissioner notification needed when SGST/UTGST Commissioner extends GSTR-8 / GSTR-9B due dates?",
+        "options": [
+          "Yes, separate CGST notification is mandatory",
+          "No, under the second provisos to Section 52(4) and 52(5), any extension notified by SGST/UTGST Commissioner is DEEMED to be notified by the CGST Commissioner",
+          "Only for GSTR-9B, not GSTR-8",
+          "Only if approved by GST Council"
+        ],
+        "answer": 1,
+        "explanation": "Under the second provisos to Section 52(4) and 52(5), any extension notified by the Commissioner of State tax or UT tax shall be deemed to be notified by the CGST Commissioner."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S7_MEDIUM_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), in which form is cancellation of Rule 12 TCS registration communicated?",
+        "options": [
+          "Form GST REG-06",
+          "Form GST REG-08 (following Rule 22 cancellation procedure)",
+          "Form GST REG-07",
+          "Form GST PMT-03"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 12(3), cancellation of TDS/TCS registration is communicated electronically in Form GST REG-08, following Rule 22 procedure."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S7_MEDIUM_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), can March 2027 GSTR-8 be filed in June 2030 (> 3 years after 10th April 2027 due date)?",
+        "options": [
+          "Yes, with ₹ 10,000 late fee",
+          "No, Section 52(15) bars furnishing GSTR-8 after expiry of 3 years from its due date (unless extended by Government notification)",
+          "Yes, up to 5 years",
+          "Only via GSTR-9B"
+        ],
+        "answer": 1,
+        "explanation": "Section 52(15) prohibits furnishing GSTR-8 after 3 years from the due date (unless notified by Government)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S7_MEDIUM_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), was the ECO right to compute 0.5% TCS on ₹ 1,18,000 (inclusive of ₹ 18,000 GST)?",
+        "options": [
+          "Yes, TCS is on gross invoice value",
+          "No, TCS is computed on 'net value of taxable supplies' EXCLUDING GST/cess (0.5% on ₹ 1,00,000 = ₹ 500)",
+          "Yes, for inter-State only",
+          "TCS is 1% on ₹ 1,00,000"
+        ],
+        "answer": 1,
+        "explanation": "TCS is calculated on the net value of taxable supplies excluding GST/cess (0.5% × ₹ 1,00,000 = ₹ 500)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S8_MEDIUM",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Section 9(5) Motor Vehicles (Maxicab/Motorcab/Motorcycle vs Omnibus), Hotel/Club Threshold & GSTR-8 Tables",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>RideShare &amp; StayEasy ECO</strong> facilitates five services during FY 2026-27:</p><ol><li><strong>Motorcycle Taxi:</strong> Unregistered rider provides passenger transport by motorcycle via RideShare.</li><li><strong>Maxicab (10-seater):</strong> Registered fleet operator (turnover ₹ 60 lakh) provides passenger transport by maxicab via RideShare.</li><li><strong>Campsite Accommodation:</strong> Unregistered campsite owner (turnover ₹ 12 lakh) lists tents on StayEasy; registered resort (turnover ₹ 45 lakh) also lists rooms on StayEasy.</li><li><strong>Multiple ECOs with Unregistered Goods Seller:</strong> Buyer-side ECO collects payment and passes to Seller-side ECO, which releases payment to an unregistered enrolment-number goods seller u/Notif 37/2023-CT.</li><li>StayEasy checks which table of Form GSTR-8 records interest on delayed TCS payment.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S8_MEDIUM_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), who is liable to pay GST on passenger transport by motorcycle through RideShare?",
+        "options": [
+          "Exempt since motorcycle",
+          "RideShare (ECO) u/s 9(5), as Notification 17/2017-CT(R) covers radio-taxi, motorcab, maxicab, motorcycle, or any other motor vehicle except omnibus",
+          "The rider",
+          "Passenger under RCM"
+        ],
+        "answer": 1,
+        "explanation": "Motorcycle passenger transport through ECO is expressly covered under Point (A) of Notification No. 17/2017-CT(R) u/s 9(5)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S8_MEDIUM_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), since the maxicab operator is REGISTERED (turnover ₹ 60 lakh), who pays GST?",
+        "options": [
+          "The registered fleet operator pays GST and RideShare collects TCS",
+          "RideShare (ECO) STILL pays GST u/s 9(5), because Point (A) passenger transport applies unconditionally regardless of supplier's registration/turnover",
+          "Both pay 50%",
+          "Exempt"
+        ],
+        "answer": 1,
+        "explanation": "For Point (A) passenger transport (radio-taxi, motorcab, maxicab, motorcycle), ECO is liable u/s 9(5) in ALL cases irrespective of whether the supplier is registered u/s 22(1)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S8_MEDIUM_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), who pays GST on the unregistered campsite (₹ 12L) vs. the registered resort (₹ 45L)?",
+        "options": [
+          "StayEasy pays for both",
+          "StayEasy pays u/s 9(5) for unregistered campsite; registered resort pays GST itself (and StayEasy collects TCS u/s 52)",
+          "Both pay themselves",
+          "Campsite is exempt"
+        ],
+        "answer": 1,
+        "explanation": "Point (B) accommodation in hotels/inns/guest houses/clubs/campsites shifts liability to ECO u/s 9(5) ONLY when the supplier is NOT liable for registration u/s 22(1)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S8_MEDIUM_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), under Notification No. 37/2023-CT, which ECO is responsible for Table 3.1 GSTR-8 reporting in a multi-ECO transaction?",
+        "options": [
+          "Buyer-side ECO",
+          "The ECO who finally releases the payment to the unregistered person (Seller-side ECO)",
+          "Both ECOs",
+          "Neither"
+        ],
+        "answer": 1,
+        "explanation": "Notification No. 37/2023-CT clarifies that where multiple ECOs are involved, 'ECO' means the ECO who finally releases the payment to the said unregistered person."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S8_MEDIUM_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), which table of Form GSTR-8 captures details of interest?",
+        "options": [
+          "Table 3",
+          "Table 5",
+          "Table 4.1",
+          "Table 9"
+        ],
+        "answer": 1,
+        "explanation": "In Form GSTR-8: Table 3/3.1 = supplies; Table 4/4.1 = amendments; Table 5 = Details of interest; Tables 6 & 7 = Payment of Tax; Table 9 = Debit entries in Cash Ledger."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S1_HARD",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Starkart-Style Comprehensive Computation + Returns + Cancellation/Handling Fees + TCS Netting",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>MegaBazaar ECO Ltd.</strong> (Delhi) operates a marketplace and sells its own goods. In February 2027 (all figures excl. 18% GST; opening ITC = Nil): (a) <strong>Apex Electronics (UP)</strong> sells laptops worth ₹ 2,00,000 via MegaBazaar to buyers in Rajasthan, and buyers return laptops worth ₹ 40,000 in Feb 2027; (b) <strong>Nova Traders (Gujarat)</strong> sells goods worth ₹ 60,000 and faces returns of ₹ 75,000 in Feb 2027; (c) <strong>MegaBazaar</strong> sells ₹ 50,000 of its own-account tablets to buyers in Haryana; (d) MegaBazaar charges a <strong>10% listing fee</strong> on gross turnover (irrespective of returns) to Apex (₹ 20,000) and Nova (₹ 6,000), plus 10% return-handling fee to Apex (₹ 4,000) and Nova (₹ 7,500).</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_HARD_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Compute the TCS to be collected by MegaBazaar from Apex Electronics (UP) and Nova Traders (Gujarat) in February 2027:",
+        "options": [
+          "Apex ₹ 1,000; Nova ₹ 300",
+          "Apex ₹ 800 (0.5% IGST on net ₹ 1,60,000); Nova ₹ 0 (returns ₹ 75,000 > sales ₹ 60,000 — negative ₹ 15,000 ignored)",
+          "Apex ₹ 800; Nova −₹ 75 carried forward",
+          "Apex ₹ 1,000; Nova ₹ 0"
+        ],
+        "answer": 1,
+        "explanation": "Net value for Apex = ₹ 2,00,000 − ₹ 40,000 = ₹ 1,60,000 -> 0.5% IGST TCS = ₹ 800. For Nova, returns (₹ 75,000) exceed sales (₹ 60,000); negative is ignored in current and future months -> ₹ 0 TCS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_HARD_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Compute MegaBazaar's total GST output liability (own sales + listing fees + handling fees) AND total payable including TCS:",
+        "options": [
+          "Own GST ₹ 9,000; Total ₹ 9,800",
+          "Own GST = 18% × (₹ 50,000 + ₹ 26,000 listing + ₹ 11,500 handling = ₹ 87,500) = ₹ 15,750; Total incl. ₹ 800 TCS = ₹ 16,550",
+          "Own GST ₹ 13,680; Total ₹ 14,480",
+          "Own GST ₹ 15,750; Total ₹ 15,750"
+        ],
+        "answer": 1,
+        "explanation": "MegaBazaar's taxable supplies = ₹ 50,000 (own tablets) + ₹ 26,000 (listing fees) + ₹ 11,500 (handling fees) = ₹ 87,500 @ 18% = ₹ 15,750, plus ₹ 800 TCS = ₹ 16,550."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_HARD_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Compute the net GST payable in CASH by Apex Electronics (UP) for February 2027 (assuming ₹ 40,000 return is adjusted via CN):",
+        "options": [
+          "₹ 28,800",
+          "₹ 23,680 (Gross 18% on net ₹ 1,60,000 = ₹ 28,800 − ITC on listing & handling 18% × ₹ 24,000 = ₹ 4,320 − TCS ₹ 800)",
+          "₹ 24,480",
+          "₹ 36,000"
+        ],
+        "answer": 1,
+        "explanation": "Apex net output GST = 18% × ₹ 1,60,000 = ₹ 28,800; less ITC on MegaBazaar fees (18% × (₹ 20,000 + ₹ 4,000) = ₹ 4,320) = ₹ 24,480; less TCS credit (₹ 800) = ₹ 23,680 net cash."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_HARD_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Can Nova Traders carry forward its −₹ 15,000 excess sales return from February 2027 to reduce its March 2027 TCS base?",
+        "options": [
+          "Yes, carried forward for 12 months",
+          "No, excess returns over supplies in a month are ignored in BOTH the current and future tax periods",
+          "Yes, only within the same FY",
+          "Only if approved in GSTR-9B"
+        ],
+        "answer": 1,
+        "explanation": "As clarified in ICAI Chapter 12 (Example 8), if returns exceed supplies in a month, the negative amount is ignored in current as well as future tax periods."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S1_HARD_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Can MegaBazaar use its ITC (if any) to pay the ₹ 800 TCS liability?",
+        "options": [
+          "Yes, up to 99%",
+          "No, TCS u/s 52 MUST be paid strictly in cash (Electronic Cash Ledger)",
+          "Yes, for IGST TCS",
+          "Only if output GST is zero"
+        ],
+        "answer": 1,
+        "explanation": "Payment of TCS by an ECO is not allowed through ITC and must be paid in cash only."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S2_HARD",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Circular 167/23/2021-GST & Circular 240/34/2024-GST Deep Dive: Restaurant vs Specified Premises, Mixed Order, ITC Reversal & Cash Mandate",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>DineFast ECO Ltd.</strong> (Delhi) facilitates food orders and charges 20% commission + GST to restaurants. In November 2026: (a) Collects ₹ 20,00,000 for <strong>Tandoor Express</strong> (standalone restaurant, turnover ₹ 14L, unregistered); (b) Collects ₹ 15,00,000 for <strong>Grand Palace Hotel's Restaurant</strong> (where Grand Palace charged ₹ 9,000/day for a suite in FY 2025-26); (c) In Tandoor Express's ₹ 20,00,000 order, ₹ 2,00,000 is bottled cold drinks/packed sweets (non-restaurant goods); (d) DineFast has ₹ 1,20,000 eligible ITC on cloud hosting/marketing used for its platform; and (e) DineFast earns ₹ 7,00,000 commission (18% GST = ₹ 1,26,000).</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_HARD_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "Who is liable to pay GST (and at what mechanism) on (a) Tandoor Express's ₹ 18,00,000 restaurant service and (b) Grand Palace Hotel's ₹ 15,00,000 restaurant service?",
+        "options": [
+          "DineFast pays u/s 9(5) for both",
+          "DineFast pays 5% GST u/s 9(5) on Tandoor Express (₹ 18L, even though unregistered); Grand Palace Hotel pays GST itself (as 'specified premises' > ₹ 7,500/day in FY 2025-26) and DineFast collects 0.5% TCS on ₹ 15L",
+          "Tandoor Express is exempt (< ₹ 20L); Grand Palace pays itself",
+          "DineFast collects TCS on both"
+        ],
+        "answer": 1,
+        "explanation": "Tandoor Express (standalone, not specified premises) triggers Sec 9(5) tax on DineFast even though unregistered. Grand Palace (> ₹ 7,500/day in FY 2025-26) is 'specified premises', excluded from Sec 9(5), so Grand Palace pays GST and DineFast collects TCS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_HARD_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (c), how must the ₹ 2,00,000 non-restaurant goods (cold drinks/packed sweets) sold by Tandoor Express in the same order be billed & taxed?",
+        "options": [
+          "Clubbed into DineFast's Sec 9(5) bill",
+          "Per Circular 167/23/2021-GST, DineFast should raise a separate bill for restaurant service (₹ 18L), while Tandoor Express is liable for non-restaurant goods (₹ 2L) with TCS u/s 52",
+          "Exempt from GST",
+          "DineFast pays 18% u/s 9(5)"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 167/23/2021-GST (Point H), ECO raises a separate bill for restaurant service u/s 9(5), while liability and invoicing for non-restaurant goods/services continue with the supplier (with TCS by ECO)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_HARD_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (d) & (e), how much of DineFast's ₹ 1,20,000 ITC must be reversed u/s 17(1)/(2) for Sec 9(5) supplies, and how can ₹ 1,20,000 ITC be utilised?",
+        "options": [
+          "Must reverse proportionate ITC; remaining ITC can pay Sec 9(5) tax",
+          "ZERO ITC reversal u/s 17(1)/(2) (Circulars 167/23/2021 & 240/34/2024); ₹ 1,20,000 ITC can be used ONLY to pay GST on DineFast's own ₹ 1,26,000 commission liability (paying ₹ 6,000 commission GST + full ₹ 90,000 Sec 9(5) tax in CASH)",
+          "Full ₹ 1,20,000 ITC can pay Sec 9(5) tax",
+          "All ₹ 1,20,000 ITC lapses"
+        ],
+        "answer": 1,
+        "explanation": "Per Circulars 167/23/2021 & 240/34/2024-GST, ECO need NOT reverse ITC u/s 17(1)/(2) for Sec 9(5) supplies; ECO CANNOT use ITC to pay Sec 9(5) tax (must pay 100% in cash = 5% × ₹ 18L = ₹ 90,000), but CAN use ₹ 1,20,000 ITC against its own ₹ 1,26,000 commission GST."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_HARD_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "If Tandoor Express's restaurant turnover via DineFast reaches ₹ 22,00,000 in FY 2026-27 (zero direct dine-in sales), must Tandoor Express obtain GST registration?",
+        "options": [
+          "No, because DineFast pays tax u/s 9(5)",
+          "Yes, per Circular 167/23/2021-GST, restaurant supplies via ECO are included in Tandoor Express's aggregate turnover u/s 2(6); crossing ₹ 20 lakh triggers registration u/s 22(1)",
+          "Only above ₹ 40 lakh",
+          "Never needs registration"
+        ],
+        "answer": 1,
+        "explanation": "Circular No. 167/23/2021-GST clarifies that supplies of restaurant service through ECO are included in the restaurant's aggregate turnover u/s 2(6) for threshold consideration."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S2_HARD_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "How does DineFast report the ₹ 18,00,000 Sec 9(5) restaurant service in Form GSTR-3B?",
+        "options": [
+          "Table 3.1(d) Inward supplies liable to RCM",
+          "Table 3.1(a) / Outward Taxable Supplies in Form GSTR-3B",
+          "Only in Form GSTR-8",
+          "Exempt supplies"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 167/23/2021-GST, ECO reports Sec 9(5) notified services as Outward Taxable Supplies (not inward RCM) in GSTR-3B."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S3_HARD",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Multiple ECOs / ONDC Deep Dive (Circular 194/06/2023-GST & Notif 37/2023-CT) + Sec 9(5) Foreign ECO",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>ONDC-Connect Ecosystem</strong> handles five complex multi-ECO and cross-border platform cases in FY 2026-27:</p><ol><li><strong>Case 1:</strong> Buyer orders ₹ 1,00,000 goods from Seller S (registered) via <strong>Buyer-side ECO (B-ECO)</strong> &rarr; <strong>Seller-side ECO (S-ECO)</strong>. B-ECO collects ₹ 1,18,000 from buyer, deducts ₹ 2,000 commission, remits ₹ 1,16,000 to S-ECO; S-ECO deducts ₹ 3,000 commission and releases net payment to Seller S.</li><li><strong>Case 2:</strong> Buyer orders ₹ 80,000 goods from <strong>Supplier-ECO (who is itself the seller &amp; an ECO u/s 2(45))</strong> via <strong>B-ECO</strong>; B-ECO collects payment and remits to Supplier-ECO.</li><li><strong>Case 3:</strong> Buyer orders ₹ 40,000 intra-State goods from <strong>Unregistered Seller U (holding Notif 34/2023-CT enrolment no.)</strong> via B-ECO &rarr; S-ECO (releasing payment to U).</li><li><strong>Case 4:</strong> <strong>GlobalStay (UK)</strong> has no physical presence in India and no representative in India, and facilitates unregistered guesthouse bookings in Kerala.</li><li><strong>Case 5:</strong> In Case 1, Seller S reports Net Taxable Value ₹ 1,00,000 in GSTR-1 (State of POS: MH), while S-ECO reports ₹ 95,000 in GSTR-8 (State of POS: GJ).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_HARD_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Case 1, per Circular No. 194/06/2023-GST, who collects TCS u/s 52 and on what value?",
+        "options": [
+          "B-ECO collects TCS on ₹ 1,16,000",
+          "S-ECO (Supplier-side ECO releasing payment to Seller S) collects 0.5% TCS on ₹ 1,00,000 (net taxable value, without deducting B-ECO/S-ECO commissions); B-ECO has zero Sec 52 compliance",
+          "Both B-ECO and S-ECO collect 0.25%",
+          "S-ECO collects TCS on ₹ 95,000"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 194/06/2023-GST (Issue 1), S-ECO (who finally releases payment to Seller S) complies u/s 52 and collects 0.5% TCS on net taxable value (₹ 1,00,000, excl. GST and without deducting commissions)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_HARD_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Case 2, who is liable to collect TCS u/s 52 when the supplier itself is an ECO?",
+        "options": [
+          "Supplier-ECO",
+          "B-ECO (Buyer-side ECO) while making payment to Supplier-ECO (Issue 2 of Circular 194/06/2023-GST)",
+          "No TCS applies",
+          "Both collect TCS"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 194/06/2023-GST (Issue 2), where supplier-side ECO is itself the supplier, TCS is collected by the Buyer-side ECO."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_HARD_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Case 3, what must S-ECO (releasing payment to Unregistered Seller U) do under Notification No. 37/2023-CT?",
+        "options": [
+          "Collect 0.5% TCS and report in Table 3",
+          "Verify U's enrolment number, block inter-State supply, collect ZERO TCS, and report U's PAN-wise supplies in Table 3.1 of GSTR-8",
+          "B-ECO reports in Table 3.1",
+          "Block U completely"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 37/2023-CT, in a multi-ECO setup, the ECO releasing payment to the unregistered person (S-ECO) verifies enrolment no., disallows inter-State supply, collects NO TCS, and reports in GSTR-8 Table 3.1."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_HARD_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Case 4, who is liable to pay GST u/s 9(5)/5(5) on Kerala unregistered guesthouse bookings facilitated by GlobalStay (UK)?",
+        "options": [
+          "Kerala guesthouse owners",
+          "GlobalStay must appoint a person in India for paying tax u/s 9(5)/5(5) second proviso, and such appointed person is liable to pay tax",
+          "Guests under RCM",
+          "Exempt as GlobalStay is in UK"
+        ],
+        "answer": 1,
+        "explanation": "Under the second proviso to Section 9(5) and 5(5), a foreign ECO with neither physical presence nor representative in India must appoint a person in India to pay tax."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S3_HARD_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Case 5, which two details are flagged as mismatched between S-ECO's GSTR-8 and Seller S's GSTR-1 under Rule 78?",
+        "options": [
+          "HSN code and GSTIN",
+          "BOTH (a) State of Place of Supply (GJ vs. MH) AND (b) Net Taxable Value (₹ 95,000 vs. ₹ 1,00,000)",
+          "Only Net Taxable Value",
+          "Only State of Place of Supply"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 78, GSTR-8 is matched with GSTR-1/1A on: (a) State of place of supply, and (b) net taxable value. Both are mismatched here."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S4_HARD",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Specified Premises Opt-In/Opt-Out Rules, Omnibus Company vs LLP/Firm & Local Delivery Threshold Trap",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Metro Mobility &amp; Stays</strong> evaluates five Section 9(5) boundary traps during FY 2026-27:</p><ol><li><strong>Heritage Inn (Udaipur)</strong> charged ₹ 7,400/day for its best suite in FY 2025-26 (never > ₹ 7,500), and filed NO specified-premises declaration; its restaurant sells ₹ 5,00,000 meals via an ECO in FY 2026-27.</li><li><strong>Cloud9 Hotel (Pune)</strong> charged ₹ 6,000/day in FY 2025-26, applied for an APoB amendment on 1st August 2026 (acknowledgement 1st Aug) to add a new wing, and filed a specified-premises declaration for that APoB on <strong>12th August 2026</strong>.</li><li><strong>Speedy Coaches LLP</strong> (a Limited Liability Partnership, NOT a company) operates omnibuses through an ECO; <strong>SwiftBus Ltd.</strong> (a company) also operates omnibuses through the same ECO.</li><li><strong>QuickDeliver</strong> (a registered partnership firm, turnover ₹ 24 lakh) and <strong>Mr. Aman</strong> (unregistered rider, turnover ₹ 11 lakh in Manipur—a Special Category State!) provide local delivery services through an ECO.</li><li><strong>SafeStay Club</strong> (unregistered, turnover ₹ 16 lakh in Delhi) provides club accommodation through an ECO.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_HARD_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), is Heritage Inn's restaurant located at 'specified premises' in FY 2026-27, and who pays GST on the ₹ 5,00,000 meals via ECO?",
+        "options": [
+          "Yes, specified premises; Heritage Inn pays GST",
+          "No (₹ 7,400 is NOT 'above ₹ 7,500', and no opt-in declaration filed); hence ECO pays 5% GST u/s 9(5)",
+          "Exempt below ₹ 7,500",
+          "ECO collects TCS only"
+        ],
+        "answer": 1,
+        "explanation": "Clause (a) of 'specified premises' requires value of accommodation 'above ₹ 7,500 per unit per day' in preceding FY. ₹ 7,400 ≤ ₹ 7,500, so it is NOT specified premises, and ECO pays GST u/s 9(5)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_HARD_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), is Cloud9 Hotel's 12th August 2026 declaration valid for the new APoB wing?",
+        "options": [
+          "No, opt-in declarations can only be filed between 1st Jan and 31st March",
+          "Yes, under Explanation 2 to clause (c) of 'specified premises', a person applying for APoB amendment can file the declaration within 15 days of obtaining acknowledgement",
+          "Only for fresh registration, not APoB amendment",
+          "Valid only from next FY"
+        ],
+        "answer": 1,
+        "explanation": "Explanation 2 to clause (c) of 'specified premises' expressly includes a person applying for amendment of registration to declare an Additional Place of Business (within 15 days of acknowledgement)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_HARD_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), who pays GST on omnibus passenger transport for Speedy Coaches LLP vs. SwiftBus Ltd. (company)?",
+        "options": [
+          "Both pay GST themselves",
+          "ECO pays u/s 9(5) for Speedy Coaches LLP (LLP is not a 'company' under Companies Act); SwiftBus Ltd. (company) pays GST itself",
+          "ECO pays for both",
+          "SwiftBus Ltd. is exempt"
+        ],
+        "answer": 1,
+        "explanation": "Point (E) of Notif 17/2017-CT(R) excludes omnibus transport ONLY when supplied by a 'company' incorporated under the Companies Act. An LLP is not a company, so ECO pays u/s 9(5) for Speedy Coaches LLP."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_HARD_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), who pays GST on local delivery services for QuickDeliver (₹ 24L) and Mr. Aman (₹ 11L in Manipur)?",
+        "options": [
+          "ECO pays for both",
+          "QuickDeliver pays itself (> ₹ 20L); Mr. Aman ALSO pays himself (because Manipur's Sec 22(1) threshold is ₹ 10L, so at ₹ 11L Aman IS liable u/s 22(1)!), with ECO collecting TCS on both",
+          "ECO pays for Mr. Aman since ₹ 11L < ₹ 20L",
+          "Both are exempt"
+        ],
+        "answer": 1,
+        "explanation": "Trap! Manipur is a Special Category State u/s 22(1) Expl (iii) with a ₹ 10 lakh threshold. At ₹ 11 lakh, Mr. Aman IS liable u/s 22(1), so Sec 9(5) does NOT apply—both QuickDeliver and Aman pay GST themselves, and ECO collects TCS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S4_HARD_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), who pays GST on SafeStay Club's accommodation in Delhi (turnover ₹ 16 lakh)?",
+        "options": [
+          "SafeStay Club",
+          "The ECO u/s 9(5) (Point B covers clubs/hotels/inns/campsites where supplier is not liable u/s 22(1))",
+          "Exempt",
+          "ECO collects TCS only"
+        ],
+        "answer": 1,
+        "explanation": "Point (B) covers accommodation in hotels, inns, guest houses, clubs, campsites, etc., shifting tax to ECO u/s 9(5) when supplier is below ₹ 20L (₹ 16L in Delhi)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S5_HARD",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Section 52(6) Rectification Cutoff, Section 52(12)-(14) Notice, Section 52(15) 3-Year Bar & Section 47 Late Fee",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>KartZone ECO Ltd.</strong> (registered in Karnataka for TCS) faces five Section 52 compliance and enforcement issues for FY 2025-26 and FY 2026-27:</p><ol><li>Files its Annual TCS Statement (Form GSTR-9B) for FY 2025-26 early on <strong>15th November 2026</strong>; on <strong>22nd November 2026</strong>, discovers a self-identified omission in January 2026 GSTR-8 and tries to rectify it in November 2026 GSTR-8.</li><li>During an inspection u/s 67 on 1st October 2026, officers detect suppressed TCS in May 2026 GSTR-8; KartZone tries to rectify it u/s 52(6).</li><li>An <strong>Assistant Commissioner</strong> serves a notice u/s 52(12) on KartZone demanding stock details of sellers in KartZone's godowns within 7 days.</li><li>In a valid notice served by a <strong>Deputy Commissioner</strong> on 1st December 2026, KartZone fails to furnish stock details even after 15 working days.</li><li>KartZone files its October 2026 GSTR-8 (due 10th Nov 2026) late by <strong>65 days</strong>.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_HARD_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), can KartZone rectify the January 2026 GSTR-8 omission on 22nd November 2026?",
+        "options": [
+          "Yes, before 30th November 2026",
+          "No, under proviso to Section 52(6), rectification is barred after 30th November 2026 OR actual date of furnishing GSTR-9B (15th Nov 2026), whichever is EARLIER",
+          "Yes, up to 31st December 2026",
+          "Yes, within 3 years"
+        ],
+        "answer": 1,
+        "explanation": "Proviso to Section 52(6) sets the rectification cutoff at 30th November following FY end OR actual date of furnishing GSTR-9B (15th Nov 2026), whichever is EARLIER. Thus 22nd Nov is time-barred."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_HARD_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), can KartZone use Section 52(6) to rectify the May 2026 omission detected during Section 67 inspection?",
+        "options": [
+          "Yes, with 18% interest",
+          "No, Section 52(6) explicitly bars rectification of omissions discovered as a result of scrutiny, audit, inspection, or enforcement activity",
+          "Yes, before 30th Nov 2027",
+          "Only via GSTR-9B"
+        ],
+        "answer": 1,
+        "explanation": "Section 52(6) applies ONLY to self-discovered omissions 'other than as a result of scrutiny, audit, inspection or enforcement activity by the tax authorities'."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_HARD_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), identify TWO legal defects in the Assistant Commissioner's Section 52(12) notice:",
+        "options": [
+          "No defects",
+          "(i) Only an authority NOT BELOW the rank of Deputy Commissioner can serve a Sec 52(12) notice (AC is below DC), and (ii) statutory time to furnish u/s 52(13) is 15 working days (not 7 days)",
+          "Only time limit is defective",
+          "Only rank is defective"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(12)-(13), notice must be served by an authority NOT below the rank of Deputy Commissioner, and the ECO has 15 working days to furnish the information."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_HARD_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), what penalty applies u/s 52(14) for failing to respond to the Deputy Commissioner's notice within 15 working days?",
+        "options": [
+          "Flat ₹ 5,000",
+          "Penalty up to ₹ 25,000 (without prejudice to any action u/s 122)",
+          "₹ 100 per day",
+          "Cancellation of GSTIN only"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(14), failure to furnish information required by a Sec 52(12) notice attracts penalty up to ₹ 25,000 (without prejudice to Sec 122)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S5_HARD_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), compute the total late fee u/s 47 for 65 days' delay in filing October 2026 GSTR-8:",
+        "options": [
+          "₹ 13,000 (65 × ₹ 200)",
+          "₹ 10,000 (₹ 5,000 CGST + ₹ 5,000 SGST cap, since 65 × ₹ 200 = ₹ 13,000 exceeds the ₹ 10,000 cap)",
+          "₹ 5,000",
+          "₹ 3,250"
+        ],
+        "answer": 1,
+        "explanation": "Section 47 late fee for GSTR-8 is ₹ 100 CGST + ₹ 100 SGST/day, capped at ₹ 5,000 CGST + ₹ 5,000 SGST = ₹ 10,000 total."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S6_HARD",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Rule 12 ECO Registration Across States Without Physical Presence + Composition vs Unregistered Goods Suppliers",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>PanIndia Mart ECO</strong> (Head Office in Bengaluru, Karnataka; no physical office in any other State) lists third-party sellers from Maharashtra, Gujarat, and Tamil Nadu, and also sells its own goods from Bengaluru. Examine five compliance issues:</p><ol><li>Checks whether it needs separate TCS registrations u/r 12 in Karnataka, Maharashtra, Gujarat, and Tamil Nadu.</li><li>Files Form GST REG-07 for Maharashtra (where it has no physical presence) and checks what to enter in Part A vs. Part B, and the grant timeline.</li><li>Onboards <strong>Pune Snacks (Composition Dealer u/s 10)</strong> and <strong>Surat Crafts (Unregistered u/Notif 34/2023-CT)</strong>, and both try to list products for buyers in Bengaluru (inter-State).</li><li>PanIndia Mart collects ₹ 12,000 TCS for a seller in Maharashtra; the seller claims ₹ 12,000 in its Electronic Cash Ledger, pays its tax, and has ₹ 4,000 excess unused TCS balance left in Cash Ledger.</li><li>A seller on PanIndia Mart accepts payment directly on its own UPI QR code on delivery (Cash/UPI on Delivery directly to seller's bank account, bypassing PanIndia Mart).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_HARD_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), where must PanIndia Mart obtain TCS registrations u/s 52 r/w Rule 12?",
+        "options": [
+          "Only in Karnataka (HO)",
+          "Separate TCS registration in EACH State/UT where listed suppliers are located (Karnataka, Maharashtra, Gujarat, Tamil Nadu), even if already regularly registered in Karnataka",
+          "One centralized TCS registration for all India",
+          "Only where buyers are located"
+        ],
+        "answer": 1,
+        "explanation": "An ECO must obtain separate TCS registration in each State/UT where suppliers listed on its platform are located (even if already registered u/r 8 in HO State or lacking physical presence in other States)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_HARD_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), how does PanIndia Mart fill Part A & Part B of REG-07 for Maharashtra, and within how many days is REG-06 issued?",
+        "options": [
+          "Both Part A & Part B show Karnataka; 7 working days",
+          "Part A mentions Maharashtra; Part B mentions Karnataka (HO PPoB); REG-06 granted within 3 working days",
+          "Part A mentions Karnataka; Part B mentions Maharashtra; 30 days",
+          "Files REG-01"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 12(1A) & (2), Part A mentions the State where TCS is to be collected (Maharashtra) and Part B mentions the HO PPoB State (Karnataka); REG-06 is issued within 3 working days."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_HARD_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), what must PanIndia Mart enforce for Pune Snacks (Composition) and Surat Crafts (Unregistered Notif 34/2023-CT)?",
+        "options": [
+          "Allow inter-State for Surat Crafts, block for Pune Snacks",
+          "Block inter-State supplies for BOTH; collect TCS on Pune Snacks' intra-State MH sales (Notif 36/2023-CT) and collect ZERO TCS on Surat Crafts' intra-State GJ sales (Notif 37/2023-CT), reporting both in GSTR-8",
+          "Collect TCS on both",
+          "Allow inter-State for both"
+        ],
+        "answer": 1,
+        "explanation": "Both Notification 36/2023-CT (composition) and Notification 37/2023-CT (unregistered enrolment) require ECO to block inter-State supplies and report in GSTR-8; TCS is collected on composition dealers, NOT on unregistered enrolment holders."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_HARD_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), can the Maharashtra seller claim refund of the ₹ 4,000 unused TCS balance in its Electronic Cash Ledger?",
+        "options": [
+          "No, TCS credit cannot be refunded",
+          "Yes, u/s 54(1), the supplier may claim refund of excess balance lying in its Electronic Cash Ledger",
+          "Only via GSTR-9B",
+          "Must transfer to ECO"
+        ],
+        "answer": 1,
+        "explanation": "As stated in ICAI Chapter 12 (Point E(c)), if a supplier is unable to use the TCS amount lying in his Electronic Cash Ledger, he may claim refund u/s 54(1)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S6_HARD_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), must PanIndia Mart collect TCS when consideration is paid directly to the seller's bank account via seller's own UPI QR?",
+        "options": [
+          "Yes, 0.5% on order value",
+          "No, Section 52(1) applies ONLY where consideration is to be collected by the ECO",
+          "Yes, 0.25%",
+          "Only if value > ₹ 50,000"
+        ],
+        "answer": 1,
+        "explanation": "Section 52(1) triggers TCS only where consideration with respect to such supplies is to be collected by the ECO."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S7_HARD",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "ECO Acting as Agent vs Principal, Digital Products (Sec 2(44)), Direct Sales vs Marketplace & Sec 52(1) Formula",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>CloudEdu &amp; ArtMart Digital</strong> operates four distinct digital commerce streams during FY 2026-27:</p><ol><li><strong>Stream 1:</strong> Sells downloadable e-books and recorded video courses authored by itself on its own website <code>www.cloudedu.in</code> for ₹ 25,00,000.</li><li><strong>Stream 2:</strong> Operates an online marketplace where independent instructors sell downloadable courses (collection handled by CloudEdu) for ₹ 40,00,000 (with ₹ 5,00,000 refunds/returns in the same month).</li><li><strong>Stream 3:</strong> Acts strictly as a <em>mercantile agent</em> (under a formal agency agreement) for an art gallery, collecting ₹ 10,00,000 on behalf of the gallery and remitting proceeds.</li><li><strong>Stream 4:</strong> Facilitates B2B consulting services (non-9(5)) provided by a registered consultant (₹ 6,00,000) and an unregistered consultant (₹ 12,00,000, exempt u/Notif 65/2017-CT).</li><li><strong>Stream 5:</strong> Facilitates an import of SaaS service worth ₹ 4,00,000 from a US vendor to a registered Indian company (taxable under RCM u/s 5(3) IGST).</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S7_HARD_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Stream 1, does selling downloadable e-books/courses on one's own website qualify as 'electronic commerce' u/s 2(44), and does TCS apply?",
+        "options": [
+          "Not e-commerce; no TCS",
+          "Qualifies as 'electronic commerce' u/s 2(44) (includes digital products over electronic network), and CloudEdu is an ECO u/s 2(45), BUT zero TCS applies (own-account sales)",
+          "Qualifies as e-commerce AND attracts 0.5% TCS",
+          "Digital products are excluded from Sec 2(44)"
+        ],
+        "answer": 1,
+        "explanation": "Per Illustration 1 & Section 2(44)-(45), selling digital products over one's own website is 'electronic commerce', making it an ECO, but TCS u/s 52(1) does NOT apply to own-account sales."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S7_HARD_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Stream 2, on what amount must CloudEdu collect TCS for independent instructors' courses (assuming all instructors are registered)?",
+        "options": [
+          "₹ 40,00,000",
+          "₹ 35,00,000 (₹ 40,00,000 taxable supplies − ₹ 5,00,000 returned/refunded in same month)",
+          "₹ 45,00,000",
+          "Zero TCS on digital services"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(1) Explanation, TCS is collected on net value of taxable supplies (₹ 40,00,000 − ₹ 5,00,000 = ₹ 35,00,000)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S7_HARD_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Stream 3, why is CloudEdu NOT required to collect TCS u/s 52 on the ₹ 10,00,000 art gallery sales?",
+        "options": [
+          "Art is exempt from GST",
+          "Section 52(1) expressly excludes an ECO acting as an agent ('every electronic commerce operator, not being an agent')",
+          "Only applies above ₹ 20 lakh",
+          "Art galleries are u/s 9(5)"
+        ],
+        "answer": 1,
+        "explanation": "Section 52(1) excludes an ECO acting in the capacity of an agent ('not being an agent')."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S7_HARD_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Stream 4, on which consultant(s) must CloudEdu collect TCS?",
+        "options": [
+          "Both consultants",
+          "ONLY the registered consultant (₹ 6,00,000); NOT the unregistered consultant (₹ 12,00,000 < ₹ 20L, exempt u/Notif 65/2017-CT)",
+          "ONLY the unregistered consultant",
+          "Neither"
+        ],
+        "answer": 1,
+        "explanation": "TCS u/s 52(1) applies to taxable supplies made 'by all registered persons' through the ECO; unregistered service suppliers exempt u/Notif 65/2017-CT attract zero TCS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S7_HARD_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Stream 5, must CloudEdu collect TCS on the ₹ 4,00,000 import of SaaS service taxable under RCM?",
+        "options": [
+          "Yes, @ 0.5% IGST",
+          "No, TCS is not required on import of services or supplies taxable under reverse charge",
+          "Yes, @ 0.25%",
+          "Only if US vendor is registered"
+        ],
+        "answer": 1,
+        "explanation": "TCS is not liable to be collected on import of services (taxable under RCM)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S8_HARD",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "GSTR-8 Table Structure, Sec 9(5) Motorcab vs Omnibus vs Local Delivery + Specified Premises Declaration Window",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>OmniApp Mobility &amp; Hospitality</strong> (Mumbai) facilitates five transactions in April 2026:</p><ol><li><strong>TransGlobal Ltd. (a company)</strong> supplies passenger transport by an <strong>omnibus</strong> (₹ 3,00,000), while <strong>Mr. Singh (proprietor)</strong> supplies passenger transport by an <strong>omnibus</strong> (₹ 1,00,000) via OmniApp.</li><li><strong>SwiftCourier (registered, turnover ₹ 28 lakh)</strong> and <strong>Mr. Karan (unregistered, turnover ₹ 9 lakh)</strong> supply <strong>local delivery services</strong> via OmniApp.</li><li><strong>LakeView Hotel (Udaipur)</strong> had max room tariff ₹ 6,500/day in FY 2025-26, and filed a specified-premises declaration on <strong>2nd April 2026</strong> (after 31st March 2026 deadline) for FY 2026-27; its restaurant supplies ₹ 2,00,000 via OmniApp.</li><li>OmniApp receives a notice from a <strong>Deputy Commissioner</strong> u/s 52(12) on 5th May 2026 seeking stock details in OmniApp's Mumbai godown declared as APoB by sellers.</li><li>OmniApp checks which GSTR-8 table records debit entries in Electronic Cash Ledger for TCS/interest payment.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S8_HARD_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), who is liable to pay GST for TransGlobal Ltd. (company) vs. Mr. Singh (proprietor) on omnibus transport?",
+        "options": [
+          "OmniApp pays for both",
+          "TransGlobal Ltd. (company) pays GST itself (with TCS by OmniApp); OmniApp pays GST u/s 9(5) for Mr. Singh (non-company)",
+          "Both pay themselves",
+          "Mr. Singh is exempt"
+        ],
+        "answer": 1,
+        "explanation": "Point (E) excludes omnibus transport ONLY when supplied by a company (TransGlobal Ltd.); for Mr. Singh (proprietor), OmniApp pays GST u/s 9(5)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S8_HARD_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), who pays GST on local delivery services for SwiftCourier (₹ 28L) and Mr. Karan (₹ 9L)?",
+        "options": [
+          "OmniApp pays for both",
+          "SwiftCourier pays itself (with TCS by OmniApp); OmniApp pays u/s 9(5) for Mr. Karan (not liable u/s 22(1))",
+          "Both pay themselves",
+          "Mr. Karan is exempt"
+        ],
+        "answer": 1,
+        "explanation": "Local delivery (Point F) shifts tax to ECO u/s 9(5) ONLY when the supplier is not liable u/s 22(1)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S8_HARD_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), is LakeView Hotel's 2nd April 2026 declaration valid to make it 'specified premises' for FY 2026-27?",
+        "options": [
+          "Yes, valid anytime in April",
+          "No, under clause (b), the declaration for FY 2026-27 had to be filed between 1st Jan and 31st March 2026 (preceding FY); hence it is NOT specified premises, and OmniApp pays GST u/s 9(5)",
+          "Yes, if tariff > ₹ 5,000",
+          "Valid from 2nd April onwards"
+        ],
+        "answer": 1,
+        "explanation": "Under clause (b) of 'specified premises', a registered hotelier must file the declaration on or after 1st January and NOT LATER than 31st March of the preceding FY. Filing on 2nd April 2026 misses the window."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S8_HARD_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), within what time must OmniApp furnish the godown stock details to the Deputy Commissioner u/s 52(13)?",
+        "options": [
+          "7 days",
+          "15 working days from 5th May 2026",
+          "30 days",
+          "10 days"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(12)-(13), the ECO must furnish the required supply/stock details within 15 working days of service of the notice."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S8_HARD_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), which table of Form GSTR-8 records debit entries in Electronic Cash Ledger for TCS/interest payment?",
+        "options": [
+          "Table 3",
+          "Table 9",
+          "Table 5",
+          "Table 4"
+        ],
+        "answer": 1,
+        "explanation": "Table 9 of Form GSTR-8 records 'Debit Entries in Electronic Cash Ledger for TCS/interest payment'."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S9_HARD",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "E-Commerce + Registration + Invoicing Integration: Sec 9(5) Invoice, Unregistered Goods via ECO & TCS Cash Claim",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Craft &amp; Dine Network</strong> integrates registration, invoicing, and TCS/9(5) rules across five transactions during FY 2026-27:</p><ol><li><strong>A standalone restaurant (unregistered, turnover ₹ 10L)</strong> supplies meals worth ₹ 50,000 through an ECO; both the restaurant and the ECO issue tax invoices to the customer.</li><li><strong>A registered potter (Delhi, turnover ₹ 28L in FY 2025-26)</strong> sells ₹ 1,00,000 clay pots within Delhi via ECO, and separately <strong>an unregistered potter (Delhi, turnover ₹ 12L in FY 2025-26 &amp; ₹ 8L in FY 2026-27)</strong> gets an enrolment number u/Notif 34/2023-CT and sells ₹ 50,000 clay pots within Delhi via the same ECO.</li><li><strong>An ECO</strong> collects ₹ 10,000 TCS in July 2026, files GSTR-8 on 10th August 2026; the registered potter forgets to validate/accept the TCS entry on the portal.</li><li><strong>An ECO</strong> discovers on 10th October 2026 that it omitted ₹ 2,00,000 of July 2026 taxable supplies from July GSTR-8 (on its own, before any audit); rectifies it in October 2026 GSTR-8.</li><li><strong>A composition dealer</strong> sells ₹ 80,000 of intra-State goods through an ECO; checks whether ECO collects TCS and whether composition dealer can claim that TCS in its Cash Ledger.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S9_HARD_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (1), who is legally required to issue the tax invoice for the ₹ 50,000 Section 9(5) restaurant service?",
+        "options": [
+          "The restaurant only",
+          "The ECO ONLY (Circular No. 167/23/2021-GST Point G; restaurant does not issue GST invoice)",
+          "Both must issue invoices",
+          "No invoice required"
+        ],
+        "answer": 1,
+        "explanation": "Per Circular No. 167/23/2021-GST (Point G), the invoice in respect of restaurant service supplied through ECO u/s 9(5) shall be issued by the ECO only."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S9_HARD_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (2), on which potter must the ECO collect TCS u/s 52?",
+        "options": [
+          "Both potters",
+          "ONLY the registered potter (0.25% CGST + 0.25% SGST on ₹ 1,00,000 = ₹ 500); ZERO TCS on the unregistered enrolment-holder (reported in Table 3.1 u/Notif 37/2023-CT)",
+          "ONLY the unregistered potter",
+          "Neither"
+        ],
+        "answer": 1,
+        "explanation": "TCS applies to registered suppliers (₹ 1,00,000 -> ₹ 500), whereas under Notification No. 37/2023-CT, ECO shall NOT collect TCS on unregistered enrolment-number holders (only report in GSTR-8 Table 3.1)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S9_HARD_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (3), is ₹ 10,000 TCS automatically credited to the registered potter's Electronic Cash Ledger upon GSTR-8 filing?",
+        "options": [
+          "Yes, automatically",
+          "No, under Rule 67(2) & Sec 52(7), details are made available on the portal and the supplier must VALIDATE/accept and claim them to credit his Electronic Cash Ledger",
+          "Credited to Credit Ledger",
+          "Credited only at year-end"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(7) and Rule 67(2), TCS details are made available to the supplier on the portal for claiming in his Electronic Cash Ledger 'after validation'."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S9_HARD_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (4), what is the interest consequence on the ECO when rectifying the ₹ 2,00,000 July 2026 omission in October 2026 GSTR-8?",
+        "options": [
+          "No interest since self-discovered",
+          "Subject to payment of interest u/s 50(1) (@ 18% p.a.) on the omitted ₹ 1,000 TCS from 11th Aug 2026 till payment (Section 52(6))",
+          "24% interest",
+          "Only ₹ 200/day late fee"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 52(6), self-discovered rectification is subject to payment of interest as specified in Section 50(1)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S9_HARD_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In (5), does the ECO collect TCS on the composition dealer's ₹ 80,000 intra-State goods, and can the composition dealer use that TCS to pay its 1% composition tax?",
+        "options": [
+          "No TCS on composition dealers",
+          "Yes, Notif 36/2023-CT mandates TCS u/s 52(1) on composition dealers' intra-State goods; the composition dealer claims it in Electronic Cash Ledger and CAN use it to pay composition tax (Rule 85(4))",
+          "TCS collected, but composition dealer cannot use Cash Ledger",
+          "Composition dealer cannot sell goods via ECO"
+        ],
+        "answer": 1,
+        "explanation": "Under Notification No. 36/2023-CT, ECO collects TCS on intra-State goods of composition dealers; TCS credits to the composition dealer's Electronic Cash Ledger, which is used to pay composition tax."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH12_S10_HARD",
+    "case_chapter": [
+      "Electronic Commerce Transactions"
+    ],
+    "topic": "Comprehensive Integration: Sec 9(5) vs Sec 52 vs Sec 2(105) Proviso vs Rule 78 vs Foreign ECO",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Case Scenario:</strong> <strong>Apex Digital Conglomerate</strong> operates five digital platforms during FY 2026-27:</p><ol><li><strong>Platform A (Online Money Gaming):</strong> Organises and operates a real-money rummy app collecting ₹ 50,00,000 stakes from Indian players.</li><li><strong>Platform B (Cab Aggregator):</strong> Facilitates motorcab rides (₹ 10,00,000) and non-company omnibus rides (₹ 4,00,000).</li><li><strong>Platform C (Goods Marketplace):</strong> Collects ₹ 20,00,000 for registered sellers (returns ₹ 2,00,000) in December 2026, and files Dec 2026 GSTR-8 on <strong>25th January 2027</strong> (15 days late).</li><li><strong>Platform D (Housekeeping):</strong> Facilitates plumbing services for <strong>FixIt Pvt. Ltd.</strong> (registered, turnover ₹ 26 lakh) worth ₹ 3,00,000 and <strong>Mr. Ram</strong> (unregistered, turnover ₹ 7 lakh) worth ₹ 1,00,000.</li><li><strong>Platform E (Foreign Restaurant App):</strong> Incorporated in Dubai with a liaison representative in Mumbai; facilitates standalone restaurant orders in Mumbai worth ₹ 8,00,000.</li></ol>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S10_HARD_1",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Platform A, under what provision is Apex liable to pay GST on ₹ 50,00,000 online money gaming?",
+        "options": [
+          "Section 52 TCS @ 0.5%",
+          "Proviso to Section 2(105): platform operator for specified actionable claims is deemed to be the SUPPLIER liable to pay GST on the full supply",
+          "Section 9(5) notified service",
+          "Exempt actionable claim"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Section 2(105), a person owning/operating/managing a digital platform for specified actionable claims (online money gaming) is deemed to be the supplier liable to pay GST."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S10_HARD_2",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Platform B, on which rides must Apex pay GST u/s 9(5) in CASH (without using ITC)?",
+        "options": [
+          "Only motorcab rides (₹ 10,00,000)",
+          "BOTH motorcab rides (₹ 10,00,000) AND non-company omnibus rides (₹ 4,00,000), total ₹ 14,00,000, paid strictly in cash",
+          "Only omnibus rides",
+          "Neither, collects TCS only"
+        ],
+        "answer": 1,
+        "explanation": "Both motorcab (Point A) and non-company omnibus (Point E) are notified u/s 9(5), and full Sec 9(5) tax must be paid in cash."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S10_HARD_3",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Platform C, compute the TCS collected on net ₹ 18,00,000 (assuming all intra-State) AND the Section 47 late fee for 15 days' delay in Dec 2026 GSTR-8:",
+        "options": [
+          "TCS ₹ 18,000; Late fee ₹ 1,500",
+          "TCS ₹ 9,000 (0.25% CGST + 0.25% SGST on ₹ 18,00,000 = ₹ 4,500 + ₹ 4,500); Late fee ₹ 3,000 (15 days × ₹ 200/day = ₹ 1,500 CGST + ₹ 1,500 SGST)",
+          "TCS ₹ 9,000; Late fee ₹ 10,000",
+          "TCS ₹ 10,000; Late fee ₹ 3,000"
+        ],
+        "answer": 1,
+        "explanation": "Intra-State TCS = 0.5% (0.25%+0.25%) of ₹ 18,00,000 = ₹ 9,000. Late fee for 15 days = 15 × (₹ 100 CGST + ₹ 100 SGST) = ₹ 3,000 (below ₹ 10,000 cap)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S10_HARD_4",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Platform D, how do Section 9(5) and Section 52 apply to FixIt Pvt. Ltd. (₹ 3,00,000) vs. Mr. Ram (₹ 1,00,000)?",
+        "options": [
+          "Sec 9(5) applies to both",
+          "FixIt Pvt. Ltd. (registered/liable u/s 22(1)) pays GST itself and Platform D collects TCS on ₹ 3,00,000; Platform D pays GST u/s 9(5) on Mr. Ram's ₹ 1,00,000 (no TCS)",
+          "TCS applies to both",
+          "Mr. Ram is exempt"
+        ],
+        "answer": 1,
+        "explanation": "Housekeeping (Point C) shifts tax to ECO u/s 9(5) ONLY when the supplier is not liable u/s 22(1) (Mr. Ram). For FixIt Pvt. Ltd., FixIt pays GST and ECO collects TCS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH12_S10_HARD_5",
+        "chapter_name": "Electronic Commerce Transactions",
+        "question": "In Platform E, who is liable to pay Section 9(5) GST on the ₹ 8,00,000 Mumbai restaurant orders?",
+        "options": [
+          "Mumbai restaurants",
+          "The liaison representative in Mumbai (first proviso to Section 9(5): any person representing the foreign ECO for any purpose in India)",
+          "Customers under RCM",
+          "Exempt"
+        ],
+        "answer": 1,
+        "explanation": "Under the first proviso to Section 9(5), where an ECO has no physical presence in India, any person representing such ECO for any purpose in the taxable territory is liable to pay tax."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S1_EASY",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Section 37 & Rule 59 — GSTR-1 Applicability, Exclusions, Due Dates & B2B/B2C Reporting",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Apex Enterprises Ltd.</strong>, a regular registered manufacturer in Gujarat (annual aggregate turnover ₹18 crore, not opting for QRMP), made the following outward supplies during October 2025: (i) B2B inter-State supplies to registered dealers in Maharashtra worth ₹45,00,000; (ii) B2C inter-State supplies to unregistered customers in Rajasthan via two invoices — Invoice A for ₹1,25,000 and Invoice B for ₹80,000; (iii) B2C intra-State supplies in Gujarat worth ₹12,00,000 at 18% GST and ₹5,00,000 at 5% GST. Its sister concern, <strong>Apex ISD</strong>, is registered solely as an Input Service Distributor, while <strong>Apex Retail</strong> is a composition taxpayer.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_EASY_1",
+        "chapter_name": "Returns",
+        "question": "What is the due date for Apex Enterprises Ltd. to furnish Form GSTR-1 for the month of October 2025?",
+        "options": [
+          "10th November 2025",
+          "11th November 2025",
+          "13th November 2025",
+          "20th November 2025"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 37 read with Rule 59 and applicable notifications, monthly taxpayers (other than QRMP) must furnish Form GSTR-1 by the 11th day of the month succeeding the tax period (11th November 2025)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_EASY_2",
+        "chapter_name": "Returns",
+        "question": "Which of the following entities is required to furnish Form GSTR-1?",
+        "options": [
+          "Apex ISD (Input Service Distributor)",
+          "Apex Retail (Composition taxpayer)",
+          "A Casual Taxable Person registered as a regular supplier",
+          "A Non-Resident Taxable Person"
+        ],
+        "answer": 2,
+        "explanation": "All registered persons including Casual Taxable Persons must furnish GSTR-1, whereas ISDs, Composition taxpayers, NRTPs, TDS deductors, TCS collectors, and OIDAR suppliers to NTOR are excluded from filing GSTR-1."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_EASY_3",
+        "chapter_name": "Returns",
+        "question": "How should Apex Enterprises Ltd. report the B2C inter-State Invoice A (₹1,25,000) and Invoice B (₹80,000) in Form GSTR-1?",
+        "options": [
+          "Both invoices must be reported invoice-wise",
+          "Both invoices must be reported State-wise rate-wise consolidated",
+          "Invoice A (> ₹1,00,000) invoice-wise; Invoice B (≤ ₹1,00,000) State-wise rate-wise consolidated",
+          "Invoice A State-wise consolidated; Invoice B invoice-wise"
+        ],
+        "answer": 2,
+        "explanation": "For B2C inter-State supplies, invoice-wise details are required for invoices exceeding ₹1,00,000, whereas invoices up to ₹1,00,000 are reported on a State-wise, rate-wise consolidated basis."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_EASY_4",
+        "chapter_name": "Returns",
+        "question": "How should the B2C intra-State supplies in Gujarat (₹12,00,000 at 18% and ₹5,00,000 at 5%) be reported in Form GSTR-1?",
+        "options": [
+          "Invoice-wise for all supplies exceeding ₹1,00,000",
+          "Rate-wise consolidated details of all invoices",
+          "Only total turnover without tax rate bifurcation",
+          "Need not be reported in GSTR-1"
+        ],
+        "answer": 1,
+        "explanation": "All B2C intra-State supplies are reported on a rate-wise consolidated basis in Form GSTR-1, irrespective of the invoice value."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_EASY_5",
+        "chapter_name": "Returns",
+        "question": "If a registered person has no outward supplies, amendments, or debit/credit notes for a tax period, how can a Nil GSTR-1 be furnished under Rule 67A?",
+        "options": [
+          "Only through offline utility JSON upload",
+          "Through SMS facility using the registered mobile number",
+          "Nil GSTR-1 is not required to be filed at all",
+          "Only through a GST Practitioner"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 67A, a Nil Form GSTR-1 (and Nil GSTR-3B / Nil CMP-08) can be furnished by the registered person through an SMS facility from their registered mobile number."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S2_EASY",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "IFF, Form GSTR-1A & 3-Year Time Limit u/s 37(5)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Bright Traders</strong>, a registered person in Karnataka, has opted for the QRMP scheme for FY 2025-26. During April 2025 (first month of Q1), it made B2B supplies of ₹38,00,000 and B2C supplies of ₹14,00,000. It wants to pass on ITC to its B2B buyers immediately in April 2025. Later, for the July–September 2025 quarter, Bright Traders filed GSTR-1 on 12th October 2025, but on 15th October 2025 (before filing GSTR-3B), it noticed it missed reporting one B2B invoice of ₹2,50,000 pertaining to September 2025.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_EASY_1",
+        "chapter_name": "Returns",
+        "question": "What is the due window and monetary limit for Bright Traders to use the Invoice Furnishing Facility (IFF) for April 2025?",
+        "options": [
+          "1st to 11th May 2025, up to ₹50 lakh per month for B2B and B2C supplies",
+          "1st to 13th May 2025, up to a cumulative value of ₹50 lakh for B2B supplies only",
+          "1st to 20th May 2025, up to ₹1.5 crore for B2B supplies",
+          "14th to 25th May 2025, unlimited value"
+        ],
+        "answer": 1,
+        "explanation": "IFF is an optional facility for QRMP taxpayers for the first 2 months of a quarter, available from the 1st to the 13th of the succeeding month, up to a cumulative value of ₹50 lakh in each of the first 2 months, covering B2B outward taxable supplies (and related CDNs)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_EASY_2",
+        "chapter_name": "Returns",
+        "question": "Can Bright Traders report its April 2025 B2C supplies of ₹14,00,000 in the IFF?",
+        "options": [
+          "Yes, because total supplies (₹38L + ₹14L = ₹52L) can be split",
+          "Yes, B2C supplies up to ₹50 lakh are allowed in IFF",
+          "No, IFF allows only B2B outward supplies; B2C supplies must be reported in quarterly GSTR-1",
+          "No, unless B2C invoices exceed ₹1,00,000 each"
+        ],
+        "answer": 2,
+        "explanation": "Only B2B outward supplies (inter-State and intra-State) and debit/credit notes for such invoices can be furnished in IFF. B2C supplies cannot be furnished in IFF and are reported in the quarterly GSTR-1."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_EASY_3",
+        "chapter_name": "Returns",
+        "question": "Since Bright Traders already filed Q2 GSTR-1 on 12th October 2025, how can it add the missed September 2025 B2B invoice of ₹2,50,000 for the same tax period before filing GSTR-3B?",
+        "options": [
+          "It cannot add it in the same period; it must wait for Q3 GSTR-1",
+          "It can furnish Form GSTR-1A after filing GSTR-1 and before filing GSTR-3B for Q2",
+          "It must apply to the proper officer to revise GSTR-1",
+          "It can directly add the tax in GSTR-3B without any outward supply statement"
+        ],
+        "answer": 1,
+        "explanation": "Form GSTR-1A is an optional facility enabling a taxpayer to add missed records or amend records already reported in GSTR-1 for the same tax period, after furnishing GSTR-1 and before filing GSTR-3B for that period."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_EASY_4",
+        "chapter_name": "Returns",
+        "question": "What is the due date for Bright Traders to furnish its quarterly Form GSTR-1 for the July–September 2025 quarter?",
+        "options": [
+          "11th October 2025",
+          "13th October 2025",
+          "22nd October 2025",
+          "24th October 2025"
+        ],
+        "answer": 1,
+        "explanation": "For registered persons opting for the QRMP scheme, the due date for furnishing quarterly Form GSTR-1 is the 13th day of the month succeeding the quarter (13th October 2025)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_EASY_5",
+        "chapter_name": "Returns",
+        "question": "Under Section 37(5), what is the maximum time limit beyond which a registered person is not allowed to furnish details of outward supplies in GSTR-1 for a tax period?",
+        "options": [
+          "1 year from the due date of furnishing GSTR-1",
+          "2 years from the due date of furnishing GSTR-1",
+          "3 years from the due date of furnishing GSTR-1",
+          "5 years from the end of the financial year"
+        ],
+        "answer": 2,
+        "explanation": "Under Section 37(5), a registered person shall not be allowed to furnish details of outward supplies for a tax period after the expiry of a period of 3 years from the due date of furnishing the said details."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S3_EASY",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Section 38 & Rule 60 — Form GSTR-2B Generation, Structure & Credit Restrictions",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Crest Electronics</strong>, a regular monthly taxpayer in Delhi, is reconciling its Input Tax Credit (ITC) for November 2025. It receives inward supplies from multiple vendors: (a) <strong>Vendor P</strong>, who filed GSTR-1 on 11th December 2025; (b) <strong>Vendor Q</strong>, who filed GSTR-1 on 13th December 2025; (c) <strong>Vendor R</strong>, a newly registered supplier who obtained registration 15 days ago and uploaded an invoice in GSTR-1; and (d) <strong>Vendor S</strong>, who has defaulted in filing GSTR-3B for two consecutive tax periods.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_EASY_1",
+        "chapter_name": "Returns",
+        "question": "What is the nature of Form GSTR-2B under Section 38 read with Rule 60?",
+        "options": [
+          "A return to be filed by the recipient by the 14th of every month",
+          "An auto-generated static statement containing details of ITC available and ITC not available",
+          "A dynamic statement that updates continuously whenever a supplier files GSTR-1",
+          "A statement only for imports and reverse charge supplies"
+        ],
+        "answer": 1,
+        "explanation": "Form GSTR-2B is an auto-generated static statement made available to the recipient electronically each month under Section 38 and Rule 60, divided into Part A (ITC available) and Part B (ITC not available)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_EASY_2",
+        "chapter_name": "Returns",
+        "question": "When is Form GSTR-2B for November 2025 generated and made available to Crest Electronics?",
+        "options": [
+          "11th December 2025",
+          "13th December 2025",
+          "14th December 2025",
+          "20th December 2025"
+        ],
+        "answer": 2,
+        "explanation": "Form GSTR-2B for a month is generated on the 14th day of the succeeding month (i.e., after the 13th due date of QRMP GSTR-1/IFF and ISD/NRTP returns)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_EASY_3",
+        "chapter_name": "Returns",
+        "question": "Under Section 38(2)(b), why may ITC on supplies from Vendor R (newly registered) or Vendor S (defaulted in GSTR-3B) appear in the 'ITC not available' section of GSTR-2B?",
+        "options": [
+          "Because Section 38(2)(b) restricts credit from suppliers within prescribed period of registration or those who defaulted in tax payment",
+          "Because newly registered suppliers cannot charge GST",
+          "Because GSTR-2B excludes all B2B supplies from Delhi",
+          "Because Crest Electronics has not filed GSTR-9"
+        ],
+        "answer": 0,
+        "explanation": "Section 38(2)(b) specifies categories of suppliers whose supplies are marked as ITC not available in GSTR-2B, including newly registered suppliers within a prescribed period, suppliers who defaulted in payment of tax for a prescribed period, suppliers whose GSTR-1 tax exceeds GSTR-3B tax by a prescribed limit, and suppliers availing excess ITC over GSTR-2B."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_EASY_4",
+        "chapter_name": "Returns",
+        "question": "Which of the following statements is correct regarding Vendor P (filed on 11th Dec) and Vendor Q (filed on 13th Dec) for Crest Electronics' November 2025 GSTR-2B?",
+        "options": [
+          "Only Vendor P's invoice will appear in Nov 2025 GSTR-2B; Vendor Q's will appear in Dec 2025",
+          "Both Vendor P and Vendor Q's invoices will appear in Nov 2025 GSTR-2B (assuming Vendor Q is under QRMP/IFF)",
+          "Neither will appear until GSTR-3B is filed by them",
+          "Both will appear in GSTR-2A only, not GSTR-2B"
+        ],
+        "answer": 1,
+        "explanation": "The cut-off for November 2025 GSTR-2B (generated on 14th Dec) includes GSTR-1 filed up to 11th Dec (monthly) and IFF/GSTR-1/GSTR-5/GSTR-6 filed up to 13th Dec. Thus both Vendor P and Vendor Q (if QRMP) are captured in Nov 2025 GSTR-2B."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_EASY_5",
+        "chapter_name": "Returns",
+        "question": "Under which section and rule is Form GSTR-2A generated as a dynamic facility?",
+        "options": [
+          "Rule 60(1) — dynamic read-only statement updated as and when suppliers file GSTR-1/IFF/5/6/7/8",
+          "Section 44 — Annual Statement",
+          "Rule 67A — SMS facility",
+          "Section 45 — Final Return"
+        ],
+        "answer": 0,
+        "explanation": "Form GSTR-2A is a system-generated dynamic statement under Rule 60(1) that updates in real time as suppliers furnish or amend their statements (GSTR-1, IFF, GSTR-5, GSTR-6, GSTR-7, GSTR-8)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S4_EASY",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Section 39(1) & Rule 61A — GSTR-3B Due Dates & QRMP Eligibility/Opt-in",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Delta Solutions Pvt. Ltd.</strong> is registered in Maharashtra with an aggregate annual turnover (AATO) of ₹4.20 crore in FY 2024-25. It wants to opt for the QRMP (Quarterly Return Monthly Payment) scheme for Q1 (April–June 2025) of FY 2025-26. Its branch in Assam (same PAN, AATO included in ₹4.20 crore) has a separate GSTIN. Meanwhile, <strong>Omega Corp</strong> in Gujarat has an AATO of ₹6.50 crore in FY 2024-25.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_EASY_1",
+        "chapter_name": "Returns",
+        "question": "Is Delta Solutions Pvt. Ltd. eligible to opt for the QRMP scheme for FY 2025-26?",
+        "options": [
+          "No, because AATO exceeds ₹1.5 crore",
+          "Yes, because its AATO in the preceding FY 2024-25 does not exceed ₹5 crore",
+          "Yes, only if turnover is below ₹2 crore",
+          "No, because it has registrations in two States"
+        ],
+        "answer": 1,
+        "explanation": "A registered person having an aggregate turnover of up to ₹5 crore in the preceding financial year is eligible to opt for the QRMP scheme (subject to having filed the last due GSTR-3B)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_EASY_2",
+        "chapter_name": "Returns",
+        "question": "If Delta Solutions Pvt. Ltd. opts for QRMP for Maharashtra, must it necessarily opt for QRMP for its Assam GSTIN as well?",
+        "options": [
+          "Yes, QRMP must be opted for all GSTINs under the same PAN",
+          "No, QRMP is GSTIN-wise; the option can be exercised distinctly for each GSTIN",
+          "Yes, unless Assam turnover is Nil",
+          "Only if both States fall under the 22nd due-date category"
+        ],
+        "answer": 1,
+        "explanation": "The option to avail the QRMP scheme is GSTIN-wise; different GSTINs on the same PAN can independently opt in or opt out of QRMP."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_EASY_3",
+        "chapter_name": "Returns",
+        "question": "Within what window can Delta Solutions Pvt. Ltd. exercise the option for QRMP for Q1 (April–June 2025)?",
+        "options": [
+          "1st April 2025 to 30th April 2025 only",
+          "1st February 2025 to 30th April 2025",
+          "1st March 2025 to 31st March 2025 only",
+          "1st January 2025 to 31st March 2025"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 61A, a registered person can opt in or opt out of QRMP for a quarter from the 1st day of the 2nd month of the preceding quarter until the last day of the 1st month of the quarter for which the option is exercised (i.e., 1st Feb to 30th April 2025 for Q1)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_EASY_4",
+        "chapter_name": "Returns",
+        "question": "What are the due dates for filing quarterly GSTR-3B for Q1 (April–June 2025) for Maharashtra and Assam GSTINs if both opt for QRMP?",
+        "options": [
+          "20th July 2025 for both",
+          "22nd July 2025 for Maharashtra and 24th July 2025 for Assam",
+          "24th July 2025 for Maharashtra and 22nd July 2025 for Assam",
+          "25th July 2025 for both"
+        ],
+        "answer": 1,
+        "explanation": "Under QRMP, Maharashtra falls in the Category X States/UTs where GSTR-3B is due on the 22nd day of the month succeeding the quarter (22nd July 2025), whereas Assam falls in Category Y States/UTs where GSTR-3B is due on the 24th day (24th July 2025)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_EASY_5",
+        "chapter_name": "Returns",
+        "question": "What is the due date for Omega Corp (AATO ₹6.50 crore, monthly filer) to file Form GSTR-3B for April 2025?",
+        "options": [
+          "11th May 2025",
+          "13th May 2025",
+          "20th May 2025",
+          "22nd May 2025"
+        ],
+        "answer": 2,
+        "explanation": "Monthly filers (not under QRMP) must file Form GSTR-3B on or before the 20th day of the month succeeding the tax period (20th May 2025)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S5_EASY",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Special Returns — Composition (GSTR-4/CMP-08), NRTP (GSTR-5) & OIDAR (GSTR-5A)",
+    "difficulty": "easy",
+    "caseText": "<p>Consider three distinct taxpayers for FY 2025-26: (1) <strong>M/s Sunrise Traders</strong>, a composition taxpayer under Section 10; (2) <strong>Mr. John</strong>, a Non-Resident Taxable Person (NRTP) from the UK who obtained GST registration in Mumbai valid from 5th October 2025 to 25th October 2025; and (3) <strong>CloudStream Inc.</strong>, an OIDAR service provider located in the USA supplying online services to non-taxable online recipients (NTOR) in India.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_EASY_1",
+        "chapter_name": "Returns",
+        "question": "Which statement and return must M/s Sunrise Traders (composition taxpayer) furnish, and by when?",
+        "options": [
+          "Monthly GSTR-3B by 20th and annual GSTR-9 by 31st December",
+          "Quarterly Form GST CMP-08 by 18th of succeeding month and Annual Form GSTR-4 by 30th June following the FY",
+          "Quarterly Form GST CMP-08 by 20th of succeeding month and Annual Form GSTR-4 by 30th April following the FY",
+          "Only Annual Form GSTR-4 by 31st December following the FY"
+        ],
+        "answer": 1,
+        "explanation": "A composition taxpayer furnishes a quarterly statement-cum-challan in Form GST CMP-08 by the 18th day of the month succeeding the quarter, and an annual return in Form GSTR-4 by the 30th day of June following the end of the financial year."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_EASY_2",
+        "chapter_name": "Returns",
+        "question": "Which return must Mr. John (NRTP) furnish, and what is the due date for October 2025?",
+        "options": [
+          "Form GSTR-5, by 13th November 2025 or within 7 days after expiry of registration (1st November 2025), whichever is earlier",
+          "Form GSTR-5, by 20th November 2025",
+          "Form GSTR-3B, by 20th November 2025",
+          "Form GSTR-5A, by 20th November 2025"
+        ],
+        "answer": 0,
+        "explanation": "Under Section 39(5) read with Rule 63, an NRTP must furnish Form GSTR-5 within 13 days after the end of a calendar month or within 7 days after the last day of the period of registration, whichever is earlier. Since registration expired on 25th Oct, 7 days = 1st Nov 2025, which is earlier than 13th Nov 2025."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_EASY_3",
+        "chapter_name": "Returns",
+        "question": "Which return must CloudStream Inc. (OIDAR supplier located outside India) furnish, and by what due date?",
+        "options": [
+          "Form GSTR-1 by 11th of succeeding month",
+          "Form GSTR-5 by 13th of succeeding month",
+          "Form GSTR-5A by 20th of succeeding month",
+          "Form GSTR-3B by 20th of succeeding month"
+        ],
+        "answer": 2,
+        "explanation": "Under Rule 64, every registered person providing OIDAR services from a place outside India to a non-taxable online recipient (or providing online money gaming from outside India to a person in India) must furnish Form GSTR-5A on or before the 20th day of the month succeeding the calendar month."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_EASY_4",
+        "chapter_name": "Returns",
+        "question": "Can CloudStream Inc. claim Input Tax Credit in Form GSTR-5A?",
+        "options": [
+          "Yes, up to 100% of IGST paid on inputs",
+          "No, OIDAR suppliers outside India cannot avail ITC on inward supplies",
+          "Yes, if reflected in GSTR-2B",
+          "Only on capital goods"
+        ],
+        "answer": 1,
+        "explanation": "A supplier of OIDAR services located in a non-taxable territory is not entitled to take Input Tax Credit in India and discharges tax liability in cash through Form GSTR-5A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_EASY_5",
+        "chapter_name": "Returns",
+        "question": "Is Mr. John (NRTP) required to file an Annual Return in Form GSTR-9?",
+        "options": [
+          "Yes, if turnover exceeds ₹2 crore",
+          "No, NRTPs are specifically excluded from filing Annual Return under Section 44",
+          "Yes, within 3 months of leaving India",
+          "Only if he has B2B supplies"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 44, Input Service Distributors, persons paying tax under Section 51 (TDS) or Section 52 (TCS), Casual Taxable Persons, and Non-Resident Taxable Persons are excluded from filing the Annual Return."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S6_EASY",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "ISD (GSTR-6), TDS (GSTR-7/7A), TCS (GSTR-8) & 3-Year Time Limits",
+    "difficulty": "easy",
+    "caseText": "<p>Three specialized entities are registered under GST for November 2025: (a) <strong>HeadOffice ISD</strong>, an Input Service Distributor distributing common input service credit of ₹6,00,000 to its three manufacturing units; (b) <strong>State PWD Dept.</strong>, a Government department deducting TDS under Section 51 on works contracts; and (c) <strong>ShopKart Pvt. Ltd.</strong>, an e-commerce operator collecting TCS under Section 52.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_EASY_1",
+        "chapter_name": "Returns",
+        "question": "What is the due date for HeadOffice ISD to furnish Form GSTR-6 for November 2025?",
+        "options": [
+          "10th December 2025",
+          "11th December 2025",
+          "13th December 2025",
+          "20th December 2025"
+        ],
+        "answer": 2,
+        "explanation": "Under Section 39(4) read with Rule 65, every Input Service Distributor must furnish a return in Form GSTR-6 on or before the 13th day of the month succeeding the calendar month."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_EASY_2",
+        "chapter_name": "Returns",
+        "question": "What is the due date for State PWD Dept. to furnish Form GSTR-7 for November 2025, and in which form is the TDS certificate made available to the deductee?",
+        "options": [
+          "10th December 2025; Form GSTR-7A",
+          "13th December 2025; Form GSTR-7A",
+          "10th December 2025; Form GSTR-2B",
+          "20th December 2025; Form GSTR-7B"
+        ],
+        "answer": 0,
+        "explanation": "Under Section 39(3) read with Rule 66, a TDS deductor must furnish Form GSTR-7 by the 10th day of the succeeding month, and the TDS certificate in Form GSTR-7A is made available electronically to the deductee on the common portal."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_EASY_3",
+        "chapter_name": "Returns",
+        "question": "Which statement must ShopKart Pvt. Ltd. (ECO) furnish under Section 52(4) for November 2025, and by what date?",
+        "options": [
+          "Form GSTR-8 by 10th December 2025",
+          "Form GSTR-8 by 13th December 2025",
+          "Form GSTR-6 by 10th December 2025",
+          "Form GSTR-9B by 20th December 2025"
+        ],
+        "answer": 0,
+        "explanation": "Under Section 52(4) read with Rule 67, an electronic commerce operator collecting TCS must furnish a monthly statement in Form GSTR-8 on or before the 10th day of the month succeeding the calendar month."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_EASY_4",
+        "chapter_name": "Returns",
+        "question": "Can HeadOffice ISD distribute credit through Form GSTR-6 even if the month has Nil inward supplies to distribute?",
+        "options": [
+          "No, GSTR-6 is not required for Nil months",
+          "Yes, GSTR-6 must be filed for every calendar month, even if Nil",
+          "Only quarterly filing is required for Nil months",
+          "Only if turnover exceeds ₹2 crore"
+        ],
+        "answer": 1,
+        "explanation": "Every ISD is required to furnish Form GSTR-6 for every calendar month, even if it is a Nil return."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_EASY_5",
+        "chapter_name": "Returns",
+        "question": "What is the maximum time limit under Section 39(11) and Section 52(15) to furnish Form GSTR-3B/4/5/6/7 and Form GSTR-8 respectively?",
+        "options": [
+          "1 year from the due date",
+          "2 years from the due date",
+          "3 years from the due date",
+          "No time limit applies"
+        ],
+        "answer": 2,
+        "explanation": "Under Section 39(11) (for returns u/s 39) and Section 52(15) (for TCS statement in GSTR-8), a registered person/ECO is not allowed to furnish the return/statement after the expiry of 3 years from the due date of furnishing it."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S7_EASY",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "First Return (Sec 40), Final Return (Sec 45 - GSTR-10) & UIN Return (GSTR-11)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Nova Enterprises</strong> crossed the threshold turnover for registration on 10th July 2025, applied for registration within 30 days on 25th July 2025, and was granted registration on 2nd August 2025. Separately, <strong>Starlight Traders</strong> opted for cancellation of its GST registration; the effective date of cancellation was 30th September 2025, and the cancellation order was passed on 18th October 2025. Meanwhile, the <strong>Embassy of Freedonia</strong> holds a Unique Identity Number (UIN) in India.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_EASY_1",
+        "chapter_name": "Returns",
+        "question": "Under Section 40 (First Return), which period's outward supplies must Nova Enterprises declare in its first return after grant of registration?",
+        "options": [
+          "Only from 2nd August 2025 onwards",
+          "From 10th July 2025 (date on which it became liable to registration) till 2nd August 2025 (date of grant of registration)",
+          "From 25th July 2025 till 31st August 2025",
+          "From 1st April 2025 till 2nd August 2025"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 40, every registered person who has made outward supplies in the period between the date on which he became liable to registration till the date on which registration has been granted shall declare the same in the first return furnished by him after grant of registration."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_EASY_2",
+        "chapter_name": "Returns",
+        "question": "Which return must Starlight Traders file upon cancellation of registration under Section 45, and what is the due date?",
+        "options": [
+          "Form GSTR-10, within 3 months from 30th September 2025 (effective date)",
+          "Form GSTR-10, within 3 months from 18th October 2025 (date of order of cancellation), i.e., by 18th January 2026",
+          "Form GSTR-9, by 31st December 2026",
+          "Form GSTR-11, within 1 month of cancellation"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 45 read with Rule 81, a Final Return in Form GSTR-10 must be furnished within 3 months of the date of cancellation or date of order of cancellation, whichever is later. Since 18th Oct 2025 is later than 30th Sep 2025, due date is within 3 months from 18th Oct 2025."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_EASY_3",
+        "chapter_name": "Returns",
+        "question": "Which of the following persons is NOT required to file Final Return in Form GSTR-10 on cancellation?",
+        "options": [
+          "A regular taxpayer whose registration is cancelled",
+          "A composition taxpayer whose registration is cancelled",
+          "An Input Service Distributor (ISD) or Non-Resident Taxable Person (NRTP)",
+          "A voluntary registrant whose registration is cancelled"
+        ],
+        "answer": 2,
+        "explanation": "Section 45 requires every registered person required to furnish a return under Section 39(1) (regular) or composition, etc., whose registration has been cancelled, to file GSTR-10, excluding ISD, NRTP, TDS deductors, TCS collectors, and composition/OIDAR? Note: Section 45 specifically applies to every registered person who is required to furnish a return under section 39(1) — thus excluding ISD, NRTP, composition, TDS, TCS."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_EASY_4",
+        "chapter_name": "Returns",
+        "question": "Which statement must the Embassy of Freedonia (UIN holder) furnish to claim refund of taxes paid on inward supplies under Rule 82?",
+        "options": [
+          "Form GSTR-1",
+          "Form GSTR-3B",
+          "Form GSTR-11",
+          "Form GSTR-10"
+        ],
+        "answer": 2,
+        "explanation": "Under Rule 82, a person having a Unique Identity Number (UIN) and claiming refund of taxes paid on inward supplies must furnish the details of such supplies in Form GSTR-11."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_EASY_5",
+        "chapter_name": "Returns",
+        "question": "Can a UIN holder report outward supplies in Form GSTR-11?",
+        "options": [
+          "Yes, all outward and inward supplies",
+          "No, Form GSTR-11 is meant for furnishing details of inward supplies received by a UIN holder for claiming refund",
+          "Yes, only zero-rated outward supplies",
+          "Only if turnover exceeds ₹20 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Form GSTR-11 is used by UIN holders exclusively to furnish details of inward supplies of goods or services received by them for the purpose of claiming refund of tax paid."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S8_EASY",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Annual Return (Sec 44), Notice (Sec 46), Late Fee (Sec 47) & GSTP (Sec 48)",
+    "difficulty": "easy",
+    "caseText": "<p><strong>Zenith Pharma Pvt. Ltd.</strong> has an aggregate turnover of ₹7.50 crore in FY 2024-25. Its associate, <strong>Zenith Retail</strong>, has an aggregate turnover of ₹1.60 crore in FY 2024-25. <strong>Zenith Retail</strong> failed to file its monthly GSTR-3B for August 2025 (with Nil tax liability and Nil outward supplies) on time, and received a notice under Section 46. Both entities engage <strong>Mr. Arvind</strong>, an enrolled GST Practitioner (GSTP), to prepare and file their returns.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_EASY_1",
+        "chapter_name": "Returns",
+        "question": "What are the Annual Return and Reconciliation Statement requirements for Zenith Pharma Pvt. Ltd. (AATO ₹7.50 crore) for FY 2024-25?",
+        "options": [
+          "Form GSTR-9 only",
+          "Form GSTR-9 and self-certified Form GSTR-9C by 31st December 2025",
+          "Form GSTR-9 and CA-audited Form GSTR-9C by 31st December 2025",
+          "Exempt from both GSTR-9 and GSTR-9C"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 44 read with Rule 80, registered persons with AATO > ₹5 crore must furnish Annual Return in Form GSTR-9 along with a self-certified reconciliation statement in Form GSTR-9C on or before 31st December following the end of the FY."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_EASY_2",
+        "chapter_name": "Returns",
+        "question": "Is Zenith Retail (AATO ₹1.60 crore) mandatorily required to file Form GSTR-9 for FY 2024-25?",
+        "options": [
+          "Yes, mandatory for all regular taxpayers",
+          "No, registered persons with AATO up to ₹2 crore are exempted from filing GSTR-9",
+          "Yes, only if it made inter-State supplies",
+          "No, unless it opted for QRMP"
+        ],
+        "answer": 1,
+        "explanation": "As per notification issued under Section 44, registered persons whose aggregate turnover in a financial year is up to ₹2 crore are exempted from filing the Annual Return (Form GSTR-9)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_EASY_3",
+        "chapter_name": "Returns",
+        "question": "How many days' time is given in a notice issued under Section 46 to a return defaulter like Zenith Retail to furnish the return?",
+        "options": [
+          "7 days",
+          "15 days",
+          "30 days",
+          "45 days"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 46, where a registered person fails to furnish a return under Section 39, 44, or 45, a notice (in Form GSTR-3A) is issued requiring him to furnish such return within 15 days."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_EASY_4",
+        "chapter_name": "Returns",
+        "question": "If Zenith Retail files its Nil GSTR-3B for August 2025 after a delay of 10 days, what is the late fee under Section 47 (considering rationalised caps)?",
+        "options": [
+          "₹2,000 (₹100 + ₹100 per day × 10)",
+          "₹500 (₹25 + ₹25 per day × 10)",
+          "₹200 (₹10 + ₹10 per day × 10)",
+          "₹1,000 (₹50 + ₹50 per day × 10)"
+        ],
+        "answer": 2,
+        "explanation": "For a Nil GSTR-3B (where total tax payable is Nil), the rationalised late fee is ₹20 per day (₹10 CGST + ₹10 SGST) subject to a maximum cap of ₹500 (₹250 CGST + ₹250 SGST). For 10 days = ₹200."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_EASY_5",
+        "chapter_name": "Returns",
+        "question": "When Mr. Arvind (GSTP) prepares and submits a return on behalf of Zenith Pharma, who bears the ultimate legal responsibility for the correctness of particulars?",
+        "options": [
+          "Mr. Arvind (the GSTP) alone",
+          "Both GSTP and taxpayer equally",
+          "Zenith Pharma (the registered person), and failure to respond to confirmation is deemed confirmation",
+          "GSTN common portal"
+        ],
+        "answer": 2,
+        "explanation": "Under Section 48, the responsibility for the correctness of any particulars furnished in the return or other details filed by the GSTP continues to rest with the registered person on whose behalf such details are furnished. Failure to respond to confirmation request is treated as deemed confirmation."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S1_MEDIUM",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "GSTR-1 Rectification (GSTR-1A vs Subsequent GSTR-1) & HSN Code Reporting",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Kaveri Textiles Ltd.</strong> (AATO in FY 2024-25: ₹4.80 crore; monthly filer in FY 2025-26) filed Form GSTR-1 for May 2025 on 11th June 2025. On 15th June 2025 (before filing May 2025 GSTR-3B), it noticed two errors in May 2025 GSTR-1: (a) Invoice #105 of ₹2,00,000 was wrongly entered with recipient's wrong GSTIN; and (b) an invoice from March 2025 (FY 2024-25) had a wrong taxable value. Meanwhile, <strong>Narmada Exports Ltd.</strong> (AATO in FY 2024-25: ₹12 crore) is preparing its HSN summary in GSTR-1 for both B2B and B2C supplies.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_MEDIUM_1",
+        "chapter_name": "Returns",
+        "question": "How can Kaveri Textiles Ltd. rectify Invoice #105 (pertaining to May 2025) before filing May 2025 GSTR-3B?",
+        "options": [
+          "By filing Form GSTR-1A for May 2025 before filing May 2025 GSTR-3B",
+          "Only by waiting for June 2025 GSTR-1 Amendment Table",
+          "By revising May 2025 GSTR-1 directly",
+          "By editing GSTR-3B Table 3.1 directly without touching GSTR-1"
+        ],
+        "answer": 0,
+        "explanation": "Form GSTR-1A allows a taxpayer to amend records already reported in GSTR-1 of the same tax period (May 2025) after filing GSTR-1 and before filing GSTR-3B for May 2025."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_MEDIUM_2",
+        "chapter_name": "Returns",
+        "question": "How can Kaveri Textiles Ltd. rectify the March 2025 (FY 2024-25) invoice error, and by what outer time limit?",
+        "options": [
+          "Via GSTR-1A of May 2025; no outer time limit",
+          "Via Amendment Tables in subsequent GSTR-1 (e.g., May/June 2025), latest by 30th November 2025 or actual date of filing Annual Return for FY 2024-25, whichever is earlier",
+          "Via Amendment Tables, latest by 31st December 2025",
+          "Only through DRC-03 without reporting in GSTR-1"
+        ],
+        "answer": 1,
+        "explanation": "Errors in GSTR-1 of a prior tax period (March 2025, FY 2024-25) are rectified via Amendment Tables in subsequent GSTR-1. Under Section 37(3), no rectification is allowed after 30th November following the end of the FY (30th Nov 2025) or the actual date of furnishing the Annual Return, whichever is earlier."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_MEDIUM_3",
+        "chapter_name": "Returns",
+        "question": "What is the minimum number of HSN digits Kaveri Textiles Ltd. (AATO ₹4.80 crore) must report in Form GSTR-1?",
+        "options": [
+          "4 digits for B2B supplies; optional for B2C supplies",
+          "6 digits for B2B supplies; 4 digits for B2C supplies",
+          "4 digits for both B2B and B2C supplies mandatorily",
+          "2 digits for both B2B and B2C supplies"
+        ],
+        "answer": 0,
+        "explanation": "For taxpayers with AATO up to ₹5 crore in the preceding FY, 4-digit HSN code is mandatory for B2B supplies and optional for B2C supplies."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_MEDIUM_4",
+        "chapter_name": "Returns",
+        "question": "What is the minimum number of HSN digits Narmada Exports Ltd. (AATO ₹12 crore) must report in Form GSTR-1?",
+        "options": [
+          "4 digits for B2B and B2C",
+          "6 digits for both B2B and B2C supplies",
+          "8 digits for all supplies",
+          "6 digits for B2B and optional for B2C"
+        ],
+        "answer": 1,
+        "explanation": "For taxpayers with AATO exceeding ₹5 crore in the preceding FY, 6-digit HSN code is mandatory for all supplies (both B2B and B2C)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_MEDIUM_5",
+        "chapter_name": "Returns",
+        "question": "Can Form GSTR-1A be filed multiple times for the same tax period before filing GSTR-3B?",
+        "options": [
+          "Yes, unlimited times before GSTR-3B is filed",
+          "No, Form GSTR-1A can be filed only once for a particular tax period",
+          "Yes, up to 3 times",
+          "Only if approved by the jurisdictional officer"
+        ],
+        "answer": 1,
+        "explanation": "Form GSTR-1A is an optional one-time amendment facility for a tax period — it can be furnished only once for a particular tax period before filing GSTR-3B for that period."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S2_MEDIUM",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Rule 59(6) — Debarring Filing of Form GSTR-1 / IFF",
+    "difficulty": "medium",
+    "caseText": "<p>Four different taxpayers attempt to file Form GSTR-1 / IFF for December 2025 on the GST portal: (1) <strong>Alpha Ltd.</strong> (monthly filer) has not filed GSTR-3B for November 2025; (2) <strong>Beta Traders</strong> (QRMP filer) has not filed GSTR-3B for July–September 2025 quarter; (3) <strong>Gamma Corp</strong> received a Rule 88C intimation for November 2025 and has neither paid the differential tax nor submitted a reply within 7 days; (4) <strong>Delta Enterprises</strong> obtained registration 40 days ago and has not yet furnished its bank account details under Rule 10A.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_MEDIUM_1",
+        "chapter_name": "Returns",
+        "question": "Can Alpha Ltd. file Form GSTR-1 for December 2025 without filing November 2025 GSTR-3B?",
+        "options": [
+          "Yes, GSTR-1 and GSTR-3B are independent",
+          "No, under Rule 59(6)(a), a monthly filer cannot furnish GSTR-1 if GSTR-3B for the preceding month has not been furnished",
+          "Yes, if it pays late fee in advance",
+          "Only if November 2025 was a Nil period"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 59(6)(a), a registered person (monthly filer) shall not be allowed to furnish Form GSTR-1 if he has not furnished the return in Form GSTR-3B for the preceding month."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_MEDIUM_2",
+        "chapter_name": "Returns",
+        "question": "Under Rule 59(6)(b), why is Beta Traders (QRMP) blocked from filing Q3 (Oct–Dec 2025) GSTR-1?",
+        "options": [
+          "Because it did not use IFF in October and November",
+          "Because it has not furnished GSTR-3B for the preceding tax period (July–September 2025 quarter)",
+          "Because its turnover exceeded ₹1.5 crore",
+          "Because it did not file GSTR-9"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 59(6)(b), a registered person opting for QRMP shall not be allowed to furnish GSTR-1 or IFF if he has not furnished GSTR-3B for the preceding tax period (preceding quarter)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_MEDIUM_3",
+        "chapter_name": "Returns",
+        "question": "How can Gamma Corp lift the Rule 59(6) restriction triggered by the Rule 88C intimation?",
+        "options": [
+          "By filing an appeal to the Appellate Authority",
+          "By either depositing the amount specified in the Rule 88C intimation or furnishing a reply explaining the reasons for any unpaid amount",
+          "By waiting for 30 days for automatic unblocking",
+          "By filing GSTR-1A"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 59(6)(d), a person to whom an intimation under Rule 88C(1) has been issued is barred from filing GSTR-1/IFF unless he deposits the amount specified in the intimation or furnishes a reply explaining reasons for the unpaid amount."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_MEDIUM_4",
+        "chapter_name": "Returns",
+        "question": "Why is Delta Enterprises blocked from furnishing Form GSTR-1/IFF under Rule 59(6)?",
+        "options": [
+          "Because newly registered taxpayers cannot file GSTR-1 for 60 days",
+          "Because it has not furnished bank account details as required under Rule 10A",
+          "Because it has not filed GSTR-4",
+          "Because it has no B2B supplies"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 59(6)(f), a registered person is not allowed to furnish GSTR-1/IFF if he has not furnished the details of the bank account as per the provisions of Rule 10A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_MEDIUM_5",
+        "chapter_name": "Returns",
+        "question": "Which other rule, besides Rule 88C, triggers a Rule 59(6) block on GSTR-1/IFF if the taxpayer neither pays the excess amount nor furnishes a reply?",
+        "options": [
+          "Rule 88D (excess ITC availed in GSTR-3B over GSTR-2B)",
+          "Rule 67A (SMS Nil filing)",
+          "Rule 82 (UIN return)",
+          "Rule 83 (GSTP enrolment)"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 59(6)(e), a registered person to whom an intimation under Rule 88D(1) (excess ITC in GSTR-3B over GSTR-2B) has been issued is barred from filing GSTR-1/IFF unless he pays the excess ITC with interest or furnishes a reply."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S3_MEDIUM",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Rule 88C — Manner of Dealing with Difference in Liability (GSTR-1 vs GSTR-3B)",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Horizon Industries</strong> filed Form GSTR-1 for October 2025 showing outward tax liability of ₹18,00,000. However, while filing Form GSTR-3B for October 2025 on 20th November 2025, it declared output tax liability of only ₹12,00,000 (shortfall of ₹6,00,000). On 25th November 2025, the system auto-generated an intimation under Rule 88C in <strong>Form GST DRC-01B</strong>.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_MEDIUM_1",
+        "chapter_name": "Returns",
+        "question": "In which form and part is the Rule 88C intimation issued to Horizon Industries?",
+        "options": [
+          "Part A of Form GST DRC-01A",
+          "Part A of Form GST DRC-01B",
+          "Part A of Form GST DRC-01C",
+          "Form GSTR-3A"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 88C(1), where tax payable as per GSTR-1/GSTR-1A/IFF exceeds tax paid in GSTR-3B by such amount and percentage as may be recommended by the Council, the taxpayer is intimated in Part A of Form GST DRC-01B."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_MEDIUM_2",
+        "chapter_name": "Returns",
+        "question": "Within how many days from receiving Form GST DRC-01B must Horizon Industries either pay the differential tax or submit an explanation?",
+        "options": [
+          "7 days",
+          "15 days",
+          "30 days",
+          "60 days"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 88C(2), the registered person must, within a period of 7 days, either pay the differential amount along with interest u/s 50 through Form GST DRC-03 or furnish an explanation in Part B of Form GST DRC-01B."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_MEDIUM_3",
+        "chapter_name": "Returns",
+        "question": "If Horizon Industries realizes that ₹4,00,000 was genuinely short-paid and ₹2,00,000 was a clerical duplication of an invoice in GSTR-1 (to be amended next month), what should it do?",
+        "options": [
+          "Pay ₹4,00,000 with interest via DRC-03, and explain the ₹2,00,000 clerical error in Part B of DRC-01B",
+          "Pay the entire ₹6,00,000 without any explanation",
+          "Ignore DRC-01B and wait for GSTR-9",
+          "File a revised GSTR-3B for October 2025"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 88C(2), the taxpayer can pay the admitted differential liability (₹4,00,000) with interest u/s 50 via DRC-03 and furnish an explanation in Part B of DRC-01B for the remaining unpaid amount (₹2,00,000 clerical error)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_MEDIUM_4",
+        "chapter_name": "Returns",
+        "question": "If Horizon Industries neither pays the ₹6,00,000 nor replies in Part B of DRC-01B within 7 days (or its explanation is not found acceptable), what recovery action can the proper officer initiate?",
+        "options": [
+          "Only issue a reminder notice u/s 46",
+          "Direct recovery of the unpaid amount under Section 79",
+          "Cancel registration immediately without SCN",
+          "Levy 100% penalty u/s 122 without recovery"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 88C(3) read with Section 75(12), if the amount remains unpaid and no satisfactory explanation is furnished within 7 days, the said amount shall be recoverable in accordance with the provisions of Section 79."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_MEDIUM_5",
+        "chapter_name": "Returns",
+        "question": "Which portal restriction immediately applies to Horizon Industries if it fails to act on Form GST DRC-01B within 7 days?",
+        "options": [
+          "It cannot generate E-way bills",
+          "It is debarred from furnishing Form GSTR-1/IFF for any subsequent tax period under Rule 59(6)",
+          "Its Electronic Cash Ledger is frozen",
+          "It cannot file Form GSTR-9"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 59(6)(d), failure to pay or reply to a Rule 88C intimation debars the taxpayer from furnishing Form GSTR-1/IFF for subsequent tax periods."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S4_MEDIUM",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Rule 88D — Manner of Dealing with Excess ITC (GSTR-3B vs GSTR-2B)",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Summit Logistics Pvt. Ltd.</strong> claimed ITC of ₹28,50,000 in its Form GSTR-3B for November 2025, whereas the ITC available in its auto-generated Form GSTR-2B for November 2025 was ₹21,00,000 (excess claim of ₹7,50,000). The GST portal issued an electronic intimation under Rule 88D in <strong>Form GST DRC-01C</strong>.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_MEDIUM_1",
+        "chapter_name": "Returns",
+        "question": "In which form and part is the intimation of excess ITC discrepancy communicated under Rule 88D(1)?",
+        "options": [
+          "Part A of Form GST DRC-01B",
+          "Part A of Form GST DRC-01C",
+          "Form GST ASMT-10",
+          "Form GSTR-3A"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 88D(1), where ITC availed in GSTR-3B exceeds ITC available in GSTR-2B by a prescribed amount and percentage, the taxpayer is intimated in Part A of Form GST DRC-01C."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_MEDIUM_2",
+        "chapter_name": "Returns",
+        "question": "What is the time limit for Summit Logistics Pvt. Ltd. to respond to Form GST DRC-01C?",
+        "options": [
+          "7 days from the date of intimation",
+          "15 days from the date of intimation",
+          "30 days from the date of intimation",
+          "Till the due date of next GSTR-3B"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 88D(2), the registered person must respond within 7 days by paying the excess ITC with interest u/s 50 via DRC-03 and/or submitting a reply in Part B of Form GST DRC-01C."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_MEDIUM_3",
+        "chapter_name": "Returns",
+        "question": "If ₹2,50,000 of the difference was due to IGST paid on import of goods (Bill of Entry) missed in GSTR-2B due to ICEGATE sync delay, and ₹5,00,000 was an inadvertent double claim, how should Summit Logistics respond?",
+        "options": [
+          "Pay ₹5,00,000 with applicable interest u/s 50 via DRC-03, and explain the ₹2,50,000 ICEGATE sync delay in Part B of DRC-01C",
+          "Explain the full ₹7,50,000 without paying anything",
+          "Pay ₹7,50,000 and claim refund later",
+          "Adjust ₹5,00,000 in next month's GSTR-3B without replying to DRC-01C"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 88D(2), the taxpayer must pay the inadmissible excess ITC (₹5,00,000) along with interest u/s 50 via Form GST DRC-03 and furnish reasons in Part B of DRC-01C for the remaining ₹2,50,000."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_MEDIUM_4",
+        "chapter_name": "Returns",
+        "question": "If Summit Logistics fails to pay or provide an acceptable reply within 7 days under Rule 88D(3), under which sections can the proper officer initiate demand proceedings?",
+        "options": [
+          "Direct recovery under Section 79 without any show cause notice",
+          "Demand and recovery proceedings under Section 73, Section 74, or Section 74A",
+          "Only cancellation of registration under Section 29",
+          "Only detention of goods under Section 129"
+        ],
+        "answer": 1,
+        "explanation": "Unlike Rule 88C (where direct recovery u/s 79 applies u/s 75(12)), under Rule 88D(3), if no satisfactory reply/payment is made, the proper officer may initiate demand proceedings under Section 73, Section 74, or Section 74A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_MEDIUM_5",
+        "chapter_name": "Returns",
+        "question": "Until Summit Logistics complies with Rule 88D(2) (pays or replies in DRC-01C), which return/statement is blocked on the portal?",
+        "options": [
+          "Form GSTR-9",
+          "Form GSTR-1 / IFF for subsequent tax periods under Rule 59(6)(e)",
+          "Form GSTR-10",
+          "Form GST CMP-08"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 59(6)(e), a registered person to whom a Rule 88D(1) intimation is issued cannot furnish GSTR-1/IFF for subsequent tax periods unless he pays the excess ITC or furnishes a reply."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S5_MEDIUM",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "QRMP Scheme — Monthly Payment via PMT-06 (Fixed Sum vs Self-Assessment) & Interest",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Vanguard Traders</strong> (registered in Tamil Nadu) opted for the QRMP scheme for Q2 (July–September 2025). In Q1 (April–June 2025), it was already filing quarterly returns and paid ₹2,00,000 in cash (after utilising ITC) for the entire Q1. For July 2025 (M1) and August 2025 (M2), it decides to use the <strong>Fixed Sum Method</strong> via Form GST PMT-06. In Q2, its actual net cash tax liability turns out to be ₹1,20,000 for July, ₹1,10,000 for August, and ₹90,000 for September (total ₹3,20,000).</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_MEDIUM_1",
+        "chapter_name": "Returns",
+        "question": "How much must Vanguard Traders deposit via Form GST PMT-06 for July 2025 and August 2025 under the Fixed Sum Method?",
+        "options": [
+          "₹70,000 for July and ₹70,000 for August (35% of ₹2,00,000 each month)",
+          "₹1,00,000 for July and ₹1,00,000 for August (50% of ₹2,00,000 each month)",
+          "₹2,00,000 for July and ₹2,00,000 for August",
+          "₹1,20,000 for July and ₹1,10,000 for August"
+        ],
+        "answer": 0,
+        "explanation": "Under the Fixed Sum Method, if the taxpayer furnished quarterly GSTR-3B in the preceding quarter, it must pay 35% of the tax paid in cash in the preceding quarter (35% of ₹2,00,000 = ₹70,000) for each of the first two months (M1 and M2)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_MEDIUM_2",
+        "chapter_name": "Returns",
+        "question": "By what due date must Vanguard Traders deposit the PMT-06 challan for July 2025 and August 2025?",
+        "options": [
+          "20th August 2025 and 20th September 2025",
+          "25th August 2025 and 25th September 2025",
+          "22nd August 2025 and 22nd September 2025",
+          "13th August 2025 and 13th September 2025"
+        ],
+        "answer": 1,
+        "explanation": "Under QRMP, monthly tax payment in Form GST PMT-06 for M1 and M2 of a quarter must be deposited on or before the 25th day of the month succeeding such month."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_MEDIUM_3",
+        "chapter_name": "Returns",
+        "question": "If Vanguard Traders pays ₹70,000 each on 25th August and 25th September 2025 under the Fixed Sum Method, and pays the balance ₹1,80,000 (₹3,20,000 − ₹1,40,000) on 22nd October 2025 while filing Q2 GSTR-3B, will any interest u/s 50 apply?",
+        "options": [
+          "Yes, interest applies on ₹50,000 for July and ₹40,000 for August",
+          "No interest is payable since the fixed 35% sum was deposited by the 25th of M1 and M2 and balance was paid by the GSTR-3B due date",
+          "Yes, 18% interest applies on the entire ₹1,80,000 from July",
+          "Yes, 24% interest applies"
+        ],
+        "answer": 1,
+        "explanation": "Under the Fixed Sum Method, no interest is payable if the 35% fixed sum is deposited in PMT-06 by the 25th of the succeeding month for M1 and M2, and the balance quarterly liability is discharged by the due date of quarterly GSTR-3B, even if actual liability for M1/M2 was higher."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_MEDIUM_4",
+        "chapter_name": "Returns",
+        "question": "Had Vanguard Traders been a monthly filer in Q1 (paying ₹90,000 in cash in June 2025), what would be its Fixed Sum PMT-06 amount for July 2025 and August 2025?",
+        "options": [
+          "35% of ₹90,000 = ₹31,500 per month",
+          "100% of tax paid in cash in the last month of the preceding quarter = ₹90,000 per month",
+          "50% of ₹90,000 = ₹45,000 per month",
+          "Fixed Sum Method is not available when transitioning from monthly to quarterly"
+        ],
+        "answer": 1,
+        "explanation": "When a taxpayer furnished monthly GSTR-3B in the preceding quarter, the Fixed Sum Method requires paying 100% of the tax paid in cash in the last month of the immediately preceding quarter (June 2025) for M1 and M2."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_MEDIUM_5",
+        "chapter_name": "Returns",
+        "question": "When is a QRMP taxpayer NOT required to deposit any amount in Form GST PMT-06 for M1 or M2?",
+        "options": [
+          "When balance in Electronic Cash Ledger and/or Electronic Credit Ledger is adequate for the tax due, or tax liability is Nil",
+          "Whenever turnover in M1 is below ₹50 lakh",
+          "Whenever the taxpayer uses IFF",
+          "Only during Q4 of the financial year"
+        ],
+        "answer": 0,
+        "explanation": "No amount is required to be deposited in PMT-06 for M1/M2 if the balance in the Electronic Cash Ledger and/or Electronic Credit Ledger is adequate for the tax due for the said month or where there is Nil tax liability."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S6_MEDIUM",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Section 39(9) Rectification Time Limit & Section 39(10) Sequential Filing",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Metro Buildcon Pvt. Ltd.</strong> filed its GSTR-3B for February 2025 (FY 2024-25) on 20th March 2025, but inadvertently omitted an RCM liability of ₹1,50,000. It filed its Annual Return (GSTR-9) for FY 2024-25 on 15th October 2025. Later, for November 2025, Metro Buildcon paid all taxes via challan on 18th December 2025, but tried to file November 2025 GSTR-3B on 20th December 2025 without having filed October 2025 GSTR-3B and November 2025 GSTR-1.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_MEDIUM_1",
+        "chapter_name": "Returns",
+        "question": "Under Section 39(9), what was the last date for Metro Buildcon Pvt. Ltd. to rectify the omission in February 2025 GSTR-3B?",
+        "options": [
+          "30th November 2025",
+          "15th October 2025 (actual date of furnishing Annual Return for FY 2024-25, being earlier than 30th November 2025)",
+          "31st December 2025",
+          "20th March 2028 (3 years)"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 39(9), rectification of any omission or incorrect particulars in GSTR-3B is allowed up to 30th November following the end of the FY or the actual date of furnishing the relevant Annual Return, whichever is earlier. Since GSTR-9 was filed on 15th Oct 2025 (earlier than 30th Nov 2025), 15th Oct 2025 was the cutoff."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_MEDIUM_2",
+        "chapter_name": "Returns",
+        "question": "Can Metro Buildcon Pvt. Ltd. file November 2025 GSTR-3B on 20th December 2025 without filing October 2025 GSTR-3B?",
+        "options": [
+          "Yes, if November tax is paid in cash",
+          "No, under Section 39(10), a registered person cannot furnish a return for a tax period if the return for any previous tax period has not been furnished",
+          "Yes, unless a notice u/s 46 is issued",
+          "Only with permission of the Commissioner"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 39(10), a registered person shall not be allowed to furnish a return for a tax period if the return for any of the previous tax periods has not been furnished by him."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_MEDIUM_3",
+        "chapter_name": "Returns",
+        "question": "Under Section 39(10), is Metro Buildcon also barred from filing November 2025 GSTR-3B if November 2025 GSTR-1 has not been furnished?",
+        "options": [
+          "No, GSTR-1 can be filed after GSTR-3B",
+          "Yes, Section 39(10) bars furnishing GSTR-3B for a tax period if GSTR-1 details for the said tax period have not been furnished",
+          "Only if turnover exceeds ₹5 crore",
+          "Only for QRMP taxpayers"
+        ],
+        "answer": 1,
+        "explanation": "Section 39(10) prohibits furnishing a return (GSTR-3B) for a tax period if the details of outward supplies under Section 37 (GSTR-1) for the said tax period have also not been furnished."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_MEDIUM_4",
+        "chapter_name": "Returns",
+        "question": "If Metro Buildcon had not filed GSTR-3B for October 2025, can it file GSTR-3B without paying the full self-assessed tax declared in the return?",
+        "options": [
+          "Yes, short-payment can be paid later via DRC-03",
+          "No, under Section 39(7), tax due as per return must be paid not later than the last date on which the return is required to be furnished; portal does not allow filing GSTR-3B without full tax offset",
+          "Yes, up to 50% tax payment is allowed",
+          "Only for composition taxpayers"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 39(7), every registered person required to furnish a return under Section 39(1) must pay the tax due as per such return not later than the due date. A GSTR-3B return cannot be validly filed on the portal without discharging the self-assessed liability."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_MEDIUM_5",
+        "chapter_name": "Returns",
+        "question": "What exception exists under Section 39(9) where rectification of a return is NOT allowed even before 30th November / Annual Return?",
+        "options": [
+          "When the mistake is clerical",
+          "Where the omission or incorrect particulars are discovered as a result of scrutiny, audit, inspection, or enforcement activity by tax authorities",
+          "When the amount is below ₹10,000",
+          "When the supplier is under QRMP"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 39(9), self-rectification is not permitted where the omission or incorrect particulars are discovered as a result of scrutiny, audit, inspection, or enforcement activity by the tax authorities."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S7_MEDIUM",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Section 44 & Rule 80 — Annual Return (GSTR-9/9C) Exemptions & 3-Year Cap",
+    "difficulty": "medium",
+    "caseText": "<p>For FY 2024-25, examine the Annual Return and Reconciliation Statement obligations of five entities: (1) <strong>Municipal Corporation of Pune</strong> (a Local Authority whose accounts are subject to audit by the Comptroller and Auditor-General of India); (2) <strong>FastShip Logistics</strong> (regular taxpayer, AATO ₹4.90 crore); (3) <strong>Grand Infra Ltd.</strong> (regular taxpayer, AATO ₹8.20 crore); (4) <strong>QuickMart</strong> (composition taxpayer, AATO ₹1.10 crore); and (5) <strong>Metro ISD</strong> (Input Service Distributor).</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_MEDIUM_1",
+        "chapter_name": "Returns",
+        "question": "Is the Municipal Corporation of Pune required to furnish Form GSTR-9 or Form GSTR-9C for FY 2024-25?",
+        "options": [
+          "Yes, GSTR-9 only",
+          "Yes, both GSTR-9 and GSTR-9C",
+          "No, any department of Central/State Government or Local Authority whose books are audited by CAG (or an auditor appointed under law) is exempt from Section 44",
+          "Exempt only from GSTR-9C, must file GSTR-9"
+        ],
+        "answer": 2,
+        "explanation": "Under the second proviso to Section 44(1), any department of the Central Government or a State Government or a Local Authority, whose books of account are subject to audit by the CAG or an auditor appointed for auditing accounts of local authorities, is not required to furnish an Annual Return or Reconciliation Statement."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_MEDIUM_2",
+        "chapter_name": "Returns",
+        "question": "What must FastShip Logistics (regular taxpayer, AATO ₹4.90 crore) file under Section 44 for FY 2024-25?",
+        "options": [
+          "Both GSTR-9 and GSTR-9C",
+          "Form GSTR-9 only (exempt from GSTR-9C since AATO ≤ ₹5 crore)",
+          "Neither GSTR-9 nor GSTR-9C",
+          "Form GSTR-9A"
+        ],
+        "answer": 1,
+        "explanation": "GSTR-9 is mandatory for regular taxpayers with AATO > ₹2 crore. Self-certified GSTR-9C is required only when AATO exceeds ₹5 crore. Thus FastShip Logistics (₹4.90 crore) files GSTR-9 only."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_MEDIUM_3",
+        "chapter_name": "Returns",
+        "question": "Who certifies Form GSTR-9C for Grand Infra Ltd. (AATO ₹8.20 crore)?",
+        "options": [
+          "Mandatorily a Chartered Accountant or Cost Accountant",
+          "Self-certified by Grand Infra Ltd. itself",
+          "A GST Practitioner only",
+          "The jurisdictional Proper Officer"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 44(1) read with Rule 80(3), Form GSTR-9C is a self-certified reconciliation statement furnished by the registered person where aggregate turnover exceeds ₹5 crore (the mandatory CA/CMA audit requirement was removed)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_MEDIUM_4",
+        "chapter_name": "Returns",
+        "question": "Which annual return is applicable to QuickMart (composition taxpayer) and Metro ISD for FY 2024-25?",
+        "options": [
+          "QuickMart: Form GSTR-4 (by 30th June 2025); Metro ISD: Exempt from Annual Return",
+          "QuickMart: Form GSTR-9A; Metro ISD: Form GSTR-9",
+          "Both are exempt from all annual filings",
+          "QuickMart: Form GSTR-9; Metro ISD: Form GSTR-6A"
+        ],
+        "answer": 0,
+        "explanation": "Composition taxpayers file annual return in Form GSTR-4 by 30th June following the FY (not GSTR-9). Input Service Distributors are excluded from Section 44 Annual Return."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_MEDIUM_5",
+        "chapter_name": "Returns",
+        "question": "Under Section 44(2), up to what maximum date can Grand Infra Ltd. furnish its Annual Return (GSTR-9) for FY 2024-25 (due date 31st December 2025)?",
+        "options": [
+          "31st December 2026 (1 year)",
+          "31st December 2027 (2 years)",
+          "31st December 2028 (3 years from due date)",
+          "No time limit for Annual Return"
+        ],
+        "answer": 2,
+        "explanation": "Under Section 44(2), a registered person shall not be allowed to furnish an Annual Return for a financial year after the expiry of 3 years from the due date of furnishing the said Annual Return (31st December 2028)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S8_MEDIUM",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Section 47 — Rationalised Late Fee Slabs Across Returns",
+    "difficulty": "medium",
+    "caseText": "<p>Compute the late fee implications for the following delayed filings (each delayed by <strong>60 days</strong>): (1) <strong>Firm A</strong> (AATO ₹1.20 crore) filed GSTR-3B with tax payable of ₹40,000; (2) <strong>Firm B</strong> (AATO ₹3.50 crore) filed GSTR-1 with outward supplies of ₹25,00,000; (3) <strong>Firm C</strong> (composition taxpayer) filed annual GSTR-4 with tax payable of ₹12,000; (4) <strong>Dept D</strong> (TDS deductor) filed GSTR-7 with TDS of ₹18,000; and (5) <strong>Firm E</strong> (AATO ₹12 crore) delayed GSTR-9 by 60 days.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_MEDIUM_1",
+        "chapter_name": "Returns",
+        "question": "What is the maximum capped late fee (CGST + SGST combined) for Firm A (AATO ₹1.20 crore, ≤ ₹1.5 crore) for its 60-day delayed GSTR-3B?",
+        "options": [
+          "₹500 (₹250 + ₹250)",
+          "₹2,000 (₹1,000 CGST + ₹1,000 SGST)",
+          "₹5,000 (₹2,500 + ₹2,500)",
+          "₹3,000 (₹50 × 60 days)"
+        ],
+        "answer": 1,
+        "explanation": "For GSTR-1/GSTR-3B with tax payable/outward supplies, where AATO in preceding FY is up to ₹1.5 crore, late fee is ₹50/day (₹25 CGST + ₹25 SGST) capped at ₹2,000 (₹1,000 CGST + ₹1,000 SGST). 60 × ₹50 = ₹3,000, capped at ₹2,000."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_MEDIUM_2",
+        "chapter_name": "Returns",
+        "question": "What is the total late fee (CGST + SGST) payable by Firm B (AATO ₹3.50 crore, between ₹1.5 crore and ₹5 crore) for its 60-day delayed GSTR-1?",
+        "options": [
+          "₹2,000",
+          "₹3,000 (₹50/day × 60 days, within the ₹5,000 cap)",
+          "₹5,000",
+          "₹10,000"
+        ],
+        "answer": 1,
+        "explanation": "For AATO > ₹1.5 crore and up to ₹5 crore, late fee is ₹50/day (₹25+₹25) capped at ₹5,000 (₹2,500+₹2,500). For 60 days, 60 × ₹50 = ₹3,000, which is below the ₹5,000 cap."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_MEDIUM_3",
+        "chapter_name": "Returns",
+        "question": "What is the maximum late fee cap (CGST + SGST) for Firm C (composition taxpayer, non-Nil GSTR-4)?",
+        "options": [
+          "₹500",
+          "₹2,000 (₹1,000 CGST + ₹1,000 SGST)",
+          "₹5,000",
+          "₹10,000"
+        ],
+        "answer": 1,
+        "explanation": "For GSTR-4 (other than Nil), the rationalised late fee is ₹50/day (₹25+₹25) capped at ₹2,000 (₹1,000 CGST + ₹1,000 SGST). For Nil GSTR-4, the cap is ₹500."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_MEDIUM_4",
+        "chapter_name": "Returns",
+        "question": "What is the total late fee (CGST + SGST) payable by Dept D for its 60-day delayed GSTR-7?",
+        "options": [
+          "₹2,000 (₹1,000 CGST + ₹1,000 SGST cap)",
+          "₹3,000 (₹50 × 60)",
+          "₹6,000 (₹100 × 60)",
+          "₹10,000"
+        ],
+        "answer": 0,
+        "explanation": "For Form GSTR-7, the rationalised late fee is ₹50 per day (₹25 CGST + ₹25 SGST) subject to a maximum cap of ₹2,000 (₹1,000 CGST + ₹1,000 SGST)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_MEDIUM_5",
+        "chapter_name": "Returns",
+        "question": "For Firm E (AATO ₹12 crore, > ₹5 crore and ≤ ₹20 crore), what is the daily rate and maximum cap of late fee for delayed GSTR-9?",
+        "options": [
+          "₹50/day (₹25+₹25) capped at 0.04% of turnover in the State/UT",
+          "₹100/day (₹50+₹50) capped at 0.04% of turnover in the State/UT (0.02% CGST + 0.02% SGST)",
+          "₹200/day (₹100+₹100) capped at 0.50% of turnover in the State/UT",
+          "₹200/day (₹100+₹100) capped at ₹10,000"
+        ],
+        "answer": 1,
+        "explanation": "Under rationalised GSTR-9 late fee for AATO > ₹5 crore up to ₹20 crore, the late fee is ₹100 per day (₹50 CGST + ₹50 SGST) subject to a maximum of 0.04% of turnover in the State/UT (0.02% CGST + 0.02% SGST). For > ₹20 crore, it is ₹200/day capped at 0.50%."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S9_MEDIUM",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Section 48 & Rules 83/83A/84 — GST Practitioner Eligibility, Activities & Misconduct",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Ms. Kavita</strong>, a Chartered Accountant holding a Certificate of Practice and an Indian citizen of sound mind, enrolled as a Goods and Services Tax Practitioner (GSTP) in Maharashtra. She wants to represent clients in Gujarat as well, and her client <strong>Orion Enterprises</strong> has authorised her on the portal to prepare GSTR-1, GSTR-3B, file LUT, and apply for cancellation of registration.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S9_MEDIUM_1",
+        "chapter_name": "Returns",
+        "question": "Must Ms. Kavita obtain a separate GSTP enrolment in Gujarat to act for clients registered in Gujarat?",
+        "options": [
+          "Yes, enrolment is State-specific",
+          "No, a GSTP enrolled in any State or Union Territory is treated as enrolled in all other States/UTs",
+          "Yes, unless she passes a State-level exam in Gujarat",
+          "Only if she files GSTR-9 for Gujarat clients"
+        ],
+        "answer": 1,
+        "explanation": "A GSTP enrolled in any State or Union Territory shall be treated as enrolled in the other States/Union Territories. She receives a separate GSTP user ID and password for portal access."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S9_MEDIUM_2",
+        "chapter_name": "Returns",
+        "question": "Which of the following activities CANNOT be performed by a GSTP on behalf of a registered person even if authorised?",
+        "options": [
+          "Furnishing details of outward supplies in GSTR-1",
+          "Making deposit for credit into Electronic Cash Ledger (PMT-06)",
+          "Filing an application for amendment or cancellation of registration on the portal",
+          "Signing an audit report under the Income-tax Act"
+        ],
+        "answer": 3,
+        "explanation": "Under Rule 83(8), a GSTP can furnish GSTR-1/3B/4/9/10, make deposits in E-Cash Ledger, file refund claims, and file applications for amendment/cancellation of registration (subject to client confirmation for refund/cancellation). Signing Income-tax audit reports is outside GSTP scope."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S9_MEDIUM_3",
+        "chapter_name": "Returns",
+        "question": "For an application for cancellation of registration prepared by Ms. Kavita on behalf of Orion Enterprises, what additional safeguard applies?",
+        "options": [
+          "No safeguard; GSTP's DSC is final",
+          "Confirmation from the registered person (Orion Enterprises) shall be sought before submission",
+          "Prior approval of the Commissioner is needed",
+          "A GSTP cannot prepare cancellation applications"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 83(8), any application for amendment or cancellation of registration or claim for refund prepared by a GSTP requires confirmation from the registered person."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S9_MEDIUM_4",
+        "chapter_name": "Returns",
+        "question": "If Orion Enterprises wishes to change its GSTP from Ms. Kavita to another GSTP, how can it do so?",
+        "options": [
+          "By applying to the Proper Officer in Form GST REG-16",
+          "By simply unselecting Ms. Kavita and choosing a new GSTP on the GST portal (withdrawing authorisation)",
+          "Only at the start of a new financial year",
+          "Only after obtaining an NOC from Ms. Kavita"
+        ],
+        "answer": 1,
+        "explanation": "A taxpayer may withdraw authorisation at any time and choose a different GSTP by simply unselecting the previous one and choosing a new GSTP on the GST portal."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S9_MEDIUM_5",
+        "chapter_name": "Returns",
+        "question": "What is the consequence if Ms. Kavita is found guilty of misconduct in connection with any GST proceedings?",
+        "options": [
+          "Only a warning letter is issued",
+          "Her enrolment as GSTP is liable to be cancelled after issuing a Show Cause Notice",
+          "Automatic imprisonment for 6 months",
+          "Her client's GST registration is automatically cancelled"
+        ],
+        "answer": 1,
+        "explanation": "If a GSTP is found guilty of misconduct, her enrolment is liable to be cancelled and a show cause notice is issued to her in the prescribed form."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S10_MEDIUM",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Sections 150 & 123 — Information Return, Defective Return & Penalty",
+    "difficulty": "medium",
+    "caseText": "<p><strong>Metro Power Distribution Co.</strong> (an electricity distribution licensee under the Electricity Act, 2003) and <strong>National Trust Bank</strong> (a banking company u/s 45A(a) of the RBI Act, 1934) are required to furnish an Information Return under Section 150. Metro Power furnished its Information Return, which the Commissioner found to be defective and intimated the defect on 1st August 2025. Meanwhile, National Trust Bank failed to furnish its Information Return within the specified time, and the authority served a notice under Section 150(3) on 10th August 2025 requiring it to furnish the return within 60 days.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S10_MEDIUM_1",
+        "chapter_name": "Returns",
+        "question": "Within what period must Metro Power Distribution Co. rectify the defect intimated in its Information Return under Section 150(2)?",
+        "options": [
+          "15 days from intimation",
+          "30 days from the date of intimation (or such further period as allowed on application)",
+          "60 days from intimation",
+          "90 days from intimation"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 150(2), the person must be given an opportunity of rectifying the defect within 30 days from the date of intimation or within such further period as the authority may allow on application."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S10_MEDIUM_2",
+        "chapter_name": "Returns",
+        "question": "What happens if Metro Power fails to rectify the defect within 30 days (and no extension is granted)?",
+        "options": [
+          "The return is accepted as partially valid",
+          "The Information Return shall be treated as NOT furnished and the provisions of the Act shall apply",
+          "A flat fine of ₹1,000 is levied and return is closed",
+          "The electricity license is suspended"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Section 150(2), if the defect is not rectified within 30 days or the further period allowed, such Information Return shall be treated as not furnished."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S10_MEDIUM_3",
+        "chapter_name": "Returns",
+        "question": "What is the maximum period that an authority can specify in a notice under Section 150(3) for furnishing the Information Return?",
+        "options": [
+          "30 days from service of notice",
+          "60 days from service of notice",
+          "Not exceeding 90 days from the date of service of notice",
+          "180 days from service of notice"
+        ],
+        "answer": 2,
+        "explanation": "Under Section 150(3), where a person fails to furnish the Information Return within the specified time, the authority may serve a notice requiring furnishing of such return within a period not exceeding 90 days from the date of service of the notice."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S10_MEDIUM_4",
+        "chapter_name": "Returns",
+        "question": "If National Trust Bank fails to furnish the return within the 60-day notice period and delays by another 75 days, what penalty can the proper officer direct under Section 123?",
+        "options": [
+          "₹7,500 (₹100/day × 75 days)",
+          "₹5,000 (₹100/day subject to maximum of ₹5,000, i.e., ₹2,500 CGST + ₹2,500 SGST)",
+          "₹10,000",
+          "₹25,000"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 123, failure to furnish Information Return within the notice period u/s 150(3) attracts a penalty of ₹100 per day (₹50 CGST + ₹50 SGST) during which failure continues, subject to a maximum of ₹5,000 (₹2,500 CGST + ₹2,500 SGST). For 75 days, 75 × ₹100 = ₹7,500, capped at ₹5,000."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S10_MEDIUM_5",
+        "chapter_name": "Returns",
+        "question": "Which of the following is NOT among the persons/authorities specified to furnish Information Return under Section 150(1)?",
+        "options": [
+          "Registrar of Companies (ROC) and Registrar/Sub-Registrar under Registration Act, 1908",
+          "Recognised Stock Exchange and Depository",
+          "Officer of the Reserve Bank of India and GSTN",
+          "An unregistered consumer purchasing goods for personal consumption"
+        ],
+        "answer": 3,
+        "explanation": "Section 150(1) lists authorities/persons maintaining records (taxable person, VAT/excise/customs/income-tax authorities, banks, electricity boards, registrars, ROC, stock exchanges, depositories, RBI, GSTN, UIN holders, etc.), not unregistered end consumers."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S1_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "GSTR-1, IFF, GSTR-1A & GSTR-2B Cutoff Interplay",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Apex Components Ltd.</strong> (monthly filer in Maharashtra) purchased components from two suppliers in October 2025: (i) <strong>Supplier A</strong> (QRMP filer) uploaded Invoice #11 (tax ₹1,80,000) in IFF on 13th November 2025; (ii) <strong>Supplier B</strong> (monthly filer) filed GSTR-1 on 11th November 2025 omitting Invoice #22 (tax ₹2,40,000), and subsequently added Invoice #22 via <strong>Form GSTR-1A</strong> on 16th November 2025 before filing its October 2025 GSTR-3B on 19th November 2025. Apex Components Ltd. is reviewing its October 2025 Form GSTR-2B generated on 14th November 2025.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_HARD_1",
+        "chapter_name": "Returns",
+        "question": "Which of the two invoices will be reflected in Apex Components Ltd.'s Form GSTR-2B for October 2025 (generated on 14th November 2025)?",
+        "options": [
+          "Both Invoice #11 and Invoice #22",
+          "Only Invoice #11; Invoice #22 (added via GSTR-1A on 16th Nov) will reflect in November 2025 GSTR-2B",
+          "Only Invoice #22; Invoice #11 will reflect in December 2025 GSTR-2B",
+          "Neither invoice, because GSTR-1A overrides October GSTR-2B"
+        ],
+        "answer": 1,
+        "explanation": "October 2025 GSTR-2B (generated on 14th Nov) captures IFF/GSTR-1 filed up to 13th Nov (hence Invoice #11 is included). Invoice #22 was added via GSTR-1A on 16th Nov (after the 14th Nov generation of Oct GSTR-2B), so it will be reflected in Apex Components Ltd.'s November 2025 GSTR-2B (generated on 14th Dec)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_HARD_2",
+        "chapter_name": "Returns",
+        "question": "When can Apex Components Ltd. avail ITC of ₹2,40,000 on Invoice #22 without triggering a Rule 88D mismatch?",
+        "options": [
+          "In October 2025 GSTR-3B, since Supplier B paid the tax in Oct 2025 GSTR-3B",
+          "In November 2025 GSTR-3B (when it appears in November 2025 GSTR-2B), subject to Section 16 conditions",
+          "Only in Annual Return GSTR-9",
+          "Never, because GSTR-1A records do not flow to recipient's GSTR-2B"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 16(2)(aa) and Rule 36(4), ITC can be availed only to the extent it is communicated in Form GSTR-2B. Since Invoice #22 flows into November 2025 GSTR-2B, Apex Components Ltd. can avail it in November 2025 GSTR-3B."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_HARD_3",
+        "chapter_name": "Returns",
+        "question": "If Supplier B had filed its October 2025 GSTR-3B on 15th November 2025, could it still file Form GSTR-1A for October 2025 on 16th November 2025?",
+        "options": [
+          "Yes, GSTR-1A can be filed up to 30th November of next FY",
+          "No, Form GSTR-1A can only be furnished after filing GSTR-1 and BEFORE filing GSTR-3B for the same tax period",
+          "Yes, with late fee of ₹50/day",
+          "Only if GSTIN of recipient is in the same State"
+        ],
+        "answer": 1,
+        "explanation": "Form GSTR-1A for a tax period is open only during the window after furnishing Form GSTR-1 and before furnishing Form GSTR-3B for that same tax period."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_HARD_4",
+        "chapter_name": "Returns",
+        "question": "Suppose Supplier A (QRMP) also had B2B invoices of ₹48,00,000 and B2C invoices of ₹15,00,000 in October 2025 (M1). Can Supplier A upload Invoice #11 (value ₹4,00,000) in IFF if ₹48,00,000 of B2B invoices are already uploaded in October IFF?",
+        "options": [
+          "Yes, because B2C is not counted in IFF",
+          "No, because cumulative B2B value in IFF for a month cannot exceed ₹50,00,000 (₹48L + ₹4L = ₹52L)",
+          "Yes, if the excess ₹2,00,000 is declared in GSTR-1A",
+          "Yes, ₹50 lakh limit applies per invoice, not cumulatively"
+        ],
+        "answer": 1,
+        "explanation": "IFF has a cumulative value cap of ₹50 lakh in each of the first two months of a quarter (M1 and M2). Since ₹48L + ₹4L = ₹52L exceeds ₹50L, Invoice #11 cannot be uploaded in Oct IFF and must be reported in Q3 GSTR-1."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S1_HARD_5",
+        "chapter_name": "Returns",
+        "question": "Is Supplier B permitted to change the GSTIN of a recipient in an invoice already reported in October 2025 GSTR-1 by using Form GSTR-1A before filing October 2025 GSTR-3B?",
+        "options": [
+          "No, GSTIN changes are only allowed in next month's GSTR-1",
+          "Yes, Form GSTR-1A allows amending records already reported in GSTR-1 of the same tax period (and auto-populates GSTR-3B)",
+          "No, GSTR-1A only allows adding new invoices, not amending existing ones",
+          "Only if the recipient rejects it in IMS"
+        ],
+        "answer": 1,
+        "explanation": "Form GSTR-1A allows taxpayers both to add new records missed in GSTR-1 and to amend records already reported in GSTR-1 for the same tax period (before GSTR-3B is filed), with corresponding impact auto-populating GSTR-3B."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S2_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Rule 88C (DRC-01B), Section 75(12) Direct Recovery & Rule 59(6) Blocking",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Kiran Engineering Works</strong> reported outward tax liability of ₹25,00,000 in its Form GSTR-1 for September 2025 (and added ₹3,00,000 via Form GSTR-1A). However, in Form GSTR-3B for September 2025, it declared and paid output tax of only ₹19,00,000. On 24th October 2025, the portal issued Form GST DRC-01B Part A for the ₹9,00,000 shortfall. Kiran Engineering paid ₹5,00,000 with interest via DRC-03 on 29th October 2025 and filed Part B of DRC-01B explaining that ₹4,00,000 was an inadvertent duplicate entry of an invoice in GSTR-1A which will be rectified in October 2025 GSTR-1.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_HARD_1",
+        "chapter_name": "Returns",
+        "question": "Does Rule 88C compare GSTR-3B liability against GSTR-1 alone, or GSTR-1 + GSTR-1A / IFF?",
+        "options": [
+          "GSTR-1 alone; GSTR-1A is excluded",
+          "GSTR-1 as amended by GSTR-1A / IFF for that tax period",
+          "Only IFF",
+          "GSTR-9 vs GSTR-3B"
+        ],
+        "answer": 1,
+        "explanation": "Rule 88C compares the tax payable in accordance with the statement of outward supplies furnished in Form GSTR-1 (as amended by Form GSTR-1A, if any, or IFF) against the tax paid in Form GSTR-3B."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_HARD_2",
+        "chapter_name": "Returns",
+        "question": "After Kiran Engineering pays ₹5,00,000 via DRC-03 and submits a valid explanation for ₹4,00,000 in Part B of DRC-01B on 29th October 2025 (within 7 days), can it file Form GSTR-1 for October 2025 on 11th November 2025?",
+        "options": [
+          "No, Rule 59(6) blocks GSTR-1 until the entire ₹9,00,000 is paid in cash",
+          "Yes, because it has paid the admitted ₹5,00,000 and furnished a reply in Part B explaining the remaining ₹4,00,000 within 7 days",
+          "No, it must wait for the Proper Officer's formal acceptance order",
+          "Only if it files GSTR-1A instead"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 59(6)(d), the block on GSTR-1/IFF lifts once the taxpayer either deposits the amount specified in the intimation OR furnishes a reply explaining the reasons for any unpaid amount."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Suppose Kiran Engineering had NOT responded to DRC-01B within 7 days (by 31st October 2025). Under which statutory provision can the ₹9,00,000 be directly recovered without issuing a Show Cause Notice u/s 73/74/74A?",
+        "options": [
+          "Section 75(12) Explanation read with Section 79 and Rule 88C(3)",
+          "Section 62 Best Judgment Assessment",
+          "Section 129 Detention",
+          "Section 46 Notice"
+        ],
+        "answer": 0,
+        "explanation": "Under the Explanation to Section 75(12), 'self-assessed tax' includes the tax payable in respect of details of outward supplies furnished under Section 37 (GSTR-1), but not included in the return under Section 39 (GSTR-3B). Thus, it is directly recoverable u/s 79 under Rule 88C(3)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_HARD_4",
+        "chapter_name": "Returns",
+        "question": "If Kiran Engineering's explanation for the ₹4,00,000 duplicate invoice is found NOT acceptable by the Proper Officer, what follows under Rule 88C(3)?",
+        "options": [
+          "The Proper Officer must issue an SCN u/s 73 first",
+          "The remaining unpaid amount of ₹4,00,000 becomes recoverable under Section 79",
+          "The officer can only adjust it in next year's GSTR-9",
+          "No recovery is possible once Part B is filed"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 88C(3), if no explanation is furnished or the explanation furnished is not found acceptable by the proper officer, the unpaid amount shall be recoverable in accordance with Section 79."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S2_HARD_5",
+        "chapter_name": "Returns",
+        "question": "Can interest under Section 50 on the ₹5,00,000 admitted shortfall paid via DRC-03 be paid through the Electronic Credit Ledger?",
+        "options": [
+          "Yes, if sufficient ITC is available",
+          "No, interest under Section 50 must be paid only by debiting the Electronic Cash Ledger",
+          "Yes, up to 50% via E-Credit Ledger",
+          "No interest is payable if paid within 7 days of DRC-01B"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 49(4) and Rule 86, the Electronic Credit Ledger can be used only for payment of output tax, not for interest, penalty, fees, or RCM tax. Thus interest u/s 50 must be paid in cash via DRC-03."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S3_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Rule 88D (DRC-01C) vs Section 38(2)(b) & Demand Proceedings",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Stellar Exports Pvt. Ltd.</strong> claimed ITC of ₹42,00,000 in its GSTR-3B for August 2025, whereas its August 2025 GSTR-2B Part A ('ITC Available') showed ₹30,00,000. On 26th September 2025, it received Form GST DRC-01C Part A under Rule 88D for excess ITC of ₹12,00,000. On verification, Stellar Exports found: (i) ₹4,00,000 was ITC on IGST paid on import of goods where Bill of Entry data had not yet synced to GSTR-2B; (ii) ₹3,00,000 was ITC pertaining to a supplier whose invoices appeared in GSTR-2B Part B ('ITC Not Available') due to supplier's GSTR-3B default; and (iii) ₹5,00,000 was an inadvertent excess claim due to clerical error.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_HARD_1",
+        "chapter_name": "Returns",
+        "question": "Which portion(s) of the ₹12,00,000 difference is Stellar Exports legally required to reverse/pay via Form GST DRC-03 with interest u/s 50 while replying to DRC-01C?",
+        "options": [
+          "Only ₹5,00,000 (clerical error)",
+          "₹8,00,000 (₹5,00,000 clerical error + ₹3,00,000 restricted in GSTR-2B Part B u/s 38(2)(b)), while explaining the ₹4,00,000 Bill of Entry sync delay in Part B of DRC-01C",
+          "The entire ₹12,00,000",
+          "None, it can explain all ₹12,00,000 in Part B"
+        ],
+        "answer": 1,
+        "explanation": "ITC appearing in GSTR-2B Part B ('ITC Not Available' u/s 38(2)(b)) cannot be availed (₹3,00,000), and clerical excess (₹5,00,000) is inadmissible — both (₹8,00,000) must be paid/reversed with interest u/s 50 via DRC-03. The ₹4,00,000 genuine import IGST (eligible u/s 16, delayed ICEGATE sync) can be explained in Part B of DRC-01C."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_HARD_2",
+        "chapter_name": "Returns",
+        "question": "Compare the recovery mechanism under Rule 88C(3) vs Rule 88D(3) when a taxpayer fails to reply or give an acceptable explanation:",
+        "options": [
+          "Both trigger direct recovery u/s 79 without SCN",
+          "Rule 88C(3) leads to direct recovery u/s 79 (via Sec 75(12) Explanation), whereas Rule 88D(3) leads to initiation of demand proceedings u/s 73, 74, or 74A",
+          "Rule 88D(3) leads to direct recovery u/s 79, whereas Rule 88C(3) requires SCN u/s 73",
+          "Both require SCN u/s 74A only"
+        ],
+        "answer": 1,
+        "explanation": "Section 75(12) direct recovery applies to outward tax mismatch (GSTR-1 vs GSTR-3B) under Rule 88C(3), whereas excess ITC mismatch (GSTR-3B vs GSTR-2B) under Rule 88D(3) requires the proper officer to initiate demand proceedings under Section 73, 74, or 74A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Under Rule 36(4) and Section 16(2)(aa), if Stellar Exports had NOT received DRC-01C (say difference was below threshold), would availing the ₹3,00,000 appearing in GSTR-2B Part B still be illegal?",
+        "options": [
+          "No, if below DRC-01C threshold, it is allowed",
+          "Yes, Section 38(2)(b) read with Section 16(2)(aa) bars availing ITC marked 'not available' in GSTR-2B regardless of DRC-01C threshold",
+          "Yes, unless supplier files GSTR-9",
+          "No, GSTR-2B is only advisory"
+        ],
+        "answer": 1,
+        "explanation": "Rule 88D thresholds merely trigger automated DRC-01C intimations; substantive eligibility u/s 16(2)(aa) and 38(2)(b) prohibits availing ITC shown as 'not available' in GSTR-2B irrespective of amount."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_HARD_4",
+        "chapter_name": "Returns",
+        "question": "Suppose Stellar Exports had ₹10,00,000 unutilised balance in its Electronic Credit Ledger when reversing the ₹8,00,000 excess ITC via DRC-03 (which had been availed AND utilised). How must the ₹8,00,000 + interest be paid?",
+        "options": [
+          "Tax of ₹8,00,000 can be reversed using E-Credit Ledger (or E-Cash Ledger), and interest u/s 50(3) must be paid in Cash",
+          "Both ₹8,00,000 and interest can be paid from E-Credit Ledger",
+          "Since it was utilised, ₹8,00,000 must be paid in Cash only",
+          "No interest applies u/s 50(3) if E-Credit Ledger balance never fell below ₹8,00,000"
+        ],
+        "answer": 3,
+        "explanation": "Under Section 50(3) read with Rule 88B(3), interest is payable ONLY on wrongly availed AND utilised ITC! If the E-Credit Ledger balance never fell below the wrongly availed amount (₹8,00,000), it was availed but NOT utilised, so no interest applies u/s 50(3); and the principal ₹8,00,000 can be reversed via DRC-03."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S3_HARD_5",
+        "chapter_name": "Returns",
+        "question": "What is the time limit for Stellar Exports to respond to DRC-01C Part A dated 26th September 2025, and what portal block applies if it misses the deadline?",
+        "options": [
+          "By 3rd October 2025 (7 days); barred from filing September 2025 GSTR-1/IFF under Rule 59(6)(e)",
+          "By 11th October 2025 (15 days); barred from filing GSTR-3B",
+          "By 26th October 2025 (30 days); barred from generating E-way bills",
+          "By 20th October 2025; barred from filing GSTR-9"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 88D(2), the response must be filed within 7 days (by 3rd October 2025), failing which Rule 59(6)(e) debars furnishing Form GSTR-1/IFF for subsequent tax periods."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S4_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "QRMP Scheme — Transition, Fixed Sum vs Self-Assessment Interest & Mid-Year Turnover Breach",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Navrang Textiles</strong> (Karnataka, Category X State) had AATO of ₹4.60 crore in FY 2024-25 and filed monthly GSTR-3B in Q1 (April–June 2025). In June 2025, it paid ₹1,40,000 in cash (after utilising ITC) in GSTR-3B. It opted into QRMP for Q2 (July–September 2025) on 20th July 2025. For July 2025 (M1) and August 2025 (M2), it opted for the <strong>Self-Assessment Method</strong> instead of Fixed Sum, estimating net cash liability of ₹90,000 for July (paid on 25th August 2025) and ₹80,000 for August (paid on 25th September 2025). While filing Q2 GSTR-3B on 22nd October 2025, actual net cash liability was ₹1,30,000 for July, ₹1,00,000 for August, and ₹1,10,000 for September. Further, by 15th November 2025 (during Q3), its cumulative turnover in FY 2025-26 crossed ₹5 crore.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_HARD_1",
+        "chapter_name": "Returns",
+        "question": "Was Navrang Textiles' opt-in for QRMP for Q2 (July–September 2025) exercised on 20th July 2025 valid under Rule 61A?",
+        "options": [
+          "No, opt-in for Q2 closed on 30th June 2025",
+          "Yes, the window for Q2 opt-in is 1st May 2025 to 31st July 2025",
+          "No, opt-in is only allowed at the start of the FY in April",
+          "Yes, up to 13th October 2025"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 61A, QRMP option for a quarter can be exercised from the 1st day of the 2nd month of the preceding quarter (1st May) till the last day of the 1st month of that quarter (31st July). Thus 20th July 2025 is valid."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_HARD_2",
+        "chapter_name": "Returns",
+        "question": "On what amount and for what period is interest under Section 50 payable by Navrang Textiles for Q2 under the Self-Assessment Method?",
+        "options": [
+          "No interest, because balance was paid by 22nd October 2025",
+          "Interest @ 18% p.a. on ₹40,000 (₹1,30,000 − ₹90,000) from 26th August 2025 till 22nd October 2025, and on ₹20,000 (₹1,00,000 − ₹80,000) from 26th September 2025 till 22nd October 2025",
+          "Interest @ 18% p.a. on the entire ₹1,70,000 balance",
+          "No interest, because Fixed Sum would have been ₹1,40,000"
+        ],
+        "answer": 1,
+        "explanation": "Under the Self-Assessment Method (unlike Fixed Sum), if the tax deposited in PMT-06 by the 25th of the succeeding month is less than the actual net cash liability for M1/M2, interest u/s 50(1) @ 18% p.a. applies on the shortfall from the 26th day of the succeeding month till the date of payment (22nd Oct 2025)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Had Navrang Textiles used the Fixed Sum Method for Q2 instead, how much would it have been required to deposit in PMT-06 for July and August 2025?",
+        "options": [
+          "35% of ₹1,40,000 = ₹49,000 per month",
+          "100% of tax paid in cash in June 2025 (last month of preceding quarter) = ₹1,40,000 per month",
+          "50% of ₹1,40,000 = ₹70,000 per month",
+          "35% of Q1 total tax"
+        ],
+        "answer": 1,
+        "explanation": "Because Navrang Textiles furnished monthly returns in the preceding quarter (Q1), the Fixed Sum Method requires depositing 100% of the tax paid in cash in the last month of the immediately preceding quarter (June 2025 = ₹1,40,000) for M1 and M2."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_HARD_4",
+        "chapter_name": "Returns",
+        "question": "What is the effect on Navrang Textiles' QRMP status when its cumulative turnover in FY 2025-26 crosses ₹5 crore on 15th November 2025 (during Q3)?",
+        "options": [
+          "It must immediately switch to monthly filing from November 2025 itself",
+          "It becomes ineligible for QRMP from the FIRST MONTH OF THE NEXT QUARTER (i.e., Q4: January–March 2026); it continues QRMP for Q3",
+          "It continues QRMP till 31st March 2026",
+          "Its registration is automatically cancelled"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 61A, if the aggregate turnover exceeds ₹5 crore during any quarter in the current FY, the registered person shall not be eligible for the QRMP scheme from the next quarter (Q4 starting January 2026) and must opt for monthly filing."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S4_HARD_5",
+        "chapter_name": "Returns",
+        "question": "If Navrang Textiles had paid ₹1,40,000 each month under Fixed Sum for Q2, and then found its actual Q2 liability was only ₹2,50,000 (excess ₹30,000 paid), what happens to the excess ₹30,000?",
+        "options": [
+          "It is forfeited to the Government",
+          "It remains in the Electronic Cash Ledger and can be claimed as refund or used for subsequent liabilities",
+          "It is transferred to Electronic Credit Ledger",
+          "It can only be adjusted in GSTR-9"
+        ],
+        "answer": 1,
+        "explanation": "Any excess amount deposited via PMT-06 remains in the taxpayer's Electronic Cash Ledger after offsetting Q2 GSTR-3B liability and may be claimed as a refund (after filing Q2 GSTR-3B) or carried forward for future cash liabilities."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S5_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "QRMP Due Dates (Category X vs Y), IFF Credit Notes & Preceding Return Block",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Eastern Horizons Pvt. Ltd.</strong> has two GSTINs under QRMP for FY 2025-26: one in <strong>Odisha</strong> and one in <strong>West Bengal</strong>. For Q1 (April–June 2025), the West Bengal unit failed to file its GSTR-3B due on 22nd July 2025. On 10th August 2025, the West Bengal unit tries to upload July 2025 B2B invoices worth ₹22,00,000 and a credit note of ₹4,00,000 (against an April 2025 invoice) in Form IFF. Meanwhile, the Odisha unit (compliant) files its Q1 GSTR-3B on 24th July 2025.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_HARD_1",
+        "chapter_name": "Returns",
+        "question": "Which due-date category do West Bengal and Odisha fall under for quarterly GSTR-3B under QRMP?",
+        "options": [
+          "Both fall under 22nd of the succeeding month",
+          "Both fall under 24th of the succeeding month",
+          "West Bengal: 24th of succeeding month; Odisha: 22nd of succeeding month",
+          "West Bengal: 22nd of succeeding month; Odisha: 24th of succeeding month"
+        ],
+        "answer": 1,
+        "explanation": "West Bengal and Odisha (along with Bihar, Jharkhand, Assam, UP, Delhi, HP, etc.) both fall under Category Y States/UTs where quarterly GSTR-3B is due on the 24th day of the month succeeding the quarter! (Wait: West Bengal's due date in the case text said 22nd July — that's why the WB unit missed/was confused, whereas actually both WB and Odisha are 24th!)"
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_HARD_2",
+        "chapter_name": "Returns",
+        "question": "If the West Bengal unit has NOT furnished Q1 GSTR-3B (due 24th July 2025) by 10th August 2025, can it furnish July 2025 B2B invoices in IFF on 10th August 2025?",
+        "options": [
+          "Yes, Rule 59(6) blocks only GSTR-1, not IFF",
+          "No, Rule 59(6)(b) debars a QRMP taxpayer from furnishing both GSTR-1 AND IFF if GSTR-3B for the preceding tax period has not been furnished",
+          "Yes, up to ₹50 lakh",
+          "Only if it pays PMT-06 for July"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 59(6)(b), a registered person opting for QRMP shall not be allowed to furnish details of outward supplies in Form GSTR-1 OR using IFF, if he has not furnished the return in Form GSTR-3B for the preceding tax period."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Once the West Bengal unit files Q1 GSTR-3B, can it report the credit note of ₹4,00,000 (pertaining to an April 2025 B2B invoice) in July 2025 IFF?",
+        "options": [
+          "No, credit/debit notes can only be reported in quarterly GSTR-1",
+          "Yes, IFF allows uploading debit and credit notes issued during the month for B2B invoices issued previously",
+          "Only debit notes are allowed in IFF, not credit notes",
+          "Only if value exceeds ₹5 lakh"
+        ],
+        "answer": 1,
+        "explanation": "IFF permits uploading invoice-wise details of B2B outward taxable supplies as well as debit/credit notes issued during the month for such B2B invoices issued previously."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_HARD_4",
+        "chapter_name": "Returns",
+        "question": "What happens if a QRMP taxpayer does NOT upload its July 2025 B2B invoices in IFF by 13th August 2025?",
+        "options": [
+          "It attracts a late fee of ₹50/day for missing IFF",
+          "No late fee applies since IFF is optional; those invoices can simply be furnished in Q2 GSTR-1 by 13th October 2025",
+          "The ITC is permanently lost to the buyer",
+          "The taxpayer is automatically removed from QRMP"
+        ],
+        "answer": 1,
+        "explanation": "IFF is purely optional. There is no late fee for not using IFF; any B2B invoices not furnished in IFF for M1/M2 are furnished in the quarterly Form GSTR-1 by the 13th of the month succeeding the quarter."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S5_HARD_5",
+        "chapter_name": "Returns",
+        "question": "If the Odisha unit files its Q1 GSTR-3B on 24th July 2025, can it opt OUT of the QRMP scheme for Q2 (July–September 2025) on 28th July 2025?",
+        "options": [
+          "Yes, because 28th July is within the window (1st May to 31st July) and Q1 GSTR-3B has been filed",
+          "No, opt-out must be done before 30th June",
+          "No, once opted in, QRMP is locked for the full FY",
+          "Only if turnover crossed ₹5 crore"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 61A, the window to opt in OR opt out of QRMP for Q2 (July–Sep) is 1st May to 31st July, provided the last due GSTR-3B (Q1) has been furnished. Thus opting out on 28th July is valid."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S6_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Composition Taxpayer — CMP-08, GSTR-4 (30th June) & Mid-Year Exit / Transition",
+    "difficulty": "hard",
+    "caseText": "<p><strong>M/s Heritage Sweets</strong> (registered in Rajasthan) opted for the Composition Scheme u/s 10(1) for FY 2025-26. It filed Form GST CMP-08 for Q1 (April–June 2025) on 18th July 2025 and for Q2 (July–September 2025) on 18th October 2025. On 12th November 2025, its aggregate turnover crossed ₹1.50 crore, and it filed Form GST CMP-04 within 7 days to opt out of composition and become a regular taxpayer from 12th November 2025.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_HARD_1",
+        "chapter_name": "Returns",
+        "question": "For the period 1st October 2025 to 11th November 2025 (part of Q3 under composition), which quarterly statement and annual return must M/s Heritage Sweets furnish?",
+        "options": [
+          "No CMP-08 needed for Q3; declare everything in November GSTR-3B",
+          "Form GST CMP-08 for Q3 (covering 1st Oct to 11th Nov 2025) by 18th January 2026, and Form GSTR-4 for the composition period of FY 2025-26 by 30th June 2026",
+          "Form GSTR-4 within 30 days of opting out (12th Dec 2025)",
+          "Form GSTR-9 by 31st December 2026 covering the composition period too"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Rule 62(4)/(5), a person who opts out of the composition scheme during a financial year must still furnish Form GST CMP-08 for the quarter/part-quarter up to the date of withdrawal (by 18th of month succeeding the quarter) and Form GSTR-4 for the composition period of that FY by 30th June following the end of the FY."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_HARD_2",
+        "chapter_name": "Returns",
+        "question": "For the period 12th November 2025 to 31st March 2026 (as a regular taxpayer), what returns must M/s Heritage Sweets furnish?",
+        "options": [
+          "GSTR-1 and GSTR-3B (starting from November 2025 tax period), and GSTR-9 for FY 2025-26 if AATO exceeds ₹2 crore",
+          "Only GSTR-3B; GSTR-1 starts from next FY",
+          "Only GSTR-4 for the whole year",
+          "GSTR-5 and GSTR-9"
+        ],
+        "answer": 0,
+        "explanation": "From the date of becoming a regular taxpayer (12th Nov 2025), the taxpayer must file GSTR-1 and GSTR-3B for November 2025 onwards, and GSTR-9 for FY 2025-26 (unless AATO ≤ ₹2 crore)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Suppose M/s Heritage Sweets had NOT crossed ₹1.50 crore, and had Nil tax liability and no outward supplies in Q1 (April–June 2025). Must it still file Form GST CMP-08?",
+        "options": [
+          "No, Nil CMP-08 is not required",
+          "Yes, it must file a Nil Form GST CMP-08 (which can also be filed via SMS under Rule 67A)",
+          "Only GSTR-4 is required at year-end",
+          "Only if it made inward RCM purchases"
+        ],
+        "answer": 1,
+        "explanation": "Filing Form GST CMP-08 is mandatory for every quarter even if there is Nil tax liability; a Nil CMP-08 can be filed via SMS facility under Rule 67A."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_HARD_4",
+        "chapter_name": "Returns",
+        "question": "What is the due date for filing Form GSTR-4 for FY 2024-25 (and subsequent FYs, as amended)?",
+        "options": [
+          "30th April following the end of the FY",
+          "30th June following the end of the FY",
+          "31st December following the end of the FY",
+          "18th April following the end of the FY"
+        ],
+        "answer": 1,
+        "explanation": "Rule 62(1)(ii) was amended to extend the due date for furnishing annual Form GSTR-4 from 30th April to 30th June following the end of the financial year (applicable from FY 2024-25 onwards)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S6_HARD_5",
+        "chapter_name": "Returns",
+        "question": "Can a composition taxpayer opt for the QRMP scheme?",
+        "options": [
+          "Yes, if turnover is below ₹1.5 crore",
+          "No, QRMP is available only to regular taxpayers required to furnish GSTR-1 and GSTR-3B u/s 39(1)",
+          "Yes, for paying RCM",
+          "Only in Category Y States"
+        ],
+        "answer": 1,
+        "explanation": "QRMP is a scheme for regular taxpayers filing GSTR-1 and GSTR-3B under Section 37 and Section 39(1). Composition taxpayers are governed by Section 39(2) and Rule 62 (CMP-08 + GSTR-4)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S7_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "NRTP (GSTR-5), Casual Taxable Person vs NRTP & OIDAR/Online Money Gaming (GSTR-5A)",
+    "difficulty": "hard",
+    "caseText": "<p>Compare three cross-border / temporary registrations in FY 2025-26: (1) <strong>Mr. Tanaka</strong> (resident of Japan, no fixed place of business in India) registered as an <strong>NRTP</strong> in Delhi for a trade fair from 10th November 2025 to 28th November 2025; (2) <strong>M/s Bharat Crafts</strong> (registered in Jaipur) registered as a <strong>Casual Taxable Person (CTP)</strong> in Delhi for the exact same trade fair (10th–28th Nov 2025); and (3) <strong>PlayWin Global Ltd.</strong> (located in Malta) supplying <strong>online money gaming</strong> to unregistered individuals in India as well as OIDAR services to a GST-registered IT company in Bengaluru.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_HARD_1",
+        "chapter_name": "Returns",
+        "question": "Which returns and due dates apply to Mr. Tanaka (NRTP) vs M/s Bharat Crafts (CTP) for November 2025?",
+        "options": [
+          "Both file Form GSTR-5 by 5th December 2025",
+          "Mr. Tanaka (NRTP) files Form GSTR-5 by 5th December 2025 (within 7 days of expiry of registration on 28th Nov, being earlier than 13th Dec); M/s Bharat Crafts (CTP) files Form GSTR-1 and Form GSTR-3B",
+          "Both file GSTR-1 and GSTR-3B",
+          "Mr. Tanaka files GSTR-5A; M/s Bharat Crafts files GSTR-5"
+        ],
+        "answer": 1,
+        "explanation": "An NRTP files Form GSTR-5 within 13 days after end of month (13th Dec) or within 7 days after expiry of registration (28th Nov + 7 days = 5th Dec), whichever is earlier. In contrast, a Casual Taxable Person (CTP) files regular GSTR-1 and GSTR-3B, NOT GSTR-5."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_HARD_2",
+        "chapter_name": "Returns",
+        "question": "Must PlayWin Global Ltd. (located in Malta) report its supply of online money gaming to individuals in India in Form GSTR-5A?",
+        "options": [
+          "No, GSTR-5A applies only to OIDAR services, not online money gaming",
+          "Yes, Rule 64 covers both OIDAR services to NTOR AND supply of online money gaming from outside India to a person in India, due by 20th of succeeding month",
+          "No, online money gaming requires Form GSTR-5",
+          "Only if turnover exceeds ₹20 lakh"
+        ],
+        "answer": 1,
+        "explanation": "Under amended Rule 64, Form GSTR-5A must be furnished by every registered person providing OIDAR services from outside India to an NTOR OR providing online money gaming from a place outside India to a person in India, on or before the 20th of the succeeding month."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Should PlayWin Global Ltd. also report the B2B OIDAR services supplied to the GST-registered IT company in Bengaluru in Form GSTR-5A?",
+        "options": [
+          "No, B2B OIDAR to a GST-registered recipient in India is taxed under RCM u/s 5(3) of the IGST Act in the recipient's hands, whereas Form GSTR-5A covers supplies to NTOR and online money gaming",
+          "Yes, and PlayWin Global must pay IGST in cash on B2B OIDAR too",
+          "PlayWin Global must file GSTR-1 for B2B OIDAR",
+          "PlayWin Global must file GSTR-9"
+        ],
+        "answer": 0,
+        "explanation": "For OIDAR services supplied from outside India to a GST-registered recipient in India, tax is payable by the registered recipient under Reverse Charge u/s 5(3) of the IGST Act; the overseas supplier pays forward-charge IGST via GSTR-5A on supplies to NTOR (and online money gaming)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_HARD_4",
+        "chapter_name": "Returns",
+        "question": "Upon expiry of registration on 28th November 2025, is M/s Bharat Crafts (CTP) required to file Final Return in Form GSTR-10?",
+        "options": [
+          "Yes, within 3 months of 28th November 2025",
+          "No, CTP's registration expires automatically at the end of the specified period (not cancelled u/s 29), and CTP/NRTP do not file GSTR-10",
+          "Yes, only if it has closing stock",
+          "Yes, within 7 days"
+        ],
+        "answer": 1,
+        "explanation": "Final Return in Form GSTR-10 u/s 45 is required when registration is cancelled under Section 29, whereas a CTP/NRTP registration simply expires on the validity date and GSTR-10 is not required."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S7_HARD_5",
+        "chapter_name": "Returns",
+        "question": "Can Mr. Tanaka (NRTP) claim ITC on goods imported by him into India for the trade fair in Form GSTR-5?",
+        "options": [
+          "No, NRTP cannot claim any ITC",
+          "Yes, an NRTP is entitled to avail ITC of IGST paid on goods imported by him (though not on domestic inward supplies)",
+          "Yes, on all domestic and imported inward supplies",
+          "Only on capital goods"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 17(5)(g) and NRTP rules, an NRTP cannot avail ITC on goods or services received by him EXCEPT on goods imported by him. Such eligible import IGST ITC can be claimed in Form GSTR-5."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S8_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "ISD (GSTR-6), TDS (GSTR-7/7A) & TCS (GSTR-8) — Rectification & 3-Year Caps",
+    "difficulty": "hard",
+    "caseText": "<p><strong>MegaCorp India Ltd.</strong> operates an ISD in Mumbai (filed GSTR-6 for Oct 2025 on 13th Nov 2025). <strong>Metro Rail Corp</strong> (a TDS deductor u/s 51) deducted TDS of ₹2,50,000 in October 2025 and filed Form GSTR-7 on 10th November 2025, but inadvertently omitted one deductee's entry of ₹40,000. Meanwhile, <strong>QuickBuy E-Com Ltd.</strong> (an ECO u/s 52) collected TCS in October 2025, filed GSTR-8 on 10th November 2025, and later discovered an omission in October 2025 GSTR-8 in January 2027 (for FY 2025-26).</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_HARD_1",
+        "chapter_name": "Returns",
+        "question": "When must Form GSTR-7A (TDS Certificate) be made available to the deductees after Metro Rail Corp files GSTR-7 on 10th November 2025?",
+        "options": [
+          "Within 5 days of furnishing GSTR-7 (on the common portal)",
+          "Within 15 days of deduction",
+          "On the 14th of the succeeding month",
+          "Only on written request by the deductee"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 66(3), the TDS certificate in Form GSTR-7A is made available electronically to the deductee on the common portal within 5 days of furnishing Form GSTR-7."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_HARD_2",
+        "chapter_name": "Returns",
+        "question": "How can Metro Rail Corp rectify the omitted ₹40,000 TDS entry in October 2025 GSTR-7, and by what outer time limit?",
+        "options": [
+          "By revising October 2025 GSTR-7",
+          "In the GSTR-7 of a subsequent month (with interest if applicable), latest by 30th November 2026 (since TDS deductors are not required to file GSTR-9)",
+          "By filing GSTR-1A",
+          "Cannot be rectified once GSTR-7 is filed"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 39(9), omission or incorrect particulars in GSTR-7 can be rectified in the return for the month in which it is noticed (subsequent GSTR-7), subject to payment of interest, latest by 30th November following the end of the FY (or Annual Return date, whichever earlier; since TDS deductors don't file GSTR-9, 30th November 2026)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Can QuickBuy E-Com Ltd. rectify the omission in its October 2025 Form GSTR-8 (pertaining to FY 2025-26) in January 2027?",
+        "options": [
+          "Yes, because 3 years u/s 52(15) have not expired",
+          "No, under Section 52(6), rectification of any omission/incorrect particulars in GSTR-8 is NOT allowed after 30th November following the end of the FY (30th November 2026) or actual date of furnishing annual statement, whichever is earlier",
+          "Yes, by paying ₹100/day late fee",
+          "Yes, via GSTR-9B"
+        ],
+        "answer": 1,
+        "explanation": "Distinguish Section 52(15) (3-year outer limit to FILE an unfiled GSTR-8) from Section 52(6) (time limit to RECTIFY an already filed GSTR-8: 30th November following end of FY or actual date of annual statement, whichever is earlier). January 2027 is past 30th November 2026, so rectification is time-barred!"
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_HARD_4",
+        "chapter_name": "Returns",
+        "question": "Does the 3-year time limit under Section 39(11) apply to MegaCorp India Ltd.'s Form GSTR-6 (ISD) and Metro Rail Corp's Form GSTR-7 (TDS)?",
+        "options": [
+          "No, Section 39(11) applies only to GSTR-3B",
+          "Yes, Section 39(11) applies to all returns furnished under Section 39 (including GSTR-3B, GSTR-4, GSTR-5, GSTR-6, and GSTR-7)",
+          "Only to GSTR-6, not GSTR-7",
+          "Only to GSTR-4"
+        ],
+        "answer": 1,
+        "explanation": "Section 39(11) states that a registered person shall not be allowed to furnish a return for a tax period after the expiry of 3 years from the due date of furnishing the said return — this covers all returns under Section 39 (GSTR-3B, GSTR-4, GSTR-5, GSTR-6, GSTR-7)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S8_HARD_5",
+        "chapter_name": "Returns",
+        "question": "Is an ISD (MegaCorp India Ltd.) permitted to file Form GSTR-6A?",
+        "options": [
+          "Yes, ISD must file GSTR-6A by 11th and GSTR-6 by 13th",
+          "No, GSTR-6A is an auto-drafted read-only statement generated from suppliers' GSTR-1/IFF for the ISD to verify inward credit before filing GSTR-6",
+          "Yes, GSTR-6A is for amending GSTR-6",
+          "GSTR-6A is for TDS deductors"
+        ],
+        "answer": 1,
+        "explanation": "Form GSTR-6A is a system-generated read-only statement (not filed by the ISD) containing details of inward supplies received by the ISD from suppliers' GSTR-1/IFF, which the ISD uses to prepare and file Form GSTR-6."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S9_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "First Return (Sec 40) + Revised Invoices & Final Return (Sec 45 - GSTR-10) Stock Reversal",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Apex Traders</strong> became liable to GST registration on 5th August 2025, applied within 30 days on 20th August 2025, and was granted registration on 28th August 2025 (effective from 5th August 2025). During 5th–28th August 2025, it made taxable supplies of ₹9,00,000 and issued Revised Tax Invoices u/s 31(3)(a) within 1 month. Two years later, Apex Traders shuts down its business: it applies for cancellation on 10th October 2027, effective date of cancellation is 10th October 2027, and the cancellation order in REG-19 is passed on 25th November 2027. On 10th October 2027, it holds closing stock of inputs worth ₹4,00,000 (ITC availed ₹72,000).</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S9_HARD_1",
+        "chapter_name": "Returns",
+        "question": "How should Apex Traders report the ₹9,00,000 supplies (covered by Revised Tax Invoices) under Section 40 (First Return)?",
+        "options": [
+          "In its first GSTR-1 and GSTR-3B for August 2025 after grant of registration on 28th August 2025",
+          "In a separate Form GSTR-10",
+          "Directly in GSTR-9 at year-end",
+          "No reporting needed since registration was granted on 28th August"
+        ],
+        "answer": 0,
+        "explanation": "Under Section 40, outward supplies made between the date of liability (5th Aug) and date of grant of registration (28th Aug) must be declared in the first return (GSTR-1 & GSTR-3B) furnished after grant of registration."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S9_HARD_2",
+        "chapter_name": "Returns",
+        "question": "What is the due date for Apex Traders to file its Final Return in Form GSTR-10 under Section 45?",
+        "options": [
+          "10th January 2028 (3 months from 10th Oct 2027)",
+          "25th February 2028 (within 3 months from 25th November 2027, the date of order of cancellation, being later than effective date)",
+          "31st December 2027",
+          "25th December 2027 (1 month from order)"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 45, Final Return in Form GSTR-10 must be furnished within 3 months of the date of cancellation (10th Oct 2027) OR date of order of cancellation (25th Nov 2027), whichever is later — i.e., within 3 months from 25th November 2027 (25th February 2028)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S9_HARD_3",
+        "chapter_name": "Returns",
+        "question": "In Form GSTR-10, what must Apex Traders declare and pay regarding the closing stock of inputs worth ₹4,00,000 (ITC availed ₹72,000)?",
+        "options": [
+          "Nothing, ITC on closing stock lapses without payment",
+          "Pay an amount equivalent to ITC in respect of inputs held in stock (₹72,000) or output tax payable on such goods, whichever is higher, under Section 29(5)",
+          "Pay only 50% of ₹72,000",
+          "Claim refund of ₹72,000"
+        ],
+        "answer": 1,
+        "explanation": "Form GSTR-10 captures the details of inputs/semi-finished/finished goods and capital goods held in stock on the date of cancellation, requiring payment of ITC reversal / output tax u/s 29(5) before or along with filing GSTR-10."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S9_HARD_4",
+        "chapter_name": "Returns",
+        "question": "If Apex Traders fails to file Form GSTR-10 by 25th February 2028, can the Proper Officer issue a notice under Section 46?",
+        "options": [
+          "No, Section 46 applies only to GSTR-3B",
+          "Yes, Section 46 specifically covers failure to furnish a return under Section 39, Section 44, OR Section 45 (Final Return), requiring filing within 15 days",
+          "Only if turnover exceeded ₹2 crore",
+          "Only after 1 year"
+        ],
+        "answer": 1,
+        "explanation": "Section 46 empowers the proper officer to issue a notice (GSTR-3A) requiring filing within 15 days whenever a registered person fails to furnish a return under Section 39, Section 44 (Annual Return), or Section 45 (Final Return)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S9_HARD_5",
+        "chapter_name": "Returns",
+        "question": "If Apex Traders had a Nil balance in stock and Nil tax payable on cancellation, is it still required to file Form GSTR-10?",
+        "options": [
+          "No, Nil GSTR-10 is optional",
+          "Yes, filing Form GSTR-10 is mandatory for every regular taxpayer whose registration is cancelled, even if Nil",
+          "Only if it filed GSTR-9",
+          "Only if it had unutilised cash ledger balance"
+        ],
+        "answer": 1,
+        "explanation": "Filing Form GSTR-10 is mandatory upon cancellation of registration of a regular taxpayer even if there is no stock or tax liability (Nil Final Return)."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S10_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Section 44 & Circular 246/03/2025-GST — Late Fee for GSTR-9C & Complete Annual Return",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Vardhman Infra Ltd.</strong> had an aggregate turnover of ₹14 crore in FY 2022-23 (and ₹16 crore in FY 2024-25). For FY 2022-23 (due date 31st December 2023), it filed Form GSTR-9 on 28th December 2023 (within due date), but filed its self-certified reconciliation statement in <strong>Form GSTR-9C</strong> only on 15th February 2025. For FY 2024-25 (due date 31st December 2025), it plans to file GSTR-9 on 30th December 2025 and GSTR-9C on 20th February 2026.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S10_HARD_1",
+        "chapter_name": "Returns",
+        "question": "As clarified by Circular No. 246/03/2025-GST, is late fee under Section 47(2) leviable if Form GSTR-9 is filed on time (30th Dec 2025) for FY 2024-25, but Form GSTR-9C is filed late (20th Feb 2026)?",
+        "options": [
+          "No, Section 47(2) applies only to GSTR-9, and GSTR-9C has only general penalty u/s 125",
+          "Yes, because where GSTR-9C is required, the Annual Return u/s 44 is treated as COMPLETE only when both GSTR-9 and GSTR-9C are furnished; thus late fee u/s 47(2) runs till 20th Feb 2026",
+          "No, late fee is capped at ₹5,000 flat for GSTR-9C",
+          "Yes, but only for 50% of the days"
+        ],
+        "answer": 1,
+        "explanation": "Circular No. 246/03/2025-GST clarifies that in cases where GSTR-9C is required to be furnished, furnishing of the Annual Return u/s 44 is complete only when BOTH Form GSTR-9 and Form GSTR-9C are furnished. Hence late fee u/s 47(2) is leviable for the period from the due date till the date of furnishing GSTR-9C."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S10_HARD_2",
+        "chapter_name": "Returns",
+        "question": "For FY 2022-23, Vardhman Infra Ltd. filed GSTR-9 on 28th Dec 2023 and GSTR-9C on 15th Feb 2025. What relief was granted by Notification / Circular 246/03/2025-GST for FY 2017-18 to 2022-23?",
+        "options": [
+          "No relief; full late fee till 15th Feb 2025 must be paid",
+          "Late fee in excess of the amount payable up to the date of furnishing GSTR-9 was waived, provided GSTR-9C was furnished on or before 31st March 2025 (so effectively zero late fee since GSTR-9 was filed on time!)",
+          "50% of late fee was waived",
+          "Late fee was waived only for FY 2017-18"
+        ],
+        "answer": 1,
+        "explanation": "Under the amnesty notification explained in Circular 246/03/2025-GST, for FY 2017-18 to FY 2022-23, late fee in excess of that payable up to the date of furnishing GSTR-9 was waived if GSTR-9C was furnished on or before 31st March 2025. Since Vardhman filed GSTR-9 on time (28th Dec 2023) and GSTR-9C by 15th Feb 2025 (≤ 31st March 2025), no additional late fee is payable!"
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S10_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Does the 31st March 2025 amnesty waiver apply to Vardhman Infra Ltd.'s FY 2024-25 delay (GSTR-9C filed on 20th Feb 2026)?",
+        "options": [
+          "Yes, it applies to all future FYs",
+          "No, the waiver covered only FY 2017-18 to FY 2022-23; for FY 2024-25, late fee u/s 47(2) will apply from 1st Jan 2026 to 20th Feb 2026 (51 days)",
+          "Yes, if turnover is below ₹20 crore",
+          "Only if GSTR-9C is certified by a CA"
+        ],
+        "answer": 1,
+        "explanation": "The late fee waiver for delayed GSTR-9C applied only for FY 2017-18 to FY 2022-23 (if filed by 31.03.2025). For FY 2024-25, late fee u/s 47(2) applies for the 51-day delay from 1st Jan 2026 to 20th Feb 2026."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S10_HARD_4",
+        "chapter_name": "Returns",
+        "question": "At what daily rate and cap will the late fee for FY 2024-25 (51 days, AATO ₹16 crore) be computed for Vardhman Infra Ltd.?",
+        "options": [
+          "₹200/day (₹100+₹100) capped at 0.50% of State turnover",
+          "₹100/day (₹50 CGST + ₹50 SGST) = ₹5,100, capped at 0.04% of turnover in the State/UT (0.02% CGST + 0.02% SGST)",
+          "₹50/day capped at 0.04% of turnover",
+          "₹100/day capped at ₹5,000"
+        ],
+        "answer": 1,
+        "explanation": "For AATO > ₹5 crore up to ₹20 crore, the rationalised GSTR-9/9C late fee is ₹100/day (₹50 CGST + ₹50 SGST) capped at 0.04% of turnover in the State/UT (0.02% CGST + 0.02% SGST)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S10_HARD_5",
+        "chapter_name": "Returns",
+        "question": "If Vardhman Infra Ltd. had already paid ₹10,000 as late fee for delayed GSTR-9C of FY 2022-23 before the amnesty notification was issued, is it entitled to a refund of that excess late fee?",
+        "options": [
+          "Yes, automatically refunded to E-Cash Ledger",
+          "No, as clarified in Circular 246/03/2025-GST, no refund shall be admissible of any late fee already paid in respect of delayed GSTR-9C",
+          "Yes, by filing RFD-01 within 2 years",
+          "Only 50% is refundable"
+        ],
+        "answer": 1,
+        "explanation": "Circular 246/03/2025-GST explicitly clarifies that no refund shall be made of any late fee already paid in respect of delayed furnishing of Form GSTR-9C for FY 2017-18 to FY 2022-23."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S11_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Rectification Cutoffs (Sec 37(3), 39(9)) vs 3-Year Filing Bars & Scrutiny Exception",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Apex Forge Pvt. Ltd.</strong> (AATO ₹9 crore) had the following pending issues for <strong>FY 2024-25</strong>: (1) On 10th October 2025, an audit party u/s 65 discovered that Apex Forge had under-reported outward tax of ₹3,00,000 in Jan 2025 GSTR-3B; (2) On 15th October 2025, Apex Forge filed its Annual Return (GSTR-9) for FY 2024-25; (3) On 25th October 2025, Apex Forge noticed on its own that it had omitted a credit note of ₹1,20,000 in March 2025 GSTR-1; (4) Separately, Apex Forge's sister unit <strong>Forge Unit-II</strong> had never filed its GSTR-1 and GSTR-3B for July 2022 (due dates: 11th Aug 2022 and 20th Aug 2022) and attempts to file them in September 2025.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S11_HARD_1",
+        "chapter_name": "Returns",
+        "question": "Can Apex Forge rectify the ₹3,00,000 under-reporting (discovered during Section 65 audit on 10th Oct 2025) by self-rectifying in September 2025 GSTR-3B before 30th November 2025?",
+        "options": [
+          "Yes, because 10th October 2025 is before 15th October 2025 (GSTR-9 date) and 30th November 2025",
+          "No, under Section 39(9), rectification in subsequent return is NOT allowed where the omission/incorrect particulars are discovered as a result of scrutiny, audit, inspection, or enforcement activity",
+          "Yes, with 18% interest",
+          "Only if audit officer permits"
+        ],
+        "answer": 1,
+        "explanation": "Section 39(9) expressly prohibits self-rectification in a subsequent return if the omission or incorrect particulars are discovered as a result of scrutiny, audit, inspection, or enforcement activity by tax authorities."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S11_HARD_2",
+        "chapter_name": "Returns",
+        "question": "Can Apex Forge declare the omitted ₹1,20,000 credit note (pertaining to March 2025) in its October 2025 GSTR-1 (to be filed on 11th November 2025)?",
+        "options": [
+          "Yes, because 11th November 2025 is before 30th November 2025",
+          "No, under Section 34(2) / 37(3), the cutoff is 30th November 2025 OR the actual date of furnishing Annual Return (15th October 2025), whichever is EARLIER — hence 15th October 2025 has already passed",
+          "Yes, credit notes have a 3-year window u/s 37(5)",
+          "Yes, via GSTR-1A of October 2025"
+        ],
+        "answer": 1,
+        "explanation": "Under Sections 34(2), 37(3), and 39(9), the outer time limit for declaring credit notes / rectifying GSTR-1 or GSTR-3B is 30th November following the end of the FY OR the actual date of furnishing the relevant Annual Return, whichever is earlier. Since GSTR-9 was filed on 15th Oct 2025, 25th Oct / 11th Nov 2025 is time-barred!"
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S11_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Can Forge Unit-II file its unfiled July 2022 GSTR-1 and GSTR-3B in September 2025?",
+        "options": [
+          "Yes, by paying late fee capped at ₹10,000",
+          "No, because 3 years from the due dates (11th Aug 2022 and 20th Aug 2022) expired in August 2025; hence barred under Section 37(5) and Section 39(11)",
+          "Yes, if permitted by the Jurisdictional Commissioner",
+          "GSTR-1 is barred, but GSTR-3B can be filed"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 37(5) (for GSTR-1) and Section 39(11) (for GSTR-3B), a registered person is barred from furnishing the statement/return after the expiry of 3 years from its due date. Three years from Aug 2022 expired in Aug 2025, so September 2025 filing is barred on the portal."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S11_HARD_4",
+        "chapter_name": "Returns",
+        "question": "What is the 3-year outer time limit u/s 44(2) for furnishing Annual Return (GSTR-9) for FY 2021-22 (due date 31st December 2022)?",
+        "options": [
+          "31st December 2024",
+          "31st December 2025",
+          "30th November 2025",
+          "31st March 2026"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 44(2), the 3-year bar runs from the due date of furnishing the Annual Return (31st Dec 2022 + 3 years = 31st Dec 2025)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S11_HARD_5",
+        "chapter_name": "Returns",
+        "question": "If Forge Unit-II's July 2022 GSTR-3B was never filed and 3 years expired in August 2025, can Forge Unit-II file GSTR-3B for August 2022 or any later month without filing July 2022?",
+        "options": [
+          "Yes, Section 39(10) automatically waives July 2022 after 3 years",
+          "No, under Section 39(10) sequential filing applies unless Government specifically notifies/enables exemption from the 3-year bar on portal or officer acts",
+          "Yes, if August 2022 is Nil",
+          "Only via GSTR-1A"
+        ],
+        "answer": 1,
+        "explanation": "Section 39(10) bars filing a return for a tax period if any previous period's return is unfiled, and Section 39(11) bars filing after 3 years (unless allowed by the Government on Council recommendations by notification). Thus taxpayers must file before the 3-year expiry to avoid permanent portal lock."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S12_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Section 46 Notice, Section 62 Best Judgment Assessment & Section 47 Late Fee Matrix",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Jupiter Traders</strong> (AATO ₹1.40 crore in FY 2024-25) failed to file its GSTR-3B for August 2025 (due 20th September 2025) having tax payable of ₹85,000. On 1st October 2025, the Proper Officer issued a notice under <strong>Section 46</strong> in Form GSTR-3A. Jupiter Traders still did not file the return within 15 days. Consequently, on 10th November 2025, the Proper Officer passed a Best Judgment Assessment order under <strong>Section 62</strong> assessing tax of ₹1,50,000 plus interest and penalty. Jupiter Traders finally filed its valid August 2025 GSTR-3B on 28th December 2025 (total delay: 99 days).</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S12_HARD_1",
+        "chapter_name": "Returns",
+        "question": "What happens to the Best Judgment Assessment order dated 10th November 2025 when Jupiter Traders files its valid GSTR-3B on 28th December 2025?",
+        "options": [
+          "The order remains valid because 30 days from 10th November 2025 have expired",
+          "The order is deemed to have been withdrawn because valid GSTR-3B was furnished within 60 days of service of the Section 62 order (28th Dec is 48 days from 10th Nov)",
+          "The order is withdrawn only if Jupiter Traders files an appeal u/s 107",
+          "Only the penalty is withdrawn; ₹1,50,000 tax stays"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 62(2), if the registered person furnishes a valid return within 60 days of the service of the best judgment assessment order (extendable by another 60 days on payment of additional late fee), the assessment order shall be deemed to have been withdrawn, though liability for interest u/s 50 and late fee u/s 47 continues."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S12_HARD_2",
+        "chapter_name": "Returns",
+        "question": "What is the late fee payable by Jupiter Traders (AATO ₹1.40 crore, non-Nil return) for the 99-day delay in filing August 2025 GSTR-3B?",
+        "options": [
+          "₹4,950 (₹50/day × 99 days)",
+          "₹2,000 (₹1,000 CGST + ₹1,000 SGST — rationalised cap for AATO ≤ ₹1.5 crore)",
+          "₹5,000 (₹2,500 CGST + ₹2,500 SGST)",
+          "₹10,000 (₹5,000 CGST + ₹5,000 SGST)"
+        ],
+        "answer": 1,
+        "explanation": "For GSTR-3B (non-Nil) where AATO in preceding FY is up to ₹1.5 crore, the rationalised late fee is ₹50/day (₹25+₹25) subject to a maximum cap of ₹2,000 (₹1,000 CGST + ₹1,000 SGST). Thus 99 × ₹50 = ₹4,950 is capped at ₹2,000."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S12_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Had Jupiter Traders filed August 2025 GSTR-3B on 15th February 2026 (97 days after 10th Nov 2025, i.e., within the extended 60+60 = 120-day window u/s 62(2)), what additional condition applies for deemed withdrawal of the Section 62 order?",
+        "options": [
+          "No additional condition",
+          "Payment of an additional late fee of ₹100 per day (₹100 CGST + ₹100 SGST = ₹200/day) for each day of delay beyond the initial 60 days",
+          "Payment of 10% pre-deposit",
+          "Approval of High Court"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Section 62(2), if the valid return is not furnished within 60 days, it may be furnished within a further period of 60 days on payment of an additional late fee of ₹100 for each day of delay beyond 60 days (₹100 CGST + ₹100 SGST) in addition to normal late fee u/s 47."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S12_HARD_4",
+        "chapter_name": "Returns",
+        "question": "If Jupiter Traders had an AATO of ₹6.50 crore instead of ₹1.40 crore, what would be the maximum late fee cap (CGST + SGST) under Section 47(1) for the 99-day delay in GSTR-3B?",
+        "options": [
+          "₹2,000",
+          "₹5,000",
+          "₹4,950 (₹50/day × 99 days, which is below the ₹10,000 cap for AATO > ₹5 crore)",
+          "₹10,000"
+        ],
+        "answer": 2,
+        "explanation": "For AATO > ₹5 crore, the rationalised late fee for GSTR-1/GSTR-3B is ₹50/day (₹25 CGST + ₹25 SGST) capped at ₹10,000 (₹5,000 CGST + ₹5,000 SGST). Since 99 × ₹50 = ₹4,950 is less than ₹10,000, the actual late fee is ₹4,950!"
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S12_HARD_5",
+        "chapter_name": "Returns",
+        "question": "Does Section 46 (15-day notice) apply to non-filing of Form GSTR-1?",
+        "options": [
+          "Yes, Section 46 covers Section 37, 39, 44, and 45",
+          "No, Section 46 specifically mentions failure to furnish a return under Section 39, Section 44, or Section 45 (GSTR-1 is a statement u/s 37, not a return u/s 39/44/45)",
+          "Yes, only for QRMP taxpayers",
+          "Yes, for NRTP only"
+        ],
+        "answer": 1,
+        "explanation": "Section 46 applies when a registered person fails to furnish a return under Section 39, Section 44, or Section 45. Form GSTR-1 is an outward supply statement under Section 37."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S13_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Section 48 & Rules 83/83A/84 — GSTP Qualification, Deemed Confirmation & Scope",
+    "difficulty": "hard",
+    "caseText": "<p><strong>Mr. Rohan</strong>, an Indian citizen and a retired Group-B Gazetted Officer of the State Commercial Tax Department (who worked for 4 years in tax administration and retired 1 year ago), wants to enrol as a GST Practitioner (GSTP). Meanwhile, <strong>Ms. Priya</strong> (a commerce graduate who passed the NACIN GSTP examination under Rule 83A) is already enrolled as a GSTP and is authorised by <strong>Pinnacle Corp</strong> to prepare GSTR-3B and file a refund application. Ms. Priya submits Pinnacle Corp's GSTR-3B on the portal on 19th November 2025, and the portal sends an SMS/email confirmation request to Pinnacle Corp, which Pinnacle Corp fails to respond to before 20th November 2025.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S13_HARD_1",
+        "chapter_name": "Returns",
+        "question": "Is Mr. Rohan (retired officer with 4 years of service) eligible to enrol as a GSTP on the basis of his departmental service?",
+        "options": [
+          "Yes, because a retired Group-B Gazetted Officer of the Commercial Tax Department with at least 2 years of service is eligible under Rule 83(1)(c)(i)",
+          "No, retired officers require at least 5 years of service",
+          "No, retired officers are barred for 2 years after retirement",
+          "Yes, only if he passes the NACIN exam first"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 83(1)(c)(i), a retired officer of the Commercial Tax Department of any State Government or of CBIC who worked in a post not lower in rank than that of a Group-B Gazetted officer for a period of not less than 2 years is eligible to enrol as a GSTP (note: he cannot represent clients in certain proceedings for 1 year u/s 116(3), which has already elapsed)."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S13_HARD_2",
+        "chapter_name": "Returns",
+        "question": "What is the legal consequence of Pinnacle Corp failing to respond to the SMS/email confirmation request for the GSTR-3B submitted by Ms. Priya?",
+        "options": [
+          "The return is rejected and late fee applies",
+          "Failure to respond to the request for confirmation is treated as DEEMED CONFIRMATION, and Pinnacle Corp remains responsible for the correctness of particulars",
+          "Ms. Priya becomes personally liable for the tax",
+          "The return is held in abeyance for 15 days"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 48 read with Rule 83(7), where the registered person fails to respond to the request for confirmation of a statement/return prepared by a GSTP, it is treated as deemed confirmation, and the responsibility for correctness of particulars continues to rest with the registered person."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S13_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Which of the following statements is true regarding the refund application prepared by Ms. Priya on behalf of Pinnacle Corp?",
+        "options": [
+          "Deemed confirmation applies to refund applications just like GSTR-3B",
+          "Confirmation from the registered person is required for refund applications and amendment/cancellation of registration",
+          "A GSTP cannot prepare refund applications",
+          "A GSTP can sign and submit refund applications without client authorisation"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 83(8), a GSTP can prepare and file refund claims and applications for amendment/cancellation of registration, provided confirmation from the registered person is sought."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S13_HARD_4",
+        "chapter_name": "Returns",
+        "question": "Does a Chartered Accountant holding a Certificate of Practice need to pass the NACIN GSTP examination under Rule 83A to continue as a GSTP?",
+        "options": [
+          "Yes, every GSTP must pass the NACIN exam within 30 months",
+          "No, CAs, CSs, CMAs, Advocates, and retired officers are exempt from the Rule 83A examination requirement (which applies to graduates/sales tax practitioners/tax return preparers)",
+          "Only CAs with less than 5 years of practice must pass it",
+          "Yes, unless they only file GSTR-1"
+        ],
+        "answer": 1,
+        "explanation": "Under Rule 83(3) read with Rule 83A, the requirement to pass the GSTP examination conducted by NACIN applies to persons enrolled under Rule 83(1)(c)(ii) & (iii) (Sales Tax Practitioners/Tax Return Preparers) and graduates/post-graduates — NOT to CAs, CSs, CMAs, Advocates, or eligible retired officers."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S13_HARD_5",
+        "chapter_name": "Returns",
+        "question": "How does Ms. Priya authenticate statements prepared by her on the GST portal?",
+        "options": [
+          "Using Pinnacle Corp's username and password",
+          "Using her own separate GSTP User ID and Password, and affixing her Digital Signature or EVC using her credentials",
+          "By sending physical signed copies to the Proper Officer",
+          "Using Aadhaar OTP of the Proper Officer"
+        ],
+        "answer": 1,
+        "explanation": "GSTN provides a separate User ID and Password to the GSTP so she does not need the client's credentials, and the GSTP affixes her DSC or electronically verifies using her credentials."
+      }
+    ]
+  },
+  {
+    "case_id": "IDT_AI_MCQ_CH13_S14_HARD",
+    "case_chapter": [
+      "Returns"
+    ],
+    "topic": "Information Return (Sec 150 & 123), UIN (GSTR-11) & Rule 67A Multi-Compliance",
+    "difficulty": "hard",
+    "caseText": "<p>Examine three compliance scenarios: (1) <strong>State Land Registrar</strong> (appointed u/s 6 of the Registration Act, 1908) furnished an Information Return u/s 150(1) which the Commissioner found defective and intimated the defect on 1st June 2025. The Registrar failed to rectify the defect within 30 days (no extension sought). On 10th July 2025, the authority served a notice u/s 150(3) giving 45 days (till 24th August 2025) to furnish the return. The Registrar finally furnished a valid return on 18th October 2025 (55 days after 24th August 2025). (2) <strong>Consulate of Utopia</strong> (UIN holder) purchased office furniture on 12th August 2025 and wants to claim refund of GST paid. (3) <strong>Silent Traders</strong> has Nil outward supplies and Nil tax liability for September 2025.</p>",
+    "questions": [
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S14_HARD_1",
+        "chapter_name": "Returns",
+        "question": "Why was the authority empowered to issue a notice under Section 150(3) on 10th July 2025 even though the State Land Registrar had already submitted a return earlier?",
+        "options": [
+          "Because the authority can issue Section 150(3) notice anytime",
+          "Because failure to rectify the defect within 30 days u/s 150(2) meant the defective Information Return was treated as NOT FURNISHED at all",
+          "Because Section 150(3) applies only to State Land Registrars",
+          "Because 45 days had passed since 1st June 2025"
+        ],
+        "answer": 1,
+        "explanation": "Under the proviso to Section 150(2), if a defect intimated is not rectified within 30 days (or extended period), the Information Return is treated as not furnished, thereby triggering Section 150(3) notice for failure to furnish."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S14_HARD_2",
+        "chapter_name": "Returns",
+        "question": "What is the maximum penalty the Proper Officer can impose on the State Land Registrar under Section 123 for the 55-day delay beyond the Section 150(3) notice period?",
+        "options": [
+          "₹5,500 (₹100/day × 55 days)",
+          "₹5,000 (₹100/day × 55 days = ₹5,500, capped at ₹5,000 — ₹2,500 CGST + ₹2,500 SGST)",
+          "₹2,750 (₹50/day × 55 days)",
+          "₹10,000"
+        ],
+        "answer": 1,
+        "explanation": "Under Section 123, the penalty for failure to furnish Information Return within the period specified in the Section 150(3) notice is ₹100 per day (₹50 CGST + ₹50 SGST) subject to a maximum of ₹5,000 (₹2,500 CGST + ₹2,500 SGST). Since 55 × ₹100 = ₹5,500, it is capped at ₹5,000."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S14_HARD_3",
+        "chapter_name": "Returns",
+        "question": "Which statement must the Consulate of Utopia (UIN holder) furnish under Rule 82 to claim refund of GST paid on the office furniture?",
+        "options": [
+          "Form GSTR-11",
+          "Form GSTR-10",
+          "Form GSTR-5",
+          "Form GSTR-3B"
+        ],
+        "answer": 0,
+        "explanation": "Under Rule 82, a UIN holder claiming refund of taxes paid on inward supplies furnishes details of such inward supplies in Form GSTR-11."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S14_HARD_4",
+        "chapter_name": "Returns",
+        "question": "Which of the following Nil returns/statements CANNOT be furnished via SMS facility under Rule 67A?",
+        "options": [
+          "Nil Form GSTR-1",
+          "Nil Form GSTR-3B",
+          "Nil Form GST CMP-08",
+          "Nil Form GSTR-9 (Annual Return)"
+        ],
+        "answer": 3,
+        "explanation": "Rule 67A provides the SMS facility for furnishing Nil Form GSTR-1, Nil Form GSTR-3B, and Nil Form GST CMP-08 — not for Annual Return Form GSTR-9."
+      },
+      {
+        "question_id": "IDT_AI_MCQ_CH13_S14_HARD_5",
+        "chapter_name": "Returns",
+        "question": "Can Silent Traders file a Nil GSTR-3B via SMS for September 2025 if it has an unfiled GSTR-3B for August 2025?",
+        "options": [
+          "Yes, SMS filing bypasses Section 39(10)",
+          "No, Section 39(10) sequential filing applies even to Nil returns; August 2025 GSTR-3B must be filed first",
+          "Yes, if August 2025 was also Nil",
+          "Only if turnover is below ₹1.5 crore"
+        ],
+        "answer": 1,
+        "explanation": "Sequential filing under Section 39(10) applies equally to Nil returns; a taxpayer cannot furnish GSTR-3B (even Nil via SMS) for September 2025 if August 2025 GSTR-3B has not been furnished."
+      }
+    ]
+  }
 ];
