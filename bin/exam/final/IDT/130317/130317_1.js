@@ -4,8 +4,112 @@
 // ==========================================
 
 const SESSION_130317_MCQ_KEY = "cn_idt_130317_seen_mcqs";
+const EXAM_STORAGE_PREFIX = "calcium_exam_v1_";
 const TARGET_MCQ_COUNT = 23;
 const EXAM_DURATION_SECONDS = 40 * 60; // 40 Minutes
+
+function examKey(scenarioId) {
+    return `${EXAM_STORAGE_PREFIX}${scenarioId}`;
+}
+
+function loadExamState(scenarioId) {
+    try {
+        const raw = localStorage.getItem(examKey(scenarioId));
+        return raw ? JSON.parse(raw) : { answers: {}, elapsedSec: 0, filter: "all", submitted: false, score: null };
+    } catch (e) {
+        return { answers: {}, elapsedSec: 0, filter: "all", submitted: false, score: null };
+    }
+}
+
+function saveExamState(scenarioId, patch) {
+    const current = loadExamState(scenarioId);
+    const next = Object.assign({}, current, patch, { updatedAt: Date.now() });
+    try {
+        localStorage.setItem(examKey(scenarioId), JSON.stringify(next));
+    } catch (e) {
+        // Ignore quota errors on private/full storage
+    }
+    return next;
+}
+
+function clearExamState(scenarioId) {
+    try {
+        localStorage.removeItem(examKey(scenarioId));
+    } catch (e) {}
+}
+
+function getExamScenarioStorageId(chaps) {
+    const ids = (chaps || []).map(c => c.id).filter(Boolean).sort();
+    return ids.length > 0 ? `idt_130317_${ids.join("_")}` : "idt_130317_all";
+}
+
+function exportExamAttemptJson() {
+    const sid = getExamScenarioStorageId(activeChapters);
+    const saved = loadExamState(sid);
+    const result = calculateMcqScore();
+    const payload = {
+        schema: "calcium_exam_v1",
+        subject: "IDT",
+        examType: "130317_MCQS_ONLY",
+        exportedAt: new Date().toISOString(),
+        chapters: activeChapters.map(c => ({ id: c.id, num: c.num, name: c.name })),
+        elapsedSec: saved.elapsedSec || 0,
+        submitted: !!examState.examCompleted,
+        score: examState.examCompleted ? result : null,
+        answers: examState.userAnswersMap || {},
+        selectedMCQs: examState.selectedMCQs || []
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `calcium_idt_130317_${new Date().toISOString().slice(0, 10)}.json`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function triggerImportExamAttemptJson() {
+    const input = document.createElement("input");
+    input.type = "file";
+    input.accept = "application/json,.json";
+    input.onchange = (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+            try {
+                const parsed = JSON.parse(String(reader.result || "{}"));
+                if (!Array.isArray(parsed.selectedMCQs) || parsed.selectedMCQs.length === 0) {
+                    alert("Invalid attempt JSON file: missing selectedMCQs.");
+                    return;
+                }
+                const sid = getExamScenarioStorageId(activeChapters);
+                examState.selectedMCQs = assignMcqMarks(parsed.selectedMCQs);
+                examState.userAnswersMap = parsed.answers && typeof parsed.answers === "object" ? parsed.answers : {};
+                examState.examCompleted = !!parsed.submitted;
+                saveExamState(sid, {
+                    selectedMCQs: examState.selectedMCQs,
+                    answers: examState.userAnswersMap,
+                    elapsedSec: Number(parsed.elapsedSec) || 0,
+                    submitted: examState.examCompleted,
+                    score: parsed.score || null
+                });
+                if (examState.examCompleted) {
+                    finishExam(true);
+                } else {
+                    generateExamData();
+                    renderIdtBookPages(examState);
+                }
+            } catch (err) {
+                alert("Could not import attempt JSON: " + (err && err.message ? err.message : "Invalid file"));
+            }
+        };
+        reader.readAsText(file);
+    };
+    input.click();
+}
 
 // ------------------------------------------
 // CLOUDFLARE MCQ CONFIGURATION
@@ -545,16 +649,35 @@ function selectOption(el) {
     el.classList.add('selected');
     el.style.borderColor = '#2563eb';
     const optIdx = parseInt(el.getAttribute('data-optidx') || el.id.split('-').pop(), 10);
-    if (!isNaN(optIdx)) examState.userAnswersMap[qid] = optIdx;
+    if (!isNaN(optIdx)) {
+        examState.userAnswersMap[qid] = optIdx;
+        saveExamState(getExamScenarioStorageId(activeChapters), {
+            answers: examState.userAnswersMap
+        });
+    }
 }
 
+let elapsedTrackerId = null;
+
 function finishExam(skipConfirm = false) {
-    if (examState.examCompleted) return;
+    if (examState.examCompleted && !skipConfirm) return;
     if (!skipConfirm && !confirm("Are you sure you want to conclude the MCQ exam? Once submitted, your answers will be locked and complete solutions will be revealed.")) {
         return;
     }
     examState.examCompleted = true;
+    if (elapsedTrackerId) {
+        clearInterval(elapsedTrackerId);
+        elapsedTrackerId = null;
+    }
     stopIdtExamTimer();
+
+    const result = calculateMcqScore();
+    const sid = getExamScenarioStorageId(activeChapters);
+    saveExamState(sid, {
+        answers: examState.userAnswersMap,
+        submitted: true,
+        score: result
+    });
 
     const totalQs = getTotalSelectedMcqCount() || TARGET_MCQ_COUNT;
     const totalMarks = getTotalSelectedMcqMarks() || 30;
@@ -574,7 +697,10 @@ function finishExam(skipConfirm = false) {
             userAnswersMap: examState.userAnswersMap,
             activeChapters: activeChapters,
             actions: [
-                { label: "Take Another MCQ Exam", variant: "primary", href: "./130317.html" },
+                { label: "Take Another MCQ Exam", variant: "primary", onClick: () => { clearExamState(sid); window.location.href = "./130317.html"; } },
+                { label: "Export Attempt (.json)", variant: "secondary", onClick: exportExamAttemptJson },
+                { label: "Import Attempt (.json)", variant: "secondary", onClick: triggerImportExamAttemptJson },
+                { label: "Reset Saved Attempt", variant: "secondary", onClick: () => { clearExamState(sid); window.location.reload(); } },
                 { label: "Return to IDT Home", variant: "secondary", href: "../eidt.html" }
             ]
         });
@@ -589,6 +715,8 @@ function finishExam(skipConfirm = false) {
 
 document.addEventListener("DOMContentLoaded", async () => {
     activeChapters = getSelectedChaptersConfig();
+    const sid = getExamScenarioStorageId(activeChapters);
+    const savedState = loadExamState(sid);
     const overlay = document.getElementById('cf-loading-overlay');
     const subEl = document.getElementById('cf-loading-sub');
     if (subEl) {
@@ -596,26 +724,61 @@ document.addEventListener("DOMContentLoaded", async () => {
         subEl.textContent = `Making MCQ case scenarios, please wait (${activeChapters.length} ${chapLabel})...`;
     }
 
-    try {
-        examState.selectedMCQs = assignMcqMarks(await fetchMcqsFromCloudflare(activeChapters, TARGET_MCQ_COUNT));
-    } catch (err) {
-        if (overlay) {
-            const isCorsOrNet = !err.message || /failed to fetch|networkerror/i.test(err.message);
-            const detailMsg = isCorsOrNet
-                ? `Network / CORS blocked: your Cloudflare Worker only allows <code>https://calciumnotes.com</code> (current origin: <code>${window.location.origin}</code>). Deploy to <code>calciumnotes.com</code> or allow this origin in your Worker.`
-                : err.message;
-            overlay.innerHTML = `
-                <div style="max-width:460px; text-align:center; padding:24px; background:#fff; border-radius:16px; border:1px solid #fecaca;">
-                    <h3 style="color:#dc2626; margin-bottom:8px;">Unable to Load MCQs</h3>
-                    <p style="font-size:14px; color:#475569; margin-bottom:16px; line-height:1.5;">${detailMsg}</p>
-                    <button type="button" onclick="window.location.href='./130317.html'" style="background:#2563eb; color:#fff; border:none; padding:10px 18px; border-radius:8px; cursor:pointer; font-weight:600;">Back to Chapter Selection</button>
-                </div>
-            `;
+    const hasSavedQuestions = Array.isArray(savedState.selectedMCQs) && savedState.selectedMCQs.length > 0;
+    if (hasSavedQuestions) {
+        examState.selectedMCQs = assignMcqMarks(savedState.selectedMCQs);
+        examState.userAnswersMap = savedState.answers && typeof savedState.answers === "object" ? savedState.answers : {};
+        examState.examCompleted = !!savedState.submitted;
+        const remainingSec = Math.max(60, EXAM_DURATION_SECONDS - (Number(savedState.elapsedSec) || 0));
+        examState.durationSeconds = remainingSec;
+    } else {
+        try {
+            examState.selectedMCQs = assignMcqMarks(await fetchMcqsFromCloudflare(activeChapters, TARGET_MCQ_COUNT));
+            saveExamState(sid, {
+                selectedMCQs: examState.selectedMCQs,
+                answers: {},
+                elapsedSec: 0,
+                filter: "all",
+                submitted: false,
+                score: null
+            });
+        } catch (err) {
+            if (overlay) {
+                const isCorsOrNet = !err.message || /failed to fetch|networkerror/i.test(err.message);
+                const detailMsg = isCorsOrNet
+                    ? `Network / CORS blocked: your Cloudflare Worker only allows <code>https://calciumnotes.com</code> (current origin: <code>${window.location.origin}</code>). Deploy to <code>calciumnotes.com</code> or allow this origin in your Worker.`
+                    : err.message;
+                overlay.innerHTML = `
+                    <div style="max-width:460px; text-align:center; padding:24px; background:#fff; border-radius:16px; border:1px solid #fecaca;">
+                        <h3 style="color:#dc2626; margin-bottom:8px;">Unable to Load MCQs</h3>
+                        <p style="font-size:14px; color:#475569; margin-bottom:16px; line-height:1.5;">${detailMsg}</p>
+                        <button type="button" onclick="window.location.href='./130317.html'" style="background:#2563eb; color:#fff; border:none; padding:10px 18px; border-radius:8px; cursor:pointer; font-weight:600;">Back to Chapter Selection</button>
+                    </div>
+                `;
+            }
+            return;
         }
-        return;
     }
 
     if (overlay) overlay.style.display = 'none';
+
+    if (examState.examCompleted) {
+        finishExam(true);
+        return;
+    }
+
+    let elapsed = Number(savedState.elapsedSec) || 0;
+    elapsedTrackerId = setInterval(() => {
+        if (examState.examCompleted) return;
+        elapsed++;
+        if (elapsed % 5 === 0) {
+            saveExamState(sid, { elapsedSec: elapsed });
+        }
+    }, 1000);
+    window.addEventListener("beforeunload", () => {
+        if (!examState.examCompleted) saveExamState(sid, { elapsedSec: elapsed });
+    });
+
     generateExamData();
     renderIdtBookPages(examState);
     window.addEventListener('resize', debounce(() => { if (!examState.examCompleted) renderIdtBookPages(examState); }, 300));
