@@ -5,11 +5,16 @@
 
 const SESSION_130317_MCQ_KEY = "cn_idt_130317_seen_mcqs";
 const EXAM_STORAGE_PREFIX = "calcium_exam_v1_";
+const EXAM_LEFT_FLAG_PREFIX = "calcium_exam_left_v1_";
 const TARGET_MCQ_COUNT = 23;
 const EXAM_DURATION_SECONDS = 40 * 60; // 40 Minutes
 
 function examKey(scenarioId) {
     return `${EXAM_STORAGE_PREFIX}${scenarioId}`;
+}
+
+function examLeftFlagKey(sid) {
+    return `${EXAM_LEFT_FLAG_PREFIX}${sid}`;
 }
 
 function loadExamState(scenarioId) {
@@ -724,18 +729,26 @@ document.addEventListener("DOMContentLoaded", async () => {
         subEl.textContent = `Making MCQ case scenarios, please wait (${activeChapters.length} ${chapLabel})...`;
     }
 
-    // Detect browser refresh (F5 / Reload button)
+    const leftFlagKey = examLeftFlagKey(sid);
+    let returnedAfterLeaving = false;
+    try {
+        returnedAfterLeaving = sessionStorage.getItem(leftFlagKey) === "1";
+        if (returnedAfterLeaving) {
+            sessionStorage.removeItem(leftFlagKey);
+        }
+    } catch (e) {}
+
     const navEntries = (typeof performance !== "undefined" && performance.getEntriesByType)
         ? performance.getEntriesByType("navigation")
         : [];
     const isPageReload = navEntries.length > 0 && navEntries[0].type === "reload";
 
-    // Only resume if there are saved questions, NOT submitted, and NOT a manual reload
     const hasUnfinishedSavedExam =
         Array.isArray(savedState.selectedMCQs) &&
         savedState.selectedMCQs.length > 0 &&
         !savedState.submitted &&
-        !isPageReload;
+        !isPageReload &&
+        !returnedAfterLeaving;
 
     if (hasUnfinishedSavedExam) {
         examState.selectedMCQs = assignMcqMarks(savedState.selectedMCQs);
@@ -788,8 +801,21 @@ document.addEventListener("DOMContentLoaded", async () => {
             saveExamState(sid, { elapsedSec: elapsed });
         }
     }, 1000);
-    window.addEventListener("beforeunload", () => {
-        if (!examState.examCompleted) saveExamState(sid, { elapsedSec: elapsed });
+    const markExamLeft = () => {
+        if (!examState.examCompleted) {
+            saveExamState(sid, { elapsedSec: elapsed });
+            try {
+                sessionStorage.setItem(leftFlagKey, "1");
+            } catch (e) {}
+        }
+    };
+    window.addEventListener("pagehide", markExamLeft);
+    window.addEventListener("beforeunload", markExamLeft);
+    window.addEventListener("pageshow", (event) => {
+        if (event.persisted && !examState.examCompleted) {
+            clearExamState(sid);
+            window.location.reload();
+        }
     });
 
     generateExamData();
