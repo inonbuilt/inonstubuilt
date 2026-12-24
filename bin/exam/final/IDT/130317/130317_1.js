@@ -49,7 +49,6 @@ function getCloudflareEndpoint() {
 
 function getSelectedChaptersConfig() {
     const catalog = (typeof IDT_CHAPTER_CATALOG !== 'undefined') ? IDT_CHAPTER_CATALOG : [];
-    const readyCatalog = catalog.filter(c => READY_CHAPTER_IDS.has(c.id));
     let chaps = [];
 
     try {
@@ -61,21 +60,21 @@ function getSelectedChaptersConfig() {
 
         if (chapsParam) {
             const ids = chapsParam.split(',').map(s => s.trim().toLowerCase()).filter(Boolean);
-            chaps = readyCatalog.filter(c => ids.includes(c.id.toLowerCase()));
+            chaps = catalog.filter(c => ids.includes(c.id.toLowerCase()));
         } else {
             const saved = localStorage.getItem('idt_130317_chapters');
             if (saved) {
                 const parsed = JSON.parse(saved);
                 if (Array.isArray(parsed) && parsed.length > 0) {
-                    chaps = readyCatalog.filter(c => parsed.includes(c.id));
+                    chaps = catalog.filter(c => parsed.includes(c.id));
                 }
             }
         }
     } catch (e) {
-        chaps = readyCatalog;
+        chaps = catalog;
     }
 
-    if (!chaps || chaps.length === 0) chaps = readyCatalog;
+    if (!chaps || chaps.length === 0) chaps = catalog;
     return chaps;
 }
 
@@ -197,16 +196,51 @@ function normalizeMcqPayload(rawPayload) {
     return blocks;
 }
 
+function getExplicitChapterLabels(obj) {
+    if (!obj || typeof obj !== 'object') return [];
+    const labels = [];
+    if (Array.isArray(obj.case_chapter)) labels.push(...obj.case_chapter);
+    else if (obj.case_chapter) labels.push(obj.case_chapter);
+    if (Array.isArray(obj.chapter_name)) labels.push(...obj.chapter_name);
+    else if (obj.chapter_name) labels.push(obj.chapter_name);
+    if (obj.chapter) labels.push(obj.chapter);
+    return labels.map(s => String(s || '').trim()).filter(Boolean);
+}
+
 function blockMatchesSelectedChapters(block, chaps, allowFallback = false) {
     if (!chaps || chaps.length === 0) return true;
+    const selectedIds = new Set(chaps.map(c => c.id));
+
+    const explicitLabels = []
+        .concat(getExplicitChapterLabels(block))
+        .concat((block.questions || []).flatMap(q => getExplicitChapterLabels(q)));
+
+    if (explicitLabels.length > 0 && typeof matchIdtChapterFromText === 'function') {
+        const resolvedIds = explicitLabels
+            .map(lbl => matchIdtChapterFromText(lbl))
+            .filter(Boolean)
+            .map(hit => hit.id);
+
+        if (resolvedIds.length > 0) {
+            return resolvedIds.some(id => selectedIds.has(id));
+        }
+
+        // Direct case-insensitive name/id match if catalog helper didn't resolve
+        const lowerLabels = explicitLabels.map(l => l.toLowerCase());
+        return chaps.some(c =>
+            lowerLabels.includes((c.name || '').toLowerCase()) ||
+            lowerLabels.includes((c.id || '').toLowerCase())
+        );
+    }
+
     if (typeof itemMatchesIdtChapter !== 'function') return true;
     if (chaps.some(cDef => itemMatchesIdtChapter(block, cDef, allowFallback))) return true;
     return (block.questions || []).some(q => chaps.some(cDef => itemMatchesIdtChapter(q, cDef, allowFallback)));
 }
 
 /**
- * Picks blocks/questions so total MCQ count equals targetCount (23).
- * If a case scenario has more questions than remaining needed, slices its questions cleanly.
+ * Picks blocks/questions strictly from selected chapters so total MCQ count is up to targetCount (23).
+ * Never mixes in MCQs from unselected chapters.
  */
 function selectExactMcqCount(poolBlocks, chaps, targetCount = TARGET_MCQ_COUNT) {
     const seenSet = getSessionSeenSet(SESSION_130317_MCQ_KEY);
@@ -216,7 +250,7 @@ function selectExactMcqCount(poolBlocks, chaps, targetCount = TARGET_MCQ_COUNT) 
         directBlocks = poolBlocks.filter(b => blockMatchesSelectedChapters(b, chaps, true));
     }
     if (directBlocks.length === 0) {
-        directBlocks = poolBlocks.slice();
+        return [];
     }
 
     // Prefer unseen blocks first, then seen blocks if needed to reach 23 questions
@@ -250,11 +284,6 @@ function selectExactMcqCount(poolBlocks, chaps, targetCount = TARGET_MCQ_COUNT) 
 
     addFromPool(orderedPool);
 
-    // If selected chapters had fewer than 23 questions total, top up from remaining pool
-    if (totalPickedQs < targetCount && directBlocks.length < poolBlocks.length) {
-        addFromPool(shuffleArray(poolBlocks));
-    }
-
     saveSessionSeenSet(SESSION_130317_MCQ_KEY, seenSet);
     return pickedBlocks;
 }
@@ -286,57 +315,82 @@ async function fetchSingleCloudflareCall(endpoint) {
     }
 }
 
+function buildChapterEndpoint(baseEndpoint, chap) {
+    if (!chap) return baseEndpoint;
+    try {
+        const u = new URL(baseEndpoint, window.location.href);
+        if (chap.name) u.searchParams.set("chapter", chap.name);
+        if (chap.id) u.searchParams.set("chapter_id", chap.id);
+        return u.toString();
+    } catch (e) {
+        const sep = baseEndpoint.includes("?") ? "&" : "?";
+        return `${baseEndpoint}${sep}chapter=${encodeURIComponent(chap.name || "")}&chapter_id=${encodeURIComponent(chap.id || "")}`;
+    }
+}
+
 async function fetchMcqsFromCloudflare(chaps, targetCount = TARGET_MCQ_COUNT) {
     const endpoint = getCloudflareEndpoint();
     if (!endpoint) {
         throw new Error("Cloudflare MCQ endpoint is not configured yet. Please add your Cloudflare Worker URL in 130317_1.js.");
     }
 
-    const firstBatch = await fetchSingleCloudflareCall(endpoint);
+    const chapterList = Array.isArray(chaps) && chaps.length > 0 ? chaps : [];
     const collectedBlocks = [];
     const seenBlockSigs = new Set();
-    let totalQuestions = 0;
+    let matchedQuestions = 0;
+    let chapCursor = 0;
+
+    function nextEndpoint() {
+        if (chapterList.length === 0) return endpoint;
+        const targetChap = chapterList[chapCursor % chapterList.length];
+        chapCursor++;
+        return buildChapterEndpoint(endpoint, targetChap);
+    }
 
     function addBlocks(blocks) {
         blocks.forEach((b, idx) => {
             const sig = getItemSignature(b) || b.case_id || `BLOCK_${collectedBlocks.length}_${idx}`;
             if (!seenBlockSigs.has(sig) && b.questions && b.questions.length > 0) {
                 seenBlockSigs.add(sig);
-                collectedBlocks.push(b);
-                totalQuestions += b.questions.length;
+                if (blockMatchesSelectedChapters(b, chapterList, false)) {
+                    collectedBlocks.push(b);
+                    matchedQuestions += b.questions.length;
+                }
             }
         });
     }
 
+    const firstBatch = await fetchSingleCloudflareCall(nextEndpoint());
     addBlocks(firstBatch);
 
-    // If the Worker returns one scenario per call (e.g. 5 questions), fetch additional scenarios until we have >= 23 questions
+    // If the Worker returns one scenario per call (e.g. 5 questions), fetch additional scenarios until we have >= 23 matching questions
     const maxExtra = CLOUDFLARE_MCQ_CONFIG.maxBatchRequests || 12;
     let attempts = 0;
-    while (totalQuestions < targetCount && attempts < maxExtra) {
-        const needed = targetCount - totalQuestions;
-        const parallelCalls = Math.min(3, Math.ceil(needed / 4));
+    while (matchedQuestions < targetCount && attempts < maxExtra) {
+        const needed = targetCount - matchedQuestions;
+        const parallelCalls = Math.min(3, Math.max(1, Math.ceil(needed / 4)));
         const promises = [];
         for (let i = 0; i < parallelCalls; i++) {
             attempts++;
-            promises.push(fetchSingleCloudflareCall(endpoint).catch(() => []));
+            promises.push(fetchSingleCloudflareCall(nextEndpoint()).catch(() => []));
         }
         const results = await Promise.all(promises);
         let addedThisRound = 0;
         results.forEach(batch => {
-            const before = totalQuestions;
+            const before = matchedQuestions;
             addBlocks(batch);
-            addedThisRound += (totalQuestions - before);
+            addedThisRound += (matchedQuestions - before);
         });
-        if (addedThisRound === 0) break;
+        if (addedThisRound === 0 && collectedBlocks.length > 0) break;
     }
 
     if (collectedBlocks.length === 0) {
-        throw new Error("Cloudflare returned 0 MCQs");
+        const names = chapterList.map(c => c.name).join(", ");
+        throw new Error(`No MCQs returned by Cloudflare for the selected chapter(s): ${names || "All"}.`);
     }
 
     mcqDataSourceLabel = "Cloudflare";
-    return selectExactMcqCount(collectedBlocks, chaps, targetCount);
+    return selectExactMcqCount(collectedBlocks, chapterList, targetCount);
 }
 
 function assignMcqMarks(blocks) {
