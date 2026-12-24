@@ -724,14 +724,32 @@ document.addEventListener("DOMContentLoaded", async () => {
         subEl.textContent = `Making MCQ case scenarios, please wait (${activeChapters.length} ${chapLabel})...`;
     }
 
-    const hasSavedQuestions = Array.isArray(savedState.selectedMCQs) && savedState.selectedMCQs.length > 0;
-    if (hasSavedQuestions) {
+    // Detect browser refresh (F5 / Reload button)
+    const navEntries = (typeof performance !== "undefined" && performance.getEntriesByType)
+        ? performance.getEntriesByType("navigation")
+        : [];
+    const isPageReload = navEntries.length > 0 && navEntries[0].type === "reload";
+
+    // Only resume if there are saved questions, NOT submitted, and NOT a manual reload
+    const hasUnfinishedSavedExam =
+        Array.isArray(savedState.selectedMCQs) &&
+        savedState.selectedMCQs.length > 0 &&
+        !savedState.submitted &&
+        !isPageReload;
+
+    if (hasUnfinishedSavedExam) {
         examState.selectedMCQs = assignMcqMarks(savedState.selectedMCQs);
         examState.userAnswersMap = savedState.answers && typeof savedState.answers === "object" ? savedState.answers : {};
-        examState.examCompleted = !!savedState.submitted;
+        examState.examCompleted = false;
         const remainingSec = Math.max(60, EXAM_DURATION_SECONDS - (Number(savedState.elapsedSec) || 0));
         examState.durationSeconds = remainingSec;
     } else {
+        // Clear old finished/stale attempt so a fresh random paper is fetched
+        clearExamState(sid);
+        examState.userAnswersMap = {};
+        examState.examCompleted = false;
+        examState.durationSeconds = EXAM_DURATION_SECONDS;
+
         try {
             examState.selectedMCQs = assignMcqMarks(await fetchMcqsFromCloudflare(activeChapters, TARGET_MCQ_COUNT));
             saveExamState(sid, {
@@ -762,12 +780,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     if (overlay) overlay.style.display = 'none';
 
-    if (examState.examCompleted) {
-        finishExam(true);
-        return;
-    }
-
-    let elapsed = Number(savedState.elapsedSec) || 0;
+    let elapsed = hasUnfinishedSavedExam ? (Number(savedState.elapsedSec) || 0) : 0;
     elapsedTrackerId = setInterval(() => {
         if (examState.examCompleted) return;
         elapsed++;
