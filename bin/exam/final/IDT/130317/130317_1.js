@@ -538,9 +538,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     const overlay = document.getElementById('cf-loading-overlay');
     const subEl = document.getElementById('cf-loading-sub');
     if (subEl) {
-        subEl.textContent = getCloudflareEndpoint()
-            ? `Fetching 23 MCQs from Cloudflare (${activeChapters.length} chapters)...`
-            : `Selecting 23 MCQs across ${activeChapters.length} chapter(s)...`;
+        const chapLabel = activeChapters.length === 1 ? "chapter" : "chapters";
+        subEl.textContent = `Making MCQ case scenarios, please wait (${activeChapters.length} ${chapLabel})...`;
     }
 
     try {
