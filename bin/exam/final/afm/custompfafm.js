@@ -827,16 +827,17 @@ function generateCustomDescriptivePaper(chaps, aiPct = 50) {
         return chaps.some(cDef => isExactChapterMatch(q.chapter_name || q.chapter, cDef.name));
     }).map(q => Object.assign({}, q, { _sourceBank: 'AI Bank', _cDef: getChapterDefForQuestion(q) }));
 
-    // 2. Question Bank Pool for selected chapters
+    // 2. Question Bank Pool for selected chapters (MTP + ICAI + Author QB)
     const rawMtps = (typeof descriptiveQuestions !== 'undefined' && Array.isArray(descriptiveQuestions)) ? descriptiveQuestions : [];
     const rawIcaibook = (typeof icaibookData !== 'undefined' && Array.isArray(icaibookData)) ? icaibookData : [];
+    const rawAut = (typeof autquestion !== 'undefined' && Array.isArray(autquestion)) ? autquestion : [];
 
-    const qbPool = rawMtps.concat(rawIcaibook).filter(q => {
+    const qbPool = rawMtps.concat(rawIcaibook, rawAut).filter(q => {
         const text = (q.chapter_name || "") + " " + (q.chapter || "") + " " + (q.question_html || "");
         return chaps.some(cDef => matchesKeywords(text, cDef.keywords));
     }).map(q => Object.assign({}, q, { _sourceBank: 'Question Bank', _cDef: getChapterDefForQuestion(q) }));
 
-    let fallbackQbPool = rawMtps.concat(rawIcaibook).filter(q => {
+    let fallbackQbPool = rawMtps.concat(rawIcaibook, rawAut).filter(q => {
         const text = (q.chapter_name || "") + " " + (q.chapter || "") + " " + (q.question_html || "");
         return chaps.some(cDef => matchesKeywords(text, cDef.fallbackKeywords));
     }).map(q => Object.assign({}, q, { _sourceBank: 'Question Bank', _cDef: getChapterDefForQuestion(q) }));
@@ -969,7 +970,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (typeof mcqData !== 'undefined' || typeof pf1_21_130317 !== 'undefined') {
         selectedMCQs = pickCustomMCQs(activeChapters, currentExamDistribution.aiPct, 3);
     }
-    if (typeof descriptiveQuestions !== 'undefined' || typeof icaibookData !== 'undefined' || typeof pfa1_21_17es !== 'undefined') {
+    if (typeof descriptiveQuestions !== 'undefined' || typeof icaibookData !== 'undefined' || typeof autquestion !== 'undefined' || typeof pfa1_21_17es !== 'undefined') {
         selectedDescriptive = generateCustomDescriptivePaper(activeChapters, currentExamDistribution.aiPct);
     }
 

@@ -1,6 +1,7 @@
 // =========================================================================
+// ICAI STUDY MATERIAL & EDITION 4 AFM BANK (DEDUPLICATED)
+// =========================================================================
 const icaibookData = [
-  // CHAPTER 1 & CHAPTER 2 (ICAI STUDY MATERIAL - VERIFIED)
   {
     question_id: "AFM_ICAIBOOK_CH01_ILLUS_01",
     question_type: "practical",
@@ -367,51 +368,6 @@ const icaibookData = [
     `
   },
   {
-    question_id: "AFM_ICAIBOOK_CH02_TYK_PR_01",
-    question_type: "practical",
-    source: "ICAI Study Material",
-    chapter_name: "Risk Management",
-    placement: 4,
-    marks: 8,
-    question_html: `
-      <p>Consider a portfolio consisting of a ₹ 200,00,000 investment in share XYZ and a ₹ 200,00,000 investment in share ABC. The daily standard deviation of both shares is 1% and the coefficient of correlation between them is 0.3. You are required to determine the 10-day 99% value at risk for the portfolio.</p>
-    `,
-    solution_html: `
-      <h4>1. Daily Standard Deviation of Individual Stocks</h4>
-      <ul>
-        <li>Standard deviation of Share XYZ ($₹$) = $1\\% \\times ₹ 200 \\text{ lakhs} = ₹ 2.00 \\text{ lakhs}$</li>
-        <li>Standard deviation of Share ABC ($₹$) = $1\\% \\times ₹ 200 \\text{ lakhs} = ₹ 2.00 \\text{ lakhs}$</li>
-        <li>Correlation coefficient ($r$) = $0.30$</li>
-      </ul>
-
-      <h4>2. Daily Variance and Standard Deviation of the Portfolio</h4>
-      <p>$$\\sigma_p^2 = \\sigma_1^2 + \\sigma_2^2 + 2 \\cdot r \\cdot \\sigma_1 \\cdot \\sigma_2$$</p>
-      <p>$$\\sigma_p^2 = (2)^2 + (2)^2 + (2 \\times 0.30 \\times 2 \\times 2) = 4 + 4 + 2.4 = 10.40 \\text{ (lakhs)}^2$$</p>
-      <p>$$\\sigma_p = \\sqrt{10.40} \\approx ₹ 3.2249 \\text{ lakhs}$$</p>
-
-      <hr style="margin: 12px 0; border: none; border-top: 1px dashed #ccc;" />
-      
-      <p><em>Alternative computation using portfolio weights:</em></p>
-      <ul>
-        <li>Total portfolio value = $₹ 200 \\text{ lakhs} + ₹ 200 \\text{ lakhs} = ₹ 400 \\text{ lakhs}$</li>
-        <li>$w_1 = 0.50, \\quad w_2 = 0.50$</li>
-      </ul>
-      <p>$$\\sigma_p^2(\\%) = (1)^2(0.50)^2 + (1)^2(0.50)^2 + 2(1)(1)(0.30)(0.50)(0.50) = 0.25 + 0.25 + 0.15 = 0.65\\%$$</p>
-      <p>$$\\sigma_p(\\%) = \\sqrt{0.65\\%} = 0.80623\\%$$</p>
-      <p>$$\\sigma_p \\text{ in amount} = ₹ 400 \\text{ lakhs} \\times 0.80623\\% = ₹ 3.2249 \\text{ lakhs} \\approx ₹ 3.22 \\text{ lakhs}$$</p>
-
-      <hr style="margin: 12px 0; border: none; border-top: 1px dashed #ccc;" />
-
-      <h4>3. Standard Deviation for 10-Day Period</h4>
-      <p>$$\\sigma_{10\\text{-day}} = \\sigma_p \\times \\sqrt{10} = ₹ 3.2249 \\text{ lakhs} \\times \\sqrt{10} = ₹ 3.2249 \\times 3.162277 = ₹ 10.18 \\text{ lakhs}$$</p>
-
-      <h4>4. 10-Day 99% Value at Risk (VAR)</h4>
-      <p>From the standard normal cumulative distribution table, the Z-score corresponding to a 99% confidence level (1% in the tail) is <strong>2.33</strong>.</p>
-      <p>$$\\text{VAR}_{10\\text{-day, 99\\%}} = Z \\times \\sigma_{10\\text{-day}} = 2.33 \\times ₹ 10.18 \\text{ lakhs} = ₹ 23.72 \\text{ lakhs}$$</p>
-    `
-  },
-//   CHAPTER 3: ADVANCED CAPITAL BUDGETING DECISIONS (ICAI STUDY MATERIAL - 44 ITEMS VERIFIED)
-  {
     question_id: "AFM_ICAIBOOK_CH03_TYK_TH_01",
     question_type: "theory",
     source: "ICAI Study Material",
@@ -572,103 +528,6 @@ const icaibookData = [
 
       <h4>(iii) Role of Standard Deviation in Decision Making</h4>
       <p>Standard deviation measures the dispersion of cash flows around the mean. It enables management to quantify the volatility of expected returns. When comparing projects of similar sizes and returns, the alternative with lower dispersion is chosen. Assuming a normal distribution, $\\sigma$ also allows management to evaluate the probability that NPV will fall below zero.</p>
-    `
-  },
-  {
-    question_id: "AFM_ICAIBOOK_CH03_TYK_PR_02",
-    question_type: "practical",
-    source: "ICAI Study Material",
-    chapter_name: "Advanced Capital Budgeting Decisions",
-    placement: 6,
-    marks: 6,
-    question_html: `
-      <p>Cyber Company is considering two mutually exclusive projects. Investment outlay of both the projects is ₹ 5,00,000 and each is expected to have a life of 5 years. Under three possible situations their annual cash flows and probabilities are as under:</p>
-      <div style="overflow-x:auto;">
-        <table border="1" style="width:100%; border-collapse:collapse; text-align:center;">
-          <thead>
-            <tr style="background-color:#f2f2f2;">
-              <th style="padding:6px; border:1px solid #ddd;">Situation</th>
-              <th style="padding:6px; border:1px solid #ddd;">Probabilities</th>
-              <th style="padding:6px; border:1px solid #ddd;">Project A (₹)</th>
-              <th style="padding:6px; border:1px solid #ddd;">Project B (₹)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>Good</td><td>0.3</td><td>6,00,000</td><td>5,00,000</td></tr>
-            <tr><td>Normal</td><td>0.4</td><td>4,00,000</td><td>4,00,000</td></tr>
-            <tr><td>Worse</td><td>0.3</td><td>2,00,000</td><td>3,00,000</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>The cost of capital is 7 per cent, which project should be accepted? Explain with workings.</p>
-    `,
-    solution_html: `
-      <h4>1. Expected Annual Cash Flow (ENCF)</h4>
-      <ul>
-        <li><strong>Project A:</strong> $(6,00,000 \\times 0.3) + (4,00,000 \\times 0.4) + (2,00,000 \\times 0.3) = ₹ 4,00,000$</li>
-        <li><strong>Project B:</strong> $(5,00,000 \\times 0.3) + (4,00,000 \\times 0.4) + (3,00,000 \\times 0.3) = ₹ 4,00,000$</li>
-      </ul>
-
-      <h4>2. Net Present Value (at 7% for 5 years, PVIFA = 4.100)</h4>
-      <ul>
-        <li>$$\\text{NPV}_A = (₹ 4,00,000 \\times 4.100) - ₹ 5,00,000 = ₹ 16,40,000 - ₹ 5,00,000 = ₹ 11,40,000$$</li>
-        <li>$$\\text{NPV}_B = (₹ 4,00,000 \\times 4.100) - ₹ 5,00,000 = ₹ 16,40,000 - ₹ 5,00,000 = ₹ 11,40,000$$</li>
-      </ul>
-
-      <h4>3. Standard Deviation of Annual Cash Flows ($\\sigma$)</h4>
-      <p><strong>Project A:</strong></p>
-      <p>$$\\sigma_A^2 = 0.3(6,00,000 - 4,00,000)^2 + 0.4(4,00,000 - 4,00,000)^2 + 0.3(2,00,000 - 4,00,000)^2 = 2.4 \\times 10^{10}$$</p>
-      <p>$$\\sigma_A = \\sqrt{24,00,00,00,000} \\approx \\mathbf{₹ 1,54,919.33}$$</p>
-
-      <p><strong>Project B:</strong></p>
-      <p>$$\\sigma_B^2 = 0.3(5,00,000 - 4,00,000)^2 + 0.4(4,00,000 - 4,00,000)^2 + 0.3(3,00,000 - 4,00,000)^2 = 0.6 \\times 10^{10}$$</p>
-      <p>$$\\sigma_B = \\sqrt{6,00,00,00,000} \\approx \\mathbf{₹ 77,459.66}$$</p>
-
-      <h4>Recommendation</h4>
-      <p>Both projects yield an identical Expected NPV of ₹ 11,40,000. Therefore, the decision is made on the basis of standard deviation. <strong>Project B</strong> is recommended because its standard deviation (₹ 77,459.66) is substantially lower than Project A (₹ 1,54,919.33), making it significantly less risky.</p>
-    `
-  },
-  {
-    question_id: "AFM_ICAIBOOK_CH03_TYK_PR_03",
-    question_type: "practical",
-    source: "ICAI Study Material",
-    chapter_name: "Advanced Capital Budgeting Decisions",
-    placement: 7,
-    marks: 4,
-    question_html: `
-      <p>A company is considering Projects X and Y with following information:</p>
-      <div style="overflow-x:auto;">
-        <table border="1" style="width:100%; border-collapse:collapse; text-align:center;">
-          <thead>
-            <tr style="background-color:#f2f2f2;">
-              <th style="padding:6px; border:1px solid #ddd;">Project</th>
-              <th style="padding:6px; border:1px solid #ddd;">Expected NPV (₹)</th>
-              <th style="padding:6px; border:1px solid #ddd;">Standard Deviation (₹)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>X</td><td>1,22,000</td><td>90,000</td></tr>
-            <tr><td>Y</td><td>2,25,000</td><td>1,20,000</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <ol type="i">
-        <li>Which project will you recommend based on the above data?</li>
-        <li>Explain whether your opinion will change, if you use coefficient of variation as a measure of risk.</li>
-        <li>Which measure is more appropriate in this situation and why?</li>
-      </ol>
-    `,
-    solution_html: `
-      <h4>(i) Recommendation Based on Absolute Dispersion (Standard Deviation)</h4>
-      <p>Based solely on standard deviation, <strong>Project X</strong> is recommended as it has a lower standard deviation (₹ 90,000) compared to Project Y (₹ 1,20,000), indicating lower absolute risk.</p>
-
-      <h4>(ii) Evaluation Using Coefficient of Variation (CV)</h4>
-      <p>$$\\text{CV}_X = \\frac{\\sigma_X}{\\text{ENPV}_X} = \\frac{₹ 90,000}{₹ 1,22,000} \\approx \\mathbf{0.738}$$</p>
-      <p>$$\\text{CV}_Y = \\frac{\\sigma_Y}{\\text{ENPV}_Y} = \\frac{₹ 1,20,000}{₹ 2,25,000} \\approx \\mathbf{0.533}$$</p>
-      <p>Yes, the opinion changes. Under Coefficient of Variation, <strong>Project Y</strong> is preferred because it carries a lower risk per unit of expected return ($0.533 < 0.738$).</p>
-
-      <h4>(iii) Most Appropriate Measure</h4>
-      <p>In this situation, the <strong>Expected NPV method / Wealth Maximisation criterion</strong> is most appropriate. Project Y generates a substantially higher Expected NPV (₹ 2,25,000 vs. ₹ 1,22,000), which directly aligns with the objective of maximizing shareholder wealth.</p>
     `
   },
   {
@@ -2838,7 +2697,6 @@ const icaibookData = [
       <p>Since the Equivalent Annual Cost is lowest when the taxi is kept for <strong>2 years (₹ 3,15,331)</strong>, the <strong>optimum replacement cycle is 2 years</strong>.</p>
     `
   },
-//   chapter4
   {
     question_id: "AFM_ICAIBOOK_CH04_TYK_TH_01",
     question_type: "theory",
@@ -4259,7 +4117,6 @@ const icaibookData = [
       </ul>
     `
   },
-  // chapter6
   {
     question_id: "AFM_ICAIBOOK_CH06_ILLUS_01",
     question_type: "practical",
@@ -7233,13 +7090,11 @@ const icaibookData = [
       </div>
     `
   },
-  // chapter7
   {
     question_id: "AFM_ICAIBOOK_CH07_TYK_TH_01",
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Securitization",
-    // placement: 1,
     marks: 6,
     question_html: `
       <p>Differentiate between Pay Through Security (PTS) and Pass Through Certificates (PTC).</p>
@@ -7287,7 +7142,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Securitization",
-    // placement: 2,
     marks: 6,
     question_html: `
       <p>What are the main problems faced in securitization especially in the Indian context?</p>
@@ -7332,13 +7186,11 @@ const icaibookData = [
       </ul>
     `
   },
-  // chapter8
   {
     question_id: "AFM_ICAIBOOK_CH08_TYK_TH_01",
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 1,
     marks: 6,
     question_html: `
       <p>Explain how to establish a Mutual Fund.</p>
@@ -7380,7 +7232,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 2,
     marks: 6,
     question_html: `
       <p>What are the advantages of investing in Mutual Funds?</p>
@@ -7403,7 +7254,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 3,
     marks: 4,
     question_html: `
       <p>Mr. A can earn a return of 16 per cent by investing in equity shares on his own. Now he is considering a recently announced equity-based mutual fund scheme in which initial expenses are 5.5 per cent and annual recurring expenses are 1.5 per cent. How much should the mutual fund earn to provide Mr. A a return of 16 per cent?</p>
@@ -7429,7 +7279,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 4,
     marks: 4,
     question_html: `
       <p>The unit price of Equity Linked Savings Scheme (ELSS) of a mutual fund is ₹ 10/-. The public offer price (POP) of the unit is ₹ 10.204 and the redemption price is ₹ 9.80.</p>
@@ -7470,7 +7319,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 5,
     marks: 4,
     question_html: `
       <p>A mutual fund that had a net asset value of ₹ 20 at the beginning of the month made income and capital gain distributions of ₹ 0.0375 and ₹ 0.03 per share respectively during the month, and ended the month with a net asset value of ₹ 20.06. Calculate the monthly return and annualized return.</p>
@@ -7495,7 +7343,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 6,
     marks: 6,
     question_html: `
       <p>An investor purchased 300 units of a Mutual Fund at ₹ 12.25 per unit on 31st December 2009. As on 31st December 2010, he received ₹ 1.25 as dividend and ₹ 1.00 as capital gains distribution per unit.</p>
@@ -7530,7 +7377,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 7,
     marks: 6,
     question_html: `
       <p>SBI Mutual Fund has a NAV of ₹ 8.50 at the beginning of the year. At the end of the year, NAV increases to ₹ 9.10. Meanwhile, the fund distributes ₹ 0.90 as dividend and ₹ 0.75 as capital gains.</p>
@@ -7564,7 +7410,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 8,
     marks: 4,
     question_html: `
       <p>The following information is extracted from Steady Mutual Fund's Scheme:</p>
@@ -7596,7 +7441,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 9,
     marks: 6,
     question_html: `
       <p>Cinderella Mutual Fund has the following assets in Scheme Rudolf at the close of business on 31st March 2014:</p>
@@ -7644,7 +7488,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 10,
     marks: 8,
     question_html: `
       <p>A Mutual Fund Co. has the following assets under it (Total units: 6,00,000):</p>
@@ -7709,7 +7552,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 11,
     marks: 8,
     question_html: `
       <p>On 1st April 2009, Fair Return Mutual Fund has 8,00,000 units outstanding and the following portfolio at 4:00 p.m.:</p>
@@ -7778,7 +7620,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 12,
     marks: 8,
     question_html: `
       <p>Mr. Sinha has invested in three Mutual Fund schemes as per the details below:</p>
@@ -7842,7 +7683,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 13,
     marks: 8,
     question_html: `
       <p>Mr. Y invested in three mutual funds as per the following details (Assume 1 Year = 365 days):</p>
@@ -7917,7 +7757,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 14,
     marks: 8,
     question_html: `
       <p>Mr. X on 01.07.2007 invested in 10,000 units (face value ₹ 10) of a Mutual Fund at par. On 31.03.2008, the dividend paid was 10% and his annualized yield was 153.33%. On 31.03.2009, 20% dividend was declared.</p>
@@ -7954,7 +7793,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 15,
     marks: 8,
     question_html: `
       <p>Mr. X on 01.07.2012, during the initial public offer of a Mutual Fund (MF), invested ₹ 1,00,000 at a Face Value of ₹ 10. On 31.03.2013, the MF declared a dividend of 10% when Mr. X calculated that his holding period return was 115%. On 31.03.2014, the MF again declared a dividend of 20%. On 31.03.2015, Mr. X redeemed all his investment which had accumulated to 11,296.11 units when his holding period return was 202.17%.</p>
@@ -8013,7 +7851,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 16,
     marks: 6,
     question_html: `
       <p>A Mutual Fund holding 300 units has an opening NAV of ₹ 8.75 and a closing NAV of ₹ 9.45 at the end of the year. The Mutual Fund offers two options:</p>
@@ -8054,7 +7891,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 17,
     marks: 8,
     question_html: `
       <p>On 01.04.2012, ABC Mutual Fund issued 20 lakh units at ₹ 10 per unit. Relevant initial issue expenses were ₹ 12 lakhs. It invested the funds raised in capital market instruments to build a portfolio of ₹ 185 lakhs.</p>
@@ -8138,7 +7974,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 18,
     marks: 10,
     question_html: `
       <p>Sun Moon Mutual Fund launched the open-ended equity scheme &ldquo;Chanakya Opportunity Fund&rdquo; with three plans: Plan A (Dividend Re-investment), Plan B (Bonus), and Plan C (Growth). On 01.04.1999, Mr. Anand, Mr. Bacchan, and Mrs. Charu invested ₹ 1,00,000 each in Plan B, Plan C, and Plan A respectively at par (NAV ₹ 10).</p>
@@ -8225,7 +8060,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 19,
     marks: 8,
     question_html: `
       <p>Mr. K invested ₹ 2,00,000 each in Plan-D (Dividend Reinvestment) and Plan-B (Bonus Plan) of a mutual fund on 01.04.2005 at NAVs of ₹ 38.20 and ₹ 35.60 respectively (Face value ₹ 10). Both plans matured on 31.03.2010. Corporate action history is as follows:</p>
@@ -8289,7 +8123,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 20,
     marks: 6,
     question_html: `
       <p>A mutual fund made an issue of 10,00,000 units of ₹ 10 each on January 01, 2008 with no entry load. It made the following investments:</p>
@@ -8337,7 +8170,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 21,
     marks: 6,
     question_html: `
       <p>Determine the NAV of a regular income scheme per unit (20 lakh units of ₹ 10 face value) based on the following data:</p>
@@ -8383,7 +8215,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 22,
     marks: 10,
     question_html: `
       <p>On 1st April, an open-ended mutual fund scheme had 300 lakh units outstanding with an opening NAV of ₹ 18.75. At the end of April, it issued 6 lakh units at opening NAV plus 2% load, adjusted for dividend equalization. At the end of May, 3 lakh units were repurchased at opening NAV less 2% exit load, adjusted for dividend equalization. At the end of June, 70% of available income was distributed.</p>
@@ -8448,7 +8279,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 23,
     marks: 8,
     question_html: `
       <p>NAV as on 31.12.2014 of close-ended equity schemes of D Mutual Fund Ltd. is ₹ 70.71 (99% equity, 1% cash) and K Mutual Fund Ltd. is ₹ 62.50 (96% equity, 4% cash). Other parameters:</p>
@@ -8509,7 +8339,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 24,
     marks: 6,
     question_html: `
       <p>ANP Plan, a hedge fund, currently has assets of ₹ 20 crores. CA. X charges a fixed management fee of 0.10% of portfolio assets and an incentive fee of 2% on returns in excess of the portfolio's historical high-water mark. The maximum historical value since inception was ₹ 21 crores.</p>
@@ -8553,7 +8382,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mutual Funds",
-    // placement: 25,
     marks: 10,
     question_html: `
       <p>Ms. Sunidhi invested ₹ 2,00,000 equally into an equity fund (NAV ₹ 40.00) and a conservative bond portfolio in early December 2008. The portfolio is rebalanced using a <strong>Constant Ratio Plan (50:50)</strong> each time the NAV of the fund increases or decreases by 15%.</p>
@@ -8702,13 +8530,11 @@ const icaibookData = [
       </div>
     `
   },
-  // chapter9
   {
     question_id: "AFM_ICAIBOOK_CH09_ILLUS_01",
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 1,
     marks: 8,
     question_html: `
       <p>Following is a two sub-periods tree of 6-months each for the share of CAB Ltd.:</p>
@@ -8774,7 +8600,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 2,
     marks: 4,
     question_html: `
       <p>The current market price of an equity share of Penchant Ltd. is ₹ 420. Within 3 months, the maximum and minimum prices are expected to be ₹ 500 and ₹ 400 respectively. If the risk-free rate of interest is 8% p.a., what should be the value of a 3-month Call option under the &ldquo;Risk Neutral&rdquo; method at a strike price of ₹ 450? (Given: $e^{0.02} = 1.0202$)</p>
@@ -8801,7 +8626,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 3,
     marks: 10,
     question_html: `
       <p>The shares of TIC Ltd. are currently priced at ₹ 415 and a call option exercisable in 3 months has an exercise price of ₹ 400. Risk-free interest rate is 5% p.a. and standard deviation (volatility) of share price is 22%. TIC Ltd. will not declare any dividend over the next 3 months.</p>
@@ -8844,7 +8668,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 4,
     marks: 8,
     question_html: `
       <p>ABC Ltd. is a pharmaceutical company possessing a patent for a drug called &lsquo;Aidrex&rsquo; with a patent life of 15 years. Development and marketing costs are estimated at $ 12.5 million. The expected present value of cash flows from sales over 15 years is $ 16.7 million. Cash flows exhibit a variance of 26.8% ($\\sigma^2 = 0.268$). The current yield on 15-year Treasury Bonds is 7.8%. Determine the value of the patent using the Black-Scholes Real Options model.</p>
@@ -8876,7 +8699,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 5,
     marks: 6,
     question_html: `
       <p>IPL is considering building a new plant to produce pesticides. The PV of the proposal is ₹ 100 crore without an abandonment option. Under favorable market conditions, the PV increases by 30%; under sluggish conditions, it drops by 40%. The project can be abandoned at Year 1 for ₹ 80 crore. If the risk-free rate is 8%, find the value of the abandonment option.</p>
@@ -8902,7 +8724,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 6,
     marks: 8,
     question_html: `
       <p>MIS Ltd. is considering a solar power plant costing ₹ 2.50 crore, yielding savings in electricity of ₹ 21 lakh per year forever at current tariffs. Next year, due to potential tariff reforms, annual perpetual savings may shift to either ₹ 12 lakh or ₹ 35 lakh. WACC is 10% and the risk-free rate is 8%. Decide whether MIS Ltd. should invest immediately or wait and see.</p>
@@ -8935,7 +8756,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 7,
     marks: 6,
     question_html: `
       <p>What are the reasons for stock index futures becoming more popular financial derivatives over the stock futures segment in India?</p>
@@ -8956,7 +8776,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 8,
     marks: 4,
     question_html: `
       <p>Write a short note on Marking to Market.</p>
@@ -8975,7 +8794,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 9,
     marks: 4,
     question_html: `
       <p>State any four assumptions of the Black-Scholes Model.</p>
@@ -8996,7 +8814,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 10,
     marks: 6,
     question_html: `
       <p>Define the term &ldquo;Greeks&rdquo; with respect to options.</p>
@@ -9017,7 +8834,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 11,
     marks: 4,
     question_html: `
       <p>The 6-months forward price of a security is ₹ 208.18. The borrowing rate is 8% per annum payable with monthly rests. What should be the spot price?</p>
@@ -9037,7 +8853,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 12,
     marks: 6,
     question_html: `
       <p>The following data relate to Anand Ltd.'s share price:</p>
@@ -9071,7 +8886,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 13,
     marks: 6,
     question_html: `
       <p>On 31.08.2011, the value of a stock index was ₹ 2,200. The risk-free rate is 8% p.a. The annualized dividend yields are: September = 3%, October = 3%, November = 4%, December = 3%.</p>
@@ -9092,7 +8906,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 14,
     marks: 6,
     question_html: `
       <p>Calculate the theoretical price of 3-month PQR futures, if PQR (Face Value ₹ 10) quotes at ₹ 220 on NSE, the actual 3-month futures quotes at ₹ 230, the borrowing rate is 15% p.a., and an annual dividend of 25% is payable before expiry. Examine arbitrage opportunities.</p>
@@ -9121,7 +8934,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 15,
     marks: 8,
     question_html: `
       <p>BSE Sensex is currently at 5,000. A portfolio is valued at ₹ 10,10,000 with a Beta of 1.5. Risk-free rate is 9% p.a. and dividend yield on the index is 6% p.a. A 4-month futures contract on BSE index (lot size 50) is used to hedge the portfolio over the next 3 months.</p>
@@ -9147,7 +8959,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 16,
     marks: 6,
     question_html: `
       <p>The share of X Ltd. is currently selling for ₹ 300. Risk-free interest rate is 0.8% per month. A 3-month futures contract is selling for ₹ 312. Develop an arbitrage strategy and show what your riskless profit will be 3 months hence assuming no dividends.</p>
@@ -9199,7 +9010,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 17,
     marks: 6,
     question_html: `
       <p>A Mutual Fund holds ₹ 90 crores in diversified equities (Beta = 1.1) and ₹ 10 crores in Cash and Bank Balances. The index futures is trading at 4,300 (lot size 50). The Fund Manager anticipates a 10% fall in the index. How many index futures contracts should be shorted for a perfect hedge? Substantiate your answer.</p>
@@ -9224,7 +9034,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 18,
     marks: 8,
     question_html: `
       <p>A trader holds shares worth ₹ 85 lakhs (Beta = 1.6) and cash of ₹ 15 lakhs. After 3 months, the price of shares drops by 3.2%. Determine:</p>
@@ -9258,7 +9067,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 19,
     marks: 6,
     question_html: `
       <p>Determine the position on the index future required to obtain a complete hedge against the following portfolio:</p>
@@ -9323,7 +9131,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 20,
     marks: 8,
     question_html: `
       <p>Ram buys 10,000 shares of X Ltd. at ₹ 22 ($\\beta = 1.5$) and sells short 5,000 shares of A Ltd. at ₹ 40 ($\\beta = 2.0$). He obtains a complete hedge using Nifty futures at ₹ 1,000 each. The next day, share X drops by 2%, share A appreciates by 3%, and Nifty futures drops by 1.5%. He closes all positions. What is the overall profit or loss?</p>
@@ -9357,7 +9164,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 21,
     marks: 8,
     question_html: `
       <p>On January 1, 2013, an investor has a portfolio of 5 shares as given below:</p>
@@ -9443,7 +9249,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 22,
     marks: 8,
     question_html: `
       <p>Details about a portfolio of shares of an investor are as below:</p>
@@ -9514,7 +9319,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 23,
     marks: 8,
     question_html: `
       <p>On April 1, 2015, an investor has a portfolio of 8 securities with continuously compounded cost of capital of 20% p.a.:</p>
@@ -9605,7 +9409,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 24,
     marks: 8,
     question_html: `
       <p>Sensex futures are traded with a multiplier of 50. Daily closing prices during February 2009 are as follows:</p>
@@ -9672,7 +9475,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 25,
     marks: 4,
     question_html: `
       <p>Mr. A purchased a 3-month Call option for 100 shares in XYZ Ltd. at a premium of ₹ 30 per share with strike ₹ 550. He also purchased a 3-month Put option for 100 shares at a premium of ₹ 5 per share with strike ₹ 450. The spot price is ₹ 500.</p>
@@ -9697,7 +9499,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 26,
     marks: 4,
     question_html: `
       <p>An investor holds a straddle/combination to trade a corporate takeover rumour: purchased one 3-month Call with strike ₹ 42 at ₹ 2 premium, and one 3-month Put with strike ₹ 40 at ₹ 1 premium (contract size: 100 shares).</p>
@@ -9729,7 +9530,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 27,
     marks: 4,
     question_html: `
       <p>Equity shares of PQR Ltd. quote at ₹ 320. Expected market prices after 6 months are:</p>
@@ -9784,7 +9584,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 28,
     marks: 6,
     question_html: `
       <p>An investor purchased a 4-month call option on X Ltd. (CMP ₹ 132, Strike ₹ 150). Probability distribution of future prices:</p>
@@ -9850,7 +9649,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 29,
     marks: 6,
     question_html: `
       <p>Mr. X establishes the following strategy on Delta Corporation's stock (CMP = ₹ 500; Lot = 100 shares):</p>
@@ -9896,7 +9694,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 30,
     marks: 6,
     question_html: `
       <p>The equity share of VCC Ltd. is quoted at ₹ 210. A 3-month Call option is available at a premium of ₹ 6 and a 3-month Put option at ₹ 5 (both strike ₹ 220).</p>
@@ -9937,7 +9734,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 31,
     marks: 4,
     question_html: `
       <p>Sumana wanted to buy shares of EIL which have an expected range of ₹ 411 to ₹ 592 a month later (CMP ₹ 421). Her broker suggests that the price could rise to ₹ 522 and advises buying a 1-month Call option with strike ₹ 522.</p>
@@ -9962,7 +9758,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 32,
     marks: 6,
     question_html: `
       <p>ABC Ltd. shares sell at ₹ 600. In 3 months, price may go up to ₹ 780 (prob 60%) or down to ₹ 480 (prob 40%). A call option has strike ₹ 630 at 3 months. Risk-free rate is 10% p.a.</p>
@@ -9998,7 +9793,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 33,
     marks: 8,
     question_html: `
       <p>Consider a 2-year call option with strike ₹ 50 on a stock with current price ₹ 50. There are two 1-year time steps, where price moves up or down by 20% each year ($u = 1.20, d = 0.80$). Risk-free interest rate is 6% p.a.</p>
@@ -10034,33 +9828,10 @@ const icaibookData = [
     `
   },
   {
-    question_id: "AFM_ICAIBOOK_CH09_TYK_PR_24",
-    question_type: "practical",
-    source: "ICAI Study Material",
-    chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 34,
-    marks: 4,
-    question_html: `
-      <p>The current market price of an equity share of Penchant Ltd. is ₹ 420. Within 3 months, maximum and minimum prices are ₹ 500 and ₹ 400 respectively. If the risk-free rate of interest is 8% p.a., what should be the value of a 3-month Call option under the &ldquo;Risk Neutral&rdquo; method at a strike price of ₹ 450? (Given: $e^{0.02} = 1.0202$)</p>
-    `,
-    solution_html: `
-      <h4>1. Risk-Neutral Probability Calculation</h4>
-      <p>$$(500 - 420)p + (400 - 420)(1 - p) = 420(e^{0.02} - 1)$$</p>
-      <p>$$80p - 20(1 - p) = 420(1.0202 - 1) = 420 \\times 0.0202 = 8.484$$</p>
-      <p>$$100p - 20 = 8.484 \\implies 100p = 28.484 \\implies p = \\mathbf{0.2848}$$</p>
-      <p>$$1 - p = 1 - 0.2848 = \\mathbf{0.7152}$$</p>
-
-      <h4>2. Expected Call Option Value</h4>
-      <p>$$\\text{Payoff at ₹ 500} = 500 - 450 = ₹ 50; \\quad \\text{Payoff at ₹ 400} = ₹ 0$$</p>
-      <p>$$C_0 = \\frac{(0.2848 \\times 50) + (0.7152 \\times 0)}{1.0202} = \\frac{14.24}{1.0202} = \\mathbf{₹ 13.96}$$</p>
-    `
-  },
-  {
     question_id: "AFM_ICAIBOOK_CH09_TYK_PR_25",
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Derivatives Analysis and Valuation",
-    // placement: 35,
     marks: 8,
     question_html: `
       <p>From the following data, find the value of a call option using the Black-Scholes formula:</p>
@@ -10115,13 +9886,11 @@ const icaibookData = [
       <p>$$C = 57.576 - [70.621 \\times 0.6176] = 57.576 - 43.616 = \\mathbf{₹ 13.96}$$</p>
     `
   },
-  // chapter10
   {
     question_id: "AFM_ICAIBOOK_CH10_ILLUS_01",
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 1,
     marks: 4,
     question_html: `
       <p>If the Indian rupee is the home currency and the foreign currency is the US Dollar, then what is the exchange rate between the rupee and the US dollar?</p>
@@ -10139,7 +9908,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 2,
     marks: 8,
     question_html: `
       <p>Suppose you are a dealer of ABC Bank and on 20.10.2014 you find that the balance in your Nostro account with XYZ Bank in London is £ 65,000 credit and you have an overbought position of £ 35,000. During the day, the following transactions take place:</p>
@@ -10230,7 +9998,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 3,
     marks: 4,
     question_html: `
       <p>On 1st June 2015, the bank enters into a forward contract for 2 months for selling US\\$ 1,00,000 at ₹ 65.5000. On 31st July 2015, the spot rate is ₹ 65.7500 / 65.2500. Calculate the amount to be debited to the customer's account.</p>
@@ -10245,7 +10012,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 4,
     marks: 8,
     question_html: `
       <p>On 1 October 2015, Mr. X, an exporter, enters into a forward contract with BNP Bank to sell US\\$ 1,00,000 on 31 December 2015 at ₹ 65.40/\\$. Due to an early remittance, Mr. X requests the bank to take delivery on 30 November 2015 (before the due date).</p>
@@ -10296,7 +10062,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 5,
     marks: 6,
     question_html: `
       <p>On 15th January 2015, a banker booked a forward sale contract for US\\$ 2,50,000 for an import customer deliverable on 15th March 2015 at ₹ 65.3450. On the due date, the customer requests cancellation of the contract. Quotes in the interbank market are:</p>
@@ -10339,7 +10104,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 6,
     marks: 4,
     question_html: `
       <p>A banker entered into a 3-month forward purchase contract with a customer for AUD 1,00,000 at ₹ 47.2500. After 2 months, the customer requests cancellation of the contract. Quotations in the market are:</p>
@@ -10365,7 +10129,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 7,
     marks: 8,
     question_html: `
       <p>An export customer booked a US\\$ 1,00,000 forward sale contract for 2 months at ₹ 62.5200 (cover rate ₹ 62.5900). On the due date, the customer requests cancellation and extension of the contract by 1 month. Market quotes are:</p>
@@ -10395,7 +10158,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 8,
     marks: 8,
     question_html: `
       <p>A bank entered into a forward purchase contract for US\\$ 50,000 on 5th March with an export customer for 3 months at ₹ 59.6000 (covered at ₹ 60.6025). On 5th May, the customer requests extension of the contract to 5th July. Market quotes on 5th May are:</p>
@@ -10430,7 +10192,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 9,
     marks: 10,
     question_html: `
       <p>An importer booked a forward purchase contract on 10th April for USD 2,00,000 due 10th June @ ₹ 64.4000 (covered @ ₹ 64.2800). Exchange rates in the interbank market are:</p>
@@ -10493,7 +10254,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 10,
     marks: 6,
     question_html: `
       <p>&ldquo;Operations in foreign exchange are exposed to a number of risks.&rdquo; Discuss.</p>
@@ -10515,7 +10275,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 11,
     marks: 4,
     question_html: `
       <p>What do you mean by Nostro, Vostro and Loro Accounts?</p>
@@ -10538,7 +10297,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 12,
     marks: 4,
     question_html: `
       <p>The price of a bond just before a year of maturity is \\$ 5,000. Its redemption value is \\$ 5,250 at the end of the year. Interest is \\$ 350 p.a. The Dollar appreciates by 2% during the period. Calculate the rate of return.</p>
@@ -10566,7 +10324,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 13,
     marks: 4,
     question_html: `
       <p>ABN-Amro Bank, Amsterdam, wants to purchase ₹ 15 million against US\\$ for funding their Nostro account with Canara Bank, New Delhi. Assuming the interbank quote for US\\$ is ₹ 51.3625 / 51.3700, what rate would Canara Bank quote to ABN-Amro Bank? Further, if the deal is struck, what would be the equivalent US\\$ amount?</p>
@@ -10586,7 +10343,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 14,
     marks: 6,
     question_html: `
       <p>XYZ LTD Bank, Amsterdam, wants to purchase ₹ 25 million against £ for funding their Nostro account, and they have credited a LORO account with Bank of London.</p>
@@ -10611,7 +10367,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 15,
     marks: 8,
     question_html: `
       <p>ABC Ltd. of UK has exported goods worth Can \\$ 5,00,000 receivable in 6 months. The exporter wants to hedge the receipt in the forward market. Data:</p>
@@ -10649,7 +10404,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 16,
     marks: 8,
     question_html: `
       <p>On April 3, 2016, a Bank quotes the following (Spot date: April 5, 2016; 1 swap point = 0.0001):</p>
@@ -10693,7 +10447,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 17,
     marks: 8,
     question_html: `
       <p>JKL Ltd., an Indian company, has an export exposure of JPY 10,000,000 receivable on August 31, 2014. Current spot rates: INR/US \\$ = ₹ 62.22; JPY/US \\$ = JPY 102.34. JPY is estimated to depreciate to 124/USD and INR to ₹ 65/USD. Forward rates for August 2014 are: INR/US \\$ = ₹ 66.50; JPY/US \\$ = JPY 110.35.</p>
@@ -10734,7 +10487,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 18,
     marks: 6,
     question_html: `
       <p>You sold Hong Kong Dollar (HKD) 1,00,00,000 value spot to a customer at ₹ 5.70 and covered yourself in the London market on the same day when rates were:</p>
@@ -10773,7 +10525,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 19,
     marks: 8,
     question_html: `
       <p>Your bank sold a T.T. on Copenhagen for Danish Kroner (DKK) 10,00,000 at DKK 1 = ₹ 6.5150. Rates in the market are:</p>
@@ -10815,7 +10566,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 20,
     marks: 8,
     question_html: `
       <p>On January 28, 2013, an importer requested a bank to remit SGD 2,500,000 under an LC. Due to delays, the bank effected remittance on February 4, 2013. Interbank market quotes were:</p>
@@ -10858,7 +10608,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 21,
     marks: 6,
     question_html: `
       <p>Details of foreign currency cash flows of MNP Co. (an Indian export firm) are as follows:</p>
@@ -10950,7 +10699,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 22,
     marks: 6,
     question_html: `
       <p>The following 2-way quotes appear in the foreign exchange market:</p>
@@ -10994,7 +10742,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 23,
     marks: 6,
     question_html: `
       <p>Z Ltd. is importing goods worth USD 2 million, requiring 90 days to make the payment. The overseas supplier has offered 60 days of interest-free credit and an additional 30 days of credit at an interest rate of 8% p.a.</p>
@@ -11037,7 +10784,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 24,
     marks: 6,
     question_html: `
       <p>Following are the spot exchange rates quoted across three different forex markets:</p>
@@ -11072,7 +10818,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 25,
     marks: 6,
     question_html: `
       <p>The US dollar is selling in India at ₹ 55.50. The interest rate for 6 months borrowing in India is 10% p.a. and in the USA is 4% p.a.</p>
@@ -11099,7 +10844,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 26,
     marks: 4,
     question_html: `
       <p>In March 2009, Multinational Industries assesses the probability distribution of dollar rates per British pound to prevail on 01.09.2009 as follows:</p>
@@ -11139,7 +10883,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 27,
     marks: 8,
     question_html: `
       <p>An importer customer wishes to book a forward contract on 3rd September for the purchase of SGD 5,00,000 deliverable on 30th October. Spot rates on 3rd September are:</p>
@@ -11189,7 +10932,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 28,
     marks: 6,
     question_html: `
       <p>A Japanese exporter bills an Indian company for 108 lakhs Yen due in 3 months. Current spot rate: ₹ 30 lakhs for 108 lakhs Yen (3.60 Yen / ₹). The exchange rate (Yen/₹) is expected to decline by 10% over 3 months. The 3-month forward rate is quoted at 3.30 Yen per Rupee.</p>
@@ -11222,7 +10964,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 29,
     marks: 6,
     question_html: `
       <p>ABC Co. has a 6-month loan of US Dollars 2 million from a foreign collaborator. Interest payable on maturity is at SOFR + 1.0% (Current 6-month SOFR is 2%). Market quotes:</p>
@@ -11258,7 +10999,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 30,
     marks: 4,
     question_html: `
       <p>Excel Exporters holds an export bill for USD 1,00,000 due in 60 days. Spot rate is ₹ 45.60 per USD; the export consignment was budgeted at ₹ 45.50 per USD. The bank quotes a 60-day forward rate of ₹ 45.20. Calculate:</p>
@@ -11282,7 +11022,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 31,
     marks: 4,
     question_html: `
       <p>In the International Monetary Market, an international forward bid for December 15 on pound sterling is \\$ 1.2816, while the price of IMM sterling futures for delivery on December 15 is \\$ 1.2806 (contract size: £ 62,500). How could a dealer profit from arbitrage, and how much profit is earned?</p>
@@ -11308,7 +11047,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 32,
     marks: 6,
     question_html: `
       <p>An Indian importer has to settle an import bill of \\$ 1,30,000 under two options:</p>
@@ -11353,7 +11091,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 33,
     marks: 6,
     question_html: `
       <p>DEF Ltd. imported goods worth US\\$ 1 crore. Payment terms offer 60 days interest-free credit, with additional 30-day credit charged at 7.75% p.a. DEF Ltd.'s banker offers a 30-day loan at 9.50% p.a. Foreign exchange quotes:</p>
@@ -11392,7 +11129,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 34,
     marks: 8,
     question_html: `
       <p>A company purchased goods on 01.07.2016 for US\\$ 60,000 payable on 31.12.2016. Spot rate: 1 US\\$ = ₹ 65. It can book a forward contract at ₹ 64, subject to an upfront premium of 2% of the forward value. Cost of funds is 12% p.a.</p>
@@ -11436,7 +11172,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 35,
     marks: 10,
     question_html: `
       <p>AKC Ltd. exports electronic components to Japan, USA, and Europe on 90-day credit terms:</p>
@@ -11503,7 +11238,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 36,
     marks: 10,
     question_html: `
       <p>EFD Ltd. is an Indian exporter with a receivable of US\\$ 10,000,000 due on April 1, 2015. Market quotes on January 1, 2015 are:</p>
@@ -11574,7 +11308,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 37,
     marks: 8,
     question_html: `
       <p>Given the following data:</p>
@@ -11622,7 +11355,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 38,
     marks: 8,
     question_html: `
       <p>Given the following information:</p>
@@ -11665,7 +11397,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 39,
     marks: 6,
     question_html: `
       <p>An Indian exporting firm, Rohit and Bros., wishes to cover itself against a likely depreciation of pound sterling with the following data:</p>
@@ -11702,7 +11433,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 40,
     marks: 8,
     question_html: `
       <p>A UK-based exporter has an invoice amount of \\$ 3,50,000 with a credit period of 3 months. Market rates in London are:</p>
@@ -11743,7 +11473,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 41,
     marks: 6,
     question_html: `
       <p>The rate of inflation in India is 8% per annum and in the USA it is 4%. The current spot rate for USD in India is ₹ 46. What will be the expected rate after 1 year and after 4 years applying the Purchasing Power Parity (PPP) Theory?</p>
@@ -11776,7 +11505,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 42,
     marks: 4,
     question_html: `
       <p>On April 1, 3-month interest rates in UK (£) and US (\\$) are 7.5\\% and 3.5\\% p.a. respectively. The UK £ / US \\$ spot rate is 0.7570. What would be the forward rate for US \\$ for delivery on 30th June?</p>
@@ -11799,7 +11527,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 43,
     marks: 6,
     question_html: `
       <p>An importer requests his bank to extend a forward contract for US\\$ 20,000 due for maturity on 30th October 2010 for a further period of 3 months. Contracted Rate: US\\$ 1 = ₹ 42.32.</p>
@@ -11848,7 +11575,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 44,
     marks: 6,
     question_html: `
       <p>XYZ Ltd., an Indian firm, will need to pay Japanese Yen (JY) 5,00,000 on 30th June. Market quotes on 1st April are:</p>
@@ -11888,7 +11614,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 45,
     marks: 6,
     question_html: `
       <p>ABC Technologic is expecting to receive US\\$ 4,00,000 after 3 months and hedges using futures contracts (standard lot: \\$ 1,000). Current spot and 3-month futures quote at ₹ 44.00 and ₹ 45.00 respectively.</p>
@@ -11921,7 +11646,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 46,
     marks: 6,
     question_html: `
       <p>Gibraltar Limited imported 5,000 bottles of shampoo at a landed cost of US \\$ 20 each. The company can pay immediately or in 3 months' time. It has a clean overdraft facility at 14% p.a. Market quotes:</p>
@@ -11968,7 +11692,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 47,
     marks: 8,
     question_html: `
       <p>An American firm is under obligation to pay interest of Can\\$ 1,010,000 on 31st July and Can\\$ 705,000 on 30th September (current date: June 30). The firm is risk-averse and evaluates forward contracts vs. options.</p>
@@ -12016,7 +11739,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 48,
     marks: 10,
     question_html: `
       <p>Zaz plc, a UK company, is negotiating an order for € 2.8 million on 6-month credit with a German retailer. Market quotes:</p>
@@ -12062,7 +11784,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 49,
     marks: 10,
     question_html: `
       <p>Columbus Surgicals Inc., based in the US, has imported surgical raw materials from the UK invoiced for £ 480,000 payable in 3 months. It has also exported goods to India invoiced for £ 138,000 payable in 3 months, and to France invoiced for € 590,000 payable in 4 months.</p>
@@ -12116,7 +11837,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 50,
     marks: 10,
     question_html: `
       <p>XYZ Ltd., a US firm, will need £ 3,00,000 in 180 days. Available market data:</p>
@@ -12185,7 +11905,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 51,
     marks: 10,
     question_html: `
       <p>A Ltd. of the UK imported chemicals worth USD 3,64,897 payable in 6 months. Quotes:</p>
@@ -12242,7 +11961,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 52,
     marks: 10,
     question_html: `
       <p>Nitrogen Ltd., a UK company, is negotiating an order for € 4 million with a German retailer on 6 months credit. Market quotes:</p>
@@ -12289,7 +12007,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 53,
     marks: 8,
     question_html: `
       <p>Sun Ltd. plans to import equipment from Japan costing 3,400 lakh yen. Options:</p>
@@ -12336,7 +12053,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 54,
     marks: 8,
     question_html: `
       <p>NP and Co. has an import payable of US \\$ 7,00,000 due in 3 months and an export receivable of US \\$ 4,50,000 due in 2 months (forward contract already booked at ₹ 48.90). Market quotes: Spot ₹ 48.50/70; 2 months points 25/30; 3 months points 40/45. Cost of Rupee funds is 12% p.a.</p>
@@ -12378,7 +12094,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 55,
     marks: 4,
     question_html: `
       <p>A customer booked a 3-month forward purchase contract for Swiss Francs (CHF) 10,000 at ₹ 27.25 and requests cancellation after 2 months. Market quotes are:</p>
@@ -12404,7 +12119,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 56,
     marks: 8,
     question_html: `
       <p>A bank entered into a forward purchase TT for CHF 1,00,000 at ₹ 32.4000 due 25th April (covered @ ₹ 32.4200). On 25th March, the exporter cancels the contract. Quotes on 25th March:</p>
@@ -12442,7 +12156,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 57,
     marks: 6,
     question_html: `
       <p>A forex dealer entered into a cross-currency deal and sold US \\$ 10,00,000 against EURO at US \\$ 1 = EURO 1.4400 spot. Due to market volatility, the dealer squares up the position later in the day when quotes are:</p>
@@ -12475,7 +12188,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 58,
     marks: 8,
     question_html: `
       <p>You have the following quotes from Bank A and Bank B:</p>
@@ -12536,7 +12248,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 59,
     marks: 10,
     question_html: `
       <p>M/s Omega Electronics Ltd. exports 2,400 ACs to Germany at Euro 500 each and imports components from Singapore at S\\$ 800 each (FC = ₹ 1,000, VC = ₹ 1,500). Quotes:</p>
@@ -12587,7 +12298,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 60,
     marks: 10,
     question_html: `
       <p>A bank's London office has surplus funds of USD 5,00,000 for 3 months (cost of funds: 4% p.a.). 3-month interest rates: London = 5% p.a.; New York = 8% p.a.; Frankfurt = 3% p.a. Market quotes in London:</p>
@@ -12645,7 +12355,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 61,
     marks: 8,
     question_html: `
       <p>Drilldip Inc., a US-based firm, won an oil drilling contract in India requiring an initial investment of ₹ 500 crore. The project will be sold to the Indian Government for ₹ 740 crore in 1 year. Expected spot rate after 1 year: 1 US$ = ₹ 54. Current spot rate: 1 US\\$ = ₹ 50. Drilldip can borrow USD @ 8% p.a.</p>
@@ -12692,7 +12401,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Foreign Exchange Exposure and Risk Management",
-    // placement: 62,
     marks: 6,
     question_html: `
       <p>You have the following position in Swiss Francs (CHF) on 31st October 2009:</p>
@@ -12768,13 +12476,11 @@ const icaibookData = [
       </ul>
     `
   },
-  // chapter11
   {
     question_id: "AFM_ICAIBOOK_CH11_ILLUS_01",
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "International Financial Management",
-    // placement: 1,
     marks: 10,
     question_html: `
       <p>Perfect Inc., a U.S. based Pharmaceutical Company, has received an offer from Aidscure Ltd. to set up a manufacturing unit in Baddi (H.P.), India in a joint venture to manufacture drugs to cure Dengue.</p>
@@ -12918,7 +12624,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "International Financial Management",
-    // placement: 2,
     marks: 10,
     question_html: `
       <p>Its Entertainment Ltd., an Indian company, plans to establish a Grand Water Park in Nepal. Data:</p>
@@ -13007,7 +12712,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "International Financial Management",
-    // placement: 3,
     marks: 10,
     question_html: `
       <p>Opus Technologies Ltd., an Indian IT company, plans to invest in a 2-year software project in China through a subsidiary. Project parameters:</p>
@@ -13094,7 +12798,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "International Financial Management",
-    // placement: 4,
     marks: 6,
     question_html: `
       <p>X Ltd. requires $ 10 million (net of 2% floatation cost) to install a manufacturing plant in the US, financed via a GDR issue. Additional information:</p>
@@ -13130,7 +12833,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "International Financial Management",
-    // placement: 5,
     marks: 6,
     question_html: `
       <p>Write a short note on Instruments of International Finance.</p>
@@ -13152,7 +12854,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "International Financial Management",
-    // placement: 6,
     marks: 4,
     question_html: `
       <p>What is the impact of GDRs on the Indian Capital Market?</p>
@@ -13173,7 +12874,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "International Financial Management",
-    // placement: 7,
     marks: 6,
     question_html: `
       <p>ABC Ltd. is considering a project in the US involving an initial investment of US $ 1,10,00,000 (life: 5 years). Current spot exchange rate is ₹ 48 / $. Risk-free rates: US = 8%, India = 12%. Required rate of return on the project in India is 14%. Cash inflows are:</p>
@@ -13243,7 +12943,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "International Financial Management",
-    // placement: 8,
     marks: 8,
     question_html: `
       <p>A US-based company plans to set up a software development unit in India for 1 year. The software developed will be bought back by the US parent at a transfer price of US $ 10 million and sold in the US market for US $ 12.0 million.</p>
@@ -13287,7 +12986,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "International Financial Management",
-    // placement: 9,
     marks: 8,
     question_html: `
       <p>XY Limited plans to acquire retail stores in Africa. Inflation: Africa = 40% p.a.; India = 10% p.a. Current spot exchange rate is African Rand 6 to ₹ 1. Projected real cash flows (in thousands):</p>
@@ -13363,7 +13061,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "International Financial Management",
-    // placement: 10,
     marks: 10,
     question_html: `
       <p>An MNC plans to establish a manufacturing subsidiary in India instead of exporting:</p>
@@ -13420,7 +13117,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "International Financial Management",
-    // placement: 11,
     marks: 8,
     question_html: `
       <p>XYZ Ltd., based in India, considers bulk wood imports from Nepal with nominal cash flows (in millions):</p>
@@ -13498,13 +13194,11 @@ const icaibookData = [
       <p>$$\\text{MIRR} = (1.25005)^{0.3333} - 1 = 1.0772 - 1 = \\mathbf{7.72\\%}$$</p>
     `
   },
-  // chapter12
   {
     question_id: "AFM_ICAIBOOK_CH12_TYK_TH_01",
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Interest Rate Risk Management",
-    // placement: 1,
     marks: 6,
     question_html: `
       <p>Write a short note on Forward Rate Agreements (FRAs).</p>
@@ -13537,7 +13231,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Interest Rate Risk Management",
-    // placement: 2,
     marks: 6,
     question_html: `
       <p>What do you know about swaptions and their uses?</p>
@@ -13566,7 +13259,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Interest Rate Risk Management",
-    // placement: 3,
     marks: 6,
     question_html: `
       <p>M/s. Parker &amp; Co. is contemplating borrowing an amount of ₹ 60 crores for a period of 3 months in 6 months' time from now. The current rate of interest is 9% p.a., but it may go up in 6 months' time. The company's bankers quoted an FRA at 9.30% p.a.</p>
@@ -13598,7 +13290,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Interest Rate Risk Management",
-    // placement: 4,
     marks: 6,
     question_html: `
       <p>TM Fincorp has bought a $6 \\times 9$ ₹ 100 crore Forward Rate Agreement (FRA) at 5.25%. On the fixing date, the reference rate (MIBOR) turns out to be:</p>
@@ -13636,7 +13327,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Interest Rate Risk Management",
-    // placement: 5,
     marks: 8,
     question_html: `
       <p>XYZ Limited borrows £ 15 Million at 6-month SONIA + 10.00% for a period of 24 months. The company buys a Cap Option from its bankers at a strike rate of 8.00%. The lump-sum premium is 1.00% for the entire reset periods, and the fixed rate of interest is 7.00% p.a. The actual position of SONIA during the reset periods is:</p>
@@ -13721,7 +13411,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Interest Rate Risk Management",
-    // placement: 6,
     marks: 6,
     question_html: `
       <p>A dealer quotes &lsquo;All-in-cost&rsquo; (AIC) for a generic swap at 8% against 6-month SOFR flat for a notional principal of US$ 5,00,000.</p>
@@ -13750,7 +13439,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Interest Rate Risk Management",
-    // placement: 7,
     marks: 8,
     question_html: `
       <p>Derivative Bank entered into a plain vanilla Overnight Index Swap (OIS) on a principal of ₹ 10 crores, agreeing to receive MIBOR overnight floating rate against a fixed payment for 7 days commencing Tuesday, 3rd August 2010.</p>
@@ -13799,7 +13487,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Interest Rate Risk Management",
-    // placement: 8,
     marks: 8,
     question_html: `
       <p>A Inc. and B Inc. intend to borrow $ 200,000 and equivalent in Yen ($ 200,000 \\times 120 = \\text{¥ } 24,000,000$) respectively for 1 year. Prevalent interest rates:</p>
@@ -13859,7 +13546,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Interest Rate Risk Management",
-    // placement: 9,
     marks: 8,
     question_html: `
       <p>A textile manufacturer took a floating-rate loan of ₹ 40,00,000 on 01.04.2012 (inception rate: 8.5% p.a., interest payable annually on 31st March). In October 2012, projected interest rates are: 31.03.2013 = 8.75%; 31.03.2014 = 10.00%; 31.03.2015 = 10.50%; 31.03.2016 = 7.75%.</p>
@@ -13932,13 +13618,11 @@ const icaibookData = [
       <p>By paying the upfront premium of ₹ 30,000 once, the borrower secures <strong>₹ 2,18,000</strong> in cash compensation, effectively capping borrowing costs at 8.50% while enjoying lower interest costs in Year 4 when rates fall.</p>
     `
   },
-  // chapter13
   {
     question_id: "AFM_ICAIBOOK_CH13_TYK_PR_07",
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Business Valuation",
-    // placement: 14,
     marks: 10,
     question_html: `
       <p>Following information is available in respect of XYZ Ltd., which is expected to grow at a higher rate for 4 years, after which the growth rate will stabilize at a lower level:</p>
@@ -14036,7 +13720,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Business Valuation",
-    // placement: 15,
     marks: 10,
     question_html: `
       <p>Following information is given in respect of WXY Ltd., which is expected to grow at a rate of 20% p.a. for the next 3 years, after which the growth rate will stabilize at 8% p.a. in perpetuity:</p>
@@ -14104,7 +13787,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Business Valuation",
-    // placement: 16,
     marks: 6,
     question_html: `
       <p>With the help of the following information of Jatayu Limited, compute the Economic Value Added (EVA):</p>
@@ -14139,7 +13821,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Business Valuation",
-    // placement: 17,
     marks: 6,
     question_html: `
       <p>RST Ltd.'s current financial year's income statement reported its net income after tax as ₹ 25,00,000 (tax rate: 30%). Capital structure:</p>
@@ -14175,7 +13856,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Business Valuation",
-    // placement: 18,
     marks: 6,
     question_html: `
       <p>Tender Ltd. has earned a net profit of ₹ 15 lakhs after tax at 30%. Interest cost charged was ₹ 10 lakhs. Invested capital is ₹ 95 lakhs (55% debt). Target WACC is 13%. Required:</p>
@@ -14208,7 +13888,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Business Valuation",
-    // placement: 19,
     marks: 8,
     question_html: `
       <p>The following information is given for three companies with identical invested capital of ₹ 1,00,000 and EBIT of ₹ 25,000 (tax rate: 35%):</p>
@@ -14282,7 +13961,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Business Valuation",
-    // placement: 20,
     marks: 6,
     question_html: `
       <p>Delta Ltd. reports net income after tax of ₹ 15,00,000 (tax rate: 40%). Interest expense was ₹ 15,00,000. Invested capital is ₹ 1,00,00,000 (60% debt) and target WACC is 12.6%.</p>
@@ -14316,7 +13994,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Business Valuation",
-    // placement: 21,
     marks: 6,
     question_html: `
       <p>XYZ Inc. is engaged in software consultancy business as on 31 December 2010 ($ in Millions):</p>
@@ -14350,7 +14027,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Business Valuation",
-    // placement: 22,
     marks: 4,
     question_html: `
       <p>Herbal Gyan's earnings have averaged around ₹ 12 lakhs after tax, largely on the strength of its patented beauty cream. The patent has 8 years to run, and Herbal has been offered ₹ 40 lakhs for the patent rights (unrecorded in books). Assets in books include ₹ 20 lakhs working capital and ₹ 80 lakhs PPE. Cost of capital is 15%. What is its Economic Value Added (EVA)?</p>
@@ -14375,7 +14051,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Business Valuation",
-    // placement: 23,
     marks: 6,
     question_html: `
       <p>Constant Engineering Ltd. has patented a green product with an unrecorded market value of ₹ 100 Crore. Book Net Worth is ₹ 200 Crore and Long-term Debt is ₹ 400 Crore. The product generates a Net Operating Profit After Tax (NOPAT) of ₹ 84 Crore. 365-day Government bond yield is 10% and market portfolio return is 12%. The stock moves in tandem with the market. Calculate the Economic Value Added (EVA).</p>
@@ -14397,13 +14072,11 @@ const icaibookData = [
       <p>$$\\text{EVA} = \\text{NOPAT} - \\text{Capital Charge} = ₹ 84.00 \\text{ crores} - ₹ 75.95 \\text{ crores} = \\mathbf{₹ 8.05 \\text{ Crores}}$$</p>
     `
   },
-  // chapter14
   {
     question_id: "AFM_ICAIBOOK_CH14_ILLUS_01",
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 1,
     marks: 10,
     question_html: `
       <p>The following is the Balance Sheet of XYZ Ltd. as on March 31st, 2013 (₹ in lakhs):</p>
@@ -14507,7 +14180,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 2,
     marks: 6,
     question_html: `
       <p>Company X is contemplating the purchase of Company Y. Company X has 3,00,000 shares selling at ₹ 30 per share (EPS ₹ 4.00). Company Y has 2,00,000 shares selling at ₹ 20 per share (EPS ₹ 2.25). Two alternative share exchange proposals are under consideration:</p>
@@ -14559,7 +14231,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 3,
     marks: 6,
     question_html: `
       <p>A Ltd. is studying the acquisition of B Ltd. by merger. Financial data:</p>
@@ -14598,7 +14269,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 4,
     marks: 6,
     question_html: `
       <p>Simpson Ltd. is considering a merger with Wilson Ltd. Financial parameters:</p>
@@ -14678,7 +14348,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 5,
     marks: 4,
     question_html: `
       <p>Explain synergy in the context of Mergers and Acquisitions.</p>
@@ -14700,7 +14369,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 6,
     marks: 6,
     question_html: `
       <p>What is a takeover by reverse bid or Reverse Merger?</p>
@@ -14728,7 +14396,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 7,
     marks: 6,
     question_html: `
       <p>What is an equity carve-out? How does it differ from a spin-off?</p>
@@ -14773,7 +14440,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 8,
     marks: 4,
     question_html: `
       <p>Write a short note on Horizontal Merger and Vertical Merger.</p>
@@ -14800,7 +14466,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 9,
     marks: 6,
     question_html: `
       <p>B Ltd. is a successful company expanding by acquisitions. Its PE ratio is 17 and it has 5,00,000 shares in issue priced at ₹ 12. C Ltd. is suggested as a takeover target, which has a PE ratio of 10 and 1,00,000 shares in issue priced at ₹ 15.</p>
@@ -14838,7 +14503,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 10,
     marks: 6,
     question_html: `
       <p>Elrond Limited plans to acquire Doom Limited. Pre-merger details:</p>
@@ -14875,7 +14539,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 11,
     marks: 6,
     question_html: `
       <p>MK Ltd. is considering acquiring NN Ltd. with the following information (no synergy gains):</p>
@@ -14927,7 +14590,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 12,
     marks: 6,
     question_html: `
       <p>ABC Ltd. is intending to acquire XYZ Ltd. by merger. Financial data:</p>
@@ -14971,7 +14633,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 13,
     marks: 8,
     question_html: `
       <p>The CEO of an acquiring company seeks to maintain the company's current EPS. Current Net Profits of acquirer = ₹ 80.00 lakhs (PE = 10.5, MPS = ₹ 42). Target company has current income of ₹ 15.75 lakhs (PE = 10, MPS = ₹ 105).</p>
@@ -15006,7 +14667,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 14,
     marks: 8,
     question_html: `
       <p>A Ltd. wants to acquire T Ltd. with a swap ratio of 1 : 2 (0.5 shares of A for 1 share of T). Data:</p>
@@ -15054,7 +14714,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 15,
     marks: 8,
     question_html: `
       <p>The following information is provided for acquiring Firm Mark Limited and target Firm Mask Limited:</p>
@@ -15124,7 +14783,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 16,
     marks: 8,
     question_html: `
       <p>XYZ Ltd. wants to acquire ABC Ltd. by exchanging 0.70 of its shares for each share of ABC Ltd. Data:</p>
@@ -15189,7 +14847,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 17,
     marks: 6,
     question_html: `
       <p>XYZ Ltd. has 2,50,000 shares trading at ₹ 20 with EAT of ₹ 5,00,000. ABC Ltd. has 1,25,000 shares trading at ₹ 10 with EAT of ₹ 1,25,000.</p>
@@ -15228,7 +14885,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 18,
     marks: 8,
     question_html: `
       <p>Financial parameters for acquiring company Mani Ltd. and target company Ratnam Ltd.:</p>
@@ -15304,7 +14960,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 21,
     marks: 8,
     question_html: `
       <p>Financial data of two companies are provided below:</p>
@@ -15403,7 +15058,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 22,
     marks: 6,
     question_html: `
       <p>M Co. Ltd. is studying the possible acquisition of N Co. Ltd. by way of merger. Financial data:</p>
@@ -15455,7 +15109,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 23,
     marks: 8,
     question_html: `
       <p>Longitude Limited is in the process of acquiring Latitude Limited on a share exchange basis (ignore synergy). Data:</p>
@@ -15510,7 +15163,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 24,
     marks: 8,
     question_html: `
       <p>P Ltd. is considering a takeover of R Ltd. by exchanging four new shares in P Ltd. for every five shares in R Ltd. Pre-merger financials (Corporate tax rate = 30%):</p>
@@ -15572,7 +15224,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 25,
     marks: 6,
     question_html: `
       <p>Simple Ltd. and Dimple Ltd. are planning to merge. Total business values under fluctuating states (₹ in lakhs):</p>
@@ -15631,7 +15282,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 26,
     marks: 10,
     question_html: `
       <p>Yes Ltd. wants to acquire No Ltd. Projected cash flows (₹ in lakhs):</p>
@@ -15687,7 +15337,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 27,
     marks: 10,
     question_html: `
       <p>Financial details of acquiring company Efficient Ltd. and target company Healthy Ltd.:</p>
@@ -15756,7 +15405,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 28,
     marks: 8,
     question_html: `
       <p>Abhiman Ltd. is acquiring Swabhiman Ltd. (both subsidiaries of Janam Ltd.):</p>
@@ -15821,7 +15469,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 29,
     marks: 10,
     question_html: `
       <p>The following information is provided relating to acquiring company E Ltd. and target company H Ltd.:</p>
@@ -15892,7 +15539,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 30,
     marks: 10,
     question_html: `
       <p>Abhiman Ltd. and Abhishek Ltd. are both promoted by Trident Ltd. (promoter holding: 50% and 60% respectively):</p>
@@ -15977,7 +15623,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 31,
     marks: 10,
     question_html: `
       <p>T Ltd. and E Ltd. are in the same industry. The former is in negotiation for the acquisition of the latter. Financial data (tax rate = 30%):</p>
@@ -16077,7 +15722,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 32,
     marks: 8,
     question_html: `
       <p>Fortune India Ltd. has 3,000 lakh equity shares of Re. 1 each and de-merges its Pharma Division into Fortune Pharma Ltd. w.e.f. 01.04.2009. Balance sheet data as of 01.04.2009:</p>
@@ -16137,7 +15781,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 33,
     marks: 8,
     question_html: `
       <p>H Ltd. agrees to buy over the business of B Ltd. effective 1st April 2012. Summarized Balance Sheets as at 31st March 2012 (₹ in Crores):</p>
@@ -16191,7 +15834,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 34,
     marks: 8,
     question_html: `
       <p>Reliable Industries Ltd. (RIL) is considering a takeover of Sunflower Industries Ltd. (SIL):</p>
@@ -16255,7 +15897,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 35,
     marks: 8,
     question_html: `
       <p>AFC Ltd. wishes to acquire BCD Ltd. (shares issued: 10,00,000 and 5,00,000 respectively):</p>
@@ -16300,7 +15941,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 36,
     marks: 8,
     question_html: `
       <p>AB Ltd. plans to absorb XY Ltd. on the recommendation of merchant bankers (exchange price of AB Ltd. = average of 6-month high and low: ₹ 570 and ₹ 430). XY Ltd. has 20 lakh fully paid shares of ₹ 10 and 10 lakh partly paid shares of ₹ 10 (₹ 5 paid), Net Assets = ₹ 250 lakhs.</p>
@@ -16331,7 +15971,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 37,
     marks: 10,
     question_html: `
       <p>R Ltd. and S Ltd. operate in the same industry. Financial statements:</p>
@@ -16393,7 +16032,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 38,
     marks: 10,
     question_html: `
       <p>BA Ltd. and DA Ltd. operate in the same industry. Financial statements:</p>
@@ -16467,7 +16105,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 39,
     marks: 10,
     question_html: `
       <p>Weak Bank (W) merges with Strong Bank (S). Assigned weights: Gross NPA = 30%, Capital Adequacy Ratio (CAR) = 28%, Market Price = 32%, Book Value = 10%. Data:</p>
@@ -16559,7 +16196,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 40,
     marks: 8,
     question_html: `
       <p>Tiger Ltd. plans to acquire Leopard Ltd. (Balance Sheet: Equity = 70,000 shares of ₹ 10; Reserves = ₹ 3,00,000; 12% Debentures = ₹ 3,00,000; Creditors = ₹ 3,20,000). Terms:</p>
@@ -16597,7 +16233,6 @@ const icaibookData = [
     question_type: "practical",
     source: "ICAI Study Material",
     chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-    // placement: 41,
     marks: 6,
     question_html: `
       <p>XYZ Ltd.'s shares trade at ₹ 24 (10,00,000 shares outstanding; promoters hold 40%). PQR Ltd. wishes to acquire XYZ Ltd. with estimated synergy gains of ₹ 80,00,000. Eliminating top management excessive perks/salaries will yield savings of ₹ 4,00,000 p.a. (PV = ₹ 30,00,000). PQR Ltd. has EPS of ₹ 4 and trades at ₹ 40 (15,00,000 shares).</p>
@@ -16626,13 +16261,11 @@ const icaibookData = [
       <p>$$\\text{Minimum Acceptable Price per Share} = \\frac{₹ 1,26,00,000}{4,00,000 \\text{ shares}} = \\mathbf{₹ 31.50 \\text{ per share}}$$</p>
     `
   },
-  // chapter15
   {
     question_id: "AFM_ICAIBOOK_CH15_TYK_TH_01",
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Startup Finance",
-    // placement: 1,
     marks: 8,
     question_html: `
       <p>Explain some of the innovative sources for funding a start-up.</p>
@@ -16698,7 +16331,6 @@ const icaibookData = [
     question_type: "theory",
     source: "ICAI Study Material",
     chapter_name: "Startup Finance",
-    // placement: 2,
     marks: 8,
     question_html: `
       <p>What do you mean by Pitch Presentation in context of Start-up Business?</p>
@@ -16726,16 +16358,11 @@ const icaibookData = [
       </ol>
     `
   },
-  // Theory -DJ
-  // =========================================================================
-  // CHAPTER 1: FINANCIAL POLICY AND CORPORATE STRATEGY (ED4 - VERIFIED)
-  // =========================================================================
   {
     question_id: "AFM_ED4_CH01_TH_01",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 1,
     marks: 6,
     question_html: `
       <p>Explain the advanced role of the Chief Financial Officer (CFO) in various matters, including value creation and corporate decision-making in the current scenario of globalization and technological expansion.</p>
@@ -16753,9 +16380,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_02",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 2,
     marks: 4,
     question_html: `
       <p>What are the three essential fundamental elements of any business enterprise?</p>
@@ -16773,9 +16399,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_03",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 3,
     marks: 4,
     question_html: `
       <p>Write a short note on Strategy.</p>
@@ -16787,9 +16412,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_04",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 4,
     marks: 6,
     question_html: `
       <p>What are the functions of Strategic Financial Management?</p>
@@ -16809,9 +16433,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_05",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 5,
     marks: 6,
     question_html: `
       <p>What are the key decisions falling within the scope of financial strategy?</p>
@@ -16829,9 +16452,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_06",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 6,
     marks: 6,
     question_html: `
       <p>Explain the three different levels of strategy within an organization.</p>
@@ -16848,9 +16470,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_07",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 7,
     marks: 4,
     question_html: `
       <p>Describe the main function of Corporate Level Strategy and state the three basic questions it must answer.</p>
@@ -16867,9 +16488,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_08",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 8,
     marks: 4,
     question_html: `
       <p>What is Financial Planning, and what are its three major components?</p>
@@ -16888,9 +16508,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_09",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 9,
     marks: 4,
     question_html: `
       <p>Explain the key outcomes of Financial Planning.</p>
@@ -16907,9 +16526,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_10",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 10,
     marks: 6,
     question_html: `
       <p>Explain the interface between financial policy and strategic management.</p>
@@ -16927,9 +16545,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_11",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 11,
     marks: 6,
     question_html: `
       <p>How can financial goals be balanced vis-à-vis sustainable growth?</p>
@@ -16953,9 +16570,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_12",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 12,
     marks: 4,
     question_html: `
       <p>What factors make an organization financially sustainable?</p>
@@ -16976,9 +16592,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_13",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 13,
     marks: 6,
     question_html: `
       <p>Write a short note on Sustainable Growth Rate (SGR) and state the core assumptions of the sustainable growth model.</p>
@@ -17000,9 +16615,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_14",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 14,
     marks: 4,
     question_html: `
       <p>Are the Sustainable Growth Rate and the Internal Growth Rate identical concepts? Explain.</p>
@@ -17018,9 +16632,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_15",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 15,
     marks: 4,
     question_html: `
       <p>&ldquo;Often, a conflict can arise if growth objectives are not consistent with the value of the organization's sustainable growth.&rdquo; Explain.</p>
@@ -17037,9 +16650,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_TH_16",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 16,
     marks: 4,
     question_html: `
       <p>What factors make an organization sustainable from an operational and strategic standpoint?</p>
@@ -17059,9 +16671,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH01_PR_17",
     question_type: "practical",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Financial Policy and Corporate Strategy",
-    // placement: 17,
     marks: 6,
     question_html: `
       <p>Mr. X provides the following financial figures (₹ in lakhs):</p>
@@ -17089,16 +16700,11 @@ const icaibookData = [
       <p>$$\\text{Maximum Sales without Additional Borrowings} = ₹ 100 \\text{ lakhs} \\times (1 + 0.25) = \\mathbf{₹ 125.00 \\text{ lakhs}}$$ (an increase of ₹ 25 lakhs).</p>
     `
   },
-
-  // =========================================================================
-  // CHAPTER 2: RISK MANAGEMENT (ED4 - VERIFIED)
-  // =========================================================================
   {
     question_id: "AFM_ED4_CH02_TH_01",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Risk Management",
-    // placement: 18,
     marks: 6,
     question_html: `
       <p>What are the different types of risks faced by a business organization?</p>
@@ -17116,9 +16722,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH02_TH_02",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Risk Management",
-    // placement: 19,
     marks: 6,
     question_html: `
       <p>What are the various types of Financial Risk?</p>
@@ -17137,9 +16742,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH02_TH_03",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Risk Management",
-    // placement: 20,
     marks: 6,
     question_html: `
       <p>What is Financial Risk? Explain how financial risk is viewed from the perspectives of Stakeholders, the Company, and the Government.</p>
@@ -17162,9 +16766,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH02_TH_04",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Risk Management",
-    // placement: 21,
     marks: 6,
     question_html: `
       <p>What is Value-at-Risk (VAR)? Explain its core features and practical applications.</p>
@@ -17192,9 +16795,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH02_TH_05",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Risk Management",
-    // placement: 22,
     marks: 6,
     question_html: `
       <p>What are the indicators of Counterparty Risk, and what techniques can be used to manage it?</p>
@@ -17221,9 +16823,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH02_TH_06",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Risk Management",
-    // placement: 23,
     marks: 6,
     question_html: `
       <p>How can an organization assess Political Risk (Country Risk) when investing abroad, and what techniques can mitigate it?</p>
@@ -17250,9 +16851,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH02_TH_07",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Risk Management",
-    // placement: 24,
     marks: 4,
     question_html: `
       <p>How can an enterprise identify and anticipate Interest Rate Risk?</p>
@@ -17272,9 +16872,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH02_TH_08",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Risk Management",
-    // placement: 25,
     marks: 4,
     question_html: `
       <p>Describe the various parameters used to identify and evaluate Currency (Foreign Exchange) Risk.</p>
@@ -17294,9 +16893,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH02_TH_09",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Risk Management",
-    // placement: 26,
     marks: 6,
     question_html: `
       <p>TRC Cables Ltd., an Indian company, manufactures electrical and fiber-optic cables, operating production facilities in African nations to access local copper and aluminum, while also importing metals and exporting finished products globally. It uses commercial paper, bank credit, and term loans for funding, invests surplus cash in interest-bearing paper, has relaxed credit terms for receivables, and uses OTC derivatives for hedging. Evaluate the major risk exposures of TRC Cables Ltd.</p>
@@ -17319,9 +16917,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH02_TH_10",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Risk Management",
-    // placement: 27,
     marks: 4,
     question_html: `
       <p>Mr. PK imports raw materials from China, processes them in India, and manufactures finished goods sold in the American market. What types of risk does Mr. PK face in these transactions?</p>
@@ -17336,15 +16933,11 @@ const icaibookData = [
       </ul>
     `
   },
-  // =========================================================================
-  // CHAPTER 4: SECURITY ANALYSIS
-  // =========================================================================
   {
     question_id: "AFM_ED4_CH04_TH_01",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 28,
     marks: 4,
     question_html: `
       <p>What is Security Analysis and what are the two primary approaches in vogue for carrying it out?</p>
@@ -17361,9 +16954,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_02",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 29,
     marks: 4,
     question_html: `
       <p>Explain the concept of Fundamental Analysis and the core decision rule based on intrinsic value.</p>
@@ -17385,9 +16977,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_03",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 30,
     marks: 6,
     question_html: `
       <p>What is Economic Analysis and what are the major macroeconomic factors affecting it? [May 2020 RTP, Nov 2019 MTP, SM]</p>
@@ -17408,9 +16999,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_04",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 31,
     marks: 6,
     question_html: `
       <p>What are the key techniques used for conducting Economic Analysis? [Nov 2019 MTP, May 2019 MTP]</p>
@@ -17433,9 +17023,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_05",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 32,
     marks: 6,
     question_html: `
       <p>What is Industry Analysis and what are the major factors affecting the prospects of an industry? [May 2019 RTP]</p>
@@ -17459,9 +17048,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_06",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 33,
     marks: 4,
     question_html: `
       <p>Explain the techniques commonly used in conducting Industry Analysis. [Sep 2025 MTP]</p>
@@ -17477,9 +17065,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_07",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 34,
     marks: 8,
     question_html: `
       <p>Detail the critical factors evaluated during Company Analysis in fundamental security analysis.</p>
@@ -17505,9 +17092,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_08",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 35,
     marks: 4,
     question_html: `
       <p>Explain the quantitative techniques utilized in Company Analysis.</p>
@@ -17524,9 +17110,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_09",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 36,
     marks: 6,
     question_html: `
       <p>What is Technical Analysis? Explain its fundamental assumptions and core principles. [Dec 2021]</p>
@@ -17554,9 +17139,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_10",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 37,
     marks: 6,
     question_html: `
       <p>Explain the principles and market movements defined under the Dow Theory. [May 2018 MTP, Nov 2018 MTP, Nov 2022 MTP, May 2025 MTP]</p>
@@ -17583,9 +17167,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_11",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 38,
     marks: 6,
     question_html: `
       <p>Explain the structure of market cycles under the Elliott Wave Theory. [SM]</p>
@@ -17617,9 +17200,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_12",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 39,
     marks: 4,
     question_html: `
       <p>Explain the Random Walk Theory of share price behavior. [May 2018 MTP]</p>
@@ -17636,9 +17218,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_13",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 40,
     marks: 6,
     question_html: `
       <p>Explain the primary charting techniques used in Technical Analysis.</p>
@@ -17662,9 +17243,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_14",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 41,
     marks: 6,
     question_html: `
       <p>Write short notes on various market technical indicators: Breadth Index, Volume, Confidence Index, Relative Strength, and Odd-Lot Theory. [Nov 2020 RTP, Nov 2020 MTP, Sep 2025 RTP]</p>
@@ -17682,9 +17262,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_15",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 42,
     marks: 4,
     question_html: `
       <p>Explain the concepts of Support Level and Resistance Level in Technical Analysis.</p>
@@ -17700,9 +17279,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_16",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 43,
     marks: 6,
     question_html: `
       <p>Describe the primary price patterns used to interpret trend continuation and trend reversal in Technical Analysis.</p>
@@ -17722,9 +17300,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_17",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 44,
     marks: 4,
     question_html: `
       <p>How are Buy and Sell signals identified using Moving Average analysis? [Sep 2025 RTP]</p>
@@ -17748,9 +17325,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_18",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 45,
     marks: 6,
     question_html: `
       <p>Discuss the arguments in favor of and against Technical Analysis. [May 2019 MTP, Nov 2020, Nov 2023, Nov 2024 MTP]</p>
@@ -17775,9 +17351,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_19",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 46,
     marks: 4,
     question_html: `
       <p>Differentiate between Fundamental Analysis and Technical Analysis.</p>
@@ -17816,9 +17391,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_20",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 47,
     marks: 6,
     question_html: `
       <p>Explain the Efficient Market Hypothesis (EMH), its three levels of efficiency, and common misconceptions about it. [SM]</p>
@@ -17845,9 +17419,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_21",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 48,
     marks: 6,
     question_html: `
       <p>Explain the empirical tests used to test the weak form of market efficiency. [Nov 2024 RTP, May 2025]</p>
@@ -17864,9 +17437,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_22",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 49,
     marks: 6,
     question_html: `
       <p>What are the key challenges and behavioral criticisms raised against the Efficient Market Theory? [Nov 2018 RTP, May 2020 MTP]</p>
@@ -17883,9 +17455,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH04_TH_23",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Security Analysis",
-    // placement: 50,
     marks: 4,
     question_html: `
       <p>What is Equity Research, and what analytical software platforms are commonly used by professionals for research?</p>
@@ -17909,16 +17480,11 @@ const icaibookData = [
       </ul>
     `
   },
-
-  // =========================================================================
-  // CHAPTER 7: SECURITIZATION
-  // =========================================================================
   {
     question_id: "AFM_ED4_CH07_TH_01",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 51,
     marks: 6,
     question_html: `
       <p>Explain the concept and features of Securitization? [Nov 2018 MTP, Jan 2021, May 2021 RTP, Nov 2022, May 2023 RTP, May 2019 MTP, Nov 2023 MTP, May 2022 MTP, Nov 2022 MTP, May 2023 MTP]</p>
@@ -17941,9 +17507,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH07_TH_02",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 52,
     marks: 6,
     question_html: `
       <p>Explain Securitization in India? [Nov 2018 MTP]</p>
@@ -17963,9 +17528,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH07_TH_03",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 53,
     marks: 6,
     question_html: `
       <p>What are the benefits of Securitization from the perspective of both the Originator and the Investor? [Nov 2019 RTP, May 2018, Nov 2019, May 2023 MTP, May 2022]</p>
@@ -17990,9 +17554,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH07_TH_04",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 54,
     marks: 8,
     question_html: `
       <p>Who are the participants in Securitization? Distinguish between Primary Participants and Secondary Participants. [May 2018 RTP, Nov 2018, Nov 2018 MTP, Jan 2021, May 2021 MTP, May 2021 RTP, Nov 2023 MTP, May 2022 MTP, May 2023 MTP, Nov 2024 MTP, Sep 2025 RTP]</p>
@@ -18019,9 +17582,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH07_TH_05",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 55,
     marks: 6,
     question_html: `
       <p>Explain the mechanism of Securitization. [May 2020 RTP, May 2018, May 2019, May 2019 MTP, May 2025 MTP, Sep 2025 MTP]</p>
@@ -18042,9 +17604,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH07_TH_06",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 56,
     marks: 6,
     question_html: `
       <p>Explain the problems and challenges faced in the growth of Securitization, especially in the Indian context. [Nov 2020 RTP, Nov 2019, May 2018 MTP, May 2020 MTP, Nov 2019 MTP, Nov 2020 MTP, July 2021, Nov 2023 MTP, Nov 2021 MTP, Nov 2023]</p>
@@ -18064,9 +17625,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH07_TH_07",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 57,
     marks: 6,
     question_html: `
       <p>What are the various securitization instruments? Differentiate between Pass Through Certificates (PTCs), Pay Through Securities (PTS), and Stripped Securities. [May 2018 MTP, May 2019 MTP, Nov 2018 MTP, Nov 2020, May 2023, May 2021 MTP, Nov 2022 MTP, May 2025 RTP, SM]</p>
@@ -18092,9 +17652,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH07_TH_08",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 58,
     marks: 4,
     question_html: `
       <p>How is the pricing of securitized instruments determined from the angles of the Originator and the Investor? [May 2019 MTP, Dec 2021, Nov 2023 RTP, Nov 2021 MTP, May 2025 MTP]</p>
@@ -18110,9 +17669,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH07_TH_09",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 59,
     marks: 6,
     question_html: `
       <p>What are the various risks involved in the Securitization process?</p>
@@ -18134,9 +17692,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH07_TH_10",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 60,
     marks: 6,
     question_html: `
       <p>What is blockchain technology, how does it work, and what are its applications across various industries? [Nov 2024 MTP]</p>
@@ -18162,9 +17719,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH07_TH_11",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 61,
     marks: 4,
     question_html: `
       <p>What are the risks associated with Blockchain Technology? [May 2024 MTP, Sep 2025 MTP]</p>
@@ -18182,9 +17738,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH07_TH_12",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Securitization",
-    // placement: 62,
     marks: 4,
     question_html: `
       <p>What is Tokenization and compare the same with securitization? [May 2024 MTP, May 2024, May 2025]</p>
@@ -18202,15 +17757,11 @@ const icaibookData = [
       </ul>
     `
   },
-  // =========================================================================
-  // CHAPTER 15: STARTUP FINANCE
-  // =========================================================================
   {
     question_id: "AFM_ED4_CH15_TH_01",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 63,
     marks: 6,
     question_html: `
       <p>Explain the basics of Startup Financing and why traditional lenders like commercial banks are reluctant to fund startup enterprises.</p>
@@ -18234,9 +17785,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH15_TH_02",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 64,
     marks: 8,
     question_html: `
       <p>Discuss the innovative non-bank sources of financing available to a startup enterprise.</p>
@@ -18259,9 +17809,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH15_TH_03",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 65,
     marks: 8,
     question_html: `
       <p>What is a Pitch Presentation? What critical points should be incorporated while preparing a pitch deck for potential investors?</p>
@@ -18287,9 +17836,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH15_TH_04",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 66,
     marks: 6,
     question_html: `
       <p>Explain the concept of a &ldquo;Unicorn&rdquo; in the context of startup businesses. What are its core features, and what is a &ldquo;Decacorn&rdquo;?</p>
@@ -18319,9 +17867,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH15_TH_05",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 67,
     marks: 6,
     question_html: `
       <p>What is Bootstrapping? Explain the primary methods through which an entrepreneur can bootstrap a startup enterprise.</p>
@@ -18347,9 +17894,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH15_TH_06",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 68,
     marks: 6,
     question_html: `
       <p>Who are Angel Investors? Explain their characteristics and how their investment approach differs from that of Venture Capitalists.</p>
@@ -18400,9 +17946,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH15_TH_07",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 69,
     marks: 6,
     question_html: `
       <p>What is a Venture Capital Fund? Explain the key characteristics and advantages of venture capital financing for a startup.</p>
@@ -18433,9 +17978,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH15_TH_08",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 70,
     marks: 6,
     question_html: `
       <p>Explain the various stages of Venture Capital funding along with the risk perception and operational activities financed at each stage.</p>
@@ -18496,9 +18040,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH15_TH_09",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 71,
     marks: 6,
     question_html: `
       <p>Describe the step-by-step process of Venture Capital Investment.</p>
@@ -18518,9 +18061,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH15_TH_10",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 72,
     marks: 6,
     question_html: `
       <p>Explain the structural framework of Venture Capital Funds in India, differentiating between Domestic and Offshore fund structures.</p>
@@ -18546,9 +18088,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH15_TH_11",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 73,
     marks: 6,
     question_html: `
       <p>Explain the Startup India Initiative, detailing the eligibility criteria to be recognized as a &ldquo;Startup&rdquo; under DPIIT norms and the features of the Startup India Seed Fund Scheme (SISFS).</p>
@@ -18576,9 +18117,8 @@ const icaibookData = [
   {
     question_id: "AFM_ED4_CH15_TH_12",
     question_type: "theory",
-    source: "CA Dinesh Jain - AFM Edition 4",
+    source: "AFM Edition 4",
     chapter_name: "Startup Finance",
-    // placement: 74,
     marks: 6,
     question_html: `
       <p>What is Succession Planning in business? Explain the need for it, the four-step succession strategy, and the specific challenges faced by startups.</p>
@@ -18611,9 +18151,11 @@ const icaibookData = [
       </ul>
     `
   },
+];
 
-
-
-
-
-]
+if (typeof window !== 'undefined') {
+  window.icaibookData = icaibookData;
+}
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = icaibookData;
+}

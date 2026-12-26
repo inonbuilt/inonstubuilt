@@ -672,8 +672,9 @@ function generateRandomPaper(aiPct = 50, diffDist = { diffEasy: 34, diffMed: 33,
     let seenDesc = getSessionSeenSet(SESSION_DESC_KEY);
     const mtpPool = (typeof descriptiveQuestions !== 'undefined' ? descriptiveQuestions : []).map(q => Object.assign({}, q, { _sourceBank: 'Question Bank', _subSource: 'MTP', _meta: identifyAfmChapter(q) }));
     const icaiPool = (typeof icaibookData !== 'undefined' ? icaibookData : []).map(q => Object.assign({}, q, { _sourceBank: 'Question Bank', _subSource: 'ICAI', _meta: identifyAfmChapter(q) }));
+    const autPool = (typeof autquestion !== 'undefined' ? autquestion : []).map(q => Object.assign({}, q, { _sourceBank: 'Question Bank', _subSource: 'Author', _meta: identifyAfmChapter(q) }));
     const aiPool = (typeof pfa1_21_17es !== 'undefined' ? pfa1_21_17es : []).map(q => Object.assign({}, q, { _sourceBank: 'AI Bank', _meta: identifyAfmChapter(q) }));
-    const allPool = aiPool.concat(mtpPool).concat(icaiPool);
+    const allPool = aiPool.concat(mtpPool).concat(icaiPool).concat(autPool);
 
     for (let attempt = 0; attempt < 400; attempt++) {
         const strictUnseenOnly = attempt < 250;
@@ -867,7 +868,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const aiCases = (typeof pf1_21_130317 !== 'undefined' && Array.isArray(pf1_21_130317)) ? pf1_21_130317 : [];
         selectedMCQs = pickSessionMCQs(qbCases, aiCases, 3, currentExamDistribution.aiPct, currentExamDistribution);
     }
-    if (typeof descriptiveQuestions !== 'undefined' || typeof icaibookData !== 'undefined' || typeof pfa1_21_17es !== 'undefined') {
+    if (typeof descriptiveQuestions !== 'undefined' || typeof icaibookData !== 'undefined' || typeof autquestion !== 'undefined' || typeof pfa1_21_17es !== 'undefined') {
         selectedDescriptive = generateRandomPaper(currentExamDistribution.aiPct, currentExamDistribution);
     }
     generateExamData(); 

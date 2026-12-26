@@ -1,18 +1,15 @@
 // =========================================================================
-// VERIFIED AGAINST ICAI_BOOK_TEXT (CHAPTERS 1 - 15 | COMPLETE):
-// - Ch 1-6 Verified: Retagged MTPAPR24II_Q2B, MTPNOV24II_Q3A, MTPJUL25_Q1A, MTPJUL25_Q4B, MTPAUG25_Q6A, MTPDEC25_II_Q1B; fixed MTPDEC25_II_Q2A and MTPDEC25_II_Q5A (LaTeX & debt figure).
-// - Ch 7-15 Verified: Securitization, Mutual Funds, Derivatives Analysis, Forex Exposure, International FM, Interest Rate Risk, Business Valuation, M&A/Restructuring, Startup Finance across MTP Mar 24 - Dec 25.
-// - Ch 7-15 Fixes: Doubled remaining 9 single-backslash TeX commands in AFM_MTPDEC25_II_Q1A (\text) & Q6A (\sigma), and aligned Blockchain/Tokenization questions (MTPAPR24II_Q3C, MTPNOV24II_Q3B_OR) to Securitization per Ch 7 ICAI SM.
+// AFM DESCRIPTIVE QUESTIONS (MTP / RTP - DEDUPLICATED)
 // =========================================================================
 const descriptiveQuestions = [
   {
-  question_id: "AFM_MTPMAR24I_Q1",
+    question_id: "AFM_MTPMAR24I_Q1",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Foreign Exchange Risk Management, CAPM, Unicorn",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Foreign Exchange Risk Management, CAPM, Unicorn",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p> XYZ Ltd. an Indian firm needs to pay JAPANESE YEN (JY) 1 crore on 30<sup>th</sup> June. In order to hedge the risk involved in foreign currency transaction, the firm is considering two alternative methods i.e. forward market cover and currency option contract.</p>
 
     <p>On 1<sup>st</sup> April, following quotations (JY/INR) are made available:</p>
@@ -84,7 +81,7 @@ const descriptiveQuestions = [
 
     <p> What do you mean by the term Unicorn? State the features a Start-up should possess to be referred as a Unicorn?</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <br><br>
@@ -184,16 +181,15 @@ const descriptiveQuestions = [
 
     <p>However, it is important to note that in case the valuation of any start-up slips below US$ 1 billion it can lose its status of 'Unicorn'. Hence a start-up may be Unicorn at one point of time and may not be at another point of time.</p>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR24I_Q1_B",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q1_B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Capital Asset Pricing Model (CAPM)",
-  placement: 1,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Capital Asset Pricing Model (CAPM)",
+    placement: 1,
+    marks: 4,
+    question_html: `
     <p>The expected returns and Beta of three stocks are given below:</p>
 
     <table border="1" cellspacing="0" cellpadding="5">
@@ -219,7 +215,7 @@ const descriptiveQuestions = [
 
     <p>If the risk-free rate is 9% and the expected rate of return on the market portfolio is 14%, examine which of the above stocks are over, under or correctly valued in the market? What shall be the strategy?</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>Required Rate of Return is given by:</strong></p>
@@ -266,19 +262,18 @@ const descriptiveQuestions = [
       </tr>
     </table>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR24I_Q1_C",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q1_C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "FinTech - Unicorn",
-  placement: 1,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "FinTech - Unicorn",
+    placement: 1,
+    marks: 4,
+    question_html: `
     <p>What do you mean by the term Unicorn? State the features a Start-up should possess to be referred as a Unicorn?</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>A Unicorn is a privately held start-up company which has achieved a valuation US$ 1 billion. This term was coined by venture capitalist Aileen Lee, first time in 2013. Unicorn, a mythical animal represents the statistical rarity of successful ventures.</p>
@@ -294,16 +289,15 @@ const descriptiveQuestions = [
 
     <p>However, it is important to note that in case the valuation of any start-up slips below US$ 1 billion it can lose its status of 'Unicorn'. Hence a start-up may be Unicorn at one point of time and may not be at another point of time.</p>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR24I_Q2_A",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q2_A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "International Capital Budgeting",
-  placement: 2,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "International Capital Budgeting",
+    placement: 2,
+    marks: 6,
+    question_html: `
     <p>DK Ltd. is considering an investment proposal in Sri Lanka involving an initial investment of LKR 25 billion. The current spot exchange rate is INR/LKR 0.370. The risk free rate in India is 6% and the same in Sri Lanka is 5.02%.</p>
 
     <p>The project will generate a cash flow of LKR 5 billion in the first year. The cash flow will increase by LKR 1 billion each year for the next 4 years. The project will wind up on completion of 5 years with no salvage value. The required rate of return for the project is 8%.</p>
@@ -348,7 +342,7 @@ const descriptiveQuestions = [
 
     <p><strong>Note:</strong> Except rates show all calculations in Billion upto four decimal points.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <strong>Working Notes:</strong><br><br>
@@ -520,15 +514,15 @@ const descriptiveQuestions = [
 
     <p><strong>Decision:</strong> NPV is positive in both the approaches. Hence, the project is worth investment.</p>
   `
-},
-{
-  question_id: "AFM_MTPMAR24I_Q2_B",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q2_B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Dividend Valuation Model",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Dividend Valuation Model",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p>On the basis of the following information:</p>
 
     <table border="1" cellspacing="0" cellpadding="5">
@@ -558,7 +552,7 @@ const descriptiveQuestions = [
       <li>Earning Growth Model (using discount rate of 10.5%).</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <strong>(i) Present Value of the Stock of ABC Ltd.</strong><br><br>
@@ -648,18 +642,18 @@ const descriptiveQuestions = [
 
     <p><strong>Since Actual Stock Price is lower, hence it is slightly undervalued.</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPMAR24I_Q2_C",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q2_C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Sustainable Growth Rate",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Sustainable Growth Rate",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p>Explain the concept of Sustainable Growth Rate and also state assumptions of Sustainable growth model.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>The sustainable growth rate (SGR), concept by Robert C. Higgins, of a firm is the maximum rate of growth in sales that can be achieved, given the firm's profitability, asset utilization, and desired dividend payout and debt (financial leverage) ratios. The sustainable growth rate is a measure of how much a firm can grow without borrowing more money. After the firm has passed this rate, it must borrow funds from another source to facilitate growth. Variables typically include the net profit margin on new and existing revenues; the asset turnover ratio, which is the ratio of sales revenues to total assets; the assets to equity ratio; and the retention rate, which is defined as the fraction of earnings retained in the business.</p>
@@ -674,15 +668,15 @@ const descriptiveQuestions = [
       <li>increase sales as rapidly as market conditions allow.</li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPMAR24I_Q3_A",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q3_A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Portfolio Theory",
-  placement: 3,
-  marks: 10,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Portfolio Theory",
+    placement: 3,
+    marks: 10,
+    question_html: `
     <p>Mr. X is interested in investing ₹ 4,00,000 for which he is considering following three alternatives:</p>
 
     <ol type="i">
@@ -731,7 +725,7 @@ const descriptiveQuestions = [
       <li>Systematic and Unsystematic Risks of Security A, Security B and Portfolio.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <strong>Working Notes:</strong><br><br>
@@ -851,16 +845,15 @@ const descriptiveQuestions = [
       <li>Portfolio = 4.472 − 3.181 = <strong>1.291</strong></li>
     </ul>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR24I_Q3_B",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q3_B",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Tokenization and CDOs",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Tokenization and CDOs",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p><strong>Either</strong></p>
 
     <p>Tokenization to some extent resembles the process of Securitization. Explain the term <strong>"Tokenization"</strong> and also illustrate the similarities between Tokenization and Securitization.</p>
@@ -869,7 +862,7 @@ const descriptiveQuestions = [
 
     <p>While in securitization the securities issued by SPV are backed by the loans and receivables, the CDOs are backed by pool of bonds, asset backed securities, REITs, and other CDOs. Describe the main types of risk associated with investment in CDOs.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <strong>Either</strong><br><br>
@@ -910,23 +903,22 @@ const descriptiveQuestions = [
       <li><strong>Foreign Exchange Risk:</strong> Sometimes CDOs are comprised of debts and loans from countries other than the country of issue. In such a case, in addition to above mentioned risks, CDOs are also subject to the foreign exchange rate risk.</li>
     </ol>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR24I_Q4_A",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q4_A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Bond Refunding",
-  placement: 4,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Bond Refunding",
+    placement: 4,
+    marks: 6,
+    question_html: `
     <p>ABC Ltd. has ₹ 600 million, 12 per cent bonds outstanding with six years remaining to maturity. Since interest rates are falling, ABC Ltd. is contemplating of refunding these bonds with a ₹ 600 million issue of 6 year bonds carrying a coupon rate of 10 per cent. Issue cost of the new bond will be ₹ 12 million and the call premium is 4 per cent. ₹ 18 million being the unamortized portion of issue cost of old bonds can be written off no sooner the old bonds are called off. Marginal tax rate of ABC Ltd. is 30 per cent. Examine the bond refunding decision.</p>
 
     <p><strong>Given:</strong> PVIFA (7%, 6 years) = 4.766</p>
 
     <p><strong>Note:</strong> Carry out calculations in ₹ Million and round off calculations upto 4 decimal points.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <strong>(i) Calculation of Initial Outlay:</strong>
@@ -1007,16 +999,15 @@ const descriptiveQuestions = [
 
     <p><strong>Decision:</strong> The bonds should be refunded.</p>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR24I_Q4_B",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q4_B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Options",
-  placement: 4,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Options",
+    placement: 4,
+    marks: 4,
+    question_html: `
     <p>Mr. A established the following strategy on the stock of D Ltd. which is currently trading at ₹ 1000 per share:</p>
 
     <ol>
@@ -1034,7 +1025,7 @@ const descriptiveQuestions = [
 
     <p>Assume the option size is 100 shares of D Ltd.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>Total premium paid on purchasing a Call and Put option</strong></p>
@@ -1089,19 +1080,18 @@ const descriptiveQuestions = [
 
     <p><strong>Net Gain = ₹ 13,000</strong></p>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR24I_Q4_C",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q4_C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Value at Risk (VaR)",
-  placement: 4,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Value at Risk (VaR)",
+    placement: 4,
+    marks: 4,
+    question_html: `
     <p>List out the areas where the concept of Value at Risk (VAR) can be applied?</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>VAR can be applied in the following areas:</p>
@@ -1118,16 +1108,15 @@ const descriptiveQuestions = [
       <li>as a tool for Asset and Liability Management especially in banks.</li>
     </ol>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR24I_Q5_A",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q5_A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Business Valuation - FCFF",
-  placement: 5,
-  marks: 8,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Business Valuation - FCFF",
+    placement: 5,
+    marks: 8,
+    question_html: `
     <p>Following information is given in respect of Alpha Ltd., which is expected to grow at a rate of 20% p.a. for the next three years, after which the growth rate will stabilize at 8% p.a. normal level, in perpetuity.</p>
 
     <p><strong>For the year ended March 31, 2023</strong></p>
@@ -1190,7 +1179,7 @@ const descriptiveQuestions = [
 
     <p><strong>Note:</strong> Carry out calculation in ₹ Crore and round off figures upto two decimal points.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <strong>Determination of Forecasted Free Cash Flow to the Firm (FCFF)</strong>
@@ -1348,16 +1337,15 @@ const descriptiveQuestions = [
       = <strong>₹ 57,701.04 Crores</strong>
     </p>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR24I_Q5_B",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q5_B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Portfolio Beta and Stock Index Futures",
-  placement: 5,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Portfolio Beta and Stock Index Futures",
+    placement: 5,
+    marks: 6,
+    question_html: `
     <p>A trader is having in its portfolio shares worth ₹ 170 lakhs at current price and cash ₹ 30 lakhs. The beta of share portfolio is 1.6.</p>
 
     <p><strong>Evaluate:</strong></p>
@@ -1367,7 +1355,7 @@ const descriptiveQuestions = [
       <li>Portfolio beta after 3 months if the trader on current date goes for long position on ₹ 200 lakhs Nifty futures and after 3 months the price of shares dropped by 3.2%.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <strong>(i) Current Portfolio Beta</strong>
@@ -1448,16 +1436,15 @@ const descriptiveQuestions = [
       = <strong>2.36</strong>
     </p>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR24I_Q6_A",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q6_A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Interest Rate Swaps",
-  placement: 6,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Interest Rate Swaps",
+    placement: 6,
+    marks: 6,
+    question_html: `
     <p>Suppose a dealer quotes 'All-in-cost' for a generic swap at 8% against six-month MIBOR flat. If the notional principal amount of swap is ₹ 10,00,000.</p>
 
     <p><strong>Required:</strong></p>
@@ -1471,7 +1458,7 @@ const descriptiveQuestions = [
 
     <p><strong>Generic swap is based on 30/360 days basis.</strong></p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <strong>(i) Semi-annual Fixed Payment</strong>
@@ -1556,16 +1543,15 @@ const descriptiveQuestions = [
       = <strong>₹ 9,833</strong>
     </p>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR24I_Q6_B",
+  },
+  {
+    question_id: "AFM_MTPMAR24I_Q6_B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2024",
-  chapter_name: "Capital Budgeting under Risk - Certainty Equivalent Approach",
-  placement: 6,
-  marks: 8,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2024",
+    chapter_name: "Capital Budgeting under Risk - Certainty Equivalent Approach",
+    placement: 6,
+    marks: 8,
+    question_html: `
     <p>The Textile Manufacturing Company Ltd. is considering one of two mutually exclusive proposals, Projects M and N, which require cash outlays of ₹ 17,00,000 and ₹ 16,50,000 respectively. The certainty-equivalent (C.E.) approach is used in incorporating risk in capital budgeting decisions. The current yield on Treasury bond is 6%. The expected net cash flows and their respective certainty equivalents are as follows:</p>
 
     <table border="1" cellspacing="0" cellpadding="5">
@@ -1612,7 +1598,7 @@ const descriptiveQuestions = [
       <li>Suppose if risk adjusted discount rate method is to be used for evaluation then which project would be appraised with a higher discount rate and why?</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <strong>(i) Statement Showing the Net Present Value of Project M</strong>
@@ -1723,15 +1709,15 @@ const descriptiveQuestions = [
 
     <p>Since Certainty-Equivalent (C.E.) Co-efficient of <strong>Project M (2.0)</strong> is lower than <strong>Project N (2.4)</strong>, Project M is riskier than Project N and as "higher the riskiness of a cash flow, the lower will be the CE factor". Thus, if Risk Adjusted Discount Rate (RADR) method is used, <strong>Project M would be analysed with a higher discount rate.</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q1A",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q1A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Derivatives Analysis and Valuation",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Derivatives Analysis and Valuation",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p> You as an investor had purchased a 4-month call option on the equity shares of ABC Ltd. of ₹ 10, of which the current market price is ₹ 660 per share and the exercise price ₹ 750. You expect the price to range between ₹ 600 to ₹ 950. The expected share price of ABC Ltd. and related probability is given below:</p>
     
     <div style="overflow-x:auto;">
@@ -1764,7 +1750,7 @@ const descriptiveQuestions = [
       <li>In case the option is held to its maturity, estimate expected value of the call option?</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
     <ol type="i">
       <li><strong>Expected Share Price</strong><br>
@@ -1830,15 +1816,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q1B",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q1B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Security Valuation",
-  placement: 1,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Security Valuation",
+    placement: 1,
+    marks: 4,
+    question_html: `
     <p> Share of Beta Ltd. is being quoted at a Price-Earning ratio of 10 times. In the coming year the company is expected to retain ₹ 10 per share which is 45% of its Earning Per Share.</p>
     <p>You are required to evaluate:</p>
     <ol type="i">
@@ -1846,7 +1832,7 @@ const descriptiveQuestions = [
       <li>If the anticipated growth rate is 12% per annum, calculate the indicative market price with the same cost of capital.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
     <ol type="i">
       <li><strong>Cost of equity capital</strong><br>
@@ -1890,15 +1876,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q2A",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q2A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Foreign Exchange Exposure and Risk Management",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Foreign Exchange Exposure and Risk Management",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p> On January 28, 2023, an importer customer requested a Bank to remit Singapore Dollar (SGD) 2,500,000 under an irrevocable Letter of Credit (LC). However, due to unavoidable factors, the Bank could affect the remittances only on February 4, 2023. The inter-bank market rates were as follows:</p>
     
     <div style="overflow-x:auto;">
@@ -1935,7 +1921,7 @@ const descriptiveQuestions = [
     Estimate how much does the customer stand to gain or lose due to the delay?</p>
     <p><em>(Note: Calculate the rate in multiples of 0.0001)</em></p>
   `,
-  solution_html: `
+    solution_html: `
     
     <p>On January 28, 2023, the importer customer requested to remit SGD 25 lakhs.</p>
     <p><strong>To consider sell rate for the bank (January 28, 2023):</strong></p>
@@ -1965,15 +1951,15 @@ const descriptiveQuestions = [
     = SGD 25,00,000 &times; 0.3853<br>
     = <strong>₹ 9,63,250</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q2B",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q2B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Security Valuation",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Security Valuation",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p> Bank A enter into a Repo for 14 days with Bank B in 10% Government of India Bonds 2028 @ 5.65% for ₹ 8 crore. Assuming that clean price (the price that does not have accrued interest) be ₹ 99.42 and initial Margin be 3% and days of accrued interest be 272 days.</p>
     <p>You are required to calculate:</p>
     <ol type="i">
@@ -1982,7 +1968,7 @@ const descriptiveQuestions = [
     </ol>
     <p><em>Note: (1) Consider 360 days in a year. (2) Round off calculations upto 2 decimals points.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     
     <ol type="i">
       <li><strong>Dirty Price</strong><br>
@@ -2006,18 +1992,18 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q2C",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q2C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Foreign Exchange Exposure and Risk Management",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Foreign Exchange Exposure and Risk Management",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p> What are the parameters to identify currency risk? List out the ways to minimize such risk.</p>
   `,
-  solution_html: `
+    solution_html: `
     
     <p><strong>Some of the parameters to identify the currency risk are as follows:</strong></p>
     <ol type="i">
@@ -2037,18 +2023,18 @@ const descriptiveQuestions = [
       <li>Make Invoice in Home Currency.</li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q1C",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q1C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Startup Finance",
-  placement: 1,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Startup Finance",
+    placement: 1,
+    marks: 4,
+    question_html: `
     <p> Why is there a need for succession planning in business? Explain.</p>
   `,
-  solution_html: `
+    solution_html: `
     
     <p>Need for succession planning in business is explained below:</p>
     <ul>
@@ -2059,22 +2045,22 @@ const descriptiveQuestions = [
       <li><strong>Aligning</strong> &ndash; In family owned business succession planning helps to align with the culture, vision, direction and values of the business.</li>
     </ul>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q3C",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q3C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Startup Finance / Mutual Funds",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Startup Finance / Mutual Funds",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p><strong>(c) Either</strong><br>
     Briefly explain Blockchain transaction. List the risks associated with Blockchain.</p>
     <p style="text-align: center; font-weight: bold;">Or</p>
     <p><strong>(c) Or</strong><br>
     Explain briefly the financial measures that help in evaluation of performance of any Mutual Fund.</p>
   `,
-  solution_html: `
+    solution_html: `
     
     
     <p><u><strong>Either</strong></u></p>
@@ -2098,16 +2084,15 @@ const descriptiveQuestions = [
       <li><strong>Sortino Ratio:</strong> A variation of Sharpe Ratio that considers and uses downside deviation instead of total standard deviation in denominator.</li>
     </ol>
   `
-},
-
-{
-  question_id: "AFM_MTPAPR24II_Q3B",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q3B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Portfolio Management",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Portfolio Management",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p> An investor has two portfolios known to be on minimum variance set for a population of three securities X, Y and Z having below mentioned weights:</p>
     
     <div style="overflow-x:auto;">
@@ -2139,7 +2124,7 @@ const descriptiveQuestions = [
     <br>
     <p>Calculate the weight for each stock for a portfolio constructed by investing ₹ 10,00,000 in portfolio A and ₹ 6,00,000 in portfolio B.</p>
   `,
-  solution_html: `
+    solution_html: `
     
     <p>Investment committed to each security would be:</p>
     
@@ -2187,15 +2172,15 @@ const descriptiveQuestions = [
       </table>
     </div>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q3A",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q3A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Portfolio Management",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Portfolio Management",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p> Suppose that economy A is growing rapidly, and you are managing a global equity fund and so far you have invested only in developed-country stocks only. Now you have decided to add stocks of economy A to your portfolio. The table below shows the expected rates of return, standard deviations, and correlation coefficients (all estimates are for aggregate stock market of developed countries and stock market of Economy A).</p>
     
     <div style="overflow-x:auto;">
@@ -2233,7 +2218,7 @@ const descriptiveQuestions = [
       <li>Also show how well the Fund will be compensated for the risk undertaken due to inclusion of stocks of Economy A in the portfolio?</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
     <ol type="i">
       <li><strong>Percentage allocation to stocks of Economy A:</strong><br>
@@ -2262,16 +2247,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-
-{
-  question_id: "AFM_MTPAPR24II_Q4A",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q4A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Portfolio Management",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Portfolio Management",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p> Your client is holding the following securities:</p>
     
     <div style="overflow-x:auto;">
@@ -2328,7 +2312,7 @@ const descriptiveQuestions = [
     </ol>
     <p><em>Note: (1) Use weighted average Beta in calculations. (2) Round off calculations upto 3 decimal points.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     
     
     <div style="overflow-x:auto;">
@@ -2408,16 +2392,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-
-{
-  question_id: "AFM_MTPAPR24II_Q4B",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q4B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Mutual Funds",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Mutual Funds",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p> XYZ Plan, a hedge fund currently has assets of ₹ 40 crore. Mr. A, the manager of fund charges fee of 0.10% of portfolio asset. In addition to it he charges an incentive fee of 2%. The incentive will be linked to gross return each year in excess of the portfolio maximum value since the inception of fund. The maximum value the fund achieved so far since inception of fund about one and half year ago was ₹ 42 crores.</p>
     <p>Evaluate:</p>
     <ol type="i">
@@ -2430,7 +2413,7 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
     <ol type="i">
       <li><strong>Benchmark Return</strong><br>
@@ -2498,19 +2481,18 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-
-{
-  question_id: "AFM_MTPAPR24II_Q4C",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q4C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Financial Policy and Corporate Strategy",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Financial Policy and Corporate Strategy",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p> What do you mean by Corporate Level Strategy. Also explain three basic questions Corporate Level Strategy should be able to answer.</p>
   `,
-  solution_html: `
+    solution_html: `
     
     <p>Corporate level strategy fundamentally is concerned with selection of businesses in which a company should compete and with the development and coordination of that portfolio of businesses.</p>
     <p><strong>Corporate level strategy should be able to answer three basic questions:</strong></p>
@@ -2534,15 +2516,15 @@ const descriptiveQuestions = [
       </table>
     </div>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q5A",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q5A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p> T plc wants to acquire L plc. The balance sheet of L plc as on 31st March 2022 is as follows:</p>
     
     <div style="overflow-x:auto;">
@@ -2623,7 +2605,7 @@ const descriptiveQuestions = [
       </table>
     </div>
   `,
-  solution_html: `
+    solution_html: `
     
     <p><strong>Calculation of Purchase Consideration</strong></p>
     <div style="overflow-x:auto;">
@@ -2672,15 +2654,15 @@ const descriptiveQuestions = [
     <br>
     <p>Since NPV of the decision is positive it is advantageous to acquire L plc.</p>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q5B",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q5B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Mutual Funds",
-  placement: 2,
-  marks: 8,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Mutual Funds",
+    placement: 2,
+    marks: 8,
+    question_html: `
     <p> A mutual fund company introduces two schemes i.e. Dividend plan (Plan-D) and Bonus plan (Plan-B). The face value of the unit is ₹ 10. On 1-4-2018 Mr. K invested ₹ 2,00,000 each in Plan-D and Plan-B when the NAV was ₹ 38.20 and ₹ 35.60 respectively. Both the plans matured on 31-3-2023.</p>
     <p>Particulars of dividend and bonus declared over the period are as follows:</p>
     <div style="overflow-x:auto;">
@@ -2767,7 +2749,7 @@ const descriptiveQuestions = [
     PVIF (2%,5) = 0.9057, PVIF (4%,5) = 0.8219, PVIF (8%,5) = 0.6806, PVIF (13%,5) = 0.5428<br>
     2. Round off calculations upto 2 decimal points.</p>
   `,
-  solution_html: `
+    solution_html: `
     
     
     <p><strong><u>Plan &ndash; D</u></strong></p>
@@ -2914,15 +2896,15 @@ const descriptiveQuestions = [
     = 8% + [ 25418.52 / (25418.52 &ndash; (-20221.61)) ] &times; (13% - 8%)<br>
     = <strong>10.78%</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q6A",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q6A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Advanced Capital Budgeting Decisions",
-  placement: 1,
-  marks: 8,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Advanced Capital Budgeting Decisions",
+    placement: 1,
+    marks: 8,
+    question_html: `
     <p> R Ltd. is considering a project with the following Cash flows:</p>
     <p style="text-align: right; padding-right: 20px;">in ₹</p>
     <div style="overflow-x:auto;">
@@ -2992,7 +2974,7 @@ const descriptiveQuestions = [
     <br>
     <p><em>Note: Round off calculation upto 2 decimal points.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     
     <p><strong>Working Note: Base Case Net Present Value (NPV) Calculation</strong></p>
     <ul>
@@ -3059,15 +3041,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPAPR24II_Q6B",
+  },
+  {
+    question_id: "AFM_MTPAPR24II_Q6B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, April 2024",
-  chapter_name: "Interest Rate Risk Management",
-  placement: 2,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, April 2024",
+    chapter_name: "Interest Rate Risk Management",
+    placement: 2,
+    marks: 6,
+    question_html: `
     <p> Bank entered a plain vanilla swap through on OIS (Overnight Index Swap) on a principal of ₹ 20 crores and agreed to receive MIBOR overnight floating rate for a fixed payment on the principal. The swap was entered into on Monday, 2nd August 2020 and was to commence on 3rd August 2020 and run for a period of 7 days.</p>
     <p>Respective MIBOR rates for Tuesday to Monday were:<br>
     7.75%, 8.15%, 8.12%, 7.95%, 7.98% and 8.15%.</p>
@@ -3077,7 +3059,7 @@ const descriptiveQuestions = [
     (ii) Work in rounded rupees and avoid decimal working.<br>
     (iii) Consider 365 days a year.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     
     
     <div style="overflow-x:auto;">
@@ -3167,15 +3149,15 @@ const descriptiveQuestions = [
     
     <p>Thus, Fixed Rate of Interest shall be approx. <strong>8% p.a.</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q1A",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q1A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Value at Risk (VaR)",
-  placement: 1,
-  marks: 8,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Value at Risk (VaR)",
+    placement: 1,
+    marks: 8,
+    question_html: `
     <p> On Tuesday morning (before opening of the capital market) an investor, while going through his bank statement, has observed that an amount of ₹ 7 lakhs is lying in his bank account. This amount is available for use from Tuesday till Friday. The Bank requires a minimum balance of ₹ 1,000 all the time. The investor desires to take a maximum possible exposure in the market where Value at Risk (VaR) should not exceed the balance lying in his bank account. The standard deviation of index of the same market is 1.5% per day. The required confidence level is 99%.</p>
 
     <p><strong>Given:</strong></p>
@@ -3245,7 +3227,7 @@ const descriptiveQuestions = [
 
     <p>You are required to determine the maximum possible exposure investor can take in the market.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <div style="overflow-x:auto;">
@@ -3297,22 +3279,22 @@ const descriptiveQuestions = [
 
     <p><strong>Maximum Possible Exposure = ₹ 1,00,00,000</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q1B",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q1B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Dividend Valuation Model (Multi-Stage Growth Model)",
-  placement: 1,
-  marks: 2,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Dividend Valuation Model (Multi-Stage Growth Model)",
+    placement: 1,
+    marks: 2,
+    question_html: `
     <p> MNP Ltd. has declared and paid annual dividend of ₹ 4 per share. It is expected to grow @ 20% for the next two years and 10% thereafter. The required rate of return of equity investors is 15%.</p>
 
     <p>Compute the current price at which equity shares should sell.</p>
 
     <p><em>Note: Use PVF upto 4 decimal points and round off calculation upto 2 decimal points.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>
@@ -3400,18 +3382,18 @@ const descriptiveQuestions = [
 
     <p><strong>Current Price of Equity Share = ₹ 104.40</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q1C",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q1C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Venture Capital Financing",
-  placement: 1,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Venture Capital Financing",
+    placement: 1,
+    marks: 4,
+    question_html: `
     <p> Explain the concept of Unicorn.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>A <strong>Unicorn</strong> is a privately held start-up company which has achieved a valuation of <strong>US$ 1 billion</strong>. This term was coined by venture capitalist <strong>Aileen Lee</strong>, first time in 2013. Unicorn, a mythical animal, represents the statistical rarity of successful ventures.</p>
@@ -3431,15 +3413,15 @@ const descriptiveQuestions = [
 
     <p>In 2018, <strong>Udaan</strong>, a B2B e-commerce marketplace, became the fastest growing startup by becoming a Unicorn in just over two years' time.</p>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q2A",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q2A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Foreign Exchange Risk Management",
-  placement: 2,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Foreign Exchange Risk Management",
+    placement: 2,
+    marks: 6,
+    question_html: `
     <p> Mr. H as Treasure for your bank working under you sold HK$ 10 million value Spot to your customer at ₹ 10.53/ HK$ and covered yourself in the London market on the same day when the exchange rates were:</p>
 
     <p><strong>US$ 1 = H.K.$ 7.8880 / 7.8920</strong></p>
@@ -3458,7 +3440,7 @@ const descriptiveQuestions = [
 
     <p><em>Note: Ignore brokerage.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>(i) Calculation of Cover Rate</strong></p>
@@ -3520,22 +3502,22 @@ const descriptiveQuestions = [
       To some extent, we agree with the views of the Internal Auditor as the gain on the same transaction is bit lesser keeping in view the amount involved.
     </p>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q2B",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q2B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Real Options Analysis",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Real Options Analysis",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p> PFL is already in production of Fertilizer is considering a proposal of building a new plant to produce pesticides. The Net Present Value of proposal is ₹ 200 crore without the abandonment option.</p>
 
     <p>However, if market conditions for pesticide turns out to be favourable the NPV of proposal shall increase by 30%. On the other hand, market conditions remain sluggish the NPV of the proposal shall be reduced by 40%. In case company is not interested in continuation of the project it can be disposed of for ₹ 160 crore.</p>
 
     <p>If the risk-free rate of interest is 8% then what will be value of abandonment option.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>Decision Tree showing Payoff</strong></p>
@@ -3617,19 +3599,18 @@ const descriptiveQuestions = [
 
     <p><strong>₹ 11.63 crore</strong></p>
   `
-},
-
-{
-  question_id: "AFM_MTPSEP24I_Q2C",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q2C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Mutual Funds",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Mutual Funds",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p> Explain the various Qualitative factors that need to be taken into account in addition to Quantitative Factors to evaluate the performance of any Mutual Fund.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>Some of the <strong>Qualitative factors</strong> that need to be taken into account in addition to Quantitative Factors are as follows:</p>
@@ -3657,16 +3638,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-
-{
-  question_id: "AFM_MTPSEP24I_Q3A",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q3A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Portfolio Management",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Portfolio Management",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p> Mr. A owns a portfolio with the following characteristics:</p>
     
     <table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
@@ -3709,7 +3689,7 @@ const descriptiveQuestions = [
       <li>Suppose Mr. D, one of the friend of Mr. A says the expected return premium of factor 2 is zero. Do you agree with this statement. Substantiate your answer with required calculations.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <ol style="list-style-type: lower-roman;">
@@ -3740,16 +3720,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-
-{
-  question_id: "AFM_MTPSEP24I_Q3B",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q3B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Corporate Valuation",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Corporate Valuation",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p> There is a privately held company X Pvt. Ltd that is operating into the retail space, and is now scouting for angel investors. The unleveraged beta based on the industry in which it operates is 1.8, and the average debt to equity ratio of X Pvt. Ltd. is hovering at 40:60. The rate of return provided by risk free GOI Bonds is 5%. The rate of market return for the industry is 11%. The FCFs for the next 3 years are as follows:</p>
     
     <table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%;">
@@ -3775,7 +3754,7 @@ const descriptiveQuestions = [
     <p>Determine the potential value to be placed for X Pvt. Ltd, based on above-mentioned FCFs.</p>
     <p><em>Note: Use PVF and round off calculations upto 3 decimal points.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>To compute the value of X Pvt. Ltd. first, we shall calculate WACC of the company. Since its share is not trading in the market, we shall use proxy beta to calculate the cost of equity. Since the unlevered beta of the industry is 1.8 the levered beta of the company will be:</p>
@@ -3823,23 +3802,22 @@ const descriptiveQuestions = [
     
     <p><strong>Value of X Pvt. Ltd. (₹ Crore) = 27.215</strong></p>
   `
-},
-
-{
-  question_id: "AFM_MTPSEP24I_Q3C",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q3C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Derivatives Analysis and Valuation / Portfolio Management",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Derivatives Analysis and Valuation / Portfolio Management",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p><strong>(c) Either</strong></p>
     <p>Explain various types of Swaps.</p>
     
     <p><strong>Or</strong></p>
     <p>Explain briefly principles of an Active Portfolio Strategy (APS).</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>The various types of Swaps are as follows:</strong></p>
@@ -3908,15 +3886,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q4A",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q4A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Foreign Exchange Exposure and Risk Management",
-  placement: 1,
-  marks: 8,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Foreign Exchange Exposure and Risk Management",
+    placement: 1,
+    marks: 8,
+    question_html: `
     <p> BDR Ltd. is an Indian export business house. The company prepares invoice in customers' currency. It has debtors amounting US$ 10 Million which are due to be received on April 1, 2023.</p>
     
     <p>Market information as at January 1, 2023 is:</p>
@@ -3971,7 +3949,7 @@ const descriptiveQuestions = [
       <li>Using currency futures.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <ol style="list-style-type: lower-roman;">
@@ -4021,15 +3999,15 @@ const descriptiveQuestions = [
     
     <p><strong>Advise:</strong> The most advantageous option would be to hedge with <strong>Futures</strong> because it yields the highest net receipt.</p>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q4B",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q4B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Security Valuation",
-  placement: 2,
-  marks: 2,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Security Valuation",
+    placement: 2,
+    marks: 2,
+    question_html: `
     <p> A convertible bond with a face value of ₹ 5,000 is issued at ₹ 6,750 with a coupon rate of 10.5%. The conversion rate is 14 shares per bond. The current market price of the bond and share is ₹ 7,375 and ₹ 400 respectively.</p>
     
     <p>Determine:</p>
@@ -4038,7 +4016,7 @@ const descriptiveQuestions = [
       <li>The premium over conversion value.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <ol style="list-style-type: lower-roman;">
@@ -4052,18 +4030,18 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q4C",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q4C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Securitization",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Securitization",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p> Although rating agency is secondary to the process of securitization but it plays a vital role. Explain.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>Yes, this statement is correct since the securitization is based on the pools of assets rather than the originators, the assets must be assessed in terms of its credit quality and credit support available. Rating agency assesses the following:</p>
@@ -4075,15 +4053,15 @@ const descriptiveQuestions = [
       <li>Strength of legal framework.</li>
     </ul>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q5A",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q5A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-  placement: 1,
-  marks: 10,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
+    placement: 1,
+    marks: 10,
+    question_html: `
     <p> During the audit of the Weak Bank (W), RBI suggested that the Bank should either merge with another bank or may close down. Strong Bank (S) has submitted a proposal for the merger of Weak Bank with itself. The relevant information and Balance Sheets of both the companies are as follows:</p>
     
     <table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%; margin-bottom: 20px;">
@@ -4207,7 +4185,7 @@ const descriptiveQuestions = [
     
     <p>You are required to prepare the Balance Sheet after the merger duly supported by adequate workings.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>Working Notes:</strong></p>
@@ -4370,18 +4348,18 @@ const descriptiveQuestions = [
       </tbody>
     </table>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q5B",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q5B",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Foreign Exchange Exposure and Risk Management",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Foreign Exchange Exposure and Risk Management",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p> The SWIFT plays an important role in Foreign Exchange dealings. Explain.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>The SWIFT plays an important role in Foreign Exchange dealings because of the following reasons:</p>
@@ -4393,15 +4371,15 @@ const descriptiveQuestions = [
       <li>Acts as a catalyst that brings financial agencies to work together in a collaborative manner for mutual interest.</li>
     </ul>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q6A",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q6A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Advanced Capital Budgeting Decisions",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Advanced Capital Budgeting Decisions",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p> XYZ Ltd. is considering taking up one of the two projects-Project-X and Project-Y. Both the projects having same life require equal investment of ₹ 1600 lakhs each. Both are estimated to have almost the same yield. As the company is new to this type of business, the cash flow arising from the projects cannot be estimated with certainty. An attempt was therefore, made to use probability to analyse the pattern of cash flow from other projects during the first year of operations. This pattern is likely to continue during the life of these projects. The results of the analysis are as follows:</p>
     
     <p><strong>Project X</strong></p>
@@ -4441,7 +4419,7 @@ const descriptiveQuestions = [
     <p><strong>Required:</strong></p>
     <p>Evaluate which of the two projects bears more risk for every percent of expected return.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>To determine which of the two projects bears more risk for every percent of expected return first we shall calculate Variance and Standard Deviation of both the projects.</p>
@@ -4481,15 +4459,15 @@ const descriptiveQuestions = [
     
     <p><strong>Project Y bears more risk for every percent of expected return.</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q6B",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q6B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Corporate Valuation",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Corporate Valuation",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p> The following data pertains to HPS Inc. engaged in software consultancy business as on 31 December 2023:</p>
     
     <table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse; width: 100%; max-width: 400px; margin-bottom: 20px;">
@@ -4594,7 +4572,7 @@ const descriptiveQuestions = [
       <li>The share of company currently quoted at $ 50 each.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>(i) Determination of Economic Value Added (EVA)</strong></p>
@@ -4712,18 +4690,18 @@ const descriptiveQuestions = [
       </tbody>
     </table>
   `
-},
-{
-  question_id: "AFM_MTPSEP24I_Q6C",
+  },
+  {
+    question_id: "AFM_MTPSEP24I_Q6C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, September 2024",
-  chapter_name: "Startup Finance",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, September 2024",
+    chapter_name: "Startup Finance",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p> Explain Venture Capital Method of valuing Startups.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>The <strong>Venture Capital (VC) Method</strong> is a popular valuation method primarily used for early-stage and pre-revenue startups where traditional valuation methods (like DCF) are difficult to apply due to lack of historical data and uncertain cash flows. It works backwards from an expected exit value to determine the current valuation and the equity stake the investor should get.</p>
@@ -4757,15 +4735,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q1A",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q1A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Startup Finance",
-  placement: 1,
-  marks: 8,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "Startup Finance",
+    placement: 1,
+    marks: 8,
+    question_html: `
     <p> The ABC Startup has the following expected profits under different scenarios along respective probabilities:</p>
 
     <table border="1" cellspacing="0" cellpadding="6">
@@ -4856,7 +4834,7 @@ const descriptiveQuestions = [
 
     <p>2. Round off the calculation to whole numbers.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>Valuation of Startup under different scenarios:</strong></p>
@@ -5058,18 +5036,18 @@ const descriptiveQuestions = [
       <strong>= ₹ 1,61,73,293</strong>
     </p>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q1B",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q1B",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Startup Finance",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "Startup Finance",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p> List out the points to be kept in mind while preparing a Pitch Presentation. What are the basic documents that are included in financial projections that make up a business’s financial statement.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>Some points to be kept in mind while preparing a Pitch Presentation are as follows:</strong></p>
@@ -5116,15 +5094,15 @@ const descriptiveQuestions = [
       </li>
     </ul>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q2A",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q2A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Business Valuation",
-  placement: 2,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "Business Valuation",
+    placement: 2,
+    marks: 6,
+    question_html: `
     <p> Calculate the value of one equity share of X Ltd. from the following Information:</p>
 
     <table border="1" cellspacing="0" cellpadding="6">
@@ -5182,7 +5160,7 @@ const descriptiveQuestions = [
 
     <p><strong>Note:</strong> All calculation to rounded off upto 4 decimal points and final value of equity share to be rounded off upto 2 decimal points.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>
@@ -5283,15 +5261,15 @@ const descriptiveQuestions = [
       = <strong>₹ 287.24</strong>
     </p>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q2B",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q2B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "International Financial Management",
-  placement: 2,
-  marks: 8,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "International Financial Management",
+    placement: 2,
+    marks: 8,
+    question_html: `
     <p> A multinational company is planning to set up a subsidiary company in India (where hitherto it was exporting) in view of growing demand for its product and competition from other MNCs. The initial project cost (consisting of Plant and Machinery including installation) is estimated to be US$ 500 million. The net working capital requirements are estimated at US$ 50 million. The company follows straight line method of depreciation. Presently, the company is exporting two million units every year at a unit price of US$ 80, its variable cost per unit being US$ 40.</p>
 
     <p>The Chief Financial Officer has estimated the following operating cost and other data in respect of proposed project:</p>
@@ -5334,7 +5312,7 @@ const descriptiveQuestions = [
       </tbody>
     </table>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>Financial Analysis whether to set up the manufacturing units in India or not may be carried using NPV technique as follows:</strong></p>
@@ -5538,15 +5516,15 @@ const descriptiveQuestions = [
 
     <p><strong>Since NPV is positive, the proposal should be accepted.</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q3A",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q3A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Portfolio Management",
-  placement: 3,
-  marks: 10,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "Portfolio Management",
+    placement: 3,
+    marks: 10,
+    question_html: `
     <p> Following are the details of a portfolio consisting of three shares:</p>
 
     <table border="1" cellspacing="0" cellpadding="6">
@@ -5614,7 +5592,7 @@ const descriptiveQuestions = [
       <li>Portfolio variance (on the basis of modern portfolio theory given by Markowitz)</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>(i) Portfolio Beta</strong></p>
@@ -5726,20 +5704,20 @@ const descriptiveQuestions = [
       <strong>= 0.0363</strong>
     </p>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q3B",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q3B",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Interest Rate Risk Management",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "Interest Rate Risk Management",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p><strong>(b) Either</strong></p>
 
     <p>Explain briefly various types of interest rate risk faced by companies/banks.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>Various types of Interest rate risk faced by companies/banks are as follows:</strong></p>
@@ -5772,20 +5750,20 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q3B_OR",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q3B_OR",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "FinTech",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "FinTech",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p><strong>(b) Or</strong></p>
 
     <p>Explain the various areas where Blockchain can be applied.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>Some of the areas where the Blockchain can be applied are as follows:</strong></p>
@@ -5812,15 +5790,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q4A",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q4A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Mutual Funds",
-  placement: 4,
-  marks: 10,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "Mutual Funds",
+    placement: 4,
+    marks: 10,
+    question_html: `
     <p> On 1st April, an open ended scheme of mutual fund had 300 lakh units outstanding with Net Assets Value (NAV) of ₹ 18.75. At the end of April, it issued 6 lakh units at opening NAV plus 2% load, adjusted for dividend equalization. At the end of May, 3 lakh units were repurchased at opening NAV less 2% exit load adjusted for dividend equalization. At the end of June, 70% of its available income was distributed.</p>
 
     <p>In respect of April-June quarter, the following additional information are available:</p>
@@ -5861,7 +5839,7 @@ const descriptiveQuestions = [
       <li>Net Asset Value (NAV) as on 30th June.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p><strong>(i) Calculation of Income available for Distribution</strong></p>
@@ -6054,15 +6032,15 @@ const descriptiveQuestions = [
       = <strong>₹ 20.2670</strong>
     </p>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q4B",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q4B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Foreign Exchange Risk Management",
-  placement: 4,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "Foreign Exchange Risk Management",
+    placement: 4,
+    marks: 4,
+    question_html: `
     <p> Followings are the spot exchange rates quoted at three different forex markets:</p>
 
     <table border="1" cellspacing="0" cellpadding="6">
@@ -6090,7 +6068,7 @@ const descriptiveQuestions = [
 
     <p>The arbitrageur has <strong>USD 1,00,00,000</strong>. Assuming that there are no transaction costs, explain whether there is any arbitrage gain possible from the quoted spot exchange rates.</p>
   `,
-  solution_html: `
+    solution_html: `
     
 
     <p>The arbitrageur can proceed as stated below to realize arbitrage gains.</p>
@@ -6139,15 +6117,15 @@ const descriptiveQuestions = [
 
     <p><strong>Hence, there is an arbitrage gain of USD 112,968.26.</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q5A",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q5A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Corporate Restructuring",
-  placement: 5,
-  marks: 10,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "Corporate Restructuring",
+    placement: 5,
+    marks: 10,
+    question_html: `
     <p>ICL is proposing to take over SVL with an objective to diversify. While ICL growth rate is 18%, the SVL growth rate is 15%. Both the companies pay dividend regularly. The summarized Profit &amp; Loss Account of both the companies are as follows:</p>
 
     <p><strong>₹ in Crores</strong></p>
@@ -6329,7 +6307,7 @@ const descriptiveQuestions = [
 
     <p><strong>Note:</strong> Round off calculations upto two decimal points.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Working Notes:</strong></p>
 
     <p><strong>(i) Computation of Net Worth Per Share of SVL</strong></p>
@@ -6498,18 +6476,18 @@ const descriptiveQuestions = [
 
     <p><strong>Hence, total number of shares to be issued = 25 crores.</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q5B",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q5B",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "International Finance",
-  placement: 5,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "International Finance",
+    placement: 5,
+    marks: 4,
+    question_html: `
     <p>Explain the characteristics of Global Depository Receipts (GDRs).</p>
   `,
-  solution_html: `
+    solution_html: `
     <p>The characteristics of Global Depository Receipts (GDRs) are as follows:</p>
 
     <ol type="i">
@@ -6546,15 +6524,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q6A",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q6A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Derivatives",
-  placement: 6,
-  marks: 8,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "Derivatives",
+    placement: 6,
+    marks: 8,
+    question_html: `
     <p>Sensex futures are traded at a multiple of 50. Consider the following quotations of Sensex futures in the 10 trading days during February, 2009:</p>
 
     <table border="1" cellspacing="0" cellpadding="6">
@@ -6634,7 +6612,7 @@ const descriptiveQuestions = [
 
     <p>You are required to determine the daily balances in the margin account and payment on margin calls, if any.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Initial Margin</strong></p>
 
     <p>
@@ -6732,18 +6710,18 @@ const descriptiveQuestions = [
       </tbody>
     </table>
   `
-},
-{
-  question_id: "AFM_MTPNOV24II_Q6B",
+  },
+  {
+    question_id: "AFM_MTPNOV24II_Q6B",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series II, October 2024",
-  chapter_name: "Security Analysis",
-  placement: 6,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, October 2024",
+    chapter_name: "Security Analysis",
+    placement: 6,
+    marks: 6,
+    question_html: `
     <p>“Technical Analysis has several supporters as well several critics.” Explain this statement.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p>To some extent this statement is correct. The advocates of technical analysis offer the following interrelated arguments in their favour:</p>
 
     <ol type="i">
@@ -6780,229 +6758,20 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q1A",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q1B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Portfolio Theory",
-  placement: 1,
-  marks: 8,
-  question_html: `
-    <p>Following are the details of a portfolio consisting of three shares:</p>
-
-    <table border="1" cellpadding="5" cellspacing="0">
-      <tr>
-        <th>Share</th>
-        <th>Portfolio Weight</th>
-        <th>Beta</th>
-        <th>Expected Return (%)</th>
-        <th>Total Variance</th>
-      </tr>
-      <tr>
-        <td>A</td>
-        <td>0.20</td>
-        <td>0.40</td>
-        <td>14</td>
-        <td>0.015</td>
-      </tr>
-      <tr>
-        <td>B</td>
-        <td>0.50</td>
-        <td>0.50</td>
-        <td>15</td>
-        <td>0.025</td>
-      </tr>
-      <tr>
-        <td>C</td>
-        <td>0.30</td>
-        <td>1.10</td>
-        <td>21</td>
-        <td>0.100</td>
-      </tr>
-    </table>
-
-    <p>Standard Deviation of Market Portfolio Returns = 10%</p>
-
-    <p>You are given the following additional data:</p>
-
-    <p>Covariance (A, B) = 0.030</p>
-    <p>Covariance (A, C) = 0.020</p>
-    <p>Covariance (B, C) = 0.040</p>
-
-    <p>Calculate the following:</p>
-
-    <ol type="i">
-      <li>The Portfolio Beta</li>
-      <li>Residual variance of each of the three shares</li>
-      <li>Portfolio variance using Sharpe Index Model</li>
-      <li>Portfolio variance (on the basis of modern portfolio theory given by Markowitz)</li>
-    </ol>
-  `,
-  solution_html: `
-    
-
-    <p><strong>(i) Portfolio Beta</strong></p>
-
-    <p>
-      Portfolio Beta = (0.20 × 0.40) + (0.50 × 0.50) + (0.30 × 1.10)
-    </p>
-
-    <p>
-      = 0.08 + 0.25 + 0.33
-    </p>
-
-    <p>
-      = <strong>0.66</strong>
-    </p>
-
-    <p><strong>(ii) Residual Variance of each share</strong></p>
-
-    <p>To determine Residual Variance, first compute the Systematic Risk:</p>
-
-    <p>
-      β²A × σ²M = (0.40)² × (0.10)²
-      = 0.16 × 0.01
-      = 0.0016
-    </p>
-
-    <p>
-      β²B × σ²M = (0.50)² × (0.10)²
-      = 0.25 × 0.01
-      = 0.0025
-    </p>
-
-    <p>
-      β²C × σ²M = (1.10)² × (0.10)²
-      = 1.21 × 0.01
-      = 0.0121
-    </p>
-
-    <table border="1" cellpadding="5" cellspacing="0">
-      <tr>
-        <th>Share</th>
-        <th>Total Variance</th>
-        <th>Systematic Variance</th>
-        <th>Residual Variance</th>
-      </tr>
-      <tr>
-        <td>A</td>
-        <td>0.0150</td>
-        <td>0.0016</td>
-        <td>0.0134</td>
-      </tr>
-      <tr>
-        <td>B</td>
-        <td>0.0250</td>
-        <td>0.0025</td>
-        <td>0.0225</td>
-      </tr>
-      <tr>
-        <td>C</td>
-        <td>0.1000</td>
-        <td>0.0121</td>
-        <td>0.0879</td>
-      </tr>
-    </table>
-
-    <p><strong>(iii) Portfolio Variance using Sharpe Index Model</strong></p>
-
-    <p>
-      Systematic Variance of Portfolio
-      = (0.10)² × (0.66)²
-      = 0.01 × 0.4356
-      = <strong>0.004356</strong>
-    </p>
-
-    <p>
-      Unsystematic Variance of Portfolio
-      = (0.0134 × 0.20²)
-      + (0.0225 × 0.50²)
-      + (0.0879 × 0.30²)
-    </p>
-
-    <p>
-      = (0.0134 × 0.04)
-      + (0.0225 × 0.25)
-      + (0.0879 × 0.09)
-    </p>
-
-    <p>
-      = 0.000536 + 0.005625 + 0.007911
-      = <strong>0.014072</strong>
-    </p>
-
-    <p>
-      Total Variance
-      = 0.004356 + 0.014072
-      = <strong>0.018428</strong>
-    </p>
-
-    <p><strong>(iv) Portfolio Variance as per Markowitz Theory</strong></p>
-
-    <p>
-      Portfolio Variance =
-      (wA × wA × σ²A)
-      + (wA × wB × CovAB)
-      + (wA × wC × CovAC)
-      + (wB × wA × CovAB)
-      + (wB × wB × σ²B)
-      + (wB × wC × CovBC)
-      + (wC × wA × CovCA)
-      + (wC × wB × CovCB)
-      + (wC × wC × σ²C)
-    </p>
-
-    <p>
-      = (0.20 × 0.20 × 0.015)
-      + (0.20 × 0.50 × 0.030)
-      + (0.20 × 0.30 × 0.020)
-      + (0.20 × 0.50 × 0.030)
-      + (0.50 × 0.50 × 0.025)
-      + (0.50 × 0.30 × 0.040)
-      + (0.30 × 0.20 × 0.020)
-      + (0.30 × 0.50 × 0.040)
-      + (0.30 × 0.30 × 0.100)
-    </p>
-
-    <p>
-      = 0.0006 + 0.0030 + 0.0012 + 0.0030 + 0.00625 + 0.0060 + 0.0012 + 0.0060 + 0.0090
-    </p>
-
-    <p>
-      = 0.03625 ≈ <strong>0.0363</strong>
-    </p>
-
-    <p><strong>Answer:</strong></p>
-
-    <ol type="i">
-      <li>Portfolio Beta = <strong>0.66</strong></li>
-      <li>
-        Residual Variance:
-        <ul>
-          <li>A = <strong>0.0134</strong></li>
-          <li>B = <strong>0.0225</strong></li>
-          <li>C = <strong>0.0879</strong></li>
-        </ul>
-      </li>
-      <li>Portfolio Variance using Sharpe Index Model = <strong>0.018428</strong></li>
-      <li>Portfolio Variance using Markowitz Theory = <strong>0.0363</strong></li>
-    </ol>
-  `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q1B",
-    question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Risk Management - Value at Risk (VaR)",
-  placement: 1,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Risk Management - Value at Risk (VaR)",
+    placement: 1,
+    marks: 4,
+    question_html: `
     <p>Consider a portfolio consisting of a ₹ 200,00,000 investment in share XYZ and a ₹ 2,00,00,000 investment in share ABC. The daily standard deviation of both shares is 1% and that the coefficient of correlation between them is 0.3.</p>
 
     <p>You are required to determine the <strong>10-day 99% Value at Risk (VaR)</strong> for the portfolio.</p>
   `,
-  solution_html: `
+    solution_html: `
 
     <p>
       Investment in XYZ = ₹ 200 lakh<br>
@@ -7142,19 +6911,18 @@ const descriptiveQuestions = [
       <strong>₹ 23.72 lakh</strong>
     </p>
   `
-},
-
-{
-  question_id: "AFM_MTPMAR25_I_Q1C",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q1C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Securitization",
-  placement: 1,
-  marks: 2,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Securitization",
+    placement: 1,
+    marks: 2,
+    question_html: `
     <p>The pricing of securitized instruments is an important aspect of securitization. Explain this statement.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p>Pricing of securitized instruments is an important aspect of securitization. While pricing the instruments, it is important that it should be acceptable to both originators as well as to the investors. On the same basis pricing of securities can be divided into following two categories:</p>
 
     <p><strong>(i) From Originator’s Angle</strong></p>
@@ -7165,15 +6933,15 @@ const descriptiveQuestions = [
 
     <p>From an investor’s angle security price can be determined by discounting best estimate of expected future cash flows using rate of yield to maturity of a comparable security with respect to credit quality and average life of the securities.</p>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q2A",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q2A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Capital Budgeting - Sensitivity Analysis",
-  placement: 2,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Capital Budgeting - Sensitivity Analysis",
+    placement: 2,
+    marks: 6,
+    question_html: `
     <p>JKL Ltd. is considering a project for which the following estimates are available:</p>
 
     <table border="1" cellpadding="5" cellspacing="0">
@@ -7246,7 +7014,7 @@ const descriptiveQuestions = [
       <li>Assume 360 days in a year.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Calculation of NPV</strong></p>
 
     <p>
@@ -7407,15 +7175,15 @@ const descriptiveQuestions = [
       </tr>
     </table>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q2B",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q2B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Security Valuation",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Security Valuation",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p>The risk free rate of return (Rf) is 9 percent. The expected rate of return on the market portfolio (Rm) is 13 percent. The expected rate of growth for the dividend of Platinum Ltd. is 7 percent. The last dividend paid on the equity stock of Platinum Ltd. was ₹ 2.00. The beta of Platinum Ltd. equity stock is 1.2.</p>
 
     <p>Required:</p>
@@ -7432,7 +7200,7 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i) Equilibrium Price of Equity using CAPM</strong></p>
 
     <p>
@@ -7549,15 +7317,15 @@ const descriptiveQuestions = [
       <li>Revised Equilibrium Price = <strong>₹ 35.48</strong></li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q3A",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q3A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Mutual Funds",
-  placement: 3,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Mutual Funds",
+    placement: 3,
+    marks: 6,
+    question_html: `
     <p>On 1st April 2023 Fair Return Mutual Fund has 8,00,000 units and is having the following assets with respective prices at 4.00 p.m.</p>
 
     <table border="1" cellpadding="5" cellspacing="0">
@@ -7639,7 +7407,7 @@ const descriptiveQuestions = [
 
     <p><em>Note: Round off calculations upto 2 decimal points.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i) NAV per Unit on 1st April 2023</strong></p>
 
     <table border="1" cellpadding="5" cellspacing="0">
@@ -7743,15 +7511,15 @@ const descriptiveQuestions = [
       = <strong>₹ 247.32 per unit</strong>
     </p>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q3B",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q3B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Startup Valuation",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Startup Valuation",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p>There is a privately held company X Pvt. Ltd that is operating into the retail space, and is now scouting for angel investors. The details pertinent to valuing X Pvt. Ltd are as follows:</p>
 
     <p>The company has achieved break even this year and has an EBITDA of ₹ 90 crore. The unleveraged beta based on the industry in which it operates is 1.8, and the average debt to equity ratio is hovering at 40:60. The rate of return provided by risk free liquid bonds is 5%. The EV is to be taken at a multiple of 5 on EBITDA.</p>
@@ -7786,7 +7554,7 @@ const descriptiveQuestions = [
 
     <p><em>Note: While PV Factors values are to be rounded off to 3 decimal points, other calculations should be rounded off to 2 decimal points.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Levered Beta</strong></p>
 
     <p>
@@ -7900,22 +7668,22 @@ const descriptiveQuestions = [
       Therefore, the <strong>potential value of X Pvt. Ltd. is ₹ 272.15 crore.</strong>
     </p>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q3C",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q3C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Technical Analysis",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Technical Analysis",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p>Describe briefly the Dow Theory for technical analysis and how it classifies the market movements.</p>
 
     <p><strong>OR</strong></p>
 
     <p>Explain briefly the concept of the Efficient Frontier. If an investor's portfolio is not efficient, then what action should he/she take as per this concept.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Either</strong></p>
 
     <p><strong>Dow Theory</strong></p>
@@ -7962,229 +7730,15 @@ const descriptiveQuestions = [
       <li>Achieve a combination of higher expected return and lower risk.</li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q4A",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q4B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "International Capital Budgeting",
-  placement: 4,
-  marks: 8,
-  question_html: `
-    <p>A multinational company is planning to set up a subsidiary company in India (where hitherto it was exporting) in view of growing demand for its product and competition from other MNCs.</p>
-
-    <p>The initial project cost (consisting of Plant and Machinery including installation) is estimated to be US$ 500 million. The net working capital requirements are estimated at US$ 50 million. The company follows straight line method of depreciation.</p>
-
-    <p>Presently, the company is exporting two million units every year at a unit price of US$ 80, its variable cost per unit being US$ 40.</p>
-
-    <p>The Chief Financial Officer has estimated the following operating cost and other data in respect of proposed project:</p>
-
-    <ol type="i">
-      <li>Variable operating cost will be US$ 20 per unit of production.</li>
-      <li>Additional cash fixed cost will be US$ 30 million p.a. and project's share of allocated fixed cost will be US$ 3 million p.a. based on principle of ability to share.</li>
-      <li>Production capacity of the proposed project in India will be 5 million units.</li>
-      <li>Expected useful life of the proposed plant is five years with no salvage value.</li>
-      <li>Existing working capital investment for production and sale of two million units through exports was US$ 15 million.</li>
-      <li>Export of the product in the coming year will decrease to 1.5 million units in case the company does not open subsidiary company in India, in view of the presence of competing MNCs.</li>
-      <li>Applicable Corporate Income Tax rate is 35%.</li>
-      <li>Required rate of return for such project is 12%.</li>
-    </ol>
-
-    <p>Assuming that there will be no variation in the exchange rate of two currencies and all profits will be repatriated, as there will be no withholding tax, estimate the Net Present Value (NPV) of the proposed project in India.</p>
-
-    <p>Present Value Interest Factors (PVIF) @ 12%:</p>
-
-    <table border="1" cellpadding="5" cellspacing="0">
-      <tr>
-        <th>Year</th>
-        <th>1</th>
-        <th>2</th>
-        <th>3</th>
-        <th>4</th>
-        <th>5</th>
-      </tr>
-      <tr>
-        <td>PVIF</td>
-        <td>0.8929</td>
-        <td>0.7972</td>
-        <td>0.7118</td>
-        <td>0.6355</td>
-        <td>0.5674</td>
-      </tr>
-    </table>
-  `,
-  solution_html: `
-    <p><strong>I. Incremental Cash Outflows</strong></p>
-
-    <table border="1" cellpadding="5" cellspacing="0">
-      <tr>
-        <th>Particulars</th>
-        <th>US$ Million</th>
-      </tr>
-      <tr>
-        <td>Cost of Plant and Machinery</td>
-        <td>500.00</td>
-      </tr>
-      <tr>
-        <td>Working Capital Requirement</td>
-        <td>50.00</td>
-      </tr>
-      <tr>
-        <td>Less: Release of Existing Working Capital</td>
-        <td>(15.00)</td>
-      </tr>
-      <tr>
-        <th>Net Initial Outflow</th>
-        <th>535.00</th>
-      </tr>
-    </table>
-
-    <p><strong>II. Incremental Cash Inflow after Tax (CFAT)</strong></p>
-
-    <p><strong>(a) Generated by Investment in India</strong></p>
-
-    <table border="1" cellpadding="5" cellspacing="0">
-      <tr>
-        <th>Particulars</th>
-        <th>US$ Million</th>
-      </tr>
-      <tr>
-        <td>Sales Revenue (5 Million × $80)</td>
-        <td>400.00</td>
-      </tr>
-      <tr>
-        <td>Less: Variable Cost (5 Million × $20)</td>
-        <td>100.00</td>
-      </tr>
-      <tr>
-        <td>Less: Fixed Cost</td>
-        <td>30.00</td>
-      </tr>
-      <tr>
-        <td>Less: Depreciation (500/5)</td>
-        <td>100.00</td>
-      </tr>
-      <tr>
-        <td>EBIT</td>
-        <td>170.00</td>
-      </tr>
-      <tr>
-        <td>Less: Tax @ 35%</td>
-        <td>59.50</td>
-      </tr>
-      <tr>
-        <td>EAT</td>
-        <td>110.50</td>
-      </tr>
-      <tr>
-        <td>Add: Depreciation</td>
-        <td>100.00</td>
-      </tr>
-      <tr>
-        <th>CFAT (Years 1-5)</th>
-        <th>210.50</th>
-      </tr>
-    </table>
-
-    <p><strong>(b) Recovery of Working Capital at end of Year 5</strong></p>
-
-    <p>US$ 35 Million</p>
-
-    <p><strong>(c) Opportunity Cost - Export Contribution Forgone</strong></p>
-
-    <table border="1" cellpadding="5" cellspacing="0">
-      <tr>
-        <th>Particulars</th>
-        <th>US$ Million</th>
-      </tr>
-      <tr>
-        <td>Sales Revenue (1.5 Million × $80)</td>
-        <td>120.00</td>
-      </tr>
-      <tr>
-        <td>Less: Variable Cost (1.5 Million × $40)</td>
-        <td>60.00</td>
-      </tr>
-      <tr>
-        <td>Contribution before Tax</td>
-        <td>60.00</td>
-      </tr>
-      <tr>
-        <td>Less: Tax @ 35%</td>
-        <td>21.00</td>
-      </tr>
-      <tr>
-        <th>CFAT (Years 1-5)</th>
-        <th>39.00</th>
-      </tr>
-    </table>
-
-    <p><strong>(d) Additional CFAT attributable to Foreign Investment</strong></p>
-
-    <p>
-      CFAT from Indian Subsidiary = US$ 210.50 Million
-    </p>
-
-    <p>
-      Less: CFAT from Exports = US$ 39.00 Million
-    </p>
-
-    <p>
-      Additional CFAT = <strong>US$ 171.50 Million</strong>
-    </p>
-
-    <p><strong>III. Determination of NPV</strong></p>
-
-    <table border="1" cellpadding="5" cellspacing="0">
-      <tr>
-        <th>Year</th>
-        <th>Cash Flow (US$ Million)</th>
-        <th>PV Factor @12%</th>
-        <th>Present Value (US$ Million)</th>
-      </tr>
-      <tr>
-        <td>1-5</td>
-        <td>171.50</td>
-        <td>3.6048</td>
-        <td>618.2232</td>
-      </tr>
-      <tr>
-        <td>5</td>
-        <td>35.00</td>
-        <td>0.5674</td>
-        <td>19.8590</td>
-      </tr>
-      <tr>
-        <th colspan="3">Total PV of Inflows</th>
-        <th>638.0822</th>
-      </tr>
-      <tr>
-        <th colspan="3">Less: Initial Outflow</th>
-        <th>535.0000</th>
-      </tr>
-      <tr>
-        <th colspan="3">NPV</th>
-        <th>103.0822</th>
-      </tr>
-    </table>
-
-    <p>
-      Since the NPV is positive, the proposal should be accepted.
-    </p>
-
-    <p>
-      <strong>Net Present Value (NPV) = US$ 103.0822 Million</strong>
-    </p>
-  `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q4B",
-    question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Portfolio Hedging using Index Futures",
-  placement: 4,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Portfolio Hedging using Index Futures",
+    placement: 4,
+    marks: 6,
+    question_html: `
     <p>Details about portfolio of shares of an investor are as below:</p>
 
     <table border="1" cellpadding="5" cellspacing="0">
@@ -8233,7 +7787,7 @@ const descriptiveQuestions = [
       <li>The value of portfolio beta for 2% rise in Nifty</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <table border="1" cellpadding="5" cellspacing="0">
       <tr>
         <th>Shares</th>
@@ -8405,15 +7959,15 @@ const descriptiveQuestions = [
       = <strong>0.91</strong>
     </p>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q5A",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q5A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Merger & Acquisition",
-  placement: 5,
-  marks: 10,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Merger & Acquisition",
+    placement: 5,
+    marks: 10,
+    question_html: `
     <p>BA Ltd. and DA Ltd. both operate in the same industry. The Financial Statements of both companies for the current financial year are as follows:</p>
 
     <p><strong>Balance Sheet</strong></p>
@@ -8541,7 +8095,7 @@ const descriptiveQuestions = [
       <li>Estimate post-merger market price and resulting accretion/dilution.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i) Determination of EPS, P/E Ratio, ROE and BVPS</strong></p>
 
     <table border="1" cellpadding="5" cellspacing="0">
@@ -8736,15 +8290,15 @@ const descriptiveQuestions = [
       = <strong>₹ 2.84</strong>
     </p>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q5B",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q5B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Forward Rate Agreement (FRA)",
-  placement: 5,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Forward Rate Agreement (FRA)",
+    placement: 5,
+    marks: 4,
+    question_html: `
     <p>TM Fincorp has bought a 6 × 9 ₹ 100 crore Forward Rate Agreement (FRA) at 5.25%.</p>
 
     <p>On fixing date, the reference rate (MIBOR) is as follows:</p>
@@ -8777,7 +8331,7 @@ const descriptiveQuestions = [
 
     <p><em>Assume 360 days in a year.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i) Profit/Loss in Basis Points</strong></p>
 
     <p>
@@ -8837,15 +8391,15 @@ const descriptiveQuestions = [
       Therefore, TM Fincorp will receive a profit of <strong>₹ 6,16,523</strong>.
     </p>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q6A",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q6A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Technical Analysis - Exponential Moving Average (EMA)",
-  placement: 6,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Technical Analysis - Exponential Moving Average (EMA)",
+    placement: 6,
+    marks: 6,
+    question_html: `
     <p>Closing values of NSE Nifty from 6th to 17th day of January 2020 were as follows:</p>
 
     <table border="1" cellpadding="5" cellspacing="0">
@@ -8877,7 +8431,7 @@ const descriptiveQuestions = [
 
     <p><em>Note: Round off final calculations upto 3 decimal points.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     <table border="1" cellpadding="5" cellspacing="0">
       <tr>
         <th>Date</th>
@@ -8955,15 +8509,15 @@ const descriptiveQuestions = [
       On the basis of EMA indicator, investors and brokers can take a <strong>long position</strong>.
     </p>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q6B",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q6B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Foreign Exchange Risk Management",
-  placement: 6,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Foreign Exchange Risk Management",
+    placement: 6,
+    marks: 4,
+    question_html: `
     <p>Sun Ltd. is planning to import equipment from Japan at a cost of 3,400 lakh yen.</p>
 
     <p>The company may avail loans at 18% per annum with quarterly rests with which it can import the equipment.</p>
@@ -8989,7 +8543,7 @@ const descriptiveQuestions = [
 
     <p>Advise the company whether the offer from the foreign branch should be accepted.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Option I: Finance Purchase through Domestic Loan</strong></p>
 
     <table border="1" cellpadding="5" cellspacing="0">
@@ -9107,18 +8661,18 @@ const descriptiveQuestions = [
       Therefore, the company should <strong>accept the offer from the foreign branch</strong> as it is cheaper by <strong>₹ 85.90 lakh</strong>.
     </p>
   `
-},
-{
-  question_id: "AFM_MTPMAR25_I_Q6C",
+  },
+  {
+    question_id: "AFM_MTPMAR25_I_Q6C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, March 2025",
-  chapter_name: "Startup Financing",
-  placement: 6,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, March 2025",
+    chapter_name: "Startup Financing",
+    placement: 6,
+    marks: 4,
+    question_html: `
     <p>Why do traditional lenders like banks hesitate to finance startups? List out the alternative financing options available to entrepreneurs.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p>Traditional lenders such as banks are generally reluctant to finance startups because, at the initial stage, startups usually do not possess sufficient assets to offer as security and do not have a stable operating history or predictable cash flows. As a result, lenders find it difficult to assess repayment capacity and investment risk with certainty.</p>
 
     <p>In such situations, entrepreneurs often explore alternative sources of finance.</p>
@@ -9133,8 +8687,7 @@ const descriptiveQuestions = [
       <li>Crowdfunding</li>
     </ol>
   `
-},
-// may 25 II
+  },
   {
     question_id: "AFM_MTPAPR25_II_Q1A",
     question_type: "practical",
@@ -9803,78 +9356,6 @@ const descriptiveQuestions = [
     `
   },
   {
-    question_id: "AFM_MTPAPR25_II_Q4A",
-    question_type: "practical",
-    source: "ICAI Mock Test Paper - Series II, April 2025",
-    chapter_name: "Portfolio Management",
-    placement: 4,
-    marks: 8,
-    question_html: `
-      <p>Suppose that economy A is growing rapidly and you are managing a global equity fund and so far you have invested only in developed-country stocks only. Now you have decided to add stocks of economy A to your portfolio. The table below shows the expected rates of return, standard deviations, and correlation coefficients (all estimates are for aggregate stock market of developed countries and stock market of Economy A).</p>
-      <table>
-        <thead>
-          <tr>
-            <th>Particulars</th>
-            <th>Developed Country Stocks</th>
-            <th>Stocks of Economy A</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Expected rate of return (annualized percentage)</td>
-            <td>10</td>
-            <td>15</td>
-          </tr>
-          <tr>
-            <td>Risk [Annualized Standard Deviation (%)]</td>
-            <td>16</td>
-            <td>30</td>
-          </tr>
-          <tr>
-            <td>Correlation Coefficient (&rho;)</td>
-            <td colspan="2" style="text-align: center;">0.30</td>
-          </tr>
-        </tbody>
-      </table>
-      <p>Assuming the risk-free interest rate to be 3%, you are required to determine:</p>
-      <ol type="i">
-        <li>What percentage of your portfolio should you allocate to stocks of Economy A if you want to increase the expected rate of return on your portfolio by 0.5%?</li>
-        <li>What will be the standard deviation of your portfolio assuming that stocks of Economy A are included in the portfolio as calculated above?</li>
-        <li>Also show how well the Fund will be compensated for the risk undertaken due to inclusion of stocks of Economy A in the portfolio comparing with investment in developed country’s stocks only.</li>
-      </ol>
-    `,
-    solution_html: `
-      <p><strong>(i) Allocation to Stocks of Economy A:</strong></p>
-      <p>Target Expected Return = Existing Return + 0.5% = 10.0% + 0.5% = <strong>10.5%</strong></p>
-      <p>Let the weight of stocks of Economy A be <em>w</em>, then the weight of developed-country stocks is (1 – <em>w</em>):</p>
-      <p>(1 – <em>w</em>) × 10.0 + <em>w</em> × 15.0 = 10.5</p>
-      <p>10.0 – 10.0<em>w</em> + 15.0<em>w</em> = 10.5</p>
-      <p>5.0<em>w</em> = 0.5 &rArr; <em>w</em> = 0.10 or <strong>10%</strong></p>
-      <p>Therefore, <strong>10%</strong> of the portfolio should be allocated to stocks of Economy A, and <strong>90%</strong> to developed country stocks.</p>
-
-      <p><strong>(ii) Standard Deviation of the Portfolio:</strong></p>
-      <p>Portfolio Variance (&sigma;<sub>p</sub><sup>2</sup>) = w<sub>1</sub><sup>2</sup>&sigma;<sub>1</sub><sup>2</sup> + w<sub>2</sub><sup>2</sup>&sigma;<sub>2</sub><sup>2</sup> + 2w<sub>1</sub>w<sub>2</sub>&sigma;<sub>1</sub>&sigma;<sub>2</sub>&rho;<sub>12</sub></p>
-      <p>&sigma;<sub>p</sub><sup>2</sup> = (0.90)<sup>2</sup>(0.16)<sup>2</sup> + (0.10)<sup>2</sup>(0.30)<sup>2</sup> + 2(0.90)(0.10)(0.16)(0.30)(0.30)</p>
-      <p>&sigma;<sub>p</sub><sup>2</sup> = (0.81 × 0.0256) + (0.01 × 0.09) + 2(0.90)(0.10)(0.16)(0.30)(0.30)</p>
-      <p>&sigma;<sub>p</sub><sup>2</sup> = 0.020736 + 0.0009 + 0.002592 = <strong>0.024228 &asymp; 0.02423</strong></p>
-      <p>Standard Deviation (&sigma;<sub>p</sub>) = &radic;0.02423 = 0.15565 or <strong>15.6%</strong></p>
-
-      <p><strong>(iii) Compensation for Risk (Sharpe Ratio Comparison):</strong></p>
-      <p>Sharpe Ratio = (Expected Return – Risk-Free Rate) / Standard Deviation</p>
-      <ul>
-        <li>
-          <strong>Investment only in Developed Countries:</strong><br/>
-          Sharpe Ratio = (10 – 3) / 16 = 7 / 16 = <strong>0.437</strong>
-        </li>
-        <li>
-          <strong>With inclusion of stocks of Economy A:</strong><br/>
-          Sharpe Ratio = (10.5 – 3) / 15.6 = 7.5 / 15.6 = <strong>0.481</strong>
-        </li>
-      </ul>
-      <p><strong>Conclusion:</strong> The Sharpe ratio improves by approximately <strong>0.044</strong> (from 0.437 to 0.481), indicating that the portfolio generates a higher risk-adjusted return when stocks of Economy A are included, even with diversification lowering the total portfolio risk below that of developed stocks alone.</p>
-    `
-  },
-  {
     question_id: "AFM_MTPAPR25_II_Q4B",
     question_type: "practical",
     source: "ICAI Mock Test Paper - Series II, April 2025",
@@ -10323,15 +9804,14 @@ const descriptiveQuestions = [
       </ul>
     `
   },
-  // MTP spt 25
   {
-  question_id: "AFM_MTPJUL25_Q1A",
+    question_id: "AFM_MTPJUL25_Q1A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Portfolio Management",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Portfolio Management",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p>Mr. NK has categorized all the available stock in the market into the following types:</p>
     <ol type="i">
       <li>Small cap growth stocks</li>
@@ -10366,7 +9846,7 @@ const descriptiveQuestions = [
       <li>Mr. NK wants to construct a portfolio constituting only the ‘Small cap value’ and ‘Large cap growth’ stocks. If the target beta for the desired portfolio is 1, suggest the composition of his portfolio.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i) Using Arbitrage Pricing Theory (APT)</strong></p>
     <p><strong>Method I – Expected return of individual categories:</strong></p>
     <p>Expected return = Risk-free rate + (Beta × Factor I premium) + (Factor II sensitivity × Factor II premium) + (Factor III sensitivity × Factor III premium)</p>
@@ -10413,15 +9893,15 @@ const descriptiveQuestions = [
     </ul>
     <p><strong>Note:</strong> The ICAI answer key has a numerical inconsistency in the CAPM weighted-return calculation: it calculates Large cap growth at 12.48% but uses 12.45% in the weighted-average expression. The stated result of 11.33% is reproduced as given in the source.</p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q1B",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q1B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Mutual Funds",
-  placement: 1,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Mutual Funds",
+    placement: 1,
+    marks: 4,
+    question_html: `
     <p>On 1st April 2019 FR Mutual Fund has the following assets and prices at 4.00 p.m.</p>
     <table>
       <thead>
@@ -10446,7 +9926,7 @@ const descriptiveQuestions = [
       <li>Assess the position of Fund, assuming that on 1st April 2019, Mr. X, an HNI, sends a cheque of ₹50,00,000 to the Fund and Fund Manager immediately purchases 18,000 shares of C Ltd. and the balance is held in bank.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i) Calculation of NAV of the Fund</strong></p>
     <table>
       <thead>
@@ -10487,18 +9967,18 @@ const descriptiveQuestions = [
     <p>Revised number of units = 8,00,000 + 42,000 = <strong>8,42,000 units</strong>.</p>
     <p>Revised NAV = ₹10,02,38,000 / 8,42,000 = approximately <strong>₹119.05</strong>.</p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q1C",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q1C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Risk Management",
-  placement: 1,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Risk Management",
+    placement: 1,
+    marks: 4,
+    question_html: `
     <p>Define the term Value-at-Risk (VaR) and explain its main features.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Meaning of Value-at-Risk (VaR):</strong></p>
     <p>VaR is a measure of risk of investment. This investment can be a portfolio, capital investment or foreign exchange, etc. VaR answers two basic questions:</p>
     <ol>
@@ -10519,15 +9999,15 @@ const descriptiveQuestions = [
       <li><strong>Probability:</strong> Assuming the values are normally distributed, probability of maximum loss can be predicted.</li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q2A",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q2A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Advanced Capital Budgeting Decisions",
-  placement: 2,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Advanced Capital Budgeting Decisions",
+    placement: 2,
+    marks: 6,
+    question_html: `
     <p>KLM Ltd. is considering taking up one of the two projects – Project K and Project S. Both the projects, having the same life, require equal investment of ₹80 lakhs each. Both are estimated to have almost the same yield.</p>
     <p>As the company is new to this type of business, the cash flows arising from the projects cannot be estimated with certainty. An attempt was therefore made to use probability to analyse the pattern of cash flows from other projects during the first year of operations. This pattern is likely to continue during the life of these projects. The results of the analysis are as follows:</p>
     <table>
@@ -10549,7 +10029,7 @@ const descriptiveQuestions = [
     </table>
     <p><strong>Required:</strong> Evaluate which of the two projects is riskier.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Calculation of Variance and Standard Deviation</strong></p>
     <p><strong>Project K</strong></p>
     <p>Expected Net Cash Flow:</p>
@@ -10577,15 +10057,15 @@ const descriptiveQuestions = [
     </ul>
     <p><strong>Conclusion:</strong> Project S is riskier as it has a higher Coefficient of Variation.</p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q2B",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q2B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Security Valuation",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Security Valuation",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p>R Ltd. has surplus cash of ₹100 lakhs and wants to distribute 27% of it to the shareholders. The company decides to buy back shares.</p>
     <p>The Finance Manager of the company estimates that its share price after repurchase is likely to be 10% above the buyback price if the buyback route is taken. The number of shares outstanding at present is 10 lakhs and the current EPS is ₹3.</p>
     <p><strong>Required:</strong> Suggest:</p>
@@ -10595,7 +10075,7 @@ const descriptiveQuestions = [
       <li>The impact of share repurchase on the EPS, assuming that after buyback net income shall remain the same.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i) Calculation of buyback price</strong></p>
     <p>Let P be the buyback price decided by R Ltd.</p>
     <p>Share price after buyback = 1.10P</p>
@@ -10622,18 +10102,18 @@ const descriptiveQuestions = [
     <p>= <strong>₹3.43</strong> (approximately)</p>
     <p><strong>Conclusion:</strong> EPS of R Ltd. increases to approximately ₹3.43 after the buyback.</p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q2C",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q2C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Security Analysis",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Security Analysis",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p>Briefly explain the techniques used for analysing the industry-wide factors.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p>The techniques used for analysing the industry-wide factors are:</p>
     <p><strong>(a) Regression Analysis</strong></p>
     <p>Investors diagnose the factors determining the demand for the output of an industry through product demand analysis.</p>
@@ -10649,15 +10129,15 @@ const descriptiveQuestions = [
     <p>It reflects the flow of goods and services through the economy and the intermediate steps in the production process as goods proceed from the raw material stage through final consumption.</p>
     <p>This is carried out to detect changing patterns or trends indicating the growth or decline of industries.</p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q3A",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q3A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Foreign Exchange Exposure and Risk Management",
-  placement: 3,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Foreign Exchange Exposure and Risk Management",
+    placement: 3,
+    marks: 6,
+    question_html: `
     <p>Zaz plc, a UK company, is in the process of negotiating an order amounting to €2.8 million with a large German retailer on six months' credit. If successful, this will be the first time Zaz has exported goods into the highly competitive German market.</p>
     <p>Zaz is considering the following three alternatives for managing the transaction risk before the order is finalized:</p>
     <ol type="I">
@@ -10681,7 +10161,7 @@ const descriptiveQuestions = [
       <li>Explain the reason why Mr. Wilson is doubtful about Mr. Peter's proposal.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i) Comparison of receipts under the three proposals</strong></p>
     <p><strong>Proposal I – Mr. Peter: Invoicing in Sterling</strong></p>
     <p>Using the average spot rate:</p>
@@ -10727,15 +10207,15 @@ const descriptiveQuestions = [
     <p><strong>(ii) Reason for Mr. Wilson's doubt</strong></p>
     <p>Zaz is entering a highly competitive market. Invoicing in the seller's currency may not be acceptable to buyers in that market.</p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q3B",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q3B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Security Valuation",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Security Valuation",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p>From the following particulars, calculate the effective rate of interest p.a. as well as the total cost of funds to Bhaskar Ltd., which is planning a Commercial Paper (CP) issue.</p>
     <table>
       <tbody>
@@ -10748,7 +10228,7 @@ const descriptiveQuestions = [
       </tbody>
     </table>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Nominal Interest or Bond Equivalent Yield</strong></p>
     <p>Bond Equivalent Yield = [(F − P) / P] × (12 / M) × 100</p>
     <p>Where:</p>
@@ -10789,18 +10269,18 @@ const descriptiveQuestions = [
     </table>
     <p><strong>Source discrepancy:</strong> The ICAI answer key gives two different effective-interest and total-cost figures: 10.435% and 12.235% in its main calculation, and 10.046% and 11.846% in its alternative calculation. These are reproduced separately rather than treating them as equivalent results.</p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q3C1",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q3C1",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Securitization",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Securitization",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p>Briefly explain the steps in the securitization mechanism.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Steps involved in the securitization mechanism:</strong></p>
     <ol>
       <li><strong>Creation of Pool of Assets:</strong> The process of securitization begins with the creation of a pool of assets by segregation of assets backed by similar types of mortgages.</li>
@@ -10812,18 +10292,18 @@ const descriptiveQuestions = [
       <li><strong>Credit Rating to Instruments:</strong> Sometimes, before the sale of securitized instruments, credit rating can be done to assess the risk of the issuer.</li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q3C2",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q3C2",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Derivatives",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Derivatives",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p>Explain the factors affecting the value of an option.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Factors affecting the value of an option:</strong></p>
     <ol>
       <li><strong>Price Movement of the Underlying:</strong> The value of calls and puts is affected by changes in the underlying stock price in a relatively straightforward manner.</li>
@@ -10832,15 +10312,15 @@ const descriptiveQuestions = [
       <li><strong>Interest Rate:</strong> Another feature affecting the value of an option is the time value of money. The greater the interest rates, the lower the present value of the future exercise price.</li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q4A",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q4A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Interest Rate Risk Management",
-  placement: 4,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Interest Rate Risk Management",
+    placement: 4,
+    marks: 4,
+    question_html: `
     <p>Two companies ABC Ltd. and XYZ Ltd. approach DEF Bank for a Forward Rate Agreement (FRA). Both companies want to borrow ₹100 crores after 2 years for a period of 1 year. The bank has calculated the yield curves of both companies as follows:</p>
 
     <table>
@@ -10862,7 +10342,7 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i) Reason for difference in yield curves</strong></p>
     <p>The difference in yield curves may be due to the lower credit rating of ABC Ltd. compared to XYZ Ltd.</p>
 
@@ -10893,15 +10373,15 @@ const descriptiveQuestions = [
     <p>When the actual interest rate is 4.50%, the option is allowed to lapse because the actual rate is lower than the guaranteed rate.</p>
     <p>When the actual interest rate is 5.50%, it is beneficial for XYZ Ltd. to exercise its option and use the guaranteed rate of 5.04%.</p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q4B",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q4B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Portfolio Management",
-  placement: 4,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Portfolio Management",
+    placement: 4,
+    marks: 6,
+    question_html: `
     <p>Equity of KGF Ltd. (KGFL) is ₹410 crores and its debt is worth ₹170 crores. Printer Division segment value is attributable to 74%, which has an Asset Beta (βp) of 1.45. The balance value is attributable to Spares and Consumables Division, which has an Asset Beta (βsc) of 1.20. KGFL Debt Beta (βD) is 0.24.</p>
 
     <p><strong>Required:</strong></p>
@@ -10911,7 +10391,7 @@ const descriptiveQuestions = [
     </ol>
     <p><em>Note: Round off calculations up to 3 decimal points.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i) Calculation of Equity Beta</strong></p>
     <p>First, calculate the weighted average of Asset Beta:</p>
     <p>= 1.45 × 0.74 + 1.20 × 0.26</p>
@@ -10955,18 +10435,18 @@ const descriptiveQuestions = [
     <p>x = 1.137 / 0.345</p>
     <p><strong>Revised Equity Beta (βKGFL) = 3.296</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q4C",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q4C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Startup Finance",
-  placement: 4,
-  marks: 4,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Startup Finance",
+    placement: 4,
+    marks: 4,
+    question_html: `
     <p>Explain the structure of Venture Capital Funds existing in India.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p>Three main types of fund structures exist, which are as follows:</p>
 
     <p><strong>(i) Domestic Funds</strong></p>
@@ -10986,15 +10466,15 @@ const descriptiveQuestions = [
     <p><strong>Unified Structure:</strong></p>
     <p>When domestic investors are expected to participate in the fund, a unified structure is used. Overseas investors pool their assets in an offshore vehicle that invests in a locally managed trust, whereas domestic investors directly contribute to the trust.</p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q5A",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q5A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Derivatives",
-  placement: 5,
-  marks: 8,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Derivatives",
+    placement: 5,
+    marks: 8,
+    question_html: `
     <p><strong>(i) Portfolio Hedging using NIFTY Futures</strong></p>
 
     <p>On 1 April 2015, Sunidhi was holding a portfolio of 10 securities whose value was ₹9,94,450. The weighted average beta of 9 securities of the portfolio was 1.10.</p>
@@ -11020,7 +10500,7 @@ const descriptiveQuestions = [
 
     <p><em>Ignore margin and taxation, if any.</em></p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i)(1) Calculation of beta of the 10th security</strong></p>
 
     <p>To compute the beta of the 10th security, first compute the overall weighted beta of the portfolio.</p>
@@ -11069,15 +10549,15 @@ const descriptiveQuestions = [
     <p>= ₹1,31,000 − ₹1,22,900</p>
     <p><strong>Loss = ₹8,100</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q5B",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q5B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Interest Rate Risk Management",
-  placement: 5,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Interest Rate Risk Management",
+    placement: 5,
+    marks: 6,
+    question_html: `
     <p>Electraspace is a consumer electronics wholesaler. The business of the firm is highly seasonal in nature. In 6 months of a year, the firm has huge cash deposits, especially near Christmas time, and during the other 6 months the firm faces a cash crunch, leading to borrowing of money to cover its exposures for running the business.</p>
 
     <p>It is expected that the firm shall borrow a sum of €50 million for the entire period of the slack season in about 3 months.</p>
@@ -11103,7 +10583,7 @@ const descriptiveQuestions = [
       <li>How will a 3-month Futures contract be useful for the company if the interest rate turns out as mentioned above?</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(i) Use of FRA</strong></p>
 
     <p>By entering into an FRA, the firm shall effectively lock in the interest rate for a specified future period. In the given case, the borrowing period is 6 months and starts after 3 months. Therefore, the firm shall opt for a 3 × 9 FRA, locking the borrowing rate at 5.94%.</p>
@@ -11147,15 +10627,15 @@ const descriptiveQuestions = [
     <p>= (€1,462,500 / €50,000,000) × 100 × (12/6)</p>
     <p><strong>= 5.85%</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPJUL25_Q6B",
+  },
+  {
+    question_id: "AFM_MTPJUL25_Q6B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series I, July 2025",
-  chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-  placement: 6,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series I, July 2025",
+    chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
+    placement: 6,
+    marks: 6,
+    question_html: `
     <p>C Ltd. and P Ltd. both companies operating in the same industry decided to merge and form a new entity S Ltd. The relevant financial details of the two companies prior to merger announcement are as follows:</p>
 
     <table>
@@ -11171,7 +10651,7 @@ const descriptiveQuestions = [
 
     <p>You are required to determine the extent to which shareholders of P Ltd. will be benefitted per share from the proposed merger.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>Working Notes:</strong></p>
 
     <p><strong>(i) The Earnings of S Ltd.</strong></p>
@@ -11212,16 +10692,15 @@ const descriptiveQuestions = [
 
     <p>Therefore, shareholders of P Ltd. will benefit by approximately ₹7.82 per share from the proposed merger.</p>
   `
-},
-// sept 25 series 2
-{
-  question_id: "AFM_MTPAUG25_Q1A",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q1A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, August 2025",
-  chapter_name: "International Financial Management",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, August 2025",
+    chapter_name: "International Financial Management",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p>The Treasury desk of a global bank incorporated in UK wants to invest GBP 200 million on 1st January, 2019 for a period of 6 months and has the following options:</p>
 
     <p><strong>(1) Equity Trading Desk in Japan:</strong></p>
@@ -11254,7 +10733,7 @@ const descriptiveQuestions = [
 
     <p><strong>Note:</strong> Show all calculations in Millions and round off them upto two decimal points.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><strong>(1) Yield from Investment in Equity Trading Index in Japan</strong></p>
 
     <table>
@@ -11342,16 +10821,15 @@ const descriptiveQuestions = [
 
     <p>From a risk perspective, the company should go for Option-2 Investment in G-Secs as they are risk free.</p>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q1B",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q1B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, August 2025",
-  chapter_name: "Interest Rate Risk Management",
-  placement: 1,
-  marks: 8,
-
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, August 2025",
+    chapter_name: "Interest Rate Risk Management",
+    placement: 1,
+    marks: 8,
+    question_html: `
     <p>MPD Ltd. issues a ₹50 Million Floating Rate Loan on July 1, 2018 with resetting of coupon rate every 6 Months equal to LIBOR + 50 bps.</p>
 
     <p>MPD is interested in an Interest Rate Collar Strategy of selling a Floor and buying a Cap.</p>
@@ -11397,8 +10875,7 @@ const descriptiveQuestions = [
 
     <p><strong>(8 Marks)</strong></p>
   `,
-
-  solution_html: `
+    solution_html: `
     <p><strong>(i) Computation of pay-off of each leg:</strong></p>
 
     <p><strong>Cap Receipt:</strong></p>
@@ -11504,16 +10981,15 @@ const descriptiveQuestions = [
 
     <p><strong>= 6.54%</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q2A",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q2A",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, August 2025",
-  chapter_name: "Advanced Capital Budgeting Decisions",
-  placement: 2,
-  marks: 6,
-
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, August 2025",
+    chapter_name: "Advanced Capital Budgeting Decisions",
+    placement: 2,
+    marks: 6,
+    question_html: `
     <p>SS Company is considering the replacement of its existing machine with a new machine. The purchase price of the new machine is ₹26 Lakhs and its expected life is 8 years. The company follows straight-line method of depreciation on the original investment (scrap value is not considered for the purpose of depreciation).</p>
 
     <p>The other expenses to be incurred for the new machine are as under:</p>
@@ -11538,8 +11014,7 @@ const descriptiveQuestions = [
 
     <p><strong>(6 Marks)</strong></p>
   `,
-
-  solution_html: `
+    solution_html: `
     <p><strong>Working Notes:</strong></p>
 
     <p><strong>1. Computation of Annual Depreciation</strong></p>
@@ -11635,16 +11110,15 @@ const descriptiveQuestions = [
 
     <p><strong>Decision:</strong> Since NPV of the project is negative, it is not viable.</p>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q2B",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q2B",
     question_type: "practical",
-  source: "ICAI Mock Test Paper - Series II, August 2025",
-  chapter_name: "Business Valuation",
-  placement: 2,
-  marks: 4,
-
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, August 2025",
+    chapter_name: "Business Valuation",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p>STR Ltd.’s current financial year's income statement reported its net income after tax as ₹50 Crore.</p>
 
     <p>Following is the capital structure of STR Ltd. at the end of current financial year:</p>
@@ -11673,8 +11147,7 @@ const descriptiveQuestions = [
 
     <p><strong>(4 Marks)</strong></p>
   `,
-
-  solution_html: `
+    solution_html: `
     <p><strong>Calculation of Cost of Equity:</strong></p>
 
     <p>First of all, to calculate Cost of Equity we shall compute the Equity Beta of STR Ltd. as follows:</p>
@@ -11739,21 +11212,19 @@ const descriptiveQuestions = [
 
     <p><strong>EVA = -₹185.40 lakh</strong></p>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q2C",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q2C",
     question_type: "theory",
-  source: "ICAI Mock Test Paper - Series II, August 2025",
-  chapter_name: "Foreign Exchange Risk Management",
-  placement: 2,
-  marks: 4,
-
-  question_html: `
+    source: "ICAI Mock Test Paper - Series II, August 2025",
+    chapter_name: "Foreign Exchange Risk Management",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p>Briefly explain the parameters to identify the currency risk.</p>
     <p><strong>(4 Marks)</strong></p>
   `,
-
-  solution_html: `
+    solution_html: `
     <p>Currency risk is dependent on the Government action and economic development. Some of the parameters to identify the currency risk are as follows:</p>
 
     <ol>
@@ -11783,15 +11254,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q3A",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q3A",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Mutual Funds",
-  placement: 3,
-  marks: 6,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series II, August 2025",
+    chapter_name: "Mutual Funds",
+    placement: 3,
+    marks: 6,
+    question_html: `
     <p>Mr. Y has invested in the three mutual funds (MF) as per the following details:</p>
     <table>
       <tr><th>Particulars</th><th>MF X</th><th>MF Y</th><th>MF Z</th></tr>
@@ -11810,7 +11281,7 @@ const descriptiveQuestions = [
       <li>Number of days investment held.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>(i) Number of units in each scheme</b></p>
     <p>MF X = ₹2,00,000 / ₹10.30 = 19,417.48 units</p>
     <p>MF Y = ₹4,00,000 / ₹10.10 = 39,603.96 units</p>
@@ -11844,15 +11315,15 @@ const descriptiveQuestions = [
       <li>MF Z: 23.01.2018 (alternative date: 22.01.2018)</li>
     </ul>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q3B",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q3B",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Portfolio Management",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series II, August 2025",
+    chapter_name: "Portfolio Management",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p>Following is the data regarding six securities:</p>
     <table>
       <tr><th>Particulars</th><th>U</th><th>V</th><th>W</th><th>X</th><th>Y</th><th>Z</th></tr>
@@ -11862,7 +11333,7 @@ const descriptiveQuestions = [
     <p>(i) Recommend at least three securities which shall be selected among the six securities mentioned above.</p>
     <p>(ii) Assuming perfect correlation, evaluate whether it is preferable to invest 80% in security U and 20% in security W or to invest 100% in Y.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>(i) Selection of securities</b></p>
     <p>Security U gives a return of 10% at a risk level of 5%. Securities V and Z give the same return of 10%, but their risk levels are 6% and 7% respectively. Security X gives only 5% return at a risk level of 5%. Hence, security U dominates securities V, X and Z.</p>
     <p>Securities W and Y offer higher returns but carry higher levels of risk. Hence, securities <b>U, W and Y</b> can be selected based on individual preferences.</p>
@@ -11881,18 +11352,18 @@ const descriptiveQuestions = [
     <p>Security Y is preferable because it provides the same return of 11% with a lower risk of 6%, compared with 6.6% for the U-W portfolio.</p>
     <p><i>Source note: The suggested answer's comparison table appears to contain a typographical inconsistency in its U-W portfolio label; the calculation above uses U and W as stated in the question.</i></p>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q3C_BLOCKCHAIN",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q3C_BLOCKCHAIN",
     question_type: "theory",
-  source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Securitization",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series II, August 2025",
+    chapter_name: "Securitization",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p>What are the risks associated with the use of blockchain technology?</p>
   `,
-  solution_html: `
+    solution_html: `
     <p>The risks associated with the use of blockchain technology are as follows:</p>
     <ol>
       <li><b>Different risk appetites:</b> Organisations need to consider risks from a wider perspective because different members of a particular blockchain may have different risk appetites or risk tolerances. This may lead to conflicts when monitoring controls are designed for a blockchain.</li>
@@ -11901,18 +11372,18 @@ const descriptiveQuestions = [
       <li><b>Information overload:</b> Since blockchain involves huge amounts of data being updated frequently, information overload may challenge the level of monitoring required.</li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q3C_INDICATORS",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q3C_INDICATORS",
     question_type: "theory",
-  source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Security Analysis",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series II, August 2025",
+    chapter_name: "Security Analysis",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p>What are the various indicators used to find out how the economy shall perform in the future?</p>
   `,
-  solution_html: `
+    solution_html: `
     <p>Various indicators are used to find out how the economy shall perform in the future. These indicators are classified as follows:</p>
     <ol>
       <li><b>Leading Indicators:</b> They lead the economic activity in terms of their outcome. They relate to time-series data of variables that reach high or low points in advance of economic activity.</li>
@@ -11920,15 +11391,15 @@ const descriptiveQuestions = [
       <li><b>Lagging Indicators:</b> They are time-series data of variables that lag behind in their consequences vis-à-vis the economy. They reach their turning points after the economy has already reached its own turning point.</li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q4A",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q4A",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Foreign Exchange Risk Management",
-  placement: 4,
-  marks: 6,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series II, August 2025",
+    chapter_name: "Foreign Exchange Risk Management",
+    placement: 4,
+    marks: 6,
+    question_html: `
     <p>Columbus Surgicals Inc. is based in the US. It has recently imported surgical raw materials from the UK and has been invoiced for £480,000, payable in 3 months. It has also exported surgical goods to India and France.</p>
     <p>The Indian customer has been invoiced for £138,000, payable in 3 months, and the French customer has been invoiced for €590,000, payable in 4 months.</p>
     <p>Current spot and forward rates are as follows:</p>
@@ -11946,7 +11417,7 @@ const descriptiveQuestions = [
     </ul>
     <p>You, as Treasury Manager, are required to show how the company can hedge its foreign exchange exposure using forward markets and money market hedge and suggest which is the best hedging technique.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>1. £ Exposure</b></p>
     <p>Columbus has a £ receipt of £138,000 and a payment of £480,000, both maturing in 3 months. These can be matched, leaving a net liability of:</p>
     <p>£480,000 − £138,000 = <b>£342,000</b></p>
@@ -11976,15 +11447,15 @@ const descriptiveQuestions = [
     <p>Deposit amount after 4 months at 3.83% interest = <b>US$1,098,639</b>.</p>
     <p>In this case, more will be received in US$ under the forward hedge. Therefore, the forward hedge is preferable for the € receipt.</p>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q4B",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q4B",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Derivatives Analysis and Valuation",
-  placement: 4,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series II, August 2025",
+    chapter_name: "Derivatives Analysis and Valuation",
+    placement: 4,
+    marks: 4,
+    question_html: `
     <p>A hypothetical company ABC Ltd. issued a 10% Debenture (Face Value of ₹1,000) with a duration of 10 years. It is currently trading at ₹850 per debenture. The bond is convertible into 50 equity shares currently quoted at ₹17 per share.</p>
     <p>If the yield on an equivalent comparable bond is 11.80%, determine the spread of yield of the above bond from this comparable bond.</p>
     <p>Present value factors:</p>
@@ -11994,7 +11465,7 @@ const descriptiveQuestions = [
       <tr><td>PVIF at 13%</td><td>0.885</td><td>0.783</td><td>0.693</td><td>0.613</td><td>0.543</td><td>0.480</td><td>0.425</td><td>0.376</td><td>0.333</td><td>0.295</td></tr>
     </table>
   `,
-  solution_html: `
+    solution_html: `
     <p>Conversion price = 50 × ₹17 = <b>₹850</b>.</p>
     <p>Intrinsic value = <b>₹850</b>.</p>
     <p>Accordingly, the yield (r) on the bond is determined from:</p>
@@ -12014,18 +11485,18 @@ const descriptiveQuestions = [
     <p>Spread from comparable bond = 12.76% − 11.80% = <b>0.96%</b>.</p>
     <p><i>Source note: The source's intermediate valuation line states ₹91 and its interpolation uses ₹90.90, although the preceding displayed figures do not transparently reconcile to that amount. The final suggested answer is 12.76% yield and 0.96% spread.</i></p>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q4C",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q4C",
     question_type: "theory",
-  source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Startup Finance",
-  placement: 4,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series II, August 2025",
+    chapter_name: "Startup Finance",
+    placement: 4,
+    marks: 4,
+    question_html: `
     <p>Discuss any four innovative sources of financing available for startups apart from traditional bank loans.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p>Four innovative sources of financing available for startups are:</p>
     <ol>
       <li><b>Peer-to-peer lending:</b> A group of people come together and lend money to each other. Many small and ethnic business groups having similar faith or interests generally support each other in their startup endeavours.</li>
@@ -12034,15 +11505,15 @@ const descriptiveQuestions = [
       <li><b>Vendor financing:</b> Vendor financing is a form of financing in which a company lends money to one of its customers so that the customer can buy products from that company. It may also occur when manufacturers and distributors defer payment until goods are sold, extending payment terms, for example, from 30 days to 45 or 60 days. This depends on creditworthiness and may involve payment of more money.</li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q5A",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q5A",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
-  placement: 5,
-  marks: 8,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series II, August 2025",
+    chapter_name: "Mergers, Acquisitions and Corporate Restructuring",
+    placement: 5,
+    marks: 8,
+    question_html: `
     <p>X Ltd. is studying the possible acquisition of Y Ltd. by way of merger. The following data are available:</p>
     <table>
       <tr><th>Particulars</th><th>X Ltd.</th><th>Y Ltd.</th></tr>
@@ -12066,7 +11537,7 @@ const descriptiveQuestions = [
       <li>Post-merger gain or loss in EPS.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>Working Note 1: Calculation of Sales and Profit</b></p>
     <p>Inventory Turnover Ratio = COGS / Closing Stock.</p>
     <p><b>X Ltd.</b></p>
@@ -12134,15 +11605,15 @@ const descriptiveQuestions = [
     <p><i>Source inconsistency: The suggested answer calculates post-merger EPS as ₹6.03 in requirement (ii), but uses ₹6.99 in requirement (iv). The gain/loss figures above reproduce the suggested answer's stated figures and do not reconcile the inconsistency.</i></p>
     <p><i>Source data note: The closing stock for Y Ltd. is printed as ₹5,00,0000 in the question, while the suggested working uses ₹5,00,000. The suggested calculation has been followed.</i></p>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q5B",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q5B",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Portfolio Management",
-  placement: 5,
-  marks: 6,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series II, August 2025",
+    chapter_name: "Portfolio Management",
+    placement: 5,
+    marks: 6,
+    question_html: `
     <p>Mr. X owns a portfolio with the following characteristics:</p>
     <table>
       <tr><th>Particulars</th><th>Security A</th><th>Security B</th><th>Risk-free security</th></tr>
@@ -12157,7 +11628,7 @@ const descriptiveQuestions = [
       <li>What is the expected return premium of factor 2?</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>(i) Portfolio sensitivity to the two factors</b></p>
     <p>Mr. X's position is +1.50 in security A and −0.50 in security B.</p>
     <p>Factor 1 sensitivity = (1.50 × 0.80) + (−0.50 × 1.50)</p>
@@ -12187,15 +11658,15 @@ const descriptiveQuestions = [
     <p>λ2 = 5 / 0.60 = <b>8.33%</b>.</p>
     <p>Alternatively, using Security B: λ2 = 10 / 1.20 = <b>8.33%</b>.</p>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q6A",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q6A",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Security Valuation",
-  placement: 6,
-  marks: 8,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series II, August 2025",
+    chapter_name: "Security Valuation",
+    placement: 6,
+    marks: 8,
+    question_html: `
     <p>The following data are available for three bonds A, B and C. These bonds are used by a bond portfolio manager to fund an outflow scheduled in 6 years. Current yield is 9%. All bonds have a face value of ₹100 each and will be redeemed at par. Interest is payable annually.</p>
     <table>
       <tr><th>Bond</th><th>Maturity (Years)</th><th>Coupon Rate</th></tr>
@@ -12215,7 +11686,7 @@ const descriptiveQuestions = [
       <tr><td>PVIF</td><td>0.917</td><td>0.842</td><td>0.772</td><td>0.708</td><td>0.650</td><td>0.596</td><td>0.547</td><td>0.502</td><td>0.460</td><td>0.4224</td></tr>
     </table>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>(i) Calculation of bond duration</b></p>
     <p>Duration is calculated by multiplying each cash flow's proportion of the present value of the bond by the time at which the cash flow is received, and adding the results.</p>
 
@@ -12291,15 +11762,15 @@ const descriptiveQuestions = [
     <p>Therefore, investment in Bond B = <b>24.66%</b> and Bond C = <b>30.34%</b>.</p>
     <p><i>Source note: The suggested answer contains alternative rounded allocations in the first immunisation calculation. The equation-based solution gives 35.34% in B and 19.66% in C, which together with 45% in A totals 100%.</i></p>
   `
-},
-{
-  question_id: "AFM_MTPAUG25_Q6B",
+  },
+  {
+    question_id: "AFM_MTPAUG25_Q6B",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series II, August 2025",
-  chapter_name: "Foreign Exchange Risk Management",
-  placement: 6,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series II, August 2025",
+    chapter_name: "Foreign Exchange Risk Management",
+    placement: 6,
+    marks: 4,
+    question_html: `
     <p>An Indian company obtains the following quotes (₹/$):</p>
     <ul>
       <li>Spot: 85.90 / 86.10</li>
@@ -12318,7 +11789,7 @@ const descriptiveQuestions = [
       <li>$ borrowing.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>(i) Whether to borrow in $ or ₹</b></p>
     <p><b>If the company borrows $100:</b></p>
     <p>Borrowing = $100.00.</p>
@@ -12346,16 +11817,15 @@ const descriptiveQuestions = [
     <p>id = <b>1.232% for 3 months</b>, or <b>4.93% on an annualised basis</b>.</p>
     <p><i>Source note: The source's dollar-borrowing calculation uses a 3-month rate of 1.5% and a 6-month rate of 2.75%; these are the half-year/quarter-year rates used in the suggested solution.</i></p>
   `
-},
-// jan 2026 series I
-{
-  question_id: "AFM_MTPNOV25_I_Q1A",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q1A",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Foreign Exchange Risk Management",
-  placement: 1,
-  marks: 6,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Foreign Exchange Risk Management",
+    placement: 1,
+    marks: 6,
+    question_html: `
     <p>True Life Inc., a US based company, has won a contract to implement a project in India. The project will require an initial investment of ₹ 8,000 million. The whole project along with the equipment will be sold to the Indian Government for ₹ 9,600 million in one-year time. Since the Indian Government will pay for the amount in Indian Rupee (₹), the company is worried about exposure due to exchange rate volatility.</p>
     <ol type="i">
       <li>Construct a swap that will help True Life Inc. to reduce the exchange rate risk.</li>
@@ -12363,7 +11833,7 @@ const descriptiveQuestions = [
     </ol>
     <p>Advise whether the company should opt for this option or just do nothing.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>(i) Swap arrangement to reduce exchange rate risk:</b></p>
     <p>The following swap arrangement can be entered into by True Life Inc.:</p>
     <ol>
@@ -12449,15 +11919,15 @@ const descriptiveQuestions = [
     <p><b>Decision:</b></p>
     <p>Since the net receipt is higher under the swap option (<b>US$ 13.05 million</b> vs. <b>US$ 8.29 million</b>), True Life Inc. should <b>opt for the swap option</b>.</p>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q1B",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q1B",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Security Valuation",
-  placement: 1,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Security Valuation",
+    placement: 1,
+    marks: 4,
+    question_html: `
     <p>XY Ltd. paid a dividend of ₹ 3 for the current year. The dividend is expected to grow at 30% for the next 5 years and at 15% per annum thereafter. The return on 182 days T-bills is 12% per annum and the market return is expected to be around 16% with a variance of 24%.</p>
     <p>The co-variance of XY's return with that of the market return is 30%. You are required to:</p>
     <ol type="i">
@@ -12488,7 +11958,7 @@ const descriptiveQuestions = [
       </tbody>
     </table>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>(i) Calculation of Required Rate of Return:</b></p>
     <p>$$\\beta = \\frac{\\text{Covariance of Market Return and Security Return}}{\\text{Variance of Market Return}} = \\frac{30\\%}{24\\%} = 1.25$$</p>
     <p>$$\\text{Required Rate of Return } (R_e) = R_f + \\beta (R_m - R_f)$$</p>
@@ -12550,33 +12020,33 @@ const descriptiveQuestions = [
     <p><b>Total Intrinsic Value:</b></p>
     <p>$$\\text{Intrinsic Value} = \\text{PV of Dividends} + \\text{PV of Terminal Value} = ₹\\,20.81 + ₹\\,292.09 = \\mathbf{₹\\,312.90}$$</p>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q1C",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q1C",
     question_type: "theory",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Startup Finance",
-  placement: 1,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Startup Finance",
+    placement: 1,
+    marks: 4,
+    question_html: `
     <p>Explain the various steps involved in the Business Succession Strategy.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p>The following steps are involved in a <b>Business Succession Strategy</b>:</p>
     <p><b>Step 1 – Evaluate key leadership positions:</b> To evaluate which roles are critical, a risk or impact assessment can be performed. Generally, these are positions that would bring transformation to the entire business or create strategic direction for the organization.</p>
     <p><b>Step 2 – Map competencies required for above positions:</b> In this step, one needs to identify the qualifications, behavioral competencies, and technical competencies required to perform the role successfully.</p>
     <p><b>Step 3 – Identify competencies of current workforce:</b> Identifying what possible internal options can deliver results as expected in Step 2, and evaluating if there is a need for training and development of certain required skills. The organization should also evaluate whether there is a need to search outside the organization.</p>
     <p><b>Step 4 – Bridge Leader:</b> In a family-owned business, the appointment of an outsider as a 'bridge leader' can help develop the business and prepare young family members for leadership roles.</p>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q2A",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q2A",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Security Analysis",
-  placement: 2,
-  marks: 6,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Security Analysis",
+    placement: 2,
+    marks: 6,
+    question_html: `
     <p>The closing values of NSE Nifty from 2<sup>nd</sup> January, 2024 to 12<sup>th</sup> January, 2024 were as follows:</p>
     <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; text-align: center; margin-bottom: 12px; width: 80%;">
       <thead>
@@ -12608,7 +12078,7 @@ const descriptiveQuestions = [
     </ol>
     <p><i>Note: Round off calculations up to two decimal points.</i></p>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>(i) Calculation of Exponential Moving Average (EMA) of Nifty:</b></p>
     <p>$$\\text{EMA} = \\text{Previous Day EMA} + [\\text{Exponent} \\times (\\text{Current Nifty} - \\text{Previous Day EMA})]$$</p>
     <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%; margin-bottom: 12px; text-align: right;">
@@ -12701,19 +12171,19 @@ const descriptiveQuestions = [
     <p><b>(ii) Analysis / Conclusion:</b></p>
     <p>The market is <b>bearish</b>. The current market price (Nifty) is consistently trading below its Exponential Moving Average (EMA) and the EMA itself is sloping downward. The market is likely to remain bearish for the short term to medium term if other factors remain the same. On the basis of this indicator (EMA), investors/traders can consider taking <b>short positions</b>.</p>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q2B",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q2B",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Advanced Capital Budgeting Decisions",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Advanced Capital Budgeting Decisions",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p>A firm is considering a proposal to set up a cement manufacturing plant with an initial investment of ₹ 150 crore. The firm has the option to abandon the project after one year by selling it to a competitor for ₹ 100 crore if the market conditions are unfavorable and the demand is low, the project's value will decline by 60%. However, if the market conditions turn out to be favorable and the demand for cement is high, the value of the project at the end of year 1 will increase by 50%.</p>
     <p>Given that the risk free rate of interest as 8%, what will be the value of the abandonment option?</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>1. Project Values and Option Payoffs at Year 1:</b></p>
     <ul>
       <li><b>Initial Value ($V_0$):</b> ₹ 150 crore</li>
@@ -12763,18 +12233,18 @@ const descriptiveQuestions = [
     <p>$$\\text{Present Value of Abandonment Option} = \\frac{\\text{Expected Payoff}}{(1 + R_f)} = \\frac{15.28}{1.08} = \\mathbf{₹ 14.15\\text{ crore}}$$</p>
     <p>Thus, the value of the abandonment option is <b>₹ 14.15 crore</b>.</p>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q2C",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q2C",
     question_type: "theory",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Securitization",
-  placement: 2,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Securitization",
+    placement: 2,
+    marks: 4,
+    question_html: `
     <p>Explain how Distributed Ledger Technology (DTL) is already in use in fields like financial services, healthcare, travel industry and economic forecasts.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p>The already existing use of <b>Distributed Ledger Technology (DLT)</b> or <b>Blockchain</b> in various fields is discussed below:</p>
     <ol type="a">
       <li><b>Financial Services:</b> Blockchain can be used to provide an automated trade lifecycle in terms of the transaction log of any transaction of asset or property—whether physical or digital such as laptops, smartphones, automobiles, real estate, etc.—from one person to another.</li>
@@ -12784,15 +12254,15 @@ const descriptiveQuestions = [
       <li><b>Economic Forecasts:</b> Blockchain makes possible financial and economic forecasts based on decentralized prediction markets, decentralized voting, and stock trading, thus enabling organizations to plan and shape their businesses.</li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q3A",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q3A",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Foreign Exchange Risk Management",
-  placement: 3,
-  marks: 6,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Foreign Exchange Risk Management",
+    placement: 3,
+    marks: 6,
+    question_html: `
     <p>A Japanese company imports hi-tech printer cartridges from US worth $1 million. The chief financial officer of the company wishes to know the best strategy for protection against uncertainty, for the payment that has to be made at the end of 3 months. Financial team of the company has collected the following options for evaluation:</p>
     
     <p><b>Table-1: Exchange rates quoted in FOREX Market:</b></p>
@@ -12855,7 +12325,7 @@ const descriptiveQuestions = [
       <li>Buy call & sell put both having X = 146.00</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>(i) Forward Hedge:</b></p>
     <ul>
       <li>Amount payable after 3 months = $1,000,000</li>
@@ -12946,15 +12416,15 @@ const descriptiveQuestions = [
     </ul>
     <p>Since the expected cash outflow is the lowest under <b>Alternative (iii) (Selling 3-month Put option at X = ¥ 145.20)</b> at <b>¥ 142.67 million</b>, this strategy is recommended.</p>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q3B",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q3B",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Security Valuation",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Security Valuation",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p>Shares of V Ltd. are being quoted at a trailing Price Earning (PE) ratio of 8 times. The company retains ₹ 5 per share which is 45% of its Earning Per Share.</p>
     <p>You are required to compute:</p>
     <ol type="i">
@@ -12964,7 +12434,7 @@ const descriptiveQuestions = [
     </ol>
     <p><i>Note: Round off calculations up to 2 decimals.</i></p>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>Basic Data & Calculations:</b></p>
     <ul>
       <li><b>Retained Earnings per share (45%):</b> ₹ 5.00</li>
@@ -12987,21 +12457,21 @@ const descriptiveQuestions = [
     <p>$$P_0 = \\frac{D_1}{K_e - g} = \\frac{D_0 (1 + g)}{K_e - g}$$</p>
     <p>$$P_0 = \\frac{6.11 \\times (1 + 0.19)}{0.20 - 0.19} = \\frac{7.2709}{0.01} = \\mathbf{₹ 727.00} \\text{ (or ₹ 727.09) per share}$$</p>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q3C",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q3C",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Startup Finance, Financial Policy and Corporate Strategy",
-  placement: 3,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Startup Finance, Financial Policy and Corporate Strategy",
+    placement: 3,
+    marks: 4,
+    question_html: `
     <p><b>Either</b></p>
     <p>Explain Berkus Approach for valuing Startups.</p>
     <p><b>Or</b></p>
     <p>Explain two approaches that are used to calculate External Funding Requirement (EFR) and the type of funding.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>Either: Berkus Approach for Valuing Startups</b></p>
     <p>The <b>Berkus Approach</b>, created by American venture capitalist and angel investor Dave Berkus, looks at valuing a startup enterprise based on a detailed assessment of five key success factors:</p>
     <ol>
@@ -13037,15 +12507,15 @@ const descriptiveQuestions = [
       </li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q4A",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q4A",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Advanced Capital Budgeting Decisions",
-  placement: 4,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Advanced Capital Budgeting Decisions",
+    placement: 4,
+    marks: 4,
+    question_html: `
     <p>A company is considering Projects X and Y with following information:</p>
     <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; text-align: center; margin-bottom: 12px; width: 75%;">
       <thead>
@@ -13075,7 +12545,7 @@ const descriptiveQuestions = [
       <li>Which measure is more appropriate in this situation and why?</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>(i) Recommendation based on Standard Deviation:</b></p>
     <p>On the basis of Standard Deviation, <b>Project X</b> will be chosen because it has a lower standard deviation (₹ 90,000) than Project Y (₹ 1,20,000), indicating lower total risk in absolute terms.</p>
 
@@ -13091,15 +12561,15 @@ const descriptiveQuestions = [
     <p>Standard deviation measures absolute risk, whereas the Coefficient of Variation measures relative risk. Since the two projects have substantially different sizes of Expected NPV, Coefficient of Variation is a better measure of risk per unit of return than Standard Deviation.</p>
     <p>However, in such conflicting capital budgeting situations, the <b>NPV method</b> (Project Y offering an Expected NPV of ₹ 2,25,000 vs. ₹ 1,22,000) is considered the best criterion because it is directly compatible with the core corporate objective of <b>shareholder wealth maximization</b> in terms of absolute economic value added.</p>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q4B",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q4B",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Mutual Funds",
-  placement: 4,
-  marks: 6,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Mutual Funds",
+    placement: 4,
+    marks: 6,
+    question_html: `
     <p>ANP Plan, a hedge fund, currently has assets of ₹ 20 crore. CA. X, the manager of the fund, charges a fixed fee of 0.10% of portfolio assets. In addition to it, he charges an incentive fee of 2%. The incentive will be linked to gross return each year in excess of the portfolio's maximum value since the inception of the fund (high-water mark). The maximum value the fund achieved so far since inception of fund about one and half year ago was ₹ 21 crore.</p>
     <p>You are required to compute the fee payable to CA. X, if the return on the fund this year turns out to be:</p>
     <ol type="i">
@@ -13108,7 +12578,7 @@ const descriptiveQuestions = [
       <li>−1.8%</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>Basic Information:</b></p>
     <ul>
       <li>Current Asset Base = ₹ 20.00 crore</li>
@@ -13191,18 +12661,18 @@ const descriptiveQuestions = [
       </tbody>
     </table>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q4C",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q4C",
     question_type: "theory",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "International Financial Management",
-  placement: 4,
-  marks: 4,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "International Financial Management",
+    placement: 4,
+    marks: 4,
+    question_html: `
     <p>Explain the advantages and disadvantages of Foreign Currency Convertible Bonds (FCCBs).</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>Advantages of Foreign Currency Convertible Bonds (FCCBs):</b></p>
     <ol type="i">
       <li><b>Flexibility to Investors:</b> The convertible bond gives the investor the flexibility to convert the bond into equity at a pre-determined price or redeem the bond at the end of a specified period (normally three years) if the market price of the share has not met expectations.</li>
@@ -13217,15 +12687,15 @@ const descriptiveQuestions = [
       <li><b>Refinancing/Redemption Risk:</b> While the interest rate is low (typically around 3–4%), if the company's stock price underperforms and the market price remains below the conversion strike price, investors will choose redemption over conversion. This requires a substantial foreign currency cash outflow for repayment of principal.</li>
     </ol>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q5A",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q5A",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Portfolio Management",
-  placement: 5,
-  marks: 8,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Portfolio Management",
+    placement: 5,
+    marks: 8,
+    question_html: `
     <p>Mr. Abhishek is interested in investing ₹ 2,00,000 for which he is considering following three alternatives:</p>
     <ol type="i">
       <li>Invest ₹ 2,00,000 in Mutual Fund X (MFX)</li>
@@ -13272,7 +12742,7 @@ const descriptiveQuestions = [
       <li>Sharpe ratio, Treynor ratio and Alpha of MFX, MFY and Portfolio Mix.</li>
     </ol>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>(i) Variance of Returns:</b></p>
     <p>Since the covariance of any asset with itself is its variance ($$\\text{Cov}(i, i) = \\sigma_i^2$$):</p>
     <ul>
@@ -13352,15 +12822,15 @@ const descriptiveQuestions = [
       <li>$$\\text{Portfolio} = 14.60\\% - 12.03\\% = \\mathbf{2.57\\%}$$</li>
     </ul>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q5B",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q5B",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Interest Rate Risk Management",
-  placement: 5,
-  marks: 6,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Interest Rate Risk Management",
+    placement: 5,
+    marks: 6,
+    question_html: `
     <p>XYZ Limited borrows £ 15 Million of six months SONIA + 10.00% for a period of 24 months. The company anticipates a rise in SONIA, hence it proposes to buy a Cap Option from its Bankers at the strike rate of 8.00%. The lump sum premium is 1.00% for the entire reset periods and the fixed rate of interest is 7.00% per annum. The actual position of SONIA during the forthcoming reset period is as under:</p>
     <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; text-align: center; margin-bottom: 12px; width: 50%;">
       <thead>
@@ -13387,7 +12857,7 @@ const descriptiveQuestions = [
     <p>You are required to show how far interest rate risk is hedged through Cap Option.</p>
     <p><i>Note: For calculation, work out figures at each stage up to three decimal points and amount nearest to £. It should be part of working notes.</i></p>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>1. Calculation of Periodical Amortized Cap Premium Payable to Bank:</b></p>
     <p>The upfront lump sum premium is amortized over the 4 semiannual reset periods (24 months / 6 months) at the semiannual discounting rate of $i = \\frac{7.00\\%}{2} = 3.50\\%$ per period:</p>
     
@@ -13460,15 +12930,15 @@ const descriptiveQuestions = [
     <p>From the above analysis, it can be seen that the total interest rate risk amount of <b>£ 337,500</b> is reduced by <b>£ 214,917</b> through the use of the Cap Option.</p>
     <p><i>*Note: Alternatively, if the amortized premium paid is taken as £ 40,595 per period, the total premium for 3 periods will be £ 121,785, and the net risk reduction will be <b>£ 215,715</b>.</i></p>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q6A",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q6A",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "International Financial Management",
-  placement: 6,
-  marks: 8,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "International Financial Management",
+    placement: 6,
+    marks: 8,
+    question_html: `
     <p>PQR Ltd. is considering a project in US, which involves an initial investment of ₹ 124.50 Crore. The project will have a useful life of 5 years. Current spot exchange rate is INR/USD 83. The risk free rate in US is 4.186% and the same in India is 6.9768%.</p>
     <p>Cash inflows in USD from the project are as follows:</p>
     <table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; text-align: center; margin-bottom: 12px; width: 80%;">
@@ -13535,7 +13005,7 @@ const descriptiveQuestions = [
     </table>
     <p>You are required to recommend one INR/USD rate for the forward cover, if the required rate of return on this project in Indian Rupee is 15%.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>1. Initial Outlay in USD:</b></p>
     <p>$$\\text{Initial Outlay in USD} = \\frac{₹ 124.50\\text{ Crore}}{₹ 83/\\$} = \\$1.50\\text{ Crore} = \\mathbf{\\$150.00\\text{ lakh}}$$</p>
 
@@ -13608,20 +13078,20 @@ const descriptiveQuestions = [
     <p>The project yields an expected dollar surplus (NPV) of <b>US$ 22.12 lakh</b>. Since PQR Ltd. expects a target net rupee surplus of <b>₹ 1,858.08 lakh</b> from the closure of the project, the forward exchange rate required to lock in this rupee value is:</p>
     <p>$$\\text{Recommended Forward Rate (INR/USD)} = \\frac{\\text{Expected Rupee Net Surplus}}{\\text{Project Net Surplus (USD)}} = \\frac{₹ 1,858.08\\text{ lakh}}{\\$22.12\\text{ lakh}} = \\mathbf{₹ 84.00/USD}$$</p>
   `
-},
-{
-  question_id: "AFM_MTPNOV25_I_Q6B",
+  },
+  {
+    question_id: "AFM_MTPNOV25_I_Q6B",
     question_type: "practical",
-  source: "ICAI AFM Mock Test Paper – Series I, November 2025",
-  chapter_name: "Security Valuation",
-  placement: 6,
-  marks: 6,
-  question_html: `
+    source: "ICAI AFM Mock Test Paper – Series I, November 2025",
+    chapter_name: "Security Valuation",
+    placement: 6,
+    marks: 6,
+    question_html: `
     <p>SAM Ltd. has just paid a dividend of ₹ 2 per share and it is expected to grow @ 6% p.a. After paying dividend, the Board declared to take up a project by retaining the next three annual dividends. It is expected that this project is of same risk as the existing projects. The results of this project will start coming from the 4<sup>th</sup> year onward from now. The dividends will then be ₹ 2.50 per share and will grow @ 7% p.a.</p>
     <p>An investor has 1,000 shares in SAM Ltd. and wants a receipt of at least ₹ 2,000 p.a. from this investment.</p>
     <p>Show that the market value of the share is affected by the decision of the Board. Also show as to how the investor can maintain his target receipt from the investment for first 3 years and improved income thereafter, given that the cost of capital of the firm is 8%.</p>
   `,
-  solution_html: `
+    solution_html: `
     <p><b>1. Market Value of Share before the Board's Decision (Existing Policy):</b></p>
     <p>Under the existing dividend growth policy ($D_0 = ₹ 2.00, g = 6\\%, K_e = 8\\%$):</p>
     <p>$$P_0 = \\frac{D_1}{K_e - g} = \\frac{D_0(1 + g)}{K_e - g} = \\frac{2 \\times (1 + 0.06)}{0.08 - 0.06} = \\frac{2.12}{0.02} = \\mathbf{₹ 106.00}$$</p>
@@ -13690,8 +13160,7 @@ const descriptiveQuestions = [
     </ul>
     <p><b>Conclusion:</b> By selling a small fraction of shares annually, the investor successfully maintains the minimum target annual cash receipt of at least <b>₹ 2,000</b> during the three non-dividend years and earns an improved dividend income of <b>₹ 2,432.50</b> thereafter, which continues to grow @ 7% p.a.</p>
   `
-},
-// Jan seriesII
+  },
   {
     question_id: "AFM_MTPDEC25_II_Q1A",
     question_type: "practical",
@@ -13875,31 +13344,6 @@ const descriptiveQuestions = [
       <p>$$\\text{Repayment at Maturity} = \\text{Start Proceeds} \\times \\left[1 + \\left(\\text{Repo Rate} \\times \\frac{\\text{No. of Days}}{360}\\right)\\right]$$</p>
       <p>$$\\text{Repayment at Maturity} = ₹ 8,36,52,800 \\times \\left(1 + 0.0565 \\times \\frac{14}{360}\\right)$$</p>
       <p>$$\\text{Repayment at Maturity} = ₹ 8,36,52,800 \\times (1 + 0.00219722) = \\mathbf{₹ 8,38,36,604}$$</p>
-    `
-  },
-  {
-    question_id: "AFM_MTPDEC25_II_Q1C",
-    question_type: "theory",
-    source: "ICAI AFM Mock Test Paper – Series II, December 2025",
-    chapter_name: "Startup Finance",
-    placement: 1,
-    marks: 4,
-    question_html: `
-      <p>Explain the concept of Unicorn.</p>
-    `,
-    solution_html: `
-      <p>A <b>Unicorn</b> is a privately held startup company that has achieved a valuation of <b>US$ 1 billion</b> or more. The term was coined by venture capitalist <b>Aileen Lee</b> in 2013, choosing the mythical creature to represent the statistical rarity of such extraordinarily successful business ventures.</p>
-
-      <p><b>Key Features of a Unicorn:</b></p>
-      <ul>
-        <li><b>Privately Held Startup:</b> It is unlisted and privately financed, predominantly funded through private equity and venture capital.</li>
-        <li><b>US$ 1 Billion Valuation:</b> Its implied enterprise valuation reaches or exceeds US$ 1 billion in an institutional funding round.</li>
-        <li><b>Statistical Rarity:</b> Emphasizes the rare odds of an early-stage startup scaling successfully to that valuation benchmark.</li>
-        <li><b>Innovation and Disruption:</b> Commonly characterized by innovative business models, digital platforms, high reliance on technology, rapid scalability, and strong customer focus.</li>
-      </ul>
-
-      <p><b>Dynamic Nature of Unicorn Status:</b><br/>
-      Unicorn status is valuation-linked rather than permanent. If market conditions deteriorate or the firm experiences down-rounds causing its valuation to drop below US$ 1 billion, it loses its "Unicorn" status.</p>
     `
   },
   {
@@ -14421,47 +13865,6 @@ const descriptiveQuestions = [
     `
   },
   {
-    question_id: "AFM_MTPDEC25_II_Q6A",
-    question_type: "practical",
-    source: "ICAI AFM Mock Test Paper – Series II, December 2025",
-    chapter_name: "Risk Management",
-    placement: 6,
-    marks: 4,
-    question_html: `
-      <p>Consider a portfolio consisting of a ₹ 200,00,000 investment in share XYZ and a ₹ 200,00,000 investment in share ABC. The daily standard deviation of both shares is 1% and the coefficient of correlation between them is 0.3.</p>
-      <p>You are required to determine the 10-day 99% value at risk for the portfolio if 1% of a normal distribution lies more than 2.33 standard deviations below the mean.</p>
-    `,
-    solution_html: `
-      <p><b>1. Calculation of Daily Portfolio Standard Deviation ($\\sigma_p$):</b></p>
-      <p><b>Method 1: In Absolute Terms (Amount Basis)</b></p>
-      <ul>
-        <li>Daily standard deviation of investment in share XYZ ($\\sigma_1$) = $₹ 200 \\text{ lakhs} \\times 1\\% = ₹ 2.00 \\text{ lakhs}$</li>
-        <li>Daily standard deviation of investment in share ABC ($\\sigma_2$) = $₹ 200 \\text{ lakhs} \\times 1\\% = ₹ 2.00 \\text{ lakhs}$</li>
-        <li>Coefficient of correlation ($r_{12}$) = $0.3$</li>
-      </ul>
-      <p>$$\\text{Variance of Daily Portfolio Change } (V_p) = \\sigma_1^2 + \\sigma_2^2 + 2 r_{12} \\sigma_1 \\sigma_2$$</p>
-      <p>$$V_p = (2)^2 + (2)^2 + (2 \\times 0.3 \\times 2 \\times 2) = 4 + 4 + 2.4 = 10.40 \\text{ (lakhs)}^2$$</p>
-      <p>$$\\text{Daily Portfolio Standard Deviation } (\\sigma_p) = \\sqrt{10.40} = \\mathbf{₹ 3.2249 \\text{ lakhs}} \\approx \\mathbf{₹ 3.22 \\text{ lakhs}}$$</p>
-
-      <p><b>Method 2: In Percentage Terms (Alternative Computation)</b></p>
-      <ul>
-        <li>Total Portfolio Value = $₹ 200 \\text{ lakhs} + ₹ 200 \\text{ lakhs} = ₹ 400 \\text{ lakhs}$</li>
-        <li>Weights: $w_1 = \\frac{200}{400} = 0.50$, $w_2 = \\frac{200}{400} = 0.50$</li>
-      </ul>
-      <p>$$\\sigma_p^2 = w_1^2 \\sigma_1^2 + w_2^2 \\sigma_2^2 + 2 w_1 w_2 \\sigma_1 \\sigma_2 r_{12}$$</p>
-      <p>$$\\sigma_p^2 = (0.50)^2(1)^2 + (0.50)^2(1)^2 + 2(0.50)(0.50)(1)(1)(0.30) = 0.25 + 0.25 + 0.15 = 0.65\\%$$</p>
-      <p>$$\\sigma_p = \\sqrt{0.65\\%} = 0.80623\\%$$</p>
-      <p>$$\\sigma_p \\text{ in Rupee Terms} = ₹ 400 \\text{ lakhs} \\times 0.80623\\% = \\mathbf{₹ 3.2249 \\text{ lakhs}} \\approx \\mathbf{₹ 3.22 \\text{ lakhs}}$$</p>
-
-      <p><b>2. Determination of 10-Day Standard Deviation:</b></p>
-      <p>$$\\sigma_{10\\text{-day}} = \\sigma_{\\text{daily}} \\times \\sqrt{t} = ₹ 3.2249 \\text{ lakhs} \\times \\sqrt{10} = ₹ 3.2249 \\text{ lakhs} \\times 3.16228 = \\mathbf{₹ 10.18 \\text{ lakhs}}$$</p>
-
-      <p><b>3. Determination of 10-Day 99% Value at Risk (VaR):</b></p>
-      <p>For a 99% confidence level (1% left tail), $Z = 2.33$:</p>
-      <p>$$\\text{VaR} = Z \\times \\sigma_{10\\text{-day}} = 2.33 \\times ₹ 10.18 \\text{ lakhs} = \\mathbf{₹ 23.72 \\text{ lakhs}}$$</p>
-    `
-  },
-  {
     question_id: "AFM_MTPDEC25_II_Q6B",
     question_type: "practical",
     source: "ICAI AFM Mock Test Paper – Series II, December 2025",
@@ -14770,7 +14173,11 @@ const descriptiveQuestions = [
       <p>$$\\text{Merged Gross NPA \\%} = \\frac{\\text{Combined Gross NPA}}{\\text{Combined Gross Advances}} \\times 100 = \\frac{₹ 2,750}{₹ 30,500} \\times 100 = \\mathbf{9.02\\%}$$</p>
     `
   },
-  
-
-
 ];
+
+if (typeof window !== 'undefined') {
+  window.descriptiveQuestions = descriptiveQuestions;
+}
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = descriptiveQuestions;
+}

@@ -652,16 +652,17 @@ function generateChapterDescriptivePaper(chapDef, aiPct = 50, diffDist = { diffE
         return isExactChapterMatch(q.chapter_name || q.chapter, chapDef.name);
     }).map(q => Object.assign({}, q, { _sourceBank: 'AI Bank' }));
 
-    // 2. Question Bank Pool for this chapter (MTP + ICAI)
+    // 2. Question Bank Pool for this chapter (MTP + ICAI + Author QB)
     const rawMtps = (typeof descriptiveQuestions !== 'undefined' && Array.isArray(descriptiveQuestions)) ? descriptiveQuestions : [];
     const rawIcaibook = (typeof icaibookData !== 'undefined' && Array.isArray(icaibookData)) ? icaibookData : [];
+    const rawAut = (typeof autquestion !== 'undefined' && Array.isArray(autquestion)) ? autquestion : [];
 
-    const qbPool = rawMtps.concat(rawIcaibook).filter(q => {
+    const qbPool = rawMtps.concat(rawIcaibook, rawAut).filter(q => {
         const text = (q.chapter_name || "") + " " + (q.chapter || "") + " " + (q.question_html || "");
         return matchesKeywords(text, chapDef.keywords);
     }).map(q => Object.assign({}, q, { _sourceBank: 'Question Bank' }));
 
-    let fallbackQbPool = rawMtps.concat(rawIcaibook).filter(q => {
+    let fallbackQbPool = rawMtps.concat(rawIcaibook, rawAut).filter(q => {
         const text = (q.chapter_name || "") + " " + (q.chapter || "") + " " + (q.question_html || "");
         return matchesKeywords(text, chapDef.fallbackKeywords);
     }).map(q => Object.assign({}, q, { _sourceBank: 'Question Bank' }));
@@ -755,7 +756,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (typeof mcqData !== 'undefined' || typeof pf1_21_130317 !== 'undefined') {
         selectedMCQs = pickChapterMCQs(activeChapterDef, currentChapDistribution.aiPct, currentChapDistribution);
     }
-    if (typeof descriptiveQuestions !== 'undefined' || typeof icaibookData !== 'undefined' || typeof pfa1_21_17es !== 'undefined') {
+    if (typeof descriptiveQuestions !== 'undefined' || typeof icaibookData !== 'undefined' || typeof autquestion !== 'undefined' || typeof pfa1_21_17es !== 'undefined') {
         selectedDescriptive = generateChapterDescriptivePaper(activeChapterDef, currentChapDistribution.aiPct, currentChapDistribution);
     }
 
