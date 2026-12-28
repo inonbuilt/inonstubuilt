@@ -17,6 +17,8 @@
   <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
   <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
   <link rel="preconnect" href="https://unpkg.com" crossorigin />
+  <link rel="preload" href="./logo.glb" as="fetch" crossorigin />
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -197,11 +199,19 @@
 
   <main class="hm">
     <section class="hm-hero">
-      <h1>Prepare for CA Final, May&nbsp;2027</h1>
-      <p>Revision notes, SPOM practice and mock tests for the New Scheme.</p>
-      <div class="hm-actions">
-        <a class="hbtn hbtn-primary" href="./bin/exam/examcover.html" target="_blank" rel="noopener noreferrer">Start Mock Test</a>
-        <a class="hbtn" href="./bin/notes/notes.html" target="_blank" rel="noopener noreferrer">Browse Study Notes</a>
+      <div class="hm-hero-copy">
+        <h1>Prepare for CA Final, May&nbsp;2027</h1>
+        <p>Revision notes, SPOM practice and mock tests for the New Scheme.</p>
+        <div class="hm-actions">
+          <a class="hbtn hbtn-primary" href="./bin/exam/examcover.html" target="_blank" rel="noopener noreferrer">Start Mock Test</a>
+          <a class="hbtn" href="./bin/notes/notes.html" target="_blank" rel="noopener noreferrer">Browse Study Notes</a>
+        </div>
+      </div>
+      <div id="heroLogoContainer" class="hm-hero-logo">
+        <model-viewer id="heroModelViewer" src="./logo.glb" poster="./fevicol.png"
+          alt="Calcium Notes 3D Logo" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
+          camera-controls disable-zoom interaction-prompt="none" shadow-intensity="0.8" exposure="1.05"
+          loading="eager" reveal="auto"></model-viewer>
       </div>
     </section>
 

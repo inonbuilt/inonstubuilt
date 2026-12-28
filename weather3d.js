@@ -556,6 +556,12 @@
       this.lastFlashGlow = -1;
 
       this.pointerTarget = { x: 0, y: 0 };
+      this.pointerPos = { x: -9999, y: -9999, vx: 0, vy: 0, active: false, lastTime: 0 };
+      this.heldSnowball = null;
+      this.snowballs = [];
+      this.snowSplats = [];
+      this.snowScoops = [];
+      this.dragSnowStart = null;
       this.bindRendererEvents();
     }
 
@@ -988,6 +994,28 @@
         alpha: 0.22 + Math.random() * 0.25,
       }));
 
+      this.fgSnow = Array.from({ length: isNarrow ? 34 : 64 }, () => {
+        const depth = Math.random();
+        return {
+          x: Math.random() * window.innerWidth,
+          y: Math.random() * window.innerHeight,
+          r: 1.4 + depth * 2.6,
+          speed: 38 + depth * 54 + Math.random() * 18,
+          swayAmp: 12 + Math.random() * 18,
+          swayFreq: 0.9 + Math.random() * 1.4,
+          phase: Math.random() * Math.PI * 2,
+          alpha: 0.42 + depth * 0.48,
+        };
+      });
+
+      this.snowSettleDots = Array.from({ length: isNarrow ? 28 : 52 }, (_, idx) => ({
+        targetIdx: idx,
+        nx: 0.04 + Math.random() * 0.92,
+        r: 1.4 + Math.random() * 2.2,
+        alpha: 0.55 + Math.random() * 0.38,
+        phase: Math.random() * Math.PI * 2,
+      }));
+
       this.resizeSurfaceFx();
     }
 
@@ -1013,7 +1041,7 @@
       this.lastDocHeight = docHeight;
 
       const els = document.querySelectorAll(
-        "#weatherWidget, #heroLogoContainer, .button a, .motivation-box, .update-banner, .notice"
+        "#weatherWidget, #heroLogoContainer, .hm-card, .hm .hbtn, #study-squad-panel, .hm-update, .hm-quote, #noticeSection, .button a, .motivation-box, .update-banner, .notice"
       );
       const scrollY = window.scrollY || 0;
       const list = [];
@@ -1162,7 +1190,8 @@
       const isRain = climate === "rain";
       const hasRain = isRain || isStorm;
       const isWindy = climate === "windy";
-      if (!hasRain && !isWindy) return;
+      const isSnow = climate === "snow";
+      if (!hasRain && !isWindy && !isSnow) return;
 
       this.updateSurfaceTargets();
       const rawTargets = this.surfaceTargets;
@@ -1393,7 +1422,397 @@
           ctx.quadraticCurveTo(px - ed.size * 0.4, py - 4, px, py);
           ctx.stroke();
         }
+      } else if (isSnow) {
+        const breeze = Math.sin(elapsed * 0.42) * 14 + Math.cos(elapsed * 0.19) * 8;
+
+        // Update snow scoops (disappear on pickup, gradually refill over time)
+        for (let i = this.snowScoops.length - 1; i >= 0; i--) {
+          const sc = this.snowScoops[i];
+          sc.age += dt;
+          if (sc.age >= sc.duration) {
+            this.snowScoops.splice(i, 1);
+          }
+        }
+
+        // Multi-octave organic snowdrifts resting on top of UI cards, buttons, and panels
+        ctx.save();
+        for (let t = 0; t < targets.length; t++) {
+          const box = targets[t];
+          if (box.isLogo) continue;
+          const pad = Math.min(8, box.width * 0.04);
+          const x0 = box.left + pad;
+          const x1 = box.right - pad;
+          const span = x1 - x0;
+          if (span < 18) continue;
+
+          const boxKey = `${Math.round(box.left)}_${Math.round(box.docTop)}`;
+          const boxScoops = this.snowScoops.filter((sc) => sc.boxKey === boxKey);
+          const getScoopFactor = (u) => {
+            if (!boxScoops.length) return 1;
+            let remain = 1;
+            for (let k = 0; k < boxScoops.length; k++) {
+              const sc = boxScoops[k];
+              const dist = Math.abs(u - sc.u);
+              if (dist < sc.uWidth) {
+                // Smoothly disappears on pickup (age ~0) and refills back to 1 over sc.duration
+                const refill = Math.min(1, sc.age / sc.duration);
+                const easedRefill = refill * refill * (3 - 2 * refill);
+                const shape = Math.cos((dist / sc.uWidth) * Math.PI * 0.5);
+                const carve = (1 - easedRefill) * shape * shape;
+                remain = Math.min(remain, Math.max(0, 1 - carve));
+              }
+            }
+            return remain;
+          };
+
+          const isBtn = box.height <= 56;
+          const baseH = isBtn ? 5 : 9;
+          const segments = Math.max(10, Math.min(32, Math.floor(span / 14)));
+          const step = span / segments;
+
+          // Contact shadow where snow rests on the UI edge
+          ctx.shadowColor = "rgba(71, 105, 150, 0.34)";
+          ctx.shadowBlur = 5;
+          ctx.shadowOffsetY = 2;
+
+          const snowGrad = ctx.createLinearGradient(0, box.top - baseH - 4, 0, box.top + 4);
+          snowGrad.addColorStop(0, "#ffffff");
+          snowGrad.addColorStop(0.55, "#f8fbff");
+          snowGrad.addColorStop(0.85, "#e2eefd");
+          snowGrad.addColorStop(1, "#cbdcf7");
+          ctx.fillStyle = snowGrad;
+
+          ctx.beginPath();
+          ctx.moveTo(x0, box.top);
+          for (let s = 0; s <= segments; s++) {
+            const u = s / segments;
+            const taper = Math.sin(u * Math.PI); // tapers smoothly to 0 at both corners
+            const px = x0 + s * step;
+            const mound =
+              Math.sin(u * Math.PI * 3.0 + t * 1.9) * 0.45 +
+              Math.sin(u * Math.PI * 7.0 + t * 3.3) * 0.25 +
+              0.85;
+            const factor = getScoopFactor(u);
+            const hAt = (baseH * 0.55 + mound * (isBtn ? 2.1 : 3.6)) * Math.pow(taper, 0.55) * factor;
+            const py = box.top - hAt;
+            if (s === 0) {
+              ctx.lineTo(px, box.top);
+            } else {
+              const prevU = (s - 0.5) / segments;
+              const prevTaper = Math.sin(prevU * Math.PI);
+              const prevMound =
+                Math.sin(prevU * Math.PI * 3.0 + t * 1.9) * 0.45 +
+                Math.sin(prevU * Math.PI * 7.0 + t * 3.3) * 0.25 +
+                0.85;
+              const midFactor = getScoopFactor(prevU);
+              const midH =
+                (baseH * 0.55 + prevMound * (isBtn ? 2.1 : 3.6)) *
+                Math.pow(prevTaper, 0.55) *
+                midFactor;
+              ctx.quadraticCurveTo(px - step * 0.5, box.top - midH, px, py);
+            }
+          }
+          ctx.lineTo(x1, box.top);
+          for (let s = segments; s >= 0; s--) {
+            const u = s / segments;
+            const px = x0 + s * step;
+            const bottomDip = getScoopFactor(u) > 0.15 ? 2.2 * Math.sin(u * Math.PI) : 0;
+            ctx.lineTo(px, box.top + bottomDip);
+          }
+          ctx.closePath();
+          ctx.fill();
+
+          // Crisp sunlit top highlight only on un-scooped snow
+          if (!boxScoops.length) {
+            ctx.shadowColor = "transparent";
+            ctx.strokeStyle = "rgba(255, 255, 255, 0.9)";
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        }
+        ctx.restore();
+
+        // Depth-layered realistic snowflakes (bokeh, crisp, and subtle crystalline glints)
+        for (let i = 0; i < this.fgSnow.length; i++) {
+          const f = this.fgSnow[i];
+          const prevY = f.y;
+          f.phase += f.swayFreq * dt;
+          const depthFactor = (f.r - 1.4) / 2.6; // 0 = far, 1 = close
+          f.x += (Math.sin(f.phase) * f.swayAmp + breeze * (0.45 + depthFactor * 0.65)) * dt;
+          f.y += f.speed * dt;
+
+          // Gentle cursor swirl interaction on snowflakes
+          if (this.pointerPos && this.pointerPos.active) {
+            const dx = f.x - this.pointerPos.x;
+            const dy = f.y - this.pointerPos.y;
+            const distSq = dx * dx + dy * dy;
+            if (distSq < 11025 && distSq > 1) {
+              const dist = Math.sqrt(distSq);
+              const force = 1 - dist / 105;
+              f.x += ((dx / dist) * 125 + this.pointerPos.vx * 0.32) * force * dt;
+              f.y += ((dy / dist) * 95 + this.pointerPos.vy * 0.32) * force * dt;
+            }
+          }
+
+          let hitTop = false;
+          for (let t = 0; t < targets.length; t++) {
+            const box = targets[t];
+            if (f.x >= box.left + 6 && f.x <= box.right - 6 && prevY <= box.top - 3 && f.y >= box.top - 3) {
+              if (Math.random() < 0.32 && this.divSplashes.length < 70) {
+                this.divSplashes.push({
+                  isRing: false,
+                  x: f.x,
+                  y: box.top - 3,
+                  vx: (Math.random() - 0.5) * 24,
+                  vy: -(10 + Math.random() * 18),
+                  r: 0.9 + Math.random() * 0.9,
+                  life: 0.24,
+                  maxLife: 0.24,
+                });
+              }
+              hitTop = true;
+              break;
+            }
+          }
+
+          if (hitTop || f.y > h + 20) {
+            f.y = -12 - Math.random() * 60;
+            f.x = Math.random() * w;
+          } else if (f.x < -15) {
+            f.x = w + 10;
+          } else if (f.x > w + 15) {
+            f.x = -10;
+          }
+
+          if (depthFactor > 0.68 && i % 3 === 0) {
+            // Soft out-of-focus foreground bokeh flake
+            const bokeh = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r * 2.2);
+            bokeh.addColorStop(0, `rgba(255, 255, 255, ${(f.alpha * 0.85).toFixed(2)})`);
+            bokeh.addColorStop(0.55, `rgba(226, 238, 253, ${(f.alpha * 0.42).toFixed(2)})`);
+            bokeh.addColorStop(1, "rgba(226, 238, 253, 0)");
+            ctx.fillStyle = bokeh;
+            ctx.beginPath();
+            ctx.arc(f.x, f.y, f.r * 2.2, 0, Math.PI * 2);
+            ctx.fill();
+          } else {
+            // Subtle cool shadow rim + crisp white flake
+            ctx.fillStyle = `rgba(120, 152, 198, ${(f.alpha * 0.28).toFixed(2)})`;
+            ctx.beginPath();
+            ctx.arc(f.x, f.y + 0.7, f.r * 1.25, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.fillStyle = `rgba(255, 255, 255, ${Math.min(1, f.alpha + 0.25).toFixed(2)})`;
+            ctx.beginPath();
+            ctx.arc(f.x, f.y, f.r * 0.92, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Subtle 6-point crystal glint on larger mid-ground flakes
+            if (f.r > 2.6 && i % 4 === 0) {
+              ctx.strokeStyle = `rgba(255, 255, 255, ${(f.alpha * 0.75).toFixed(2)})`;
+              ctx.lineWidth = 0.8;
+              const arm = f.r * 1.45;
+              const ang = f.phase * 0.5;
+              ctx.beginPath();
+              for (let a = 0; a < 3; a++) {
+                const th = ang + (a * Math.PI) / 3;
+                ctx.moveTo(f.x - Math.cos(th) * arm, f.y - Math.sin(th) * arm);
+                ctx.lineTo(f.x + Math.cos(th) * arm, f.y + Math.sin(th) * arm);
+              }
+              ctx.stroke();
+            }
+          }
+        }
+
+        // Snowball splats resting on UI cards/buttons
+        for (let i = this.snowSplats.length - 1; i >= 0; i--) {
+          const sp = this.snowSplats[i];
+          sp.life -= dt;
+          if (sp.life <= 0) {
+            this.snowSplats.splice(i, 1);
+            continue;
+          }
+          const alpha = Math.min(1, sp.life / 1.4) * 0.94;
+          const sy = sp.docY - scrollY;
+          if (sy < -30 || sy > h + 30) continue;
+          ctx.save();
+          ctx.fillStyle = `rgba(255, 255, 255, ${alpha.toFixed(2)})`;
+          ctx.shadowColor = "rgba(80, 112, 158, 0.36)";
+          ctx.shadowBlur = 4;
+          ctx.shadowOffsetY = 1;
+          ctx.beginPath();
+          ctx.ellipse(sp.x, sy, sp.r, sp.r * 0.58, sp.rot, 0, Math.PI * 2);
+          ctx.fill();
+          for (let k = 0; k < sp.blobs.length; k++) {
+            const b = sp.blobs[k];
+            ctx.beginPath();
+            ctx.arc(sp.x + b.dx, sy + b.dy, b.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+
+        // Flying snowballs with gravity, powder trail & UI collision
+        for (let i = this.snowballs.length - 1; i >= 0; i--) {
+          const sb = this.snowballs[i];
+          sb.vy += 680 * dt;
+          sb.x += sb.vx * dt;
+          sb.y += sb.vy * dt;
+          sb.rot = (sb.rot || 0) + (sb.vx >= 0 ? 1 : -1) * 5.5 * dt;
+
+          // Powdery snow trail behind flying snowball
+          if (Math.random() < 0.75 && this.divSplashes.length < 110) {
+            this.divSplashes.push({
+              isRing: false,
+              x: sb.x + (Math.random() - 0.5) * sb.r,
+              y: sb.y + (Math.random() - 0.5) * sb.r,
+              vx: -sb.vx * 0.08 + (Math.random() - 0.5) * 20,
+              vy: -sb.vy * 0.05 + (Math.random() - 0.5) * 20,
+              r: 1.0 + Math.random() * 1.4,
+              life: 0.22,
+              maxLife: 0.22,
+            });
+          }
+
+          let hitBox = null;
+          for (let t = 0; t < targets.length; t++) {
+            const box = targets[t];
+            if (box.isLogo) continue;
+            if (sb.x >= box.left - 4 && sb.x <= box.right + 4 && sb.y >= box.top - 4 && sb.y <= box.bottom + 4) {
+              hitBox = box;
+              break;
+            }
+          }
+
+          if (hitBox || sb.y >= h - 4 || sb.x < -30 || sb.x > w + 30) {
+            const hitY = hitBox ? Math.max(hitBox.top, Math.min(sb.y, hitBox.bottom)) : Math.min(sb.y, h - 4);
+            // Realistic burst: powdery mist + tumbling snow chunks
+            if (this.divSplashes.length < 110) {
+              this.divSplashes.push({
+                isRing: true,
+                x: sb.x,
+                y: hitY,
+                r: sb.r * 0.9,
+                life: 0.34,
+                maxLife: 0.34,
+              });
+            }
+            for (let p = 0; p < 16; p++) {
+              if (this.divSplashes.length >= 120) break;
+              const ang = Math.random() * Math.PI * 2;
+              const spd = 45 + Math.random() * 165;
+              this.divSplashes.push({
+                isRing: false,
+                x: sb.x,
+                y: hitY,
+                vx: Math.cos(ang) * spd,
+                vy: Math.sin(ang) * spd - 85,
+                r: 1.4 + Math.random() * 2.6,
+                life: 0.38 + Math.random() * 0.28,
+                maxLife: 0.66,
+              });
+            }
+            if (hitBox && this.snowSplats.length < 28) {
+              this.snowSplats.push({
+                x: Math.max(hitBox.left + 8, Math.min(sb.x, hitBox.right - 8)),
+                docY: hitY + scrollY,
+                r: sb.r * 1.25,
+                rot: (Math.random() - 0.5) * 0.7,
+                life: 5.0,
+                blobs: Array.from({ length: 7 }, () => {
+                  const a = Math.random() * Math.PI * 2;
+                  const d = sb.r * (0.55 + Math.random() * 1.1);
+                  return { dx: Math.cos(a) * d, dy: Math.sin(a) * d * 0.65, r: 1.4 + Math.random() * 2.6 };
+                }),
+              });
+            }
+            this.snowballs.splice(i, 1);
+            continue;
+          }
+
+          this.drawSnowball(ctx, sb.x, sb.y, sb.r, false, sb.rot);
+        }
+
+        // Held snowball following cursor (grows slightly while held down)
+        if (this.heldSnowball && this.pointerPos.active) {
+          if (this.dragSnowStart && this.heldSnowball.r < 12.5) {
+            this.heldSnowball.r = Math.min(12.5, this.heldSnowball.r + 4.5 * dt);
+          }
+          this.heldSnowball.x = this.pointerPos.x;
+          this.heldSnowball.y = this.pointerPos.y;
+          this.drawSnowball(ctx, this.heldSnowball.x, this.heldSnowball.y, this.heldSnowball.r, true, elapsed * 0.8);
+        }
+
+        // Snow bursts & powder mist on impact
+        for (let i = this.divSplashes.length - 1; i >= 0; i--) {
+          const sp = this.divSplashes[i];
+          sp.life -= dt;
+          if (sp.life <= 0) {
+            this.divSplashes.splice(i, 1);
+            continue;
+          }
+          const tNorm = Math.max(0, sp.life / sp.maxLife);
+          if (sp.isRing) {
+            const puffR = sp.r + (1 - tNorm) * 18;
+            const mist = ctx.createRadialGradient(sp.x, sp.y, 0, sp.x, sp.y, puffR);
+            mist.addColorStop(0, `rgba(255, 255, 255, ${(tNorm * 0.55).toFixed(2)})`);
+            mist.addColorStop(1, "rgba(255, 255, 255, 0)");
+            ctx.fillStyle = mist;
+            ctx.beginPath();
+            ctx.arc(sp.x, sp.y, puffR, 0, Math.PI * 2);
+            ctx.fill();
+          } else {
+            sp.vy += 190 * dt;
+            sp.x += sp.vx * dt;
+            sp.y += sp.vy * dt;
+            ctx.fillStyle = `rgba(255, 255, 255, ${(tNorm * 0.9).toFixed(2)})`;
+            ctx.beginPath();
+            ctx.arc(sp.x, sp.y, sp.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
       }
+    }
+
+    drawSnowball(ctx, x, y, r, isHeld = false, rot = 0) {
+      ctx.save();
+      ctx.shadowColor = isHeld ? "rgba(37, 99, 235, 0.35)" : "rgba(51, 80, 120, 0.36)";
+      ctx.shadowBlur = isHeld ? 9 : 6;
+      ctx.shadowOffsetY = 2;
+
+      const grad = ctx.createRadialGradient(x - r * 0.32, y - r * 0.34, r * 0.14, x, y, r * 1.05);
+      grad.addColorStop(0, "#ffffff");
+      grad.addColorStop(0.58, "#f4f8ff");
+      grad.addColorStop(0.88, "#dbeafe");
+      grad.addColorStop(1, "#bfdbfe");
+      ctx.fillStyle = grad;
+
+      // Packed-snow organic contour instead of a flat geometric circle
+      ctx.beginPath();
+      const lobes = 10;
+      for (let i = 0; i <= lobes; i++) {
+        const ang = rot + (i / lobes) * Math.PI * 2;
+        const bump = 1 + Math.sin(i * 2.7 + rot * 0.2) * 0.06;
+        const px = x + Math.cos(ang) * r * bump;
+        const py = y + Math.sin(ang) * r * bump;
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      }
+      ctx.closePath();
+      ctx.fill();
+
+      // Subtle powdery surface grain
+      ctx.shadowColor = "transparent";
+      ctx.fillStyle = "rgba(255, 255, 255, 0.85)";
+      ctx.beginPath();
+      ctx.arc(x - r * 0.28, y - r * 0.28, r * 0.24, 0, Math.PI * 2);
+      ctx.fill();
+
+      if (isHeld) {
+        ctx.strokeStyle = "rgba(147, 197, 253, 0.8)";
+        ctx.lineWidth = 1.4;
+        ctx.stroke();
+      }
+      ctx.restore();
     }
 
     syncClimate(climate, isDay) {
@@ -1413,6 +1832,8 @@
       if (hasClouds) this.ensureCloudBank();
       if (hasRain || isWindy) {
         this.ensureRainPool();
+      }
+      if (hasRain || isWindy || isSnow) {
         this.ensureSurfaceFx();
       }
       if (isSnow) this.ensureSnowPool();
@@ -1539,10 +1960,17 @@
         });
       }
 
-      if (!hasRain && !isWindy && this.fxCtx && this.surfaceFxInitialized) {
+      if (!isSnow) {
+        this.heldSnowball = null;
+        this.snowballs = [];
+        this.snowSplats = [];
+        this.snowScoops = [];
+        this.dragSnowStart = null;
+      }
+      if (!hasRain && !isWindy && !isSnow && this.fxCtx && this.surfaceFxInitialized) {
         this.fxCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
       }
-      if (hasRain || isWindy) {
+      if (hasRain || isWindy || isSnow) {
         this.updateSurfaceTargets(true);
       }
     }
@@ -1911,6 +2339,121 @@
         },
         { passive: true }
       );
+
+      window.addEventListener(
+        "pointermove",
+        (e) => {
+          const now = performance.now();
+          const dtSec = Math.max(0.008, (now - (this.pointerPos.lastTime || now)) / 1000);
+          const vx = this.pointerPos.active ? (e.clientX - this.pointerPos.x) / dtSec : 0;
+          const vy = this.pointerPos.active ? (e.clientY - this.pointerPos.y) / dtSec : 0;
+          this.pointerPos.x = e.clientX;
+          this.pointerPos.y = e.clientY;
+          this.pointerPos.vx = Math.max(-900, Math.min(900, vx));
+          this.pointerPos.vy = Math.max(-900, Math.min(900, vy));
+          this.pointerPos.active = true;
+          this.pointerPos.lastTime = now;
+        },
+        { passive: true }
+      );
+
+      window.addEventListener("pointerdown", (e) => {
+        if (!this.controller || this.controller.activeClimate !== "snow") return;
+        if (e.button && e.button > 0) return;
+        const targetEl = e.target && e.target.closest ? e.target : null;
+        if (
+          targetEl &&
+          targetEl.closest(
+            "a, button, input, select, textarea, summary, label, model-viewer, #readModeOverlay, #planningModeOverlay, #friendsModeOverlay, #sturmOverlay, #squadLobbyOverlay"
+          )
+        ) {
+          return;
+        }
+
+        this.pointerPos.x = e.clientX;
+        this.pointerPos.y = e.clientY;
+        this.pointerPos.active = true;
+
+        const hadBall = Boolean(this.heldSnowball);
+        if (!hadBall) {
+          this.heldSnowball = { x: e.clientX, y: e.clientY, r: 9.5 };
+
+          // Carve a scoop out of the nearest snowdrift so picked-up snow disappears & refills over time
+          const scrollY = window.scrollY || 0;
+          let bestBox = null;
+          let bestDist = 260;
+          for (let t = 0; t < this.surfaceTargets.length; t++) {
+            const box = this.surfaceTargets[t];
+            if (box.isLogo) continue;
+            const topY = box.docTop - scrollY;
+            const clampedX = Math.max(box.left, Math.min(e.clientX, box.right));
+            const dist = Math.hypot(e.clientX - clampedX, e.clientY - topY);
+            if (dist < bestDist) {
+              bestDist = dist;
+              bestBox = box;
+            }
+          }
+          if (bestBox) {
+            const pad = Math.min(8, bestBox.width * 0.04);
+            const x0 = bestBox.left + pad;
+            const span = Math.max(18, bestBox.right - pad - x0);
+            const u = Math.max(0.06, Math.min(0.94, (e.clientX - x0) / span));
+            const scoopPx = Math.min(46, Math.max(24, span * 0.22));
+            this.snowScoops.push({
+              boxKey: `${Math.round(bestBox.left)}_${Math.round(bestBox.docTop)}`,
+              u,
+              uWidth: Math.min(0.42, scoopPx / span),
+              age: 0,
+              duration: 9.0,
+            });
+            if (this.snowScoops.length > 24) this.snowScoops.shift();
+          }
+
+          for (let p = 0; p < 6; p++) {
+            if (this.divSplashes.length >= 90) break;
+            const ang = Math.random() * Math.PI * 2;
+            const spd = 24 + Math.random() * 65;
+            this.divSplashes.push({
+              isRing: false,
+              x: e.clientX,
+              y: e.clientY,
+              vx: Math.cos(ang) * spd,
+              vy: Math.sin(ang) * spd - 35,
+              r: 1.2 + Math.random() * 1.4,
+              life: 0.25,
+              maxLife: 0.25,
+            });
+          }
+        }
+
+        this.dragSnowStart = { x: e.clientX, y: e.clientY, time: performance.now(), hadBall };
+      });
+
+      window.addEventListener("pointerup", (e) => {
+        if (!this.dragSnowStart) return;
+        const start = this.dragSnowStart;
+        this.dragSnowStart = null;
+        if (!this.controller || this.controller.activeClimate !== "snow" || !this.heldSnowball) return;
+
+        const dx = e.clientX - start.x;
+        const dy = e.clientY - start.y;
+        const dist = Math.hypot(dx, dy);
+        const dtSec = Math.max(0.04, (performance.now() - start.time) / 1000);
+
+        if (dist > 22) {
+          // Flick/drag throw
+          const vx = Math.max(-720, Math.min(720, (dx / dtSec) * 0.75));
+          const vy = Math.max(-680, Math.min(420, (dy / dtSec) * 0.75 - 120));
+          this.snowballs.push({ x: e.clientX, y: e.clientY, vx, vy, r: this.heldSnowball.r });
+          this.heldSnowball = null;
+        } else if (start.hadBall) {
+          // Second click throws the held snowball in a playful arc
+          const vx = Math.abs(this.pointerPos.vx) > 45 ? this.pointerPos.vx * 0.65 : (e.clientX < this.viewportW * 0.5 ? 240 : -240);
+          const vy = -340;
+          this.snowballs.push({ x: e.clientX, y: e.clientY, vx, vy, r: this.heldSnowball.r });
+          this.heldSnowball = null;
+        }
+      });
     }
   }
 
@@ -2075,6 +2618,7 @@
       document.body.classList.toggle("weather-fx-rain", isRain);
       document.body.classList.toggle("weather-fx-storm", isStorm);
       document.body.classList.toggle("weather-fx-wind", isWindy);
+      document.body.classList.toggle("weather-fx-snow", climate === "snow");
 
       if (this.renderer3d) {
         this.renderer3d.syncClimate(climate, isDay);
