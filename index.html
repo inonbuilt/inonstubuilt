@@ -178,9 +178,10 @@
       <div class="hn-collapse" id="modeTogglesItems">
         <nav class="hn-links" id="tdNavContainer" aria-label="Primary Navigation">
           <div id="tdNavHoverPill" aria-hidden="true"></div>
-          <a href="./bin/notes/notes.html" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()">Notes</a>
-          <a href="./bin/exam/examcover.html" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()">Mock Tests</a>
-          <a href="./bin/exam/spom/espom.html" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()">SPOM</a>
+          <button type="button" onclick="closeMobileMenu(); openPlanningMode()">Planning</button>
+          <button type="button" onclick="closeMobileMenu(); openReadMode()">Reading</button>
+          <button type="button" onclick="closeMobileMenu(); if (typeof window.openFriendsModal === 'function') window.openFriendsModal()">Friends</button>
+          <button type="button" onclick="closeMobileMenu(); openProfileModal()">Profile</button>
           <a href="#study-squad-panel">Study Squad</a>
         </nav>
         <a class="hbtn hbtn-primary" href="./bin/exam/examcover.html" target="_blank" rel="noopener noreferrer"
