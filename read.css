@@ -1022,9 +1022,9 @@ body {
 ========================================= */
 /* calm.css: shared tokens. Load LAST on every page, before the page's calm-*.css */
 :root{
- --bg:#f7f8fa;--surface:#fff;--c-sunken:#f0f2f5;--text:#111827;--muted:#4b5563;--border:#d9dde3;
+ --bg:#f7f8fa;--surface:#ffffff;--c-sunken:#f0f2f5;--text:#1a1f2b;--muted:#5b6472;--border:#d9dde3;--border-strong:#8a94a3;
  --accent:#2563eb;--accent-hover:#1d4ed8;--accent-text:#2563eb;
- --c-ok:#15803d;--c-warn:#b45309;--c-bad:#b91c1c;--c-violet:#6d28d9;--radius:12px;--wrap:1040px;
+ --c-ok:#15803d;--c-warn:#b45309;--c-bad:#c62828;--c-violet:#6d28d9;--radius:12px;--wrap:1040px;
  --font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light dark;
 }
 @media (prefers-color-scheme:dark){:root{
@@ -1035,7 +1035,7 @@ html body{background:var(--bg)!important;color:var(--text)!important;font-family
 *,*::before,*::after{text-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 :focus-visible{outline:2px solid var(--accent-text)!important;outline-offset:2px}
 input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{
- background-color:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:8px!important}
+ background-color:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border-strong)!important;border-radius:8px!important}
 option{background:var(--surface);color:var(--text)}
 ::placeholder{color:var(--muted)!important}
 /* hardcoded inline colours from HTML/JS templates */

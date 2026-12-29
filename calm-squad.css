@@ -15,3 +15,28 @@ html body h1,html body h2,html body h3{color:var(--text)!important}
 /* 1080x1350 backing store, displayed smaller, so it stays sharp */
 #studyWrapCanvas{width:100%!important;max-width:360px!important;height:auto!important;max-height:none!important;border:1px solid var(--border);border-radius:var(--radius)}
 .social-share-modal-card{max-height:92vh;overflow-y:auto!important}
+
+/* Profile modal: use theme tokens instead of hardcoded gradients & neon colors */
+.social-cover-banner{background:var(--c-sunken)!important;background-image:none!important;border-bottom:1px solid var(--border)!important}
+.social-cover-overlay{display:none!important}
+.social-passport-chip,.social-modal-close-btn,.avatar-mini-btn,.ca-role-btn,.exam-vis-pill-btn,.profile-chart-tab-btn{
+ background:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important;box-shadow:none!important}
+.passport-badge{background:var(--c-ok)!important;color:#fff!important}
+.social-modal-close-btn:hover,.avatar-mini-btn.danger:hover{background:var(--c-bad)!important;color:#fff!important;border-color:var(--c-bad)!important}
+.social-profile-avatar{background:var(--accent)!important;color:#fff!important;border:3px solid var(--surface)!important;box-shadow:0 0 0 1px var(--border)!important}
+.verified-student-check,.ca-role-btn.cn-btn,.profile-chart-tab-btn.active{
+ background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important;box-shadow:none!important}
+.field-label-pill,.social-section-label,.stat-card-label,.profile-kpi-label,.profile-kpi-sub,.profile-chart-heading,.bio-quote-icon,.profile-chart-footer,.profile-exam-vis-note,.vault-desc{
+ color:var(--muted)!important}
+.social-stat-card,.profile-exam-wrapper-card,.profile-exam-vis-note{
+ background:var(--c-sunken)!important;border:1px solid var(--border)!important;box-shadow:none!important}
+.profile-kpi-box,.profile-chart-container{background:var(--surface)!important;border:1px solid var(--border)!important;box-shadow:none!important}
+.social-name-input,.social-stat-input,.social-stat-select,.social-bio-textarea{
+ background:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border-strong)!important;box-shadow:none!important}
+.profile-take-exam-btn{background:var(--surface)!important;color:var(--accent-text)!important;border:1px solid var(--border)!important}
+.profile-take-exam-btn:hover{background:var(--c-sunken)!important;color:var(--accent-hover)!important;border-color:var(--accent-text)!important}
+.vault-title{color:var(--text)!important}
+.vault-stats-pill{background:var(--c-sunken)!important;color:var(--c-ok)!important;border:1px solid var(--border)!important}
+.vault-toast-msg{color:var(--c-ok)!important}
+#profExamBestScore{color:var(--c-warn)!important}
+.p-dot.pass{background:var(--c-ok)!important}.p-dot.fail{background:var(--c-bad)!important}

@@ -3190,9 +3190,9 @@ footer {
 ========================================= */
 /* calm.css: shared tokens. Load LAST on every page, before the page's calm-*.css */
 :root{
- --bg:#f7f8fa;--surface:#fff;--c-sunken:#f0f2f5;--text:#111827;--muted:#4b5563;--border:#d9dde3;
+ --bg:#f7f8fa;--surface:#ffffff;--c-sunken:#f0f2f5;--text:#1a1f2b;--muted:#5b6472;--border:#d9dde3;--border-strong:#8a94a3;
  --accent:#2563eb;--accent-hover:#1d4ed8;--accent-text:#2563eb;
- --c-ok:#15803d;--c-warn:#b45309;--c-bad:#b91c1c;--c-violet:#6d28d9;--radius:12px;--wrap:1040px;
+ --c-ok:#15803d;--c-warn:#b45309;--c-bad:#c62828;--c-violet:#6d28d9;--radius:12px;--wrap:1040px;
  --font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light dark;
  --canvas-filter:invert(1) hue-rotate(180deg);
 }
@@ -3204,7 +3204,7 @@ html body{background:var(--bg)!important;color:var(--text)!important;font-family
 *,*::before,*::after{text-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 :focus-visible{outline:2px solid var(--accent-text)!important;outline-offset:2px}
 input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{
- background-color:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:8px!important}
+ background-color:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border-strong)!important;border-radius:8px!important}
 option{background:var(--surface);color:var(--text)}
 ::placeholder{color:var(--muted)!important}
 /* hardcoded inline colours from HTML/JS templates */
@@ -3280,10 +3280,11 @@ body.weather-fx-snow .hbtn:not(.hbtn-primary) {
   border-bottom: 1px solid var(--border);
 }
 .hn-inner {
-  max-width: var(--wrap);
+  width: 100%;
+  max-width: none;
   height: 64px;
-  margin: 0 auto;
-  padding: 0 20px;
+  margin: 0;
+  padding: 0 clamp(16px, 2.5vw, 36px);
   display: flex;
   align-items: center;
   gap: 24px;
@@ -3372,6 +3373,12 @@ body.weather-fx-snow .hbtn:not(.hbtn-primary) {
 }
 .hm-hero p { max-width: 52ch; margin-top: 20px; color: var(--muted); font-size: 18px; }
 .hm-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.hm-hero-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
 .hm-hero-logo {
   width: 300px;
   height: 300px;
@@ -3440,9 +3447,10 @@ body.weather-fx-snow .hbtn:not(.hbtn-primary) {
   display: flex;
   align-items: center;
   gap: 16px;
-  margin-top: 48px;
-  padding: 14px 0;
-  border-top: 1px solid var(--border);
+  margin-top: 0;
+  padding: 10px clamp(16px, 2.5vw, 36px);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
   font-size: 14px;
 }
 #updateMessage { flex: 1; min-width: 0; }
@@ -3450,18 +3458,72 @@ body.weather-fx-snow .hbtn:not(.hbtn-primary) {
 .hm-update button { border: 0; background: none; color: var(--muted); cursor: pointer; }
 
 .hm #weatherWidget {
-  width: 100%;
-  max-width: none;
+  width: auto;
+  max-width: 100%;
   margin: 0;
-  padding: 14px 0;
-  border: 0;
-  border-top: 1px solid var(--border);
-  border-radius: 0;
-  background: none;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
   box-shadow: none;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
   contain: none;
+}
+.hm #weatherWidget .weather-icon {
+  display: none;
+}
+.hm #weatherWidget .weather-widget-main {
+  justify-content: center;
+}
+.hm #weatherWidget .weather-more {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  margin-left: 4px;
+}
+.hm #weatherWidget .weather-more-btn {
+  list-style: none;
+  cursor: pointer;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--c-sunken);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.hm #weatherWidget .weather-more-btn::-webkit-details-marker {
+  display: none;
+}
+.hm #weatherWidget .weather-more-btn:hover {
+  color: var(--text);
+  border-color: var(--accent-text);
+}
+.hm #weatherWidget .weather-more-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 50;
+  min-width: 240px;
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  display: grid;
+  gap: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+.hm #weatherWidget .weather-more-cond {
+  font-size: 13px;
+  color: var(--muted);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.hm #weatherWidget .weather-more-menu .weather-widget-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 .hm #weatherWidget .weather-place,
 .hm #weatherWidget .weather-cond,
@@ -3478,9 +3540,31 @@ body.weather-fx-snow .hbtn:not(.hbtn-primary) {
 .hm #weatherWidget .weather-city-form button { border-color: var(--border); }
 .hm #weatherWidget .weather-place-btn { background: none; }
 
-.hm-quote { padding-top: 14px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
-.hm #motivationText { margin: 0; }
-.hm #motivationAuthor { display: inline; font-size: inherit; font-style: normal; color: var(--muted); }
+.hm-quote {
+  margin-top: 22px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent-text);
+  border-radius: 8px;
+  max-width: 56ch;
+}
+.hm #motivationText {
+  margin: 0;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.55;
+}
+.hm #motivationAuthor {
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 13.5px;
+  font-style: normal;
+  font-weight: 600;
+  color: var(--accent-text);
+}
 
 /* Footer */
 .hf {
@@ -3525,6 +3609,8 @@ body.weather-fx-snow .hbtn:not(.hbtn-primary) {
   }
   .hm-hero h1 { font-size: clamp(24px, 6.2vw, 30px); }
   .hm-hero p { font-size: 15px; margin-top: 12px; }
+  .hm-hero-side { display: contents; }
+  .hm #weatherWidget { grid-column: 1 / -1; max-width: none; }
   .hm-hero-logo {
     width: 144px;
     height: 144px;
@@ -3543,4 +3629,56 @@ body.weather-fx-snow .hbtn:not(.hbtn-primary) {
 @media (prefers-reduced-motion: reduce) {
   .hm-card { transition: none; }
   .hm-card:hover { transform: none; }
+}
+
+/* =========================================
+   OVERLAY NAV BAR (Read, Planning & Friends Mode)
+========================================= */
+#readModeOverlay,
+#planningModeOverlay,
+#friendsModeOverlay {
+  background: var(--bg);
+}
+.rm-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+.rm-header::after {
+  display: none;
+}
+.rm-brand {
+  color: var(--text);
+}
+.rm-brand span {
+  background: none;
+  -webkit-background-clip: initial;
+  background-clip: initial;
+  -webkit-text-fill-color: var(--accent-text);
+  color: var(--accent-text);
+}
+.rm-exit-btn {
+  background: var(--c-sunken) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: none !important;
+}
+.rm-exit-btn:hover {
+  background: var(--surface) !important;
+  border-color: var(--accent-text) !important;
+  color: var(--accent-text) !important;
+  box-shadow: none !important;
+}
+.rm-exit-btn.rm-primary-exit {
+  background: var(--c-bad) !important;
+  border-color: var(--c-bad) !important;
+  color: #fff !important;
+}
+.rm-exit-btn.rm-primary-exit:hover {
+  opacity: 0.92;
+  color: #fff !important;
+  border-color: var(--c-bad) !important;
+}
+.rm-lazy-loader {
+  background: var(--bg);
+  color: var(--muted);
 }

@@ -63,7 +63,7 @@
   <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <meta name="revisit-after" content="2 days" />
   <meta name="rating" content="general" />
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#171a21" media="(prefers-color-scheme: dark)" />
 
   <!-- Mobile & PWA App Directives -->
@@ -196,21 +196,84 @@
     </div>
   </header>
 
+  <div class="hm-update" id="updateBanner">
+    <span id="updateMessage">SPOM Set C &amp; B - AI Integrated Prefinal Exams Are Now Available!</span>
+    <a href="#noticeSection" id="updateLink">View update</a>
+    <button type="button" onclick="closeUpdate()" aria-label="Dismiss update">✕</button>
+  </div>
+
   <main class="hm">
     <section class="hm-hero">
       <div class="hm-hero-copy">
         <h1>Prepare for CA Final, May&nbsp;2027</h1>
         <p>Revision notes, SPOM practice and mock tests for the New Scheme.</p>
+        <div class="hm-quote">
+          <p id="motivationText"><span id="quote"></span> <span id="motivationAuthor"></span></p>
+        </div>
         <div class="hm-actions">
           <a class="hbtn hbtn-primary" href="./bin/exam/examcover.html" target="_blank" rel="noopener noreferrer">Start Mock Test</a>
           <a class="hbtn" href="./bin/notes/notes.html" target="_blank" rel="noopener noreferrer">Browse Study Notes</a>
         </div>
       </div>
-      <div id="heroLogoContainer" class="hm-hero-logo">
-        <model-viewer id="heroModelViewer" src="./logo.glb" poster="./fevicol.png"
-          alt="Calcium Notes 3D Logo" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
-          camera-controls disable-zoom interaction-prompt="none" shadow-intensity="0.8" exposure="1.05"
-          loading="eager" reveal="auto"></model-viewer>
+      <div class="hm-hero-side">
+        <div id="heroLogoContainer" class="hm-hero-logo">
+          <model-viewer id="heroModelViewer" src="./logo.glb" poster="./fevicol.png"
+            alt="Calcium Notes 3D Logo" auto-rotate auto-rotate-delay="0" rotation-per-second="18deg"
+            camera-controls disable-zoom interaction-prompt="none" shadow-intensity="0.8" exposure="1.05"
+            loading="eager" reveal="auto"></model-viewer>
+        </div>
+
+        <!-- Background weather and climate preview controls -->
+        <div class="weather-widget" id="weatherWidget" aria-label="Live Weather and 3D Animation">
+          <div class="weather-widget-main">
+            <span class="weather-icon" id="weatherIcon" aria-hidden="true">🌦️</span>
+            <div class="weather-meta">
+              <button type="button" id="weatherPlaceBtn" class="weather-place-btn" title="Click to change city"
+                aria-label="Change weather city">
+                <span class="weather-place" id="weatherPlace">Locating...</span>
+              </button>
+              <span class="weather-sep" aria-hidden="true">•</span>
+              <span class="weather-temp" id="weatherTemp">--°C</span>
+              <details class="weather-more">
+                <summary class="weather-more-btn" aria-label="More weather options" title="Weather &amp; animation options">▾</summary>
+                <div class="weather-more-menu">
+                  <div class="weather-more-cond">
+                    <span class="weather-cond" id="weatherCond">Syncing weather...</span>
+                  </div>
+                  <div class="weather-widget-controls">
+                    <button type="button" id="weatherLocateBtn" class="weather-locate-btn" title="Track exact GPS location"
+                      aria-label="Track exact GPS location">
+                      📍 <span class="weather-locate-text">Track Location</span>
+                    </button>
+                    <button type="button" id="weatherTimeBtn" class="weather-time-btn" title="Switch Day / Night"
+                      aria-label="Toggle Day and Night">
+                      🌙 Night
+                    </button>
+                    <label class="weather-anim-picker" for="weatherAnimSelect" title="Preview different 3D weather animations">
+                      <span class="weather-anim-label">Anim</span>
+                      <select id="weatherAnimSelect" class="weather-anim-select" aria-label="Choose weather animation">
+                        <option value="live">🌐 Live</option>
+                        <option value="rain">🌧️ Rain</option>
+                        <option value="thunderstorm">⛈️ Thunderstorm</option>
+                        <option value="sunny">☀️ Sunny</option>
+                        <option value="night">🌙 Night</option>
+                        <option value="windy">💨 Windy</option>
+                        <option value="snow">❄️ Snow</option>
+                        <option value="cloudy">☁️ Cloudy</option>
+                      </select>
+                    </label>
+                  </div>
+                </div>
+              </details>
+            </div>
+            <form id="weatherCityForm" class="weather-city-form" hidden>
+              <input type="text" id="weatherCityInput" class="weather-city-input" placeholder="Enter city..."
+                aria-label="City name" autocomplete="off" />
+              <button type="submit" class="weather-city-submit">Set</button>
+              <button type="button" id="weatherCityCancel" class="weather-city-cancel" aria-label="Cancel">✕</button>
+            </form>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -287,62 +350,6 @@
         </div>
       </div>
     </details>
-
-    <div class="hm-update" id="updateBanner">
-      <span id="updateMessage">SPOM Set C &amp; B - AI Integrated Prefinal Exams Are Now Available!</span>
-      <a href="#noticeSection" id="updateLink">View update</a>
-      <button type="button" onclick="closeUpdate()" aria-label="Dismiss update">✕</button>
-    </div>
-
-    <!-- Background weather and climate preview controls -->
-    <div class="weather-widget" id="weatherWidget" aria-label="Live Weather and 3D Animation">
-      <div class="weather-widget-main">
-        <span class="weather-icon" id="weatherIcon" aria-hidden="true">🌦️</span>
-        <div class="weather-meta">
-          <button type="button" id="weatherPlaceBtn" class="weather-place-btn" title="Click to change city"
-            aria-label="Change weather city">
-            <span class="weather-place" id="weatherPlace">Locating...</span>
-          </button>
-          <span class="weather-sep" aria-hidden="true">•</span>
-          <span class="weather-temp" id="weatherTemp">--°C</span>
-          <span class="weather-sep weather-cond-sep" aria-hidden="true">•</span>
-          <span class="weather-cond" id="weatherCond">Syncing weather...</span>
-        </div>
-        <form id="weatherCityForm" class="weather-city-form" hidden>
-          <input type="text" id="weatherCityInput" class="weather-city-input" placeholder="Enter city..."
-            aria-label="City name" autocomplete="off" />
-          <button type="submit" class="weather-city-submit">Set</button>
-          <button type="button" id="weatherCityCancel" class="weather-city-cancel" aria-label="Cancel">✕</button>
-        </form>
-      </div>
-      <div class="weather-widget-controls">
-        <button type="button" id="weatherLocateBtn" class="weather-locate-btn" title="Track exact GPS location"
-          aria-label="Track exact GPS location">
-          📍 <span class="weather-locate-text">Track Location</span>
-        </button>
-        <button type="button" id="weatherTimeBtn" class="weather-time-btn" title="Switch Day / Night"
-          aria-label="Toggle Day and Night">
-          🌙 Night
-        </button>
-        <label class="weather-anim-picker" for="weatherAnimSelect" title="Preview different 3D weather animations">
-          <span class="weather-anim-label">Anim</span>
-          <select id="weatherAnimSelect" class="weather-anim-select" aria-label="Choose weather animation">
-            <option value="live">🌐 Live</option>
-            <option value="rain">🌧️ Rain</option>
-            <option value="thunderstorm">⛈️ Thunderstorm</option>
-            <option value="sunny">☀️ Sunny</option>
-            <option value="night">🌙 Night</option>
-            <option value="windy">💨 Windy</option>
-            <option value="snow">❄️ Snow</option>
-            <option value="cloudy">☁️ Cloudy</option>
-          </select>
-        </label>
-      </div>
-    </div>
-
-    <div class="hm-quote">
-      <p id="motivationText"><span id="quote"></span> <span id="motivationAuthor"></span></p>
-    </div>
   </main>
 
   <footer class="hf">

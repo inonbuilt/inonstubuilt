@@ -27,8 +27,6 @@
     link.addEventListener("click", (e) => {
       e.preventDefault();
       if (typeof window.closeMobileMenu === "function") window.closeMobileMenu();
-      // replaceState keeps any ?room= invite parameters in the URL
-      history.replaceState(history.state, "", "#study-squad-panel");
       openPanel();
     });
   });
