@@ -3461,14 +3461,16 @@ body.weather-fx-snow .hbtn:not(.hbtn-primary) {
   width: auto;
   max-width: 100%;
   margin: 0;
-  padding: 8px 14px;
-  border: 1px solid var(--border);
+  padding: 6px 12px;
+  border: 1px solid var(--border-strong);
   border-radius: 999px;
   background: var(--surface);
   box-shadow: none;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
+  transform: none;
   contain: none;
+  overflow: visible;
 }
 .hm #weatherWidget .weather-icon {
   display: none;
@@ -3476,20 +3478,32 @@ body.weather-fx-snow .hbtn:not(.hbtn-primary) {
 .hm #weatherWidget .weather-widget-main {
   justify-content: center;
 }
+.hm #weatherWidget .weather-meta {
+  flex-wrap: nowrap;
+  gap: 8px;
+}
+.hm #weatherWidget .weather-place {
+  color: var(--text);
+  font-weight: 600;
+}
+.hm #weatherWidget .weather-temp {
+  color: var(--accent-text);
+  font-weight: 700;
+}
 .hm #weatherWidget .weather-more {
   position: relative;
   display: inline-flex;
   align-items: center;
-  margin-left: 4px;
+  margin-left: 2px;
 }
 .hm #weatherWidget .weather-more-btn {
   list-style: none;
   cursor: pointer;
   padding: 2px 8px;
   border-radius: 999px;
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   background: var(--c-sunken);
-  color: var(--muted);
+  color: var(--text);
   font-size: 12px;
   line-height: 1.4;
 }
@@ -3497,37 +3511,50 @@ body.weather-fx-snow .hbtn:not(.hbtn-primary) {
   display: none;
 }
 .hm #weatherWidget .weather-more-btn:hover {
-  color: var(--text);
+  color: var(--accent-text);
   border-color: var(--accent-text);
 }
 .hm #weatherWidget .weather-more-menu {
   position: absolute;
   top: calc(100% + 8px);
-  right: 0;
-  z-index: 50;
-  min-width: 240px;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  z-index: 200;
+  width: 260px;
+  max-width: calc(100vw - 32px);
   padding: 12px;
   background: var(--surface);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   border-radius: var(--radius);
   display: grid;
   gap: 10px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
 }
 .hm #weatherWidget .weather-more-cond {
   font-size: 13px;
-  color: var(--muted);
+  color: var(--text);
   padding-bottom: 8px;
   border-bottom: 1px solid var(--border);
 }
 .hm #weatherWidget .weather-more-menu .weather-widget-controls {
+  margin-left: 0;
+  width: 100%;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
-.hm #weatherWidget .weather-place,
+.hm #weatherWidget .weather-more-menu .weather-locate-btn,
+.hm #weatherWidget .weather-more-menu .weather-time-btn,
+.hm #weatherWidget .weather-more-menu .weather-anim-picker {
+  padding: 6px 10px;
+  font-size: 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--c-sunken);
+  color: var(--text);
+}
 .hm #weatherWidget .weather-cond,
-.hm #weatherWidget .weather-temp,
 .hm #weatherWidget .weather-anim-label { color: var(--muted); }
 .hm #weatherWidget button,
 .hm #weatherWidget input,
@@ -3537,8 +3564,8 @@ body.weather-fx-snow .hbtn:not(.hbtn-primary) {
 .hm #weatherWidget input,
 .hm #weatherWidget .weather-anim-picker,
 .hm #weatherWidget .weather-widget-controls button,
-.hm #weatherWidget .weather-city-form button { border-color: var(--border); }
-.hm #weatherWidget .weather-place-btn { background: none; }
+.hm #weatherWidget .weather-city-form button { border-color: var(--border-strong); }
+.hm #weatherWidget .weather-place-btn { background: none; border-bottom: 1px dashed var(--border-strong); }
 
 .hm-quote {
   margin-top: 22px;
