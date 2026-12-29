@@ -1,0 +1,17 @@
+/* Study Squad (sturm.html): link AFTER the inline </style>. Video tiles stay dark in both themes. */
+html body{background:var(--bg)!important;background-image:none!important}
+html body p{text-align:left!important}
+html body h1,html body h2,html body h3{color:var(--text)!important}
+.cn-modal-card,.social-profile-modal-card,.social-share-modal-card,.social-vault-card,.squad-seat-card,[class*="lobby-card"],#roomPasswordModal>div{
+ background:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:var(--radius)!important;box-shadow:none!important}
+.squad-seat-card.studying{border-color:var(--c-ok)!important}.squad-seat-card.in-call{border-color:var(--accent-text)!important}
+.cn-btn,.cn-close-btn,.filter-pill-btn,.sq-seg-btn{background:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important;box-shadow:none!important;transform:none!important}
+.cn-btn:not(.secondary),.filter-pill-btn.active,.sq-seg-btn[class*="active"]{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+.call-btn,.floating-btn{box-shadow:none!important}
+#squadChatMessages{background:var(--c-sunken)!important;border:1px solid var(--border)!important}
+#squadChatMessages>*{color:var(--text)!important}
+#squadChatMessages [style*="background"]{background:var(--surface)!important;border:1px solid var(--border)!important}
+.video-tile{--text:#f3f4f6;--muted:#a7afbd;--accent-text:#60a5fa;color:#f3f4f6}
+/* 1080x1350 backing store, displayed smaller, so it stays sharp */
+#studyWrapCanvas{width:100%!important;max-width:360px!important;height:auto!important;max-height:none!important;border:1px solid var(--border);border-radius:var(--radius)}
+.social-share-modal-card{max-height:92vh;overflow-y:auto!important}

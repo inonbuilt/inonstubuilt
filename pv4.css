@@ -1176,3 +1176,75 @@ body {
     min-width: 640px;
   }
 }
+
+/* =========================================
+   CALM.CSS TOKENS & SHARED OVERRIDES
+========================================= */
+/* calm.css: shared tokens. Load LAST on every page, before the page's calm-*.css */
+:root{
+ --bg:#f7f8fa;--surface:#fff;--c-sunken:#f0f2f5;--text:#111827;--muted:#4b5563;--border:#d9dde3;
+ --accent:#2563eb;--accent-hover:#1d4ed8;--accent-text:#2563eb;
+ --c-ok:#15803d;--c-warn:#b45309;--c-bad:#b91c1c;--c-violet:#6d28d9;--radius:12px;--wrap:1040px;
+ --font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){:root{
+ --bg:#0f1115;--surface:#171a21;--c-sunken:#12151b;--text:#f3f4f6;--muted:#a7afbd;--border:#2a2f3a;
+ --accent-text:#60a5fa;--c-ok:#4ade80;--c-warn:#fbbf24;--c-bad:#f87171;--c-violet:#c4b5fd;
+}}
+html body{background:var(--bg)!important;color:var(--text)!important;font-family:var(--font)!important}
+*,*::before,*::after{text-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+:focus-visible{outline:2px solid var(--accent-text)!important;outline-offset:2px}
+input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{
+ background-color:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:8px!important}
+option{background:var(--surface);color:var(--text)}
+::placeholder{color:var(--muted)!important}
+/* hardcoded inline colours from HTML/JS templates */
+[style*="color:#f8fafc"],[style*="color: #f8fafc"],[style*="color: rgb(248, 250, 252)"],
+[style*="color:#e2e8f0"],[style*="color: #e2e8f0"],[style*="color:#cbd5e1"],[style*="color: #cbd5e1"],[style*="color: rgb(203, 213, 225)"]{color:var(--text)!important}
+[style*="color:#94a3b8"],[style*="color: #94a3b8"],[style*="color: rgb(148, 163, 184)"],[style*="color:#64748b"],[style*="color: #64748b"]{color:var(--muted)!important}
+[style*="color:#38bdf8"],[style*="color: #38bdf8"]{color:var(--accent-text)!important}
+[style*="color:#4ade80"],[style*="color: #4ade80"],[style*="color: rgb(74, 222, 128)"]{color:var(--c-ok)!important}
+[style*="color:#f87171"],[style*="color: #f87171"],[style*="color: rgb(248, 113, 113)"]{color:var(--c-bad)!important}
+[style*="color:#c084fc"],[style*="color: #c084fc"]{color:var(--c-violet)!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* UI_RULES: touch targets, flat fills, no pulsing, subtle lift */
+button{min-height:44px!important}
+.t-num,.time-picker,.time-input{min-height:unset!important}
+button,[class*="card"],[class*="panel"],[class*="tile"]{background-image:none!important}
+[class*="dot"],[class*="badge"]{animation:none!important}
+@media (prefers-reduced-motion:no-preference){
+ button{transition:transform .15s ease,border-color .15s ease}
+ button:not(:disabled):hover{transform:translateY(-2px)}}
+
+/* =========================================
+   CALM-PLAN.CSS OVERRIDES
+========================================= */
+/* Planning Mode (pv4.html) */
+:root{--bg-deep:var(--bg);--bg-card:var(--surface);--bg-card-hover:var(--surface);--border-glow:var(--border);
+ --text-main:var(--text);--text-muted:var(--muted);--text-dim:var(--muted);--accent-cyan:var(--accent-text);--accent-blue:var(--accent-text);
+ --accent-emerald:var(--c-ok);--accent-purple:var(--c-violet);--accent-amber:var(--c-warn);--accent-rose:var(--c-bad)}
+html body{color-scheme:light dark!important}
+.glass-card,.header-card,.stat-card,.timeline-sidebar,.pv4-squad-bar,.chart-section{
+ background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:var(--radius)!important;box-shadow:none!important;transform:none!important}
+.center-section h1{background:none!important;-webkit-text-fill-color:var(--text)!important;color:var(--text)!important;font-size:clamp(1.25rem,2.4vw,1.75rem)!important}
+.center-section h1::before{display:none!important}
+.date-hero,.time-hero,.summary-value,.live-timer-text{color:var(--text)!important;background:none!important;-webkit-text-fill-color:currentColor!important;font-variant-numeric:tabular-nums}
+.pv4-action-btn,.add-row-btn,.timer-btn,.delete-btn{background:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:8px!important;box-shadow:none!important}
+.add-row-btn{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+.timer-btn-play{color:var(--c-ok)!important}.timer-btn-pause{color:var(--c-warn)!important}.delete-btn{color:var(--c-bad)!important}
+.cal-days span.today{background:var(--accent)!important;color:#fff!important;box-shadow:none!important}
+.cal-days span.selected{outline:2px solid var(--accent-text);background:transparent!important;color:var(--text)!important}
+.cal-days span.today.selected{background:var(--accent)!important;color:#fff!important}
+.timeline-event,.pv4-member-chip,#pv4-room-badge{background:var(--c-sunken)!important;color:var(--text)!important;border:1px solid var(--border)!important;box-shadow:none!important}
+.timeline-event.event-fr{border-left:3px solid var(--accent-text)!important}.timeline-event.event-afm{border-left:3px solid var(--c-violet)!important}
+.timeline-event.event-audit{border-left:3px solid var(--c-ok)!important}.timeline-event.event-dt,.timeline-event.event-idt{border-left:3px solid var(--c-warn)!important}
+.timeline-event.event-ibs{border-left:3px solid var(--c-bad)!important}
+.current-time-line{background:var(--c-bad)!important;box-shadow:none!important}
+.time-table th{color:var(--muted)!important;background:var(--c-sunken)!important}
+.time-table th,.time-table td{border-color:var(--border)!important}
+.purity-meter{background:var(--c-sunken)!important}.purity-fill{background:var(--accent)!important;box-shadow:none!important}
+.alarm-toast{background:var(--surface)!important;border:1px solid var(--border)!important;color:var(--text)!important}
+.table-scroll{overflow-x:auto}
+@media (max-width:600px){#pv4-user-name,.pv4-name-input,.pv4-name-input:focus{width:100%!important;max-width:100%!important}
+ .center-controls-row{flex-wrap:wrap!important}}
+.dashboard-container{max-width:none!important;width:100%!important;margin:0!important;padding:12px 20px!important}

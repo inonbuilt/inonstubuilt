@@ -1,0 +1,30 @@
+/* Friends Hub (frid.html): link AFTER the inline </style> */
+:root{--bg-body:var(--bg);--bg-sidebar:var(--surface);--bg-card:var(--surface);--bg-card-hover:var(--c-sunken);--bg-active:var(--c-sunken);
+ --border-focus:var(--accent-text);--text-primary:var(--text);--text-secondary:var(--muted);--text-dim:var(--muted);
+ --accent-blue:var(--accent-text);--accent-emerald:var(--c-ok);--accent-purple:var(--c-violet);--accent-amber:var(--c-warn);--accent-rose:var(--c-bad)}
+.frid-navbar,.social-sidebar,.social-user-dock,.friend-hero-banner,.inspector-tabs,.chat-input-row,.confirm-modal-card,.stat-tile,.bio-card,.privacy-guarantee-box,.frid-toast{
+ background:var(--surface)!important;border-color:var(--border)!important;color:var(--text);box-shadow:none!important}
+.stat-tile,.bio-card,.confirm-modal-card,.frid-toast{border:1px solid var(--border)!important;border-radius:var(--radius)!important}
+.confirm-modal-card [style*="background"]{background-color:var(--c-sunken)!important;background-image:none!important}
+.frid-brand-title .highlight{background:none!important;-webkit-text-fill-color:var(--accent-text)!important;color:var(--accent-text)!important}
+.f-btn,.btn-back-dashboard,.user-status-btn,.seg-btn,.preset-chip,.pub-filter-btn,.dock-action-btn,.dock-icon-btn{
+ background:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important;box-shadow:none!important;transform:none!important}
+.f-btn.primary,.pub-filter-btn.active,.preset-chip.active,.seg-btn[class*="active-"]{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+.f-btn.danger{color:var(--c-bad)!important;border-color:var(--c-bad)!important}
+.sidebar-tab-btn.active,.insp-tab-btn.active{color:var(--accent-text)!important;border-bottom:2px solid var(--accent-text)!important}
+.friend-item-card{border:1px solid var(--border)!important;box-shadow:none!important}
+.friend-item-card.selected{border-color:var(--accent-text)!important;background:var(--c-sunken)!important}
+.avatar-circle,.hero-avatar{background:var(--c-sunken)!important;color:var(--text)!important;box-shadow:none!important}
+.hero-avatar{overflow:hidden}.hero-avatar img{width:100%;height:100%;object-fit:cover}
+.chat-bubble.incoming{background:var(--c-sunken)!important;color:var(--text)!important;border:1px solid var(--border)!important}
+.chat-bubble.outgoing{background:var(--accent)!important;color:#fff!important}
+.chat-bubble.outgoing *{color:#fff!important}
+/* classes used by the JS that had no CSS */
+.friend-tt-table{width:100%;border-collapse:collapse;font-size:.85rem}
+.friend-tt-table th,.friend-tt-table td{padding:8px 12px;border-bottom:1px solid var(--border);text-align:left}
+.sub-badge,.pill-tag.purple{display:inline-block;padding:4px 8px;border-radius:8px;border:1px solid var(--border);font-size:.75rem;font-weight:600}
+.pill-tag.purple{color:var(--c-violet)}
+.uid-Action-card-in-chat,.friend-exam-section{border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);padding:12px;margin:8px 0}
+.empty-chat-hint{color:var(--muted);text-align:center;padding:24px}
+@media (max-width:768px){.social-sidebar{min-width:0!important}.frid-navbar{flex-wrap:wrap!important;height:auto!important;gap:8px}
+ .profile-stats-grid{grid-template-columns:1fr 1fr!important}}

@@ -1,0 +1,35 @@
+/* calm.css: shared tokens. Load LAST on every page, before the page's calm-*.css */
+:root{
+ --bg:#f7f8fa;--surface:#fff;--c-sunken:#f0f2f5;--text:#111827;--muted:#4b5563;--border:#d9dde3;
+ --accent:#2563eb;--accent-hover:#1d4ed8;--accent-text:#2563eb;
+ --c-ok:#15803d;--c-warn:#b45309;--c-bad:#b91c1c;--c-violet:#6d28d9;--radius:12px;--wrap:1040px;
+ --font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){:root{
+ --bg:#0f1115;--surface:#171a21;--c-sunken:#12151b;--text:#f3f4f6;--muted:#a7afbd;--border:#2a2f3a;
+ --accent-text:#60a5fa;--c-ok:#4ade80;--c-warn:#fbbf24;--c-bad:#f87171;--c-violet:#c4b5fd;
+}}
+html body{background:var(--bg)!important;color:var(--text)!important;font-family:var(--font)!important}
+*,*::before,*::after{text-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+:focus-visible{outline:2px solid var(--accent-text)!important;outline-offset:2px}
+input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{
+ background-color:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:8px!important}
+option{background:var(--surface);color:var(--text)}
+::placeholder{color:var(--muted)!important}
+/* hardcoded inline colours from HTML/JS templates */
+[style*="color:#f8fafc"],[style*="color: #f8fafc"],[style*="color: rgb(248, 250, 252)"],
+[style*="color:#e2e8f0"],[style*="color: #e2e8f0"],[style*="color:#cbd5e1"],[style*="color: #cbd5e1"],[style*="color: rgb(203, 213, 225)"]{color:var(--text)!important}
+[style*="color:#94a3b8"],[style*="color: #94a3b8"],[style*="color: rgb(148, 163, 184)"],[style*="color:#64748b"],[style*="color: #64748b"]{color:var(--muted)!important}
+[style*="color:#38bdf8"],[style*="color: #38bdf8"]{color:var(--accent-text)!important}
+[style*="color:#4ade80"],[style*="color: #4ade80"],[style*="color: rgb(74, 222, 128)"]{color:var(--c-ok)!important}
+[style*="color:#f87171"],[style*="color: #f87171"],[style*="color: rgb(248, 113, 113)"]{color:var(--c-bad)!important}
+[style*="color:#c084fc"],[style*="color: #c084fc"]{color:var(--c-violet)!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* UI_RULES: touch targets, flat fills, no pulsing, subtle lift */
+button{min-height:44px!important}
+.t-num,.time-picker,.time-input{min-height:unset!important}
+button,[class*="card"],[class*="panel"],[class*="tile"]{background-image:none!important}
+[class*="dot"],[class*="badge"]{animation:none!important}
+@media (prefers-reduced-motion:no-preference){
+ button{transition:transform .15s ease,border-color .15s ease}
+ button:not(:disabled):hover{transform:translateY(-2px)}}

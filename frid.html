@@ -1342,6 +1342,7 @@
     }
 
 </style>
+<link rel="stylesheet" href="calm.css"><link rel="stylesheet" href="calm-hub.css">
 </head>
 
 <body>
@@ -2490,12 +2491,12 @@
 
     window.regenerateUniqueId = function () {
       const modal = document.getElementById("regenConfirmModal");
-      if (modal) modal.classList.add("open");
+      if (modal) modal.classList.add("active");
     };
 
     window.closeRegenConfirmModal = function () {
       const modal = document.getElementById("regenConfirmModal");
-      if (modal) modal.classList.remove("open");
+      if (modal) modal.classList.remove("active");
     };
 
     window.confirmRegenerateUniqueId = function () {
