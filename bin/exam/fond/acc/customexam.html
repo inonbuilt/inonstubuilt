@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA Foundation ACC Custom Test Builder | Calcium Notes</title>
+    <link rel="icon" href="../../../../fevicol.png">
+    <link rel="stylesheet" href="./eacc.css">
+    <style>
+        .builder-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+        .controls-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .control-group { display: flex; flex-direction: column; gap: 8px; }
+        .control-group label { font-size: 13px; color: var(--text); font-weight: 600; }
+        .control-group select, .control-group input[type="number"] {
+            background: var(--c-sunken);
+            color: var(--text);
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius);
+            min-height: 44px;
+            padding: 8px 12px;
+            font-size: 14px;
+            font-family: var(--font);
+        }
+        .quick-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+        .quick-btn {
+            background: var(--c-sunken);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            min-height: 44px;
+            padding: 0 14px;
+            font-size: 13px;
+            font-weight: 600;
+            font-family: var(--font);
+            cursor: pointer;
+        }
+        .quick-btn:hover { border-color: var(--border-strong); }
+        .chap-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 8px; }
+        .chap-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-height: 44px;
+            background: var(--c-sunken);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 10px 12px;
+            cursor: pointer;
+            font-size: 14px;
+            color: var(--text);
+        }
+        .chap-item input { width: 18px; height: 18px; accent-color: var(--accent); flex-shrink: 0; }
+        .chap-item-sub { display: block; font-size: 12px; color: var(--muted); font-weight: 500; margin-top: 2px; }
+        .launch-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 24px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <a href="./eacc.html" class="back-nav">&larr; Back to Accounting Hub</a>
+        <div class="portal-bar">
+            <span class="level-pill">CA Foundation &bull; Paper 1 (ACC)</span>
+            <span style="color: var(--muted); font-size: 13px; font-weight: 600;">Custom Test Builder</span>
+        </div>
+        <h1>Accounting — Custom Test Builder</h1>
+        <p class="page-lead">Choose any combination of chapters, question count, type, difficulty, and source pool to build a personalized 3D booklet mock.</p>
+
+        <div class="builder-card">
+            <div class="controls-row">
+                <div class="control-group">
+                    <label for="q-count">Number of Questions (3 – 30)</label>
+                    <input type="number" id="q-count" min="3" max="30" value="8">
+                </div>
+                <div class="control-group">
+                    <label for="q-type">Question Type</label>
+                    <select id="q-type">
+                        <option value="all" selected>All (Practical + Theory)</option>
+                        <option value="practical">Practical / Table-Based Only</option>
+                        <option value="theory">Theory / True-False Only</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="q-diff">Difficulty Level</label>
+                    <select id="q-diff">
+                        <option value="all" selected>All Levels</option>
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="q-src">Question Sources</label>
+                    <select id="q-src">
+                        <option value="all" selected>ICAI SM + RTP + AI Bank</option>
+                        <option value="qb">ICAI SM + RTP Only</option>
+                        <option value="sm">ICAI Study Material Only</option>
+                        <option value="rtp">ICAI RTP Only</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="quick-btns">
+                <button type="button" class="quick-btn" onclick="selectChapters('all')">Select All (11)</button>
+                <button type="button" class="quick-btn" onclick="selectChapters('none')">Clear All</button>
+                <button type="button" class="quick-btn" onclick="selectChapters('tables')">Table-Heavy (Ch 7–11)</button>
+                <button type="button" class="quick-btn" onclick="selectChapters('process')">Core Process (Ch 2–6)</button>
+            </div>
+
+            <div id="chap-list" class="chap-list"></div>
+
+            <div class="launch-bar">
+                <div id="pool-info" style="color: var(--muted); font-size: 14px; font-weight: 600;"></div>
+                <button type="button" class="note-btn active" onclick="startCustomExam()">Continue to Instructions &rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./accquestionbank.js"></script>
+    <script src="./accaibank.js"></script>
+    <script>
+        const ACC_CHAPTERS = [
+            { id: "ch1", num: 1, name: "Theoretical Framework" },
+            { id: "ch2", num: 2, name: "Accounting Process" },
+            { id: "ch3", num: 3, name: "Bank Reconciliation Statement" },
+            { id: "ch4", num: 4, name: "Inventories" },
+            { id: "ch5", num: 5, name: "Depreciation and Amortisation" },
+            { id: "ch6", num: 6, name: "Bills of Exchange and Promissory Notes" },
+            { id: "ch7", num: 7, name: "Final Accounts of Sole Proprietors" },
+            { id: "ch8", num: 8, name: "Financial Statements of NPOs" },
+            { id: "ch9", num: 9, name: "Accounts from Incomplete Records" },
+            { id: "ch10", num: 10, name: "Partnership and LLP Accounts" },
+            { id: "ch11", num: 11, name: "Company Accounts" }
+        ];
+
+        const qb = typeof descriptiveQuestions !== "undefined" ? descriptiveQuestions : [];
+        const ai = typeof accAiBank !== "undefined" ? accAiBank : [];
+        const listEl = document.getElementById("chap-list");
+
+        function getFilteredItemsForChapter(chNum) {
+            const pfx = `Ch ${chNum}:`;
+            const qType = document.getElementById("q-type").value;
+            const qDiff = document.getElementById("q-diff").value;
+            const qSrc = document.getElementById("q-src").value;
+
+            let pool = [];
+            if (qSrc === "all" || qSrc === "qb") pool = pool.concat(qb);
+            else if (qSrc === "sm") pool = pool.concat(qb.filter(q => q.question_id && q.question_id.includes("_SM_")));
+            else if (qSrc === "rtp") pool = pool.concat(qb.filter(q => q.question_id && !q.question_id.includes("_SM_")));
+            if (qSrc === "all") pool = pool.concat(ai);
+
+            return pool.filter(q => {
+                if (!q.chapter_name || !q.chapter_name.startsWith(pfx)) return false;
+                if (qType !== "all" && String(q.question_type || "").toLowerCase() !== qType) return false;
+                if (qDiff !== "all" && String(q.difficulty || "").toLowerCase() !== qDiff) return false;
+                return true;
+            });
+        }
+
+        function renderCheckboxes() {
+            const prevChecked = new Set(Array.from(listEl.querySelectorAll("input:checked")).map(el => el.value));
+            const firstRender = listEl.children.length === 0;
+            listEl.innerHTML = "";
+
+            ACC_CHAPTERS.forEach(ch => {
+                const matched = getFilteredItemsForChapter(ch.num);
+                const checked = firstRender ? true : prevChecked.has(ch.id);
+                const label = document.createElement("label");
+                label.className = "chap-item";
+                label.innerHTML = `
+                    <input type="checkbox" value="${ch.id}" data-count="${matched.length}" ${checked ? "checked" : ""}>
+                    <span>
+                        <strong>Ch ${ch.num}:</strong> ${ch.name}
+                        <span class="chap-item-sub">${matched.length} matching question${matched.length === 1 ? "" : "s"}</span>
+                    </span>
+                `;
+                listEl.appendChild(label);
+            });
+            updatePoolInfo();
+        }
+
+        function updatePoolInfo() {
+            const checked = Array.from(listEl.querySelectorAll("input:checked"));
+            const available = checked.reduce((s, el) => s + Number(el.dataset.count || 0), 0);
+            const reqCount = Math.max(3, Math.min(30, Number(document.getElementById("q-count").value) || 8));
+            const actualCount = Math.min(reqCount, available);
+            document.getElementById("pool-info").textContent =
+                `${checked.length} chapter${checked.length === 1 ? "" : "s"} selected • ${available} available • Will assemble ${actualCount} question${actualCount === 1 ? "" : "s"}`;
+        }
+
+        window.selectChapters = function (preset) {
+            const map = {
+                all: new Set(ACC_CHAPTERS.map(c => c.id)),
+                none: new Set(),
+                tables: new Set(["ch7", "ch8", "ch9", "ch10", "ch11"]),
+                process: new Set(["ch2", "ch3", "ch4", "ch5", "ch6"])
+            };
+            const target = map[preset] || new Set();
+            listEl.querySelectorAll("input").forEach(cb => cb.checked = target.has(cb.value));
+            updatePoolInfo();
+        };
+
+        listEl.addEventListener("change", updatePoolInfo);
+        document.getElementById("q-count").addEventListener("input", updatePoolInfo);
+        ["q-type", "q-diff", "q-src"].forEach(id => {
+            document.getElementById(id).addEventListener("change", renderCheckboxes);
+        });
+
+        renderCheckboxes();
+
+        window.startCustomExam = function () {
+            const checked = Array.from(listEl.querySelectorAll("input:checked"));
+            if (!checked.length) { alert("Please select at least one chapter."); return; }
+            const available = checked.reduce((s, el) => s + Number(el.dataset.count || 0), 0);
+            if (!available) { alert("No questions match the selected chapters and filters. Please broaden your selection."); return; }
+            const count = Math.max(3, Math.min(30, Number(document.getElementById("q-count").value) || 8));
+            const qType = document.getElementById("q-type").value;
+            const qDiff = document.getElementById("q-diff").value;
+            const qSrc = document.getElementById("q-src").value;
+            const chIds = checked.map(el => el.value).join(",");
+            window.location.href = `./instructions.html?mode=custom&chapters=${encodeURIComponent(chIds)}&count=${count}&type=${qType}&diff=${qDiff}&src=${qSrc}`;
+        };
+    </script>
+</body>
+</html>

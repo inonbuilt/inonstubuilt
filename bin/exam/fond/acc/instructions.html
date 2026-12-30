@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA Foundation ACC Exam Instructions | Calcium Notes</title>
+    <link rel="icon" href="../../../../fevicol.png">
+    <link rel="stylesheet" href="./eacc.css">
+    <style>
+        .inst-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+        .inst-list { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: var(--muted); font-size: 14px; margin: 16px 0 24px; }
+        .mix-box { background: var(--c-sunken); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin-bottom: 20px; }
+        .mix-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; font-weight: 700; font-size: 14px; }
+        .mix-slider { width: 100%; accent-color: var(--accent); cursor: pointer; margin: 8px 0 14px; }
+        .preset-row { display: flex; flex-wrap: wrap; gap: 8px; }
+        .preset-btn { background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); min-height: 44px; padding: 0 14px; font-size: 13px; font-weight: 600; font-family: var(--font); cursor: pointer; }
+        .preset-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+        .start-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <a id="back-link" href="./eacc.html" class="back-nav">&larr; Back to Accounting Hub</a>
+        <div class="portal-bar">
+            <span class="level-pill">CA Foundation &bull; Paper 1 (ACC)</span>
+            <span id="mode-badge" style="color: var(--muted); font-size: 13px; font-weight: 600;">Exam Instructions</span>
+        </div>
+        <h1 id="page-title">Accounting — 3D Booklet Instructions</h1>
+        <p class="page-lead" id="page-lead">Review the exam format and choose your ICAI Question Bank vs. AI Bank ratio.</p>
+
+        <div class="inst-card">
+            <h2 style="font-size: 18px; margin-bottom: 8px;">Exam Rules &amp; 3D Booklet</h2>
+            <ol class="inst-list" id="rules-list">
+                <li><strong>Mock Paper Pattern (100 Marks | 3 Hours):</strong> <strong>Q1 is Compulsory (20M)</strong>; attempt any <strong>4 of Q2–Q6 (20M each)</strong> across Theoretical Framework, Accounting Process, Final Accounts, NPO, Incomplete Records, Partnership &amp; Company Accounts.</li>
+                <li><strong>Note on Distribution:</strong> Paper structure and chapter mix are <strong>based on previous question papers</strong> for practice only. We do not guarantee the same pattern or marks split in future exams.</li>
+                <li><strong>3D Interactive Booklet:</strong> Flip pages using left/right arrows, keyboard keys, or by dragging the page edges.</li>
+                <li><strong>Suggested Answers:</strong> Click <strong>Finish &amp; Show Solutions</strong> on the final page to unlock solutions inside the booklet.</li>
+            </ol>
+
+            <div class="mix-box hidden" id="count-box">
+                <div class="mix-header">
+                    <span>Chapter Test Length</span>
+                    <span id="count-label" style="color: var(--accent-text);">8 Questions</span>
+                </div>
+                <div class="preset-row">
+                    <button type="button" class="preset-btn" onclick="setChapCount(5, this)">5 Questions</button>
+                    <button type="button" class="preset-btn active" onclick="setChapCount(8, this)">8 Questions</button>
+                    <button type="button" class="preset-btn" onclick="setChapCount(12, this)">12 Questions</button>
+                    <button type="button" class="preset-btn" onclick="setChapCount(0, this)">All Questions</button>
+                </div>
+            </div>
+
+            <div class="mix-box" id="mix-box">
+                <div class="mix-header">
+                    <span>Question Mix: <strong id="qb-pct-label" style="color: var(--accent-text);">70% ICAI Question Bank</strong></span>
+                    <span><strong id="ai-pct-label" style="color: var(--c-ok);">30% AI Bank</strong></span>
+                </div>
+                <input type="range" id="ai-slider" class="mix-slider" min="0" max="100" step="10" value="30">
+                <div class="preset-row">
+                    <button type="button" class="preset-btn" onclick="setAiPct(0, this)">100% ICAI QB</button>
+                    <button type="button" class="preset-btn active" onclick="setAiPct(30, this)">70% QB / 30% AI</button>
+                    <button type="button" class="preset-btn" onclick="setAiPct(50, this)">50% / 50%</button>
+                    <button type="button" class="preset-btn" onclick="setAiPct(100, this)">100% AI Bank</button>
+                </div>
+            </div>
+
+            <div class="start-row">
+                <span id="source-note" style="font-size: 13px; color: var(--muted); font-weight: 600;"></span>
+                <button type="button" class="note-btn active" onclick="launchExam()">Open 3D Booklet &rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const CH_NAMES = {
+            ch1: "Ch 1: Theoretical Framework",
+            ch2: "Ch 2: Accounting Process",
+            ch3: "Ch 3: Bank Reconciliation Statement",
+            ch4: "Ch 4: Inventories",
+            ch5: "Ch 5: Depreciation and Amortisation",
+            ch6: "Ch 6: Bills of Exchange and Promissory Notes",
+            ch7: "Ch 7: Final Accounts of Sole Proprietors",
+            ch8: "Ch 8: Financial Statements of NPOs",
+            ch9: "Ch 9: Accounts from Incomplete Records",
+            ch10: "Ch 10: Partnership and LLP Accounts",
+            ch11: "Ch 11: Company Accounts"
+        };
+
+        const params = new URLSearchParams(window.location.search);
+        const mode = params.get("mode") || "full";
+        const src = params.get("src") || "all";
+        let selectedChapCount = Number(params.get("count") || 8);
+
+        const badge = document.getElementById("mode-badge");
+        const rules = document.getElementById("rules-list");
+        const backLink = document.getElementById("back-link");
+
+        if (mode === "chapter") {
+            const chId = params.get("chapter") || "ch1";
+            const chLabel = CH_NAMES[chId] || chId.toUpperCase();
+            badge.textContent = `Chapter Test: ${chLabel}`;
+            document.getElementById("page-title").textContent = `${chLabel} — Test Instructions`;
+            document.getElementById("count-box").classList.remove("hidden");
+            backLink.href = "./chapgate.html?tab=chapters";
+            backLink.innerHTML = "&larr; Back to Chapter-Wise Tests";
+            rules.innerHTML = `
+                <li><strong>Chapter-Wise Test Series:</strong> All questions are drawn from <strong>${chLabel}</strong> (Study Material + RTP + AI Bank mix).</li>
+                <li><strong>Timer &amp; Pacing:</strong> Auto-scaled at ICAI's exam pace (~1.8 minutes per mark).</li>
+                <li><strong>3D Interactive Booklet:</strong> Flip pages with arrows, keyboard keys, or drag, and click <strong>Finish &amp; Show Solutions</strong> to view Suggested Answers.</li>
+            `;
+        } else if (mode === "custom") {
+            const chList = (params.get("chapters") || "").split(",").filter(Boolean);
+            const cnt = params.get("count") || "8";
+            const type = params.get("type") || "all";
+            const diff = params.get("diff") || "all";
+            badge.textContent = `Custom Test (${chList.length} Ch • ${cnt} Qs)`;
+            document.getElementById("page-title").textContent = "Custom Accounting Test — Instructions";
+            backLink.href = "./customexam.html";
+            backLink.innerHTML = "&larr; Back to Custom Builder";
+            rules.innerHTML = `
+                <li><strong>Custom Selection:</strong> ${chList.length} chapter(s) &bull; Up to <strong>${cnt} questions</strong> &bull; Type: <strong>${type.toUpperCase()}</strong> &bull; Difficulty: <strong>${diff.toUpperCase()}</strong>.</li>
+                <li><strong>Timer &amp; Pacing:</strong> Auto-scaled at ICAI's exam pace (~1.8 minutes per mark).</li>
+                <li><strong>3D Interactive Booklet:</strong> Click <strong>Finish &amp; Show Solutions</strong> on the final page to unlock Suggested Answers.</li>
+            `;
+            if (src === "qb" || src === "sm" || src === "rtp") {
+                document.getElementById("mix-box").classList.add("hidden");
+                const lbl = src === "sm" ? "ICAI Study Material Only" : src === "rtp" ? "ICAI RTP Only" : "ICAI Study Material + RTP Only";
+                document.getElementById("source-note").textContent = `Source filter locked to: ${lbl}`;
+            }
+        } else if (mode === "term") {
+            const term = params.get("term") || "";
+            badge.textContent = `RTP Term: ${term.toUpperCase()}`;
+            backLink.href = "./chapgate.html?tab=rtps";
+            backLink.innerHTML = "&larr; Back to RTP Archive";
+        } else {
+            badge.textContent = "100-Mark Full Mock (3 Hours)";
+        }
+
+        const slider = document.getElementById("ai-slider");
+        function updateLabels(aiPct) {
+            document.getElementById("qb-pct-label").textContent = `${100 - aiPct}% ICAI Question Bank`;
+            document.getElementById("ai-pct-label").textContent = `${aiPct}% AI Bank`;
+        }
+        window.setAiPct = function (val, btn) {
+            slider.value = val;
+            updateLabels(val);
+            document.querySelectorAll("#mix-box .preset-btn").forEach(b => b.classList.remove("active"));
+            if (btn) btn.classList.add("active");
+        };
+        window.setChapCount = function (val, btn) {
+            selectedChapCount = val;
+            document.getElementById("count-label").textContent = val === 0 ? "All Available Questions" : `${val} Questions`;
+            document.querySelectorAll("#count-box .preset-btn").forEach(b => b.classList.remove("active"));
+            if (btn) btn.classList.add("active");
+        };
+        slider.addEventListener("input", () => {
+            updateLabels(Number(slider.value));
+            document.querySelectorAll("#mix-box .preset-btn").forEach(b => b.classList.remove("active"));
+        });
+        window.launchExam = function () {
+            if (mode === "chapter") {
+                params.set("count", String(selectedChapCount));
+            }
+            if (mode === "custom" && (src === "qb" || src === "sm" || src === "rtp")) {
+                params.set("aiPct", "0");
+            } else {
+                params.set("aiPct", slider.value);
+            }
+            window.location.href = `./pacc.html?${params.toString()}`;
+        };
+    </script>
+</body>
+</html>

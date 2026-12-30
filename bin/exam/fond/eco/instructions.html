@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA Foundation ECO Exam Instructions | Calcium Notes</title>
+    <link rel="icon" href="../../../../fevicol.png">
+    <link rel="stylesheet" href="./eeco.css">
+    <style>
+        .inst-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+        .inst-list { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: var(--muted); font-size: 14px; margin: 16px 0 24px; }
+        .mix-box { background: var(--c-sunken); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin-bottom: 24px; }
+        .mix-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; font-weight: 700; font-size: 14px; }
+        .mix-slider { width: 100%; accent-color: var(--accent); cursor: pointer; margin: 8px 0 14px; }
+        .preset-row { display: flex; flex-wrap: wrap; gap: 8px; }
+        .preset-btn { background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); min-height: 40px; padding: 0 14px; font-size: 13px; font-weight: 600; cursor: pointer; }
+        .preset-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+        .start-row { display: flex; justify-content: flex-end; gap: 12px; flex-wrap: wrap; }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <a href="./eeco.html" class="back-nav">&larr; Back to Business Economics Hub</a>
+        <div class="portal-bar">
+            <span class="level-pill">CA Foundation &bull; Paper 4 (ECO)</span>
+            <span id="mode-badge" style="color: var(--muted); font-size: 13px; font-weight: 600;">Exam Instructions</span>
+        </div>
+        <h1>Business Economics — Instructions</h1>
+        <p class="page-lead">Review the marking rules and choose your Question Bank vs. AI Twist &amp; Turn Bank ratio.</p>
+
+        <div class="inst-card">
+            <h2 style="font-size: 18px; margin-bottom: 8px;">Exam Rules &amp; Pattern</h2>
+            <ol class="inst-list">
+                <li><strong>Marking Scheme:</strong> +1 mark for each correct answer; <strong>-0.25 mark</strong> negative marking for each wrong answer.</li>
+                <li><strong>Timer &amp; Auto-Save:</strong> Real-time countdown timer with automatic local progress saving.</li>
+                <li><strong>Instant Review:</strong> Submit anytime to filter Correct, Wrong, and Unattempted MCQs with detailed explanations.</li>
+                <li><strong>Note on Distribution:</strong> Chapter mix across the 10 Business Economics chapters is <strong>based on previous question papers</strong> for practice only. We do not guarantee the same pattern or marks split in future exams.</li>
+            </ol>
+
+            <div class="mix-box">
+                <div class="mix-header">
+                    <span>Question Mix: <strong id="qb-pct-label" style="color: var(--accent-text);">70% ICAI Question Bank</strong></span>
+                    <span><strong id="ai-pct-label" style="color: var(--c-ok);">30% AI Bank</strong></span>
+                </div>
+                <input type="range" id="ai-slider" class="mix-slider" min="0" max="100" step="10" value="30">
+                <div class="preset-row">
+                    <button type="button" class="preset-btn" onclick="setAiPct(0, this)">100% ICAI QB</button>
+                    <button type="button" class="preset-btn active" onclick="setAiPct(30, this)">70% QB / 30% AI</button>
+                    <button type="button" class="preset-btn" onclick="setAiPct(50, this)">50% / 50%</button>
+                    <button type="button" class="preset-btn" onclick="setAiPct(100, this)">100% AI Bank</button>
+                </div>
+            </div>
+
+            <div class="start-row">
+                <button type="button" class="note-btn active" onclick="launchExam()">Start Exam &rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const mode = params.get("mode") || "full";
+        const modeNames = { full: "100-Mark Full Mock (2 Hours)", chapter: "Chapter-Wise Test", custom: "Custom Multi-Chapter Exam", rtp: "ICAI RTP Practice Bank" };
+        document.getElementById("mode-badge").textContent = modeNames[mode] || "Exam Mode";
+
+        const slider = document.getElementById("ai-slider");
+        function updateLabels(aiPct) {
+            document.getElementById("qb-pct-label").textContent = `${100 - aiPct}% ICAI Question Bank`;
+            document.getElementById("ai-pct-label").textContent = `${aiPct}% AI Bank`;
+        }
+        window.setAiPct = function (val, btn) {
+            slider.value = val;
+            updateLabels(val);
+            document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+            if (btn) btn.classList.add("active");
+        };
+        slider.addEventListener("input", () => {
+            updateLabels(Number(slider.value));
+            document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+        });
+        window.launchExam = function () {
+            params.set("aiPct", slider.value);
+            window.location.href = `./peco.html?${params.toString()}`;
+        };
+    </script>
+</body>
+</html>

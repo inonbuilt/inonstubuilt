@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA Foundation ACC Chapter-Wise &amp; RTP Tests | Calcium Notes</title>
+    <link rel="icon" href="../../../../fevicol.png">
+    <link rel="stylesheet" href="./eacc.css">
+    <style>
+        .tab-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+        .tab-btn {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            min-height: 44px;
+            padding: 0 18px;
+            font-size: 14px;
+            font-weight: 700;
+            font-family: var(--font);
+            cursor: pointer;
+            transition: border-color 0.15s ease, background 0.15s ease;
+        }
+        .tab-btn:hover { border-color: var(--border-strong); }
+        .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+        .chapters-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+        .chap-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 16px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 12px;
+            transition: transform 0.15s ease, border-color 0.15s ease;
+        }
+        .chap-card:hover { transform: translateY(-2px); border-color: var(--border-strong); }
+        .chap-meta { font-size: 12px; font-weight: 700; color: var(--accent-text); text-transform: uppercase; letter-spacing: 0.03em; }
+        .chap-title { font-size: 16px; font-weight: 700; color: var(--text); line-height: 1.4; margin-top: 4px; }
+        .chap-sub { font-size: 12px; color: var(--muted); margin-top: 4px; font-weight: 600; }
+        .chap-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; border-top: 1px solid var(--border); }
+        .chap-count { font-size: 13px; color: var(--muted); font-weight: 600; }
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <a href="./eacc.html" class="back-nav">&larr; Back to Accounting Hub</a>
+        <div class="portal-bar">
+            <span class="level-pill">CA Foundation &bull; Paper 1 (ACC)</span>
+            <span id="pool-badge" style="color: var(--muted); font-size: 13px; font-weight: 600;">All 11 Chapters &bull; 9 RTP Terms</span>
+        </div>
+        <h1 id="page-title">Accounting — Chapter-Wise Test Series</h1>
+        <p class="page-lead" id="page-lead">Select any chapter to launch a timed 3D booklet test with official ICAI Study Material, RTP, and AI Bank questions.</p>
+
+        <div class="tab-bar">
+            <button type="button" class="tab-btn active" id="tab-chapters" onclick="switchTab('chapters')">Chapters (11)</button>
+            <button type="button" class="tab-btn" id="tab-rtps" onclick="switchTab('rtps')">ICAI RTP Terms (9)</button>
+            <a href="./customexam.html" class="tab-btn" style="display:inline-flex; align-items:center; text-decoration:none;">Custom Builder &rarr;</a>
+        </div>
+
+        <div id="chapters-root" class="chapters-grid"></div>
+        <div id="rtps-root" class="chapters-grid hidden"></div>
+    </div>
+
+    <script src="./accquestionbank.js"></script>
+    <script src="./accaibank.js"></script>
+    <script>
+        (function () {
+            const ACC_CHAPTERS = [
+                { id: "ch1", num: 1, name: "Theoretical Framework", tag: "Q1 Core • Theory" },
+                { id: "ch2", num: 2, name: "Accounting Process", tag: "Journal, Ledger, Rectification" },
+                { id: "ch3", num: 3, name: "Bank Reconciliation Statement", tag: "Tables & Statements" },
+                { id: "ch4", num: 4, name: "Inventories", tag: "Valuation Tables" },
+                { id: "ch5", num: 5, name: "Depreciation and Amortisation", tag: "Ledger & Schedules" },
+                { id: "ch6", num: 6, name: "Bills of Exchange and Promissory Notes", tag: "Journal Entries" },
+                { id: "ch7", num: 7, name: "Final Accounts of Sole Proprietors", tag: "Trial Balance & Balance Sheet" },
+                { id: "ch8", num: 8, name: "Financial Statements of NPOs", tag: "R&P, I&E & Balance Sheet" },
+                { id: "ch9", num: 9, name: "Accounts from Incomplete Records", tag: "Single Entry & Tables" },
+                { id: "ch10", num: 10, name: "Partnership and LLP Accounts", tag: "Tables & Accounts" },
+                { id: "ch11", num: 11, name: "Company Accounts", tag: "Journals & Shares" }
+            ];
+
+            const RTP_TERMS = [
+                { id: "jan2027", name: "January 2027 RTP" },
+                { id: "sep2026", name: "September 2026 RTP" },
+                { id: "may2026", name: "May 2026 RTP" },
+                { id: "jan2026", name: "January 2026 RTP" },
+                { id: "sep2025", name: "September 2025 RTP" },
+                { id: "may2025", name: "May 2025 RTP" },
+                { id: "jan2025", name: "January 2025 RTP" },
+                { id: "sep2024", name: "September 2024 RTP" },
+                { id: "may2024", name: "May 2024 RTP" }
+            ];
+
+            const qb = typeof descriptiveQuestions !== "undefined" ? descriptiveQuestions : [];
+            const ai = typeof accAiBank !== "undefined" ? accAiBank : [];
+            const chRoot = document.getElementById("chapters-root");
+            const rtpRoot = document.getElementById("rtps-root");
+
+            document.getElementById("pool-badge").textContent = `${qb.length} ICAI QB + ${ai.length} AI = ${qb.length + ai.length} Questions`;
+
+            ACC_CHAPTERS.forEach(ch => {
+                const pfx = `Ch ${ch.num}:`;
+                const qbItems = qb.filter(q => q.chapter_name && q.chapter_name.startsWith(pfx));
+                const smCount = qbItems.filter(q => q.question_id && q.question_id.includes("_SM_")).length;
+                const rtpCount = qbItems.length - smCount;
+                const aiCount = ai.filter(q => q.chapter_name && q.chapter_name.startsWith(pfx)).length;
+                const total = qbItems.length + aiCount;
+
+                const card = document.createElement("div");
+                card.className = "chap-card";
+                card.innerHTML = `
+                    <div>
+                        <div class="chap-meta">Chapter ${ch.num} &bull; ${ch.tag}</div>
+                        <div class="chap-title">${ch.name}</div>
+                        <div class="chap-sub">${smCount} SM &bull; ${rtpCount} RTP &bull; ${aiCount} AI</div>
+                    </div>
+                    <div class="chap-footer">
+                        <span class="chap-count">${total} Questions</span>
+                        <a href="./instructions.html?mode=chapter&chapter=${encodeURIComponent(ch.id)}" class="note-btn active">Start Test</a>
+                    </div>
+                `;
+                chRoot.appendChild(card);
+            });
+
+            RTP_TERMS.forEach(t => {
+                const pfx = `ACC_${t.id.toUpperCase()}_`;
+                const cnt = qb.filter(q => q.question_id && q.question_id.startsWith(pfx)).length;
+                if (!cnt) return;
+                const card = document.createElement("div");
+                card.className = "chap-card";
+                card.innerHTML = `
+                    <div>
+                        <div class="chap-meta">Paper 1 &bull; ICAI RTP</div>
+                        <div class="chap-title">${t.name}</div>
+                        <div class="chap-sub">Official Revision Test Paper</div>
+                    </div>
+                    <div class="chap-footer">
+                        <span class="chap-count">${cnt} Questions</span>
+                        <a href="./instructions.html?mode=term&term=${encodeURIComponent(t.id)}" class="note-btn active">Start Test</a>
+                    </div>
+                `;
+                rtpRoot.appendChild(card);
+            });
+
+            window.switchTab = function (tab) {
+                const isRtp = tab === "rtps";
+                chRoot.classList.toggle("hidden", isRtp);
+                rtpRoot.classList.toggle("hidden", !isRtp);
+                document.getElementById("tab-chapters").classList.toggle("active", !isRtp);
+                document.getElementById("tab-rtps").classList.toggle("active", isRtp);
+                document.getElementById("page-title").textContent = isRtp
+                    ? "Accounting — Attempt-Wise RTPs"
+                    : "Accounting — Chapter-Wise Test Series";
+                document.getElementById("page-lead").textContent = isRtp
+                    ? "Select an ICAI Revision Test Paper (May 2024 – Jan 2027) to practice with live timer and Suggested Answers."
+                    : "Select any chapter to launch a timed 3D booklet test with official ICAI Study Material, RTP, and AI Bank questions.";
+            };
+
+            const params = new URLSearchParams(window.location.search);
+            if (params.get("tab") === "rtps") switchTab("rtps");
+        })();
+    </script>
+</body>
+</html>

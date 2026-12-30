@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA Foundation QA Custom Exam Builder | Calcium Notes</title>
+    <meta name="title" content="CA Foundation QA Custom Exam Builder | Calcium Notes">
+    <meta name="description" content="Build a custom CA Foundation Paper 3 Quantitative Aptitude MCQ test from any combination of Business Maths, Logical Reasoning, and Statistics chapters with configurable question count and marking.">
+    <meta name="keywords" content="CA Foundation QA custom exam builder, custom MCQ test generator, Maths LR Stats custom test, CA Foundation practice test, Calcium Notes">
+    <meta name="author" content="Calcium Notes">
+    <link rel="canonical" href="https://www.calciumnotes.com/bin/exam/fond/qa/customexam.html">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://www.calciumnotes.com/sitemap.xml">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta property="og:title" content="CA Foundation QA Custom Exam Builder | Calcium Notes">
+    <meta property="og:description" content="Build a custom CA Foundation Paper 3 Quantitative Aptitude MCQ test from any combination of Business Maths, Logical Reasoning, and Statistics chapters with configurable question count and marking.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.calciumnotes.com/bin/exam/fond/qa/customexam.html">
+    <meta property="og:site_name" content="Calcium Notes">
+    <meta property="og:image" content="https://www.calciumnotes.com/og-image.png">
+    <meta property="og:locale" content="en_IN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@Calciumnotes">
+    <meta name="twitter:creator" content="@Calciumnotes">
+    <meta name="twitter:url" content="https://www.calciumnotes.com/bin/exam/fond/qa/customexam.html">
+    <meta name="twitter:title" content="CA Foundation QA Custom Exam Builder | Calcium Notes">
+    <meta name="twitter:description" content="Build a custom CA Foundation Paper 3 Quantitative Aptitude MCQ test from any combination of Business Maths, Logical Reasoning, and Statistics chapters with configurable question count and marking.">
+    <meta name="twitter:image" content="https://www.calciumnotes.com/og-image.png">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="apple-touch-icon" href="../../../../fevicol.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Course",
+      "name": "CA Foundation QA Custom Exam Builder",
+      "description": "Build a custom CA Foundation Paper 3 Quantitative Aptitude MCQ test from any combination of Business Maths, Logical Reasoning, and Statistics chapters with configurable question count and marking.",
+      "url": "https://www.calciumnotes.com/bin/exam/fond/qa/customexam.html",
+      "isAccessibleForFree": true,
+      "provider": {
+        "@type": "Organization",
+        "name": "Calcium Notes",
+        "sameAs": "https://www.calciumnotes.com"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "CA Foundation Students"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.calciumnotes.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CA Exam Portal",
+          "item": "https://www.calciumnotes.com/bin/exam/examcover.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Quantitative Aptitude (QA)",
+          "item": "https://www.calciumnotes.com/bin/exam/fond/qa/eqa.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Custom Exam Builder",
+          "item": "https://www.calciumnotes.com/bin/exam/fond/qa/customexam.html"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <link rel="icon" href="../../../../fevicol.png">
+    <link rel="stylesheet" href="./eqa.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YYJ8R39EXM"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-YYJ8R39EXM');
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7657462226177124" crossorigin="anonymous"></script>
+
+    <style>
+        .builder-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 24px;
+        }
+        .controls-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+        .control-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .control-group label {
+            font-size: 13px;
+            color: var(--text);
+            font-weight: 600;
+        }
+        .control-group select,
+        .control-group input[type="number"] {
+            background: var(--c-sunken);
+            color: var(--text);
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius);
+            min-height: 44px;
+            padding: 8px 12px;
+            font-size: 14px;
+            font-family: var(--font);
+        }
+        .quick-btns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+        .quick-btn {
+            background: var(--c-sunken);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            min-height: 40px;
+            padding: 0 14px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .quick-btn:hover {
+            border-color: var(--border-strong);
+        }
+        .chap-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 8px;
+        }
+        .chap-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-height: 44px;
+            background: var(--c-sunken);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 8px 12px;
+            cursor: pointer;
+            font-size: 14px;
+            color: var(--text);
+        }
+        .chap-item.disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        .chap-item input {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--accent);
+            flex-shrink: 0;
+        }
+        .launch-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 24px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <a href="./eqa.html" class="back-nav">&larr; Back to Quantitative Aptitude Hub</a>
+
+        <div class="portal-bar">
+            <span class="level-pill">CA Foundation &bull; Paper 3 (QA)</span>
+            <span style="color: var(--muted); font-size: 13px; font-weight: 600;">Custom Exam Builder</span>
+        </div>
+
+        <h1>QA Custom Exam Builder</h1>
+        <p class="page-lead">Select chapters, configure question count, and choose your marking mode.</p>
+
+        <div class="builder-card">
+            <div class="controls-row">
+                <div class="control-group">
+                    <label for="q-count">Number of MCQs (10 – 100)</label>
+                    <input type="number" id="q-count" min="10" max="100" value="50">
+                </div>
+                <div class="control-group">
+                    <label for="neg-mark">Marking Scheme</label>
+                    <select id="neg-mark">
+                        <option value="1" selected>ICAI Standard (+1 / -0.25)</option>
+                        <option value="0">Practice Mode (+1 / 0)</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="include-rtp">Question Sources</label>
+                    <select id="include-rtp">
+                        <option value="1" selected>Study Material + RTPs (2024–2027)</option>
+                        <option value="0">Study Material Only</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="quick-btns">
+                <button type="button" class="quick-btn" onclick="selectGroup('all')">Select All</button>
+                <button type="button" class="quick-btn" onclick="selectGroup('none')">Clear All</button>
+                <button type="button" class="quick-btn" onclick="selectGroup('Business Mathematics')">Business Maths Only</button>
+                <button type="button" class="quick-btn" onclick="selectGroup('Logical Reasoning')">Logical Reasoning Only</button>
+                <button type="button" class="quick-btn" onclick="selectGroup('Statistics')">Statistics Only</button>
+            </div>
+
+            <div id="chap-list" class="chap-list"></div>
+
+            <div class="launch-bar">
+                <div id="pool-info" style="color: var(--muted); font-size: 14px; font-weight: 600;"></div>
+                <button type="button" class="note-btn active" onclick="startCustomExam()">Start Custom Exam &rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./qaquestions.js"></script>
+    <script>
+        const chapters = window.QA_CHAPTERS || [];
+        const listEl = document.getElementById("chap-list");
+
+        chapters.forEach(ch => {
+            const label = document.createElement("label");
+            label.className = "chap-item" + (ch.count === 0 ? " disabled" : "");
+            label.innerHTML = `
+                <input type="checkbox" value="${ch.id}" data-sec="${ch.section}" data-count="${ch.count}" ${ch.count > 0 ? "checked" : "disabled"}>
+                <span><strong>Ch ${ch.num}:</strong> ${ch.name} <small style="color: var(--muted);">(${ch.count})</small></span>
+            `;
+            listEl.appendChild(label);
+        });
+
+        function updatePoolInfo() {
+            const checked = Array.from(listEl.querySelectorAll("input:checked"));
+            const totalAvail = checked.reduce((s, el) => s + Number(el.dataset.count || 0), 0);
+            document.getElementById("pool-info").textContent = `${checked.length} chapters selected • ${totalAvail} Study Material MCQs available`;
+        }
+
+        function selectGroup(grp) {
+            listEl.querySelectorAll("input:not(:disabled)").forEach(cb => {
+                if (grp === "all") cb.checked = true;
+                else if (grp === "none") cb.checked = false;
+                else cb.checked = (cb.dataset.sec === grp);
+            });
+            updatePoolInfo();
+        }
+
+        listEl.addEventListener("change", updatePoolInfo);
+        updatePoolInfo();
+
+        function startCustomExam() {
+            const checked = Array.from(listEl.querySelectorAll("input:checked")).map(el => el.value);
+            if (!checked.length) {
+                alert("Please select at least one chapter.");
+                return;
+            }
+            const count = Math.max(10, Math.min(100, Number(document.getElementById("q-count").value) || 50));
+            const neg = document.getElementById("neg-mark").value;
+            const rtp = document.getElementById("include-rtp").value;
+            window.location.href = `./instructions.html?mode=custom&chapters=${encodeURIComponent(checked.join(","))}&count=${count}&neg=${neg}&rtp=${rtp}`;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA Foundation ECO Interactive Mock Exam | Calcium Notes</title>
+    <link rel="icon" href="../../../../fevicol.png">
+    <link rel="stylesheet" href="./peco.css">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YYJ8R39EXM"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-YYJ8R39EXM');
+    </script>
+</head>
+<body>
+    <header class="exam-topbar">
+        <div class="topbar-left">
+            <a href="./eeco.html" class="back-pill">&larr; Exit</a>
+            <div>
+                <div id="exam-title" class="exam-title">CA Foundation — Business Economics</div>
+                <div id="exam-subtitle" class="exam-subtitle">Loading...</div>
+            </div>
+        </div>
+        <div class="topbar-right">
+            <div id="timer-box" class="timer-box">02:00:00</div>
+            <button id="submit-btn" class="submit-btn" onclick="submitExam()">Submit Exam</button>
+        </div>
+    </header>
+
+    <main class="exam-layout">
+        <section class="question-pane">
+            <div id="result-banner" class="result-banner" style="display:none;"></div>
+            <div id="filter-bar" class="filter-bar" style="display:none;">
+                <button class="filter-btn active" onclick="setReviewFilter('all', this)">All</button>
+                <button class="filter-btn" onclick="setReviewFilter('correct', this)">Correct</button>
+                <button class="filter-btn" onclick="setReviewFilter('wrong', this)">Wrong</button>
+                <button class="filter-btn" onclick="setReviewFilter('unattempted', this)">Unattempted</button>
+            </div>
+            <div id="question-card" class="question-card"></div>
+            <div class="q-nav-row">
+                <button id="prev-q-btn" class="nav-action-btn" onclick="moveQuestion(-1)">&larr; Previous</button>
+                <div style="display:flex; gap:10px;">
+                    <button id="flag-btn" class="nav-action-btn secondary" onclick="toggleFlag()">&#9873; Flag</button>
+                    <button id="clear-btn" class="nav-action-btn secondary" onclick="clearAnswer()">Clear</button>
+                </div>
+                <button id="next-q-btn" class="nav-action-btn primary" onclick="moveQuestion(1)">Next &rarr;</button>
+            </div>
+        </section>
+
+        <aside class="palette-pane">
+            <div class="palette-header">
+                <h3>Question Palette</h3>
+                <div id="stats-line" class="stats-line">0 / 0 Answered</div>
+            </div>
+            <div class="palette-legend">
+                <span><i class="dot ans"></i> Answered</span>
+                <span><i class="dot flag"></i> Flagged</span>
+                <span><i class="dot cur"></i> Current</span>
+            </div>
+            <div id="palette-grid" class="palette-grid"></div>
+        </aside>
+    </main>
+
+    <script src="./ecoquestionbank.js"></script>
+    <script src="./ecoaibank.js"></script>
+    <script src="./peco.js"></script>
+</body>
+</html>

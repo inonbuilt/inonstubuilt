@@ -1,0 +1,343 @@
+// CA Foundation Paper 4 (Business Economics) Interactive Exam Engine
+(function () {
+    const params = new URLSearchParams(window.location.search);
+    const mode = params.get("mode") || "full";
+    const negEnabled = params.get("neg") !== "0";
+    const aiPct = Math.max(0, Math.min(100, params.has("aiPct") ? Number(params.get("aiPct")) : 30));
+
+    function pickByRatio(pool, targetCount) {
+        const aiPool = shuffle(pool.filter(q => (q.source || "").includes("AI Bank")));
+        const qbPool = shuffle(pool.filter(q => !(q.source || "").includes("AI Bank")));
+        const wantAi = Math.min(aiPool.length, Math.round(targetCount * aiPct / 100));
+        const wantQb = Math.min(qbPool.length, targetCount - wantAi);
+        let picked = aiPool.slice(0, wantAi).concat(qbPool.slice(0, wantQb));
+        if (picked.length < targetCount) {
+            const used = new Set(picked.map(q => q.id));
+            const rem = shuffle(pool.filter(q => !used.has(q.id)));
+            picked = picked.concat(rem.slice(0, targetCount - picked.length));
+        }
+        return shuffle(picked);
+    }
+    const mainMcq = (typeof mcqData !== "undefined" && Array.isArray(mcqData))
+        ? mcqData
+        : (window.ECO_QUESTIONS || []);
+    const aiMcq = (typeof ecoAiBank !== "undefined" && Array.isArray(ecoAiBank)) ? ecoAiBank : [];
+    const allQs = mainMcq.concat(aiMcq).map(item => ({
+        id: item.id || item.question_id,
+        chapter: item.chapter,
+        chapterNum: item.chapterNum !== undefined ? item.chapterNum : item.chapter_num,
+        chapterName: item.chapterName || item.chapter_name,
+        section: item.section,
+        source: item.source,
+        q: item.q || item.question,
+        options: item.options || [],
+        ans: item.ans !== undefined ? item.ans : item.answer,
+        explanation: item.explanation || "",
+        difficulty: item.difficulty || "medium"
+    }));
+    const chapters = window.ECO_CHAPTERS || Array.from(
+        allQs.reduce((map, q) => {
+            if (q.chapter && q.chapter !== "rtp" && !map.has(q.chapter)) {
+                map.set(q.chapter, { id: q.chapter, num: q.chapterNum, name: q.chapterName, section: q.section });
+            }
+            return map;
+        }, new Map()).values()
+    );
+
+    const storageKey = "calcium_eco_exam_v1_" + window.location.search;
+    let questions = [];
+    let answers = {};
+    let flags = {};
+    let currentIdx = 0;
+    let remainingSec = 0;
+    let submitted = false;
+    let reviewFilter = "all";
+    let timerHandle = null;
+
+    function shuffle(arr) {
+        const a = arr.slice();
+        for (let i = a.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [a[i], a[j]] = [a[j], a[i]];
+        }
+        return a;
+    }
+
+    const ECO_CHAPTER_DEFS = [
+        { id: "ch1", num: 1, name: "Nature and Scope of Business Economics", smUnits: ["eco_1", "eco_2"], aiCh: ["eco_1"] },
+        { id: "ch2", num: 2, name: "Theory of Demand and Supply", smUnits: ["eco_3", "eco_4", "eco_5"], aiCh: ["eco_2"] },
+        { id: "ch3", num: 3, name: "Theory of Production and Cost", smUnits: ["eco_6", "eco_7"], aiCh: ["eco_3"] },
+        { id: "ch4", num: 4, name: "Price Determination in Different Markets", smUnits: ["eco_8", "eco_9", "eco_10"], aiCh: ["eco_4"] },
+        { id: "ch5", num: 5, name: "Business Cycles", smUnits: ["eco_13"], aiCh: ["eco_5"] },
+        { id: "ch6", num: 6, name: "Determination of National Income", smUnits: ["eco_11", "eco_12"], aiCh: ["eco_6"] },
+        { id: "ch7", num: 7, name: "Public Finance", smUnits: ["eco_14", "eco_15", "eco_16", "eco_17"], aiCh: ["eco_7"] },
+        { id: "ch8", num: 8, name: "Money Market", smUnits: ["eco_18", "eco_19", "eco_20"], aiCh: ["eco_8"] },
+        { id: "ch9", num: 9, name: "International Trade", smUnits: ["eco_21", "eco_22", "eco_23", "eco_24", "eco_25"], aiCh: ["eco_9"] },
+        { id: "ch10", num: 10, name: "Indian Economy", smUnits: ["eco_26"], aiCh: ["eco_10"] },
+        { id: "practice", num: 11, name: "ICAI Full Book Practice Bank", smUnits: ["eco_27"], aiCh: [] }
+    ];
+
+    function matchesEcoChapter(q, def) {
+        if (!def) return false;
+        const isAi = (q.source || "").includes("AI Bank");
+        return isAi ? def.aiCh.includes(q.chapter) : def.smUnits.includes(q.chapter);
+    }
+
+    function buildQuestionSet() {
+        if (mode === "chapter") {
+            const cid = params.get("chapter");
+            const def = ECO_CHAPTER_DEFS.find(c => c.id === cid);
+            const pool = def
+                ? allQs.filter(q => matchesEcoChapter(q, def))
+                : allQs.filter(q => q.chapter === cid);
+            questions = pickByRatio(pool, Math.min(40, pool.length));
+            remainingSec = Math.max(10, questions.length) * 72;
+            document.getElementById("exam-title").textContent = def ? `Ch ${def.num}: ${def.name}` : "Chapter Test";
+            document.getElementById("exam-subtitle").textContent = `${questions.length} MCQs • +1 / -0.25 • ${100 - aiPct}% QB / ${aiPct}% AI`;
+        } else if (mode === "rtp") {
+            const pool = shuffle(allQs.filter(q => q.chapter === "rtp"));
+            questions = pool.slice(0, Math.min(60, pool.length));
+            remainingSec = questions.length * 72;
+            document.getElementById("exam-title").textContent = "ICAI RTP Practice Bank (2024–2027)";
+            document.getElementById("exam-subtitle").textContent = `${questions.length} Official RTP MCQs • +1 / -0.25 Marking`;
+        } else if (mode === "custom") {
+            const chIds = (params.get("chapters") || "").split(",").filter(Boolean);
+            const defs = ECO_CHAPTER_DEFS.filter(d => chIds.includes(d.id));
+            const count = Math.max(10, Math.min(100, Number(params.get("count")) || 50));
+            const includeRtp = params.get("rtp") !== "0";
+            const pool = allQs.filter(q =>
+                defs.some(d => matchesEcoChapter(q, d)) ||
+                chIds.includes(q.chapter) ||
+                (includeRtp && q.chapter === "rtp")
+            );
+            questions = pickByRatio(pool, Math.min(count, pool.length));
+            remainingSec = questions.length * 72;
+            document.getElementById("exam-title").textContent = "Custom ECO Mock Exam";
+            document.getElementById("exam-subtitle").textContent = `${questions.length} MCQs • ${negEnabled ? "+1 / -0.25" : "+1 / 0 (Practice)"} • ${100 - aiPct}% QB / ${aiPct}% AI`;
+        } else {
+            // Full 100-Mark Paper 4 distribution based on previous question papers (not guaranteed for future exams)
+            const ECO_QUOTAS = {
+                ch1: 5, ch2: 10, ch3: 10, ch4: 15, ch5: 5,
+                ch6: 15, ch7: 10, ch8: 10, ch9: 10, ch10: 10
+            };
+            const used = new Set();
+            let picked = [];
+            ECO_CHAPTER_DEFS.forEach(def => {
+                const target = ECO_QUOTAS[def.id] || 0;
+                if (!target) return;
+                const pool = allQs.filter(q => matchesEcoChapter(q, def) && !used.has(q.id));
+                const chosen = pickByRatio(pool, Math.min(target, pool.length));
+                chosen.forEach(q => used.add(q.id));
+                picked = picked.concat(chosen);
+            });
+            if (picked.length < 100) {
+                const extraPool = allQs.filter(q => !used.has(q.id));
+                const extra = pickByRatio(extraPool, Math.min(100 - picked.length, extraPool.length));
+                picked = picked.concat(extra);
+            }
+            questions = shuffle(picked);
+            remainingSec = 120 * 60;
+            document.getElementById("exam-title").textContent = "Paper 4: Business Economics (100-Mark Full Mock)";
+            document.getElementById("exam-subtitle").textContent = `${questions.length} MCQs • 2 Hours • ${100 - aiPct}% QB / ${aiPct}% AI • Mix based on previous question papers (not guaranteed)`;
+        }
+    }
+
+    function saveState() {
+        try {
+            localStorage.setItem(storageKey, JSON.stringify({
+                qIds: questions.map(q => q.id),
+                answers, flags, currentIdx, remainingSec, submitted
+            }));
+        } catch (e) {}
+    }
+
+    function loadStateIfValid() {
+        try {
+            const raw = localStorage.getItem(storageKey);
+            if (!raw) return false;
+            const data = JSON.parse(raw);
+            if (!Array.isArray(data.qIds) || !data.qIds.length) return false;
+            const byId = new Map(allQs.map(q => [q.id, q]));
+            const restored = data.qIds.map(id => byId.get(id)).filter(Boolean);
+            if (restored.length !== data.qIds.length) return false;
+            questions = restored;
+            answers = data.answers || {};
+            flags = data.flags || {};
+            currentIdx = Math.min(data.currentIdx || 0, questions.length - 1);
+            remainingSec = typeof data.remainingSec === "number" ? data.remainingSec : questions.length * 72;
+            submitted = !!data.submitted;
+            return true;
+        } catch (e) { return false; }
+    }
+
+    function formatTime(sec) {
+        const s = Math.max(0, Math.floor(sec));
+        return `${String(Math.floor(s / 3600)).padStart(2, "0")}:${String(Math.floor((s % 3600) / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+    }
+
+    function startTimer() {
+        const box = document.getElementById("timer-box");
+        box.textContent = formatTime(remainingSec);
+        if (submitted) return;
+        timerHandle = setInterval(() => {
+            remainingSec--;
+            box.textContent = formatTime(remainingSec);
+            if (remainingSec <= 300) box.classList.add("low");
+            if (remainingSec % 5 === 0) saveState();
+            if (remainingSec <= 0) { clearInterval(timerHandle); window.submitExam(true); }
+        }, 1000);
+    }
+
+    function getFilteredIndices() {
+        if (!submitted || reviewFilter === "all") return questions.map((_, i) => i);
+        return questions.map((q, i) => {
+            const u = answers[i];
+            if (reviewFilter === "correct" && u === q.ans) return i;
+            if (reviewFilter === "wrong" && u !== undefined && u !== q.ans) return i;
+            if (reviewFilter === "unattempted" && u === undefined) return i;
+            return -1;
+        }).filter(i => i !== -1);
+    }
+
+    function escapeHtml(str) {
+        return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function renderQuestion() {
+        const card = document.getElementById("question-card");
+        if (!questions.length) { card.innerHTML = `<p>No questions found for this selection.</p>`; return; }
+        const q = questions[currentIdx];
+        const userAns = answers[currentIdx];
+        const letters = ["A", "B", "C", "D"];
+
+        let optsHtml = q.options.map((opt, idx) => {
+            let cls = "option-btn";
+            if (!submitted) { if (userAns === idx) cls += " selected"; }
+            else {
+                if (idx === q.ans) cls += " correct";
+                else if (userAns === idx && userAns !== q.ans) cls += " wrong";
+            }
+            return `<button class="${cls}" ${submitted ? "disabled" : ""} onclick="selectOption(${idx})"><span class="opt-letter">(${letters[idx]})</span><span>${escapeHtml(opt)}</span></button>`;
+        }).join("");
+
+        let reviewNote = "";
+        if (submitted) {
+            const isCorrect = userAns === q.ans;
+            const statusText = userAns === undefined
+                ? `Unattempted • Correct Answer: (${letters[q.ans]})`
+                : (isCorrect ? `Correct (+1 mark)` : `Incorrect (${negEnabled ? "-0.25 mark" : "0 marks"}) • Correct Answer: (${letters[q.ans]})`);
+            reviewNote = `<div class="review-note">${statusText}</div>`;
+        }
+
+        card.innerHTML = `
+            <div class="q-header">
+                <span class="q-badge">Question ${currentIdx + 1} of ${questions.length} &bull; ${escapeHtml(q.section)}</span>
+                <span class="q-source">${escapeHtml(q.chapterName)} (${escapeHtml(q.source)})</span>
+            </div>
+            <div class="q-text">${escapeHtml(q.q)}</div>
+            <div class="options-list">${optsHtml}</div>
+            ${reviewNote}
+        `;
+
+        document.getElementById("prev-q-btn").disabled = currentIdx === 0;
+        document.getElementById("next-q-btn").disabled = currentIdx === questions.length - 1;
+        document.getElementById("flag-btn").textContent = flags[currentIdx] ? "Unflag" : "\u2691 Flag";
+        document.getElementById("flag-btn").style.display = submitted ? "none" : "inline-block";
+        document.getElementById("clear-btn").style.display = submitted ? "none" : "inline-block";
+        renderPalette();
+    }
+
+    function renderPalette() {
+        const grid = document.getElementById("palette-grid");
+        document.getElementById("stats-line").textContent = `${Object.keys(answers).length} / ${questions.length} Answered`;
+        grid.innerHTML = questions.map((q, i) => {
+            let cls = "pal-btn";
+            if (submitted) {
+                const u = answers[i];
+                if (u === q.ans) cls += " rev-correct";
+                else if (u !== undefined) cls += " rev-wrong";
+            } else {
+                if (flags[i]) cls += " flagged";
+                else if (answers[i] !== undefined) cls += " answered";
+            }
+            if (i === currentIdx) cls += " current";
+            return `<button class="${cls}" onclick="jumpTo(${i})">${i + 1}</button>`;
+        }).join("");
+    }
+
+    function renderResultBanner() {
+        let correct = 0, wrong = 0, unattempted = 0;
+        questions.forEach((q, i) => {
+            const u = answers[i];
+            if (u === undefined) unattempted++;
+            else if (u === q.ans) correct++;
+            else wrong++;
+        });
+        const penalty = negEnabled ? wrong * 0.25 : 0;
+        const score = Math.round((correct - penalty) * 100) / 100;
+        const pctNum = questions.length ? (score / questions.length) * 100 : 0;
+        const pct = pctNum.toFixed(1);
+        const passed = pctNum >= 50;
+
+        const banner = document.getElementById("result-banner");
+        banner.style.display = "block";
+        banner.innerHTML = `
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+                <div>
+                    <h2 style="font-size:20px; color:var(--text);">Exam Submitted</h2>
+                    <p style="font-size:13px; color:var(--muted); margin-top:4px;">Percentage: <strong style="color:${passed ? "var(--c-ok)" : "var(--c-bad)"};">${pct}% (${passed ? "Pass" : "Below 50%"})</strong></p>
+                </div>
+                <button class="submit-btn" onclick="retakeExam()">New Attempt</button>
+            </div>
+            <div class="result-grid">
+                <div class="stat-pill"><div class="val" style="color:${passed ? "var(--c-ok)" : "var(--c-bad)"};">${score} / ${questions.length}</div><div class="lbl">Net Score</div></div>
+                <div class="stat-pill"><div class="val" style="color:var(--c-ok);">${correct}</div><div class="lbl">Correct (+1)</div></div>
+                <div class="stat-pill"><div class="val" style="color:var(--c-bad);">${wrong}</div><div class="lbl">Wrong (${negEnabled ? "-0.25" : "0"})</div></div>
+                <div class="stat-pill"><div class="val" style="color:var(--muted);">${unattempted}</div><div class="lbl">Unattempted</div></div>
+            </div>
+        `;
+        document.getElementById("filter-bar").style.display = "flex";
+        document.getElementById("submit-btn").style.display = "none";
+    }
+
+    window.selectOption = (idx) => { if (!submitted) { answers[currentIdx] = idx; saveState(); renderQuestion(); } };
+    window.clearAnswer = () => { if (!submitted) { delete answers[currentIdx]; saveState(); renderQuestion(); } };
+    window.toggleFlag = () => { if (!submitted) { flags[currentIdx] ? delete flags[currentIdx] : flags[currentIdx] = true; saveState(); renderQuestion(); } };
+    window.jumpTo = (idx) => { currentIdx = idx; saveState(); renderQuestion(); };
+    window.moveQuestion = (delta) => {
+        const list = getFilteredIndices();
+        if (!list.length) return;
+        const pos = list.indexOf(currentIdx);
+        currentIdx = pos === -1 ? list[0] : list[Math.max(0, Math.min(list.length - 1, pos + delta))];
+        saveState();
+        renderQuestion();
+    };
+    window.setReviewFilter = (f, btn) => {
+        reviewFilter = f;
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        if (btn) btn.classList.add("active");
+        const list = getFilteredIndices();
+        if (list.length) currentIdx = list[0];
+        renderQuestion();
+    };
+    window.submitExam = (auto) => {
+        if (submitted) return;
+        if (!auto && !confirm("Submit your exam and view results?")) return;
+        submitted = true;
+        if (timerHandle) clearInterval(timerHandle);
+        saveState();
+        renderResultBanner();
+        renderQuestion();
+    };
+    window.retakeExam = () => { localStorage.removeItem(storageKey); window.location.reload(); };
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") window.moveQuestion(-1);
+        else if (e.key === "ArrowRight") window.moveQuestion(1);
+    });
+
+    if (!loadStateIfValid()) { buildQuestionSet(); saveState(); }
+    else { document.getElementById("exam-subtitle").textContent = `${questions.length} MCQs • ${negEnabled ? "+1 / -0.25" : "+1 / 0"}`; }
+    if (submitted) renderResultBanner();
+    renderQuestion();
+    startTimer();
+})();
