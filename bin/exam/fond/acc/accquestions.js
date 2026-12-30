@@ -59,10 +59,6 @@ const descriptiveQuestions = [
         future one.
       </li>
     </ul>
-
-    <p>
-      Theoretical Framework
-    </p>
   `,
 
     solution_html: `
@@ -91,10 +87,6 @@ const descriptiveQuestions = [
         (b) What is the difference between liability and contingent liability?
       </li>
     </ul>
-
-    <p>
-      Journal Entries
-    </p>
   `,
 
     solution_html: `
@@ -168,10 +160,6 @@ const descriptiveQuestions = [
         (v) Amount spent on renewal fee of patent rights.
       </li>
     </ul>
-
-    <p>
-      Subsidiary Books
-    </p>
   `,
 
     solution_html: `
@@ -210,8 +198,7 @@ const descriptiveQuestions = [
     <p>
       April 28: Purchased from Shree Handloom Industries, Karnal in cash 80
       Quilted Blankets @ ₹ 400 each 200 Printed Bed Sheets @ ₹ 180 per each Less:
-      Trade discount @ 10% Freight charged ₹ 200 Rectification of Errors
-    </p>
+      Trade discount @ 10% Freight charged ₹ 200</p>
   `,
 
     solution_html: `
@@ -233,7 +220,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       The following errors were identified in the books of Mr. Rajeev for the year
-      ended 31st March,2026. Pass the rectification entries using suspense A/c :
+      ended 31st March,2026. Pass the rectification entries using suspense A/c:
     </p>
 
     <ul>
@@ -273,10 +260,6 @@ const descriptiveQuestions = [
         amounting to 7,200 was not posted.
       </li>
     </ul>
-
-    <p>
-      Bank Reconciliation Statement
-    </p>
   `,
 
     solution_html: `
@@ -551,7 +534,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    In the books of M/s Sharma Engineering works Machinery Account Date Particulars Amount\` Date Particulars Amount₹ 1.4.2022 To Bank A/c (Machine A) 1,11,000 31.3.2023 By Depreciation A/c 18,000
+    In the books of M/s Sharma Engineering works Machinery Account Date Particulars Amount₹ Date Particulars Amount₹ 1.4.2022 To Bank A/c (Machine A) 1,11,000 31.3.2023 By Depreciation A/c 18,000
 
     <br><br>
 
@@ -584,10 +567,6 @@ const descriptiveQuestions = [
     <p>
       Prepare Bank Reconciliation Statement as on 31st March,2026.
     </p>
-
-    <p>
-      Valuation of Inventories
-    </p>
   `,
 
     solution_html: `
@@ -597,11 +576,11 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (in \`) CR.
+    (in ₹) CR.
 
     <br><br>
 
-    (in \`) 1/1/2026 Rohan Dr. 30,000
+    (in ₹) 1/1/2026 Rohan Dr. 30,000
 
     <br><br>
 
@@ -653,7 +632,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       From the following particulars ascertain the value of inventories as on 31st
-      March, 2026 :
+      March, 2026:
     </p>
 
     <p>
@@ -668,10 +647,6 @@ const descriptiveQuestions = [
     <p>
       Except the above mentioned transaction, gross profit earned during the year
       was 20 % on sales.
-    </p>
-
-    <p>
-      Depreciation and Amortisation
     </p>
   `,
 
@@ -741,16 +716,12 @@ const descriptiveQuestions = [
     <p>
       Prepare the Machinery Account for four years from 1st April 2022.
     </p>
-
-    <p>
-      Bills of Exchange
-    </p>
   `,
 
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    In the books of M/s Sharma Engineering works Machinery Account Date Particulars Amount\` Date Particulars Amount₹ 1.4.2022 To Bank A/c (Machine A) 1,11,000 31.3.2023 By Depreciation A/c 18,000
+    In the books of M/s Sharma Engineering works Machinery Account Date Particulars Amount₹ Date Particulars Amount₹ 1.4.2022 To Bank A/c (Machine A) 1,11,000 31.3.2023 By Depreciation A/c 18,000
 
     <br><br>
 
@@ -796,10 +767,6 @@ const descriptiveQuestions = [
     <p>
       Give the journal entries in the books of Priya.
     </p>
-
-    <p>
-      Preparation of Financial Statement of Sole Proprietors
-    </p>
   `,
 
     solution_html: `
@@ -809,11 +776,11 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (in \`) CR.
+    (in ₹) CR.
 
     <br><br>
 
-    (in \`) 1/1/2026 Rohan Dr. 30,000
+    (in ₹) 1/1/2026 Rohan Dr. 30,000
 
     <br><br>
 
@@ -911,10 +878,6 @@ const descriptiveQuestions = [
         April,2026. These goods were purchased by paying CGST and SGST @ 6% each.
       </li>
     </ul>
-
-    <p>
-      Financial Statements of Not for Profit Organizations
-    </p>
   `,
 
     solution_html: `
@@ -1068,7 +1031,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Note : No adjustment is required for the goods costing ₹3,000 destroyed by fire, as the event occurred on 7 April 2026, after the Balance Sheet date.
+    Note: No adjustment is required for the goods costing ₹3,000 destroyed by fire, as the event occurred on 7 April 2026, after the Balance Sheet date.
 
     <br><br>
 
@@ -1095,7 +1058,7 @@ const descriptiveQuestions = [
     <p>
       01.04.2025 ₹ 31.03.2026 ₹ Outstanding subscription 8,40,000 12,00,000
       Advance subscription 1,50,000 1,80,000 Outstanding salaries 90,000 1,08,000
-      Cash in Hand and at Bank 6,60,000 ?
+      Cash in Hand and at Bank 6,60,000?
     </p>
 
     <p>
@@ -1119,8 +1082,7 @@ const descriptiveQuestions = [
 
     <p>
       Sports Expenses: ₹ 3,00,000 Rent: ₹ 1,44,000 out of which ₹ 12,000
-      outstanding Misc. Expenses: ₹ 30,000 Accounts from Incomplete Records
-    </p>
+      outstanding Misc. Expenses: ₹ 30,000</p>
   `,
 
     solution_html: `
@@ -1218,7 +1180,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       Veda Enterprises maintain their books of accounts under single entry system.
-      The Balance-Sheet as on 31st March, 2025 was as follows :
+      The Balance-Sheet as on 31st March, 2025 was as follows:
     </p>
 
     <p>
@@ -1272,8 +1234,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Partnership Accounts Calculation of Goodwill
-    </p>
+      Partnership Accounts</p>
   `,
 
     solution_html: `
@@ -1362,10 +1323,6 @@ const descriptiveQuestions = [
     <p>
       You are required to show the working of goodwill and pass the required
       journal entry.
-    </p>
-
-    <p>
-      Death of Partner
     </p>
   `,
 
@@ -1464,10 +1421,6 @@ const descriptiveQuestions = [
       You are required to prepare Revaluation Account, Partners Capital Accounts
       and Balance Sheet as on 30thJune, 2026, along with necessary workings.
     </p>
-
-    <p>
-      Issue and Redemption of Shares
-    </p>
   `,
 
     solution_html: `
@@ -1553,9 +1506,7 @@ const descriptiveQuestions = [
       amount 3 months after final call along with call in arrears at 10% p.a. The
       company also paid interest on calls in advance @ 12% p.a. to Mr. Akhil after
       final call is received. Give the necessary journal entries in the books of
-      the company to record these transactions. (Ignore date column) Issue and
-      Redemption of Debentures
-    </p>
+      the company to record these transactions. (Ignore date column) Issue and</p>
   `,
 
     solution_html: `
@@ -1654,10 +1605,6 @@ const descriptiveQuestions = [
 
     <p>
       Debenture Redemption Reserve Investment are sold at par value.
-    </p>
-
-    <p>
-      Bonus Issue and Right Issue
     </p>
   `,
 
@@ -1806,7 +1753,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Notes to Balance Sheet as at 30th November, 2026 (after bonus issue) (\` in Lakhs) ₹ Authorised Capital 15,00,000 shares of ₹ 100 each 1,500 1,500 Issued and subscribed capital 30,000 11% Preference shares of ₹ 100 each, fully paid 30 7,56,000 Equity shares of ₹ 100 each, fully paid 756 786 (Out of the above, 1,80,000 equity shares @ ₹ 100 each were issued by way of bonus shares and 1,26,000 shares issued at 110 per share) Revaluation Reserve Securities premium
+    Notes to Balance Sheet as at 30th November, 2026 (after bonus issue) (₹ in Lakhs) ₹ Authorised Capital 15,00,000 shares of ₹ 100 each 1,500 1,500 Issued and subscribed capital 30,000 11% Preference shares of ₹ 100 each, fully paid 30 7,56,000 Equity shares of ₹ 100 each, fully paid 756 786 (Out of the above, 1,80,000 equity shares @ ₹ 100 each were issued by way of bonus shares and 1,26,000 shares issued at 110 per share) Revaluation Reserve Securities premium
 
     <br><br>
 
@@ -1949,10 +1896,6 @@ const descriptiveQuestions = [
         debenture holders.
       </li>
     </ul>
-
-    <p>
-      Theoretical Framework
-    </p>
   `,
 
     solution_html: `
@@ -1985,10 +1928,6 @@ const descriptiveQuestions = [
         financial statements.” Explain the statement with the help of an example.
       </li>
     </ul>
-
-    <p>
-      Journal Entries
-    </p>
   `,
 
     solution_html: `
@@ -2062,10 +2001,6 @@ const descriptiveQuestions = [
         (iv) Insurance claim received on account of a machinery damaged by fire.
       </li>
     </ul>
-
-    <p>
-      Subsidiary Books
-    </p>
   `,
 
     solution_html: `
@@ -2122,8 +2057,7 @@ const descriptiveQuestions = [
 
     <p>
       8 Motherboards @ ₹ 2,500 each 20 Web Camera @ ₹ 600 each Trade Discount @ 5%
-      CGST @ 9%, SGST @ 9% Freight ₹ 2,500 Rectification of Errors
-    </p>
+      CGST @ 9%, SGST @ 9% Freight ₹ 2,500</p>
 
     <ul>
       <li>
@@ -2175,10 +2109,6 @@ const descriptiveQuestions = [
 
     <p>
       Pass the necessary Journal Entries to rectify the above errors.
-    </p>
-
-    <p>
-      Bank Reconciliation Statement
     </p>
   `,
 
@@ -2272,10 +2202,6 @@ const descriptiveQuestions = [
     <p>
       Prepare Bank Reconciliation Statement as on 31st March, 2026.
     </p>
-
-    <p>
-      Valuation of Inventories
-    </p>
   `,
 
     solution_html: `
@@ -2324,10 +2250,6 @@ const descriptiveQuestions = [
       You are required to calculate the value of stock for inclusion in the final
       accounts for the year ended 31st March, 2026. Closing stock is valued by
       comfort zone Stores on generally accepted accounting principles.
-    </p>
-
-    <p>
-      Depreciation and Amortisation
     </p>
   `,
 
@@ -2378,10 +2300,6 @@ const descriptiveQuestions = [
     <p>
       You are required to prepare the machinery account for the year ending March
       31, 2026.
-    </p>
-
-    <p>
-      Bills of Exchange
     </p>
   `,
 
@@ -2836,10 +2754,6 @@ const descriptiveQuestions = [
       Prepare a Trading and Profit and Loss Account for the year ended 31st March,
       2026, and a Balance Sheet as on that date.
     </p>
-
-    <p>
-      Financial Statements of Not for Profit Organizations
-    </p>
   `,
 
     solution_html: `
@@ -3021,10 +2935,6 @@ const descriptiveQuestions = [
       Expenditure account and the Balance Sheet as of 31st March 2026 in the books
       of Masters Club.
     </p>
-
-    <p>
-      Accounts from Incomplete Records
-    </p>
   `,
 
     solution_html: `
@@ -3111,8 +3021,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Partnership Accounts Profit and Loss Appropriation Account
-    </p>
+      Partnership Accounts</p>
   `,
 
     solution_html: `
@@ -3208,10 +3117,6 @@ const descriptiveQuestions = [
       purchase of super profit. For this purpose calculate super profit using
       average capital employed.
     </p>
-
-    <p>
-      Admission of Partner
-    </p>
   `,
 
     solution_html: `
@@ -3279,7 +3184,7 @@ const descriptiveQuestions = [
     <ul>
       <li>
         (i) He is admitted for 1/6th share and introduces a Capital of ₹ 87,500. The
-        new profit sharing ratio of X, Y and Z will be 3 : 2 : 1 respectively.
+        new profit sharing ratio of X, Y and Z will be 3: 2: 1 respectively.
       </li>
       <li>
         (ii) Z is unable to bring in cash for his share of goodwill; The partners
@@ -3385,8 +3290,8 @@ const descriptiveQuestions = [
 
     question_html: `
     <p>
-      A, B and C were partners sharing profits and losses in the ratio of 4 : 3 :
-      1. Their Balance Sheet as on 31st March, 2025 was as follows :
+      A, B and C were partners sharing profits and losses in the ratio of 4: 3:
+      1. Their Balance Sheet as on 31st March, 2025 was as follows:
     </p>
 
     <p>
@@ -3416,7 +3321,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (500) Balance due 30-9-2025 Nil 14,500 1,05,000 45,000 75,000 Net Cash realized (57,000 – 4,500) 52,500 Paid A’s Loan (14,500) Balance Due Nil Nil Nil 1,05,000 45,000 75,000 Balance Cash available 38,000 Maximum Loss (1,05,000 + 45,000 + 75,000 – 38,000) ₹ 1,87,000 distributed to A, B and C in 4:3:1 (93,500) (70,125) (23,375) 11,500 (25,125) 51,625 B’s deficiency transferred to A and C in their capital ratio 7 : 5 (14,656) 25,125 (10,469) (3,156) - 41,156 A’s deficiency borne
+    (500) Balance due 30-9-2025 Nil 14,500 1,05,000 45,000 75,000 Net Cash realized (57,000 – 4,500) 52,500 Paid A’s Loan (14,500) Balance Due Nil Nil Nil 1,05,000 45,000 75,000 Balance Cash available 38,000 Maximum Loss (1,05,000 + 45,000 + 75,000 – 38,000) ₹ 1,87,000 distributed to A, B and C in 4:3:1 (93,500) (70,125) (23,375) 11,500 (25,125) 51,625 B’s deficiency transferred to A and C in their capital ratio 7: 5 (14,656) 25,125 (10,469) (3,156) - 41,156 A’s deficiency borne
 
     <br><br>
 
@@ -3424,7 +3329,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    to partners in the - - - Ratio of 4 : 3 : 1 (63,500) (47,625) (15,875) — 41,500 (2,625) 21,125 Deficiency of B transferred to A &amp; C in 7 : 5 ratio (1,532) 2,625 (1,093) Paid to A and C 39,968 - 20,032 Balance due on 65,032 45,000 16,968 31-12-2025 - - - Net Cash realised (1,08,000 - 10,000) = 98,000 - - - Maximum Loss (65,032 + 45,000 + 16,968 - 98,000) = 29,000 - - - Allocated in ratio of 4 : 3 : 1 (14,500) (10,875) (3,625) Paid to A, B and C 50,532 34,125 13,343 Balances in Capital Account left unpaid 14,500 10,875 3,625
+    to partners in the - - - Ratio of 4: 3: 1 (63,500) (47,625) (15,875) — 41,500 (2,625) 21,125 Deficiency of B transferred to A &amp; C in 7: 5 ratio (1,532) 2,625 (1,093) Paid to A and C 39,968 - 20,032 Balance due on 65,032 45,000 16,968 31-12-2025 - - - Net Cash realised (1,08,000 - 10,000) = 98,000 - - - Maximum Loss (65,032 + 45,000 + 16,968 - 98,000) = 29,000 - - - Allocated in ratio of 4: 3: 1 (14,500) (10,875) (3,625) Paid to A, B and C 50,532 34,125 13,343 Balances in Capital Account left unpaid 14,500 10,875 3,625
   `,
   },
   {
@@ -3456,8 +3361,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Bonus Issue and Redemption of Preference Shares
-    </p>
+      Bonus Issue and</p>
   `,
 
     solution_html: `
@@ -3795,10 +3699,6 @@ const descriptiveQuestions = [
       You are required to prepare necessary journal entries to record redemption
       and issue of bonus shares.
     </p>
-
-    <p>
-      Issue of Debentures
-    </p>
   `,
 
     solution_html: `
@@ -4086,10 +3986,6 @@ const descriptiveQuestions = [
         preliminary expenses.
       </li>
     </ul>
-
-    <p>
-      Theoretical Framework
-    </p>
   `,
 
     solution_html: `
@@ -4118,10 +4014,6 @@ const descriptiveQuestions = [
         financial statements.” Explain the statement with the help of an example.
       </li>
     </ul>
-
-    <p>
-      Journal Entries
-    </p>
   `,
 
     solution_html: `
@@ -4260,8 +4152,7 @@ const descriptiveQuestions = [
 
     <p>
       5 pairs of black lens @ ₹ 700 per pair 15 pairs of brown lens@ ₹ 100 per
-      pair Less: Trade Discount @ 15% Rectification of Errors
-    </p>
+      pair Less: Trade Discount @ 15%</p>
 
     <ul>
       <li>
@@ -4303,10 +4194,6 @@ const descriptiveQuestions = [
 
     <p>
       CGST and SGST charged @ 4% each.
-    </p>
-
-    <p>
-      Bank Reconciliation Statement
     </p>
   `,
 
@@ -4861,8 +4748,7 @@ const descriptiveQuestions = [
       A Debtor Mr, X deposited a cheque for ₹ 32,000 in the bank directly in the
       month of March 2025, without intimating to Rani traders and the same cheque
       was dishonoured by bank due to insufficient fund in the month of March
-      itself Valuation of Inventories
-    </p>
+      itself</p>
   `,
 
     solution_html: `
@@ -4999,8 +4885,7 @@ const descriptiveQuestions = [
 
     <p>
       Rate of Gross Profit is 25% on cost. Ascertain the value of Stock as on 31st
-      March 2025 Depreciation and Amortisation
-    </p>
+      March 2025</p>
   `,
 
     solution_html: `
@@ -5075,10 +4960,6 @@ const descriptiveQuestions = [
     <p>
       You are required to prepare the Machinery Account for the year ending March
       31, 2026.
-    </p>
-
-    <p>
-      Bills of Exchange
     </p>
   `,
 
@@ -5266,10 +5147,6 @@ const descriptiveQuestions = [
         debtors.
       </li>
     </ul>
-
-    <p>
-      Financial Statements of Not for Profit Organizations
-    </p>
   `,
 
     solution_html: `
@@ -5411,7 +5288,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       The accountant of City Club gave the following information about the receipt
-      and payment of the club for the year ended 31st March ,2025 Receipts ₹
+      and payment of the club for the year ended 31st March,2025 Receipts ₹
       Payments ₹ Subscriptions 62,130 Premises 30,000 Fair Receipts 7,200 Rent
       2,400 Variety Show Receipts (Net) 12,810 Rates and Taxes 3,780 Interest 690
       Printing and Stationery 1410 Restaurant Collections 22,350 Sundry Expenses
@@ -5435,10 +5312,6 @@ const descriptiveQuestions = [
     <p>
       You are required to prepare the Receipts and Payments Account and Income and
       Expenditure Account for the year ended 31-3-2025.
-    </p>
-
-    <p>
-      Accounts from Incomplete Records
     </p>
   `,
 
@@ -5480,8 +5353,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Partnership Accounts Calculation of Goodwill
-    </p>
+      Partnership Accounts</p>
   `,
 
     solution_html: `
@@ -5634,7 +5506,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Assets realized are : ₹ Tools 7,500 Machinery 1,23,000 Building 1,26,000 Car
+      Assets realized are: ₹ Tools 7,500 Machinery 1,23,000 Building 1,26,000 Car
       37,500 Goodwill 90,000 Debtors 88,500
     </p>
 
@@ -5658,10 +5530,6 @@ const descriptiveQuestions = [
 
     <p>
       Prepare Realisation Account, Partners’ Capital Accounts and Bank Account.
-    </p>
-
-    <p>
-      Issue and Redemption of Shares
     </p>
   `,
 
@@ -5754,7 +5622,7 @@ const descriptiveQuestions = [
       </li>
       <li>
         (b) Following is the extract of Balance Sheet of Laxmi Ltd. as at 31st
-        March, 2025 :
+        March, 2025:
       </li>
     </ul>
 
@@ -6026,10 +5894,6 @@ const descriptiveQuestions = [
       to accounts on Share Capital Reserves and Surplus relevant to the Balance
       Sheet immediately after the redemption of preference shares as on 31st
       March, 2026. Ignore date column in Journal.
-    </p>
-
-    <p>
-      Issue and Redemption of Debentures
     </p>
   `,
 
@@ -6378,10 +6242,6 @@ const descriptiveQuestions = [
         future one.
       </li>
     </ul>
-
-    <p>
-      Theoretical Framework
-    </p>
   `,
 
     solution_html: `
@@ -6414,10 +6274,6 @@ const descriptiveQuestions = [
         (b) Distinguish between Going concern and cost concept.
       </li>
     </ul>
-
-    <p>
-      Journal Entries
-    </p>
   `,
 
     solution_html: `
@@ -6501,10 +6357,6 @@ const descriptiveQuestions = [
     <p>
       - Carriage costs on a replacement part for a piece of machinery.
     </p>
-
-    <p>
-      Subsidiary Books
-    </p>
   `,
 
     solution_html: `
@@ -6554,9 +6406,7 @@ const descriptiveQuestions = [
       Discount 20%.
     </p>
 
-    <p>
-      Rectification of Errors
-    </p>
+    
 
     <ul>
       <li>
@@ -6589,10 +6439,6 @@ const descriptiveQuestions = [
     <p>
       Suggest the necessary rectification entries.
     </p>
-
-    <p>
-      Bank Reconciliation Statement
-    </p>
   `,
 
     solution_html: `
@@ -6618,7 +6464,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       According to the cash-book of Arun there was balance of ₹ 8,90,000 in his
-      bank on 30th June, 2025 On investigation you find that :
+      bank on 30th June, 2025 On investigation you find that:
     </p>
 
     <ul>
@@ -6665,10 +6511,6 @@ const descriptiveQuestions = [
         (2) To prepare a statement reconciling it with the bank pass book.
       </li>
     </ul>
-
-    <p>
-      Valuation of Inventories
-    </p>
   `,
 
     solution_html: `
@@ -6739,10 +6581,6 @@ const descriptiveQuestions = [
       inventory for inclusion in the final accounts for the year ended 31st March,
       2025.
     </p>
-
-    <p>
-      Depreciation and Amortisation
-    </p>
   `,
 
     solution_html: `
@@ -6781,10 +6619,6 @@ const descriptiveQuestions = [
     <p>
       Give the Bus Account for the years ending 31st March, 2024 and 31st
       March,2025.
-    </p>
-
-    <p>
-      Bills of Exchange
     </p>
   `,
 
@@ -6962,10 +6796,6 @@ const descriptiveQuestions = [
         from 01.04.2024 to 30.06.2025.
       </li>
     </ul>
-
-    <p>
-      Financial Statements of Not for Profit Organizations
-    </p>
   `,
 
     solution_html: `
@@ -7199,10 +7029,6 @@ const descriptiveQuestions = [
       Prepare Income and Expenditure Account for the year ended 31st December,
       2025 and Balance Sheet as on that date.
     </p>
-
-    <p>
-      Accounts from Incomplete Records
-    </p>
   `,
 
     solution_html: `
@@ -7304,7 +7130,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       Deep Enterprises maintain their books of accounts under single entry system.
-      The Balance-Sheet as on 31st March, 2024 was as follows :
+      The Balance-Sheet as on 31st March, 2024 was as follows:
     </p>
 
     <p>
@@ -7358,8 +7184,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Partnership Accounts Calculation of Goodwill
-    </p>
+      Partnership Accounts</p>
   `,
 
     solution_html: `
@@ -7524,10 +7349,6 @@ const descriptiveQuestions = [
       insolvent and his estate is unable to contribute anything. Prepare
       Realisation A/c, Partners Capital A/c and Cash A/c applying the principles
       of Garner v. Murray.
-    </p>
-
-    <p>
-      Issue and Redemption of Shares
     </p>
   `,
 
@@ -7836,10 +7657,6 @@ const descriptiveQuestions = [
       Out of these, 150 shares were re-issued to Tamal as fully paid up for ₹ 6
       per share.
     </p>
-
-    <p>
-      Issue and Redemption of Debentures
-    </p>
   `,
 
     solution_html: `
@@ -7961,10 +7778,6 @@ const descriptiveQuestions = [
       100 debentures holders holding totally 10,000 debentures did not exercise
       the option. Calculate the number of equity shares to be allotted to the
       debenture holders and the amount to be paid in cash on redemption.
-    </p>
-
-    <p>
-      Redemption of Preference Shares
     </p>
   `,
 
@@ -8219,10 +8032,6 @@ const descriptiveQuestions = [
         Sheet of a Company.
       </li>
     </ul>
-
-    <p>
-      Theoretical Framework
-    </p>
   `,
 
     solution_html: `
@@ -8247,7 +8056,7 @@ const descriptiveQuestions = [
         (a) Briefly explain the following Concepts of Accounting:
       </li>
       <li>
-        (i) Money Measurement Concept REVISION TEST PAPER
+        (i) Money Measurement Concept  
       </li>
       <li>
         (ii) Periodicity Concept.
@@ -8335,7 +8144,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      REVISION TEST PAPER Trial Balance
+       Trial Balance
     </p>
   `,
 
@@ -8386,7 +8195,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (iv) Machine Hour Rate method of calculating depreciation: Where it is practicable to keep a record of the actual running hours of each machine, depreciation may be calculated on the basis of hours that the concerned machinery worked. Under machine hour rate method of calculating depreciation, the life of a machine is not estimated in years but in hours. Thus, depreciation is REVISION TEST PAPER calculated after estimating the total number of hours that machine would work during its whole life; however, it may have to be varied from time to time, on a consideration of the changes in the economic and technological conditions which might take place, to ensure that the amount provided for depreciation corresponds to that considered appropriate in the changed circumstances. Proper records are maintained for running hours of the machine and depreciation is computed accordingly. For example, the cost of a machine is ₹ 10,00,000 and life of the machine is estimated at 50,000 hours. The hourly depreciation will be calculated as follows:
+    (iv) Machine Hour Rate method of calculating depreciation: Where it is practicable to keep a record of the actual running hours of each machine, depreciation may be calculated on the basis of hours that the concerned machinery worked. Under machine hour rate method of calculating depreciation, the life of a machine is not estimated in years but in hours. Thus, depreciation is calculated after estimating the total number of hours that machine would work during its whole life; however, it may have to be varied from time to time, on a consideration of the changes in the economic and technological conditions which might take place, to ensure that the amount provided for depreciation corresponds to that considered appropriate in the changed circumstances. Proper records are maintained for running hours of the machine and depreciation is computed accordingly. For example, the cost of a machine is ₹ 10,00,000 and life of the machine is estimated at 50,000 hours. The hourly depreciation will be calculated as follows:
 
     <br><br>
 
@@ -8455,9 +8264,7 @@ const descriptiveQuestions = [
       errors, if any.
     </p>
 
-    <p>
-      Rectification of Errors
-    </p>
+    
 
     <ul>
       <li>
@@ -8466,9 +8273,7 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <p>
-      REVISION TEST PAPER
-    </p>
+    
 
     <ul>
       <li>
@@ -8496,10 +8301,6 @@ const descriptiveQuestions = [
         (6) Supplier account has been overcast by Rs. 225.
       </li>
     </ul>
-
-    <p>
-      Bank Reconciliation Statement
-    </p>
   `,
 
     solution_html: `
@@ -8508,8 +8309,6 @@ const descriptiveQuestions = [
     Bills payable is a liability, so its balance will be a credit balance.
 
     <br><br>
-
-    REVISION TEST PAPER
   `,
   },
   {
@@ -8549,9 +8348,7 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <p>
-      REVISION TEST PAPER
-    </p>
+    
 
     <ul>
       <li>
@@ -8579,10 +8376,6 @@ const descriptiveQuestions = [
 
     <p>
       Prepare Bank Reconciliation Statement on 31st March, 2025.
-    </p>
-
-    <p>
-      Valuation of Inventories
     </p>
   `,
 
@@ -8633,7 +8426,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (900) REVISION TEST PAPER
+    (900)  
 
     <br><br>
 
@@ -8657,7 +8450,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       From the following particulars ascertain the value of inventories as on 31st
-      March, 2025 :
+      March, 2025:
     </p>
 
     <p>
@@ -8672,10 +8465,6 @@ const descriptiveQuestions = [
     <p>
       Except the above mentioned transaction, gross profit earned during the year
       was 20% on sales.
-    </p>
-
-    <p>
-      REVISION TEST PAPER Depreciation and Amortisation
     </p>
   `,
 
@@ -8731,16 +8520,12 @@ const descriptiveQuestions = [
       the written down show the Machinery Account for the Calendar Yare 2021 to
       2024.
     </p>
-
-    <p>
-      Bills of Exchange
-    </p>
   `,
 
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Machinery Account Date Particulars Amount Date Particulars Amount 01.01.2021 To Bank A/c 1,94,000 31.12.2021 By Depreciation A/c(WN1) 25,000 01.01.2021 To Bank A/c (M1) 6,000 31.12.2021 By Balance c/d 2,75,000 01.07.2021 To Bank A/c (M2) (Purchase Price) 1,00,000 3,00,000 3,00,000 01.01.2022 To Balance b/d 2,75,000 31.12.2022 By Depreciation A/c 30,000 31.12.2022 By Balance c/d 2,45,000 2,75,000 2,75,000 REVISION TEST PAPER 01.01.2023 To Balance b/d 2,45,000 01.01.2023 By Bank A/c
+    Machinery Account Date Particulars Amount Date Particulars Amount 01.01.2021 To Bank A/c 1,94,000 31.12.2021 By Depreciation A/c(WN1) 25,000 01.01.2021 To Bank A/c (M1) 6,000 31.12.2021 By Balance c/d 2,75,000 01.07.2021 To Bank A/c (M2) (Purchase Price) 1,00,000 3,00,000 3,00,000 01.01.2022 To Balance b/d 2,75,000 31.12.2022 By Depreciation A/c 30,000 31.12.2022 By Balance c/d 2,45,000 2,75,000 2,75,000 01.01.2023 To Balance b/d 2,45,000 01.01.2023 By Bank A/c
 
     <br><br>
 
@@ -8832,7 +8617,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Kabir 8,000 (Being the amount received and written off on Kabir’s insolvency) REVISION TEST PAPER
+    To Kabir 8,000 (Being the amount received and written off on Kabir’s insolvency)
   `,
   },
   {
@@ -8854,7 +8639,7 @@ const descriptiveQuestions = [
     <p>
       Dr. ₹ Cr. ₹ Capital - 45,00,000 Drawings 5,25,000 - Fixed Assets (Opening)
       10,50,000 - Fixed Assets (Additions 01.10.2024) 15,00,000 - Opening Stock
-      4,50,000 - REVISION TEST PAPER Purchases 1,20,00,000 - Purchases Returns -
+      4,50,000 - Purchases 1,20,00,000 - Purchases Returns -
       5,17,500 Sales - 1,65,00,000 Sales Returns 7,42,500 - Debtors 18,75,000 -
       Creditors - 16,50,000 Expenses 4,80,000 - Fixed Deposit with Bank 15,00,000
       - Interest on Fixed Deposit - 1,50,000 Bank Overdraft - 60,000 Suspense A/c
@@ -8886,12 +8671,8 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      REVISION TEST PAPER Give the necessary Journal Entries in respect of (i) to
+       Give the necessary Journal Entries in respect of (i) to
       (iv) and prepare the Final Accounts for the year ended 31st March, 2025.
-    </p>
-
-    <p>
-      Financial Statements of Not for Profit Organizations
     </p>
   `,
 
@@ -8966,7 +8747,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Rent 90,000 By Interest on Fixed 1,50,000 REVISION TEST PAPER (1,27,500 –37,500) Deposit
+    To Rent 90,000 By Interest on Fixed 1,50,000 (1,27,500 –37,500) Deposit
 
     <br><br>
 
@@ -9033,10 +8814,6 @@ const descriptiveQuestions = [
       account and capital account for the year ended 31st March, 2025. Ignore
       depreciation on fixed assets.
     </p>
-
-    <p>
-      REVISION TEST PAPER Accounts from Incomplete Records
-    </p>
   `,
 
     solution_html: `
@@ -9070,7 +8847,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Interest on loan 1,44,000 REVISION TEST PAPER
+    To Interest on loan 1,44,000  
 
     <br><br>
 
@@ -9121,8 +8898,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Partnership Accounts Retirement of Partner
-    </p>
+      Partnership Accounts</p>
   `,
 
     solution_html: `
@@ -9160,7 +8936,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Total 6,86,250 Total 6,86,250 REVISION TEST PAPER
+    Total 6,86,250 Total 6,86,250  
 
     <br><br>
 
@@ -9224,8 +9000,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Liabilities ₹ Assets ₹ Capital Account: Land and Building 75,000 REVISION
-      TEST PAPER Mr. P 50,000 Plant and Machinery 50,000 Mr. Q 75,000 Stock of
+      Liabilities ₹ Assets ₹ Capital Account: Land and Building 75,000 Mr. P 50,000 Plant and Machinery 50,000 Mr. Q 75,000 Stock of
       goods 30,000 Mr. R 50,000 Sundry debtors 27,500 Sundry Creditors 25,000 Cash
       and Bank Balances 17,500 2,00,000 2,00,000 On 1st April, 2025, P desired to
       retire from the firm and remaining partners decided to carry on the
@@ -9282,10 +9057,6 @@ const descriptiveQuestions = [
       (c) Cash account and (d) Balance Sheet of the new firm M/s Q &amp; R as on
       1.04.2025.
     </p>
-
-    <p>
-      Death of Partner
-    </p>
   `,
 
     solution_html: `
@@ -9303,7 +9074,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Capital accounts (profit on revaluation transferred) Mr. P (2/7) 5,000 Mr. Q (3/7) 7,500 Mr. R (2/7) 5,000 17,500 38,875 38,875 REVISION TEST PAPER
+    To Capital accounts (profit on revaluation transferred) Mr. P (2/7) 5,000 Mr. Q (3/7) 7,500 Mr. R (2/7) 5,000 17,500 38,875 38,875  
 
     <br><br>
 
@@ -9355,7 +9126,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (d) Balance Sheet of M/s Q &amp; R as on 01.04.2025 Liabilities ₹ Assets ₹ Partners’ Capital account Land and Building 75,000 REVISION TEST PAPER Mr. Q 87,500 Add: Appreciation 20% 15,000 90,000 Mr. R 87,500 175,000 Plant &amp; Machinery 50,000 Mr. P’s Loan account 32,500 Less: Depreciation 30% 15,000 35,000 Sundry Creditors 20,000 Stock of goods 30,000
+    (d) Balance Sheet of M/s Q &amp; R as on 01.04.2025 Liabilities ₹ Assets ₹ Partners’ Capital account Land and Building 75,000 Mr. Q 87,500 Add: Appreciation 20% 15,000 90,000 Mr. R 87,500 175,000 Plant &amp; Machinery 50,000 Mr. P’s Loan account 32,500 Less: Depreciation 30% 15,000 35,000 Sundry Creditors 20,000 Stock of goods 30,000
 
     <br><br>
 
@@ -9395,9 +9166,7 @@ const descriptiveQuestions = [
       90,000, ₹ 36,000 and ₹ 24,000 respectively provides as follows:
     </p>
 
-    <p>
-      REVISION TEST PAPER
-    </p>
+    
 
     <ul>
       <li>
@@ -9446,23 +9215,19 @@ const descriptiveQuestions = [
 
     <p>
       2021 Profit ₹ 88,020 2022 Profit ₹ 79,410 2023 Loss ₹ 24,960 2024 Profit ₹
-      40,410 REVISION TEST PAPER You are required to prepare an account showing
+      40,410 You are required to prepare an account showing
       the amount due to Alfa's legal heir as of 31 December 2024.
     </p>
 
     <p>
       Note: Impact for unrecorded liability not to be given in earlier years.
     </p>
-
-    <p>
-      Issue and Redemption of Shares
-    </p>
   `,
 
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Alfa’s Capital Account 2024 ₹ 2024 ₹ Sep. 30 To Current A/c 75,000 Jan. 1 By Balance b/d 90,000 (90,000 - 15000) Dec. 31 By Profit and Loss A/c :
+    Alfa’s Capital Account 2024 ₹ 2024 ₹ Sep. 30 To Current A/c 75,000 Jan. 1 By Balance b/d 90,000 (90,000 - 15000) Dec. 31 By Profit and Loss A/c:
 
     <br><br>
 
@@ -9470,7 +9235,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    9000 Interest on Capital 7,200 (Unrecorded Liability) Dec. 31 Share of Profit 14,205 REVISION TEST PAPER Dec. 31 To Balance Transferred to Alfa’s Executor’s A/c 1,15,395 BETA &amp; Gamma
+    9000 Interest on Capital 7,200 (Unrecorded Liability) Dec. 31 Share of Profit 14,205 Dec. 31 To Balance Transferred to Alfa’s Executor’s A/c 1,15,395 BETA &amp; Gamma
 
     <br><br>
 
@@ -9486,7 +9251,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (ii) Profit on Separate Life Policy Alfa’s policy 75,000 Beta and Gamma’s policy @ 20% of ₹ 50,000 30,000 1,05,000 Share of Alfa (1/2) 52,500 REVISION TEST PAPER
+    (ii) Profit on Separate Life Policy Alfa’s policy 75,000 Beta and Gamma’s policy @ 20% of ₹ 50,000 30,000 1,05,000 Share of Alfa (1/2) 52,500  
 
     <br><br>
 
@@ -9565,10 +9330,6 @@ const descriptiveQuestions = [
       You are required to record these transactions (including bank transactions)
       in the Journal Book of A Limited.
     </p>
-
-    <p>
-      REVISION TEST PAPER Issue and Redemption of Debentures
-    </p>
   `,
 
     solution_html: `
@@ -9598,7 +9359,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Equity Share Capital A/c 3,37,500 REVISION TEST PAPER
+    To Equity Share Capital A/c 3,37,500  
 
     <br><br>
 
@@ -9646,7 +9407,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (i) Amount Received on Application (3) = No. of shares applied for (1) X ₹ 2 REVISION TEST PAPER
+    (i) Amount Received on Application (3) = No. of shares applied for (1) X ₹ 2  
 
     <br><br>
 
@@ -9715,11 +9476,11 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (ii) Discount on Issue of Debenture A/c Date Particulars \`'00 Date Particulars \`'00 1.4.25 To 12% Debentures A/c 25,000 31.3.26 By Profit &amp; Loss A/c 5,000 31.3.26 By Balance c/d 20,000 25,000 25,000 1.4.26 To Balance b/d 20,000 31.3.27 By Profit &amp; Loss A/c 5,000 31.3.27 By Balance c/d 15,000 20,000 20,000 1.4.27 To Balance b/d 15,000 31.3.28 By Profit &amp; Loss A/c 5,000 31.3.28 By Balance c/d 10,000 15,000 15,000 1.4.28 To Balance b/d 10,000 31.3.29 By Profit &amp; Loss A/c 5,000 31.3.29 By Balance c/d 5,000 10,000 10,000 REVISION TEST PAPER 1.4.29 To Balance b/d 5,000 31.3.30 By Profit &amp; Loss A/c 5,000 5,000 5,000
+    (ii) Discount on Issue of Debenture A/c Date Particulars ₹'00 Date Particulars ₹'00 1.4.25 To 12% Debentures A/c 25,000 31.3.26 By Profit &amp; Loss A/c 5,000 31.3.26 By Balance c/d 20,000 25,000 25,000 1.4.26 To Balance b/d 20,000 31.3.27 By Profit &amp; Loss A/c 5,000 31.3.27 By Balance c/d 15,000 20,000 20,000 1.4.27 To Balance b/d 15,000 31.3.28 By Profit &amp; Loss A/c 5,000 31.3.28 By Balance c/d 10,000 15,000 15,000 1.4.28 To Balance b/d 10,000 31.3.29 By Profit &amp; Loss A/c 5,000 31.3.29 By Balance c/d 5,000 10,000 10,000 1.4.29 To Balance b/d 5,000 31.3.30 By Profit &amp; Loss A/c 5,000 5,000 5,000
 
     <br><br>
 
-    (iii) Interest A/c Date Particulars \`'00 Date Particulars \`'00 31.3.26 To Debenture holder A/c 60,000 31.3.26 By Profit &amp; Loss A/c 60,000 60,000 60,000 31.3.27 To Debenture holder A/c 60,000 31.3.27 By Profit &amp; Loss A/c 60,000 60,000 60,000 31.3.28 To Debenture holder A/c 60,000 31.3.28 By Profit &amp; Loss A/c 60,000 60,000 60,000 31.3.29 To Debenture holder A/c 60,000 31.3.29 By Profit &amp; Loss A/c 60,000 60,000 60,000 31.3.30 To Debenture holder A/c 60,000 31.3.30 By Profit &amp; Loss A/c 60,000 60,000 60,000 Debenture holder A/c Date Particulars \`'00 Date Particulars \`'00 31.3.26 To Bank A/c 54,000 31.3.26 By Interest A/c 60,000 31.3.26 To TDS A/c 6,000 60,000 60,000 31.3.27 To Bank A/c 54,000 31.3.27 By Interest A/c 60,000 31.3.27 To TDS A/c 6,000 60,000 60,000 31.3.28 To Bank A/c 54,000 31.3.28 By Interest A/c 60,000 31.3.28 To TDS A/c 6,000 60,000 60,000 31.3.29 To Bank A/c 54,000 31.3.29 By Interest A/c 60,000 31.3.29 To TDS A/c 6,000 60,000 60,000 31.3.30 To Bank A/c 54,000 31.3.30 By Interest A/c 60,000 31.3.30 To TDS A/c 6,000 60,000 60,000 REVISION TEST PAPER
+    (iii) Interest A/c Date Particulars ₹'00 Date Particulars ₹'00 31.3.26 To Debenture holder A/c 60,000 31.3.26 By Profit &amp; Loss A/c 60,000 60,000 60,000 31.3.27 To Debenture holder A/c 60,000 31.3.27 By Profit &amp; Loss A/c 60,000 60,000 60,000 31.3.28 To Debenture holder A/c 60,000 31.3.28 By Profit &amp; Loss A/c 60,000 60,000 60,000 31.3.29 To Debenture holder A/c 60,000 31.3.29 By Profit &amp; Loss A/c 60,000 60,000 60,000 31.3.30 To Debenture holder A/c 60,000 31.3.30 By Profit &amp; Loss A/c 60,000 60,000 60,000 Debenture holder A/c Date Particulars ₹'00 Date Particulars ₹'00 31.3.26 To Bank A/c 54,000 31.3.26 By Interest A/c 60,000 31.3.26 To TDS A/c 6,000 60,000 60,000 31.3.27 To Bank A/c 54,000 31.3.27 By Interest A/c 60,000 31.3.27 To TDS A/c 6,000 60,000 60,000 31.3.28 To Bank A/c 54,000 31.3.28 By Interest A/c 60,000 31.3.28 To TDS A/c 6,000 60,000 60,000 31.3.29 To Bank A/c 54,000 31.3.29 By Interest A/c 60,000 31.3.29 To TDS A/c 6,000 60,000 60,000 31.3.30 To Bank A/c 54,000 31.3.30 By Interest A/c 60,000 31.3.30 To TDS A/c 6,000 60,000 60,000
   `,
   },
   {
@@ -9775,7 +9536,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       Following is the extract of Balance Sheet of Super Ltd. as at 31st March,
-      2025 :
+      2025:
     </p>
 
     <p>
@@ -9789,8 +9550,7 @@ const descriptiveQuestions = [
 
     <p>
       6,75,000 equity shares of ₹ 10 each fully paid up 67,50,000 60,000, 10%
-      preference shares of ₹ 10 each fully paid up 6,00,000 73,50,000 REVISION
-      TEST PAPER Reserves and surplus:
+      preference shares of ₹ 10 each fully paid up 6,00,000 73,50,000 Reserves and surplus:
     </p>
 
     <p>
@@ -9827,7 +9587,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Equity Share Capital A/c 27,00,000 (Being bonus shares issued) REVISION TEST PAPER Journal Entries Balance Sheet (Extract) as on 1st April, 2025 (after bonus issue) Particulars Notes Amount (₹) Equity and Liabilities Shareholders’ funds a Share capital 1 1,00,50,000 b Reserves and Surplus 2 1,87,500
+    To Equity Share Capital A/c 27,00,000 (Being bonus shares issued) Journal Entries Balance Sheet (Extract) as on 1st April, 2025 (after bonus issue) Particulars Notes Amount (₹) Equity and Liabilities Shareholders’ funds a Share capital 1 1,00,50,000 b Reserves and Surplus 2 1,87,500
 
     <br><br>
 
@@ -9859,7 +9619,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Utilised for bonus issue (9,00,000) Nil Profit &amp; Loss Account 15,00,000 REVISION TEST PAPER
+    Less: Utilised for bonus issue (9,00,000) Nil Profit &amp; Loss Account 15,00,000  
 
     <br><br>
 
@@ -9932,7 +9692,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (ii) Retirement of bills of exchange: Sometimes, the acceptor of a bill of exchange has spare funds much before the maturity date of the bill of exchange accepted by him. He may, therefore, desire to pay the bill before the due date. In such a circumstance, the acceptor shall ask the payee or the holder of the bill to accept cash before the maturity date. If the payee agrees, the acceptor may be allowed a rebate or discount on such early payment. This rebate is generally the interest at an agreed rate for the period between the REVISION TEST PAPER date of payment and date of maturity. The interest/ rebate/ discount becomes the income of the acceptor and expense of the payee. It is a consideration for premature payment. When a bill is paid before due date, it is said to be retired under rebate.
+    (ii) Retirement of bills of exchange: Sometimes, the acceptor of a bill of exchange has spare funds much before the maturity date of the bill of exchange accepted by him. He may, therefore, desire to pay the bill before the due date. In such a circumstance, the acceptor shall ask the payee or the holder of the bill to accept cash before the maturity date. If the payee agrees, the acceptor may be allowed a rebate or discount on such early payment. This rebate is generally the interest at an agreed rate for the period between the date of payment and date of maturity. The interest/ rebate/ discount becomes the income of the acceptor and expense of the payee. It is a consideration for premature payment. When a bill is paid before due date, it is said to be retired under rebate.
   `,
   },
   {
@@ -9993,8 +9753,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      FOUNDATION COURSE REVISION TEST PAPER Theoretical Framework
-    </p>
+      FOUNDATION COURSE</p>
   `,
 
     solution_html: `
@@ -10022,10 +9781,6 @@ const descriptiveQuestions = [
         (b) Explain Cash and Mercantile system of accounting.
       </li>
     </ul>
-
-    <p>
-      Journal Entries
-    </p>
   `,
 
     solution_html: `
@@ -10105,9 +9860,7 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <p>
-      REVISION TEST PAPER
-    </p>
+    
 
     <ul>
       <li>
@@ -10154,8 +9907,7 @@ const descriptiveQuestions = [
       Taxes 8,400 Plant and Machinery 5,64,900 Stock on 1st April 2023 1,08,500
       Sundry Debtors 1,41,400 Sundry Creditors 84,000 Investments 25,200
       Commission Received 12,600 Cash in Hand 700 Cash at bank 70,700 Motor Cycle
-      2,42,200 Stock on 31st March, 2024 1,43,500 Rectification of Errors
-    </p>
+      2,42,200 Stock on 31st March, 2024 1,43,500</p>
 
     <ul>
       <li>
@@ -10180,7 +9932,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      FOUNDATION COURSE REVISION TEST PAPER
+      FOUNDATION COURSE  
     </p>
 
     <ul>
@@ -10217,10 +9969,6 @@ const descriptiveQuestions = [
       You are required to give journal entries to rectify the errors in a way so
       as to show the current year's profit or loss correctly.
     </p>
-
-    <p>
-      Bank Reconciliation Statement
-    </p>
   `,
 
     solution_html: `
@@ -10253,14 +10001,10 @@ const descriptiveQuestions = [
       recorded in the cash-book 6,250 Dividend directly collected by the bank
       62,500 Insurance premium paid by bank as per standing instruction not
       intimated 7,950 Cash sales wrongly recorded in the Bank column of the
-      cash-book 1,27,500 REVISION TEST PAPER Customer’s cheque dishonoured by bank
+      cash-book 1,27,500 Customer’s cheque dishonoured by bank
       not recorded in the cash-book 65,000 Wrong credit given by the bank 75,000
       Also show the bank balance that will appear in the trial balance as on
       31.3.2024.
-    </p>
-
-    <p>
-      Valuation of Inventories
     </p>
   `,
 
@@ -10314,16 +10058,12 @@ const descriptiveQuestions = [
       You are required to calculate the value of stock for inclusion in the final
       accounts for the year ended 31st March, 2024.
     </p>
-
-    <p>
-      Depreciation and Amortisation
-    </p>
   `,
 
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Statement showing the valuation of stock as on 31st March, 2024 Particulars ₹ Value of Stock as on 10th April, 2024 5,02,500 REVISION TEST PAPER
+    Statement showing the valuation of stock as on 31st March, 2024 Particulars ₹ Value of Stock as on 10th April, 2024 5,02,500  
 
     <br><br>
 
@@ -10373,7 +10113,7 @@ const descriptiveQuestions = [
       of ₹ 14 Lakhs and ₹ 44,600 was incurred on the same day as installation
       charges for erecting the machine. On 1st September,2023 a machine which had
       cost ₹ 21,87,000 on 1st April,2021 was sold for ₹ 3,75,000. Another machine
-      which had cost FOUNDATION COURSE REVISION TEST PAPER ₹ 21,85,000 on 1st
+      which had cost FOUNDATION COURSE ₹ 21,85,000 on 1st
       April,2022 was scrapped on 1st September,2023 and it realized nothing.
     </p>
 
@@ -10381,10 +10121,6 @@ const descriptiveQuestions = [
       Prepare Machinery Account for the year ended 31st March,2024. Allow the same
       rate of depreciation as in the past and calculate depreciation to the
       nearest multiple of a rupee. Also show all the necessary working notes.
-    </p>
-
-    <p>
-      Bills of Exchange
     </p>
   `,
 
@@ -10411,7 +10147,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    By Depreciation (Note iii) 6,60,471 31-03-24 By Balance c/d 65,46,159 109,44,600 109,44,600 FOUNDATION COURSE REVISION TEST PAPER
+    By Depreciation (Note iii) 6,60,471 31-03-24 By Balance c/d 65,46,159 109,44,600 109,44,600 FOUNDATION COURSE  
 
     <br><br>
 
@@ -10462,8 +10198,6 @@ const descriptiveQuestions = [
     Note: The figures are rounded off to nearest rupee.
 
     <br><br>
-
-    REVISION TEST PAPER
   `,
   },
   {
@@ -10537,7 +10271,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Bank A/c (Being the second bill dishonored and bank paid ₹ 500 as noting charges) 14,500 FOUNDATION COURSE REVISION TEST PAPER
+    To Bank A/c (Being the second bill dishonored and bank paid ₹ 500 as noting charges) 14,500 FOUNDATION COURSE
   `,
   },
   {
@@ -10576,8 +10310,7 @@ const descriptiveQuestions = [
     <p>
       In view of further capital requirement, she transferred ₹ 2,00,000 from her
       saving bank account to the bank account of the business. She paid security
-      deposit of ₹ 7,000 for telephone connection. Furniture of REVISION TEST
-      PAPER ₹ 10,000 was purchased, All payments were made by cheque and all
+      deposit of ₹ 7,000 for telephone connection. Furniture of ₹ 10,000 was purchased, All payments were made by cheque and all
       receipts in cash were deposited in the bank.
     </p>
 
@@ -10606,10 +10339,6 @@ const descriptiveQuestions = [
         and Balance Sheet as on that date.
       </li>
     </ul>
-
-    <p>
-      Financial Statements of Not for Profit Organizations
-    </p>
   `,
 
     solution_html: `
@@ -10675,7 +10404,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Add: Net profit 5,25,700 9,65,700 Less: dep 1,000 9,000 REVISION TEST PAPER Bank Loan 3,00,000 Security deposit- Telephone 7,000
+    Add: Net profit 5,25,700 9,65,700 Less: dep 1,000 9,000 Bank Loan 3,00,000 Security deposit- Telephone 7,000
 
     <br><br>
 
@@ -10747,7 +10476,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    By Balance c/d 89,700 28,00,000 28,00,000 FOUNDATION COURSE REVISION TEST PAPER
+    By Balance c/d 89,700 28,00,000 28,00,000 FOUNDATION COURSE
   `,
   },
   {
@@ -10770,7 +10499,7 @@ const descriptiveQuestions = [
       Receipts and Payments Account for the year ended 31st March, 2024 Receipts ₹
       Payments ₹ To Cash in Hand (Opening) 67,500 By Salaries 7,42,500 To cash at
       Bank (Opening) 18,90,000 By Stationery 1,34,550 To Subscriptions 22,86,000
-      By Billard Table 8,70,750 FOUNDATION COURSE REVISION TEST PAPER To Donations
+      By Billard Table 8,70,750 FOUNDATION COURSE To Donations
       10,80,000 By Investments 9,29,700 To Interest on Investments 27,000 By
       Miscellaneous Expenses 1,12,500 To Entrance Fees 2,70,000 By Furniture
       18,45,000 To Interest Received from Bank 94,500 By Insurance Premium 40,500
@@ -10799,10 +10528,6 @@ const descriptiveQuestions = [
       during the year --- 10,500 Prepare the Income and Expenditure Account for
       the year ended 31st March, 2024. As per the club rules, donations are to be
       capitalized and entrance fees is the income of club.
-    </p>
-
-    <p>
-      Accounts from Incomplete records
     </p>
   `,
 
@@ -10873,7 +10598,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER Liabilities ₹ Assets ₹ Capital A/c 67,500 Furniture
+       Liabilities ₹ Assets ₹ Capital A/c 67,500 Furniture
       &amp; fixtures 15,000 Trade creditors 75,750 Stock 91,500 Outstanding
       expenses 6,750 Trade debtors 31,200 Prepaid insurance 300 Cash in hand &amp;
       at bank 12,000 1,50,000 1,50,000 The following was the summary of cash and
@@ -10908,11 +10633,11 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Expenses (WN .2) 90,975 By Gross Profit 1,39,300
+    To Expenses (WN.2) 90,975 By Gross Profit 1,39,300
 
     <br><br>
 
-    To Insurance (WN .3) 900 By Discount Received 4,250
+    To Insurance (WN.3) 900 By Discount Received 4,250
 
     <br><br>
 
@@ -10924,7 +10649,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Net profit (bal fig) 44,025 1,43,550 1,43,550 Balance Sheet as on 31st March,2025 Liabilities ₹ ₹ Assets ₹ ₹ Capital A/c Furniture 15,000 Opening balance 67,500 (-) Depreciation (2,250) 12,750 FOUNDATION COURSE REVISION TEST PAPER (+) Profit 44,025 Debtors 34,300 1,11,525 Stock 97,500 (-) Drawings (36,000) 75,525 Bank 19,095 Creditors 82,900 Prepaid Insurance Outstanding exp 5,520 1,63,945 1,63,945 W. N. 1 Creditors A/c Particulars ₹ Particulars ₹
+    To Net profit (bal fig) 44,025 1,43,550 1,43,550 Balance Sheet as on 31st March,2025 Liabilities ₹ ₹ Assets ₹ ₹ Capital A/c Furniture 15,000 Opening balance 67,500 (-) Depreciation (2,250) 12,750 FOUNDATION COURSE (+) Profit 44,025 Debtors 34,300 1,11,525 Stock 97,500 (-) Drawings (36,000) 75,525 Bank 19,095 Creditors 82,900 Prepaid Insurance Outstanding exp 5,520 1,63,945 1,63,945 W. N. 1 Creditors A/c Particulars ₹ Particulars ₹
 
     <br><br>
 
@@ -10948,7 +10673,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Prepaid as per opening Balance Sheet 300 By Prepaid (900*4/12) 300 REVISION TEST PAPER
+    To Prepaid as per opening Balance Sheet 300 By Prepaid (900*4/12) 300  
 
     <br><br>
 
@@ -11030,7 +10755,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      FOUNDATION COURSE REVISION TEST PAPER
+      FOUNDATION COURSE  
     </p>
   `,
 
@@ -11085,10 +10810,6 @@ const descriptiveQuestions = [
       You are required to prepare Trading and Profit &amp; Loss account for the
       year ended 31st March, 2025, and Balance Sheet as on that date.
     </p>
-
-    <p>
-      Partnership Accounts
-    </p>
   `,
 
     solution_html: `
@@ -11135,7 +10856,7 @@ const descriptiveQuestions = [
         (ii) Debtors were all good, no provision is required
       </li>
       <li>
-        (iii) Stock is valued at ₹ 13,500 REVISION TEST PAPER
+        (iii) Stock is valued at ₹ 13,500  
       </li>
       <li>
         (iv) Goodwill will be valued at one Year's purchase of the average profit of
@@ -11204,7 +10925,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (suspense) A/c - - 1,875 FOUNDATION COURSE REVISION TEST PAPER
+    (suspense) A/c - - 1,875 FOUNDATION COURSE  
 
     <br><br>
 
@@ -11216,7 +10937,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Total 1,31,250 Average profit 26,250 Goodwill at 1 year purchase = ₹ 26,250 x 1 = ₹ 26,250 Zoya’s Share of Goodwill = ₹ 26,250X1/3 = ₹ 8,750 Which is contributed by Seema and Yedhant in their gaining Ratio REVISION TEST PAPER Seema = ₹ 8750X1/2 =₹ 4375 Yedhant =₹ 8750X1/2 = ₹ 4375
+    Total 1,31,250 Average profit 26,250 Goodwill at 1 year purchase = ₹ 26,250 x 1 = ₹ 26,250 Zoya’s Share of Goodwill = ₹ 26,250X1/3 = ₹ 8,750 Which is contributed by Seema and Yedhant in their gaining Ratio Seema = ₹ 8750X1/2 =₹ 4375 Yedhant =₹ 8750X1/2 = ₹ 4375
   `,
   },
   {
@@ -11312,7 +11033,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      FOUNDATION COURSE REVISION TEST PAPER Liabilities ₹ Assets ₹ Capital A/cs:
+      FOUNDATION COURSE Liabilities ₹ Assets ₹ Capital A/cs:
       Building 1,50,000 Aman 1,80,000 Machinery 90,000 Yaman 1,35,000 Tools 12,000
       Zaman 90,000 4,05,000 Car 18,000 Creditors 51,000 Debtors 93,000 Stock
       55,500 Bank 37,500 4,56,000 4,56,000 Following transactions took place at
@@ -11320,7 +11041,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Assets realized are : ₹ Tools 7,500 Machinery 1,23,000 Building 1,26,000 Car
+      Assets realized are: ₹ Tools 7,500 Machinery 1,23,000 Building 1,26,000 Car
       37,500 Goodwill 90,000 Debtors 88,500
     </p>
 
@@ -11347,7 +11068,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER Issue and Forfeiture of Shares
+       Issue and Forfeiture of Shares
     </p>
   `,
 
@@ -11358,7 +11079,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Sundry Assets – Transfer: By Creditors 51,000 Debtors 93,000 By bank A/c – FOUNDATION COURSE REVISION TEST PAPER Assets Realised:
+    To Sundry Assets – Transfer: By Creditors 51,000 Debtors 93,000 By bank A/c – FOUNDATION COURSE Assets Realised:
 
     <br><br>
 
@@ -11398,7 +11119,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Realisation A/c 4,72,500 By Aman’s Capital A/c 2,31,000 REVISION TEST PAPER Assets Realised - By Yaman’s Capital A/c 1,59,000 - By Zaman’s Capital A/c 1,08,000 5,10,000 5,10,000
+    To Realisation A/c 4,72,500 By Aman’s Capital A/c 2,31,000 Assets Realised - By Yaman’s Capital A/c 1,59,000 - By Zaman’s Capital A/c 1,08,000 5,10,000 5,10,000
 
     <br><br>
 
@@ -11481,7 +11202,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Share First &amp; Final Call Account 6,75,000 (Being Receipt of the amounts due on first call) 5 Equity share capital A/c Dr. 33,750 FOUNDATION COURSE REVISION TEST PAPER
+    To Share First &amp; Final Call Account 6,75,000 (Being Receipt of the amounts due on first call) 5 Equity share capital A/c Dr. 33,750 FOUNDATION COURSE  
 
     <br><br>
 
@@ -11530,10 +11251,6 @@ const descriptiveQuestions = [
         debentures.
       </li>
     </ul>
-
-    <p>
-      Redemption of Preference Shares
-    </p>
   `,
 
     solution_html: `
@@ -11563,7 +11280,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Debenture redemption premium A/c 40,000 (Call made consequent upon allotment of debentures issued at discount and redeemable at premium) FOUNDATION COURSE REVISION TEST PAPER Bank A/c Dr. 8,80,000
+    To Debenture redemption premium A/c 40,000 (Call made consequent upon allotment of debentures issued at discount and redeemable at premium) FOUNDATION COURSE Bank A/c Dr. 8,80,000
 
     <br><br>
 
@@ -11599,7 +11316,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To 11% Debentures A/c 10,00,000 (Application money transferred to 11% debentures account) REVISION TEST PAPER Debenture Allotment A/c Dr. 9,00,000 Discount on issue of debentures Dr 1,00,000
+    To 11% Debentures A/c 10,00,000 (Application money transferred to 11% debentures account) Debenture Allotment A/c Dr. 9,00,000 Discount on issue of debentures Dr 1,00,000
 
     <br><br>
 
@@ -11637,7 +11354,7 @@ const descriptiveQuestions = [
     <ul>
       <li>
         (1) Shareholders' funds a) Share Capital 1 350,000 FOUNDATION COURSE
-        REVISION TEST PAPER b) Reserve &amp; Surplus 2 64,000 II] ASSETS
+         b) Reserve &amp; Surplus 2 64,000 II] ASSETS
       </li>
       <li>
         (1) Non-current assets a) PPE &amp; Intangible Assets i) PPE 2,25,000 b)
@@ -11685,7 +11402,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Profit on sale of investments A/c 10,800 (Being Investments Sold) 8% Redeemable Preference Share Capital A/c Dr. 1,00,000 Premium on Redemption of Preference 10,000 FOUNDATION COURSE REVISION TEST PAPER Shares A/c
+    To Profit on sale of investments A/c 10,800 (Being Investments Sold) 8% Redeemable Preference Share Capital A/c Dr. 1,00,000 Premium on Redemption of Preference 10,000 FOUNDATION COURSE Shares A/c
 
     <br><br>
 
@@ -11768,10 +11485,6 @@ const descriptiveQuestions = [
     <p>
       Show the necessary journal entries in the books of the company.
     </p>
-
-    <p>
-      REVISION TEST PAPER
-    </p>
   `,
 
     solution_html: `
@@ -11821,7 +11534,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Every transaction has two aspects and according to this system, both the aspects are recorded. This system was developed in the 15th century in Italy by Luca Pacioli. It has proved to be systematic REVISION TEST PAPER and has been found of great use for recording the financial affairs for all institutions requiring use of money.
+    Every transaction has two aspects and according to this system, both the aspects are recorded. This system was developed in the 15th century in Italy by Luca Pacioli. It has proved to be systematic and has been found of great use for recording the financial affairs for all institutions requiring use of money.
 
     <br><br>
 
@@ -11853,7 +11566,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Preparation of bank reconciliation statement prevents the chances FOUNDATION COURSE REVISION TEST PAPER of embezzlement. Hence, bank reconciliation statement is very important and is a necessity of an industrial unit as it plays a key role in the liquidity control of the industry.
+    Preparation of bank reconciliation statement prevents the chances FOUNDATION COURSE of embezzlement. Hence, bank reconciliation statement is very important and is a necessity of an industrial unit as it plays a key role in the liquidity control of the industry.
 
     <br><br>
 
@@ -11897,7 +11610,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (v) Profit under this system is only an estimate based on available information and therefore true and correct profits REVISION TEST PAPER cannot be determined. The same is the case with the financial position in the absence of a proper balance sheet.
+    (v) Profit under this system is only an estimate based on available information and therefore true and correct profits cannot be determined. The same is the case with the financial position in the absence of a proper balance sheet.
 
     <br><br>
 
@@ -11959,10 +11672,6 @@ const descriptiveQuestions = [
         debenture holders.
       </li>
     </ul>
-
-    <p>
-      REVISION TEST PAPER Theoretical Framework
-    </p>
   `,
 
     solution_html: `
@@ -11992,10 +11701,6 @@ const descriptiveQuestions = [
         financial statements.” Explain the statement with the help of an example.
       </li>
     </ul>
-
-    <p>
-      Journal Entries
-    </p>
   `,
 
     solution_html: `
@@ -12072,7 +11777,7 @@ const descriptiveQuestions = [
         (v) Rings and Pistons of an engine were changed to get full efficiency.
       </li>
       <li>
-        (vi) Legal fees paid to acquire a property REVISION TEST PAPER Subsidiary
+        (vi) Legal fees paid to acquire a property Subsidiary
         Books
       </li>
     </ul>
@@ -12089,7 +11794,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Balance c/d 15,000 By Profit &amp; loss A/c (bal fig) 37,000 57,000 57,000 REVISION TEST PAPER
+    To Balance c/d 15,000 By Profit &amp; loss A/c (bal fig) 37,000 57,000 57,000
   `,
   },
   {
@@ -12125,9 +11830,7 @@ const descriptiveQuestions = [
       Discount 20%.
     </p>
 
-    <p>
-      Rectification of Errors
-    </p>
+    
 
     <ul>
       <li>
@@ -12165,9 +11868,7 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <p>
-      REVISION TEST PAPER
-    </p>
+    
 
     <ul>
       <li>
@@ -12178,10 +11879,6 @@ const descriptiveQuestions = [
 
     <p>
       Pass the necessary rectification entries.
-    </p>
-
-    <p>
-      Bank Reconciliation Statement
     </p>
   `,
 
@@ -12267,10 +11964,6 @@ const descriptiveQuestions = [
         appeared only in Pass Book.
       </li>
     </ul>
-
-    <p>
-      Valuation of Inventories
-    </p>
   `,
 
     solution_html: `
@@ -12280,7 +11973,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Closing Balance (85,000) Sale of Office Equipments 20,000 Balance of Office Equipments after sale 85,000 Depreciation @15% 12,750 REVISION TEST PAPER
+    Less: Closing Balance (85,000) Sale of Office Equipments 20,000 Balance of Office Equipments after sale 85,000 Depreciation @15% 12,750
   `,
   },
   {
@@ -12303,7 +11996,7 @@ const descriptiveQuestions = [
 
     <p>
       Date Particulars Unit and Rate 1.10.24 Balance opening inventory NIL 1.10.24
-      Material bought 200 unit, ₹ 60 per unit REVISION TEST PAPER 2.10.24 Issued
+      Material bought 200 unit, ₹ 60 per unit 2.10.24 Issued
       for use 100 unit 3.10.24 Material bought 400 unit, ₹ 80 per unit 4.10.24
       Issued for use 200 unit 7.10.24 Issued for use 200 unit You are required to
       calculate the value of inventory material as on 7.10.24 by applying weighted
@@ -12319,9 +12012,7 @@ const descriptiveQuestions = [
 
     <p>
       Purchase during the year - ₹ 10,00,000 Sales during the year - ₹ 15,00,000
-      Opening Inventory Nil Closing Inventory at selling price ₹ 2,00,000
-      Depreciation and Amortisation
-    </p>
+      Opening Inventory Nil Closing Inventory at selling price ₹ 2,00,000</p>
   `,
 
     solution_html: `
@@ -12362,10 +12053,6 @@ const descriptiveQuestions = [
       and to charge depreciation @ 15% p.a. You are required to prepare Machinery
       account for the years 2020 to 2024.
     </p>
-
-    <p>
-      Bills of Exchange
-    </p>
   `,
 
     solution_html: `
@@ -12401,8 +12088,7 @@ const descriptiveQuestions = [
       On 1st April,2024, X sells goods to Y for ₹ 25,000 plus IGST@ 18% and draws
       two bills of exchange on him; the first bill for ₹ 15,000 for 2 months and
       second bill for the balance for 3 months. Y accepts and returns these bills
-      to X. Both the bills are sent to the bank for collection REVISION TEST PAPER
-      on 1st April,2024. In due course, X receives the information from the bank
+      to X. Both the bills are sent to the bank for collection on 1st April,2024. In due course, X receives the information from the bank
       on the due date of the respective bill that the bill for ₹ 15,000 has been
       duly met and the other bill has been dishonored. Noting charges paid on the
       dishonour of second bill are ₹ 500. Pass the journal entries along with
@@ -12457,8 +12143,7 @@ const descriptiveQuestions = [
       Salaries 3,00,000 Telephone and Internet Charges 30,000 Repairs to office
       furniture 10,500 Cash at Bank 5,10,000 Office Furniture 3,00,000 Repairs to
       Plant 33,000 Purchases 25,50,000 Plant and Machinery 21,00,000 Rent 1,80,000
-      Lighting 40,500 General Expenses 45,000 90,84,000 90,84,000 REVISION TEST
-      PAPER The following additional information is available:
+      Lighting 40,500 General Expenses 45,000 90,84,000 90,84,000 The following additional information is available:
     </p>
 
     <p>
@@ -12477,10 +12162,6 @@ const descriptiveQuestions = [
     <p>
       Prepare the Manufacturing Account, Trading Account and Profit and Loss
       Account for the year ended on 31st March,2024.
-    </p>
-
-    <p>
-      Financial Statements of Not for Profit Organizations
     </p>
   `,
 
@@ -12503,7 +12184,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Sale of Machinery (W.N. 4c) 23,000 By Selling Expenses 15,000 REVISION TEST PAPER
+    To Sale of Machinery (W.N. 4c) 23,000 By Selling Expenses 15,000  
 
     <br><br>
 
@@ -12541,7 +12222,7 @@ const descriptiveQuestions = [
       To Entrance fees 23,000 22,000 26,000 By Supply of refreshment By Sports
       equipment By Telephone Charges 18,250 27,500 2,800 To interest on
       investments @ 7% 4,550 By Electricity charges 15,600 By Honorarium charges
-      6,500 By balance c/d 1,100 84,000 84,000 REVISION TEST PAPER Additional
+      6,500 By balance c/d 1,100 84,000 84,000 Additional
       information:
     </p>
   `,
@@ -12577,7 +12258,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Deficit (2,550) 1,11,330 Furniture 11,180 Entrance fees 13,000 7% Investments 65,000 Outstanding electricity charges 3,800 Subscription in arrears 5,200 Subscription in advance 4,850 Cash 1,100 1,32,980 1,32,980 REVISION TEST PAPER
+    Less: Deficit (2,550) 1,11,330 Furniture 11,180 Entrance fees 13,000 7% Investments 65,000 Outstanding electricity charges 3,800 Subscription in arrears 5,200 Subscription in advance 4,850 Cash 1,100 1,32,980 1,32,980  
 
     <br><br>
 
@@ -12664,7 +12345,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Balance c/d 15,000 By Profit &amp; loss A/c (bal fig) 37,000 57,000 57,000 REVISION TEST PAPER
+    To Balance c/d 15,000 By Profit &amp; loss A/c (bal fig) 37,000 57,000 57,000
   `,
   },
   {
@@ -12683,10 +12364,6 @@ const descriptiveQuestions = [
       have been made on 1.4.2022 You are required to prepare Income and
       Expenditure account and the Closing balance sheet as of 31st March 2024 in
       the books of Masters Club.
-    </p>
-
-    <p>
-      Accounts from Incomplete Records
     </p>
   `,
 
@@ -12745,13 +12422,12 @@ const descriptiveQuestions = [
 
     <p>
       Balances 31.03.2023 31.03.2024 Land 5,00,000 5,00,000 Plant and Machinery
-      2,20,000 3,30,000 Office equipment 1,05,000 85,000 Debtors ? 2,25,000
-      Creditors for purchases 95,000 ?
+      2,20,000 3,30,000 Office equipment 1,05,000 85,000 Debtors? 2,25,000
+      Creditors for purchases 95,000?
     </p>
 
     <p>
-      Creditors for office expenses 20,000 15,000 Stock ? 65,000 REVISION TEST
-      PAPER Long term loan from FBI @ 12%. 1,60,000 100,000 Bank 25,000 ?
+      Creditors for office expenses 20,000 15,000 Stock? 65,000 Long term loan from FBI @ 12%. 1,60,000 100,000 Bank 25,000?
     </p>
 
     <p>
@@ -12787,7 +12463,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER Partnership Accounts Profit and Loss Appropriation
+       Partnership Accounts Profit and Loss Appropriation
       Account
     </p>
   `,
@@ -12847,7 +12523,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Add: Net Profit 94,300 9,89,800 Plant and Machinery (W.N.4a) (3,30,000-21,750) 3,08,250 Creditors for Purchases (W.N. 8) 1,05,500 Office Equipment (85,000-12,750) 72,250 REVISION TEST PAPER Outstanding expenses Loan from FBI 15,000 1,00,000 Debtors (W.N. 7) Stock 2,25,000 65,000 Bank Balance (W.N. 9) 39,800 12,10,300 12,10,300
+    Add: Net Profit 94,300 9,89,800 Plant and Machinery (W.N.4a) (3,30,000-21,750) 3,08,250 Creditors for Purchases (W.N. 8) 1,05,500 Office Equipment (85,000-12,750) 72,250 Outstanding expenses Loan from FBI 15,000 1,00,000 Debtors (W.N. 7) Stock 2,25,000 65,000 Bank Balance (W.N. 9) 39,800 12,10,300 12,10,300
 
     <br><br>
 
@@ -12868,7 +12544,7 @@ const descriptiveQuestions = [
     <ul>
       <li>
         (a) Akbar and Bali are partners in a firm sharing profits and losses
-        equally. On 1st April, 2023 the balance of their Capital Accounts were :
+        equally. On 1st April, 2023 the balance of their Capital Accounts were:
         Akbar ₹ 50,000 and Bali ₹ 40,000. On that date the balances of their Current
         Accounts were: Akbar ₹ 10,000 (credit) and Bali ₹ 3,000 (debit). Interest @
         5% p.a. is to be allowed on the balance of Capital Accounts as on 1.4.2023.
@@ -12882,9 +12558,7 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <p>
-      Calculation of goodwill
-    </p>
+    
 
     <ul>
       <li>
@@ -12931,7 +12605,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    6,550 Akbar Bali 29,475 29,475 58,950 73,000 73,000 Partners’ Capital Account Date Akbar Bali Date Akbar Bali 31.03.24 To Balance c/d 50,000 40,000 01.04.23 By Balance b/d 50,000 40,000 50,000 40,000 50,000 40,000 REVISION TEST PAPER Partners’ Current Account Date Akbar Bali Date Akbar Bali 01.04.23 To Balance b/d - 3,000 01.04.23 By Balance b/d 10,000 31.03.24 To Drawings A/c 1,000 2,000 31.03.24 By Interest on Capital 2,500 2,000 31.03.24 To Balance c/d 40,975 29,475 31.03.24 By Salary 3,000 31.03.24 By Profit and Loss App A/c 29,475 29,475 41,975 34,475 41,975 34,475
+    6,550 Akbar Bali 29,475 29,475 58,950 73,000 73,000 Partners’ Capital Account Date Akbar Bali Date Akbar Bali 31.03.24 To Balance c/d 50,000 40,000 01.04.23 By Balance b/d 50,000 40,000 50,000 40,000 50,000 40,000 Partners’ Current Account Date Akbar Bali Date Akbar Bali 01.04.23 To Balance b/d - 3,000 01.04.23 By Balance b/d 10,000 31.03.24 To Drawings A/c 1,000 2,000 31.03.24 By Interest on Capital 2,500 2,000 31.03.24 To Balance c/d 40,975 29,475 31.03.24 By Salary 3,000 31.03.24 By Profit and Loss App A/c 29,475 29,475 41,975 34,475 41,975 34,475
 
     <br><br>
 
@@ -12951,7 +12625,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Goodwill = Super Profit x Number of Year’s purchased = ₹ 18,000 x 3 = ₹ 54,000 REVISION TEST PAPER
+    Goodwill = Super Profit x Number of Year’s purchased = ₹ 18,000 x 3 = ₹ 54,000
   `,
   },
   {
@@ -12972,7 +12646,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER Liabilities ₹ Assets ₹ Capitals: Land 30,000 Mr. X
+       Liabilities ₹ Assets ₹ Capitals: Land 30,000 Mr. X
       2,40,000 Buildings 6,00,000 Mr. Y 60,000 Plant and machinery 3,90,000 Mr. Z
       90,000 3,90,000 Furniture 1,29,000 Reserves Investments 36,000
       (un-appropriated profit) 60,000 Inventories 3,90,000 Long Term Debt 9,00,000
@@ -13012,7 +12686,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      REVISION TEST PAPER You are required to prepare
+       You are required to prepare
     </p>
 
     <ul>
@@ -13082,7 +12756,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To P’s capital A/c 1,80,000 4,45,680 4,45,680 REVISION TEST PAPER Balance Sheet of Acme &amp; Co.
+    To P’s capital A/c 1,80,000 4,45,680 4,45,680 Balance Sheet of Acme &amp; Co.
 
     <br><br>
 
@@ -13102,7 +12776,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       Neptune, Jupiter, Venus and Pluto had been carrying on business in
-      partnership sharing profits and losses in the ratio of 3 : 2 : 1 : 1. They
+      partnership sharing profits and losses in the ratio of 3: 2: 1: 1. They
       decide to dissolve the partnership on the basis of the following Balance
       Sheet as on 30th April, 2024:
     </p>
@@ -13140,9 +12814,7 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <p>
-      REVISION TEST PAPER
-    </p>
+    
 
     <ul>
       <li>
@@ -13198,10 +12870,6 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER
-
-    <br><br>
-
     To Bank A/c
 
     <br><br>
@@ -13238,15 +12906,15 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Balance b/d − − 10,000 12,000 By Balance b/d 1,00,000 60,000 − − REVISION TEST PAPER
+    To Balance b/d − − 10,000 12,000 By Balance b/d 1,00,000 60,000 − −  
 
     <br><br>
 
-    To Realisastion A/c (loss) 54,000 36,000 18,000 18,000 By General reserve A/c (3 : 2 : 1 :1) 24,000 16,000 8,000 8,000
+    To Realisastion A/c (loss) 54,000 36,000 18,000 18,000 By General reserve A/c (3: 2: 1:1) 24,000 16,000 8,000 8,000
 
     <br><br>
 
-    To Venus's Capital A/c (loss) (W.N.1) 11,143 6,857 − − By Capital reserve A/c (3 : 2 : 1 :1) 6,000 4,000 2,000 2,000
+    To Venus's Capital A/c (loss) (W.N.1) 11,143 6,857 − − By Capital reserve A/c (3: 2: 1:1) 6,000 4,000 2,000 2,000
 
     <br><br>
 
@@ -13312,8 +12980,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Bonus Issue and Redemption of Preference Shares
-    </p>
+      Bonus Issue and</p>
   `,
 
     solution_html: `
@@ -13327,7 +12994,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Equity Share Application A/c 30,000 (Money received on applications for REVISION TEST PAPER 30,000 shares @ ₹ 1 per share) Equity Share Application A/c Dr. 30,000
+    To Equity Share Application A/c 30,000 (Money received on applications for 30,000 shares @ ₹ 1 per share) Equity Share Application A/c Dr. 30,000
 
     <br><br>
 
@@ -13371,7 +13038,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Equity Share First Call A/c Dr. 89,100 REVISION TEST PAPER
+    Equity Share First Call A/c Dr. 89,100  
 
     <br><br>
 
@@ -13419,7 +13086,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Equity Share Second and 1,16,400 REVISION TEST PAPER Final Call A/c (Second and Final call money received on 29,100 shares at ₹ 4 per share) OR Bank A/c Calls in arrears A/c
+    To Equity Share Second and 1,16,400 Final Call A/c (Second and Final call money received on 29,100 shares at ₹ 4 per share) OR Bank A/c Calls in arrears A/c
 
     <br><br>
 
@@ -13459,7 +13126,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Capital Reserve A/c (W.N.1) (Profit on re-issue transferred to Capital Reserve) Dr. 1,650 1,650 REVISION TEST PAPER
+    To Capital Reserve A/c (W.N.1) (Profit on re-issue transferred to Capital Reserve) Dr. 1,650 1,650  
 
     <br><br>
 
@@ -13497,7 +13164,7 @@ const descriptiveQuestions = [
     <p>
       Liabilities ₹ Assets ₹ Share Capital Fixed Assets 3,00,000 Authorised
       Less:Dep 1,00,000 2,00,000 10,000 10% Redeemable Preference Investments
-      1,00,000 REVISION TEST PAPER Shares of ₹ 10 each 1,00,000 90,000 Equity
+      1,00,000 Shares of ₹ 10 each 1,00,000 90,000 Equity
       Shares of ₹ 10 each 9,00,000 10,00,000 Issued, Subscribed and Paid-up
       Capital Current Assets and Loans and Advances 10,000 10% Redeemable
       Preference Inventory 45,000 Shares of ₹ 10 each 1,00,000 Trade receivables
@@ -13519,7 +13186,7 @@ const descriptiveQuestions = [
 
     <p>
       The following additional information is available with regard to company’s
-      operation :
+      operation:
     </p>
   `,
 
@@ -13554,7 +13221,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Premium on Redemption of Preference shares 10,000 (Amount of premium payable on redemption of preference shares) REVISION TEST PAPER Bank A/c Dr. 90,000 Profit and Loss A/c Dr. 10,000
+    To Premium on Redemption of Preference shares 10,000 (Amount of premium payable on redemption of preference shares) Bank A/c Dr. 90,000 Profit and Loss A/c Dr. 10,000
 
     <br><br>
 
@@ -13636,10 +13303,6 @@ const descriptiveQuestions = [
     <p>
       The company redeemed the preference shares at a premium of 10%.
     </p>
-
-    <p>
-      REVISION TEST PAPER
-    </p>
   `,
 
     solution_html: `
@@ -13653,7 +13316,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Balance c/d 15,000 By Profit &amp; loss A/c (bal fig) 37,000 57,000 57,000 REVISION TEST PAPER
+    To Balance c/d 15,000 By Profit &amp; loss A/c (bal fig) 37,000 57,000 57,000
   `,
   },
   {
@@ -13730,7 +13393,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Closing Balance (85,000) Sale of Office Equipments 20,000 Balance of Office Equipments after sale 85,000 Depreciation @15% 12,750 REVISION TEST PAPER
+    Less: Closing Balance (85,000) Sale of Office Equipments 20,000 Balance of Office Equipments after sale 85,000 Depreciation @15% 12,750
   `,
   },
   {
@@ -13751,10 +13414,6 @@ const descriptiveQuestions = [
     <p>
       You are required to prepare necessary journal entries to record redemption
       and issue of bonus shares.
-    </p>
-
-    <p>
-      Issue of Debentures
     </p>
   `,
 
@@ -13809,7 +13468,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Himalayan Ltd. A/c 8,80,000 REVISION TEST PAPER
+    To Himalayan Ltd. A/c 8,80,000  
 
     <br><br>
 
@@ -13841,7 +13500,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Debentures Allotment A/c 3,60,000 (Allotment money received) 2024 Mar,31 Profit and Loss A/c Dr. 90,000 REVISION TEST PAPER
+    To Debentures Allotment A/c 3,60,000 (Allotment money received) 2024 Mar,31 Profit and Loss A/c Dr. 90,000  
 
     <br><br>
 
@@ -13899,10 +13558,6 @@ const descriptiveQuestions = [
     <br><br>
 
     (iii) Retirement of bills of exchange: Sometimes, the acceptor of a bill of exchange has spare funds much before the maturity date of the bill of exchange accepted by him. He may, therefore, desire to pay the bill before the due date. In such a circumstance, the acceptor shall ask the payee or the holder of the bill to accept cash before the maturity date. If the payee agrees, the acceptor may be allowed a rebate or discount on such early payment. This rebate is generally the interest at an agreed rate for the period between the date of payment and date of maturity. The interest/rebate/ discount becomes the income of the acceptor and expense of the payee. It is a consideration for premature payment. When a bill is paid before due date, it is said to be retired under rebate.
-
-    <br><br>
-
-    REVISION TEST PAPER
 
     <br><br>
 
@@ -13965,10 +13620,6 @@ const descriptiveQuestions = [
         future one.
       </li>
     </ul>
-
-    <p>
-      Theoretical Framework
-    </p>
   `,
 
     solution_html: `
@@ -13990,10 +13641,6 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       Explain Cash and Mercantile system of accounting.
-    </p>
-
-    <p>
-      REVISION TEST PAPER Journal Entries
     </p>
   `,
 
@@ -14068,10 +13715,6 @@ const descriptiveQuestions = [
         (v) Amount spent on renewal fee of patent rights.
       </li>
     </ul>
-
-    <p>
-      Cash Book
-    </p>
   `,
 
     solution_html: `
@@ -14085,7 +13728,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER Machine of life Estimated Machineof ostc TotalonDepreciati Hourly = = hours 000,50 000,00,10\` = ₹ 20 per hour If the machine runs for say, 2,000 hours in a particular period, depreciation for the period will be 2,000 hours × ₹ 20 = ₹ 40,000.
+     Machine of life Estimated Machineof ostc TotalonDepreciati Hourly = = hours 000,50 000,00,10₹ = ₹ 20 per hour If the machine runs for say, 2,000 hours in a particular period, depreciation for the period will be 2,000 hours × ₹ 20 = ₹ 40,000.
 
     <br><br>
 
@@ -14115,7 +13758,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      REVISION TEST PAPER 2024 ₹ March 1 Cash in hand 30,000 1 Cash at bank
+       2024 ₹ March 1 Cash in hand 30,000 1 Cash at bank
       1,20,000 2 Paid into bank 10,000 5 Bought furniture and issued cheque 15,000
       8 Purchased goods for cash 5,000 12 Received cash from Mohan 9,800 Discount
       allowed to him 200 14 Cash sales 50,000 16 Paid to Lata by cheque 14,500
@@ -14140,8 +13783,7 @@ const descriptiveQuestions = [
         through the Purchase Book.
       </li>
       <li>
-        (iii) An amount of ₹ 2,000 due from Mahesh Chand which had REVISION TEST
-        PAPER been written off as a bad debit in the previous year was unexpectedly
+        (iii) An amount of ₹ 2,000 due from Mahesh Chand which had been written off as a bad debit in the previous year was unexpectedly
         recovered and has been posted to the personal account of Mahesh Chand.
       </li>
       <li>
@@ -14152,10 +13794,6 @@ const descriptiveQuestions = [
         (v) Goods worth ₹ 1,500 returned by Ritu have not been recorded anywhere.
       </li>
     </ul>
-
-    <p>
-      Bank Reconciliation Statement
-    </p>
   `,
 
     solution_html: `
@@ -14193,7 +13831,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       According to the cash-book of Mihir there was balance of ₹ 4,45,000 in his
-      bank on 30th June, 2024 On investigation you find that :
+      bank on 30th June, 2024 On investigation you find that:
     </p>
 
     <ul>
@@ -14240,10 +13878,6 @@ const descriptiveQuestions = [
         (2) To prepare a statement reconciling it with the bank pass book.
       </li>
     </ul>
-
-    <p>
-      REVISION TEST PAPER Valuation of Inventories
-    </p>
   `,
 
     solution_html: `
@@ -14277,7 +13911,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Cheques paid into bank for collection but not collected till 30th June, 2024 (55,500) Balance as per pass book 4,96,050 REVISION TEST PAPER
+    Less: Cheques paid into bank for collection but not collected till 30th June, 2024 (55,500) Balance as per pass book 4,96,050
   `,
   },
   {
@@ -14293,7 +13927,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       From the following particulars ascertain the value of inventories as on 31st
-      March, 2024 :
+      March, 2024:
     </p>
 
     <p>
@@ -14308,10 +13942,6 @@ const descriptiveQuestions = [
     <p>
       Except the above mentioned transaction, gross profit earned during the year
       was 20 % on sales.
-    </p>
-
-    <p>
-      Depreciation and Amortisation
     </p>
   `,
 
@@ -14372,10 +14002,6 @@ const descriptiveQuestions = [
       Give the motor truck account for the years ending 31st March, 2023 and 31st
       March,2024.
     </p>
-
-    <p>
-      Bills of Exchange
-    </p>
   `,
 
     solution_html: `
@@ -14385,7 +14011,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Profit &amp; Loss A/c 7,50,000 01.01.23 By Depreciation on lost assets 7,50,000 To Profit on settlement of Truck (W. Note 1) 01.01.23 To Bank A/c 60,00,000 31.03.23 By Depreciation A/c (W Note 3) 93,00,000 31.03.23 By balance c/d 2,82,00,000 4,17,50,000 4,17,50,000 01.04.23 To balance b/d 2,82,00,000 31.03.24 By Depreciation A/c (W Note 3) 1,02,00,000 31.03.24 By balance c/d 1,80,00,000 REVISION TEST PAPER 2,82,00,000 2,82,00,000
+    To Profit &amp; Loss A/c 7,50,000 01.01.23 By Depreciation on lost assets 7,50,000 To Profit on settlement of Truck (W. Note 1) 01.01.23 To Bank A/c 60,00,000 31.03.23 By Depreciation A/c (W Note 3) 93,00,000 31.03.23 By balance c/d 2,82,00,000 4,17,50,000 4,17,50,000 01.04.23 To balance b/d 2,82,00,000 31.03.24 By Depreciation A/c (W Note 3) 1,02,00,000 31.03.24 By balance c/d 1,80,00,000 2,82,00,000 2,82,00,000
 
     <br><br>
 
@@ -14409,7 +14035,7 @@ const descriptiveQuestions = [
       with his bank for ₹ 99,000 on 3rd October, 2023. Before the due date, Aadya
       approached Aanya for renewal of the bill. Aanya agreed on the conditions
       that ₹ 50,000 be paid immediately together with interest on the remaining
-      amount at 12% per annum for 3 months and REVISION TEST PAPER for the
+      amount at 12% per annum for 3 months and for the
       balance, Aadya should accept a new bill at three months. These arrangements
       were carried out. But afterwards, Aadya became insolvent and 40% of the
       amount could be recovered from his estate.
@@ -14459,7 +14085,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Bills Receivable A/c 50,000 (Being the dishonour of the bill due to Aadya’s insolvency) Bank A/c Dr. 20,000 REVISION TEST PAPER Bad Debts A/c Dr. 30,000
+    To Bills Receivable A/c 50,000 (Being the dishonour of the bill due to Aadya’s insolvency) Bank A/c Dr. 20,000 Bad Debts A/c Dr. 30,000
 
     <br><br>
 
@@ -14478,7 +14104,7 @@ const descriptiveQuestions = [
 
     question_html: `
     <p>
-      The following is the Trial Balance of Mr. Shekhar on 31st March, 2024 :
+      The following is the Trial Balance of Mr. Shekhar on 31st March, 2024:
     </p>
 
     <p>
@@ -14489,10 +14115,10 @@ const descriptiveQuestions = [
       50,000 - Fixed Deposit with Bank 2,00,000 - Interest on Fixed Deposit -
       20,000 Cash - 8,000 Suspense A/c - 2,000 Depreciation 14,000 - Rent (17
       months upto 31.8.2024) 17,000 - Investments 12% (01.8.2023) 2,50,000 - Bank
-      Balance 1,69,000 - 31,19,000 31,19,000 REVISION TEST PAPER Stock on 31st
+      Balance 1,69,000 - 31,19,000 31,19,000 Stock on 31st
       March, 2024 was valued at ₹ 1,00,000. Depreciation is to be provided at 10%
       per annum on fixed assets purchased during the year. A scrutiny of the books
-      of account revealed the following matters :
+      of account revealed the following matters:
     </p>
 
     <ul>
@@ -14518,10 +14144,6 @@ const descriptiveQuestions = [
     <p>
       Give the necessary Journal Entries in respect of (i) to (iv) and prepare the
       Final Accounts for the year ended 31st March, 2024.
-    </p>
-
-    <p>
-      Financial Statements of Not for Profit Organizations
     </p>
   `,
 
@@ -14572,7 +14194,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Opening Stock 60,000 By Sales 22,00,000 REVISION TEST PAPER
+    To Opening Stock 60,000 By Sales 22,00,000  
 
     <br><br>
 
@@ -14624,7 +14246,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Add: Purchases not recorded 16,000 2,36,000 Debtors Investments 2,50,000 2,50,000 Overdraft 8,000 Interest accrued on Investment 20,000 Bank fixed 2,00,000 REVISION TEST PAPER deposit Prepaid Expenses (6000+5000) 11,000 Bank 1,69,000 13,30,000 13,30,000
+    Add: Purchases not recorded 16,000 2,36,000 Debtors Investments 2,50,000 2,50,000 Overdraft 8,000 Interest accrued on Investment 20,000 Bank fixed 2,00,000 deposit Prepaid Expenses (6000+5000) 11,000 Bank 1,69,000 13,30,000 13,30,000
   `,
   },
   {
@@ -14654,8 +14276,7 @@ const descriptiveQuestions = [
         (2) Subscription received during the year ₹ 3,75,000
       </li>
       <li>
-        (3) Payments for Sports Material during the year ₹ 2,25,000 REVISION TEST
-        PAPER You are required to:
+        (3) Payments for Sports Material during the year ₹ 2,25,000 You are required to:
       </li>
       <li>
         (A) Calculate the amount of Subscription and Sports Material that will
@@ -14707,7 +14328,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Stock of sports material on 31.3.2024 (1,12,500) Amount of Sports Material appearing in Income &amp; REVISION TEST PAPER Expenditure Account 2,17,500 Balance Sheet of M/s Sanyam Club for the year ended 31st March, 2024 (An extract) Liabilities ₹ Assets ₹ Unearned Subscription 5,250 Subscription receivable 16,500 Amount due for sports material 97,500 Stock of sports material 1,12,500
+    Less: Stock of sports material on 31.3.2024 (1,12,500) Amount of Sports Material appearing in Income &amp; Expenditure Account 2,17,500 Balance Sheet of M/s Sanyam Club for the year ended 31st March, 2024 (An extract) Liabilities ₹ Assets ₹ Unearned Subscription 5,250 Subscription receivable 16,500 Amount due for sports material 97,500 Stock of sports material 1,12,500
   `,
   },
   {
@@ -14723,7 +14344,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       Shivam Enterprises maintain their books of accounts under single entry
-      system. The Balance-Sheet as on 31st March, 2023 was as follows :
+      system. The Balance-Sheet as on 31st March, 2023 was as follows:
     </p>
 
     <p>
@@ -14739,7 +14360,7 @@ const descriptiveQuestions = [
       April, 2023 1,20,000 Payment to trade creditors 1,24,83,000 Cash sales
       1,10,70,000 Sundry expenses paid 9,31,050 Receipts from trade debtors
       27,75,000 Drawings 3,60,000 Cash in hand &amp; at Bank on 31st March, 2024
-      1,90,950 1,39,65,000 1,39,65,000 REVISION TEST PAPER Additional Information:
+      1,90,950 1,39,65,000 1,39,65,000 Additional Information:
     </p>
 
     <ul>
@@ -14777,8 +14398,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Partnership Accounts Calculation of Goodwill
-    </p>
+      Partnership Accounts</p>
   `,
 
     solution_html: `
@@ -14816,7 +14436,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Net Profit (b.f.) 4,40,250 14,35,500 14,35,500 Balance Sheet of Shivam Enterprises as at 31st March, 2024 Liabilities Amount ₹ Assets Amount ₹ Capital Furniture &amp; Fittings 1,50,000 Opening balance 6,75,000 Less: Depreciation (22,500) 1,27,500 REVISION TEST PAPER
+    To Net Profit (b.f.) 4,40,250 14,35,500 14,35,500 Balance Sheet of Shivam Enterprises as at 31st March, 2024 Liabilities Amount ₹ Assets Amount ₹ Capital Furniture &amp; Fittings 1,50,000 Opening balance 6,75,000 Less: Depreciation (22,500) 1,27,500  
 
     <br><br>
 
@@ -14858,10 +14478,6 @@ const descriptiveQuestions = [
         of Super Profit.
       </li>
     </ul>
-
-    <p>
-      Admission of Partner
-    </p>
   `,
 
     solution_html: `
@@ -14879,7 +14495,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Normal Profit = Capital Employed x 20/100 = ₹ 2,00,000 Average Profit = ₹ 3,00,000 Super Profit = Average profit – Normal Profit REVISION TEST PAPER =₹ 3,00,000 – ₹ 2,00,000 = ₹ 1,00,000 Goodwill = Super Profit x Number of years’ purchase = ₹ 1,00,000 x 2 = ₹ 2,00,000
+    Normal Profit = Capital Employed x 20/100 = ₹ 2,00,000 Average Profit = ₹ 3,00,000 Super Profit = Average profit – Normal Profit =₹ 3,00,000 – ₹ 2,00,000 = ₹ 1,00,000 Goodwill = Super Profit x Number of years’ purchase = ₹ 1,00,000 x 2 = ₹ 2,00,000
   `,
   },
   {
@@ -14899,7 +14515,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER Balance Sheet as at 31st March, 2024 Liabilities (₹)
+       Balance Sheet as at 31st March, 2024 Liabilities (₹)
       Assets (₹) Capital accounts Cash in hand 1,15,000 P 2,85,000 Cash at bank
       1,10,000 Q 1,55,000 4,40,000 Sundry Debtors 1,60,000 Creditors 3,75,000
       Stock 2,00,000 General reserve 60,000 Bills receivable 30,000 Land and
@@ -14935,10 +14551,6 @@ const descriptiveQuestions = [
 
     <p>
       Prepare Revaluation Account and Partners Capital Accounts.
-    </p>
-
-    <p>
-      Issue and Redemption of Shares
     </p>
   `,
 
@@ -15007,8 +14619,7 @@ const descriptiveQuestions = [
       Happy Limited registered with an authorised equity capital of ₹ 4,00,000
       divided into 4,000 shares of ₹ 100 each, issued for subscription of 2,000
       shares payable at ₹ 25 per share on application, ₹ 30 per share on
-      allotment, ₹ 20 per share on first call and the balance as and when REVISION
-      TEST PAPER required. Application money on 2,000 shares was duly received and
+      allotment, ₹ 20 per share on first call and the balance as and when required. Application money on 2,000 shares was duly received and
       allotment was made to them. The allotment amount was received in full, but
       when the first call was made, one shareholder failed to pay the amount on
       200 shares held by him and another shareholder with 100 shares, paid the
@@ -15016,16 +14627,12 @@ const descriptiveQuestions = [
       the necessary journal entries in the books of the company to record these
       transactions.
     </p>
-
-    <p>
-      Issue and Redemption of Debentures
-    </p>
   `,
 
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Journal entries in the books of Happy Limited Bank A/c Dr. 50,000 REVISION TEST PAPER
+    Journal entries in the books of Happy Limited Bank A/c Dr. 50,000  
 
     <br><br>
 
@@ -15093,7 +14700,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Bank A/c 3,500 (Being money on 35,000 debentures refunded as per Board’s Resolution No…..dated…) REVISION TEST PAPER April 7 12% Debentures Application A/c Dr. 35,000
+    To Bank A/c 3,500 (Being money on 35,000 debentures refunded as per Board’s Resolution No…..dated…) April 7 12% Debentures Application A/c Dr. 35,000
 
     <br><br>
 
@@ -15152,7 +14759,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       Following is the extract of Balance Sheet of Goldstar Ltd. as at 31st March,
-      2024 :
+      2024:
     </p>
 
     <p>
@@ -15161,7 +14768,7 @@ const descriptiveQuestions = [
 
     <p>
       3,00,000 equity shares of ₹ 10 each 30,00,000 25,000,10% preference shares
-      of ₹ 10 each 2,50,000 32,50,000 REVISION TEST PAPER Issued and subscribed
+      of ₹ 10 each 2,50,000 32,50,000 Issued and subscribed
       capital:
     </p>
 
@@ -15201,7 +14808,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Bonus to Equity Shareholders A/c 10,80,000 (Being bonus issue @ two shares for every five shares held by utilizing various reserves REVISION TEST PAPER as per Board’s Resolution dated...) Bonus to Shareholders A/c Dr. 10,80,000
+    To Bonus to Equity Shareholders A/c 10,80,000 (Being bonus issue @ two shares for every five shares held by utilizing various reserves as per Board’s Resolution dated...) Bonus to Shareholders A/c Dr. 10,80,000
 
     <br><br>
 
@@ -15233,7 +14840,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Utilised for bonus issue (75,000) Nil General reserve 3,60,000 REVISION TEST PAPER
+    Less: Utilised for bonus issue (75,000) Nil General reserve 3,60,000  
 
     <br><br>
 
@@ -15356,7 +14963,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      FOUNDATION COURSE REVISION TEST PAPER
+      FOUNDATION COURSE  
     </p>
 
     <ul>
@@ -15376,16 +14983,12 @@ const descriptiveQuestions = [
         but before the payment of equity dividend.
       </li>
     </ul>
-
-    <p>
-      Theoretical Framework
-    </p>
   `,
 
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Checking of the arithmetical accuracy of the accounting entries: Trial Balance enables one to establish whether the REVISION TEST PAPER posting and other accounting processes have been carried out without committing arithmetical errors. In other words, the trial balance helps to establish the arithmetical accuracy of the books.
+    Checking of the arithmetical accuracy of the accounting entries: Trial Balance enables one to establish whether the posting and other accounting processes have been carried out without committing arithmetical errors. In other words, the trial balance helps to establish the arithmetical accuracy of the books.
   `,
   },
   {
@@ -15407,10 +15010,6 @@ const descriptiveQuestions = [
         (b) State the advantages of setting Accounting Standards.
       </li>
     </ul>
-
-    <p>
-      Journal Entries
-    </p>
   `,
 
     solution_html: `
@@ -15472,7 +15071,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER Capital or Revenue Receipt or Expenditure
+       Capital or Revenue Receipt or Expenditure
     </p>
 
     <ul>
@@ -15496,10 +15095,6 @@ const descriptiveQuestions = [
         (v) Amount received from sale of land and building by a real estate dealer.
       </li>
     </ul>
-
-    <p>
-      Subsidiary Books
-    </p>
   `,
 
     solution_html: `
@@ -15529,7 +15124,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    FOUNDATION COURSE REVISION TEST PAPER Useful life is based on expected usage, with no presumption laid down for the same.
+    FOUNDATION COURSE Useful life is based on expected usage, with no presumption laid down for the same.
 
     <br><br>
 
@@ -15561,7 +15156,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    If an LLP or any of its partners act with the intent to defraud creditors of the LLP or any other person or for any fraudulent purpose, then the liability of the LLP and the concerned partners is unlimited. However, where the fraudulent act is carried out by a partner, the LLP is not liable if it is established by the LLP that the act was without the knowledge or authority of the LLP. Where the business is carried out with fraudulent intent or for fraudulent REVISION TEST PAPER purpose, every person who was knowingly a party is punishable with imprisonment and fine.
+    If an LLP or any of its partners act with the intent to defraud creditors of the LLP or any other person or for any fraudulent purpose, then the liability of the LLP and the concerned partners is unlimited. However, where the fraudulent act is carried out by a partner, the LLP is not liable if it is established by the LLP that the act was without the knowledge or authority of the LLP. Where the business is carried out with fraudulent intent or for fraudulent purpose, every person who was knowingly a party is punishable with imprisonment and fine.
 
     <br><br>
 
@@ -15637,9 +15232,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Less: Trade Discount @ 10% FOUNDATION COURSE REVISION TEST PAPER
-      Rectification of Errors
-    </p>
+      Less: Trade Discount @ 10% FOUNDATION COURSE</p>
 
     <ul>
       <li>
@@ -15673,10 +15266,6 @@ const descriptiveQuestions = [
     <p>
       You are required to pass journal entries to rectify the above mistakes.
     </p>
-
-    <p>
-      Bank Reconciliation Statement
-    </p>
   `,
 
     solution_html: `
@@ -15686,7 +15275,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Furniture A/C 30,000 (Being sale of furniture wrongly entered in sales book, now rectified) FOUNDATION COURSE REVISION TEST PAPER
+    To Furniture A/C 30,000 (Being sale of furniture wrongly entered in sales book, now rectified) FOUNDATION COURSE
   `,
   },
   {
@@ -15724,9 +15313,7 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <p>
-      REVISION TEST PAPER
-    </p>
+    
 
     <ul>
       <li>
@@ -15743,11 +15330,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      Prepare Bank Reconciliation Statement as on 31st December 2023. .
-    </p>
-
-    <p>
-      Valuation of Inventories
+      Prepare Bank Reconciliation Statement as on 31st December 2023..
     </p>
   `,
 
@@ -15816,8 +15399,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      FOUNDATION COURSE REVISION TEST PAPER Depreciation and Amortisation
-    </p>
+      FOUNDATION COURSE</p>
   `,
 
     solution_html: `
@@ -15831,7 +15413,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Gross Profit (20% of ₹ 40,000) 8,000 32,000 Cost of goods sent on approval basis (80% of ₹ 6,000) 4,800 86,800 REVISION TEST PAPER
+    Less: Gross Profit (20% of ₹ 40,000) 8,000 32,000 Cost of goods sent on approval basis (80% of ₹ 6,000) 4,800 86,800  
 
     <br><br>
 
@@ -15862,10 +15444,6 @@ const descriptiveQuestions = [
     <p>
       Give the Bus account for two years ending 31st December, 2023.
     </p>
-
-    <p>
-      Bills of Exchange
-    </p>
   `,
 
     solution_html: `
@@ -15879,7 +15457,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Profit &amp; Loss A/c - Profit on settlement of Truck (W. Note 1) Oct- 01 To Bank A/c 30,00,000 Dec- 31 By Depreciation A/c (W Note 3) 46,50,000 Dec- 31 By balance c/d 1,41,00,000 2,08,75,000 2,08,75,000 2023 2023 Jan- 01 To balance b/d 1,41,00,000 Dec- 31 By Depreciation A/c (W Note 3) 51,00,000 Dec- 31 By balance c/d 90,00,000 1,41,00,000 1,41,00,000 FOUNDATION COURSE REVISION TEST PAPER
+    To Profit &amp; Loss A/c - Profit on settlement of Truck (W. Note 1) Oct- 01 To Bank A/c 30,00,000 Dec- 31 By Depreciation A/c (W Note 3) 46,50,000 Dec- 31 By balance c/d 1,41,00,000 2,08,75,000 2,08,75,000 2023 2023 Jan- 01 To balance b/d 1,41,00,000 Dec- 31 By Depreciation A/c (W Note 3) 51,00,000 Dec- 31 By balance c/d 90,00,000 1,41,00,000 1,41,00,000 FOUNDATION COURSE  
 
     <br><br>
 
@@ -15948,7 +15526,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Chavi A/c 50,000 (Being the new bill drawn for the balance) Chavi A/c Dr. 50,000 FOUNDATION COURSE REVISION TEST PAPER
+    To Chavi A/c 50,000 (Being the new bill drawn for the balance) Chavi A/c Dr. 50,000 FOUNDATION COURSE  
 
     <br><br>
 
@@ -15986,7 +15564,7 @@ const descriptiveQuestions = [
     <p>
       Capital 9,50,000 Sundry Creditors 3,25,000 Purchase Returns 50,000 Loan from
       Mr. Sahil 4,00,000 Provision for Bad and Doubtful Debts 25,000 Sales
-      44,20,000 REVISION TEST PAPER Bank overdraft 6,00,000 Opening Stock:
+      44,20,000 Bank overdraft 6,00,000 Opening Stock:
     </p>
 
     <p>
@@ -15998,7 +15576,7 @@ const descriptiveQuestions = [
       Expenses 39,000 Sales Return 55,000 Bad Debts 15,000 Direct Wages (Factory)
       1,20,000 Power 80,000 Interest Paid on Bank overdraft 90,000 Carriage
       Inwards 30,000 Carriage Outwards 25,000 67,70,000 67,70,000 FOUNDATION
-      COURSE REVISION TEST PAPER Additional Information:
+      COURSE Additional Information:
     </p>
 
     <ul>
@@ -16028,10 +15606,6 @@ const descriptiveQuestions = [
     <p>
       You are required to prepare Manufacturing Account, Trading Account, Profit
       and Loss Account and Balance sheet for the year ended 31 March,2024.
-    </p>
-
-    <p>
-      Accounts from Incomplete records
     </p>
   `,
 
@@ -16086,7 +15660,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    By Closing Stock 4,37,500 REVISION TEST PAPER Manufacturing A/c 35,64,000
+    By Closing Stock 4,37,500 Manufacturing A/c 35,64,000
 
     <br><br>
 
@@ -16134,7 +15708,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Add: Net Profit 4,89,250 Plant &amp; Machinery 3,00,000 FOUNDATION COURSE REVISION TEST PAPER
+    Add: Net Profit 4,89,250 Plant &amp; Machinery 3,00,000 FOUNDATION COURSE  
 
     <br><br>
 
@@ -16166,7 +15740,7 @@ const descriptiveQuestions = [
       On 1st April, 2023 On 31st March, 2024 ₹ ₹ Cash in hand 1,750 1,400 Cash at
       bank 20,000 - Bank Overdraft - 1,800 Bills Receivable 15,000 25,000 Stock
       93,500 98,700 Debtors 60,000 70,000 Furniture and Fittings 65,000 65,000
-      Creditors 45,000 31,000 Bills Payable 5,000 Nil REVISION TEST PAPER Ankur
+      Creditors 45,000 31,000 Bills Payable 5,000 Nil Ankur
       introduced ₹ 10,000 as fresh capital on 1st October, 2023. He also withdrew
       ₹ 5,000 every month for his household expenses.
     </p>
@@ -16176,10 +15750,6 @@ const descriptiveQuestions = [
       fittings. Ascertain the profit earned by Ankur during the year ended 31st
       March, 2024 after depreciating furniture and fittings @ 10% per annum and
       creating a provision for bad debts @ 5% on debtors.
-    </p>
-
-    <p>
-      Partnership Accounts
     </p>
   `,
 
@@ -16198,7 +15768,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Capital as on 1st April, 2023 (W.N. 1) (2,05,250) Profits during the year 62,050 REVISION TEST PAPER
+    Less: Capital as on 1st April, 2023 (W.N. 1) (2,05,250) Profits during the year 62,050  
 
     <br><br>
 
@@ -16270,7 +15840,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      FOUNDATION COURSE REVISION TEST PAPER
+      FOUNDATION COURSE  
     </p>
 
     <ul>
@@ -16315,7 +15885,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Provision for bad and doubtful debts 1650 By Cash &amp; Bank - Joint life Policy 22,650 FOUNDATION COURSE REVISION TEST PAPER surrendered
+    To Provision for bad and doubtful debts 1650 By Cash &amp; Bank - Joint life Policy 22,650 FOUNDATION COURSE surrendered
 
     <br><br>
 
@@ -16355,7 +15925,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Revaluation A/c – 22,650 By Balance b/d 61,650 REVISION TEST PAPER surrender value of joint life policy
+    To Revaluation A/c – 22,650 By Balance b/d 61,650 surrender value of joint life policy
 
     <br><br>
 
@@ -16387,7 +15957,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Goodwill of the firm 42,000 Mr. X’s Share (2/7) 12,000 Gaining ratio of Y &amp; Z; Y = ½ - 3/7 = 1/14 Z = ½ - 2/7 = 3/14 Y:Z = 1:3 Therefore, Y will bear – ¼  12000 or ₹ 3,000 Z will bear = ¾  12000 or ₹ 9,000 FOUNDATION COURSE REVISION TEST PAPER
+    Goodwill of the firm 42,000 Mr. X’s Share (2/7) 12,000 Gaining ratio of Y &amp; Z; Y = ½ - 3/7 = 1/14 Z = ½ - 2/7 = 3/14 Y:Z = 1:3 Therefore, Y will bear – ¼  12000 or ₹ 3,000 Z will bear = ¾  12000 or ₹ 9,000 FOUNDATION COURSE
   `,
   },
   {
@@ -16424,10 +15994,6 @@ const descriptiveQuestions = [
       You are required to prepare a statement showing the distribution of cash as
       and when available, applying maximum possible loss procedure.
     </p>
-
-    <p>
-      Financial Statements of Not for Profit Organizations
-    </p>
   `,
 
     solution_html: `
@@ -16449,7 +16015,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    to partners in the profit sharing ratio i.e. 5 : 3 : 2 ₹ 31,920 (15,960) (9,576) (6,384) (31,920) Amounts at credit (2,520) (1,176) 5,376 1,680 Deficiency of Seema and Meena written off against Tina 2,520 1,176 (3,696) - Amount paid (2) – – 1,680 1,680 Balances in capital accounts (1 – 2) =
+    to partners in the profit sharing ratio i.e. 5: 3: 2 ₹ 31,920 (15,960) (9,576) (6,384) (31,920) Amounts at credit (2,520) (1,176) 5,376 1,680 Deficiency of Seema and Meena written off against Tina 2,520 1,176 (3,696) - Amount paid (2) – – 1,680 1,680 Balances in capital accounts (1 – 2) =
 
     <br><br>
 
@@ -16461,7 +16027,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    to partners in the ratio 5 : 3 : 2 (13,160) (7,896) (5,264) (26,320) REVISION TEST PAPER Amounts at credit and cash paid (4) 4,816 5,600 Balances in capital accounts left unpaid— Loss (3 – 4) = (5) 13,160 7,896 5,264 26,320
+    to partners in the ratio 5: 3: 2 (13,160) (7,896) (5,264) (26,320) Amounts at credit and cash paid (4) 4,816 5,600 Balances in capital accounts left unpaid— Loss (3 – 4) = (5) 13,160 7,896 5,264 26,320
   `,
   },
   {
@@ -16481,7 +16047,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER Receipts and Payments Account Receipts ₹ Payments ₹ To
+       Receipts and Payments Account Receipts ₹ Payments ₹ To
       Opening cash and bank balances 1,04,000 By Salaries 3,00,000 To Subscription
       6,96,000 By Rent and taxes 1,08,000 To Donations 2,00,000 By Electricity
       charges 12,000 To Interest on investments 24,000 By Sports goods 40,000 To
@@ -16496,7 +16062,7 @@ const descriptiveQuestions = [
       taxes 12,000 12,000 Electricity charges 16,000 20,000 Library Books 2,00,000
       - Sports goods 1,60,000 - Furniture and fixtures 2,00,000 - Subscription
       receivable 1,00,000 2,40,000 Investment government securities 10,00,000 -
-      Accrued interest 12,000 12,000 FOUNDATION COURSE REVISION TEST PAPER Provide
+      Accrued interest 12,000 12,000 FOUNDATION COURSE Provide
       depreciation as follows:
     </p>
 
@@ -16547,7 +16113,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Newspapers and 23,600 Investments (W.N.2) FOUNDATION COURSE REVISION TEST PAPER Periodicals By Sundry receipts 6,000
+    To Newspapers and 23,600 Investments (W.N.2) FOUNDATION COURSE Periodicals By Sundry receipts 6,000
 
     <br><br>
 
@@ -16571,7 +16137,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (W.N.3) Securities 10,00,000 Salaries 40,000 Accrued interest 12,000 Newspapers and 10,000 Subscriptions Periodicals Receivable 2,40,000 Electricity charges 20,000 Cash and bank Balance 2,40,400 Rent and taxes 12,000 82,000 21,92,400 21,92,400 REVISION TEST PAPER
+    (W.N.3) Securities 10,00,000 Salaries 40,000 Accrued interest 12,000 Newspapers and 10,000 Subscriptions Periodicals Receivable 2,40,000 Electricity charges 20,000 Cash and bank Balance 2,40,400 Rent and taxes 12,000 82,000 21,92,400 21,92,400  
 
     <br><br>
 
@@ -16623,7 +16189,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Outstanding (as on 31.3.2022) (20,000) (16,000) (12,000) (8,000) 3,20,000 16,000 1,08,000 23,600 FOUNDATION COURSE REVISION TEST PAPER
+    Less: Outstanding (as on 31.3.2022) (20,000) (16,000) (12,000) (8,000) 3,20,000 16,000 1,08,000 23,600 FOUNDATION COURSE  
 
     <br><br>
 
@@ -16683,7 +16249,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER Debentures
+       Debentures
     </p>
   `,
 
@@ -16726,7 +16292,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Share Capital A/c (Being first call money receivable) 60,000 60,000 REVISION TEST PAPER Bank A/c Dr.
+    To Share Capital A/c (Being first call money receivable) 60,000 60,000 Bank A/c Dr.
 
     <br><br>
 
@@ -16778,7 +16344,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Capital Reserve A/c (Being Profit on re-issue transfer to capital reserve account) 2,160 2,160 FOUNDATION COURSE REVISION TEST PAPER
+    To Capital Reserve A/c (Being Profit on re-issue transfer to capital reserve account) 2,160 2,160 FOUNDATION COURSE  
 
     <br><br>
 
@@ -16790,7 +16356,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Total Shares Applied =24,000 , Share Allotted = 20,000 share applied by Kamal=400 shares *24,000/20,000=480 shares.
+    Total Shares Applied =24,000, Share Allotted = 20,000 share applied by Kamal=400 shares *24,000/20,000=480 shares.
 
     <br><br>
 
@@ -16834,10 +16400,6 @@ const descriptiveQuestions = [
     <p>
       for the financial year 2023-24.
     </p>
-
-    <p>
-      Bonus Issue and Right Issue
-    </p>
   `,
 
     solution_html: `
@@ -16867,7 +16429,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Debenture Application A/c 1,80,000 (Being the application money received for 6000, 8% Debenture) REVISION TEST PAPER Debenture Application A/c Dr. 1,80,000
+    To Debenture Application A/c 1,80,000 (Being the application money received for 6000, 8% Debenture) Debenture Application A/c Dr. 1,80,000
 
     <br><br>
 
@@ -16930,8 +16492,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      FOUNDATION COURSE REVISION TEST PAPER Redemption of Preference Shares
-    </p>
+      FOUNDATION COURSE</p>
   `,
 
     solution_html: `
@@ -16949,7 +16510,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To Equity Share Capital A/c 2,00,000 (Final call of ₹ 2 per share on 1,00,000 equity shares due as per Board’s Resolution dated....) FOUNDATION COURSE REVISION TEST PAPER April 15 Bank A/c Dr. 2,00,000
+    To Equity Share Capital A/c 2,00,000 (Final call of ₹ 2 per share on 1,00,000 equity shares due as per Board’s Resolution dated....) FOUNDATION COURSE April 15 Bank A/c Dr. 2,00,000
 
     <br><br>
 
@@ -17015,7 +16576,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    To 12% Debenture A/c 4,00,000 (Being the issue of 4,000 Debentures of ₹ 100 each as per Board’s Resolution No…..dated……) REVISION TEST PAPER 10% Redeemable Preference Share Capital A/c Dr. 10,00,000 Premium on Redemption of Preference Shares A/c Dr. 1,00,000
+    To 12% Debenture A/c 4,00,000 (Being the issue of 4,000 Debentures of ₹ 100 each as per Board’s Resolution No…..dated……) 10% Redeemable Preference Share Capital A/c Dr. 10,00,000 Premium on Redemption of Preference Shares A/c Dr. 1,00,000
 
     <br><br>
 
@@ -17043,7 +16604,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Proceeds from new issue (₹ 8,00,000) Balance ₹ 2,00,000 FOUNDATION COURSE REVISION TEST PAPER
+    Less: Proceeds from new issue (₹ 8,00,000) Balance ₹ 2,00,000 FOUNDATION COURSE
   `,
   },
   {

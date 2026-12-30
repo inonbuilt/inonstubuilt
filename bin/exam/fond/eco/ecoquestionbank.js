@@ -102,7 +102,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "An example of ‘positive’ economic analysis would be:",
     "options": [
-      "an analysis of the relationship between the price of food and the quantity purchased. 1.29 NATURE AND SCOPE OF BUSINESS ECONOMICS",
+      "an analysis of the relationship between the price of food and the quantity purchased.",
       "determining how much income each person should be guaranteed.",
       "determining the ‘fair’ price for food.",
       "deciding how to distribute the output of the economy."
@@ -248,7 +248,7 @@ const mcqData = [
     "options": [
       "Unemployment rate decreases with industrialization",
       "Economics is a social science that studies human behaviour.",
-      "The minimum wage should be raised to ` 200/- per day",
+      "The minimum wage should be raised to ₹ 200/- per day",
       "India spends a huge amount of money on national defence."
     ],
     "answer": 2,
@@ -283,7 +283,7 @@ const mcqData = [
     "question": "The difference between positive and normative Economics is:",
     "options": [
       "Positive Economics explains the performance of the economy while normative Economics finds out the reasons for poor performance.",
-      "Positive Economics describes the facts of the economy while normative Economics involves evaluating whether some of these are good or bad for the welfare of the people. 1.31 NATURE AND SCOPE OF BUSINESS ECONOMICS",
+      "Positive Economics describes the facts of the economy while normative Economics involves evaluating whether some of these are good or bad for the welfare of the people.",
       "Normative Economics describes the facts of the economy while positive Economics involves evaluating whether some of these are good or bad for the welfare of the people.",
       "Positive Economics prescribes while normative Economics describes."
     ],
@@ -465,7 +465,7 @@ const mcqData = [
       "labour surplus economy where the relative price of capital is lower.",
       "capital surplus economy where the relative price of capital is lower.",
       "developed economy where technology is better.",
-      "developing economy where technology is poor. 1.33 NATURE AND SCOPE OF BUSINESS ECONOMICS"
+      "developing economy where technology is poor."
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Basic Problems of an Economy &amp; Role of Price Mechanism.",
@@ -679,7 +679,7 @@ const mcqData = [
     "question": "There is need of economic study, because –",
     "options": [
       "The resources are limited",
-      "The wants are unlimited 1.35 NATURE AND SCOPE OF BUSINESS ECONOMICS",
+      "The wants are unlimited",
       "The resources are unlimited",
       "Both a and b"
     ],
@@ -856,7 +856,7 @@ const mcqData = [
     "chapter_name": "Unit 3: Supply",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Contraction of demand is the result of :",
+    "question": "Contraction of demand is the result of:",
     "options": [
       "decrease in the number of consumers.",
       "increase in the price of the good concerned.",
@@ -894,7 +894,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "Which of the following pairs of goods is an example of substitutes?",
     "options": [
-      "Tea and sugar. 2.91 THEORY OF DEMAND AND SUPPLY",
+      "Tea and sugar.",
       "Tea and coffee.",
       "Pen and ink.",
       "Shirt and trousers."
@@ -1075,7 +1075,7 @@ const mcqData = [
     "question": "A movement along the demand curve for soft drinks is best described as:",
     "options": [
       "An increase in demand.",
-      "A decrease in demand. 2.93 THEORY OF DEMAND AND SUPPLY",
+      "A decrease in demand.",
       "A change in quantity demanded.",
       "A change in demand."
     ],
@@ -1216,7 +1216,7 @@ const mcqData = [
     "chapter_name": "Unit 3: Supply",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Suppose the price of movies seen at a theatre rises from ` 120 per person to ` 200 per person. The theatre manager observes that the rise in price causes attendance at a given movie to fall from 300 persons to 200 persons. What is the price elasticity of demand for movies? (Use Arc Elasticity Method)",
+    "question": "Suppose the price of movies seen at a theatre rises from ₹ 120 per person to ₹ 200 per person. The theatre manager observes that the rise in price causes attendance at a given movie to fall from 300 persons to 200 persons. What is the price elasticity of demand for movies? (Use Arc Elasticity Method)",
     "options": [
       ".5",
       ".8",
@@ -1234,7 +1234,7 @@ const mcqData = [
     "chapter_name": "Unit 3: Supply",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Suppose a department store has a sale on its silverware. If the price of a plate-setting is reduced from ` 300 to ` 200 and the quantity demanded increases from 3,000 plate- 2.95 THEORY OF DEMAND AND SUPPLY settings to 5,000 plate-settings, what is the price elasticity of demand for silverware? (Use Arc Elasticity Method)",
+    "question": "Suppose a department store has a sale on its silverware. If the price of a plate-setting is reduced from ₹ 300 to ₹ 200 and the quantity demanded increases from 3,000 plate- settings to 5,000 plate-settings, what is the price elasticity of demand for silverware? (Use Arc Elasticity Method)",
     "options": [
       ".8",
       "1.0",
@@ -1270,7 +1270,7 @@ const mcqData = [
     "chapter_name": "Unit 3: Supply",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If the local pizzeria raises the price of a medium pizza from ` 60 to ` 100 and quantity demanded falls from 700 pizzas a night to 100 pizzas a night, the price elasticity of demand for pizzas is :(Use Arc Elasticity Method)",
+    "question": "If the local pizzeria raises the price of a medium pizza from ₹ 60 to ₹ 100 and quantity demanded falls from 700 pizzas a night to 100 pizzas a night, the price elasticity of demand for pizzas is:(Use Arc Elasticity Method)",
     "options": [
       ".67",
       "1.5",
@@ -1328,7 +1328,7 @@ const mcqData = [
     "options": [
       "The bookstore is considering doubling the price of notebooks.",
       "A restaurant is considering lowering the price of its most expensive dishes by 50 percent.",
-      "An auto producer is interested in determining the response of consumers to the price of cars being lowered by ` 100.",
+      "An auto producer is interested in determining the response of consumers to the price of cars being lowered by ₹ 100.",
       "None of the above."
     ],
     "answer": 2,
@@ -1383,7 +1383,7 @@ const mcqData = [
       "It represents a small part of the consumer’s income.",
       "The good has many substitutes available.",
       "It is a necessity (as opposed to a luxury).",
-      "There is little time for the consumer to adjust to the price change. 2.97 THEORY OF DEMAND AND SUPPLY"
+      "There is little time for the consumer to adjust to the price change."
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Supply.",
@@ -1414,7 +1414,7 @@ const mcqData = [
     "chapter_name": "Unit 3: Supply",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Suppose a consumer’s income increases from ` 30,000 to ` 36,000. As a result, the consumer increases her purchases of compact discs (CDs) from 25 CDs to 30 CDs. What is the consumer’s income elasticity of demand for CDs? (Use Arc Elasticity Method)",
+    "question": "Suppose a consumer’s income increases from ₹ 30,000 to ₹ 36,000. As a result, the consumer increases her purchases of compact discs (CDs) from 25 CDs to 30 CDs. What is the consumer’s income elasticity of demand for CDs? (Use Arc Elasticity Method)",
     "options": [
       "0.5",
       "1.0",
@@ -1560,7 +1560,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "In the case of a Giffen good, the demand curve will usually be:",
     "options": [
-      "horizontal. 2.99 THEORY OF DEMAND AND SUPPLY",
+      "horizontal.",
       "downward-sloping to the right.",
       "vertical.",
       "upward-sloping to the right."
@@ -1666,7 +1666,7 @@ const mcqData = [
     "chapter_name": "Unit 3: Supply",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "An increase in the supply of a good is caused by :",
+    "question": "An increase in the supply of a good is caused by:",
     "options": [
       "Improvements in its production technology",
       "Fall in the prices of other goods which can be produced using the same inputs.",
@@ -1725,7 +1725,7 @@ const mcqData = [
       "Decrease in the number of producers.",
       "Decrease in the price of the good concerned.",
       "Increase in the prices of other goods.",
-      "Decrease in the outlay of sellers. 2.101 THEORY OF DEMAND AND SUPPLY"
+      "Decrease in the outlay of sellers."
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Supply.",
@@ -1905,7 +1905,7 @@ const mcqData = [
       "Potatoes are superior goods.",
       "Potatoes are necessities.",
       "Potatoes are inferior goods.",
-      "There is a need to increase the income of consumers so that they can purchase potatoes. 2.103 THEORY OF DEMAND AND SUPPLY"
+      "There is a need to increase the income of consumers so that they can purchase potatoes."
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Supply.",
@@ -2101,7 +2101,7 @@ const mcqData = [
     "question": "The quantity supplied of a good or service is the amount that",
     "options": [
       "is actually bought during a given time period at a given price",
-      "producers wish they could sell at a higher price 2.105 THEORY OF DEMAND AND SUPPLY",
+      "producers wish they could sell at a higher price",
       "producers plan to sell during a given time period at a given price",
       "people are willing to buy during a given time period at a given price"
     ],
@@ -2152,7 +2152,7 @@ const mcqData = [
     "chapter_name": "Unit 3: Supply",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If price of computers increases by 10% and supply increases by 25%. The elasticity of supply is :",
+    "question": "If price of computers increases by 10% and supply increases by 25%. The elasticity of supply is:",
     "options": [
       "2.5",
       "0.4",
@@ -2281,7 +2281,7 @@ const mcqData = [
     "question": "When supply curve moves to the left, it means",
     "options": [
       "lesser quantity is supplied at a given price",
-      "larger quantity is supplied at a given price 2.107 THEORY OF DEMAND AND SUPPLY",
+      "larger quantity is supplied at a given price",
       "prices have fallen and quantity is supplied at a lower price",
       "none of the above"
     ],
@@ -2404,7 +2404,7 @@ const mcqData = [
     "chapter_name": "Unit 3: Supply",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The price of a commodity decreases from ` 6 to ` 4 and the quantity demanded of the good increases from 10 units to 15 units. Find the coefficient of price elasticity.",
+    "question": "The price of a commodity decreases from ₹ 6 to ₹ 4 and the quantity demanded of the good increases from 10 units to 15 units. Find the coefficient of price elasticity.",
     "options": [
       "1.5",
       "2.5",
@@ -2422,7 +2422,7 @@ const mcqData = [
     "chapter_name": "Unit 3: Supply",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The supply function is given as Q= -100 + 10P. Find the elasticity using point method, when price is ` 15.",
+    "question": "The supply function is given as Q= -100 + 10P. Find the elasticity using point method, when price is ₹ 15.",
     "options": [
       "4",
       "-3",
@@ -2440,11 +2440,11 @@ const mcqData = [
     "chapter_name": "Unit 3: Supply",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The figure below shows the budget constraint of a consumer with an income of ` 900/- to spend on two commodities, namely ice cream and chocolates. 2.109 THEORY OF DEMAND AND SUPPLY The prices of these two commodities respectively are:",
+    "question": "The figure below shows the budget constraint of a consumer with an income of ₹ 900/- to spend on two commodities, namely ice cream and chocolates. The prices of these two commodities respectively are:",
     "options": [
-      "` 10 and ` 20",
-      "` 20 and ` 10",
-      "` 10 and ` 5",
+      "₹ 10 and ₹ 20",
+      "₹ 20 and ₹ 10",
+      "₹ 10 and ₹ 5",
       "Any of the above"
     ],
     "answer": 1,
@@ -2512,7 +2512,7 @@ const mcqData = [
     "chapter_name": "Unit 3: Supply",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If the price of air-conditioner increases from ` 30,000 to ` 30,010 and resultant change in demand is negligible, we use the measure of __________ to measure elasticity.",
+    "question": "If the price of air-conditioner increases from ₹ 30,000 to ₹ 30,010 and resultant change in demand is negligible, we use the measure of __________ to measure elasticity.",
     "options": [
       "Point elasticity of demand since it is a small change",
       "Arc elasticity of demand since it is a small change",
@@ -2589,7 +2589,7 @@ const mcqData = [
       "Elastic",
       "Inelastic",
       "Perfectly elastic",
-      "Perfectly inelastic 2.111 THEORY OF DEMAND AND SUPPLY"
+      "Perfectly inelastic"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Supply.",
@@ -2660,7 +2660,7 @@ const mcqData = [
     "options": [
       "Good X and Good Y are perfect complements",
       "Good X and Good Y are perfect substitutes",
-      "Good X and Good Y are remote substitutes 2.113 THEORY OF DEMAND AND SUPPLY",
+      "Good X and Good Y are remote substitutes",
       "Good X and Good Y are close substitutes"
     ],
     "answer": 3,
@@ -2713,7 +2713,7 @@ const mcqData = [
     "question": "Which of the following is not a characteristic of land?",
     "options": [
       "Its supply for the economy is limited.",
-      "It is immobile. v 3.55 THEORY OF PRODUCTION AND COST",
+      "It is immobile. v",
       "Its usefulness depends on human efforts.",
       "It is produced by our forefathers."
     ],
@@ -2877,7 +2877,7 @@ const mcqData = [
       "the short run, but not the long run.",
       "the long run, but not the short run.",
       "both the short run and the long run.",
-      "neither the short run nor the long run. v 3.57 THEORY OF PRODUCTION AND COST"
+      "neither the short run nor the long run. v"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Theory of Cost.",
@@ -3054,7 +3054,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "If a firm moves from one point on a production isoquant to another, which of the following will not happen.",
     "options": [
-      "A change in the ratio in which the inputs are combined to produce output. v 3.59 THEORY OF PRODUCTION AND COST",
+      "A change in the ratio in which the inputs are combined to produce output. v",
       "A change in the ratio of marginal products of the inputs.",
       "A change in the marginal rate of technical substitution.",
       "A change in the level of output."
@@ -3129,7 +3129,7 @@ const mcqData = [
       "Interest that could have been earned on retained earnings used by the firm to finance expansion.",
       "The payment of rent by the firm for the building in which it is housed.",
       "The interest payment made by the firm for funds borrowed from a bank.",
-      "The payment of wages by the firm. Use the following data to answer questions 27-29. Output (O) 0 1 2 3 4 5 6 Total Cost (TC) ` 240 ` 330 ` 410 ` 480 ` 540 ` 610 ` 690"
+      "The payment of wages by the firm. Use the following data to answer questions 27-29. Output (O) 0 1 2 3 4 5 6 Total Cost (TC) ₹ 240 ₹ 330 ₹ 410 ₹ 480 ₹ 540 ₹ 610 ₹ 690"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Theory of Cost.",
@@ -3144,10 +3144,10 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "The average fixed cost of 2 units of output is:",
     "options": [
-      "` 80",
-      "` 85",
-      "` 120",
-      "` 205"
+      "₹ 80",
+      "₹ 85",
+      "₹ 120",
+      "₹ 205"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Theory of Cost.",
@@ -3162,10 +3162,10 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "The marginal cost of the sixth unit of output is:",
     "options": [
-      "` 133",
-      "` 75",
-      "` 80",
-      "` 450"
+      "₹ 133",
+      "₹ 75",
+      "₹ 80",
+      "₹ 450"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Theory of Cost.",
@@ -3234,7 +3234,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "Which of the following statements is true of the relationship among the average cost functions?",
     "options": [
-      "ATC = AFC – AVC. v 3.61 THEORY OF PRODUCTION AND COST",
+      "ATC = AFC – AVC. v",
       "AVC = AFC + ATC.",
       "AFC = ATC + AVC.",
       "AFC = ATC – AVC."
@@ -3358,12 +3358,12 @@ const mcqData = [
     "chapter_name": "Unit 2: Theory of Cost",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "A firm’s average total cost is ` 300 at 5 units of output and ` 320 at 6 units of output. The marginal cost of producing the 6th unit is:",
+    "question": "A firm’s average total cost is ₹ 300 at 5 units of output and ₹ 320 at 6 units of output. The marginal cost of producing the 6th unit is:",
     "options": [
-      "` 20",
-      "` 120",
-      "` 320",
-      "` 420"
+      "₹ 20",
+      "₹ 120",
+      "₹ 320",
+      "₹ 420"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Theory of Cost.",
@@ -3376,12 +3376,12 @@ const mcqData = [
     "chapter_name": "Unit 2: Theory of Cost",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "A firm producing 7 units of output has an average total cost of ` 150 and has to pay ` 350 to its fixed factors of production whether it produces or not. How much of the average total cost is made up of variable costs?",
+    "question": "A firm producing 7 units of output has an average total cost of ₹ 150 and has to pay ₹ 350 to its fixed factors of production whether it produces or not. How much of the average total cost is made up of variable costs?",
     "options": [
-      "` 200",
-      "` 50",
-      "` 300",
-      "` 100"
+      "₹ 200",
+      "₹ 50",
+      "₹ 300",
+      "₹ 100"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Theory of Cost.",
@@ -3394,12 +3394,12 @@ const mcqData = [
     "chapter_name": "Unit 2: Theory of Cost",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "A firm has a variable cost of ` 1000 at 5 units of output. If fixed costs are ` 400, what will be the average total cost at 5 units of output?",
+    "question": "A firm has a variable cost of ₹ 1000 at 5 units of output. If fixed costs are ₹ 400, what will be the average total cost at 5 units of output?",
     "options": [
-      "` 280",
-      "` 60",
-      "` 120",
-      "` 1400 v 3.63 THEORY OF PRODUCTION AND COST"
+      "₹ 280",
+      "₹ 60",
+      "₹ 120",
+      "₹ 1400 v"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Theory of Cost.",
@@ -3412,12 +3412,12 @@ const mcqData = [
     "chapter_name": "Unit 2: Theory of Cost",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "A firm’s average fixed cost is ` 20 at 6 units of output. What will it be at 4 units of output?",
+    "question": "A firm’s average fixed cost is ₹ 20 at 6 units of output. What will it be at 4 units of output?",
     "options": [
-      "` 60",
-      "` 30",
-      "` 40",
-      "` 20"
+      "₹ 60",
+      "₹ 30",
+      "₹ 40",
+      "₹ 20"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Theory of Cost.",
@@ -3595,7 +3595,7 @@ const mcqData = [
     "question": "Laws of production does not include ……",
     "options": [
       "returns to scale.",
-      "law of diminishing returns to a factor. v 3.65 THEORY OF PRODUCTION AND COST",
+      "law of diminishing returns to a factor. v",
       "law of variable proportions.",
       "least cost combination of factors."
     ],
@@ -3741,7 +3741,7 @@ const mcqData = [
       "That input whose quantity can be quickly changed in the short run, in response to the desire of the company to change its production.",
       "That input whose quantity cannot be quickly changed in the short run, in response to the desire of the company to change its production.",
       "That input whose quantities can be easily changed in response to the desire to increase or reduce the level of production.",
-      "That input whose demand can be easily changed in response to the desire to increase or reduce the level of production. v 3.67 THEORY OF PRODUCTION AND COST"
+      "That input whose demand can be easily changed in response to the desire to increase or reduce the level of production. v"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Theory of Cost.",
@@ -3885,7 +3885,7 @@ const mcqData = [
       "the marginal product curve has a positive slope.",
       "the marginal product curve lies completely below the average product curve.",
       "total product increases.",
-      "marginal product is positive. v 3.69 THEORY OF PRODUCTION AND COST"
+      "marginal product is positive. v"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Theory of Cost.",
@@ -3988,7 +3988,7 @@ const mcqData = [
     "chapter_name": "Unit 2: Theory of Cost",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The marginal cost for a firm of producing the 9th unit of output is ` 20. Average cost at the same level of output is ` 15. Which of the following must be true?",
+    "question": "The marginal cost for a firm of producing the 9th unit of output is ₹ 20. Average cost at the same level of output is ₹ 15. Which of the following must be true?",
     "options": [
       "marginal cost and average cost are both falling",
       "marginal cost and average cost are both rising",
@@ -4047,7 +4047,7 @@ const mcqData = [
       "Economic costs include expenditures for hired resources while accounting costs do not.",
       "Accounting costs include opportunity costs which are deducted later to find paid out costs.",
       "Accounting costs include expenditures for hired resources while economic costs do not.",
-      "Economic costs add the opportunity cost of a firm which uses its own resources. v 3.71 THEORY OF PRODUCTION AND COST"
+      "Economic costs add the opportunity cost of a firm which uses its own resources. v"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Theory of Cost.",
@@ -4168,12 +4168,12 @@ const mcqData = [
     "chapter_name": "Unit 3: Price Output Determination under Different Market Forms",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "In the table below what will be equilibrium market price? Price (`) Demand (tonnes per annum) Supply (tonnes per annum) 1 1000 400 2 900 500 3 800 600 4 700 700 5 600 800 6 500 900 7 400 1000 8 300 1100",
+    "question": "In the table below what will be equilibrium market price? Price (₹) Demand (tonnes per annum) Supply (tonnes per annum) 1 1000 400 2 900 500 3 800 600 4 700 700 5 600 800 6 500 900 7 400 1000 8 300 1100",
     "options": [
-      "` 2",
-      "` 3",
-      "` 4",
-      "` 5"
+      "₹ 2",
+      "₹ 3",
+      "₹ 4",
+      "₹ 5"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Price Output Determination under Different Market Forms.",
@@ -4186,12 +4186,12 @@ const mcqData = [
     "chapter_name": "Unit 3: Price Output Determination under Different Market Forms",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Assume that when price is ` 20, the quantity demanded is 9 units, and when price is ` 19, the quantity demanded is 10 units. Based on this information, what is the marginal revenue resulting from an increase in output from 9 units to 10 units.",
+    "question": "Assume that when price is ₹ 20, the quantity demanded is 9 units, and when price is ₹ 19, the quantity demanded is 10 units. Based on this information, what is the marginal revenue resulting from an increase in output from 9 units to 10 units.",
     "options": [
-      "` 20",
-      "` 19",
-      "` 10",
-      "` 1"
+      "₹ 20",
+      "₹ 19",
+      "₹ 10",
+      "₹ 1"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Price Output Determination under Different Market Forms.",
@@ -4204,12 +4204,12 @@ const mcqData = [
     "chapter_name": "Unit 3: Price Output Determination under Different Market Forms",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Assume that when price is ` 20, the quantity demanded is 15 units, and when price is ` 18, the quantity demanded is 16 units. Based on this information, what is the marginal revenue resulting from an increase in output from 15 units to 16 units?",
+    "question": "Assume that when price is ₹ 20, the quantity demanded is 15 units, and when price is ₹ 18, the quantity demanded is 16 units. Based on this information, what is the marginal revenue resulting from an increase in output from 15 units to 16 units?",
     "options": [
-      "` 18",
-      "` 16",
-      "−` 12",
-      "` 28"
+      "₹ 18",
+      "₹ 16",
+      "−₹ 12",
+      "₹ 28"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Price Output Determination under Different Market Forms.",
@@ -4245,7 +4245,7 @@ const mcqData = [
       "The change in price divided by the change in output.",
       "The change in quantity divided by the change in price.",
       "The change in P x Q due to a one unit change in output.",
-      "Price, but only if the firm is a price searcher. PRICE DETERMINATION IN DIFFERENT MARKETS 4.67"
+      "Price, but only if the firm is a price searcher."
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Price Output Determination under Different Market Forms.",
@@ -4258,12 +4258,12 @@ const mcqData = [
     "chapter_name": "Unit 3: Price Output Determination under Different Market Forms",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Suppose that a sole proprietorship is earning total revenues of ` 1,00,000 and is incurring explicit costs of ` 75,000. If the owner could work for another company for ` 30,000 a year, we would conclude that :",
+    "question": "Suppose that a sole proprietorship is earning total revenues of ₹ 1,00,000 and is incurring explicit costs of ₹ 75,000. If the owner could work for another company for ₹ 30,000 a year, we would conclude that:",
     "options": [
       "The firm is incurring an economic loss.",
-      "Implicit costs are ` 25,000.",
-      "The total economic costs are ` 1,00,000.",
-      "The individual is earning an economic profit of ` 25,000."
+      "Implicit costs are ₹ 25,000.",
+      "The total economic costs are ₹ 1,00,000.",
+      "The individual is earning an economic profit of ₹ 25,000."
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Price Output Determination under Different Market Forms.",
@@ -4424,7 +4424,7 @@ const mcqData = [
     "options": [
       "The new equilibrium price and quantity will be greater than the original equilibrium price and quantity.",
       "The new equilibrium price will be greater than the original equilibrium price but equilibrium quantity will be higher.",
-      "The new equilibrium price and quantity will be lower than the original equilibrium price and quantity. PRICE DETERMINATION IN DIFFERENT MARKETS 4.69",
+      "The new equilibrium price and quantity will be lower than the original equilibrium price and quantity.",
       "The new equilibrium price will be lower than the original equilibrium and the new equilibrium quantity will be higher."
     ],
     "answer": 3,
@@ -4568,7 +4568,7 @@ const mcqData = [
     "options": [
       "The individual firm must have fewer than 10 employees.",
       "The individual firm faces a downward-sloping demand curve.",
-      "The individual firm has assets of less than ` 20 lakhs.",
+      "The individual firm has assets of less than ₹ 20 lakhs.",
       "The individual firm is unable to affect market price through its output decisions."
     ],
     "answer": 3,
@@ -4605,7 +4605,7 @@ const mcqData = [
       "in monopolistic competition, firms can differentiate their products.",
       "in perfect competition, firms can differentiate their products.",
       "in monopolistic competition, entry into the industry is blocked.",
-      "in monopolistic competition, there are relatively few barriers to entry. PRICE DETERMINATION IN DIFFERENT MARKETS 4.71"
+      "in monopolistic competition, there are relatively few barriers to entry."
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Price Output Determination under Different Market Forms.",
@@ -4784,7 +4784,7 @@ const mcqData = [
     "options": [
       "the firm operates in a perfectly competitive market.",
       "the firm can sell all that it wants to at the established market price.",
-      "the XYZ Co. is not a price-taker in the market because it must lower price to sell additional units of output. PRICE DETERMINATION IN DIFFERENT MARKETS 4.73",
+      "the XYZ Co. is not a price-taker in the market because it must lower price to sell additional units of output.",
       "the XYZ Co. will not be able to maximise profits because price and revenue are subject to change."
     ],
     "answer": 2,
@@ -4928,7 +4928,7 @@ const mcqData = [
     "options": [
       "perfectly competitive.",
       "monopolistic.",
-      "monopolistically competitive. PRICE DETERMINATION IN DIFFERENT MARKETS 4.75",
+      "monopolistically competitive.",
       "oligopolistic."
     ],
     "answer": 2,
@@ -4978,7 +4978,7 @@ const mcqData = [
     "chapter_name": "Unit 3: Price Output Determination under Different Market Forms",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Under perfect competition, in the long run, there will be no ________________ .",
+    "question": "Under perfect competition, in the long run, there will be no ________________.",
     "options": [
       "normal profits",
       "supernormal profits.",
@@ -5091,7 +5091,7 @@ const mcqData = [
       "Demand curve is downward sloping",
       "The demand curve always lies above the marginal revenue curve",
       "Average revenue need not be equal to price",
-      "Price is given and is determined by the equilibrium in the entire market PRICE DETERMINATION IN DIFFERENT MARKETS 4.77"
+      "Price is given and is determined by the equilibrium in the entire market"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Price Output Determination under Different Market Forms.",
@@ -5286,7 +5286,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "AR is also known as:",
     "options": [
-      "price PRICE DETERMINATION IN DIFFERENT MARKETS 4.79",
+      "price",
       "income",
       "revenue",
       "none of the above"
@@ -5469,7 +5469,7 @@ const mcqData = [
       "regional market",
       "local market",
       "national market",
-      "none of the above PRICE DETERMINATION IN DIFFERENT MARKETS 4.81"
+      "none of the above"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Price Output Determination under Different Market Forms.",
@@ -5631,7 +5631,7 @@ const mcqData = [
       "first degree of price discrimination",
       "second degree of price discrimination",
       "third degree of price discrimination",
-      "none of the above. PRICE DETERMINATION IN DIFFERENT MARKETS 4.83"
+      "none of the above."
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Price Output Determination under Different Market Forms.",
@@ -5788,7 +5788,7 @@ const mcqData = [
     "chapter_name": "Unit 1: National Income Accounting",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Read the following statements and answer the following question. 5.31 DETERMINATION OF NATIONAL INCOME I. Intermediate consumption consists of the value of the goods and services consumed as inputs by a process of production, II. Intermediate consumption excludes fixed assets whose consumption is recorded as consumption of fixed capital.",
+    "question": "Read the following statements and answer the following question. I. Intermediate consumption consists of the value of the goods and services consumed as inputs by a process of production, II. Intermediate consumption excludes fixed assets whose consumption is recorded as consumption of fixed capital.",
     "options": [
       "Only I is true",
       "Both I and II are true",
@@ -5953,7 +5953,7 @@ const mcqData = [
     "question": "If net factor income from abroad is positive, then",
     "options": [
       "national income will be greater than domestic factor incomes.",
-      "national income will be less than domestic factor incomes. 5.33 DETERMINATION OF NATIONAL INCOME",
+      "national income will be less than domestic factor incomes.",
       "net exports will be negative",
       "domestic factor incomes will be greater than national income"
     ],
@@ -6063,7 +6063,7 @@ const mcqData = [
       "only at the full-employment level of output",
       "below the full-employment level of output",
       "only if prices were inflexible",
-      "a) and c) above 5.71 DETERMINATION OF NATIONAL INCOME"
+      "a) and c) above"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: The Keynesian Theory of Determination of National Income.",
@@ -6148,7 +6148,7 @@ const mcqData = [
     "chapter_name": "Unit 2: The Keynesian Theory of Determination of National Income",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If the consumption function is C = 20 + 0.5Yd, then an increase in disposable income by ` 100 will result in an increase in consumer expenditure by `-----------",
+    "question": "If the consumption function is C = 20 + 0.5Yd, then an increase in disposable income by ₹ 100 will result in an increase in consumer expenditure by ₹-----------",
     "options": [
       "25",
       "70",
@@ -6166,7 +6166,7 @@ const mcqData = [
     "chapter_name": "Unit 2: The Keynesian Theory of Determination of National Income",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If the autonomous consumption equals ` 2,000 and the marginal propensity to consume equals 0.8. If disposable income equals ` 10,000, then total consumption will be ` _____",
+    "question": "If the autonomous consumption equals ₹ 2,000 and the marginal propensity to consume equals 0.8. If disposable income equals ₹ 10,000, then total consumption will be ₹ _____",
     "options": [
       "8,000",
       "6,000",
@@ -6315,7 +6315,7 @@ const mcqData = [
       "a variable that tends to move along with the level of economic activity",
       "a variable that tends to move in advance of aggregate economic activity",
       "a variable that tends to move consequent on the level of aggregate economic activity",
-      "None of the above .17 1.17 6.17 BUSINESS CYCLES"
+      "None of the above.17 1.17"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Chapter 6: Business Cycles.",
@@ -6421,7 +6421,7 @@ const mcqData = [
     "question": "During recession, the unemployment rate ___________ and output ___________.",
     "options": [
       "Rises; falls",
-      "Rises; rises .18",
+      "Rises; rises.18",
       "Falls; rises",
       "Falls; falls"
     ],
@@ -6513,7 +6513,7 @@ const mcqData = [
       "interest rates to rise, investment spending to rise, and aggregate demand to rise",
       "interest rates to rise, investment spending to fall, and aggregate demand to fall",
       "interest rates to fall, investment spending to rise, and aggregate demand to rise",
-      "interest rates to fall, investment spending to fall, and aggregate demand to fall .19 1.19 6.19 BUSINESS CYCLES"
+      "interest rates to fall, investment spending to fall, and aggregate demand to fall.19 1.19"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Chapter 6: Business Cycles.",
@@ -6603,7 +6603,7 @@ const mcqData = [
       "Hawtrey",
       "Adam Smith",
       "J M Keynes",
-      "Schumpeter .20"
+      "Schumpeter.20"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Chapter 6: Business Cycles.",
@@ -6693,7 +6693,7 @@ const mcqData = [
       "Fluctuation in aggregate effective demand.",
       "Innovations",
       "Changes in money supply",
-      "Fluctuation in agricultural output .21 1.21 6.21 BUSINESS CYCLES"
+      "Fluctuation in agricultural output.21 1.21"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Chapter 6: Business Cycles.",
@@ -6835,7 +6835,7 @@ const mcqData = [
     "question": "Choose the correct statement",
     "options": [
       "Fiscal policy involves the use of changes in taxation and government spending; while monetary policy involves the use of price and profit controls.",
-      "Fiscal policy involves the use of price and profit controls; while monetary policy involves the use of taxation and government spending. 7.19 PUBLIC FINANCE",
+      "Fiscal policy involves the use of price and profit controls; while monetary policy involves the use of taxation and government spending.",
       "Fiscal policy involves the use of changes in taxation and government spending; while monetary policy involves the use of changes in the supply of money and interest rates.",
       "Fiscal policy involves the use of changes in the supply of money and interest rates; while monetary policy involves the use of changes in taxation and government spending."
     ],
@@ -6888,7 +6888,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "Government of Emeline Land decides to provide most modern road infrastructure throughout the nation. This can be classified as",
     "options": [
-      "Distribution function .",
+      "Distribution function.",
       "Allocation function",
       "Stabilization function",
       "None of the above"
@@ -6963,7 +6963,7 @@ const mcqData = [
       "I and II are correct",
       "II and III are correct",
       "I, II and III are correct",
-      "All the above are correct 7.21 PUBLIC FINANCE"
+      "All the above are correct"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 1: Fiscal Functions: An Overview, Centre and State Finance.",
@@ -7068,7 +7068,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "Which of the following is not a criterion for determining distribution of central taxes among states for 2021-26 period",
     "options": [
-      "Demographic performance .",
+      "Demographic performance.",
       "Forest and ecology",
       "Infrastructure performance",
       "Tax and fiscal efforts"
@@ -7161,7 +7161,7 @@ const mcqData = [
       "Governments have huge resources at their disposal",
       "Public goods will never cause any type of externality",
       "Markets are unlikely to produce sufficient quantity of public goods",
-      "Provision of public goods are very profitable for any government ."
+      "Provision of public goods are very profitable for any government."
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Market Failure/ Government intervention to correct Market Failure.",
@@ -7251,7 +7251,7 @@ const mcqData = [
       "Negative consumption externality",
       "Negative production externality",
       "Internalising externality",
-      "None of the above 7.47 PUBLIC FINANCE"
+      "None of the above"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Market Failure/ Government intervention to correct Market Failure.",
@@ -7323,7 +7323,7 @@ const mcqData = [
       "cannot be present when externalities are present",
       "is a good solution for negative externality as prices will increase",
       "is not measurable in terms of money and therefore not practical",
-      "may help production to be socially optimal when positive externalities are present ."
+      "may help production to be socially optimal when positive externalities are present."
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: Market Failure/ Government intervention to correct Market Failure.",
@@ -7411,7 +7411,7 @@ const mcqData = [
     "question": "The incentive to let other people pay for a good or service, the benefits of which are enjoyed by an individual",
     "options": [
       "Is a case of negative externality",
-      "Is a case of market efficiency 7.49 PUBLIC FINANCE",
+      "Is a case of market efficiency",
       "Is a case of free riding",
       "Is inappropriate and warrant action"
     ],
@@ -7483,7 +7483,7 @@ const mcqData = [
     "question": "Read the following statements I. Social costs are the total costs incurred by the society when a good is consumed or produced. II The external costs are not included in firms’ income statements or consumers’ decisions III. Each firm’s cost which is considered for determining output would be only private cost or direct cost of production which does not include external costs IV. Production and consumption decisions are efficient only when private costs are considered Of the above",
     "options": [
       "Statements I and III are correct",
-      "Statements I,II and III are correct .",
+      "Statements I,II and III are correct.",
       "Statement I only is correct",
       "All the above are correct"
     ],
@@ -7521,7 +7521,7 @@ const mcqData = [
       "Fiscal deficit",
       "Budget deficit",
       "Primary deficit",
-      "None of the above The following hypothetical figures relate to country A ` Crores Revenue receipts 20,000 Recovery of loans 1,500 Borrowing 15,000 Other Receipts 5,000 Expenditure on revenue account 24,500 Expenditure on capital account 26,000 Interest payments 2,000"
+      "None of the above The following hypothetical figures relate to country A ₹ Crores Revenue receipts 20,000 Recovery of loans 1,500 Borrowing 15,000 Other Receipts 5,000 Expenditure on revenue account 24,500 Expenditure on capital account 26,000 Interest payments 2,000"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: The Process of Budget Making: Sources of Revenue, Expenditure Management and Management of Public Debt.",
@@ -7611,7 +7611,7 @@ const mcqData = [
       "Part of the general budget, but is presented by the railway minister",
       "Part of the general budget from the budget for financial year 2017-18.",
       "Part of the general budget from the budget for financial year 2021-22",
-      "Part of the general budget but presented on the next day of the general budget ."
+      "Part of the general budget but presented on the next day of the general budget."
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: The Process of Budget Making: Sources of Revenue, Expenditure Management and Management of Public Debt.",
@@ -7665,7 +7665,7 @@ const mcqData = [
       "Capital receipt",
       "Revenue receipt",
       "Accounts for fiscal deficit",
-      "Any of the above depending on the purpose of borrowing The following table relates to the revenue and expenditure figures of a hypothetical economy In ` lakh Crores (a) Recovery of loans 5.1 (b) Salaries of govt. servants 41.1 (c) Capital Expenditure 45.0 (d) Interest payments 1.3 (e) Payments towards subsidies 3.2 (f) Other receipts (mainly from disinvestment) 11.6 (g) Tax revenue (net of states’ share) 26.3 (h) Non-tax revenue 12.3 (i) Borrowings and other liabilities 6.8 (j) States’ share in tax revenue 11.9 7.69 PUBLIC FINANCE"
+      "Any of the above depending on the purpose of borrowing The following table relates to the revenue and expenditure figures of a hypothetical economy In ₹ lakh Crores (a) Recovery of loans 5.1 (b) Salaries of govt. servants 41.1 (c) Capital Expenditure 45.0 (d) Interest payments 1.3 (e) Payments towards subsidies 3.2 (f) Other receipts (mainly from disinvestment) 11.6 (g) Tax revenue (net of states’ share) 26.3 (h) Non-tax revenue 12.3 (i) Borrowings and other liabilities 6.8 (j) States’ share in tax revenue 11.9"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: The Process of Budget Making: Sources of Revenue, Expenditure Management and Management of Public Debt.",
@@ -7771,7 +7771,7 @@ const mcqData = [
     "question": "Budget of the government generally impacts",
     "options": [
       "the resource allocation in the economy",
-      "redistribution of income and enhance equity .",
+      "redistribution of income and enhance equity.",
       "stability in the economy by measures to control price fluctuations",
       "all the above"
     ],
@@ -7861,7 +7861,7 @@ const mcqData = [
     "question": "Which of the following is a capital receipt?",
     "options": [
       "Licence fee received",
-      "Sale proceeds from disinvestment 7.71 PUBLIC FINANCE",
+      "Sale proceeds from disinvestment",
       "Assistance from Japan for covid vaccine",
       "Dividend from a public sector enterprise"
     ],
@@ -7932,7 +7932,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "Keynesian economists believe that",
     "options": [
-      "fiscal policy can have very powerful effects in altering aggregate demand, employment and output in an economy 7.87 PUBLIC FINANCE",
+      "fiscal policy can have very powerful effects in altering aggregate demand, employment and output in an economy",
       "when the economy is operating at less than full employment levels and when there is a need to offer stimulus to demand fiscal policy is of great use",
       "Wages are flexible and therefore business fluctuations would be automatically adjusted",
       "(a) and (b) above"
@@ -8023,7 +8023,7 @@ const mcqData = [
     "question": "An expansionary fiscal policy, taking everything else constant, would in the short-run have the effect of",
     "options": [
       "a relative large increase in GDP and a smaller increase in price",
-      "a relative large increase in price, a relatively smaller increase in GDP .",
+      "a relative large increase in price, a relatively smaller increase in GDP.",
       "both GDP and price will be increasing in the same proportion",
       "both GDP and price will be increasing in a smaller proportion"
     ],
@@ -8079,7 +8079,7 @@ const mcqData = [
       "A progressive direct tax system ensures economic growth with stability because it distributes the burden of taxes unequally",
       "A carefully planned policy of public expenditure helps in redistributing income from the rich to the poorer sections of the society.",
       "There are possible conflicts between different objectives of fiscal policy such that a policy designed to achieve one goal may adversely affect another",
-      "An increase in the size of government spending during recessions may possibly ‘crowd-out’ private spending in an economy. 7.89 PUBLIC FINANCE"
+      "An increase in the size of government spending during recessions may possibly ‘crowd-out’ private spending in an economy."
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 4: Fiscal Policy.",
@@ -8148,7 +8148,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "When government spending is deliberately reduced to bring in stability",
     "options": [
-      "the government is resorting to contractionary fiscal policy .",
+      "the government is resorting to contractionary fiscal policy.",
       "the government is resorting to expansionary fiscal policy",
       "trying to limit aggregate demand to sustainable levels",
       "(a) and c) above"
@@ -8223,7 +8223,7 @@ const mcqData = [
       "it is likely that interest rates will go up and firms may not be willing to invest",
       "it is likely that interest rates will go up and the individuals too may be reluctant to borrow and spend",
       "it is likely that interest rates will go up and the desired increase in aggregate demand may not be realized",
-      "All the above are possible. 7.91 PUBLIC FINANCE"
+      "All the above are possible."
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 4: Fiscal Policy.",
@@ -8257,7 +8257,7 @@ const mcqData = [
     "question": "Money performs all of the three functions mentioned below, namely",
     "options": [
       "medium of exchange, price control, store of value",
-      "unit of account, store of value , provide yields",
+      "unit of account, store of value, provide yields",
       "medium of exchange, unit of account, store of value",
       "medium of exchange, unit of account, income distribution"
     ],
@@ -8277,7 +8277,7 @@ const mcqData = [
       "Derived demand",
       "Direct demand",
       "Real income demand",
-      "Inverse demand 8.19 MONEY MARKET"
+      "Inverse demand"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 1: The Concept of Money Demand: Important Theories.",
@@ -8293,8 +8293,8 @@ const mcqData = [
     "question": "Higher the ______________, higher would be ________________of holding cash and lower will be the ______________________",
     "options": [
       "demand for money, opportunity cost, interest rate",
-      "price level , opportunity cost, interest rate",
-      "real income , opportunity cost, demand for money",
+      "price level, opportunity cost, interest rate",
+      "real income, opportunity cost, demand for money",
       "interest rate, opportunity cost, demand for money"
     ],
     "answer": 3,
@@ -8347,7 +8347,7 @@ const mcqData = [
     "question": "Real money is",
     "options": [
       "nominal money adjusted to the price level",
-      "real national income .20",
+      "real national income.20",
       "money demanded at given rate of interest",
       "nominal GNP divided by price level"
     ],
@@ -8419,7 +8419,7 @@ const mcqData = [
     "question": "According to Baumol and Tobin’s approach to demand for money, the optimal average money holding is:",
     "options": [
       "a positive function of income Y and the price level P",
-      "a positive function of transactions costs c, 8.21 MONEY MARKET",
+      "a positive function of transactions costs c,",
       "a negative function of the nominal interest rate i",
       "All the above"
     ],
@@ -8454,9 +8454,9 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "The nominal demand for money rises if",
     "options": [
-      "the opportunity costs of money holdings – i.e. bonds and stock returns, rB and rE , respectively- decline and vice versa",
-      "the opportunity costs of money holdings – i.e. bonds and stock returns, rB and rE , respectively- rises and vice versa",
-      "the opportunity costs of money holdings – i.e. bonds and stock returns, rB and rE , respectively remain constant",
+      "the opportunity costs of money holdings – i.e. bonds and stock returns, rB and rE, respectively- decline and vice versa",
+      "the opportunity costs of money holdings – i.e. bonds and stock returns, rB and rE, respectively- rises and vice versa",
+      "the opportunity costs of money holdings – i.e. bonds and stock returns, rB and rE, respectively remain constant",
       "b) and c) above"
     ],
     "answer": 0,
@@ -8509,7 +8509,7 @@ const mcqData = [
     "question": "Reserve Money is composed of",
     "options": [
       "currency in circulation + demand deposits of banks (Current and Saving accounts) + Other deposits with the RBI.",
-      "currency in circulation + Bankers’ deposits with the RBI + Other deposits with the RBI. .40",
+      "currency in circulation + Bankers’ deposits with the RBI + Other deposits with the RBI..40",
       "currency in circulation + demand deposits of banks + Other deposits with the RBI.",
       "currency in circulation + demand and time deposits of banks + Other deposits with the RBI."
     ],
@@ -8547,7 +8547,7 @@ const mcqData = [
       "empowered to issue currency to any extent by keeping an equivalent reserve of gold and foreign securities.",
       "empowered to issue currency to any extent by keeping only a certain minimum reserve of gold and foreign securities.",
       "empowered to issue currency in proportion to the reserve money by keeping only a minimum reserve of gold and foreign securities.",
-      "empowered to issue currency to any extent by keeping a reserve of gold and foreign securities to the extent of ` 350 crores"
+      "empowered to issue currency to any extent by keeping a reserve of gold and foreign securities to the extent of ₹ 350 crores"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: The Concept of Money Supply.",
@@ -8565,7 +8565,7 @@ const mcqData = [
       "the decision of the central bank based on the authority conferred on it.",
       "the decision of the central bank and the supply responses of the commercial banking system.",
       "the decision of the central bank in respect of high powered money.",
-      "both a) and c) above. 8.41 MONEY MARKET"
+      "both a) and c) above."
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 2: The Concept of Money Supply.",
@@ -8724,7 +8724,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "For a given level of the monetary base, an increase in the required reserve ratio will denote",
     "options": [
-      "a decrease in the money supply. 8.43 MONEY MARKET",
+      "a decrease in the money supply.",
       "an increase in the money supply.",
       "an increase in demand deposits.",
       "Nothing precise can be said"
@@ -8835,7 +8835,7 @@ const mcqData = [
       "Market Stabilisation Scheme (MSS)",
       "The Marginal Standing Facility (MSF)",
       "Liquidity Adjustment Facility (LAF).",
-      "Statutory Liquidity Ratio (SLR) .56"
+      "Statutory Liquidity Ratio (SLR).56"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 3: Monetary Policy.",
@@ -8923,7 +8923,7 @@ const mcqData = [
     "question": "An open market operation is an instrument of monetary policy which involves buying or selling of ________from or to the public and banks",
     "options": [
       "bonds and bills of exchange",
-      "debentures and shares 8.57 MONEY MARKET",
+      "debentures and shares",
       "government securities",
       "none of these"
     ],
@@ -9048,7 +9048,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "Given the number of labour hours to produce wheat and rice in two countries and that these countries specialise and engage in trade at a relative price of 1:1 what will be the gain of country X? Labour cost (hours) for production of one unit Wheat Rice Country X 10 20 Country Y 20 10",
     "options": [
-      "20 labour hours 9.13 INTERNATIONAL TRADE",
+      "20 labour hours",
       "10 labour hours",
       "30 labour hours",
       "Does not gain anything"
@@ -9192,7 +9192,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "Voluntary export restraints involve:",
     "options": [
-      "an importing country voluntarily restraining the quantity of goods that can be exported into the country during a specified period of time 9.31 INTERNATIONAL TRADE",
+      "an importing country voluntarily restraining the quantity of goods that can be exported into the country during a specified period of time",
       "domestic firms agreeing to limit the quantity foreign products sold in their domestic markets",
       "an exporting country voluntarily restraining the quantity of goods that can be exported out of a country during a specified period of time",
       "quantitative restrictions imposed by the importing country's government."
@@ -9409,7 +9409,7 @@ const mcqData = [
     "question": "The Agreement on Agriculture includes explicit and binding commitments made by WTO Member governments",
     "options": [
       "on increasing agricultural productivity and rural development",
-      "market access and agricultural credit support 9.49 INTERNATIONAL TRADE",
+      "market access and agricultural credit support",
       "market access, domestic support and export subsidies",
       "market access, import subsidies and export subsidies"
     ],
@@ -9501,7 +9501,7 @@ const mcqData = [
       "The demand curve for dollars shifts to the right and Indian Rupee appreciates",
       "The supply of US dollars shrinks and, therefore, import prices decrease",
       "The demand curve for dollars shifts to the right and Indian Rupee depreciates",
-      "The demand curve for dollars shifts to the left and leads to an increase in exchange rate 9.67 INTERNATIONAL TRADE"
+      "The demand curve for dollars shifts to the left and leads to an increase in exchange rate"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 4: Exchange Rate and Its Economic Effects.",
@@ -9536,7 +9536,7 @@ const mcqData = [
     "options": [
       "(i c); (ii d); (iii b); (iv a))",
       "(i b); (ii a); (iii d); (iv c)",
-      "(i a ); (ii d ) ; (iii b); (iv c)",
+      "(i a ); (ii d ); (iii b); (iv c)",
       "(i d); ( ii a); (iii b); (iv c)"
     ],
     "answer": 3,
@@ -9609,7 +9609,7 @@ const mcqData = [
       "Hedging",
       "Speculation",
       "Arbitrage",
-      "Currency futures 9.69 INTERNATIONAL TRADE"
+      "Currency futures"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 4: Exchange Rate and Its Economic Effects.",
@@ -9681,7 +9681,7 @@ const mcqData = [
       "A firm in Country X buys bonds issued by a Chinese computer manufacturer.",
       "A computer firm in Country X enters into a contract with a Malaysian firm for the latter to make and sell to it processors",
       "Mr. Z a citizen of Country X buys a controlling share in an Italian electronics firm",
-      "None of the above 4 Which of the following types of FDI includes creation of fresh assets and production facilities in the host country? (a) Brownfield investment (b) Merger and acquisition (c) Greenfield investment (d) Strategic alliances 9.87 INTERNATIONAL TRADE"
+      "None of the above 4 Which of the following types of FDI includes creation of fresh assets and production facilities in the host country? (a) Brownfield investment (b) Merger and acquisition (c) Greenfield investment (d) Strategic alliances"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Unit 5: International Capital Movements.",
@@ -10131,7 +10131,7 @@ const mcqData = [
       "1 & 2 only",
       "2 & 3 only",
       "1 & 3 only",
-      "1, 2 & 3 .20 Q.20"
+      "1, 2 & 3.20 Q.20"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Questions for Practice.",
@@ -10327,7 +10327,7 @@ const mcqData = [
     "question": "A rational person does not act unless___",
     "options": [
       "The action is ethical.",
-      "The action produces marginal cost that exceeds marginal revenue. .4 Q.4",
+      "The action produces marginal cost that exceeds marginal revenue..4 Q.4",
       "The action produces marginal benefits that exceed marginal costs.",
       "The action makes money for the person."
     ],
@@ -10509,7 +10509,7 @@ const mcqData = [
       "USA",
       "UK",
       "Germany",
-      "India .6 Q.6"
+      "India.6 Q.6"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Questions for Practice.",
@@ -10686,7 +10686,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "Marginal utility is the",
     "options": [
-      "sensitivity of consumer purchases of a good to change in the of price that good. .10 Q.10",
+      "sensitivity of consumer purchases of a good to change in the of price that good..10 Q.10",
       "change in total utility realized by consuming one more unit of a good.",
       "total utility associated with the consumption of a certain number of units of a good divided by the number of units consumed.",
       "change in total utility realized by consuming another unit of a good divided by the change in price of that good."
@@ -10849,7 +10849,7 @@ const mcqData = [
     "question": "“If the price of oranges falls due to good crop from Rs. 20 per dozen to Rs.10 per dozen, the household that was purchasing 3 dozen oranges may now afford to purchase 6 dozen oranges by spending the same amount of money.” The above statement is depicting -",
     "options": [
       "Income effect",
-      "Substitution effect .12 Q.12",
+      "Substitution effect.12 Q.12",
       "Price effect",
       "Both (A) and (C)"
     ],
@@ -10956,7 +10956,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "Consider the following statements and select the correct answer from the given options. Assertion",
     "options": [
-      ": Utility is a psychological concept. Reason (R): Utility depends upon the mental attitude of people. (a) Both (A) and (R) are true and (R) is the correct explanation of (A) .14 Q.14",
+      ": Utility is a psychological concept. Reason (R): Utility depends upon the mental attitude of people. (a) Both (A) and (R) are true and (R) is the correct explanation of (A).14 Q.14",
       "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
       "(A) is true but (R) is false",
       "(A) is false but (R) is true"
@@ -11098,7 +11098,7 @@ const mcqData = [
     "chapter_name": "Questions for Practice",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Match the following LIST-I LIST- II a. Tea and Coffee 1. Veblen goods .16 Q.16 b. Car and Petrol 2. Substitutes c. Gold & Diamond 3. Giffen goods d. Ragi and Bajara 4. Complementary Codes: a b c d",
+    "question": "Match the following LIST-I LIST- II a. Tea and Coffee 1. Veblen goods.16 Q.16 b. Car and Petrol 2. Substitutes c. Gold & Diamond 3. Giffen goods d. Ragi and Bajara 4. Complementary Codes: a b c d",
     "options": [
       "1 2 3 4",
       "2 4 1 3",
@@ -11229,7 +11229,7 @@ const mcqData = [
       "the total utility approach",
       "the cardinal utility approach",
       "the ordinal utility approach",
-      "None of these .18 Q.18"
+      "None of these.18 Q.18"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Questions for Practice.",
@@ -11319,7 +11319,7 @@ const mcqData = [
       "a",
       "1 - a",
       "A",
-      "a .L"
+      "a.L"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Questions for Practice.",
@@ -11494,7 +11494,7 @@ const mcqData = [
     "chapter_name": "Questions for Practice",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Given the following production function, match the items in list I and II: Y = ALbKa, a,b>0 List-I List- II I. Decreasing returns to scale 1. a + b >1 II. Increasing returns to scale 2. a .22 Q.22 III. Output elasticity with respect to labour 3. a + b< 1 IV. Output elasticity with respect to capital 4. b Codes: I II III IV",
+    "question": "Given the following production function, match the items in list I and II: Y = ALbKa, a,b>0 List-I List- II I. Decreasing returns to scale 1. a + b >1 II. Increasing returns to scale 2. a.22 Q.22 III. Output elasticity with respect to labour 3. a + b< 1 IV. Output elasticity with respect to capital 4. b Codes: I II III IV",
     "options": [
       "3 1 4 2",
       "1 2 4 3",
@@ -11622,7 +11622,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "The law of diminishing returns ________________________ avoided.",
     "options": [
-      "can be .24 Q.24",
+      "can be.24 Q.24",
       "may be",
       "must be",
       "cannot be"
@@ -11769,7 +11769,7 @@ const mcqData = [
       ": Although a monopolist can charge any price he likes, but does not charge a higher price than his equilibrium price. Reason (R): Higher price means fall in total revenue. (a) Both (A) and (R) are true and (R) is the correct explanation of (A)",
       "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
       "(A) is true but (R) is false",
-      "(A) is false but (R) is true .26 Q.26"
+      "(A) is false but (R) is true.26 Q.26"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Questions for Practice.",
@@ -11929,7 +11929,7 @@ const mcqData = [
     "question": "Total revenue along with Total cost helps to determine",
     "options": [
       "Profit maximizing output",
-      "Profit/unit .28 Q.28",
+      "Profit/unit.28 Q.28",
       "Price/unit",
       "Total revenue"
     ],
@@ -12070,7 +12070,7 @@ const mcqData = [
     "chapter_name": "Questions for Practice",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Match List I with List II and choose the correct answer using the codes given below. List I List II a. Whole sale market 1. Stock exchange b. Retail market 2. Weekly market .30 Q.30 c. Regulated market 3. B2C d. Unregulated market 4. B2B Codes: a b c d",
+    "question": "Match List I with List II and choose the correct answer using the codes given below. List I List II a. Whole sale market 1. Stock exchange b. Retail market 2. Weekly market.30 Q.30 c. Regulated market 3. B2C d. Unregulated market 4. B2B Codes: a b c d",
     "options": [
       "3 1 4 2",
       "3 2 4 1",
@@ -12235,7 +12235,7 @@ const mcqData = [
     "question": "The short run supply curve of a perfectly competitive firm is equal to",
     "options": [
       "That portion of the short run marginal cost curve that is above the average variable cost curve",
-      "That portion of the short run marginal cost curve that is above the average total cost curve .32 Q.32",
+      "That portion of the short run marginal cost curve that is above the average total cost curve.32 Q.32",
       "That portion of the short run average total cost curve that is above the average variable cost curve",
       "None of the above is correct."
     ],
@@ -12381,7 +12381,7 @@ const mcqData = [
       "₹15,260 crores",
       "₹14,880 crores",
       "₹15,520 crores",
-      "₹14,640 crores .34 Q.34"
+      "₹14,640 crores.34 Q.34"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Questions for Practice.",
@@ -12540,7 +12540,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "The concept of 'deflationary gap' in Keynesian economics specifically refers to:",
     "options": [
-      "The excess of actual output over potential GDP at full employment .36 Q.36",
+      "The excess of actual output over potential GDP at full employment.36 Q.36",
       "The shortfall in aggregate demand required to achieve full employment equilibrium",
       "The reduction in price levels due to contractionary monetary policy",
       "The difference between actual inflation and target inflation rates"
@@ -12700,7 +12700,7 @@ const mcqData = [
     "chapter_name": "Questions for Practice",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Match List I with List II and choose the correct answer using the codes given below. List I List II a. Leading indicator I. Gross Domestic Product b. Lagging indicator II. Profit margins and profits c. Coincident indicator III. Unemployment .38 Q.38 Codes: a b c",
+    "question": "Match List I with List II and choose the correct answer using the codes given below. List I List II a. Leading indicator I. Gross Domestic Product b. Lagging indicator II. Profit margins and profits c. Coincident indicator III. Unemployment.38 Q.38 Codes: a b c",
     "options": [
       "I II III",
       "II III I",
@@ -12847,7 +12847,7 @@ const mcqData = [
     "question": "During business cycles the opposite of a peak is _____________.",
     "options": [
       "an inflation",
-      "a hyperinflation .40 Q.40",
+      "a hyperinflation.40 Q.40",
       "a trend",
       "a trough"
     ],
@@ -13008,7 +13008,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "A firm discharges untreated waste into a river. Fishermen downstream experience a fall in fish catch, but the market price of the firm’s output remains unchanged. This situation arises primarily because:",
     "options": [
-      "Marginal social benefit exceeds marginal private benefit .42 Q.42",
+      "Marginal social benefit exceeds marginal private benefit.42 Q.42",
       "External costs are excluded from private cost calculations",
       "Public goods are under-supplied",
       "The demand curve is perfectly inelastic"
@@ -13150,7 +13150,7 @@ const mcqData = [
     "chapter_name": "Questions for Practice",
     "section": "Business Economics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "MATCH THE PAIRS: Column A Column B A. Annual Financial Statement 1. Revenue & expenditure statement B. Finance Bill 2. Tax proposals .44 Q.44 C. Appropriation Bill 3. Withdrawal from Consolidated Fund D. Economic Survey 4. Review of economy",
+    "question": "MATCH THE PAIRS: Column A Column B A. Annual Financial Statement 1. Revenue & expenditure statement B. Finance Bill 2. Tax proposals.44 Q.44 C. Appropriation Bill 3. Withdrawal from Consolidated Fund D. Economic Survey 4. Review of economy",
     "options": [
       "A–1, B–2, C–3, D–4",
       "A–3, B–2, C–1, D–4",
@@ -13315,7 +13315,7 @@ const mcqData = [
     "question": "If inflation expectations rise sharply while nominal interest rates remain unchanged, Friedman’s theory predicts that demand for money will:",
     "options": [
       "Increase due to higher prices",
-      "Decrease due to higher opportunity cost .46 Q.46",
+      "Decrease due to higher opportunity cost.46 Q.46",
       "Remain constant",
       "Increase due to wealth effect"
     ],
@@ -13495,7 +13495,7 @@ const mcqData = [
     "question": "A contractionary monetary policy is least effective in influencing output when:",
     "options": [
       "Interest elasticity of investment is high",
-      "The economy operates under a liquidity trap .48 Q.48",
+      "The economy operates under a liquidity trap.48 Q.48",
       "Exchange rates are flexible",
       "Asset prices respond strongly to interest rates"
     ],
@@ -13656,7 +13656,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "An escalated tariff structure is considered particularly disadvantageous to developing countries because it:",
     "options": [
-      "Raises the domestic price of final goods in importing countries .50 Q.50",
+      "Raises the domestic price of final goods in importing countries.50 Q.50",
       "Reduces tariff revenue collection",
       "Discourages value addition and industrialisation in exporting countries",
       "Violates WTO’s MFN principle"
@@ -13821,7 +13821,7 @@ const mcqData = [
       "Foreign demand is perfectly elastic",
       "Export production relies heavily on imported intermediate goods",
       "Domestic inflation is zero",
-      "Exchange rate pass-through is complete (D) Official reserve transactions .52 Q.52"
+      "Exchange rate pass-through is complete (D) Official reserve transactions.52 Q.52"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Questions for Practice.",
@@ -13980,7 +13980,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "What was the primary reason for the \"Crisis of Confidence\" in 1991 that triggered the New Economic Policy?",
     "options": [
-      "Failure of the monsoon for three consecutive years. .54 Q.54",
+      "Failure of the monsoon for three consecutive years..54 Q.54",
       "Foreign exchange reserves falling to $1.2 billion, sufficient for only two weeks of imports.",
       "A total collapse of the banking sector due to high NPAs.",
       "The sudden withdrawal of all US food aid under PL 480."
@@ -14145,7 +14145,7 @@ const mcqData = [
       "Rapid expansion of iron and steel.",
       "Highly automated textile machinery in Mumbai.",
       "Domination by government-owned paper mills.",
-      "It did not exist. .56 Q.56"
+      "It did not exist..56 Q.56"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Questions for Practice.",
@@ -14217,7 +14217,7 @@ const mcqData = [
       "Increased inflation due to higher government expenditure",
       "Reduction in technological transfer to local industries",
       "Creation of employment opportunities and skill development",
-      "Increased dependence on foreign companies for resources PAPER – 4:"
+      "Increased dependence on foreign companies for resources"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2027 — RTP Jan 2027.",
@@ -14307,7 +14307,7 @@ const mcqData = [
       "Income of consumer",
       "Market supply",
       "Budget constraint",
-      "Utility curve FOUNDATION EXAMINATION"
+      "Utility curve"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2027 — RTP Jan 2027.",
@@ -14487,7 +14487,7 @@ const mcqData = [
       "no tariffs",
       "common external tariff",
       "no imports",
-      "quotas FOUNDATION EXAMINATION"
+      "quotas"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2027 — RTP Jan 2027.",
@@ -14683,7 +14683,7 @@ const mcqData = [
     "question": "A key limitation of the Law of Diminishing MU is that it assumes utility is:",
     "options": [
       "Cardinally measurable",
-      "Ordinal PAPER – 4: FOUNDATION EXAMINATION",
+      "Ordinal",
       "Constant",
       "Total"
     ],
@@ -14847,7 +14847,7 @@ const mcqData = [
       "It is decided by the government",
       "People hold money because it earns interest",
       "People demand money to facilitate expenditure",
-      "Money supply controls demand FOUNDATION EXAMINATION"
+      "Money supply controls demand"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2026 — RTP Sep 2026.",
@@ -15025,7 +15025,7 @@ const mcqData = [
     "question": "Post-reform export growth led to:",
     "options": [
       "Decline in forex reserves",
-      "Increase in foreign exchange reserves FOUNDATION EXAMINATION",
+      "Increase in foreign exchange reserves",
       "Reduced trade volume",
       "Collapse in services exports"
     ],
@@ -15117,7 +15117,7 @@ const mcqData = [
       "Government controls what consumers can buy",
       "Consumers ultimately determine which goods will be produced through their purchases",
       "Producers decide what consumers should buy",
-      "Only wealthy consumers have purchasing power PAPER – 4: FOUNDATION EXAMINATION"
+      "Only wealthy consumers have purchasing power"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - May 2026 — RTP May 2026.",
@@ -15276,7 +15276,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - May 2026",
     "question": "The Net Divisible Pool (NDP) consists of:",
     "options": [
-      "Gross tax revenue including cesses FOUNDATION EXAMINATION",
+      "Gross tax revenue including cesses",
       "Only direct taxes",
       "All union taxes excluding cesses and surcharges",
       "Only GST revenues"
@@ -15439,7 +15439,7 @@ const mcqData = [
     "question": "The \"Hindu growth rate,\" referring to the modest 3.5% average annual GDP growth, occurred during which period?",
     "options": [
       "1947–1964",
-      "1950–1980 FOUNDATION EXAMINATION",
+      "1950–1980",
       "1965–1981",
       "1981–1991"
     ],
@@ -15566,7 +15566,7 @@ const mcqData = [
     "options": [
       "business profit minus economic profit.",
       "business profit plus economic profit.",
-      "economic profit minus business profit PAPER – 4: FOUNDATION EXAMINATION",
+      "economic profit minus business profit",
       "economic profit minus explicit cost"
     ],
     "answer": 3,
@@ -15711,7 +15711,7 @@ const mcqData = [
       "Economic stability",
       "Fiscal crisis and debt burden",
       "Reduction in money supply",
-      "A decrease in inflation FOUNDATION EXAMINATION"
+      "A decrease in inflation"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2026 — RTP Jan 2026.",
@@ -15855,7 +15855,7 @@ const mcqData = [
       "Oilseeds",
       "Food grains, especially wheat and rice",
       "Fruits and vegetables",
-      "Cash crops like cotton and sugarcane FOUNDATION EXAMINATION"
+      "Cash crops like cotton and sugarcane"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2026 — RTP Jan 2026.",
@@ -16033,7 +16033,7 @@ const mcqData = [
     "question": "Which of the following is incorrect formula?",
     "options": [
       "TC = AC × Q",
-      "∑MC = TC PAPER – 4: FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "∑MC = TC",
       "∑MC = TVC",
       "∑MC + TFC = TC"
     ],
@@ -16123,7 +16123,7 @@ const mcqData = [
     "question": "Envelope curve is also called:",
     "options": [
       "Long Run Average Cost curve",
-      "Short Run Average Cost curve REVISION TEST PAPER",
+      "Short Run Average Cost curve",
       "Average Fixed Cost",
       "None of these"
     ],
@@ -16197,7 +16197,7 @@ const mcqData = [
       "Two countries, each specializing in the good it can produce most efficiently, will both gain from trade.",
       "Resources are immobile between countries but mobile within a country.",
       "Trade occurs only due to differences in technology between countries.",
-      "Both countries in trade can benefit even if one country is less efficient in producing both goods. FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "Both countries in trade can benefit even if one country is less efficient in producing both goods."
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2025 — RTP Sep 2025.",
@@ -16285,7 +16285,7 @@ const mcqData = [
     "question": "Which of the following refers to the study of the total or aggregate level of output, income, employment, consumption, investment, and prices for the economy viewed as a whole?",
     "options": [
       "Managerial economics",
-      "Microeconomics REVISION TEST PAPER",
+      "Microeconomics",
       "Macroeconomics",
       "Econometrics"
     ],
@@ -16359,7 +16359,7 @@ const mcqData = [
       "Time deposits",
       "Currency in circulation",
       "Treasury bills",
-      "Corporate bonds FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "Corporate bonds"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2025 — RTP Sep 2025.",
@@ -16467,7 +16467,7 @@ const mcqData = [
       "Policy formulation and coordination",
       "Allocation of financial resources to states",
       "Promoting cooperative federalism",
-      "Serving as a think tank for the government PAPER – 4: FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "Serving as a think tank for the government"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - May 2025 — RTP May 2025.",
@@ -16498,7 +16498,7 @@ const mcqData = [
     "chapter_name": "RTP May 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2025",
-    "question": "The Price in Collusive Oligopoly is decided by :",
+    "question": "The Price in Collusive Oligopoly is decided by:",
     "options": [
       "The Firm",
       "Price leader",
@@ -16516,7 +16516,7 @@ const mcqData = [
     "chapter_name": "RTP May 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2025",
-    "question": "The Distinction between Selling Cost and Production cost was made by :",
+    "question": "The Distinction between Selling Cost and Production cost was made by:",
     "options": [
       "Chamberlin",
       "Sweezy",
@@ -16557,7 +16557,7 @@ const mcqData = [
       "If the demand for the product is less elastic.",
       "If the demand for the product is inelastic.",
       "If the demand for the product has greater elasticity.",
-      "If the elasticity of supply of the product is larger. REVISION TEST PAPER"
+      "If the elasticity of supply of the product is larger."
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - May 2025 — RTP May 2025.",
@@ -16606,7 +16606,7 @@ const mcqData = [
     "chapter_name": "RTP May 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2025",
-    "question": "Information Technology bubble burst of 2000 is an example of :",
+    "question": "Information Technology bubble burst of 2000 is an example of:",
     "options": [
       "Business Cycle",
       "Consumer Sovereignty",
@@ -16647,7 +16647,7 @@ const mcqData = [
       "Dumping",
       "Charging different prices for domestic and commercial uses",
       "Lower prices in railways for senior citizen",
-      "All of the above FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "All of the above"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Revision Test Paper - May 2025 — RTP May 2025.",
@@ -16717,7 +16717,7 @@ const mcqData = [
     "question": "Which of the following statements is true about the money supply?",
     "options": [
       "It is the total volume of money that is held by the government of a country",
-      "It is the total volume of money that is held by the general public of a country over a time period REVISION TEST PAPER",
+      "It is the total volume of money that is held by the general public of a country over a time period",
       "It is the total volume of money that is held by the general public of a country at a particular point in time",
       "All of the above"
     ],
@@ -16788,7 +16788,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - May 2025",
     "question": "The effects of inflation on the price competitiveness of a country’s products may be offset by:",
     "options": [
-      "An appreciation of the currency FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "An appreciation of the currency",
       "A revaluation of the currency",
       "A depreciation of the currency",
       "None of the above"
@@ -16896,7 +16896,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - Jan 2025",
     "question": "Electricity Companies sells electricity at a cheaper rate in rural areas than for industrial use due to:",
     "options": [
-      "Price Discrimination PAPER – 4: FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "Price Discrimination",
       "Perfect Competition",
       "Monopolistic Competition",
       "None of these"
@@ -16987,7 +16987,7 @@ const mcqData = [
     "question": "Snob effect is explained as:",
     "options": [
       "It is a function of consumption of others",
-      "It is a function of price REVISION TEST PAPER",
+      "It is a function of price",
       "Both (a) and (b)",
       "None of these"
     ],
@@ -17056,7 +17056,7 @@ const mcqData = [
     "chapter_name": "RTP Jan 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2025",
-    "question": "When Investment in an economy increases from ` 10000 crores to ` 14000 crores and as a result of this national income rises ` 80000 to ` 92000 crores, compute Investment Multiplier.",
+    "question": "When Investment in an economy increases from ₹ 10000 crores to ₹ 14000 crores and as a result of this national income rises ₹ 80000 to ₹ 92000 crores, compute Investment Multiplier.",
     "options": [
       "3",
       "4",
@@ -17076,7 +17076,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - Jan 2025",
     "question": "Which of the following is an example of market failure?",
     "options": [
-      "Externalities FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "Externalities",
       "Low prices",
       "Excess supply",
       "Excludable and rival goods"
@@ -17151,7 +17151,7 @@ const mcqData = [
       "An electronic name card given to citizens of India",
       "National Agriculture Market with the objective of creating a unified national market for agricultural commodities.",
       "a pan-India electronic trading portal which networks the existing APMC mandis",
-      "(b) and (c) above REVISION TEST PAPER"
+      "(b) and (c) above"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2025 — RTP Jan 2025.",
@@ -17239,7 +17239,7 @@ const mcqData = [
     "question": "An important money market is instrument by the government to bridge the deficit between the revenue and expenditure in the budget.",
     "options": [
       "T-bills",
-      "Bonds FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "Bonds",
       "CDs",
       "CPs"
     ],
@@ -17347,7 +17347,7 @@ const mcqData = [
     "question": "Marginal Product is the slope of:",
     "options": [
       "Marginal product Curve",
-      "Average Product Curve PAPER – 4: FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "Average Product Curve",
       "Total Product Curve",
       "Implicit Product Curve"
     ],
@@ -17436,7 +17436,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - Sep 2024",
     "question": "The substitution effect will be stronger when:",
     "options": [
-      "The goods are closer substitutes REVISION TEST PAPER",
+      "The goods are closer substitutes",
       "There is lower cost of switching to the substitute good",
       "There is lower inconvenience while switching to the substitute good.",
       "All of these"
@@ -17526,7 +17526,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - Sep 2024",
     "question": "Information Technology bubble burst of 2000 is an example of:",
     "options": [
-      "Business Cycle FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "Business Cycle",
       "Consumer Sovereignty",
       "Freedom of choice",
       "None of these"
@@ -17601,7 +17601,7 @@ const mcqData = [
       "Canon of Uniformity",
       "Canon of productivity",
       "Canon of diversity",
-      "Canon of equity REVISION TEST PAPER"
+      "Canon of equity"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2024 — RTP Sep 2024.",
@@ -17688,7 +17688,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - Sep 2024",
     "question": "Which of the following is included in M2, a broader measure of money supply compared to M1?",
     "options": [
-      "Currency in circulation FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "Currency in circulation",
       "Savings deposits",
       "Demand deposits",
       "Traveler's checks"

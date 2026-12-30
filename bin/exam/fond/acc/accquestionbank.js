@@ -690,9 +690,9 @@ const descriptiveQuestions = [
         in an enterprise by its owner(s), the accretion to it or a reduction in it.
         Since capital is affected by expenses and incomes of revenue nature, there
         are two more categories of accounts, namely expenses and incomes. The
-        difference between incomes and expenses are taken into capital account. 
+        difference between incomes and expenses are taken into capital account. 
         Expenses: These represents those accounts which show the amount spent or
-        even lost in carrying on operations.  Incomes: These represent those
+        even lost in carrying on operations. Incomes: These represent those
         accounts which show the revenue amounts earned by the enterprise.
       </li>
     </ul>
@@ -714,7 +714,7 @@ const descriptiveQuestions = [
 
     <br>
 
-     Real Accounts: These accounts relate to assets of the firm but not debt e.g. accounts relating to land, buildings, cash in hand etc.  Nominal accounts: These accounts relate to expenses, losses, gains, revenues etc.
+     Real Accounts: These accounts relate to assets of the firm but not debt e.g. accounts relating to land, buildings, cash in hand etc. Nominal accounts: These accounts relate to expenses, losses, gains, revenues etc.
   `,
   },
   {
@@ -2243,7 +2243,7 @@ const descriptiveQuestions = [
         <td></td>
       </tr>
       <tr>
-        <td>Cheque dishonoured by the bank; the dishonour entry not y et passed in cash book</td>
+        <td>Cheque dishonoured by the bank; the dishonour entry not yet passed in cash book</td>
         <td>4,00,000</td>
         <td></td>
       </tr>
@@ -3920,7 +3920,21 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Refer para 8
+    <strong>Meaning of Intangible Assets (AS-26):</strong> An intangible asset is an <strong>identifiable, non-monetary asset, without physical substance</strong>, held for use in the production or supply of goods or services, for rental to others, or for administrative purposes. Unlike tangible assets (such as buildings or machinery), intangible assets cannot be seen or touched, yet they provide future economic benefits to the enterprise.
+
+    <br><br>
+
+    <strong>Key Characteristics:</strong>
+    <ul>
+      <li><strong>No physical existence:</strong> They are non-physical rights, privileges, or competitive advantages.</li>
+      <li><strong>Identifiable:</strong> Capable of being separated from the enterprise or arising from contractual/legal rights.</li>
+      <li><strong>Controlled by the entity:</strong> The enterprise can obtain future economic benefits and restrict others' access to them.</li>
+      <li><strong>Amortised over useful life:</strong> Their cost is systematically written off over their useful life through <em>amortisation</em> (rather than depreciation).</li>
+    </ul>
+
+    <br>
+
+    <strong>Examples of Intangible Assets:</strong> Goodwill, Patents, Trademarks, Brand Names, Copyrights, Computer Software, Licences, Franchises, Publishing Titles, and Technical Know-how.
   `,
   },
   {
@@ -13922,7 +13936,7 @@ const descriptiveQuestions = [
       <tr>
         <td>To Stock</td>
         <td>36,000</td>
-        <td>By Kumar - Furniture taken over (13,500 x .9)</td>
+        <td>By Kumar - Furniture taken over (13,500 x.9)</td>
         <td>12,150</td>
       </tr>
       <tr>
@@ -16906,19 +16920,19 @@ const descriptiveQuestions = [
 
     <strong>Redeemable debentures may be redeemed:</strong><br><br>
 
-     after a fixed number of years; or
+     after a fixed number of years; or
 
     <br><br>
 
-     any time after a certain number of years has elapsed since their issue; or
+     any time after a certain number of years has elapsed since their issue; or
 
     <br><br>
 
-     on giving a specified notice; or
+     on giving a specified notice; or
 
     <br><br>
 
-     by annual drawing.
+     by annual drawing.
 
     <br><br>
 
@@ -18072,7 +18086,7 @@ const descriptiveQuestions = [
         <td>98,700</td>
       </tr>
       <tr>
-        <td>Add: Cheque s deposited into Bank but collected only on 3rd April ,2026</td>
+        <td>Add: Cheque s deposited into Bank but collected only on 3rd April,2026</td>
         <td>2,600</td>
       </tr>
       <tr>
@@ -18231,7 +18245,7 @@ const descriptiveQuestions = [
         <th>Amount ₹</th>
       </tr>
       <tr>
-        <td>1. 4 .20 22</td>
+        <td>1. 4.20 22</td>
         <td>To Bank A/c</td>
         <td>1,11,000</td>
         <td>31.3.2023</td>
@@ -19867,7 +19881,7 @@ const descriptiveQuestions = [
         <td>1,27,500</td>
       </tr>
       <tr>
-        <td>ba lance Less: Drawing (3,60,000)</td>
+        <td>balance Less: Drawing (3,60,000)</td>
         <td></td>
         <td>Stock</td>
         <td>9,75,000</td>
@@ -20094,10 +20108,6 @@ const descriptiveQuestions = [
     <p>
       You are required to show the working of goodwill and pass the required
       journal entry.
-    </p>
-
-    <p>
-      <strong>Death of Partner</strong>
     </p>
   `,
 
@@ -20349,10 +20359,6 @@ const descriptiveQuestions = [
     <p>
       You are required to prepare Revaluation Account, Partners Capital Accounts
       and Balance Sheet as on 30thJune, 2026, along with necessary workings.
-    </p>
-
-    <p>
-      <strong>Issue and Redemption of Shares</strong>
     </p>
   `,
 
@@ -20687,9 +20693,7 @@ const descriptiveQuestions = [
       amount 3 months after final call along with call in arrears at 10% p.a. The
       company also paid interest on calls in advance @ 12% p.a. to Mr. Akhil after
       final call is received. Give the necessary journal entries in the books of
-      the company to record these transactions. (Ignore date column) Issue and
-      Redemption of Debentures
-    </p>
+      the company to record these transactions. (Ignore date column) Issue and</p>
   `,
 
     solution_html: `
@@ -21217,7 +21221,7 @@ const descriptiveQuestions = [
       </tr>
       <tr>
         <td>It is prepared to ascertain the surplus or deficit of a not-for- profit organisation for a particular accounting period. Income and Expenditure A/c is prepared on the accrual basis. It records only revenue income and expenditure related to the current accounting period. Outstanding and accrued items of income and expenditure are included. Prepaid expenses and income received in advance relating to future periods are excluded. The balance may be surplus or deficit.</td>
-        <td>It is prepared to ascertain the cash and bank position of a not-for-profit organisation. Receipt and Payment A/c is prepared on the cash basis. It records both revenue and capital receipts and payments and include s all cash receipts and payments, irrespective of the accounting period to which they relate. Outstanding and accrued items are not recorded unless actually received or paid. Receipts and payments relating to current, previous or future periods are included if cash is received or paid during the period. The ba lance is generally a debit balance, representing cash in hand and at bank.</td>
+        <td>It is prepared to ascertain the cash and bank position of a not-for-profit organisation. Receipt and Payment A/c is prepared on the cash basis. It records both revenue and capital receipts and payments and includes all cash receipts and payments, irrespective of the accounting period to which they relate. Outstanding and accrued items are not recorded unless actually received or paid. Receipts and payments relating to current, previous or future periods are included if cash is received or paid during the period. The balance is generally a debit balance, representing cash in hand and at bank.</td>
       </tr>
     </table>
 
@@ -23306,7 +23310,7 @@ const descriptiveQuestions = [
 
     <strong>Working notes</strong><br><br>
 
-    Income earned during th e year 4,550
+    Income earned during the year 4,550
 
     <br><br>
 
@@ -23599,14 +23603,6 @@ const descriptiveQuestions = [
       You are required to prepare Trading and Profit and Loss Account for the year
       ended 31.03.2026.
     </p>
-
-    <p>
-      <strong>Partnership Accounts</strong>
-    </p>
-
-    <p>
-      <strong>Profit and Loss Appropriation Account</strong>
-    </p>
   `,
 
     solution_html: `
@@ -23632,7 +23628,7 @@ const descriptiveQuestions = [
         <td>4,31,250</td>
       </tr>
       <tr>
-        <td>T o Purchases ( WN (iii) )</td>
+        <td>To Purchases ( WN (iii) )</td>
         <td>3,45,000</td>
         <td>By Closing Stock</td>
         <td>40,000</td>
@@ -23960,7 +23956,7 @@ const descriptiveQuestions = [
         <td>4,900</td>
       </tr>
       <tr>
-        <td>T o Prov. for Doubtful</td>
+        <td>To Prov. for Doubtful</td>
         <td>5,425</td>
         <td>By Investment</td>
         <td>1,575</td>
@@ -24439,7 +24435,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      <strong>Bonus Issue and Redemption of Preference Shares</strong>
+      <strong>Bonus Issue and</strong>
     </p>
   `,
 
@@ -24903,7 +24899,7 @@ const descriptiveQuestions = [
       <tr>
         <th>Date</th>
         <th>Particular</th>
-        <th>L .F</th>
+        <th>L.F</th>
         <th>Dr. (₹)</th>
         <th>Cr. (₹)</th>
       </tr>
@@ -25433,8 +25429,7 @@ const descriptiveQuestions = [
 
     <p>
       5 pairs of black lens @ ₹ 700 per pair 15 pairs of brown lens@ ₹ 100 per
-      pair Less: Trade Discount @ 15% Rectification of Errors
-    </p>
+      pair Less: Trade Discount @ 15%</p>
 
     <ul>
       <li>
@@ -25883,7 +25878,7 @@ const descriptiveQuestions = [
         <td>2,94,000</td>
       </tr>
       <tr>
-        <td>Add: Pur chases during March, 2025 but not recorded in s t o ck</td>
+        <td>Add: Pur chases during March, 2025 but not recorded in s to ck</td>
         <td></td>
         <td>55,000</td>
       </tr>
@@ -26858,7 +26853,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       The accountant of City Club gave the following information about the receipt
-      and payment of the club for the year ended 31st March ,2025
+      and payment of the club for the year ended 31st March,2025
     </p>
 
     <table border="1" cellspacing="0" cellpadding="5">
@@ -27190,7 +27185,7 @@ const descriptiveQuestions = [
       <tr>
         <td>To Depreciation on Car (20%)</td>
         <td>9,360</td>
-        <td>By P r ofi t on Sale of Car (W .N.3)</td>
+        <td>By P r ofi t on Sale of Car (W.N.3)</td>
         <td>3,300</td>
       </tr>
       <tr>
@@ -27526,7 +27521,7 @@ const descriptiveQuestions = [
         <td>Outstanding</td>
         <td></td>
         <td>10,000</td>
-        <td>Furniture an d Fittings</td>
+        <td>Furniture and Fittings</td>
         <td></td>
         <td>60,000</td>
       </tr>
@@ -27890,10 +27885,6 @@ const descriptiveQuestions = [
     <p>
       Prepare Realisation Account, Partners’ Capital Accounts and Bank Account.
     </p>
-
-    <p>
-      <strong>Issue and Redemption of Shares</strong>
-    </p>
   `,
 
     solution_html: `
@@ -28154,7 +28145,7 @@ const descriptiveQuestions = [
         <td>40,50,000</td>
       </tr>
       <tr>
-        <td>36,000,10% preference shar es of ₹ 10 each fully paid up</td>
+        <td>36,000,10% preference shares of ₹ 10 each fully paid up</td>
         <td>3,60,000</td>
       </tr>
       <tr>
@@ -28225,7 +28216,7 @@ const descriptiveQuestions = [
       </tr>
       <tr>
         <td>(c)</td>
-        <td>Forfeited Shar es A / c To Capital Reserve A / c (Being the profit on re - issue, transferred to capital reserve)</td>
+        <td>Forfeited Shares A / c To Capital Reserve A / c (Being the profit on re - issue, transferred to capital reserve)</td>
         <td>Dr.</td>
         <td>3,0 0 0</td>
         <td>3,000</td>
@@ -28547,10 +28538,6 @@ const descriptiveQuestions = [
       Sheet immediately after the redemption of preference shares as on 31st
       March, 2026. Ignore date column in Journal.
     </p>
-
-    <p>
-      <strong>Issue and Redemption of Debentures</strong>
-    </p>
   `,
 
     solution_html: `
@@ -28572,7 +28559,7 @@ const descriptiveQuestions = [
         <td>10,00,000</td>
       </tr>
       <tr>
-        <td>Bank A/c To 10% Preference Share Final Call A/c ( Being rec eipt o f final call money on preference shares)</td>
+        <td>Bank A/c To 10% Preference Share Final Call A/c ( Being rec eipt of final call money on preference shares)</td>
         <td>Dr.</td>
         <td>10,00,000</td>
         <td>10,0 0,000</td>
@@ -28620,7 +28607,7 @@ const descriptiveQuestions = [
         <td>2 2,00,000</td>
       </tr>
       <tr>
-        <td>Preference Shareholders A/c To Bank A/c (Being amount paid t o pref ere nce share holder s)</td>
+        <td>Preference Shareholders A/c To Bank A/c (Being amount paid to pref ere nce share holder s)</td>
         <td>Dr.</td>
         <td>42,00,000</td>
         <td>42,00,000</td>
@@ -29388,14 +29375,14 @@ const descriptiveQuestions = [
       </tr>
       <tr>
         <td></td>
-        <td>(Sales as per invoice no. dated .....) M/s. PQR 25 Chairs @ ₹ 2,000 Less: 10% Trade Discount</td>
+        <td>(Sales as per invoice no. dated.....) M/s. PQR 25 Chairs @ ₹ 2,000 Less: 10% Trade Discount</td>
         <td>50,000 5,000</td>
         <td></td>
         <td>45,000</td>
       </tr>
       <tr>
         <td></td>
-        <td>(Sale as per invoice no. dated ......)</td>
+        <td>(Sale as per invoice no. dated......)</td>
         <td></td>
         <td></td>
         <td></td>
@@ -29861,10 +29848,10 @@ const descriptiveQuestions = [
         <th>Amount (₹)</th>
       </tr>
       <tr>
-        <td>0 1 .0 4. 2 3</td>
+        <td>0 1.0 4. 2 3</td>
         <td>To balance b/d</td>
         <td>3,50,00,000</td>
-        <td>0 1 .0 1. 2 4</td>
+        <td>0 1.0 1. 2 4</td>
         <td>By bank A/c</td>
         <td>35,00,000</td>
       </tr>
@@ -29880,15 +29867,15 @@ const descriptiveQuestions = [
         <td></td>
         <td>1)</td>
         <td></td>
-        <td>31 .0 3. 2 4</td>
+        <td>31.0 3. 2 4</td>
         <td>on lost assets By Depreciation</td>
         <td>93,00,000</td>
       </tr>
       <tr>
-        <td>0 1 .0 1. 2 4</td>
+        <td>0 1.0 1. 2 4</td>
         <td>To Bank A/c</td>
         <td>60,00,000</td>
-        <td>31 .0 3. 2 4</td>
+        <td>31.0 3. 2 4</td>
         <td>A/c (W Note 3) By balance c/d</td>
         <td>2,82,00,000</td>
       </tr>
@@ -29901,10 +29888,10 @@ const descriptiveQuestions = [
         <td>4,17,50,000</td>
       </tr>
       <tr>
-        <td>0 1 .0 4. 2 4</td>
+        <td>0 1.0 4. 2 4</td>
         <td>To balan ce b/d</td>
         <td>2,82,00,000</td>
-        <td>31 .0 3. 2 5</td>
+        <td>31.0 3. 2 5</td>
         <td>By Depreciation</td>
         <td>1,02,00,000</td>
       </tr>
@@ -29912,7 +29899,7 @@ const descriptiveQuestions = [
         <td></td>
         <td></td>
         <td></td>
-        <td>31 .0 3. 2 5</td>
+        <td>31.0 3. 2 5</td>
         <td>A/c (W Note 3) By balance c/d</td>
         <td>1,80,00,000</td>
       </tr>
@@ -30051,7 +30038,7 @@ const descriptiveQuestions = [
         <td>29,500</td>
       </tr>
       <tr>
-        <td>Bills sent for collection A lc To Bills Receivable (No.1) A/c To Bills Receivable (No.2) A/c (Being the Bills sent t o bank for collection)</td>
+        <td>Bills sent for collection A lc To Bills Receivable (No.1) A/c To Bills Receivable (No.2) A/c (Being the Bills sent to bank for collection)</td>
         <td>Dr.</td>
         <td></td>
         <td>29,500</td>
@@ -31506,7 +31493,7 @@ const descriptiveQuestions = [
         <th>Amount (₹)</th>
       </tr>
       <tr>
-        <td>T o Opening stock</td>
+        <td>To Opening stock</td>
         <td>4,57,500</td>
         <td>By Sales</td>
         <td>69,65,000</td>
@@ -31745,7 +31732,7 @@ const descriptiveQuestions = [
       </tr>
       <tr>
         <td></td>
-        <td>5 Years&#x27; Purchase o f Super profit ( ₹ 60,000 × 5)</td>
+        <td>5 Years&#x27; Purchase of Super profit ( ₹ 60,000 × 5)</td>
         <td>3,00,000</td>
       </tr>
     </table>
@@ -31847,10 +31834,6 @@ const descriptiveQuestions = [
       over the loan of Mrs. A. B is insolvent and his estate is unable to
       contribute anything. Prepare Realisation A/c, Partners Capital A/c and Cash
       A/c applying the principles of Garner v. Murray.
-    </p>
-
-    <p>
-      <strong>Issue and Redemption of Shares</strong>
     </p>
   `,
 
@@ -32164,7 +32147,7 @@ const descriptiveQuestions = [
     <table border="1" cellspacing="0" cellpadding="5">
       <tr>
         <th>Category</th>
-        <th>No. o f Shares Applied for</th>
+        <th>No. of Shares Applied for</th>
         <th>No. of Shares Allotted</th>
         <th>Amount Received on Application (1x ₹ 2)</th>
         <th>Amount Required on Application (2 x ₹ 2)</th>
@@ -32238,10 +32221,6 @@ const descriptiveQuestions = [
         ₹ 6 per share.
       </li>
     </ul>
-
-    <p>
-      <strong>Issue and Redemption of Debentures</strong>
-    </p>
   `,
 
     solution_html: `
@@ -32491,7 +32470,7 @@ const descriptiveQuestions = [
         <td>4 0,00,000</td>
       </tr>
       <tr>
-        <td>Bank A/c To 10% Preference Share Final Call A/c (Being receipt of final c all money on preference shar es)</td>
+        <td>Bank A/c To 10% Preference Share Final Call A/c (Being receipt of final c all money on preference shares)</td>
         <td>Dr.</td>
         <td>4 0,00,000</td>
         <td>4 0,00,000</td>
@@ -34884,14 +34863,6 @@ const descriptiveQuestions = [
     <p>
       You are required to calculate total sales and total purchases.
     </p>
-
-    <p>
-      <strong>Partnership Accounts</strong>
-    </p>
-
-    <p>
-      <strong>Retirement of Partner</strong>
-    </p>
   `,
 
     solution_html: `
@@ -35120,10 +35091,6 @@ const descriptiveQuestions = [
       (c) Cash account and (d) Balance Sheet of the new firm M/s Q &amp; R as on
       1.04.2025.
     </p>
-
-    <p>
-      <strong>Death of Partner</strong>
-    </p>
   `,
 
     solution_html: `
@@ -35158,7 +35125,7 @@ const descriptiveQuestions = [
       </tr>
       <tr>
         <td></td>
-        <td>To Provision for bad an d</td>
+        <td>To Provision for bad and</td>
         <td>1,375</td>
         <td></td>
         <td>By Cash &amp; Bank -</td>
@@ -35495,10 +35462,6 @@ const descriptiveQuestions = [
     <p>
       <strong>Note: Impact for unrecorded liability not to be given in earlier years.</strong>
     </p>
-
-    <p>
-      <strong>Issue and Redemption of Shares</strong>
-    </p>
   `,
 
     solution_html: `
@@ -35779,10 +35742,6 @@ const descriptiveQuestions = [
       You are required to record these transactions (including bank transactions)
       in the Journal Book of A Limited.
     </p>
-
-    <p>
-      <strong>Issue and Redemption of Debentures</strong>
-    </p>
   `,
 
     solution_html: `
@@ -35807,7 +35766,7 @@ const descriptiveQuestions = [
       </tr>
       <tr>
         <td>June 10</td>
-        <td>Equity Share Applicati o n A/ c To Equity Share Capital A/c To Equity Share Allotment A/c (Note 1 - Column 5) T o Ba nk A/c (Note 1 – Column 6) (Being application money on 3,37,500 shares transferred to Equity Share Capital Account; on 687,500 shares adjusted with allotment and on 375,000 shares refunded as per Board’s Resolution No…..dated…)</td>
+        <td>Equity Share Applicati o n A/ c To Equity Share Capital A/c To Equity Share Allotment A/c (Note 1 - Column 5) To Ba nk A/c (Note 1 – Column 6) (Being application money on 3,37,500 shares transferred to Equity Share Capital Account; on 687,500 shares adjusted with allotment and on 375,000 shares refunded as per Board’s Resolution No…..dated…)</td>
         <td>Dr.</td>
         <td>28,00,000</td>
         <td>675,000 13,75,000 7,5 0,000</td>
@@ -35999,7 +35958,7 @@ const descriptiveQuestions = [
       </tr>
       <tr>
         <td></td>
-        <td>Debenture Application A/c Dr. Discount on Iss u e o f Deb e nture Dr. A/c To 12% Debenture A/c To Bank A/c (Being application money transferre d to d ebenture account and excess refunded)</td>
+        <td>Debenture Application A/c Dr. Discount on Iss u e of Deb e nture Dr. A/c To 12% Debenture A/c To Bank A/c (Being application money transferre d to d ebenture account and excess refunded)</td>
         <td></td>
         <td>5,70,000 25,000</td>
         <td>5,00,000 95,000</td>
@@ -36044,7 +36003,7 @@ const descriptiveQuestions = [
         <td>25, 0 0 0</td>
       </tr>
       <tr>
-        <td>1 .4.26</td>
+        <td>1.4.26</td>
         <td>To Balance b/d</td>
         <td>20,000</td>
         <td>31.3.27</td>
@@ -36068,7 +36027,7 @@ const descriptiveQuestions = [
         <td>20,000</td>
       </tr>
       <tr>
-        <td>1. 4 .27</td>
+        <td>1. 4.27</td>
         <td>To Balan c e b/d</td>
         <td>15,000</td>
         <td>31.3.28</td>
@@ -36147,7 +36106,7 @@ const descriptiveQuestions = [
         <th>₹ &#x27;00</th>
       </tr>
       <tr>
-        <td>3 1 .3. 2 6</td>
+        <td>3 1.3. 2 6</td>
         <td>To Debenture holder A/c</td>
         <td>60,000</td>
         <td>31.3.26</td>
@@ -36291,9 +36250,9 @@ const descriptiveQuestions = [
       </tr>
       <tr>
         <td>31.3.28</td>
-        <td>T o Ban k A/c</td>
+        <td>To Ban k A/c</td>
         <td>54,000</td>
-        <td>3 1.3 .29</td>
+        <td>3 1.3.29</td>
         <td>By In t erest A/c</td>
         <td>60,000</td>
       </tr>
@@ -37631,7 +37590,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Less: Reduction in value on account o f default (4,650 - (900) 3,750) st
+    Less: Reduction in value on account of default (4,650 - (900) 3,750) st
 
     <br><br>
 
@@ -37822,7 +37781,7 @@ const descriptiveQuestions = [
         <td>(2,18,500)</td>
       </tr>
       <tr>
-        <td>W .D.V. on 31-3-2023</td>
+        <td>W.D.V. on 31-3-2023</td>
         <td></td>
         <td>19,66,500</td>
       </tr>
@@ -38832,13 +38791,13 @@ const descriptiveQuestions = [
         <td>14,90,500</td>
       </tr>
       <tr>
-        <td>To Expenses (WN .2)</td>
+        <td>To Expenses (WN.2)</td>
         <td>90,975</td>
         <td>By Gross Profit</td>
         <td>1,39,300</td>
       </tr>
       <tr>
-        <td>T o Insurance (WN .3)</td>
+        <td>To Insurance (WN.3)</td>
         <td>900</td>
         <td>By Discount Received</td>
         <td>4,250</td>
@@ -39788,7 +39747,7 @@ const descriptiveQuestions = [
         <th>Zaman ₹ (₹)</th>
       </tr>
       <tr>
-        <td>To Realisation A/c T o Bank A/c</td>
+        <td>To Realisation A/c To Bank A/c</td>
         <td>3,000 2,31,000</td>
         <td>12,000 1,59,000</td>
         <td>1,08,000</td>
@@ -41800,7 +41759,7 @@ const descriptiveQuestions = [
         <td>15,000 14,500</td>
       </tr>
       <tr>
-        <td>July .4</td>
+        <td>July.4</td>
         <td>Bank A/c Dr. To Bills sent for collection A/c (Being the amount duly collected by bank on first bill)</td>
         <td></td>
         <td>15,000</td>
@@ -41810,7 +41769,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    Aug .4 Y Dr. 15,000
+    Aug.4 Y Dr. 15,000
 
     <br><br>
 
@@ -42341,7 +42300,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      <strong>Admission and Retirement of Partner</strong>
+      <strong>Admission and</strong>
     </p>
 
     <p>
@@ -43626,10 +43585,10 @@ const descriptiveQuestions = [
         <th>Amount (₹)</th>
       </tr>
       <tr>
-        <td>0 1 .0 4. 22</td>
+        <td>0 1.0 4. 22</td>
         <td>To balance b/d</td>
         <td>3,50,00,000</td>
-        <td>0 1 .0 1. 23</td>
+        <td>0 1.0 1. 23</td>
         <td>By bank A/c</td>
         <td>35,00,000</td>
       </tr>
@@ -43653,7 +43612,7 @@ const descriptiveQuestions = [
         <td>01.01.23</td>
         <td>To Bank A/c</td>
         <td>60,00,000</td>
-        <td>31 .0 3. 23</td>
+        <td>31.0 3. 23</td>
         <td>A/c (W Note 3) By balance c/d</td>
         <td>2,82,00,000</td>
       </tr>
@@ -43677,7 +43636,7 @@ const descriptiveQuestions = [
         <td></td>
         <td></td>
         <td></td>
-        <td>31 .0 3. 24</td>
+        <td>31.0 3. 24</td>
         <td>A/c (W Note 3) By balance c/d</td>
         <td>1,80,00,000</td>
       </tr>
@@ -45025,10 +44984,6 @@ const descriptiveQuestions = [
         years’ purchase of Super Profit.
       </li>
     </ul>
-
-    <p>
-      <strong>Admission of Partner</strong>
-    </p>
   `,
 
     solution_html: `
@@ -45173,10 +45128,6 @@ const descriptiveQuestions = [
 
     <p>
       Prepare Revaluation Account and Partners Capital Accounts.
-    </p>
-
-    <p>
-      <strong>Issue and Redemption of Shares</strong>
     </p>
   `,
 
@@ -45341,10 +45292,6 @@ const descriptiveQuestions = [
       held by him and another shareholder with 100 shares, paid the entire amount
       on his shares. The company did not make any other call. Give the necessary
       journal entries in the books of the company to record these transactions.
-    </p>
-
-    <p>
-      <strong>Issue and Redemption of Debentures</strong>
     </p>
   `,
 
@@ -45910,7 +45857,7 @@ const descriptiveQuestions = [
         domain of prep aration of financial statements, interpretation of such
         statements and audit thereof. Chartered Ac countants are presently taking
         active role in company laws and other corporate legislation matters, in
-        taxation laws matters (both direct an d indirect) and in general management
+        taxation laws matters (both direct and indirect) and in general management
         problems. Some of the services rendered by chartered accountants to the
         society are briefly mentioned hereunder:
       </li>
@@ -46091,7 +46038,7 @@ const descriptiveQuestions = [
       </tr>
       <tr>
         <td>April,16</td>
-        <td>Cash A/c Dr. Discount Allowed A/c Dr. T o Amar Singh (Bein g cash received form Amar Singh after allowing him discount of ₹ 200)</td>
+        <td>Cash A/c Dr. Discount Allowed A/c Dr. To Amar Singh (Bein g cash received form Amar Singh after allowing him discount of ₹ 200)</td>
         <td>5,800 200</td>
         <td>6,000</td>
       </tr>
@@ -46228,7 +46175,7 @@ const descriptiveQuestions = [
       </tr>
       <tr>
         <td></td>
-        <td>Sale as per invoice no. dated ......</td>
+        <td>Sale as per invoice no. dated......</td>
         <td></td>
         <td>40,000</td>
       </tr>
@@ -46316,7 +46263,7 @@ const descriptiveQuestions = [
 
     <strong>5.</strong> Ms. Sapna. Dr. 75,000<br><br>
 
-    To Bills receivable A/c 75,000 (Bill receivable dishonoured debited to Bills receivable account instead of custome r account, now rec tified)
+    To Bills receivable A/c 75,000 (Bill receivable dishonoured debited to Bills receivable account instead of custome r account, now rectified)
 
     <br><br>
 
@@ -46418,7 +46365,7 @@ const descriptiveQuestions = [
       </li>
       <li>
         <strong>(v)</strong> The trader had also received goods costing ₹ 8,000 in
-        March, for sale on consignment basis; 20% of the goods had be en sold by
+        March, for sale on consignment basis; 20% of the goods had been sold by
         31st March, and another 50% by the 15th April. These sales are not included
         in above sales. Goods ar e sold by the trader at a profit of 20% on sales.
         st
@@ -47437,7 +47384,7 @@ const descriptiveQuestions = [
         <td>-</td>
       </tr>
       <tr>
-        <td>Furnitur e an d fixtures</td>
+        <td>Furnitur e and fixtures</td>
         <td>2,00,000</td>
         <td>-</td>
       </tr>
@@ -47558,7 +47505,7 @@ const descriptiveQuestions = [
 
     <p>
       st On 1 April, 20 23 the company has made final call @ ₹ 2 each on th
-      1,00,000 Equity Shar es. The call money was received by 15 April, 20 23.
+      1,00,000 Equity Shares. The call money was received by 15 April, 20 23.
       Thereafter the company decided to issue bonus shares to equity shareholders
       at the rate of 1 share for every 5 shares held and for this purpose, it
       decided that there should be minimum reduction in free reserves. Pass
@@ -47978,7 +47925,7 @@ const descriptiveQuestions = [
       </tr>
       <tr>
         <td></td>
-        <td>To Stock o f goods</td>
+        <td>To Stock of goods</td>
         <td>6,000</td>
         <td></td>
         <td>By Sundry</td>
@@ -48414,7 +48361,7 @@ const descriptiveQuestions = [
         <td>Capital fund (bal. fig) Outst anding expenses: Salaries Newspapers and Periodicals Electricity charges Rent and taxes</td>
         <td>20,000 8,000 16,000 12,000</td>
         <td>17,20,000 56,000</td>
-        <td>Library books Sports goods Furniture and Fixtures Subscriptions Receivable I nvestment Govt Securities Accrued interest Cash i n Bank balances</td>
+        <td>Library books Sports goods Furniture and Fixtures Subscriptions Receivable I nvestment Govt Securities Accrued interest Cash in Bank balances</td>
         <td>2,00,000 1,6 0,000 2,00,000 1,00,000 10,00,000 12,000 1,04,000</td>
       </tr>
       <tr>
@@ -48752,7 +48699,7 @@ const descriptiveQuestions = [
         <td>60,000</td>
       </tr>
       <tr>
-        <td>Share Application A/c Dr. To Share Capital A/c To S hare allotment A/c To Bank A/c (Being application money Transfer t o share capital account)</td>
+        <td>Share Application A/c Dr. To Share Capital A/c To S hare allotment A/c To Bank A/c (Being application money Transfer to share capital account)</td>
         <td></td>
         <td>60,000</td>
         <td>40,000</td>
@@ -48782,7 +48729,7 @@ const descriptiveQuestions = [
         <td>40,000</td>
       </tr>
       <tr>
-        <td>Bank A/c (W .N.) Dr. To Share Allotment A/c (Being Allotment money r eceived</td>
+        <td>Bank A/c (W.N.) Dr. To Share Allotment A/c (Being Allotment money r eceived</td>
         <td></td>
         <td>90,160</td>
         <td>90,160</td>
@@ -49098,7 +49045,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    1 8. (i) Fundamental Accounting Assumptions: Fundamental accounting assumptions underlie the preparation and presentation of financial statements. They are usuall y not specifically stated b ecause their acceptance and use are assumed. Disclosure is necessary if they are not followed. The Institute of Chartered Accountants of India issued Accounting Standard (AS) 1 on ‘Disclosure of Accounting Policies’ according to which the following have be en generally accepted as fundamental accounting assu mptions:
+    1 8. (i) Fundamental Accounting Assumptions: Fundamental accounting assumptions underlie the preparation and presentation of financial statements. They are usually not specifically stated b ecause their acceptance and use are assumed. Disclosure is necessary if they are not followed. The Institute of Chartered Accountants of India issued Accounting Standard (AS) 1 on ‘Disclosure of Accounting Policies’ according to which the following have been generally accepted as fundamental accounting assu mptions:
 
     <br><br>
 
@@ -49216,7 +49163,7 @@ const descriptiveQuestions = [
       </li>
       <li>
         <strong>(3)</strong> The company should pay interest and redeem the debe
-        ntures in accordance with th e terms and conditions of their issue.
+        ntures in accordance with the terms and conditions of their issue.
       </li>
       <li>
         <strong>(4)</strong> Where a company fails to redeem the debentures on the

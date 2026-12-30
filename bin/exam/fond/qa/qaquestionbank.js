@@ -64,7 +64,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If ( ) -- - = 12 3 3 9 3 3 27 1 273 2 . . . y y y x then x – y is given by",
+    "question": "If ( ) -- - = 12 3 3 9 3 3 27 1 273 2... y y y x then x – y is given by",
     "options": [
       "–1",
       "1",
@@ -100,7 +100,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Show that              13 2 1 1 2 16 32 2 4 5 5 15 2 16 5 . x xx x x x x is given by",
+    "question": "Show that              13 2 1 1 2 16 32 2 4 5 5 15 2 16 5. x xx x x x x is given by",
     "options": [
       "1",
       "–1",
@@ -190,7 +190,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Show that                 1 1 1b c abc ca ab c a b x x x x x x reduces t o",
+    "question": "Show that                 1 1 1b c abc ca ab c a b x x x x x x reduces to",
     "options": [
       "–1",
       "0",
@@ -267,7 +267,7 @@ const mcqData = [
       "1",
       "  2 2 2-2 a +b +c x",
       "  3 3 32 a +b +c x",
-      "  3 3 3-2 a +b +c x 16. 2 -1 -1 2 -1 -1 2 -1 -1a b c b c a c a b. .x x x –x³ would reduce to zero if cba  is given by (a) 1 (b) –1 (c) 0 (d) None"
+      "  3 3 3-2 a +b +c x 16. 2 -1 -1 2 -1 -1 2 -1 -1a b c b c a c a b..x x x –x³ would reduce to zero if cba  is given by (a) 1 (b) –1 (c) 0 (d) None"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Ratio and Proportion, Indices, Logarithms.",
@@ -334,7 +334,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "On simplification would reduces to 1 1 1 1+za-b+za-c 1+zb-c+zb-a 1+zc-a+zc-b+ + 1.37RATIO AND PROPORTION, INDICES, LOGARITHMS",
+    "question": "On simplification would reduces to 1 1 1 1+za-b+za-c 1+zb-c+zb-a 1+zc-a+zc-b+ +",
     "options": [
       " a+b+c 1 z2",
       " a+b+c 1 z",
@@ -424,7 +424,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If pa =b , qb =c , rc =a the value of pqr is given b y",
+    "question": "If pa =b, qb =c, rc =a the value of pqr is given b y",
     "options": [
       "0",
       "1",
@@ -568,7 +568,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If 2 3 12 ca b  , then 1 1 2 c b a  reduces to",
+    "question": "If 2 3 12 ca b , then 1 1 2 c b a  reduces to",
     "options": [
       "1",
       "0",
@@ -604,7 +604,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If   ca b3 =5 = 75 , then the value of  ab-c 2a+b reduces to",
+    "question": "If   ca b3 =5 = 75, then the value of  ab-c 2a+b reduces to",
     "options": [
       "1",
       "0",
@@ -622,7 +622,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If   ca b2 =3 = 12 , then the value of  ab-c a+2b reduces to",
+    "question": "If   ca b2 =3 = 12, then the value of  ab-c a+2b reduces to",
     "options": [
       "0",
       "1",
@@ -676,7 +676,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If b aa =b , then the value of a a -1b ba -ab reduces to",
+    "question": "If b aa =b, then the value of a a -1b ba -ab reduces to",
     "options": [
       "a",
       "b",
@@ -694,12 +694,12 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If xm=b , yn=b and( ) y x 2m n =b the value of xy is given b y",
+    "question": "If xm=b, yn=b and( ) y x 2m n =b the value of xy is given b y",
     "options": [
       "–1",
       "0",
       "1",
-      "None 1.39RATIO AND PROPORTION, INDICES, LOGARITHMS"
+      "None"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Ratio and Proportion, Indices, Logarithms.",
@@ -712,7 +712,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If m-1a= yx n-1b=xy , p-1 c= yx then the value of     n p p m m na b c reduces to",
+    "question": "If m-1a= yx n-1b=xy, p-1 c= yx then the value of     n p p m m na b c reduces to",
     "options": [
       "1",
       "–1",
@@ -730,7 +730,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If n+p ma= yx , p+m nb= yx , pm+nc = x y then the value of n-p p-m m-na ×b ×c reduces to",
+    "question": "If n+p ma= yx, p+m nb= yx, pm+nc = x y then the value of n-p p-m m-na ×b ×c reduces to",
     "options": [
       "0",
       "1",
@@ -874,12 +874,12 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If a = 3+2 2 then the value of 1 1-2 2a - a is",
+    "question": "If a = 3 + 2√2 then the value of a^(1/2) - a^(-1/2) is",
     "options": [
-      "2 2",
+      "2√2",
       "2",
-      "2 2",
-      "-2 2"
+      "2√2",
+      "-2√2"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Ratio and Proportion, Indices, Logarithms.",
@@ -933,7 +933,7 @@ const mcqData = [
       "10",
       "14",
       "0",
-      "15 ,"
+      "15,"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Ratio and Proportion, Indices, Logarithms.",
@@ -1000,7 +1000,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If 3+ 2a = 3- 2 , 3- 2b = 3+ 2 then the value of a + b is",
+    "question": "If 3+ 2a = 3- 2, 3- 2b = 3+ 2 then the value of a + b is",
     "options": [
       "10",
       "100",
@@ -1018,7 +1018,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If 3+ 2a = 3- 2 , 3- 2b = 3+ 2 then the value of a2 + b2 is",
+    "question": "If 3+ 2a = 3- 2, 3- 2b = 3+ 2 then the value of a2 + b2 is",
     "options": [
       "10",
       "100",
@@ -1036,7 +1036,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If 3+ 2a = 3- 2 , 3- 2b = 3+ 2 then the value of 2 2 1 1 + a b is",
+    "question": "If 3+ 2a = 3- 2, 3- 2b = 3+ 2 then the value of 2 2 1 1 + a b is",
     "options": [
       "10",
       "100",
@@ -1149,7 +1149,7 @@ const mcqData = [
       "1",
       "0",
       "–1",
-      "None 1.41RATIO AND PROPORTION, INDICES, LOGARITHMS 65. ( ) ( ) ( )ab bc ca 1 1 1 + + log abc log abc log abc is equal to (a) 0 (b) 1 (c) 2 (d) –1"
+      "None 65. ( ) ( ) ( )ab bc ca 1 1 1 + + log abc log abc log abc is equal to (a) 0 (b) 1 (c) 2 (d) –1"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Ratio and Proportion, Indices, Logarithms.",
@@ -1198,7 +1198,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "( ) ( ) ( )b c alog a .log b .log c is equal to",
+    "question": "( ) ( ) ( )b c alog a.log b.log c is equal to",
     "options": [
       "0",
       "1",
@@ -1216,7 +1216,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "    21 3 32 b c alog a . log (b ) . log (c ) is equal to",
+    "question": "    21 3 32 b c alog a. log (b ). log (c ) is equal to",
     "options": [
       "0",
       "1",
@@ -1234,7 +1234,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The value of is b c alog log logc a ba .b .c",
+    "question": "The value of is b c alog log logc a ba.b.c",
     "options": [
       "0",
       "1",
@@ -1252,7 +1252,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The value of ( ) ( ) ( ) b c alog log logc a bbc . ca . ab is",
+    "question": "The value of ( ) ( ) ( ) b c alog log logc a bbc. ca. ab is",
     "options": [
       "0",
       "1",
@@ -1342,7 +1342,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If loga logb logc = = y-z z-x x-y the value of y+z x+yz+xa .b .c is given by",
+    "question": "If loga logb logc = = y-z z-x x-y the value of y+z x+yz+xa.b.c is given by",
     "options": [
       "0",
       "1",
@@ -1450,7 +1450,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If l a= 1+log bc, bm = 1 + log ca, ,  1 logcn ab then the value of 1 1 1 + + - 1m n is",
+    "question": "If l a= 1+log bc, bm = 1 + log ca,,  1 logcn ab then the value of 1 1 1 + + - 1m n is",
     "options": [
       "0",
       "1",
@@ -1545,7 +1545,7 @@ const mcqData = [
       "True",
       "False",
       "Sometimes true",
-      "cannot be determined in the cases of variables with cyclic order. l a 1.43RATIO AND PROPORTION, INDICES, LOGARITHMS"
+      "cannot be determined in the cases of variables with cyclic order. l a"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Ratio and Proportion, Indices, Logarithms.",
@@ -1612,7 +1612,7 @@ const mcqData = [
     "chapter_name": "Ratio and Proportion, Indices, Logarithms",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If ax = log bc ; by = log ca ; cz = log ab then the value of xyz – x – y – z is",
+    "question": "If ax = log bc; by = log ca; cz = log ab then the value of xyz – x – y – z is",
     "options": [
       "0",
       "1",
@@ -1777,8 +1777,8 @@ const mcqData = [
     "question": "If b a b + = + b b a x x the roots of the equation are",
     "options": [
       "2a, b / a",
-      "2 2a , b/a",
-      "2 2a , b /a",
+      "2 2a, b/a",
+      "2 2a, b /a",
       "a, b2"
     ],
     "answer": 0,
@@ -1848,9 +1848,9 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027) - Ex I",
     "question": "Solving equation       2b-c x + c-a x + a-b = 0 following roots are obtained",
     "options": [
-      "a-b , 1b-c",
-      "  a-b a-c , 1",
-      "b-c , 1a-b",
+      "a-b, 1b-c",
+      "  a-b a-c, 1",
+      "b-c, 1a-b",
       "None"
     ],
     "answer": 0,
@@ -1957,8 +1957,8 @@ const mcqData = [
     "question": "Solving equation        2 +1 2 +3 -1 -2 =150x x x x the r oots available are",
     "options": [
       "1± 129 4",
-      "7 , –3 2",
-      "7– , 3 2",
+      "7, –3 2",
+      "7–, 3 2",
       "None"
     ],
     "answer": 0,
@@ -1974,9 +1974,9 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027) - Ex I",
     "question": "Solving equation        2 +3 2 +5 -1 -2 = 30x x x x the r oots available are",
     "options": [
-      "1 11 90, ,- , 2 4 4",
-      "1 -1± 1050,- , 2 4",
-      "1 11 90,- ,- ,- 2 4 4",
+      "1 11 90,,-, 2 4 4",
+      "1 -1± 1050,-, 2 4",
+      "1 11 90,-,-,- 2 4 4",
       "None"
     ],
     "answer": 1,
@@ -2031,7 +2031,7 @@ const mcqData = [
       "1",
       "2",
       "3",
-      "4 2.31EQUATIONS"
+      "4"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex I — Equations.",
@@ -2083,8 +2083,8 @@ const mcqData = [
     "question": "Solving equation 4 3 26x +11x -9x -11x+6=0 following roots are obtained",
     "options": [
       "1 -1± 37,-2, 2 6",
-      "1 -1± 37- , 2 , 2 6",
-      "1 5 -7, -2 , , 2 6 6",
+      "1 -1± 37-, 2, 2 6",
+      "1 5 -7, -2,, 2 6 6",
       "None"
     ],
     "answer": 0,
@@ -2136,9 +2136,9 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027) - Ex I",
     "question": "If – a – b b a+ = + b a – a – b x x x x then the values of x are",
     "options": [
-      "   0, a+b , a-b",
-      "  2 2a +b0, a+b , a+b",
-      "  2 2 0, a-b , a+b a + b",
+      "   0, a+b, a-b",
+      "  2 2a +b0, a+b, a+b",
+      "  2 2 0, a-b, a+b a + b",
       "2 2 a+b a + b"
     ],
     "answer": 1,
@@ -2229,7 +2229,7 @@ const mcqData = [
       "0",
       "1",
       "-1",
-      "2,1/2 2.33EQUATIONS"
+      "2,1/2"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex I — Equations.",
@@ -2242,7 +2242,7 @@ const mcqData = [
     "chapter_name": "Equations",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex I",
-    "question": "If   are th e roots of equation 2 -5 +6=0x x and >  then t he equation with roots (2 + ) and ( + 2) is",
+    "question": "If   are the roots of equation 2 -5 +6=0x x and >  then t he equation with roots (2 + ) and ( + 2) is",
     "options": [
       "2 -9 +99=0x x",
       "2 -18 +90=0x x",
@@ -2440,7 +2440,7 @@ const mcqData = [
     "chapter_name": "Equations",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex I",
-    "question": "Solving y 4 .2 =128x and 3 +2y y 3 =9 x x we get the following roots",
+    "question": "Solving y 4.2 =128x and 3 +2y y 3 =9 x x we get the following roots",
     "options": [
       "7 7,4 2",
       "2, 3",
@@ -2476,7 +2476,7 @@ const mcqData = [
     "chapter_name": "Equations",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex I",
-    "question": "Solving 9 +3y-4z=3x , +y-z=0x and 2 -5y-4z=-20x following roots are obtained",
+    "question": "Solving 9 +3y-4z=3x, +y-z=0x and 2 -5y-4z=-20x following roots are obtained",
     "options": [
       "2, 3, 4",
       "1, 3, 4",
@@ -2494,7 +2494,7 @@ const mcqData = [
     "chapter_name": "Equations",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex I",
-    "question": "Solving +2y+2z=0x , 3 -4y+z=0x and 2 2 2+3y +z =11x following roots are obtained",
+    "question": "Solving +2y+2z=0x, 3 -4y+z=0x and 2 2 2+3y +z =11x following roots are obtained",
     "options": [
       "2, 1, -2 and -2, -1, 2",
       "2, 1, 2 and -2, -1, -2",
@@ -2588,7 +2588,7 @@ const mcqData = [
     "options": [
       "½, 1, 2",
       "1, 2, 4",
-      "½ , -1, 2",
+      "½, -1, 2",
       "-1, 2, -4"
     ],
     "answer": 1,
@@ -2638,7 +2638,7 @@ const mcqData = [
     "chapter_name": "Linear Inequalities",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "On solving the inequalities 2052  yx , 1223  yx , 0,0  yx , we get the following situation",
+    "question": "On solving the inequalities 2052  yx, 1223  yx, 0,0  yx, we get the following situation",
     "options": [
       "(0, 0), (0, 4), (4, 0) and  1136,1120",
       "(0, 0), (10, 0), (0, 6) and  1136,1120",
@@ -2656,7 +2656,7 @@ const mcqData = [
     "chapter_name": "Linear Inequalities",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "On solving the inequalities 186  yx , 124  yx , 102  yx , we get the following situation",
+    "question": "On solving the inequalities 186  yx, 124  yx, 102  yx, we get the following situation",
     "options": [
       "(0, 18), (12, 0), (4, 2) and (2, 6)",
       "(3, 0), (0, 3), (4, 2) and (7, 6)",
@@ -2674,7 +2674,7 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "The difference between compound and simple interest at 5% per annum for 4 years on ` 20,000 is ` ________",
+    "question": "The difference between compound and simple interest at 5% per annum for 4 years on ₹ 20,000 is ₹ ________",
     "options": [
       "250",
       "277",
@@ -2692,7 +2692,7 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "The c ompound interest on half-yearly rests on ` 10,000 the rate for the first and second years being 6% and for the third year 9% p.a. is `.____________.",
+    "question": "The compound interest on half-yearly rests on ₹ 10,000 the rate for the first and second years being 6% and for the third year 9% p.a. is ₹.____________.",
     "options": [
       "2,200",
       "2,287",
@@ -2710,7 +2710,7 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "The p resent value of ` 10,000 due in 2 years at 5% p.a. compound interest when the interest is paid on yearly basis is ` ________.",
+    "question": "The present value of ₹ 10,000 due in 2 years at 5% p.a. compound interest when the interest is paid on yearly basis is ₹ ________.",
     "options": [
       "9,070",
       "9,000",
@@ -2728,7 +2728,7 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "The p resent value of ` 10,000 due in 2 years at 5% p.a. compound interest when the interest is paid on half-yearly basis is ` ________.",
+    "question": "The present value of ₹ 10,000 due in 2 years at 5% p.a. compound interest when the interest is paid on half-yearly basis is ₹ ________.",
     "options": [
       "9,070",
       "9,069",
@@ -2746,7 +2746,7 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "Joh nson left ` 1,00,000 with the direction that it should be divided in such a way that his minor sons Tom, Dick and Harry aged 9, 12 and 15 years should each receive equally after attaining the age 25 years. The rate of interest being 3.5%, how much each son receive after gett ing 25 years old?",
+    "question": "Joh nson left ₹ 1,00,000 with the direction that it should be divided in such a way that his minor sons Tom, Dick and Harry aged 9, 12 and 15 years should each receive equally after attaining the age 25 years. The rate of interest being 3.5%, how much each son receive after gett ing 25 years old?",
     "options": [
       "50,000",
       "51,994",
@@ -2800,7 +2800,7 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "A machine depreciates at 10% of its value at the beginning of a year. The cost and scrap value r ealized at the time of sale being ` 23,240 and ` 9,000 resp ectively. For how many years the machine was put to use?",
+    "question": "A machine depreciates at 10% of its value at the beginning of a year. The cost and scrap value r ealized at the time of sale being ₹ 23,240 and ₹ 9,000 resp ectively. For how many years the machine was put to use?",
     "options": [
       "7 years",
       "8 years",
@@ -2818,7 +2818,7 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "A machine worth ` 4,90,740 is depreciated at 15% on its opening value each year. When its value wo uld reduce to ` 2,00,000?",
+    "question": "A machine worth ₹ 4,90,740 is depreciated at 15% on its opening value each year. When its value wo uld reduce to ₹ 2,00,000?",
     "options": [
       "4 years 6 months",
       "4 years 7 months",
@@ -2836,7 +2836,7 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "A machine worth ` 4,90,740 is depreciated at 15% of its opening value each year. When its value wo uld reduce by 90%?",
+    "question": "A machine worth ₹ 4,90,740 is depreciated at 15% of its opening value each year. When its value wo uld reduce by 90%?",
     "options": [
       "11 years 6 months",
       "11 years 7 months",
@@ -2854,12 +2854,12 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "Alibaba borrows ` 6 lakhs Housing Loan at 6% repayable in 20 annual installments commenc ing at the end of the first year. How much annual payment is necessary.",
+    "question": "Alibaba borrows ₹ 6 lakhs Housing Loan at 6% repayable in 20 annual installments commenc ing at the end of the first year. How much annual payment is necessary.",
     "options": [
-      "` 52,420",
-      "` 52,419",
-      "` 52,310",
-      "` 52,320"
+      "₹ 52,420",
+      "₹ 52,419",
+      "₹ 52,310",
+      "₹ 52,320"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex D — Mathematics of Finance.",
@@ -2872,12 +2872,12 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "A sinking fund is created for redeming debentures worth ` 5 lakhs at the end of 25 years. How much provision needs to be made out of profits each year provided sinking fund invest ments can earn interest at 4% p.a.?",
+    "question": "A sinking fund is created for redeming debentures worth ₹ 5 lakhs at the end of 25 years. How much provision needs to be made out of profits each year provided sinking fund invest ments can earn interest at 4% p.a.?",
     "options": [
-      "` 12,006",
-      "` 12,040",
-      "` 12,039",
-      "` 12,035"
+      "₹ 12,006",
+      "₹ 12,040",
+      "₹ 12,039",
+      "₹ 12,035"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex D — Mathematics of Finance.",
@@ -2890,12 +2890,12 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "A machine costs ` 5,20,000 with an estimated life of 25 years. A sinking fund is created to repl ace it by a new model at 25% higher cost after 25 years with a scrap value realization of ` 25000. what amount should be set aside every year if the sinking fund investments accumulate at 3.5% compound interest p.a.?",
+    "question": "A machine costs ₹ 5,20,000 with an estimated life of 25 years. A sinking fund is created to repl ace it by a new model at 25% higher cost after 25 years with a scrap value realization of ₹ 25000. what amount should be set aside every year if the sinking fund investments accumulate at 3.5% compound interest p.a.?",
     "options": [
-      "` 16,000",
-      "` 16,500",
-      "` 16,050",
-      "` 16,005"
+      "₹ 16,000",
+      "₹ 16,500",
+      "₹ 16,050",
+      "₹ 16,005"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex D — Mathematics of Finance.",
@@ -2908,7 +2908,7 @@ const mcqData = [
     "chapter_name": "Mathematics of Finance",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex D",
-    "question": "Raja aged 40 wishes his wife Rani to have ` 40 lakhs at his death. If his expectation of life is another 30 years and he starts making equal annual investments commencing now at 3% compound interest p.a. how much should he invest annually?",
+    "question": "Raja aged 40 wishes his wife Rani to have ₹ 40 lakhs at his death. If his expectation of life is another 30 years and he starts making equal annual investments commencing now at 3% compound interest p.a. how much should he invest annually?",
     "options": [
       "84,448",
       "84,450",
@@ -2967,7 +2967,7 @@ const mcqData = [
       "2 1 50",
       "2 1 49",
       "",
-      "none o f these"
+      "none of these"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Basic Concepts of Permutations and Combinations.",
@@ -2998,7 +2998,7 @@ const mcqData = [
     "chapter_name": "Basic Concepts of Permutations and Combinations",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The n umber of ways in which the letters of the word `DOGMATIC’ can be arranged is",
+    "question": "The n umber of ways in which the letters of the word ₹DOGMATIC’ can be arranged is",
     "options": [
       "40,319",
       "40,320",
@@ -3165,7 +3165,7 @@ const mcqData = [
       "4P4",
       "4P4 × 3P3",
       "( 3 )2",
-      "none o f these"
+      "none of these"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Basic Concepts of Permutations and Combinations.",
@@ -3232,7 +3232,7 @@ const mcqData = [
     "chapter_name": "Basic Concepts of Permutations and Combinations",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The n umber of arrangements in which the letters of the word `MONDAY’ be arranged so that the w ords thus formed begin with M and do not end with N is",
+    "question": "The n umber of arrangements in which the letters of the word ₹MONDAY’ be arranged so that the w ords thus formed begin with M and do not end with N is",
     "options": [
       "720",
       "120",
@@ -3268,7 +3268,7 @@ const mcqData = [
     "chapter_name": "Basic Concepts of Permutations and Combinations",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The number of ways in which the letters of the word `MOBILE’ be arranged so that consonants always occupy the odd places is",
+    "question": "The number of ways in which the letters of the word ₹MOBILE’ be arranged so that consonants always occupy the odd places is",
     "options": [
       "36",
       "63",
@@ -3286,12 +3286,12 @@ const mcqData = [
     "chapter_name": "Basic Concepts of Permutations and Combinations",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "5 pers ons are sitting in a round table in such way that Tallest Person is always on the right– side o f the shortest person; the number of such arrangements is",
+    "question": "5 pers ons are sitting in a round table in such way that Tallest Person is always on the right– side of the shortest person; the number of such arrangements is",
     "options": [
       "6",
       "8",
       "24",
-      "none of these We have studied about permutations in the earlier section. There we have said that while arranging, we should pay due regard to order. There are situations in which order is not important. For exam ple, consider selection of 5 clerks from 20 applicants. We will not be concerned about the order in which they are selected. In this situation, how to find the number of ways of selection? The i dea of combination applies here. Definiti on : The n umber of ways in which smaller or equal number of things are arranged or sele cted from a collection of things where the order of selection or arrangement is not important, are c alled combinations. The s election of a poker hand which is a combination of five cards selected from 52 cards is an exam ple of combination of 5 things out of 52 things. Number of combinations of n different things taken r at a time. (denoted by nCr C(n,r ), Cn,r) Let nCr deno te the required number of combinations. Consider any one of those combinations. It will contain r things. Here we are not paying attention to order of selection. Had we paid attention to this, we will have permutations or r items taken r at a time. In other words, every combination of r things will have rPr perm utations amongst them. Therefore, nCr combinations will give rise to nCr. rPr perm utations of r things selected from n things. From the earlier section, we can say that nCr. rPr = nPr as nPr deno tes the number of permutations of r things chosen out of n things. Since, nCr.rPr = nPr , nCr = nPr/rPr = n!/ (n – r ) !  r!/(r – r )! = n!/(n – r )! × 0!/r! = n! / r! ( n – r )!  nCr = n!/r! ( n – r )! Remarks: Using the above formula, we get (i) nCo = n! / 0! ( n – 0 )! = n!/n! =1. [ As 0! = 1] nCn = n! / n! ( n – n ) ! = n! / n! 0! = 1 [ Applying the formula for nCr with r = n ] Example 1: Find the n umber of different poker hands in a pack of 52 playing cards. Solution : This is the number of combinations of 52 cards taken five at a time. Now applying the formula, 52C5 = 52!/5! (52 – 5)! = 52!/5! 47! = 52 51 50 49 48 47! 5 4 3 2 1 47!           = 2,598,960 Example 2: Let S be t he collection of eight points in the plane with no three points on the straight line. F ind the number of triangles that have points of S as vertices. Solution : Every choice of three points out of S determines a unique triangle. The order of the points sele cted is unimportant as whatever be the order, we will get the same triangle. Hence, the desired number is the number of combinations of eight things taken three at a time. Therefore, we ge t 8C3 = 8!/3!5! = 8×7×6/3×2×1 = 56 choices. Example 3: A committee is to be formed of 3 persons out of 12. Find the number of ways of forming such a committee. Solution : We w ant to find out the number of combinations of 12 things taken 3 at a time and this is given b y 12C3 = 12!/3!(12 – 3)! [ by the definition of nCr] = 12!/3!9! = 12×11×10×9!/3!9! = 12×11×10/3×2 = 220 Example 4: A committee of 7 members is to be chosen from 6 Chartered Accountants, 4 Economists and 5 Cost Accountants. In how many ways can this be done if in the committee, there must be at least one member from each group and at least 3 Chartered Accountants? Solut ion: The various methods of selecting the persons from the various groups are shown below: Committ ee of 7 members C.A.s Economists Cost Accountants Meth od 1 3 2 2 Meth od 2 4 2 1 Meth od 3 4 1 2 Meth od 4 5 1 1 Meth od 5 3 3 1 Method 6 3 1 3 Number of ways of choosing the committee members by Meth od 1 = 6C3×4C2×5C2 = 6 5 4 4 3 5 4 3 2 1 2 1 2 1         =20×6×10=1,200. Meth od 2 = 6C4×4C2×5C1 = 6 5 4 3 5 2 1 2 1 1     = 15×6×5 = 450 Meth od 3 = 6C4×4C1×5C2 = 6 5 5 442 1 2 1     = 15×4×10 = 600. 5.17BASIC CONCEPTS OF PERMUTATIONS AND COMBINATIONS Meth od 4 = 6C5×4C1×5C1 = 6×4×5 = 120. Meth od 5 = 6C3×4C3×5C1 = 6 5 4 4 3 2 53 2 1 3 2 1         = 20×4×5 = 400. Meth od 6 = 6C3×4C1×5C3 = 6 5 4 5 443 2 1 2 1       = 20×4×10 = 800. There fore, total number of ways = 1,200 + 450 + 600 + 120 + 400 + 800 = 3,570 Example 5: A pers on has 12 friends of whom 8 are relatives. In how many ways can he invite 7 guests such that 5 of them are relatives? Solution : Of the 12 friends, 8 are relatives and the remaining 4 are not relatives. He has to invite 5 relat ives and 2 friends as his guests. 5 relatives can be chosen out of 8 in 8C5 ways; 2 friends can be chosen out of 4 in 4C2 ways. Henc e, by the fundamental principle, the number of ways in which he can invite 7 guests such that 5 of them are relatives and 2 are friends. = 8C5 × 4C2 = {8! / 5! (8 – 5)!} × {4! / 2! (4 – 2 )!} =   4 3 2 !(8 7 6 5!)/5! 3! 8 7 62! 2!           = 336. Example 6: A Company wishes to simultaneously promote two of its 6 department heads to assistant managers. In how many ways these promotions can take place? Solution : This is a problem of combination. Hence, the promotions can be done in 6C2 = 6×5 / 2 = 15 ways Example 7: A building contractor needs three helpers and ten men apply. In how many ways can these selections take place? Solution : There is no regard for order in this problem. Hence, the contractor can select in any of 10C3 ways i.e., (10 × 9 × 8) / (3 × 2 × 1) = 120 ways. Example 8: In each case, find n: Solution : (a) 4. nC2 = n+2 C3 (b) n+2 Cn = 45. (a) We ar e given that 4. nC2 = n+2 C3. Now applying the formula, n! (n + 2)!4 =2!(n 2)! 3!(n + 2 3)!   or, 4 n.(n 1)(n 2)! 2!(n 2)!     = (n+2) (n+1) . n . (n 1)! 3! (n 1)!   4n(n–1) /2 = (n+2) (n+1)n /3! or, 4n(n–1) / 2 = (n+2)(n+1)n /3×2×1 or, 12(n–1)=(n+2) (n+1) or, 12n–12 = n2 + 3n +2 or, n2 – 9n + 14 = 0. or, n2 – 2n – 7n + 14 = 0. or, (n–2) (n–7) = 0  n=2 or 7. (b) We a re given that n+2Cn = 45. Applying the formula, (n+2)!/{n!(n+2–n)!} = 45 or, (n+2) (n+1) n! / n! 2! = 45 or, (n+1) (n+2) = 45×2! = 90 or, n2+3n–88 = 0 or, n2+11n–8n–88 = 0 or, (n+11) (n–8) = 0 Thus, n equals either – 11 or 8. But negative value is not possible. Therefore we conclude that n=8. Example 9: A box contains 7 red, 6 white and 4 blue balls. How many selections of three balls can be made so that (a) all three are red (b) none is red (c) one is of each colour? Solution : (a) All three balls will be of red colour if they are taken out of 7 red balls and this can be done i n 7C3 = 7! / 3!(7–3)! = 7! / 3!4! = 7×6×5×4! / (3×2×4!) = 7×6×5 / (3×2) = 35 ways Henc e, 35 selections (groups) will be there such that all three balls are red. (b) None of the three will be red if these are chosen from (6 white and 4 blue balls) 10 balls and this can be done in 10C3 = 10!/{3!( 10–3)!} = 10! / 3!7! = 10×9×8×7! / (3×2×1×7!) = 10×9×8 /(3×2) = 120 ways. Henc e, the selections (or groups) of three such that none is a red ball are 120 in number. One r ed ball can be chosen from 7 balls in 7C1 = 7 ways. One white ball can be chosen from 6 white b alls in 6C1 ways. One blue ball can be chosen from 4 blue balls in 4C1 = 4 ways. Hence, by gene ralized fundamental principle, the number of groups of three balls such that one is of each colour = 7×6×4 = 168 ways. Example 10: If 10Pr = 6,04,800 and 10Cr = 120; find the value of r, Solution : We kn ow that nCr. rPr = nPr. We w ill us this equality to find r. 10Pr = 10Cr .r! 5.19BASIC CONCEPTS OF PERMUTATIONS AND COMBINATIONS or, 6,04,800 =120 ×r! or, r! = 6,04,800  120 = 5,040 But r! = 5040 = 7×6×4×3×2×1 = 7! There fore, r=7. Properties of nCr :"
+      "none of these We have studied about permutations in the earlier section. There we have said that while arranging, we should pay due regard to order. There are situations in which order is not important. For exam ple, consider selection of 5 clerks from 20 applicants. We will not be concerned about the order in which they are selected. In this situation, how to find the number of ways of selection? The i dea of combination applies here. Definiti on: The n umber of ways in which smaller or equal number of things are arranged or sele cted from a collection of things where the order of selection or arrangement is not important, are c alled combinations. The s election of a poker hand which is a combination of five cards selected from 52 cards is an exam ple of combination of 5 things out of 52 things. Number of combinations of n different things taken r at a time. (denoted by nCr C(n,r ), Cn,r) Let nCr deno te the required number of combinations. Consider any one of those combinations. It will contain r things. Here we are not paying attention to order of selection. Had we paid attention to this, we will have permutations or r items taken r at a time. In other words, every combination of r things will have rPr perm utations amongst them. Therefore, nCr combinations will give rise to nCr. rPr perm utations of r things selected from n things. From the earlier section, we can say that nCr. rPr = nPr as nPr deno tes the number of permutations of r things chosen out of n things. Since, nCr.rPr = nPr, nCr = nPr/rPr = n!/ (n – r )!  r!/(r – r )! = n!/(n – r )! × 0!/r! = n! / r! ( n – r )!  nCr = n!/r! ( n – r )! Remarks: Using the above formula, we get (i) nCo = n! / 0! ( n – 0 )! = n!/n! =1. [ As 0! = 1] nCn = n! / n! ( n – n )! = n! / n! 0! = 1 [ Applying the formula for nCr with r = n ] Example 1: Find the n umber of different poker hands in a pack of 52 playing cards. Solution: This is the number of combinations of 52 cards taken five at a time. Now applying the formula, 52C5 = 52!/5! (52 – 5)! = 52!/5! 47! = 52 51 50 49 48 47! 5 4 3 2 1 47!           = 2,598,960 Example 2: Let S be t he collection of eight points in the plane with no three points on the straight line. F ind the number of triangles that have points of S as vertices. Solution: Every choice of three points out of S determines a unique triangle. The order of the points sele cted is unimportant as whatever be the order, we will get the same triangle. Hence, the desired number is the number of combinations of eight things taken three at a time. Therefore, we ge t 8C3 = 8!/3!5! = 8×7×6/3×2×1 = 56 choices. Example 3: A committee is to be formed of 3 persons out of 12. Find the number of ways of forming such a committee. Solution: We w ant to find out the number of combinations of 12 things taken 3 at a time and this is given b y 12C3 = 12!/3!(12 – 3)! [ by the definition of nCr] = 12!/3!9! = 12×11×10×9!/3!9! = 12×11×10/3×2 = 220 Example 4: A committee of 7 members is to be chosen from 6 Chartered Accountants, 4 Economists and 5 Cost Accountants. In how many ways can this be done if in the committee, there must be at least one member from each group and at least 3 Chartered Accountants? Solut ion: The various methods of selecting the persons from the various groups are shown below: Committ ee of 7 members C.A.s Economists Cost Accountants Meth od 1 3 2 2 Meth od 2 4 2 1 Meth od 3 4 1 2 Meth od 4 5 1 1 Meth od 5 3 3 1 Method 6 3 1 3 Number of ways of choosing the committee members by Meth od 1 = 6C3×4C2×5C2 = 6 5 4 4 3 5 4 3 2 1 2 1 2 1         =20×6×10=1,200. Meth od 2 = 6C4×4C2×5C1 = 6 5 4 3 5 2 1 2 1 1     = 15×6×5 = 450 Meth od 3 = 6C4×4C1×5C2 = 6 5 5 442 1 2 1     = 15×4×10 = 600. 5.17BASIC CONCEPTS OF PERMUTATIONS AND COMBINATIONS Meth od 4 = 6C5×4C1×5C1 = 6×4×5 = 120. Meth od 5 = 6C3×4C3×5C1 = 6 5 4 4 3 2 53 2 1 3 2 1         = 20×4×5 = 400. Meth od 6 = 6C3×4C1×5C3 = 6 5 4 5 443 2 1 2 1       = 20×4×10 = 800. There fore, total number of ways = 1,200 + 450 + 600 + 120 + 400 + 800 = 3,570 Example 5: A pers on has 12 friends of whom 8 are relatives. In how many ways can he invite 7 guests such that 5 of them are relatives? Solution: Of the 12 friends, 8 are relatives and the remaining 4 are not relatives. He has to invite 5 relat ives and 2 friends as his guests. 5 relatives can be chosen out of 8 in 8C5 ways; 2 friends can be chosen out of 4 in 4C2 ways. Henc e, by the fundamental principle, the number of ways in which he can invite 7 guests such that 5 of them are relatives and 2 are friends. = 8C5 × 4C2 = {8! / 5! (8 – 5)!} × {4! / 2! (4 – 2 )!} =   4 3 2!(8 7 6 5!)/5! 3! 8 7 62! 2!           = 336. Example 6: A Company wishes to simultaneously promote two of its 6 department heads to assistant managers. In how many ways these promotions can take place? Solution: This is a problem of combination. Hence, the promotions can be done in 6C2 = 6×5 / 2 = 15 ways Example 7: A building contractor needs three helpers and ten men apply. In how many ways can these selections take place? Solution: There is no regard for order in this problem. Hence, the contractor can select in any of 10C3 ways i.e., (10 × 9 × 8) / (3 × 2 × 1) = 120 ways. Example 8: In each case, find n: Solution: (a) 4. nC2 = n+2 C3 (b) n+2 Cn = 45. (a) We ar e given that 4. nC2 = n+2 C3. Now applying the formula, n! (n + 2)!4 =2!(n 2)! 3!(n + 2 3)!   or, 4 n.(n 1)(n 2)! 2!(n 2)!     = (n+2) (n+1). n. (n 1)! 3! (n 1)!   4n(n–1) /2 = (n+2) (n+1)n /3! or, 4n(n–1) / 2 = (n+2)(n+1)n /3×2×1 or, 12(n–1)=(n+2) (n+1) or, 12n–12 = n2 + 3n +2 or, n2 – 9n + 14 = 0. or, n2 – 2n – 7n + 14 = 0. or, (n–2) (n–7) = 0  n=2 or 7. (b) We a re given that n+2Cn = 45. Applying the formula, (n+2)!/{n!(n+2–n)!} = 45 or, (n+2) (n+1) n! / n! 2! = 45 or, (n+1) (n+2) = 45×2! = 90 or, n2+3n–88 = 0 or, n2+11n–8n–88 = 0 or, (n+11) (n–8) = 0 Thus, n equals either – 11 or 8. But negative value is not possible. Therefore we conclude that n=8. Example 9: A box contains 7 red, 6 white and 4 blue balls. How many selections of three balls can be made so that (a) all three are red (b) none is red (c) one is of each colour? Solution: (a) All three balls will be of red colour if they are taken out of 7 red balls and this can be done in 7C3 = 7! / 3!(7–3)! = 7! / 3!4! = 7×6×5×4! / (3×2×4!) = 7×6×5 / (3×2) = 35 ways Henc e, 35 selections (groups) will be there such that all three balls are red. (b) None of the three will be red if these are chosen from (6 white and 4 blue balls) 10 balls and this can be done in 10C3 = 10!/{3!( 10–3)!} = 10! / 3!7! = 10×9×8×7! / (3×2×1×7!) = 10×9×8 /(3×2) = 120 ways. Henc e, the selections (or groups) of three such that none is a red ball are 120 in number. One r ed ball can be chosen from 7 balls in 7C1 = 7 ways. One white ball can be chosen from 6 white b alls in 6C1 ways. One blue ball can be chosen from 4 blue balls in 4C1 = 4 ways. Hence, by gene ralized fundamental principle, the number of groups of three balls such that one is of each colour = 7×6×4 = 168 ways. Example 10: If 10Pr = 6,04,800 and 10Cr = 120; find the value of r, Solution: We kn ow that nCr. rPr = nPr. We w ill us this equality to find r. 10Pr = 10Cr.r! 5.19BASIC CONCEPTS OF PERMUTATIONS AND COMBINATIONS or, 6,04,800 =120 ×r! or, r! = 6,04,800  120 = 5,040 But r! = 5040 = 7×6×4×3×2×1 = 7! There fore, r=7. Properties of nCr:"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Basic Concepts of Permutations and Combinations.",
@@ -3304,7 +3304,7 @@ const mcqData = [
     "chapter_name": "Basic Concepts of Permutations and Combinations",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The n umber of ways the letters of the word `TRIANGLE’ to be arranged so that the word ’angle’ will be always present is",
+    "question": "The n umber of ways the letters of the word ₹TRIANGLE’ to be arranged so that the word ’angle’ will be always present is",
     "options": [
       "20",
       "60",
@@ -3327,7 +3327,7 @@ const mcqData = [
       "2,880",
       "676",
       "625",
-      "576 5.9BASIC CONCEPTS OF PERMUTATIONS AND COMBINATIONS So for we have discussed arrangements of objects or things in a row which may be termed as linear permutation. But if we arrange the objects along a closed curve viz., a circle, the permutations are k nown as circular permutations. The n umber of circular permutations of n different things chosen at a time is (n–1)!. Proof : Let any one of the permutations of n different things taken. Then consider the rearrangement of this permutation by putting the last thing as the first thing. Even though this is a different perm utation in the ordinary sense, it will not be different in all n things are arranged in a circle. Similarly, we can consider shifting the last two things to the front and so on. Specially, it can be better understood, if we consider a,b,c,d. If we p lace a,b,c,d in order, then we also get abcd, dabc, cdab, bcda as four ordinary permutations. These four words in circular case are one and same thing. See below circles. b d a c d b d b c a c a a d a c abcd dabc cdab bcda Thus we f ind in above illustration that four ordinary permutations equals one in circular. There fore, n ordinary permutations equal one circular permutation. Henc e there are nPn/ n ways in which all the n things can be arranged in a circle. This equals (n– 1)!. Example 1: In how many ways can 4 persons sit at a round table for a group discussions? Solution : The a nswer can be get from the formula for circular permutations. The answer is (4–1)! = 3! = 6 ways."
+      "576 5.9BASIC CONCEPTS OF PERMUTATIONS AND COMBINATIONS So for we have discussed arrangements of objects or things in a row which may be termed as linear permutation. But if we arrange the objects along a closed curve viz., a circle, the permutations are k nown as circular permutations. The n umber of circular permutations of n different things chosen at a time is (n–1)!. Proof: Let any one of the permutations of n different things taken. Then consider the rearrangement of this permutation by putting the last thing as the first thing. Even though this is a different perm utation in the ordinary sense, it will not be different in all n things are arranged in a circle. Similarly, we can consider shifting the last two things to the front and so on. Specially, it can be better understood, if we consider a,b,c,d. If we p lace a,b,c,d in order, then we also get abcd, dabc, cdab, bcda as four ordinary permutations. These four words in circular case are one and same thing. See below circles. b d a c d b d b c a c a a d a c abcd dabc cdab bcda Thus we f ind in above illustration that four ordinary permutations equals one in circular. There fore, n ordinary permutations equal one circular permutation. Henc e there are nPn/ n ways in which all the n things can be arranged in a circle. This equals (n– 1)!. Example 1: In how many ways can 4 persons sit at a round table for a group discussions? Solution: The a nswer can be get from the formula for circular permutations. The answer is (4–1)! = 3! = 6 ways."
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Basic Concepts of Permutations and Combinations.",
@@ -3484,7 +3484,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If 1 2 3, ,S S S be the respectively the sum of terms of , 2 , 3n n n an A.P. the value of 3 2 1÷( - )S S S is given by ______.",
+    "question": "If 1 2 3,,S S S be the respectively the sum of terms of, 2, 3n n n an A.P. the value of 3 2 1÷( - )S S S is given by ______.",
     "options": [
       "1",
       "2",
@@ -3502,7 +3502,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The s um of n term s of two A.P.s are in the ratio of (7n-5)/(5n+17) . Then the _______ term of the t wo series are equal.",
+    "question": "The s um of n term s of two A.P.s are in the ratio of (7n-5)/(5n+17). Then the _______ term of the t wo series are equal.",
     "options": [
       "12",
       "6",
@@ -3592,7 +3592,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, c are i n A.P. then the value of 3 3 3 2 2(a + 4b + c )/[b(a + c )] is",
+    "question": "If a, b, c are in A.P. then the value of 3 3 3 2 2(a + 4b + c )/[b(a + c )] is",
     "options": [
       "1",
       "2",
@@ -3610,7 +3610,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, c are i n A.P. then the value of 2 2(a + 4ac + c )/(ab + bc + ca) is",
+    "question": "If a, b, c are in A.P. then the value of 2 2(a + 4ac + c )/(ab + bc + ca) is",
     "options": [
       "1",
       "2",
@@ -3628,7 +3628,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, c are i n A.P. then (a/bc) (b + c), (b/ca) (c + a), (c/ab) (a + b) are in ____________.",
+    "question": "If a, b, c are in A.P. then (a/bc) (b + c), (b/ca) (c + a), (c/ab) (a + b) are in ____________.",
     "options": [
       "A.P.",
       "G.P.",
@@ -3646,7 +3646,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, c are i n A.P. then 2 2 2a (b + c), b (c + a), c (a + b) are in ________.",
+    "question": "If a, b, c are in A.P. then 2 2 2a (b + c), b (c + a), c (a + b) are in ________.",
     "options": [
       "A.P.",
       "G.P.",
@@ -3664,7 +3664,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If -1 -1 -1(b + c) , (c + a) , (a + b) are in A.P. then 2 2 2a , b , c are in _________.",
+    "question": "If -1 -1 -1(b + c), (c + a), (a + b) are in A.P. then 2 2 2a, b, c are in _________.",
     "options": [
       "A.P.",
       "G.P.",
@@ -3682,7 +3682,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If 2 2 2a , b , c are in A.P. then (b + c), (c + a), (a + b) are in ________.",
+    "question": "If 2 2 2a, b, c are in A.P. then (b + c), (c + a), (a + b) are in ________.",
     "options": [
       "A.P.",
       "G.P.",
@@ -3700,7 +3700,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If 2 2 2a , b , c are in A.P. then a/(b + c), b/(c + a), c/(a + b) are in ____________.",
+    "question": "If 2 2 2a, b, c are in A.P. then a/(b + c), b/(c + a), c/(a + b) are in ____________.",
     "options": [
       "A.P.",
       "G.P.",
@@ -3736,12 +3736,12 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If 2 2 2(b – c) , (c – a) , (a – b) are in A.P. then (b – c), (c – a), (a – b) are in _______.",
+    "question": "If 2 2 2(b – c), (c – a), (a – b) are in A.P. then (b – c), (c – a), (a – b) are in _______.",
     "options": [
       "A.P.",
       "G.P.",
       "H.P.",
-      "None 6.23SEQUENCE AND SERIES-ARITHMETIC AND GEOMETRIC PROGRESSIONS"
+      "None -ARITHMETIC AND GEOMETRIC PROGRESSIONS"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sequence and Series (AP & GP).",
@@ -3754,7 +3754,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a b c are i n A.P. then (b + c), (c + a), (a + b) are in ________.",
+    "question": "If a b c are in A.P. then (b + c), (c + a), (a + b) are in ________.",
     "options": [
       "A.P.",
       "G.P.",
@@ -3790,7 +3790,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The sum of n term s of an A.P. is 22n + 3n . Find the nth term.",
+    "question": "The sum of n term s of an A.P. is 22n + 3n. Find the nth term.",
     "options": [
       "4n + 1",
       "4n - 1",
@@ -3970,7 +3970,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If the n terms of two A.P.s are in the ratio (3n+4) : (n+4) the ratio of the fourth term is ______.",
+    "question": "If the n terms of two A.P.s are in the ratio (3n+4): (n+4) the ratio of the fourth term is ______.",
     "options": [
       "2",
       "3",
@@ -4173,7 +4173,7 @@ const mcqData = [
       "n(a–b)+2b",
       "n(a+b)",
       "both the above",
-      "None 6.25SEQUENCE AND SERIES-ARITHMETIC AND GEOMETRIC PROGRESSIONS"
+      "None -ARITHMETIC AND GEOMETRIC PROGRESSIONS"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sequence and Series (AP & GP).",
@@ -4564,7 +4564,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The sum of n term s of the series 2 2 22.3 +5.4 +8.5 + ........ is",
+    "question": "The sum of n term s of the series 2 2 22.3 +5.4 +8.5 +........ is",
     "options": [
       "3 2( /12)(9 +62 +123 +22)n n n n",
       "3 2( /12)(9 -62 +123 -22)n n n n",
@@ -4587,7 +4587,7 @@ const mcqData = [
       "( /6)( +1)(2 +1)n n n",
       "( /6)( +1)( +2)n n n",
       "( /3)( +1)(2 +1)n n n",
-      "None 6.27SEQUENCE AND SERIES-ARITHMETIC AND GEOMETRIC PROGRESSIONS"
+      "None -ARITHMETIC AND GEOMETRIC PROGRESSIONS"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sequence and Series (AP & GP).",
@@ -4636,7 +4636,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The sum of n term s of the series .1+( -1).2+( -2).3+ ........n n n is",
+    "question": "The sum of n term s of the series.1+( -1).2+( -2).3+........n n n is",
     "options": [
       "( /6)( +1)( +2)n n n",
       "( /3)( +1)( +2)n n n",
@@ -4672,11 +4672,11 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The sum of n term s of the series 4 + 14 + 30 + 52 + 80 + …… is",
+    "question": "The sum of n terms of the series 4 + 14 + 30 + 52 + 80 + …… is",
     "options": [
-      "2( +1)n n",
-      "2( -1)n n",
-      "2( -1)n n",
+      "n(n+1)²",
+      "n(n-1)²",
+      "n(n²-1)",
       "None"
     ],
     "answer": 0,
@@ -4762,7 +4762,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The sum of n term s of the series 3 3 3 3 3 31 /1+(1 +2 )/2+(1 +2 +3 )/3+ .... is",
+    "question": "The sum of n term s of the series 3 3 3 3 3 31 /1+(1 +2 )/2+(1 +2 +3 )/3+.... is",
     "options": [
       "( /48)( +1)( +2)(3 +5)n n n n",
       "( /24)( +1)( +2)(3 +5)n n n n",
@@ -4780,7 +4780,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The value of 2n + 2n[1+2+3+ .....+(n-1)] is",
+    "question": "The value of 2n + 2n[1+2+3+.....+(n-1)] is",
     "options": [
       "n3",
       "n2",
@@ -4960,12 +4960,12 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, c are the pth, qth and rth terms of a G.P. respectively the value of q-r r-p p-q a .b .c is ________",
+    "question": "If a, b, c are the pth, qth and rth terms of a G.P. respectively the value of q-r r-p p-q a.b.c is ________",
     "options": [
       "0",
       "1",
       "–1",
-      "None 6.29SEQUENCE AND SERIES-ARITHMETIC AND GEOMETRIC PROGRESSIONS"
+      "None -ARITHMETIC AND GEOMETRIC PROGRESSIONS"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sequence and Series (AP & GP).",
@@ -4978,7 +4978,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, c are in A.P. and x, y, z in G.P. then the value of b-c c-a a-bx .y .z is ________",
+    "question": "If a, b, c are in A.P. and x, y, z in G.P. then the value of b-c c-a a-bx.y.z is ________",
     "options": [
       "0",
       "1",
@@ -4996,7 +4996,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, c are in A.P. and x, y, z in G.P. then the value of b c a c a b(x .y .z )÷(x .y .z ) is ____",
+    "question": "If a, b, c are in A.P. and x, y, z in G.P. then the value of b c a c a b(x.y.z )÷(x.y.z ) is ____",
     "options": [
       "0",
       "1",
@@ -5086,7 +5086,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "Sum upto of the series 2 3 4 5 61/2+1/3 +1/2 +1/3 +1/2 +1/3 + ..... is",
+    "question": "Sum upto of the series 2 3 4 5 61/2+1/3 +1/2 +1/3 +1/2 +1/3 +..... is",
     "options": [
       "19/24",
       "24/19",
@@ -5230,7 +5230,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, c are in G.P. then 2 2 2 2a +b , ab+bc, b +c are in",
+    "question": "If a, b, c are in G.P. then 2 2 2 2a +b, ab+bc, b +c are in",
     "options": [
       "A.P.",
       "G.P.",
@@ -5248,7 +5248,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, x, y, z are p ositive numbers such that a, x, b are i n A.P. and a, y, b are i n G.P. and z=(2ab)/(a+b) then",
+    "question": "If a, b, x, y, z are p ositive numbers such that a, x, b are in A.P. and a, y, b are in G.P. and z=(2ab)/(a+b) then",
     "options": [
       "x, y, z are in G.P.",
       "x y z ",
@@ -5320,7 +5320,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, c, d are in G.P. then 2 2 2(a-b) , (b-c) , (c-d) are in",
+    "question": "If a, b, c, d are in G.P. then 2 2 2(a-b), (b-c), (c-d) are in",
     "options": [
       "A.P.",
       "G.P.",
@@ -5338,7 +5338,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, c, d are i n G.P. then the value of 2 2 2 2(b-c) + (c-a) + (d-b) -(a-d) is given by",
+    "question": "If a, b, c, d are in G.P. then the value of 2 2 2 2(b-c) + (c-a) + (d-b) -(a-d) is given by",
     "options": [
       "0",
       "1",
@@ -5374,12 +5374,12 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If 1/y1/x 1/za =b =c and a, b, c are i n G.P. then x, y, z are in",
+    "question": "If 1/y1/x 1/za =b =c and a, b, c are in G.P. then x, y, z are in",
     "options": [
       "A.P.",
       "G.P.",
       "H.P.",
-      "None 6.31SEQUENCE AND SERIES-ARITHMETIC AND GEOMETRIC PROGRESSIONS"
+      "None -ARITHMETIC AND GEOMETRIC PROGRESSIONS"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sequence and Series (AP & GP).",
@@ -5392,7 +5392,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If x = a + a/r + a/r2 + .....   y = b – b/r + b/r2 – .....   and z = c + c/r2 + c/r4 + .....   then the value of c ab z xy  is",
+    "question": "If x = a + a/r + a/r2 +.....   y = b – b/r + b/r2 –.....   and z = c + c/r2 + c/r4 +.....   then the value of c ab z xy  is",
     "options": [
       "0",
       "1",
@@ -5410,7 +5410,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If a, b, c are in A.P. a, x, b are i n G.P. and b, y, c are i n G.P then 2 2 2x , b , y are in",
+    "question": "If a, b, c are in A.P. a, x, b are in G.P. and b, y, c are in G.P then 2 2 2x, b, y are in",
     "options": [
       "A.P.",
       "G.P.",
@@ -5464,7 +5464,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If 1 2 3 nS , S , S , ........S are the sums of infinite G.P.s whose first terms are 1, 2, 3 …..n and whose co mmon ratios are 1/2, 1/3, ……1/(n+1) then t he value of 1 2 3 nS +S +S + ........S is",
+    "question": "If 1 2 3 nS, S, S,........S are the sums of infinite G.P.s whose first terms are 1, 2, 3 …..n and whose co mmon ratios are 1/2, 1/3, ……1/(n+1) then t he value of 1 2 3 nS +S +S +........S is",
     "options": [
       "(n/2) (n+3)",
       "(n/2) (n+2)",
@@ -5757,7 +5757,7 @@ const mcqData = [
       "11/8",
       "8/11",
       "3/11",
-      "None 6.33SEQUENCE AND SERIES-ARITHMETIC AND GEOMETRIC PROGRESSIONS"
+      "None -ARITHMETIC AND GEOMETRIC PROGRESSIONS"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sequence and Series (AP & GP).",
@@ -5788,7 +5788,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The sum upto infinity of the series -2 - 1 -4 -2 -6(1+2 )+(2 +2 )+(2 +2 )+ ....... is",
+    "question": "The sum upto infinity of the series -2 - 1 -4 -2 -6(1+2 )+(2 +2 )+(2 +2 )+....... is",
     "options": [
       "7/3",
       "3/7",
@@ -5806,7 +5806,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The sum upto infinity of the series 2 3 44/7-5/7 +4/7 -5/7 + ....... is",
+    "question": "The sum upto infinity of the series 2 3 44/7-5/7 +4/7 -5/7 +....... is",
     "options": [
       "23/48",
       "25/48",
@@ -5950,7 +5950,7 @@ const mcqData = [
     "chapter_name": "Sequence and Series (AP & GP)",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The numbers x, 8, y are i n G.P. and the numbers x, y, –8 are in A.P. The values of x, y are ___________.",
+    "question": "The numbers x, 8, y are in G.P. and the numbers x, y, –8 are in A.P. The values of x, y are ___________.",
     "options": [
       "16, 4",
       "4, 16",
@@ -6076,7 +6076,7 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "State whether the following sets are finite, infinite or empty: – (i) X = {1, 2, 3, …..500} (ii) Y = {y: 2ay  ; a is an integer} (iii) A = {x:x is a positive integer multiple of 2} (iv) B = {x:x is an intege r which is a perfect root of 26<x<35}",
+    "question": "State whether the following sets are finite, infinite or empty: – (i) X = {1, 2, 3, …..500} (ii) Y = {y: 2ay ; a is an integer} (iii) A = {x:x is a positive integer multiple of 2} (iv) B = {x:x is an intege r which is a perfect root of 26<x<35}",
     "options": [
       "fin ite infinite infinite empty",
       "infinite infinite finite empty",
@@ -6099,7 +6099,7 @@ const mcqData = [
       "A  B   B  C   A  C   but A  B  C = ",
       "A  B =  B  C =  A  C =  A  B  C = ",
       "A  B   B  C   A  C   A  B  C  ",
-      "None 7.33SETS, RELATIONS AND FUNCTIONS"
+      "None"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -6148,7 +6148,7 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "A sample of income group of 1172 families was surveyed and noticed that for income groups < `6000/-, 6000/- to `10999/-, `11000/-, to `15999/-, `16000 and above No. TV set is available to 70, 50, 20, 50 families one set is available to 152, 308, 114, 46 families and two or more sets are available to 10, 174, 84, 94 families. If A = {x|x is a family owning two or more sets}, B = {x|x is a family with one set, }C = {x|x is a family with income less than ` 6000/-}, D = {x|x| is a family with income ` 6000/- to ` 10999/-}, E = {x|x is a family with income ` 11000/- to ` 15999/-}, find the number of families in each of the following sets (i) C  B (ii) A  E",
+    "question": "A sample of income group of 1172 families was surveyed and noticed that for income groups < ₹ 6000/-, 6000/- to ₹ 10999/-, ₹ 11000/-, to ₹ 15999/-, ₹ 16000 and above No. TV set is available to 70, 50, 20, 50 families one set is available to 152, 308, 114, 46 families and two or more sets are available to 10, 174, 84, 94 families. If A = {x|x is a family owning two or more sets}, B = {x|x is a family with one set, }C = {x|x is a family with income less than ₹ 6000/-}, D = {x|x| is a family with income ₹ 6000/- to ₹ 10999/-}, E = {x|x is a family with income ₹ 11000/- to ₹ 15999/-}, find the number of families in each of the following sets (i) C  B (ii) A  E",
     "options": [
       "152, 580",
       "152, 20",
@@ -6184,7 +6184,7 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "As per question No.(16) express the following sets in set notation: – (i) {x|x is a family with one set and income of less than ` 11000/-} (ii) {x| x is a family with no set and income over ` 16000/-}",
+    "question": "As per question No.(16) express the following sets in set notation: – (i) {x|x is a family with one set and income of less than ₹ 11000/-} (ii) {x| x is a family with no set and income over ₹ 16000/-}",
     "options": [
       "(C  D)  B",
       "(A  B)  (C  D  E)",
@@ -6202,7 +6202,7 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "As per question No.(16) express the following sets in set notation: – (i) {x|x is a family with two or more sets or income of ` 11000/- to ` 15999/-} (ii) {x|x is a family with no set}",
+    "question": "As per question No.(16) express the following sets in set notation: – (i) {x|x is a family with two or more sets or income of ₹ 11000/- to ₹ 15999/-} (ii) {x|x is a family with no set}",
     "options": [
       "(A  E)",
       "(A  B)",
@@ -6296,7 +6296,7 @@ const mcqData = [
     "options": [
       "{a, b, c, d, e, f, i, o, u}",
       "{a, b, c, i, o, u}",
-      "{d, e, f , i, o, u}",
+      "{d, e, f, i, o, u}",
       "None"
     ],
     "answer": 0,
@@ -6314,7 +6314,7 @@ const mcqData = [
     "options": [
       "{a, b, c, d, e, f, m, n, o, p, q, r, s, t, u}",
       "{a, b, c, s, t, u}",
-      "{d, e, f , p, q, r}",
+      "{d, e, f, p, q, r}",
       "None"
     ],
     "answer": 0,
@@ -6330,7 +6330,7 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027) - Ex C",
     "question": "As per question No.(24) B  C is",
     "options": [
-      "{a, e, i , o, u, m, n, p, q, r, s, t}",
+      "{a, e, i, o, u, m, n, p, q, r, s, t}",
       "{a, e, i, r, s, t}",
       "{i, o, u, p, q, r}",
       "None"
@@ -6459,7 +6459,7 @@ const mcqData = [
       "{7, 8, ….12, 13}",
       "{4, 6, 8, 10, ….13}",
       "{ 3, 4, 5, 9, 11, 13}",
-      "None 7.35SETS, RELATIONS AND FUNCTIONS"
+      "None"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -6474,10 +6474,10 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027) - Ex C",
     "question": "As per question No.(33) with the same order of options",
     "options": [
-      ",",
-      ",",
-      "and",
-      "the"
+      "{7, 8, ….12, 13}",
+      "{4, 6, 8, 10, ….13}",
+      "{3, 4, 5, 9, 11, 13}",
+      "None"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -6492,10 +6492,10 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027) - Ex C",
     "question": "As per question No.(33) with the same order of options",
     "options": [
-      ",",
-      ",",
-      "and",
-      "the"
+      "{7, 8, ….12, 13}",
+      "{4, 6, 8, 10, ….13}",
+      "{3, 4, 5, 9, 11, 13}",
+      "None"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -6783,7 +6783,7 @@ const mcqData = [
       "360",
       "280",
       "160",
-      "None 7.37SETS, RELATIONS AND FUNCTIONS"
+      "None"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -6796,12 +6796,12 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "As per question No.(61) with the same order of options",
+    "question": "As per question No.(61) with the same order of options (a), (b), (c) and (d), find the number having tea and cocoa but not coffee.",
     "options": [
-      ",",
-      ",",
-      "and",
-      "find the number having tea and cocoa but not coffee."
+      "360",
+      "280",
+      "160",
+      "None"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -6814,12 +6814,12 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "As per question No.(61) with the same order of options",
+    "question": "As per question No.(61) with the same order of options (a), (b), (c) and (d), find the number having only coffee.",
     "options": [
-      ",",
-      ",",
-      "and",
-      "find the number having only coffee."
+      "360",
+      "280",
+      "160",
+      "None"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -6850,12 +6850,12 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "As per question No. (64) with the same order of options",
+    "question": "As per question No.(64) with the same order of options (a), (b), (c) and (d), determine the complaints about two or more than two.",
     "options": [
-      ",",
-      ",",
-      "and",
-      "determine the complaints about two or more than two."
+      "6",
+      "53",
+      "35",
+      "None"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -6886,7 +6886,7 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "After qualifying out of 400 professionals, 112 joined industry, 120 started practice and 160 joined as paid assistants. There were 32, who were in both practice and service 40 in both practice an d assistantship and 20 in both industry and assistantship. There were 12 who did all the t hree. Find how many could not get any of these.",
+    "question": "After qualifying out of 400 professionals, 112 joined industry, 120 started practice and 160 joined as paid assistants. There were 32, who were in both practice and service 40 in both practice and assistantship and 20 in both industry and assistantship. There were 12 who did all the t hree. Find how many could not get any of these.",
     "options": [
       "88",
       "244",
@@ -7012,12 +7012,12 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "As per question No. (74) with the same order of options",
+    "question": "As per question No.(74) with the same order of options (a), (b), (c) and (d), the set n(A ∩ C) is",
     "options": [
-      ",",
-      ",",
-      "and",
-      "the set n(A  C) is"
+      "25",
+      "40",
+      "20",
+      "None"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -7030,12 +7030,12 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "As per question No. (74) with the same order of options",
+    "question": "As per question No.(74) with the same order of options (a), (b), (c) and (d), the set n(Y ∪ N)′ is",
     "options": [
-      ",",
-      ",",
-      "and",
-      "the set n(Y  N) is"
+      "25",
+      "40",
+      "20",
+      "None"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -7048,12 +7048,12 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "As per question No. (74) with the same order of options",
+    "question": "As per question No.(74) with the same order of options (a), (b), (c) and (d), the set n[A ∩ (Y ∩ N)′] is",
     "options": [
-      ",",
-      ",",
-      "and",
-      "the set n[A  (Y  N)] is"
+      "25",
+      "40",
+      "20",
+      "None"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -7066,7 +7066,7 @@ const mcqData = [
     "chapter_name": "Sets, Relations, Functions, Limits & Continuity",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "In a market survey you have obtained the following data which you like to examine regarding its correct ness: Did not use the brand April May June April & May & April & April May May June June June Percentage answering ‘Yes’ 59 62 62 35 33 31 22 7.39SETS, RELATIONS AND FUNCTIONS",
+    "question": "In a market survey you have obtained the following data which you like to examine regarding its correct ness: Did not use the brand April May June April & May & April & April May May June June June Percentage answering ‘Yes’ 59 62 62 35 33 31 22",
     "options": [
       "Inconsistent since 59 + 62 + 62 – 35 – 33 – 31 + 22  100",
       "Consistent",
@@ -7341,7 +7341,7 @@ const mcqData = [
       "206",
       "464",
       "628",
-      "164 7.41SETS, RELATIONS AND FUNCTIONS"
+      "164"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Sets, Relations, Functions, Limits & Continuity.",
@@ -7354,7 +7354,7 @@ const mcqData = [
     "chapter_name": "Differential & Integral Calculus Applications",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Evaluate 25x dx :",
+    "question": "Evaluate 25x dx:",
     "options": [
       "5 / 3x3 + k",
       "35x + k3",
@@ -7395,7 +7395,7 @@ const mcqData = [
       "x4 + x3 – x2 + 5x",
       "x4 + x3 – x2 + 5x + k",
       "12x2 + 6x – 2x2",
-      "none o f these"
+      "none of these"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) — Differential & Integral Calculus Applications.",
@@ -7570,11 +7570,11 @@ const mcqData = [
     "chapter_name": "Differential & Integral Calculus Applications",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": " logx dx is equal to",
+    "question": "∫ log x dx is equal to",
     "options": [
-      "x logx + k",
-      "x logx – x2 + k",
-      "x logx + k",
+      "x log x + k",
+      "x log x – x² + k",
+      "x log x + k",
       "none of these"
     ],
     "answer": 3,
@@ -7660,12 +7660,12 @@ const mcqData = [
     "chapter_name": "Differential & Integral Calculus Applications",
     "section": "Business Mathematics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If 2 f(x) = 1 + x then  f(x)dx is",
+    "question": "If f(x) = √(1 + x²), then ∫ f(x) dx is",
     "options": [
-      "2 3 x (1 + x2) 3/2 + k",
-      "2 2x 11+x + log (x+ x +1)2 2 +k",
-      "2 3 x (1 + x2) 3/2 + k",
-      "none of these 21.   2 2 2 x + 1 dx x + 2 is equ al to (a)   2x x + 2 + k 2 (b) 2x + 2 + k (c) 1/(x2 + 2) 3/2 + k (d) none of these"
+      "(2/3)x(1 + x²)^(3/2) + k",
+      "(x/2)√(1 + x²) + (1/2)log(x + √(x² + 1)) + k",
+      "(2/3)x(1 + x²)^(3/2) + k",
+      "none of these"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Differential & Integral Calculus Applications.",
@@ -7894,7 +7894,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "6, 11, 21, 36, 56 ?",
+    "question": "6, 11, 21, 36, 56?",
     "options": [
       "42",
       "51",
@@ -7912,7 +7912,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "10 , 100, 200, 310 ?",
+    "question": "10, 100, 200, 310?",
     "options": [
       "400 er",
       "410",
@@ -7930,7 +7930,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "11, 13, 17, 19, 23, 25, 29 ?",
+    "question": "11, 13, 17, 19, 23, 25, 29?",
     "options": [
       "33",
       "27",
@@ -7948,7 +7948,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "6, 12, 21, 33 ?",
+    "question": "6, 12, 21, 33?",
     "options": [
       "33",
       "38",
@@ -7966,7 +7966,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "2, 5, 9, 14, ? , 27",
+    "question": "2, 5, 9, 14,?, 27",
     "options": [
       "20",
       "16",
@@ -7984,7 +7984,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "6, 11, 21, ? , 56, 81",
+    "question": "6, 11, 21,?, 56, 81",
     "options": [
       "42",
       "36",
@@ -8002,7 +8002,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "10, 18, 28, 40, 54, ?, 88",
+    "question": "10, 18, 28, 40, 54,?, 88",
     "options": [
       "70",
       "86",
@@ -8020,7 +8020,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "120, 99, ?, 63, 48, 35",
+    "question": "120, 99,?, 63, 48, 35",
     "options": [
       "80",
       "36",
@@ -8038,7 +8038,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "22, 24, 28, 36, ? , 84",
+    "question": "22, 24, 28, 36,?, 84",
     "options": [
       "44",
       "52",
@@ -8056,7 +8056,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "4832, 5840, 6848, 7856 ?",
+    "question": "4832, 5840, 6848, 7856?",
     "options": [
       "8864",
       "8815",
@@ -8074,7 +8074,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "10, 100, 200, 310, 430 ?",
+    "question": "10, 100, 200, 310, 430?",
     "options": [
       "560",
       "540",
@@ -8092,7 +8092,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "28, 33, 31, 36, 34 ?",
+    "question": "28, 33, 31, 36, 34?",
     "options": [
       "38",
       "39",
@@ -8110,7 +8110,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "120, 80, 40, 45, ?, 15",
+    "question": "120, 80, 40, 45,?, 15",
     "options": [
       "15",
       "20",
@@ -8128,7 +8128,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "2, 15, 41, 80, 132 ?",
+    "question": "2, 15, 41, 80, 132?",
     "options": [
       "184",
       "144",
@@ -8146,7 +8146,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "6, 17, 39, ?, 116",
+    "question": "6, 17, 39,?, 116",
     "options": [
       "72",
       "75",
@@ -8164,7 +8164,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "1, 4, 10, 22, ?, 94",
+    "question": "1, 4, 10, 22,?, 94",
     "options": [
       "46",
       "48",
@@ -8182,7 +8182,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "4, 9, 25, 49, ? , 169, 289, 361",
+    "question": "4, 9, 25, 49,?, 169, 289, 361",
     "options": [
       "120",
       "121",
@@ -8200,7 +8200,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "4, 12, 36, ? , 324",
+    "question": "4, 12, 36,?, 324",
     "options": [
       "107",
       "109",
@@ -8218,7 +8218,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "1, 1, 4, 8 , 9, ? , 16, 64",
+    "question": "1, 1, 4, 8, 9,?, 16, 64",
     "options": [
       "27",
       "28",
@@ -8236,7 +8236,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "5760, 960, 192, ? 16, 8",
+    "question": "5760, 960, 192,? 16, 8",
     "options": [
       "47",
       "48",
@@ -8254,7 +8254,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "1, 2, 6, 7, 21, 22, 66, ? , 201",
+    "question": "1, 2, 6, 7, 21, 22, 66,?, 201",
     "options": [
       "69",
       "68",
@@ -8272,7 +8272,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "48, 24, 96 , ? 192",
+    "question": "48, 24, 96,? 192",
     "options": [
       "48",
       "47",
@@ -8290,7 +8290,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "165, 195, 255, 285, ?, 375",
+    "question": "165, 195, 255, 285,?, 375",
     "options": [
       "345",
       "390",
@@ -8308,7 +8308,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "2, 3, 3, 5, 10, 13, 39, ?, 172, 177",
+    "question": "2, 3, 3, 5, 10, 13, 39,?, 172, 177",
     "options": [
       "42",
       "44",
@@ -8326,7 +8326,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "7, 26, 63, 124, 215, ?, 511",
+    "question": "7, 26, 63, 124, 215,?, 511",
     "options": [
       "342",
       "343",
@@ -8344,7 +8344,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "3, 7, 15, 31, ? 127",
+    "question": "3, 7, 15, 31,? 127",
     "options": [
       "62",
       "63",
@@ -8362,7 +8362,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "8, 28, 116, 584, ?",
+    "question": "8, 28, 116, 584,?",
     "options": [
       "1752",
       "3502",
@@ -8380,7 +8380,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "6, 13, 28, 59, ?",
+    "question": "6, 13, 28, 59,?",
     "options": [
       "122",
       "114",
@@ -8398,7 +8398,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "2, 7, 27, 107, 427, ?",
+    "question": "2, 7, 27, 107, 427,?",
     "options": [
       "1707",
       "4027",
@@ -8470,7 +8470,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "If A = 1, FAT = 27, FAITH = ?",
+    "question": "If A = 1, FAT = 27, FAITH =?",
     "options": [
       "44",
       "45",
@@ -8542,7 +8542,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "If PALE is coded as 2134 and EARTH is coded as 41590, how is PEARL is coded ?",
+    "question": "If PALE is coded as 2134 and EARTH is coded as 41590, how is PEARL is coded?",
     "options": [
       "29530",
       "24153",
@@ -8582,7 +8582,7 @@ const mcqData = [
     "options": [
       "97854",
       "64512",
-      "\u00164\u001710",
+      "54610",
       "75632"
     ],
     "answer": 2,
@@ -8596,7 +8596,7 @@ const mcqData = [
     "chapter_name": "Number Series, Coding-Decoding & Odd Man Out",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "If in a certain code language NAME is written as 4258 then what is coded as MEAN ?",
+    "question": "If in a certain code language NAME is written as 4258 then what is coded as MEAN?",
     "options": [
       "2458",
       "5842",
@@ -8745,7 +8745,7 @@ const mcqData = [
       "123",
       "85",
       "120",
-      "125 Directions: The number in each question below is to be codified in the following code: Digit 7 2 1 5 3 9 8 6 4 letter W l m S i N D J b"
+      "125"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex A — Number Series, Coding-Decoding & Odd Man Out.",
@@ -9190,7 +9190,7 @@ const mcqData = [
     "chapter_name": "Direction Sense Test",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Babu is Rahim’s neighbour and his house is 200 meters away in the north-west direction. Joseph is Rahim’s neighbour and his house is located 200 meter away in the south-west direction. Gopal is Joseph’s neighbour and he stays 200 meters away in the south-east direction. Roy is Gopal’s neighbour and his house is located 200 meters away in the north-east direction. Then where is the position of Roys’ house in relation to Babu’s ?",
+    "question": "Babu is Rahim’s neighbour and his house is 200 meters away in the north-west direction. Joseph is Rahim’s neighbour and his house is located 200 meter away in the south-west direction. Gopal is Joseph’s neighbour and he stays 200 meters away in the south-east direction. Roy is Gopal’s neighbour and his house is located 200 meters away in the north-east direction. Then where is the position of Roys’ house in relation to Babu’s?",
     "options": [
       "South-East",
       "South-West",
@@ -9208,7 +9208,7 @@ const mcqData = [
     "chapter_name": "Direction Sense Test",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "A tourist drives 10 km towards west and turns to left and takes a drive of another 4 km. He then drives towards east another 4 km and then turns to his right and drives 5 km . Afterwards he turns to his left and travels 6 km. In which direction is he from the starting point?",
+    "question": "A tourist drives 10 km towards west and turns to left and takes a drive of another 4 km. He then drives towards east another 4 km and then turns to his right and drives 5 km. Afterwards he turns to his left and travels 6 km. In which direction is he from the starting point?",
     "options": [
       "North",
       "East",
@@ -9262,7 +9262,7 @@ const mcqData = [
     "chapter_name": "Direction Sense Test",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If a man on a moped starts from a point and rides 4 kms South then turns left and rides 2 kms and turn again to the right to ride to go more towards which direction is he moving ?",
+    "question": "If a man on a moped starts from a point and rides 4 kms South then turns left and rides 2 kms and turn again to the right to ride to go more towards which direction is he moving?",
     "options": [
       "North",
       "West",
@@ -9334,7 +9334,7 @@ const mcqData = [
     "chapter_name": "Direction Sense Test",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If X stands on his head with his face towards south, to which direction will his left hand point ?",
+    "question": "If X stands on his head with his face towards south, to which direction will his left hand point?",
     "options": [
       "East",
       "West",
@@ -9370,7 +9370,7 @@ const mcqData = [
     "chapter_name": "Direction Sense Test",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If A stands on his head with his face towards north. In which direction will his left hand point ?",
+    "question": "If A stands on his head with his face towards north. In which direction will his left hand point?",
     "options": [
       "North-East",
       "North",
@@ -9478,7 +9478,7 @@ const mcqData = [
     "chapter_name": "Direction Sense Test",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "30. A boy starts walking towards west, after a while walking he turns right and after walking for 20 minutes. Towards which direction he is walking now ?",
+    "question": "30. A boy starts walking towards west, after a while walking he turns right and after walking for 20 minutes. Towards which direction he is walking now?",
     "options": [
       "West",
       "North",
@@ -9496,7 +9496,7 @@ const mcqData = [
     "chapter_name": "Direction Sense Test",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "I stand with my right hand extended side-ways towards South. Towards which direction will his back be ?",
+    "question": "I stand with my right hand extended side-ways towards South. Towards which direction will his back be?",
     "options": [
       "North",
       "West",
@@ -9514,7 +9514,7 @@ const mcqData = [
     "chapter_name": "Direction Sense Test",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If a person moves 4 kms towards west, then turns right and moves 3 kms and then turns right and moves 6 kms, which is the directions in which he is now moving ?",
+    "question": "If a person moves 4 kms towards west, then turns right and moves 3 kms and then turns right and moves 6 kms, which is the directions in which he is now moving?",
     "options": [
       "East",
       "West",
@@ -9586,7 +9586,7 @@ const mcqData = [
     "chapter_name": "Direction Sense Test",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "I started walking down a road in the morning facing the Sun. After walking for sometime I turned to my left. Then I turned to my right. In which direction was I going then ?",
+    "question": "I started walking down a road in the morning facing the Sun. After walking for sometime I turned to my left. Then I turned to my right. In which direction was I going then?",
     "options": [
       "East",
       "West",
@@ -10018,7 +10018,7 @@ const mcqData = [
     "chapter_name": "Seating Arrangements",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Five boys are standing in a row facing East . Pavan is to the left of Tavan , Vipin and Chavan. Tavan , Vipin and Chavan are to the left of Nakul. Chavan is between Tavan and Vipin. If Vipin is fourth from the left , then how far is Tavan from the right ?",
+    "question": "Five boys are standing in a row facing East. Pavan is to the left of Tavan, Vipin and Chavan. Tavan, Vipin and Chavan are to the left of Nakul. Chavan is between Tavan and Vipin. If Vipin is fourth from the left, then how far is Tavan from the right?",
     "options": [
       "First",
       "Second",
@@ -10342,7 +10342,7 @@ const mcqData = [
     "chapter_name": "Seating Arrangements",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If we start counting from the left, on which number is B ?",
+    "question": "If we start counting from the left, on which number is B?",
     "options": [
       "1st",
       "2nd",
@@ -10414,7 +10414,7 @@ const mcqData = [
     "chapter_name": "Seating Arrangements",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Four girls A, B, C, D are sitting around a circle facing the centre. B and C infront of each other, which of the following is definitely true ? (MAT 2009)",
+    "question": "Four girls A, B, C, D are sitting around a circle facing the centre. B and C infront of each other, which of the following is definitely true? (MAT 2009)",
     "options": [
       "A and D infront of each other",
       "A is not between B and C",
@@ -10648,7 +10648,7 @@ const mcqData = [
     "chapter_name": "Blood Relations",
     "section": "Logical Reasoning",
     "source": "ICAI Study Material (May 2027) - Ex A",
-    "question": "A is B’s brother. C is A’s mother, D is C’s father. E is B’s son. How is D related to E ?",
+    "question": "A is B’s brother. C is A’s mother, D is C’s father. E is B’s son. How is D related to E?",
     "options": [
       "Grandson",
       "Great Grandson",
@@ -11697,7 +11697,7 @@ const mcqData = [
       "Intern ational and Government sources",
       "Intern ational and primary sources",
       "Pri vate and primary sources",
-      "Government sources. 13.29STATISTICAL DESCRIPTION OF DATA"
+      "Government sources."
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex A — Statistical Description of Data.",
@@ -12021,7 +12021,7 @@ const mcqData = [
       "Qualitative data",
       "Data varying over time",
       "Data varying over space",
-      "(a) or (c). 13.31STATISTICAL DESCRIPTION OF DATA"
+      "(a) or (c)."
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex A — Statistical Description of Data.",
@@ -12237,7 +12237,7 @@ const mcqData = [
       "An upper limit to LCL",
       "A lower limit to LCL",
       "(a) and (b)",
-      "(a) or (b). 13.33STATISTICAL DESCRIPTION OF DATA"
+      "(a) or (b)."
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex A — Statistical Description of Data.",
@@ -12448,7 +12448,7 @@ const mcqData = [
     "chapter_name": "Statistical Description of Data",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex B",
-    "question": "Out of 1000 persons, 25 per cent were industrial workers and the rest were agricultural workers . 300 persons enjoyed world cup matches on TV. 30 per cent of the people who had not watched world cup matches were industrial workers. What is the number of agricultural workers who had enjoyed world cup matches on TV?",
+    "question": "Out of 1000 persons, 25 per cent were industrial workers and the rest were agricultural workers. 300 persons enjoyed world cup matches on TV. 30 per cent of the people who had not watched world cup matches were industrial workers. What is the number of agricultural workers who had enjoyed world cup matches on TV?",
     "options": [
       "260",
       "240",
@@ -12502,7 +12502,7 @@ const mcqData = [
     "chapter_name": "Statistical Description of Data",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex B",
-    "question": "The n umber of accidents for seven days in a locality are given below : No. of accidents : 0 1 2 3 4 5 6 Frequ ency : 15 19 22 31 9 3 2 What is the number of cases when 3 or less accidents occurred?",
+    "question": "The n umber of accidents for seven days in a locality are given below: No. of accidents: 0 1 2 3 4 5 6 Frequ ency: 15 19 22 31 9 3 2 What is the number of cases when 3 or less accidents occurred?",
     "options": [
       "56",
       "6",
@@ -12520,7 +12520,7 @@ const mcqData = [
     "chapter_name": "Statistical Description of Data",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex B",
-    "question": "The f ollowing data relate to the incomes of 86 persons : Income i n Rs. : 500–999 1000–1499 1500–1999 2000–2499 No. of pers ons : 15 28 36 7 What is the percentage of persons earning more than Rs. 1500?",
+    "question": "The f ollowing data relate to the incomes of 86 persons: Income in Rs.: 500–999 1000–1499 1500–1999 2000–2499 No. of pers ons: 15 28 36 7 What is the percentage of persons earning more than Rs. 1500?",
     "options": [
       "50",
       "45",
@@ -12538,7 +12538,7 @@ const mcqData = [
     "chapter_name": "Statistical Description of Data",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex B",
-    "question": "The f ollowing data relate to the marks of a group of students: Marks : Below 10 Below 20 Below 30 Below 40 Below 50 No. of students : 15 38 65 84 100 13.35STATISTICAL DESCRIPTION OF DATA How many students got marks more than 30?",
+    "question": "The f ollowing data relate to the marks of a group of students: Marks: Below 10 Below 20 Below 30 Below 40 Below 50 No. of students: 15 38 65 84 100 How many students got marks more than 30?",
     "options": [
       "65",
       "50",
@@ -12556,7 +12556,7 @@ const mcqData = [
     "chapter_name": "Statistical Description of Data",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex B",
-    "question": "Find the number of observations between 250 and 300 from the following data : Value : More than 200 More than 250 More than 300 More than 350 No. of observations : 56 38 15 0",
+    "question": "Find the number of observations between 250 and 300 from the following data: Value: More than 200 More than 250 More than 300 More than 350 No. of observations: 56 38 15 0",
     "options": [
       "56",
       "23",
@@ -12610,11 +12610,11 @@ const mcqData = [
     "chapter_name": "Measures of Central Tendency",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The m edian and modal profits for the following data Pro fit in ‘000 `: belo w 5 below 10 below 15 below 20 below 25 below 30 No. of firms: 10 25 45 55 62 65 are",
+    "question": "The m edian and modal profits for the following data Pro fit in ‘000 ₹: belo w 5 below 10 below 15 below 20 below 25 below 30 No. of firms: 10 25 45 55 62 65 are",
     "options": [
       "11.60 and 11.50",
-      "` 11556 and ` 11267",
-      "` 11875 and ` 11667",
+      "₹ 11556 and ₹ 11267",
+      "₹ 11875 and ₹ 11667",
       "11.50 and 11.67."
     ],
     "answer": 2,
@@ -12628,7 +12628,7 @@ const mcqData = [
     "chapter_name": "Measures of Central Tendency",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Following is an incomplete distribution having modal mark as 44 Marks: 0–20 20–40 40–60 60–80 80–100 No. of Students: 5 18 ? 12 5 What would be the mean marks?",
+    "question": "Following is an incomplete distribution having modal mark as 44 Marks: 0–20 20–40 40–60 60–80 80–100 No. of Students: 5 18? 12 5 What would be the mean marks?",
     "options": [
       "45",
       "46",
@@ -12646,12 +12646,12 @@ const mcqData = [
     "chapter_name": "Measures of Central Tendency",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The data relating to the daily wage of 20 workers are shown below: ` 50, ` 55, ` 60, ` 58, ` 59, ` 72, ` 65, ` 68, ` 53, ` 50, ` 67, ` 58, ` 63, ` 69, ` 74, ` 63, ` 61, ` 57, ` 62, ` 64. The e mployer pays bonus amounting to ` 100, ` 200, ` 300, ` 400 and ` 500 to the wage earners in the wage groups 50-55, 55-60 and so on, and lastly 70-75, during the festive month of October. What is the average bonus paid per wage earner?",
+    "question": "The data relating to the daily wage of 20 workers are shown below: ₹ 50, ₹ 55, ₹ 60, ₹ 58, ₹ 59, ₹ 72, ₹ 65, ₹ 68, ₹ 53, ₹ 50, ₹ 67, ₹ 58, ₹ 63, ₹ 69, ₹ 74, ₹ 63, ₹ 61, ₹ 57, ₹ 62, ₹ 64. The e mployer pays bonus amounting to ₹ 100, ₹ 200, ₹ 300, ₹ 400 and ₹ 500 to the wage earners in the wage groups 50-55, 55-60 and so on, and lastly 70-75, during the festive month of October. What is the average bonus paid per wage earner?",
     "options": [
-      "` 200",
-      "` 250",
-      "` 285",
-      "`270 14.29MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "₹ 200",
+      "₹ 250",
+      "₹ 285",
+      "₹ 270"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Measures of Central Tendency.",
@@ -12664,12 +12664,12 @@ const mcqData = [
     "chapter_name": "Measures of Central Tendency",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The third quartile and 65th percentile for the following data are Pro fits in ‘000 `: les than 10 10–19 20–29 30–39 40–49 50–59 No. of firms: 5 18 38 20 9 2",
+    "question": "The third quartile and 65th percentile for the following data are Pro fits in ‘000 ₹: les than 10 10–19 20–29 30–39 40–49 50–59 No. of firms: 5 18 38 20 9 2",
     "options": [
-      "` 33,500 and ` 29,184",
-      "` 33,000 and ` 28,680",
-      "` 33,600 and ` 29,000",
-      "` 33,250 and ` 29,250."
+      "₹ 33,500 and ₹ 29,184",
+      "₹ 33,000 and ₹ 28,680",
+      "₹ 33,600 and ₹ 29,000",
+      "₹ 33,250 and ₹ 29,250."
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Measures of Central Tendency.",
@@ -12700,12 +12700,12 @@ const mcqData = [
     "chapter_name": "Measures of Central Tendency",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The m ode of the following distribution is ` 66. What would be the median wage? Daily wages (`): 30–40 40–50 50–60 60–70 70–80 80–90 No of workers: 8 16 22 28 – 12",
+    "question": "The m ode of the following distribution is ₹ 66. What would be the median wage? Daily wages (₹): 30–40 40–50 50–60 60–70 70–80 80–90 No of workers: 8 16 22 28 – 12",
     "options": [
-      "` 64.00",
-      "` 64.56",
-      "` 63.21",
-      "` 64.25"
+      "₹ 64.00",
+      "₹ 64.56",
+      "₹ 63.21",
+      "₹ 64.25"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Measures of Central Tendency.",
@@ -12736,12 +12736,12 @@ const mcqData = [
     "chapter_name": "Measures of Central Tendency",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If t here are two groups containing 30 and 20 observations and having 50 and 60 as arithmetic means , then the combined arithmetic mean is",
+    "question": "If t here are two groups containing 30 and 20 observations and having 50 and 60 as arithmetic means, then the combined arithmetic mean is",
     "options": [
       "55",
       "56",
       "54",
-      "52. 14.27MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "52."
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Measures of Central Tendency.",
@@ -12754,7 +12754,7 @@ const mcqData = [
     "chapter_name": "Measures of Central Tendency",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "The average salary of a group of unskilled workers is ` 10,000 and that of a group of skilled workers is ` 15,000. If the combined salary is ` 12,000, then what is the percentage of skilled workers ?",
+    "question": "The average salary of a group of unskilled workers is ₹ 10,000 and that of a group of skilled workers is ₹ 15,000. If the combined salary is ₹ 12,000, then what is the percentage of skilled workers?",
     "options": [
       "40%",
       "50%",
@@ -12808,7 +12808,7 @@ const mcqData = [
     "chapter_name": "Measures of Central Tendency",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "An aeroplane flies from A to B at the rate of 500 km/hour and comes back from B to A at the rate o f 700 km/hour. The average speed of the aeroplane is",
+    "question": "An aeroplane flies from A to B at the rate of 500 km/hour and comes back from B to A at the rate of 700 km/hour. The average speed of the aeroplane is",
     "options": [
       "600 km. per hour",
       "583.33 km. per hour",
@@ -13425,7 +13425,7 @@ const mcqData = [
       "simple average",
       "weighted average",
       "both",
-      "none 14.63MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "none"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -13478,7 +13478,7 @@ const mcqData = [
     "options": [
       "median",
       "mode",
-      "A.M , G.M or H.M",
+      "A.M, G.M or H.M",
       "none"
     ],
     "answer": 2,
@@ -13906,12 +13906,12 @@ const mcqData = [
     "chapter_name": "Measures of Dispersion",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "For the calculation of ————— , the data must be arranged in the form of a frequency distribution.",
+    "question": "For the calculation of —————, the data must be arranged in the form of a frequency distribution.",
     "options": [
       "medi an",
       "mode",
       "mean",
-      "none 14.65MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "none"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -14163,7 +14163,7 @@ const mcqData = [
       "median",
       "mode",
       "mean",
-      "none *\u0001Question no. 64 is based on theoretical distribution."
+      "none"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -14415,7 +14415,7 @@ const mcqData = [
       "N /2",
       "N / 4",
       "3N /4",
-      "none *\u0001Question no. 78 is based on skewness, which is not in syllabus. 14.67MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "none"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -14770,7 +14770,7 @@ const mcqData = [
     "chapter_name": "Measures of Dispersion",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "Calculation of quartiles, deciles ,percentiles may be obtained graphically from",
+    "question": "Calculation of quartiles, deciles,percentiles may be obtained graphically from",
     "options": [
       "Frequ ency Polygon",
       "Histogram",
@@ -14955,7 +14955,7 @@ const mcqData = [
       "Medi an",
       "kth deci le",
       "kth perc entile",
-      "none 14.69MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "none"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -15148,7 +15148,7 @@ const mcqData = [
     "chapter_name": "Measures of Dispersion",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "In Ogive , abscissa corresponding to ordinate —————— is kth percentile.",
+    "question": "In Ogive, abscissa corresponding to ordinate —————— is kth percentile.",
     "options": [
       "kN/10",
       "kN/100",
@@ -15220,7 +15220,7 @@ const mcqData = [
     "chapter_name": "Measures of Dispersion",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "Pri ce per kg.( `) : 45 50 35; Kgs.Purchased : 100 40 60 Total frequency is",
+    "question": "Pri ce per kg.(₹): 45 50 35; Kgs.Purchased: 100 40 60 Total frequency is",
     "options": [
       "300",
       "100",
@@ -15387,7 +15387,7 @@ const mcqData = [
       "Quartile",
       "Standard",
       "both",
-      "none 14.71MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "none"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -15706,7 +15706,7 @@ const mcqData = [
     "chapter_name": "Measures of Dispersion",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "Half of the numbers in an ordered set have values less than the ——————— and half will have v alues greater than the —————— .",
+    "question": "Half of the numbers in an ordered set have values less than the ——————— and half will have v alues greater than the ——————.",
     "options": [
       "mean, median",
       "median, median",
@@ -15783,7 +15783,7 @@ const mcqData = [
       "minimum",
       "maximum",
       "same",
-      "none *\u0001Question no. 155 and 156 is based on moving averages, which is not in foundation syllabus. 14.73MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "none"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -15868,7 +15868,7 @@ const mcqData = [
     "chapter_name": "Measures of Dispersion",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "A distribution is said to be symmetrical when the frequency rises & falls from the highest value i n the ———————— proportion.",
+    "question": "A distribution is said to be symmetrical when the frequency rises & falls from the highest value in the ———————— proportion.",
     "options": [
       "unequal",
       "equal",
@@ -16035,7 +16035,7 @@ const mcqData = [
       "mean",
       "mode",
       "median",
-      "none *\u0001Question no. 174 is not in foundation syllabus."
+      "none"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -16305,7 +16305,7 @@ const mcqData = [
       "A.M",
       "Median",
       "G.M",
-      "none 14.75MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "none"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -16480,7 +16480,7 @@ const mcqData = [
     "chapter_name": "Measures of Dispersion",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The mean wage in factory A is ` 6,000 whereas in factory B it is ` 5,500. It signifies that factory A pays more to all its workers than factory B.",
+    "question": "The mean wage in factory A is ₹ 6,000 whereas in factory B it is ₹ 5,500. It signifies that factory A pays more to all its workers than factory B.",
     "options": [
       "True",
       "false",
@@ -16809,7 +16809,7 @@ const mcqData = [
       "Correct ion",
       "Range",
       "both",
-      "none 14.77MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "none"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -16968,9 +16968,9 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027) - Ex C",
     "question": "Standard deviation is denoted by",
     "options": [
-      "2",
-      "",
-      "",
+      "σ²",
+      "σ",
+      "√σ",
       "none"
     ],
     "answer": 1,
@@ -17167,9 +17167,9 @@ const mcqData = [
     "question": "If all the values are multiplied by the same quantity, the ————— & ———— also would be multiple of the same quantity.",
     "options": [
       "mean, standard deviation",
-      "mean , median",
+      "mean, median",
       "mean, mode",
-      "median , deviations"
+      "median, deviations"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -17295,7 +17295,7 @@ const mcqData = [
       "coeff icient of Mean Variation",
       "coefficient of Standard deviation",
       "coeff icient of variation",
-      "none 14.79MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "none"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -17704,7 +17704,7 @@ const mcqData = [
     "chapter_name": "Measures of Dispersion",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The A.M of 1, 3, 5, 6, x, 10 is 6 . The value of x is",
+    "question": "The A.M of 1, 3, 5, 6, x, 10 is 6. The value of x is",
     "options": [
       "10",
       "11",
@@ -17722,7 +17722,7 @@ const mcqData = [
     "chapter_name": "Measures of Dispersion",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The G .M of 2 & 8 is",
+    "question": "The G.M of 2 & 8 is",
     "options": [
       "2",
       "4",
@@ -17799,7 +17799,7 @@ const mcqData = [
       "6",
       "4",
       "5",
-      "none 14.81MEASURES OF CENTRAL TENDENCY AND DISPERSION"
+      "none"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Measures of Dispersion.",
@@ -18028,7 +18028,7 @@ const mcqData = [
     "chapter_name": "Measures of Dispersion",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The S .D is always taken from",
+    "question": "The S.D is always taken from",
     "options": [
       "medi an",
       "mode",
@@ -18285,7 +18285,7 @@ const mcqData = [
       "True",
       "false",
       "both",
-      "none 15.53PROBABILITY"
+      "none"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Probability.",
@@ -18298,7 +18298,7 @@ const mcqData = [
     "chapter_name": "Probability",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The f ollowing table gives distribution of wages of 100 workers – Wages (in `) 120–140 140–160 160–180 180–200 200–220 220–240 240–260 No. of workers 9 20 0 10 8 35 18 The p robability that his wages are under ` 140 is",
+    "question": "The f ollowing table gives distribution of wages of 100 workers – Wages (in ₹) 120–140 140–160 160–180 180–200 200–220 220–240 240–260 No. of workers 9 20 0 10 8 35 18 The p robability that his wages are under ₹ 140 is",
     "options": [
       "20/100",
       "9/100",
@@ -18316,7 +18316,7 @@ const mcqData = [
     "chapter_name": "Probability",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "An individual is selected at random from the above group. The probability that his wages are u nder `160 is",
+    "question": "An individual is selected at random from the above group. The probability that his wages are u nder ₹ 160 is",
     "options": [
       "9/100",
       "20/100",
@@ -18334,7 +18334,7 @@ const mcqData = [
     "chapter_name": "Probability",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "For the above table the probability that his wages are above ` 200 is",
+    "question": "For the above table the probability that his wages are above ₹ 200 is",
     "options": [
       "43/100",
       "35/100",
@@ -18352,7 +18352,7 @@ const mcqData = [
     "chapter_name": "Probability",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "For the above table the probability that his wages between ` 160 and 220 is",
+    "question": "For the above table the probability that his wages between ₹ 160 and 220 is",
     "options": [
       "30/100",
       "10/100",
@@ -18370,7 +18370,7 @@ const mcqData = [
     "chapter_name": "Probability",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The t able below shows the history of 1000 men : Life (in years) : 60 70 80 90 No. survived : 1000 500 100 60 The p robability that a man will survived to age 90 is",
+    "question": "The t able below shows the history of 1000 men: Life (in years): 60 70 80 90 No. survived: 1000 500 100 60 The p robability that a man will survived to age 90 is",
     "options": [
       "60/1000",
       "160/1000",
@@ -18460,11 +18460,11 @@ const mcqData = [
     "chapter_name": "Probability",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "Let a sample space be S = {X1, X2, X3} which of the following defines probability space on S ?",
+    "question": "Let a sample space be S = {X1, X2, X3} which of the following defines probability space on S?",
     "options": [
-      "P(X1)= 1 4 , P(X2)= 1 3 , P(X3)= 1 3",
-      "P(X1)= 0, P(X2)= 1 3 , P(X3)= 2 3",
-      "P(X1)= 2 3 , P(X2)= 1 3 , P(X3)= 2 3",
+      "P(X1)= 1 4, P(X2)= 1 3, P(X3)= 1 3",
+      "P(X1)= 0, P(X2)= 1 3, P(X3)= 2 3",
+      "P(X1)= 2 3, P(X2)= 1 3, P(X3)= 2 3",
       "none"
     ],
     "answer": 1,
@@ -18478,7 +18478,7 @@ const mcqData = [
     "chapter_name": "Probability",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "Let P be a probability function on S = {X1 , X2 , X3} if P(X1)= 1 4 and P(X3) = 1 3 then P (X2) is equ al to",
+    "question": "Let P be a probability function on S = {X1, X2, X3} if P(X1)= 1 4 and P(X3) = 1 3 then P (X2) is equ al to",
     "options": [
       "5/12",
       "7/12",
@@ -18699,7 +18699,7 @@ const mcqData = [
       "3 4",
       "1 2",
       "1",
-      "0 15.55PROBABILITY"
+      "0"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Probability.",
@@ -18802,7 +18802,7 @@ const mcqData = [
     "chapter_name": "Probability",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "Which of the following relation is true ?",
+    "question": "Which of the following relation is true?",
     "options": [
       "P(A )– P(AC)= 1",
       "P(A)+ P(AC)= 1",
@@ -18876,8 +18876,8 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027) - Ex C",
     "question": "Given P",
     "options": [
-      "= 1 2 , P",
-      "= 1 3 , P (AB)= 1 4 , the value of P (A/B) is (a) 1 2 (b) 1 6",
+      "= 1 2, P",
+      "= 1 3, P (AB)= 1 4, the value of P (A/B) is (a) 1 2 (b) 1 6",
       "2 3",
       "3 4"
     ],
@@ -19131,7 +19131,7 @@ const mcqData = [
       "P(A )=P(AC)–1",
       "P(AC)=1–P(A )",
       "P(A)=1 + P(AC)",
-      "none 15.59PROBABILITY"
+      "none"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Probability.",
@@ -19270,7 +19270,7 @@ const mcqData = [
     "chapter_name": "Probability",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If the probability of a horse A winning a race is 1/6 and the probability of a horse B winning the s ame race is 1/4 , what is the probability that one of the horses will win",
+    "question": "If the probability of a horse A winning a race is 1/6 and the probability of a horse B winning the s ame race is 1/4, what is the probability that one of the horses will win",
     "options": [
       "5/12",
       "7/12",
@@ -19288,7 +19288,7 @@ const mcqData = [
     "chapter_name": "Probability",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "If the probability of a horse A winning a race is 1/6 and the probability of a horse B winning the s ame race is 1/4 , What is the probability that none of them will win",
+    "question": "If the probability of a horse A winning a race is 1/6 and the probability of a horse B winning the s ame race is 1/4, What is the probability that none of them will win",
     "options": [
       "5/12",
       "7/12",
@@ -19396,11 +19396,11 @@ const mcqData = [
     "chapter_name": "Probability",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027) - Ex C",
-    "question": "The probability of winning of a person is 6/11 and at a result he gets ` 77/-. The exp ectation of this person is",
+    "question": "The probability of winning of a person is 6/11 and at a result he gets ₹ 77/-. The exp ectation of this person is",
     "options": [
-      "` 35/-",
-      "` 42/-",
-      "` 58/-",
+      "₹ 35/-",
+      "₹ 42/-",
+      "₹ 58/-",
       "none"
     ],
     "answer": 1,
@@ -19545,7 +19545,7 @@ const mcqData = [
       "cert ain",
       "sample",
       "impossible",
-      "none 15.61PROBABILITY"
+      "none"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex C — Probability.",
@@ -19599,7 +19599,7 @@ const mcqData = [
       "2.",
       "4.",
       "8.",
-      "5 ."
+      "5."
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Theoretical Distributions.",
@@ -19814,10 +19814,10 @@ const mcqData = [
     "options": [
       "2.",
       "4.",
-      "2 .",
+      "√2.",
       "3."
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Theoretical Distributions.",
     "difficulty": "medium"
   },
@@ -19864,7 +19864,7 @@ const mcqData = [
     "chapter_name": "Theoretical Distributions",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "If the two quartiles of N ( , 2) are 14.6 and 25.4 respectively, what is the standard deviation of the distribution?",
+    "question": "If the two quartiles of N (, 2) are 14.6 and 25.4 respectively, what is the standard deviation of the distribution?",
     "options": [
       "9.",
       "6.",
@@ -19977,7 +19977,7 @@ const mcqData = [
       "mean = 22 and SD = 7.",
       "mean = 22 and SD = 25.",
       "mean = 22 and SD = 5.",
-      "mean = 22 and SD = 49. 16.45THEORETICAL DISTRIBUTIONS Set : C"
+      "mean = 22 and SD = 49. Set: C"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Study Material (May 2027) — Theoretical Distributions.",
@@ -19990,7 +19990,7 @@ const mcqData = [
     "chapter_name": "Theoretical Distributions",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "A binomial distribution with parameters n and p can be approximated by a Poisson distribution with parameter m = np is 16.41THEORETICAL DISTRIBUTIONS",
+    "question": "A binomial distribution with parameters n and p can be approximated by a Poisson distribution with parameter m = np is",
     "options": [
       "n  ",
       "p  0.",
@@ -20046,9 +20046,9 @@ const mcqData = [
     "source": "ICAI Study Material (May 2027)",
     "question": "The p robability density function of a normal variable x is given by",
     "options": [
-      "f(x) = 2x( )1 2 . 1 2    e for –  < x < ",
-      "f(x ) = 2 2 x ) 2 1 . ( 2     e for 0 < x < ",
-      "f(x ) = 2 2 ) 2 1 . (x 2   e for –  < x < ",
+      "f(x) = 2x( )1 2. 1 2    e for –  < x < ",
+      "f(x ) = 2 2 x ) 2 1. ( 2     e for 0 < x < ",
+      "f(x ) = 2 2 ) 2 1. (x 2   e for –  < x < ",
       "n one of these."
     ],
     "answer": 2,
@@ -20116,7 +20116,7 @@ const mcqData = [
     "chapter_name": "Theoretical Distributions",
     "section": "Statistics",
     "source": "ICAI Study Material (May 2027)",
-    "question": "Area o f the normal curve",
+    "question": "Area of the normal curve",
     "options": [
       "betw een –  to  is 0.50.",
       "between  to  is 0.50.",
@@ -20283,7 +20283,7 @@ const mcqData = [
       "normal.",
       "standard normal.",
       "T.",
-      "chi-square. 16.43THEORETICAL DISTRIBUTIONS"
+      "chi-square."
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) — Theoretical Distributions.",
@@ -20535,7 +20535,7 @@ const mcqData = [
       "Negative",
       "Zero",
       "Positive",
-      "None of these. 17.43CORRELATION AND REGRESSION"
+      "None of these."
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex A — Correlation and Regression.",
@@ -20805,7 +20805,7 @@ const mcqData = [
       "Scatter diagram",
       "Method of concurrent deviation",
       "Meth od of rank correlation",
-      "Method of product moment correlation 17.45CORRELATION AND REGRESSION"
+      "Method of product moment correlation"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Study Material (May 2027) - Ex A — Correlation and Regression.",
@@ -21165,7 +21165,7 @@ const mcqData = [
       "1 on 0",
       "0 on 1",
       "1 on 1",
-      "0 on 0 18.21INDEX NUMBERS"
+      "0 on 0"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Index Numbers.",
@@ -21507,7 +21507,7 @@ const mcqData = [
       "Quantity control",
       "Quantity indices",
       "both",
-      "none 18.23INDEX NUMBERS"
+      "none"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Study Material (May 2027) — Index Numbers.",
@@ -21556,7 +21556,7 @@ const mcqData = [
     "chapter_name": "RTP Jan 2027",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2027",
-    "question": "The sum of the series 1 + 11 + 111 + ...................... to n terms is __________.",
+    "question": "The sum of the series 1 + 11 + 111 +...................... to n terms is __________.",
     "options": [
       "1 27 (10𝑛𝑛+1 − 9𝑛𝑛 − 10)",
       "1 0𝑛𝑛+1 − 9𝑛𝑛 − 10",
@@ -21576,7 +21576,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - Jan 2027",
     "question": "If arithmetic mean between roots of a quadratic equation is 8 and the geometric mean between them is 5, the equation is_______.",
     "options": [
-      "x2- 16x – 25 = 0 PAPER – 3:",
+      "x2- 16x – 25 = 0",
       "x2- 16x + 25 = 0",
       "x2 - 16x + 5 = 0",
       "None of these."
@@ -21628,12 +21628,12 @@ const mcqData = [
     "chapter_name": "RTP Jan 2027",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2027",
-    "question": "` 1,25,000 is borrowed at compound interest at the rate of 2% for the 1st year, 3% for the second year and 4% for the 3rd year. Find the amount to be paid after 3 years.",
+    "question": "₹ 1,25,000 is borrowed at compound interest at the rate of 2% for the 1st year, 3% for the second year and 4% for the 3rd year. Find the amount to be paid after 3 years.",
     "options": [
-      "` 125678",
-      "` 136587",
-      "` 163578",
-      "` 136578"
+      "₹ 125678",
+      "₹ 136587",
+      "₹ 163578",
+      "₹ 136578"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2027 — RTP Jan 2027.",
@@ -21646,12 +21646,12 @@ const mcqData = [
     "chapter_name": "RTP Jan 2027",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2027",
-    "question": "The difference between compound interest and simple interest on a certain sum for 2 years @ 10% p.a. is ` 100. Find the sum:",
+    "question": "The difference between compound interest and simple interest on a certain sum for 2 years @ 10% p.a. is ₹ 100. Find the sum:",
     "options": [
-      "` 10,100 FOUNDATION EXAMINATION",
-      "` 10,950",
-      "` 10,000",
-      "` 9,900"
+      "₹ 10,100",
+      "₹ 10,950",
+      "₹ 10,000",
+      "₹ 9,900"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2027 — RTP Jan 2027.",
@@ -21664,12 +21664,12 @@ const mcqData = [
     "chapter_name": "RTP Jan 2027",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2027",
-    "question": "Flow much amount is required to be invested every year as to accumulate `6,00,000 at the end of 10th year, if interest is compounded annually at 10% rate of interest?",
+    "question": "Flow much amount is required to be invested every year as to accumulate ₹ 6,00,000 at the end of 10th year, if interest is compounded annually at 10% rate of interest?",
     "options": [
-      "` 37,467",
-      "` 37,476",
-      "` 37,647",
-      "` 37,674"
+      "₹ 37,467",
+      "₹ 37,476",
+      "₹ 37,647",
+      "₹ 37,674"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2027 — RTP Jan 2027.",
@@ -21682,7 +21682,7 @@ const mcqData = [
     "chapter_name": "RTP Jan 2027",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2027",
-    "question": "Paul borrows ` 20,000 on condition to repay it with compound interest at 5% p.a. in annual instalment of ` 2,000 each. Find the number of years in which the debt would be paid off.",
+    "question": "Paul borrows ₹ 20,000 on condition to repay it with compound interest at 5% p.a. in annual instalment of ₹ 2,000 each. Find the number of years in which the debt would be paid off.",
     "options": [
       "10 years",
       "12 years",
@@ -21700,7 +21700,7 @@ const mcqData = [
     "chapter_name": "RTP Jan 2027",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2027",
-    "question": "The number in place of question mark in: 7, 26, 63, 124, 215, ?, 511 is",
+    "question": "The number in place of question mark in: 7, 26, 63, 124, 215,?, 511 is",
     "options": [
       "342",
       "343",
@@ -21795,7 +21795,7 @@ const mcqData = [
       "Historgarm",
       "Frequency Polygon",
       "Less than type ogives",
-      "none of these FOUNDATION EXAMINATION"
+      "none of these"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2027 — RTP Jan 2027.",
@@ -21898,12 +21898,12 @@ const mcqData = [
     "chapter_name": "RTP Jan 2027",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2027",
-    "question": "In a business venture, a man can make a profit of ` 50,000 or incur a loss of ` 20,000. The probabilities of making profit or incurring loss, from the past experience, areknown to be 0.75 and 0.25 respectively. What is his expected profit?",
+    "question": "In a business venture, a man can make a profit of ₹ 50,000 or incur a loss of ₹ 20,000. The probabilities of making profit or incurring loss, from the past experience, areknown to be 0.75 and 0.25 respectively. What is his expected profit?",
     "options": [
-      "` 33,500",
-      "` 34,500",
-      "` 35,500",
-      "` 32,500"
+      "₹ 33,500",
+      "₹ 34,500",
+      "₹ 35,500",
+      "₹ 32,500"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2027 — RTP Jan 2027.",
@@ -21939,7 +21939,7 @@ const mcqData = [
       "1/1023",
       "1/1024",
       "1/1005",
-      "1/1008 FOUNDATION EXAMINATION"
+      "1/1008"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2027 — RTP Jan 2027.",
@@ -22010,7 +22010,7 @@ const mcqData = [
     "options": [
       "2",
       "4",
-      "2",
+      "√2",
       "3"
     ],
     "answer": 0,
@@ -22078,7 +22078,7 @@ const mcqData = [
     "chapter_name": "RTP Sep 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2026",
-    "question": "What is the value of P+Q P if = 7 P-Q Q .",
+    "question": "What is the value of P+Q P if = 7 P-Q Q.",
     "options": [
       "4/3",
       "2/3",
@@ -22116,7 +22116,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - Sep 2026",
     "question": "If a certain sum of money is double in 8 years at a given simple interest in how many years will it be four times?",
     "options": [
-      "24 years PAPER – 3: FOUNDATION EXAMINATION",
+      "24 years",
       "15 years",
       "20 years",
       "none of these"
@@ -22132,7 +22132,7 @@ const mcqData = [
     "chapter_name": "RTP Sep 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2026",
-    "question": "The average salary of the whole employees in a company is ` 400 per day. The average salary of officers is ` 800 per day and that of clerks is ` 320 per day. If the number of officers is 40, then find the number of clerks in the company?",
+    "question": "The average salary of the whole employees in a company is ₹ 400 per day. The average salary of officers is ₹ 800 per day and that of clerks is ₹ 320 per day. If the number of officers is 40, then find the number of clerks in the company?",
     "options": [
       "50",
       "100",
@@ -22222,7 +22222,7 @@ const mcqData = [
     "chapter_name": "RTP Sep 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2026",
-    "question": "Suppose E and F are two events of a random experiment. If the probability of occurrence of E is 1/5 and the probability of occurrence of F given E is 1/10, then the probability of non-occurrence of at least one of the events E and F is :",
+    "question": "Suppose E and F are two events of a random experiment. If the probability of occurrence of E is 1/5 and the probability of occurrence of F given E is 1/10, then the probability of non-occurrence of at least one of the events E and F is:",
     "options": [
       "1/50",
       "1/25",
@@ -22240,7 +22240,7 @@ const mcqData = [
     "chapter_name": "RTP Sep 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2026",
-    "question": "Find the effective rate of interest on ` 10,000 on which interest is payable half yearly at 5% p.a.",
+    "question": "Find the effective rate of interest on ₹ 10,000 on which interest is payable half yearly at 5% p.a.",
     "options": [
       "5.06%",
       "4%",
@@ -22261,7 +22261,7 @@ const mcqData = [
     "question": "What is the mean of X having the following density function? f(x)= 1 √2π4 e (x-10)2 32 for - ∞ < x < ∞",
     "options": [
       "4",
-      "10 FOUNDATION EXAMINATION",
+      "10",
       "40",
       "None of these"
     ],
@@ -22407,7 +22407,7 @@ const mcqData = [
       "55",
       "55.5",
       "57",
-      "56 ∫ ++ 3 0 2 dx)2x5x3( FOUNDATION EXAMINATION"
+      "56 ∫ ++ 3 0 2 dx)2x5x3("
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2026 — RTP Sep 2026.",
@@ -22492,7 +22492,7 @@ const mcqData = [
     "chapter_name": "RTP Sep 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2026",
-    "question": "Which term of series 3, 3 , 1, 3 1 ….. is 243 1 ?",
+    "question": "Which term of series 3, 3, 1, 3 1 ….. is 243 1?",
     "options": [
       "13",
       "14",
@@ -22549,7 +22549,7 @@ const mcqData = [
     "question": "A card is drawn from each of two well-shuffled packs of cards. The probability that at least one of them is an ace is",
     "options": [
       "1/169",
-      "25/169 FOUNDATION EXAMINATION",
+      "25/169",
       "2/13",
       "None of these"
     ],
@@ -22566,7 +22566,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - Sep 2026",
     "question": "If P",
     "options": [
-      "= 2 1 ; P",
+      "= 2 1; P",
       "= 3 1 and P( BA  ) = 4 1 then the value of )BA(P  is (a) 5 12 (b) 7 12",
       "1 12",
       "None of these"
@@ -22582,11 +22582,11 @@ const mcqData = [
     "chapter_name": "RTP May 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2026",
-    "question": "4 tables and 3 chairs together cost ` 2,250 and 3 tables and 4 chairs cost ` 1950. Find the cost of 2 chairs and I table.",
+    "question": "4 tables and 3 chairs together cost ₹ 2,250 and 3 tables and 4 chairs cost ₹ 1950. Find the cost of 2 chairs and I table.",
     "options": [
-      "` 550",
-      "` 1050",
-      "` 750",
+      "₹ 550",
+      "₹ 1050",
+      "₹ 750",
       "None of these"
     ],
     "answer": 0,
@@ -22622,7 +22622,7 @@ const mcqData = [
     "options": [
       "North-West",
       "North-East",
-      "South-East PAPER – 3: FOUNDATION EXAMINATION",
+      "South-East",
       "South-West"
     ],
     "answer": 1,
@@ -22656,9 +22656,9 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - May 2026",
     "question": "The Scarap value of machine valued at Rs,10,00,000 after 15 years of depreciation is 10% per annum.",
     "options": [
-      "` 215891.13",
-      "` 205891.13",
-      "` 225891.13",
+      "₹ 215891.13",
+      "₹ 205891.13",
+      "₹ 225891.13",
       "None"
     ],
     "answer": 1,
@@ -22672,11 +22672,11 @@ const mcqData = [
     "chapter_name": "RTP May 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2026",
-    "question": "If the difference between the compound interest compounded annually and simple interest on a certain amount at 10% per annum for two years is ` 372, then the principal amount is.",
+    "question": "If the difference between the compound interest compounded annually and simple interest on a certain amount at 10% per annum for two years is ₹ 372, then the principal amount is.",
     "options": [
-      "` 37,000",
-      "` 37,200",
-      "` 37,500",
+      "₹ 37,000",
+      "₹ 37,200",
+      "₹ 37,500",
       "None of the above"
     ],
     "answer": 1,
@@ -22690,11 +22690,11 @@ const mcqData = [
     "chapter_name": "RTP May 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2026",
-    "question": "Find the present value of an annuity of ` 1,000 payable at the end of each year for 10 years. If rate of interest is 6% compounding per annum. (given (1.06)-10 = 0.5584):",
+    "question": "Find the present value of an annuity of ₹ 1,000 payable at the end of each year for 10 years. If rate of interest is 6% compounding per annum. (given (1.06)-10 = 0.5584):",
     "options": [
-      "` 7,360",
-      "` 8,360",
-      "` 12,000",
+      "₹ 7,360",
+      "₹ 8,360",
+      "₹ 12,000",
       "None of these."
     ],
     "answer": 0,
@@ -22728,9 +22728,9 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - May 2026",
     "question": "Find the present value of an annuity which pays 200 at the end of each 3 months for 10 years assuming money to be worth 5% converted quarterly?",
     "options": [
-      "` 3473.86",
-      "` 3108.60",
-      "` 6265.38",
+      "₹ 3473.86",
+      "₹ 3108.60",
+      "₹ 6265.38",
       "None of these"
     ],
     "answer": 2,
@@ -22744,12 +22744,12 @@ const mcqData = [
     "chapter_name": "RTP May 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2026",
-    "question": "The value of furniture depreciates by 10% a year, if the present value of the furniture in an office is ` 21870, calculate the value of furniture 3 years ago:",
+    "question": "The value of furniture depreciates by 10% a year, if the present value of the furniture in an office is ₹ 21870, calculate the value of furniture 3 years ago:",
     "options": [
-      "` 30,000",
-      "` 40,000",
-      "` 35,000",
-      "` 50,000"
+      "₹ 30,000",
+      "₹ 40,000",
+      "₹ 35,000",
+      "₹ 50,000"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Revision Test Paper - May 2026 — RTP May 2026.",
@@ -22764,7 +22764,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - May 2026",
     "question": "The letters of the word VIOLENT are arranged so that the vowels occupy even place only. The number of permutations is:",
     "options": [
-      "144 FOUNDATION EXAMINATION",
+      "144",
       "120",
       "24",
       "72"
@@ -22816,7 +22816,7 @@ const mcqData = [
     "chapter_name": "RTP May 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2026",
-    "question": "Let R is the set of real numbers, such that the function f: R → R and g : R → R are defined by f(x) = x2 + 3x + 1 and g(x) = 2x – 3. Find (fog) :",
+    "question": "Let R is the set of real numbers, such that the function f: R → R and g: R → R are defined by f(x) = x2 + 3x + 1 and g(x) = 2x – 3. Find (fog):",
     "options": [
       "4x2 + 6x + 1",
       "x2 + 6x + 1",
@@ -22911,7 +22911,7 @@ const mcqData = [
       "EJKNEGTP",
       "EGKNEITP",
       "EJKNFGTO",
-      "EJKNFTGP FOUNDATION EXAMINATION"
+      "EJKNFTGP"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Revision Test Paper - May 2026 — RTP May 2026.",
@@ -22960,12 +22960,12 @@ const mcqData = [
     "chapter_name": "RTP May 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2026",
-    "question": "The mean salary for a group of 40 female workers is ` 5200 per month and that for a group of 60 male workers is ` 6800 per month. What is the combined salary?",
+    "question": "The mean salary for a group of 40 female workers is ₹ 5200 per month and that for a group of 60 male workers is ₹ 6800 per month. What is the combined salary?",
     "options": [
-      "` 6160",
-      "` 6280",
-      "` 6890",
-      "` 6920"
+      "₹ 6160",
+      "₹ 6280",
+      "₹ 6890",
+      "₹ 6920"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Revision Test Paper - May 2026 — RTP May 2026.",
@@ -23071,7 +23071,7 @@ const mcqData = [
     "question": "The pair of averages whose value can be determined graphically.",
     "options": [
       "Mean and Median",
-      "Mode and Mean FOUNDATION EXAMINATION",
+      "Mode and Mean",
       "Mode and Median",
       "None of these"
     ],
@@ -23122,11 +23122,11 @@ const mcqData = [
     "chapter_name": "RTP Jan 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2026",
-    "question": "If a : b = 3 : 4, the value of (2a+3b) : (3a+4b) is",
+    "question": "If a: b = 3: 4, the value of (2a+3b): (3a+4b) is",
     "options": [
       "18: 25",
-      "8 : 25",
-      "17 : 24",
+      "8: 25",
+      "17: 24",
       "None of these"
     ],
     "answer": 0,
@@ -23158,12 +23158,12 @@ const mcqData = [
     "chapter_name": "RTP Jan 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2026",
-    "question": "If logx 3 2 = 15 1 ; then value of x is",
+    "question": "If logx 3 2 = 15 1; then value of x is",
     "options": [
       "8",
       "32",
       "16",
-      "64 PAPER – 3: FOUNDATION EXAMINATION"
+      "64"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2026 — RTP Jan 2026.",
@@ -23176,7 +23176,7 @@ const mcqData = [
     "chapter_name": "RTP Jan 2026",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2026",
-    "question": "If α , ß be the roots of the equation 2x2 – 4x – 3 = 0, the value of α 2 + ß2 is ______.",
+    "question": "If α, ß be the roots of the equation 2x2 – 4x – 3 = 0, the value of α 2 + ß2 is ______.",
     "options": [
       "5",
       "7",
@@ -23325,7 +23325,7 @@ const mcqData = [
       "2 n [2a+(n–1)b]",
       "2 n [2a+(3–n)b]",
       "2 n [2a+(3–n)]",
-      "2 n [2a+ (n–1)] FOUNDATION EXAMINATION"
+      "2 n [2a+ (n–1)]"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2026 — RTP Jan 2026.",
@@ -23504,7 +23504,7 @@ const mcqData = [
     "options": [
       "2",
       "3",
-      "4 FOUNDATION EXAMINATION",
+      "4",
       "5"
     ],
     "answer": 0,
@@ -23662,7 +23662,7 @@ const mcqData = [
     "chapter_name": "RTP Sep 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2025",
-    "question": "Find missing term of the series 7,26, 63,124,215, 342, ?",
+    "question": "Find missing term of the series 7,26, 63,124,215, 342,?",
     "options": [
       "391",
       "421",
@@ -23752,7 +23752,7 @@ const mcqData = [
     "chapter_name": "RTP Sep 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2025",
-    "question": "If (7p+ 3q) : (3p-2q) = 43:2 , then p:q is __________",
+    "question": "If (7p+ 3q): (3p-2q) = 43:2, then p:q is __________",
     "options": [
       "5:4",
       "4:5",
@@ -23773,7 +23773,7 @@ const mcqData = [
     "question": "The sum of the digits of a two digit number is 10. If 18 be subtracted from it, the digits in the resulting number will be equal. The number is",
     "options": [
       "37",
-      "73 REVISION TEST PAPER",
+      "73",
       "64",
       "None of these"
     ],
@@ -23847,7 +23847,7 @@ const mcqData = [
       "136",
       "130",
       "125",
-      "none of these FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "none of these"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2025 — RTP Sep 2025.",
@@ -23935,7 +23935,7 @@ const mcqData = [
     "question": "Evaluate ∫ − 1 0 32 )xx2( dx and the value is",
     "options": [
       "4/3",
-      "5/12 REVISION TEST PAPER",
+      "5/12",
       "-4/3",
       "none of these"
     ],
@@ -24025,7 +24025,7 @@ const mcqData = [
     "question": "The standard deviation of 25, 32, 43, 53, 62, 59, 48, 31, 24, 33 is",
     "options": [
       "13.23",
-      "12.23 FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "12.23",
       "11.23",
       "none of these"
     ],
@@ -24099,7 +24099,7 @@ const mcqData = [
       "10",
       "-10",
       "15",
-      "-15 REVISION TEST PAPER"
+      "-15"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2025 — RTP Sep 2025.",
@@ -24171,7 +24171,7 @@ const mcqData = [
       "17/52",
       "4/13",
       "1/3",
-      "3/13 FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "3/13"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2025 — RTP Sep 2025.",
@@ -24225,7 +24225,7 @@ const mcqData = [
       "1",
       "-1/7",
       "1/7",
-      "7 PAPER – 3: FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "7"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - May 2025 — RTP May 2025.",
@@ -24238,7 +24238,7 @@ const mcqData = [
     "chapter_name": "RTP May 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2025",
-    "question": "Find the value of �log10√25 – log10(23) + log10(4)2� 𝑥𝑥",
+    "question": "Find the value of log10√25 – log10(23) + log10(4)2 𝑥𝑥",
     "options": [
       "x",
       "10",
@@ -24313,7 +24313,7 @@ const mcqData = [
     "question": "A building contractor needs three helpers and ten men apply. In how many ways can these selections take place?",
     "options": [
       "36",
-      "15 REVISION TEST PAPER",
+      "15",
       "150",
       "120"
     ],
@@ -24364,12 +24364,12 @@ const mcqData = [
     "chapter_name": "RTP May 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2025",
-    "question": "If f : R → R is a function, defined by f(x) = 10x-7, if g(x) = f-1(x), then g(x) is equal to",
+    "question": "If f: R → R is a function, defined by f(x) = 10x-7, if g(x) = f-1(x), then g(x) is equal to",
     "options": [
       "1 10 7x −",
       "1 10 7x +",
       "7 10 x +",
-      "7 10 x − FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "7 10 x −"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - May 2025 — RTP May 2025.",
@@ -24382,7 +24382,7 @@ const mcqData = [
     "chapter_name": "RTP May 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2025",
-    "question": "23 11 1 1 ..............33 3 3nn Lim →∞ +++ is equal to :",
+    "question": "23 11 1 1..............33 3 3nn Lim →∞ +++ is equal to:",
     "options": [
       "1 2",
       "1 3",
@@ -24436,11 +24436,11 @@ const mcqData = [
     "chapter_name": "RTP May 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - May 2025",
-    "question": "2 2 1 2 :1 x dxx+∫",
+    "question": "2 2 1 2:1 x dxx+∫",
     "options": [
       "5log 2 e",
       "loge5 – loge2+1",
-      "2log 5 e REVISION TEST PAPER",
+      "2log 5 e",
       "None of these"
     ],
     "answer": 0,
@@ -24513,7 +24513,7 @@ const mcqData = [
       "13 kms",
       "8 kms",
       "3 kms",
-      "5 kms FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "5 kms"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Revision Test Paper - May 2025 — RTP May 2025.",
@@ -24601,7 +24601,7 @@ const mcqData = [
     "question": "Find the Harmonic Mean of 2,4 & 6.",
     "options": [
       "3.30",
-      "3.00 REVISION TEST PAPER",
+      "3.00",
       "3.75",
       "4.00"
     ],
@@ -24692,7 +24692,7 @@ const mcqData = [
     "options": [
       "Mean",
       "Median",
-      "Mode FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "Mode",
       "Range"
     ],
     "answer": 1,
@@ -24765,7 +24765,7 @@ const mcqData = [
       "1.587P",
       "1.921P",
       "1.403P",
-      "2.51P PAPER – 3: FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "2.51P"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2025 — RTP Jan 2025.",
@@ -24780,10 +24780,10 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - Jan 2025",
     "question": "What will be population after 3 years when present population is 25, 000 and population increases at the rate of 3% in I year, at 4% in II year and 5% in III year?",
     "options": [
-      "` 28,119",
-      "` 29,118",
-      "` 27, 000",
-      "` 30, 000"
+      "₹ 28,119",
+      "₹ 29,118",
+      "₹ 27, 000",
+      "₹ 30, 000"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2025 — RTP Jan 2025.",
@@ -24796,12 +24796,12 @@ const mcqData = [
     "chapter_name": "RTP Jan 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2025",
-    "question": "The future value of an annuity of ` 1500 made annually for five years at interest of 10% compounded annually is (Given that (1.1)5= 1.61051)",
+    "question": "The future value of an annuity of ₹ 1500 made annually for five years at interest of 10% compounded annually is (Given that (1.1)5= 1.61051)",
     "options": [
-      "` 9517.56",
-      "` 9157.65",
-      "` 9715.56",
-      "` 9175.65"
+      "₹ 9517.56",
+      "₹ 9157.65",
+      "₹ 9715.56",
+      "₹ 9175.65"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2025 — RTP Jan 2025.",
@@ -24853,7 +24853,7 @@ const mcqData = [
     "question": "The number of words that can be formed out of the letters of the word “ARTICLE” so that vowels occupy even places is",
     "options": [
       "36",
-      "144 REVISION TEST PAPER",
+      "144",
       "574",
       "754"
     ],
@@ -24922,12 +24922,12 @@ const mcqData = [
     "chapter_name": "RTP Jan 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2025",
-    "question": "∫ 3x 2x x2 .3 .5 dx=",
+    "question": "∫ 3x 2x x2.3.5 dx=",
     "options": [
-      "3x 2x x2 .3 .5 +Clog(270)",
-      "3x 2x x2 .3 .5 +Clog(360)",
-      "3x 2x x2 .3 .5 +Clog(180) FOUNDATION EXAMINATION REVISION TEST PAPER",
-      "3x 2x x2 .3 .5 +Clog(90)"
+      "3x 2x x2.3.5 +Clog(270)",
+      "3x 2x x2.3.5 +Clog(360)",
+      "3x 2x x2.3.5 +Clog(180)",
+      "3x 2x x2.3.5 +Clog(90)"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2025 — RTP Jan 2025.",
@@ -24976,12 +24976,12 @@ const mcqData = [
     "chapter_name": "RTP Jan 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2025",
-    "question": "The value of scooter is ` 1,00,000 find its depreciation is 10% p.a. Calculate total depreciation value at the end of seven years.",
+    "question": "The value of scooter is ₹ 1,00,000 find its depreciation is 10% p.a. Calculate total depreciation value at the end of seven years.",
     "options": [
-      "` 47829.70",
-      "` 47000.90",
-      "` 42709",
-      "` 42,000"
+      "₹ 47829.70",
+      "₹ 47000.90",
+      "₹ 42709",
+      "₹ 42,000"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2025 — RTP Jan 2025.",
@@ -25012,7 +25012,7 @@ const mcqData = [
     "chapter_name": "RTP Jan 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Jan 2025",
-    "question": "In a certain code, ″Delhi is capital″ is coded as ″7 5 9″, ″capital are beautiful″ is coded as ″3 6 9″, ″Delhi is beautiful″ is coded as ″6 7 5″, ″Patna also capital″ is coded as ″9 2 4″. What is code for ″beautiful″ ? REVISION TEST PAPER",
+    "question": "In a certain code, ″Delhi is capital″ is coded as ″7 5 9″, ″capital are beautiful″ is coded as ″3 6 9″, ″Delhi is beautiful″ is coded as ″6 7 5″, ″Patna also capital″ is coded as ″9 2 4″. What is code for ″beautiful″?",
     "options": [
       "2",
       "4",
@@ -25087,7 +25087,7 @@ const mcqData = [
     "question": "The Standard deviation is independent of change of",
     "options": [
       "Scale",
-      "Origin FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "Origin",
       "Both (a) and (b)",
       "None of these"
     ],
@@ -25176,7 +25176,7 @@ const mcqData = [
     "source": "ICAI Revision Test Paper - Jan 2025",
     "question": "One card is drawn from a pack of 52, what is the probability that is a king or queen?",
     "options": [
-      "11/13 REVISION TEST PAPER",
+      "11/13",
       "2/13",
       "1/13",
       "None of these"
@@ -25251,7 +25251,7 @@ const mcqData = [
       "37",
       "49",
       "43",
-      "45 FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "45"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - Jan 2025 — RTP Jan 2025.",
@@ -25264,7 +25264,7 @@ const mcqData = [
     "chapter_name": "RTP Sep 2024",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2024",
-    "question": "If ½, 1/3 ,1/5 and 1/x are in proportion, then the value of x will be -",
+    "question": "If ½, 1/3,1/5 and 1/x are in proportion, then the value of x will be -",
     "options": [
       "15/2",
       "6/5",
@@ -25305,7 +25305,7 @@ const mcqData = [
       "x2 – 14x + 49 = 0",
       "x2 – 24x + 144 = 0",
       "x2 – 50x + 49 = 0",
-      "x2 – 19x + 144 = 0 PAPER – 3: FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "x2 – 19x + 144 = 0"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2024 — RTP Sep 2024.",
@@ -25354,12 +25354,12 @@ const mcqData = [
     "chapter_name": "RTP Sep 2024",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2024",
-    "question": "If ` 10,000 is invested at 8 % per annum, then compounded quarterly. Then value of investment after 2 years is",
+    "question": "If ₹ 10,000 is invested at 8 % per annum, then compounded quarterly. Then value of investment after 2 years is",
     "options": [
-      "` 11,716.59",
-      "` 10,716.59",
-      "` 12,715.59",
-      "none of these REVISION TEST PAPER"
+      "₹ 11,716.59",
+      "₹ 10,716.59",
+      "₹ 12,715.59",
+      "none of these"
     ],
     "answer": 0,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2024 — RTP Sep 2024.",
@@ -25377,7 +25377,7 @@ const mcqData = [
       "14 years",
       "15 years",
       "16 years",
-      "14.3 years 9.. The future value of an annuity of ` 1,000 is made annually for 5 years at interest rate of 14% compounded annually [Given that (1.14)5 = 1.92541] is _______ (a) ` 5610 (b) ` 6610 (c) ` 6160 (d) ` 5160"
+      "14.3 years 9.. The future value of an annuity of ₹ 1,000 is made annually for 5 years at interest rate of 14% compounded annually [Given that (1.14)5 = 1.92541] is _______ (a) ₹ 5610 (b) ₹ 6610 (c) ₹ 6160 (d) ₹ 5160"
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2024 — RTP Sep 2024.",
@@ -25429,7 +25429,7 @@ const mcqData = [
     "question": "If Z = 52 and ACT = 48, then BAT will be equal to -",
     "options": [
       "39",
-      "41 FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "41",
       "44",
       "46"
     ],
@@ -25498,7 +25498,7 @@ const mcqData = [
     "chapter_name": "RTP Sep 2024",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2024",
-    "question": "Sanjay has three daughters, and each daughter has a brother. How many male members are there in the family? REVISION TEST PAPER",
+    "question": "Sanjay has three daughters, and each daughter has a brother. How many male members are there in the family?",
     "options": [
       "4",
       "2",
@@ -25574,7 +25574,7 @@ const mcqData = [
     "options": [
       "10",
       "20",
-      "25 FOUNDATION EXAMINATION REVISION TEST PAPER",
+      "25",
       "8.30"
     ],
     "answer": 0,
@@ -25629,7 +25629,7 @@ const mcqData = [
       "n (1– p).",
       "np (1 – p).",
       "np.",
-      "(1 – )np p ."
+      "(1 – )np p."
     ],
     "answer": 3,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2024 — RTP Sep 2024.",
@@ -25663,7 +25663,7 @@ const mcqData = [
     "question": "The deviations are minimum when taken from -",
     "options": [
       "Mean",
-      "Median REVISION TEST PAPER",
+      "Median",
       "Mode",
       "GM"
     ],
@@ -25714,7 +25714,7 @@ const mcqData = [
     "chapter_name": "RTP Sep 2024",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2024",
-    "question": "If the coefficient of correlation between two variables is –0 .9, then the coefficient of determination is -",
+    "question": "If the coefficient of correlation between two variables is –0.9, then the coefficient of determination is -",
     "options": [
       "0.9",
       "0.81",
@@ -25737,7 +25737,7 @@ const mcqData = [
       "2",
       "4",
       "√2",
-      "3 FOUNDATION EXAMINATION REVISION TEST PAPER"
+      "3"
     ],
     "answer": 2,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2024 — RTP Sep 2024.",
@@ -25750,7 +25750,7 @@ const mcqData = [
     "chapter_name": "RTP Sep 2025",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2025",
-    "question": "Ravi faces towards North. Turning to his right, he walks 25 meters. He turns to his left and walks 30 meters. Next, he moves 25 meters to his right. He then turns to his right again and walks 55 meters. Finally, he FOUNDATION EXAMINATION REVISION TEST PAPER turns to the right and moves 40 meters. In which direction is he now from his starting point?",
+    "question": "Ravi faces towards North. Turning to his right, he walks 25 meters. He turns to his left and walks 30 meters. Next, he moves 25 meters to his right. He then turns to his right again and walks 55 meters. Finally, he turns to the right and moves 40 meters. In which direction is he now from his starting point?",
     "options": [
       "South-West",
       "South",
@@ -25768,12 +25768,12 @@ const mcqData = [
     "chapter_name": "RTP Sep 2024",
     "section": "RTP / Mock Bank",
     "source": "ICAI Revision Test Paper - Sep 2024",
-    "question": "The future value of an annuity of ` 1,000 is made annually for 5 years at interest rate of 14% compounded annually [Given that (1.14)5 = 1.92541] is _______",
+    "question": "The future value of an annuity of ₹ 1,000 is made annually for 5 years at interest rate of 14% compounded annually [Given that (1.14)5 = 1.92541] is _______",
     "options": [
-      "` 5610",
-      "` 6610",
-      "` 6160",
-      "` 5160"
+      "₹ 5610",
+      "₹ 6610",
+      "₹ 6160",
+      "₹ 5160"
     ],
     "answer": 1,
     "explanation": "Verified from ICAI Revision Test Paper - Sep 2024 — RTP Sep 2024.",

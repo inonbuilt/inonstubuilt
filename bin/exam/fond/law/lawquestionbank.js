@@ -26,10 +26,6 @@ const descriptiveQuestions = [
         <strong>(ii)</strong> Ministry of Home Affairs
       </li>
     </ul>
-
-    <p>
-      The Indian Contract Act, 1872
-    </p>
   `,
 
     solution_html: `
@@ -276,7 +272,7 @@ const descriptiveQuestions = [
 
     <p>
       <strong>(ii)</strong> Mr. S promises Mr. M to paint a family picture for ₹
-      20,000 and assures to complete his assignment by 15 th March, 2026 .
+      20,000 and assures to complete his assignment by 15 th March, 2026.
     </p>
 
     <p>
@@ -674,10 +670,6 @@ const descriptiveQuestions = [
     <p>
       Who is considered as an agent under the Indian Contract Act, 1872, and what
       are the duties and obligations associated with this role?
-    </p>
-
-    <p>
-      The Sale of Goods Act, 1930
     </p>
   `,
 
@@ -1199,10 +1191,6 @@ const descriptiveQuestions = [
       Priyansh for the recovery of price. State with reason whether Priyansh can
       avoid the contract under the Sale of Goods Act, 1930?
     </p>
-
-    <p>
-      The Indian Partnership Act, 1932
-    </p>
   `,
 
     solution_html: `
@@ -1345,7 +1333,7 @@ const descriptiveQuestions = [
       the firm on 31st March, 2024. The firm continues with the business
       thereafter without final settlement of accounts between the existing and
       retired partners and earned profits of ₹ 10 lakh during the financial year
-      ending 31st March, 2025 . Suman, in her own interest and in the absence of
+      ending 31st March, 2025. Suman, in her own interest and in the absence of
       any provision in the partnership firm on this point, claimed ₹ 3 lakh from
       the firm toward the use of her share in the property and profit of the firm
       which was rejected by the partners. There is no contract between the
@@ -1490,10 +1478,6 @@ const descriptiveQuestions = [
       The shop is leased out on daily rent which is divided between both. Does
       this arrangement constitute a partnership between A and B?
     </p>
-
-    <p>
-      The Limited Liability Partnership Act, 2008
-    </p>
   `,
 
     solution_html: `
@@ -1562,10 +1546,6 @@ const descriptiveQuestions = [
         provided in the Limited Liability Partnership Act, 2008.
       </li>
     </ul>
-
-    <p>
-      The Companies Act, 2013
-    </p>
   `,
 
     solution_html: `
@@ -1813,10 +1793,6 @@ const descriptiveQuestions = [
       Do you agree that a company is an artificial person? Elucidate. Also explain
       how the authorization by M/s Beeta Limited, a company incorporated under the
       Companies Act, 2013 can be made in case it does not have a common seal.
-    </p>
-
-    <p>
-      The Negotiable Instruments Act, 1881
     </p>
   `,
 
@@ -2086,7 +2062,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER S FOUNDATION EXAMINATION Exceptions: This clause shall
+        Exceptions: This clause shall
       not apply to:
     </p>
 
@@ -2110,7 +2086,7 @@ const descriptiveQuestions = [
 
     <p>
       ♦ Should not be – Section 8 company ♦ Holding or a Subsidiary company
-      REVISION TEST PAPER S BUSINESS LAWS
+       
     </p>
 
     <p>
@@ -2157,7 +2133,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Since P failed to pay the remaining instalments due to insolvency, S, as the guarantor, is liable to pay the balance price of the water purifier to R. In the given situation, S will have to pay the balance amount of ₹ 30,000 to R. [54,000- (4x6,000)] REVISION TEST PAPER S FOUNDATION EXAMINATION In the second situation, R sold the water purifier misrepresenting it as having a copper filter, while it actually has a normal filter; this changes the situation significantly.
+    Since P failed to pay the remaining instalments due to insolvency, S, as the guarantor, is liable to pay the balance price of the water purifier to R. In the given situation, S will have to pay the balance amount of ₹ 30,000 to R. [54,000- (4x6,000)] In the second situation, R sold the water purifier misrepresenting it as having a copper filter, while it actually has a normal filter; this changes the situation significantly.
 
     <br><br>
 
@@ -2192,15 +2168,13 @@ const descriptiveQuestions = [
       eleven percent (11%) commission on the sale price fixed by Rahul for each
       laptop. As Government of India put restrictions on import of Laptops, Rahul
       thought that the prices of laptops might go up in near future and he revokes
-      Sarthak &#x27;s authority for any further sale. Sarthak , before receiving
+      Sarthak &#x27;s authority for any further sale. Sarthak, before receiving
       the letter at his end sold 5 laptops at the price fixed by Rahul. Sarthak
       asked for 11% commission on the sale of 5 Laptops for ₹ 1 lakh each. Explain
       under the provisions of the Indian Contract Act, 1872:
     </p>
 
-    <p>
-      REVISION TEST PAPER S FOUNDATION EXAMINATION
-    </p>
+    
 
     <ul>
       <li>
@@ -2247,7 +2221,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    REVISION TEST PAPER S BUSINESS LAWS Amount of Commission: Sarthak sold 5 laptops at the price fixed by Rahul, which is ₹ 1 lakh each. The total sales amount to ₹ 5 lakh.
+      Amount of Commission: Sarthak sold 5 laptops at the price fixed by Rahul, which is ₹ 1 lakh each. The total sales amount to ₹ 5 lakh.
 
     <br><br>
 
@@ -2292,7 +2266,7 @@ const descriptiveQuestions = [
 
     <ul>
       <li>
-        <strong>(i)</strong> By filing a case against Preeti , a minor for recovery
+        <strong>(i)</strong> By filing a case against Preeti, a minor for recovery
         of outstanding amount with interest?
       </li>
       <li>
@@ -2300,7 +2274,7 @@ const descriptiveQuestions = [
         recovery of outstanding amount?
       </li>
       <li>
-        <strong>(iii)</strong> By filing a case against Preeti , a minor for
+        <strong>(iii)</strong> By filing a case against Preeti, a minor for
         recovery of outstanding amount after she attains majority?
       </li>
     </ul>
@@ -2317,7 +2291,7 @@ const descriptiveQuestions = [
       <li>
         <strong>(i)</strong> By following the above provision, Mr. Mittal will not
         succeed in recovering the outstanding amount by filing a case against Preeti
-        , a minor.
+, a minor.
       </li>
       <li>
         <strong>(ii)</strong> Minor cannot bind parent or guardian: In the absence
@@ -2362,9 +2336,7 @@ const descriptiveQuestions = [
       reimbursed by Mr. L?
     </p>
 
-    <p>
-      REVISION TEST PAPER S BUSINESS LAWS
-    </p>
+    
 
     <p>
       <strong>(ii)</strong> Mr. A offered to sell 25 chairs to Mr. B @ ₹ 1,500 per
@@ -2394,10 +2366,6 @@ const descriptiveQuestions = [
     <strong>(i)</strong> According to Section 69 of the Indian Contract Act, 1872, a person who is interested in the payment of money which another is bound by law to pay, and who therefore pays it, is entitled to be reimbursed by the other.<br><br>
 
     In the instant case, Mr. M paid the electricity bill to avoid the disconnection that was pending due to Mr. L&#x27;s failure to fulfil his contractual obligation. Hence, Mr. M is entitled to be reimbursed ₹ 50,000 from Mr. L.
-
-    <br><br>
-
-    REVISION TEST PAPER S FOUNDATION EXAMINATION
 
     <br><br>
 
@@ -2444,7 +2412,7 @@ const descriptiveQuestions = [
     <p>
       Mr. Sohan agreed but provided the loan in parts on different dates. He
       provided ₹ 1,00,000 on 28th February, 2025 and remaining ₹ 50,000 on 3rd
-      March, 2025 .
+      March, 2025.
     </p>
 
     <p>
@@ -2473,9 +2441,7 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <p>
-      REVISION TEST PAPER S FOUNDATION EXAMINATION
-    </p>
+    
 
     <p>
       <strong>(iii)</strong> What would be the mode of adjustment/appropriation of
@@ -2494,10 +2460,6 @@ const descriptiveQuestions = [
     <strong>(i)</strong> As per the provisions of 59 of the Act, where a debtor owing several distinct debts to one person, makes a payment to him either with express intimation or under circumstances implying that the payment is to be applied to the discharge of some particular debt, the payment, if accepted, must be applied accordingly.<br><br>
 
     Therefore, the contention of Mr. Mukesh is correct, and he can specify the manner of appropriation of repayment of debt.
-
-    <br><br>
-
-    REVISION TEST PAPER S BUSINESS LAWS
 
     <br><br>
 
@@ -2559,7 +2521,7 @@ const descriptiveQuestions = [
 
     <strong>(ii)</strong> Promise to pay time-barred debts - Section 25 (3): Where a promise in writing signed by the person making it or by his authorised agent, is made to pay a debt barred by limitation it is valid without consideration [Section 25(3)].<br><br>
 
-    REVISION TEST PAPER S FOUNDATION EXAMINATION In the given case, the loan given by Mr. Y to Mr. G has become time barred. Thereafter, Mr. G agreed to make payment of full amount to Mr. Y.
+      In the given case, the loan given by Mr. Y to Mr. G has become time barred. Thereafter, Mr. G agreed to make payment of full amount to Mr. Y.
 
     <br><br>
 
@@ -2580,10 +2542,6 @@ const descriptiveQuestions = [
     <p>
       Some objects and consideration are unlawful. Define any six with reference
       to provisions of the Indian Contract Act, 1872.
-    </p>
-
-    <p>
-      The Sale of Goods Act, 1930
     </p>
   `,
 
@@ -2626,7 +2584,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Example: An agreement to print a book in violation of another&#x27;s copyright is void, as the object is to cause injury to REVISION TEST PAPER S BUSINESS LAWS the property of another. It is also void as the object of the agreement is forbidden by the law relating to copyright.
+    Example: An agreement to print a book in violation of another&#x27;s copyright is void, as the object is to cause injury to the property of another. It is also void as the object of the agreement is forbidden by the law relating to copyright.
 
     <br><br>
 
@@ -2703,7 +2661,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER S FOUNDATION EXAMINATION 2. Warranty as to non-existence of encumbrances [Section 14(c)]: An implied warranty that the goods shall be free from any charge or encumbrance in favour of any third party not declared or known to the buyer before or at the time the contract is entered into.
+. Warranty as to non-existence of encumbrances [Section 14(c)]: An implied warranty that the goods shall be free from any charge or encumbrance in favour of any third party not declared or known to the buyer before or at the time the contract is entered into.
 
     <br><br>
 
@@ -2761,7 +2719,7 @@ const descriptiveQuestions = [
         <strong>(i)</strong> Actual delivery: When the goods are physically
         delivered to the buyer. Actual delivery takes place when the seller
         transfers the physical possession of the goods to the buyer or to a third
-        person REVISION TEST PAPER S BUSINESS LAWS authorised to hold goods on
+        person authorised to hold goods on
         behalf of the buyer. This is the most common method of delivery.
       </li>
       <li>
@@ -2809,7 +2767,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER S BUSINESS LAWS Also briefly describe the provisions
+        Also briefly describe the provisions
       underlying in this context of the Sale of Goods Act, 1930.
     </p>
   `,
@@ -2844,7 +2802,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    According to the above provisions, the local retailer is entitled to return only 95 bags to the J (seller) and not those 4 bags which are not used by REVISION TEST PAPER S FOUNDATION EXAMINATION K. Because, as per clause (i) above, the local retailer has already sold 5 bags, signifying that he has done an act which implies adopting the transaction relating to those 5 bags.
+    According to the above provisions, the local retailer is entitled to return only 95 bags to the J (seller) and not those 4 bags which are not used by K. Because, as per clause (i) above, the local retailer has already sold 5 bags, signifying that he has done an act which implies adopting the transaction relating to those 5 bags.
   `,
   },
   {
@@ -2880,7 +2838,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    In the instant case, Anoj, the buyer becomes insolvent, and 450 bags are in transit. Ritvik , the seller, can stop the goods in transit by giving a notice of it to Anoj. The official receiver, on Anoj’s insolvency cannot claim the bags.
+    In the instant case, Anoj, the buyer becomes insolvent, and 450 bags are in transit. Ritvik, the seller, can stop the goods in transit by giving a notice of it to Anoj. The official receiver, on Anoj’s insolvency cannot claim the bags.
   `,
   },
   {
@@ -2928,7 +2886,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Vivaan can either repudiate the contract or claim the refund of the price REVISION TEST PAPER S BUSINESS LAWS paid by him or he may require Mr. Mukesh to replace the washing machine with desired one.
+    Vivaan can either repudiate the contract or claim the refund of the price paid by him or he may require Mr. Mukesh to replace the washing machine with desired one.
   `,
   },
   {
@@ -2944,7 +2902,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       Neeraj entered in a contract with Rahul to purchase 1000 litres of mustard
-      oil at the price which should be fixed by Aakash . Rahul already delivered
+      oil at the price which should be fixed by Aakash. Rahul already delivered
       600 litres out of 1000 litres to Neeraj but when remaining 400 litres was
       ready to deliver, Aakash denied fixing the price of mustard oil.
     </p>
@@ -2953,10 +2911,6 @@ const descriptiveQuestions = [
       Rahul asked Neeraj to return the oil already delivered and avoid the
       delivery of 400 litres. Neeraj sued Rahul for non- delivery of remaining 400
       litres mustard oil. Advise in the light of the Sale of Goods Act, 1930.
-    </p>
-
-    <p>
-      The Indian Partnership Act, 1932
     </p>
   `,
 
@@ -3039,10 +2993,6 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <br>
-
-    REVISION TEST PAPER S FOUNDATION EXAMINATION
-
     <br><br>
 
     <ul>
@@ -3076,7 +3026,7 @@ const descriptiveQuestions = [
 
     <p>
       (the firm). Gopal, a renowned businessman, is their common friend. Ram
-      REVISION TEST PAPER S FOUNDATION EXAMINATION introduced Gopal to Sundar, a
+        introduced Gopal to Sundar, a
       supplier to the firm, as his newly joined partner. Gopal knowing that he is
       not a partner preferred to keep quiet on such an introduction. This
       information about Gopal, being a partner of the firm, was shared by Sundar
@@ -3156,7 +3106,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER S BUSINESS LAWS On the basis of above provisions and facts provided in the question, Mr. Ram and Mr. Rakesh cannot be said under partnership as they are teachers in a school and just purchased a flat jointly.
+      On the basis of above provisions and facts provided in the question, Mr. Ram and Mr. Rakesh cannot be said under partnership as they are teachers in a school and just purchased a flat jointly.
 
     <br><br>
 
@@ -3164,7 +3114,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Hence, there is no partnership between them. Therefore, Mr. Ram is liable to pay his share only i.e. ₹ 1500. Mr. John has to claim the rest of ₹ 1500 from Mr. Rakesh .
+    Hence, there is no partnership between them. Therefore, Mr. Ram is liable to pay his share only i.e. ₹ 1500. Mr. John has to claim the rest of ₹ 1500 from Mr. Rakesh.
   `,
   },
   {
@@ -3199,14 +3149,6 @@ const descriptiveQuestions = [
         4,000/-to the firm. The firm claimed a set off of ₹ 4,000/-.
       </li>
     </ul>
-
-    <p>
-      REVISION TEST PAPER S BUSINESS LAWS
-    </p>
-
-    <p>
-      The Limited Liability Partnership Act, 2008
-    </p>
   `,
 
     solution_html: `
@@ -3238,7 +3180,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    The said suit by M is Maintainable REVISION TEST PAPER S FOUNDATION EXAMINATION Justification: According to Section 69(2) of the Indian Partnership Act, 1932, in case of an unregistered firm, an action can be brought against the firm by a third party. If an action is brought against the firm by a third party, then neither the firm nor the partner can claim any set-off, if the suit be valued for more than ₹ 100 or pursue other proceedings to enforce the rights arising from any contract.
+    The said suit by M is Maintainable Justification: According to Section 69(2) of the Indian Partnership Act, 1932, in case of an unregistered firm, an action can be brought against the firm by a third party. If an action is brought against the firm by a third party, then neither the firm nor the partner can claim any set-off, if the suit be valued for more than ₹ 100 or pursue other proceedings to enforce the rights arising from any contract.
 
     <br><br>
 
@@ -3328,8 +3270,6 @@ const descriptiveQuestions = [
     </ul>
 
     <br>
-
-    REVISION TEST PAPER S BUSINESS LAWS
   `,
   },
   {
@@ -3417,9 +3357,7 @@ const descriptiveQuestions = [
       is liable to pay the claim?
     </p>
 
-    <p>
-      REVISION TEST PAPER S FOUNDATION EXAMINATION
-    </p>
+    
 
     <p>
       <strong>(ii)</strong> Alfa school is a section 8 company which started
@@ -3437,7 +3375,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    <strong>(i)</strong> According to the decision taken in the case of Salomon Vs. Salomon &amp; Co. Ltd., a company has a separate legal entity. A company is different from its members. Further, according to the decision taken in the case of Macaura Vs. Northern Assurance Co. Ltd., a member or creditor does not have any insurable interest in the property of the REVISION TEST PAPER S FOUNDATION EXAMINATION company. Members or creditors of the company cannot claim ownership in the property of company.<br><br>
+    <strong>(i)</strong> According to the decision taken in the case of Salomon Vs. Salomon &amp; Co. Ltd., a company has a separate legal entity. A company is different from its members. Further, according to the decision taken in the case of Macaura Vs. Northern Assurance Co. Ltd., a member or creditor does not have any insurable interest in the property of the company. Members or creditors of the company cannot claim ownership in the property of company.<br><br>
 
     On the basis of the above provisions and facts, it can be said that Mr. Vijay and CPL Private Limited are separate entities. Mr. Vijay cannot have any insurable interest in the property of CPL Private Limited neither as member nor as creditor. Hence, the insurance company is not liable to pay to Mr. Vijay for the claim for the loss of stock by fire.
 
@@ -3479,10 +3417,6 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER S BUSINESS LAWS
-
-    <br><br>
-
     <strong>(c)</strong> Where a licence is revoked and where the Central Government is satisfied that it is essential in the public interest that the company registered under this section should be amalgamated with another company registered under this section and having similar objects, then, notwithstanding anything to the contrary contained in this Act, the Central Government may, by order, provide for such amalgamation to form a single company with such constitution, properties, powers, rights, interest, authorities and privileges and with such liabilities, duties and obligations as may be specified in the order.
   `,
   },
@@ -3510,10 +3444,6 @@ const descriptiveQuestions = [
         the Companies Act, 2013.
       </li>
     </ul>
-
-    <p>
-      The Negotiable Instruments Act, 1881
-    </p>
   `,
 
     solution_html: `
@@ -3539,7 +3469,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER S FOUNDATION EXAMINATION Distinction between &quot;Company Limited by Shares&quot; and &quot;Company Limited by Guarantee&quot; is tabulated as under:
+      Distinction between &quot;Company Limited by Shares&quot; and &quot;Company Limited by Guarantee&quot; is tabulated as under:
 
     <br><br>
 
@@ -3566,8 +3496,6 @@ const descriptiveQuestions = [
     Company’s debt.
 
     <br><br>
-
-    REVISION TEST PAPER S BUSINESS LAWS
   `,
   },
   {
@@ -3624,10 +3552,6 @@ const descriptiveQuestions = [
       Act, 1881, decide whether Shiva’s acts constitute an offence under section
       138 of the Act?
     </p>
-
-    <p>
-      REVISION TEST PAPER S BUSINESS LAWS
-    </p>
   `,
 
     solution_html: `
@@ -3663,10 +3587,6 @@ const descriptiveQuestions = [
       What is the Insolvency and Bankruptcy Board of India (IBBI)? Discuss its
       establishment, powers, functions and the categories of persons and entities
       covered under the Insolvency and Bankruptcy Code, 2016.
-    </p>
-
-    <p>
-      The Indian Contract Act, 1872
     </p>
   `,
 
@@ -3750,7 +3670,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    Further, Section 10 provides the essentials of a valid contract. Among them, the agreement must be certain and capable of being performed. If the meaning of the agreement is uncertain, or if it is incapable of performance, it cannot be enforced. Section 56 declares that agreements REVISION TEST PAPER S BUSINESS LAWS to do an impossible act are void. If a contract becomes impossible to perform after it is made, it becomes void when the act becomes impossible.
+    Further, Section 10 provides the essentials of a valid contract. Among them, the agreement must be certain and capable of being performed. If the meaning of the agreement is uncertain, or if it is incapable of performance, it cannot be enforced. Section 56 declares that agreements to do an impossible act are void. If a contract becomes impossible to perform after it is made, it becomes void when the act becomes impossible.
 
     <br><br>
 
@@ -3795,7 +3715,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    An exception was recognized in Chinnayya vs. Ramayya , where an agreement made between two parties for the benefit of a third party was held enforceable, even though the third party was not directly a part of the agreement.
+    An exception was recognized in Chinnayya vs. Ramayya, where an agreement made between two parties for the benefit of a third party was held enforceable, even though the third party was not directly a part of the agreement.
 
     <br><br>
 
@@ -3890,7 +3810,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER S BUSINESS LAWS In commercial contracts such as supply of materials for construction projects, time is usually regarded as the essence of the contract. Since Rohan failed to deliver the cement by the stipulated date, the contract became voidable at the option of Sohan. He was justified in refusing the delayed performance. Furthermore, under Section 53 , Rohan’s failure prevented Sohan from performing his reciprocal obligation with the government department, resulting in financial loss. Therefore, Sohan is entitled to reject the goods and claim damages from Rohan for the actual loss suffered. Rohan’s defense of a “minor delay” is not valid under the law.
+      In commercial contracts such as supply of materials for construction projects, time is usually regarded as the essence of the contract. Since Rohan failed to deliver the cement by the stipulated date, the contract became voidable at the option of Sohan. He was justified in refusing the delayed performance. Furthermore, under Section 53, Rohan’s failure prevented Sohan from performing his reciprocal obligation with the government department, resulting in financial loss. Therefore, Sohan is entitled to reject the goods and claim damages from Rohan for the actual loss suffered. Rohan’s defense of a “minor delay” is not valid under the law.
   `,
   },
   {
@@ -3917,7 +3837,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER S BUSINESS LAWS Decide, under the Indian Contract Act,
+        Decide, under the Indian Contract Act,
       1872, whether Arun is liable to compensate Ramesh.
     </p>
   `,
@@ -4041,7 +3961,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Right to sue third Indemnifier cannot Surety can proceed party sue a third party for against principal REVISION TEST PAPER S BUSINESS LAWS loss in his own name debtor in his own as there is no privity right because he gets of contract. Such a all the right of a right would arise only creditor after if there is an discharging the debts.
+    Right to sue third Indemnifier cannot Surety can proceed party sue a third party for against principal loss in his own name debtor in his own as there is no privity right because he gets of contract. Such a all the right of a right would arise only creditor after if there is an discharging the debts.
 
     <br><br>
 
@@ -4067,10 +3987,6 @@ const descriptiveQuestions = [
       Wagering agreements are void under Section 30 of the Indian Contract Act,
       1872. However, certain transactions resemble wagering transactions but are
       valid in the eyes of law. Discuss such transactions.
-    </p>
-
-    <p>
-      The Sale of Goods Act, 1930
     </p>
   `,
 
@@ -4209,7 +4125,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    On the basis of the above provisions and facts, the juice bottles were not of merchantable quality and also failed the implied condition of wholesomeness. It was the duty of the seller to ensure that food products supplied were fit for human consumption. Hence, Sameer is REVISION TEST PAPER S BUSINESS LAWS entitled to reject the goods, recover the price, and also claim damages for the loss suffered. The seller cannot escape liability merely because the cartons were sealed.
+    On the basis of the above provisions and facts, the juice bottles were not of merchantable quality and also failed the implied condition of wholesomeness. It was the duty of the seller to ensure that food products supplied were fit for human consumption. Hence, Sameer is entitled to reject the goods, recover the price, and also claim damages for the loss suffered. The seller cannot escape liability merely because the cartons were sealed.
   `,
   },
   {
@@ -4308,11 +4224,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      Sale of Goods Act, 1930.” REVISION TEST PAPER S BUSINESS LAWS
-    </p>
-
-    <p>
-      The Indian Partnership Act, 1932
+      Sale of Goods Act, 1930.”  
     </p>
   `,
 
@@ -4331,7 +4243,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER S BUSINESS LAWS Following are the conditions to be satisfied:
+      Following are the conditions to be satisfied:
 
     <br><br>
 
@@ -4423,7 +4335,7 @@ const descriptiveQuestions = [
 
     <strong>(ii)</strong> A filed a suit against M/s. ABC &amp; Associates for claiming share of the assets on its dissolution The said suit by A is Maintainable.<br><br>
 
-    Justification: According to Section 69(3) of the Indian Partnership Act, 1932, a partner of an unregistered firm is precluded from bringing legal action against the firm. But such a person may sue for realization of his share in the firm’s property where the firm is REVISION TEST PAPER S BUSINESS LAWS dissolved. Here, A’s claim is valid as the shares are the assets of the dissolved firm and A can claim it even if the firm is unregistered.
+    Justification: According to Section 69(3) of the Indian Partnership Act, 1932, a partner of an unregistered firm is precluded from bringing legal action against the firm. But such a person may sue for realization of his share in the firm’s property where the firm is dissolved. Here, A’s claim is valid as the shares are the assets of the dissolved firm and A can claim it even if the firm is unregistered.
 
     <br><br>
 
@@ -4569,10 +4481,6 @@ const descriptiveQuestions = [
         <strong>(d)</strong> General partnership.
       </li>
     </ul>
-
-    <p>
-      The Limited Liability Partnership Act, 2008
-    </p>
   `,
 
     solution_html: `
@@ -4597,10 +4505,6 @@ const descriptiveQuestions = [
     <br><br>
 
     A partnership at will may be dissolved by any partner by giving notice in writing to all the other partners of his intention to dissolve the same.
-
-    <br><br>
-
-    REVISION TEST PAPER S BUSINESS LAWS
 
     <br><br>
 
@@ -4659,10 +4563,6 @@ const descriptiveQuestions = [
         <strong>(b)</strong> Common seal.
       </li>
     </ul>
-
-    <p>
-      The Companies Act, 2013
-    </p>
   `,
 
     solution_html: `
@@ -4752,10 +4652,6 @@ const descriptiveQuestions = [
       State the relationship if any, between ABC limited &amp; XYZ private limited
       as per the provisions of the Companies Act, 2013.
     </p>
-
-    <p>
-      REVISION TEST PAPER S BUSINESS LAWS
-    </p>
   `,
 
     solution_html: `
@@ -4786,7 +4682,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Out of these, 5,000 shares were issued to XYZ Private Limited. Since XYZ Private Limited holds only 25% of the shares in ABC Limited, it does REVISION TEST PAPER S BUSINESS LAWS not have control of more than one-half of the total voting power of ABC Limited. Hence, XYZ Private Limited cannot be considered as a subsidiary company of ABC Limited in terms of the second criteria stated above, that of controlling of voting power.
+    Out of these, 5,000 shares were issued to XYZ Private Limited. Since XYZ Private Limited holds only 25% of the shares in ABC Limited, it does not have control of more than one-half of the total voting power of ABC Limited. Hence, XYZ Private Limited cannot be considered as a subsidiary company of ABC Limited in terms of the second criteria stated above, that of controlling of voting power.
 
     <br><br>
 
@@ -4824,10 +4720,6 @@ const descriptiveQuestions = [
       Do you agree that a company is an artificial person? Elucidate. Also explain
       how the authorization by Beeta Limited, a company incorporated under the
       Companies Act, 2013 can be made in case it does not have a common seal.
-    </p>
-
-    <p>
-      The Negotiable Instruments Act, 1881
     </p>
   `,
 
@@ -4946,7 +4838,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER S BUSINESS LAWS Section 46 also lays down that when an instrument is conditionally or for a special purpose only, the property in it does not pass to the transferee, even though it is indorsed to him, unless the instrument is negotiated to a holder in due course.
+      Section 46 also lays down that when an instrument is conditionally or for a special purpose only, the property in it does not pass to the transferee, even though it is indorsed to him, unless the instrument is negotiated to a holder in due course.
 
     <br><br>
 
@@ -5066,10 +4958,6 @@ const descriptiveQuestions = [
       Describe the major functions of the Reserve Bank of India (RBI) in
       regulating the Indian economy. How does it manage currency, payment systems
       and economic development?
-    </p>
-
-    <p>
-      The Indian Contract Act, 1872
     </p>
   `,
 
@@ -5571,10 +5459,6 @@ const descriptiveQuestions = [
       Discuss the essential conditions that must be fulfilled for a valid contract
       of guarantee under the Indian Contract Act, 1872.
     </p>
-
-    <p>
-      The Sale of Goods Act, 1930
-    </p>
   `,
 
     solution_html: `
@@ -5891,10 +5775,6 @@ const descriptiveQuestions = [
       ascertained goods under Section 19 of the Sale of Goods Act, 1930. How is
       the intention of the parties as to the passing of property ascertained?
     </p>
-
-    <p>
-      The Indian Partnership Act, 1932
-    </p>
   `,
 
     solution_html: `
@@ -6080,10 +5960,6 @@ const descriptiveQuestions = [
       Partnership Act, 1932. How do these rights differ from those of an original
       partner?
     </p>
-
-    <p>
-      The Limited Liability Partnership Act, 2008
-    </p>
   `,
 
     solution_html: `
@@ -6159,10 +6035,6 @@ const descriptiveQuestions = [
       Explain the provisions relating to the change of name of a Limited Liability
       Partnership (LLP) under the LLP Act, 2008.
     </p>
-
-    <p>
-      The Companies Act, 2013
-    </p>
   `,
 
     solution_html: `
@@ -6176,7 +6048,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (1) Notwithstanding anything contained in sections 15 and 16, if through inadvertence or otherwise, a LLP, on its first registration or on its registration by a new body corporate , its registered name, is registered by a name which is identical with or too nearly resembles to —
+    (1) Notwithstanding anything contained in sections 15 and 16, if through inadvertence or otherwise, a LLP, on its first registration or on its registration by a new body corporate, its registered name, is registered by a name which is identical with or too nearly resembles to —
 
     <br><br>
 
@@ -6302,10 +6174,6 @@ const descriptiveQuestions = [
     <p>
       Can a non-profit organization be registered as a company under the Companies
       Act, 2013? If so, what procedure does it have to adopt?
-    </p>
-
-    <p>
-      The Negotiable Instruments Act, 1881
     </p>
   `,
 
@@ -6467,10 +6335,6 @@ const descriptiveQuestions = [
       the powers and functions of the Supreme Court, High Courts, District Courts
       and Metropolitan C ourts.
     </p>
-
-    <p>
-      The Indian Contract Act, 1872
-    </p>
   `,
 
     solution_html: `
@@ -6486,7 +6350,7 @@ const descriptiveQuestions = [
 
     <strong>(i)</strong> Supreme Court The Supreme Court is the apex body of the judiciary, established on 26th January, 1950. The Chief Justice of India is the highest authority appointed under Article 126 of the Constitution of India.<br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS The principal bench of the Supreme Court consists of seven members including the Chief Justice of India. Presently, the number has increased to 34 including the Chief Justice of India due to the rise in the number of cases and workload. An individual can seek relief in the Supreme Court by filing a writ petition under Article 32 of the Constitution of India.
+     BUSINESS LAWS The principal bench of the Supreme Court consists of seven members including the Chief Justice of India. Presently, the number has increased to 34 including the Chief Justice of India due to the rise in the number of cases and workload. An individual can seek relief in the Supreme Court by filing a writ petition under Article 32 of the Constitution of India.
 
     <br><br>
 
@@ -6507,8 +6371,6 @@ const descriptiveQuestions = [
     <br><br>
 
     <strong>(iv)</strong> Metropolitan courts Metropolitan courts are established in metropolitan cities in consultation with the High Court where the population is ten lakh or more. Chief Metropolitan Magistrate has powers as Chief Judicial Magistrate and Metropolitan Magistrate has powers as the Court of a Magistrate of the first class.<br><br>
-
-    REVISION TEST PAPER FOUNDATION EXAMINATION
   `,
   },
   {
@@ -6578,8 +6440,7 @@ const descriptiveQuestions = [
       Jain for recovery of the cost which he incurred on the interior work. CA.
       Sarthak Jain argued that M/s Sherry Fine Interiors did not complete the work
       within the time as per contract and further the work done till 31.01.2025 by
-      M/s Sherry Fine Interiors was of no use to REVISION TEST PAPER FOUNDATION
-      EXAMINATION him as he has to appoint new interior designer. Explain, whether
+      M/s Sherry Fine Interiors was of no use to him as he has to appoint new interior designer. Explain, whether
       CA.
     </p>
 
@@ -6604,7 +6465,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS
+     BUSINESS LAWS
   `,
   },
   {
@@ -6719,7 +6580,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION In the given problem, Rahul hired a car for 15 days from M/s Kushwah Travels but just after five days, M/s Kushwah Travels demanded back his car from Rahul. Rahul refused to return the car before the period of bailment, i.e. 15 days. M/s Kushwah Travels filed suit against Rahul for recovery of car.
+       In the given problem, Rahul hired a car for 15 days from M/s Kushwah Travels but just after five days, M/s Kushwah Travels demanded back his car from Rahul. Rahul refused to return the car before the period of bailment, i.e. 15 days. M/s Kushwah Travels filed suit against Rahul for recovery of car.
 
     <br><br>
 
@@ -6787,7 +6648,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER BUSINESS LAWS
+       BUSINESS LAWS
     </p>
   `,
 
@@ -6806,7 +6667,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS The object of allowing a claim on quantum meruit is to recompensate the party or person for value of work which he has done. Damages are compensatory in nature while quantum merit is restitutory. It is but reasonable compensation awarded on implication of a contract to remunerate.
+     BUSINESS LAWS The object of allowing a claim on quantum meruit is to recompensate the party or person for value of work which he has done. Damages are compensatory in nature while quantum merit is restitutory. It is but reasonable compensation awarded on implication of a contract to remunerate.
 
     <br><br>
 
@@ -6858,10 +6719,6 @@ const descriptiveQuestions = [
       Define co-sureties. State the rights available to surety against the
       co-sureties relating to contribution under the Indian Contract Act, 1872.
     </p>
-
-    <p>
-      The Sale of Goods Act, 1930
-    </p>
   `,
 
     solution_html: `
@@ -6888,8 +6745,6 @@ const descriptiveQuestions = [
     The principal of equal contribution is, however, subject to the maximum limit fixed by a surety to his liability. Co-sureties who are bound in different sums are liable to pay equally as far as the limits of their respective obligations permit.
 
     <br><br>
-
-    REVISION TEST PAPER FOUNDATION EXAMINATION
   `,
   },
   {
@@ -7002,7 +6857,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER FOUNDATION EXAMINATION What would be your answer in case
+         What would be your answer in case
       Mrs. Seema specified her exact requirement as to length of rice?
     </p>
   `,
@@ -7012,7 +6867,7 @@ const descriptiveQuestions = [
 
     <strong>(i)</strong> As per the provisions of Sub-Section (2) of Section 17 of the Sale of Goods Act, 1930, in a contract of sale by sample, there is an implied condition that:<br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS
+     BUSINESS LAWS
 
     <br><br>
 
@@ -7033,7 +6888,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    In the instant case, in the light of the stated above provision , Mrs. Seema will not be successful as she casually examined the sample of rice (which exactly corresponded to the entire lot) without noticing the fact that even though the sample was that of Basmati Rice but it contained a mix of long and short grains.
+    In the instant case, in the light of the stated above provision, Mrs. Seema will not be successful as she casually examined the sample of rice (which exactly corresponded to the entire lot) without noticing the fact that even though the sample was that of Basmati Rice but it contained a mix of long and short grains.
 
     <br><br>
 
@@ -7056,7 +6911,7 @@ const descriptiveQuestions = [
         <strong>(i)</strong> Raghav arranges an auction to sale an antic wall clock.
         Deepa, being one of the bidders, gives the highest bid. For announcing the
         completion of sale, the auctioneer falls the hammer on table but suddenly
-        hammer brakes and damages the clock . Deepa wants to avoid the contract. Can
+        hammer brakes and damages the clock. Deepa wants to avoid the contract. Can
         she do so under the provisions of the Sale of Goods Act, 1930?
       </li>
       <li>
@@ -7085,7 +6940,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    <strong>(ii)</strong> Payment of the price by the buyer is an important ingredient of a contract of sale. If the parties totally ignore the question of price while making the contract, it will not become an uncertain and invalid agreement. It will rather be a valid REVISION TEST PAPER FOUNDATION EXAMINATION contract and the buyer shall pay a reasonable price. (Section 9 and section 10 of the Sale of Goods Act, 1930) In the given case, X and Y have entered into a contract for the sale of a car but they did not fix the price of the car. X refused to sell the car to Y on this ground. Y can legally demand the car from X and X can recover a reasonable price of the car from Y.
+    <strong>(ii)</strong> Payment of the price by the buyer is an important ingredient of a contract of sale. If the parties totally ignore the question of price while making the contract, it will not become an uncertain and invalid agreement. It will rather be a valid contract and the buyer shall pay a reasonable price. (Section 9 and section 10 of the Sale of Goods Act, 1930) In the given case, X and Y have entered into a contract for the sale of a car but they did not fix the price of the car. X refused to sell the car to Y on this ground. Y can legally demand the car from X and X can recover a reasonable price of the car from Y.
   `,
   },
   {
@@ -7159,7 +7014,7 @@ const descriptiveQuestions = [
         7 of the Sale of Goods Act, 1930): In accordance with the provisions of the
         Sale of Goods Act, 1930 as contained in Section 7, a contract for the sale
         of specific goods is void, if at the time when the contract was made; the
-        goods without REVISION TEST PAPER BUSINESS LAWS the knowledge of the seller,
+        goods without BUSINESS LAWS the knowledge of the seller,
         perished or become so damaged as no longer to answer to their description in
         the contract, then the contract is void ab initio.
       </li>
@@ -7190,10 +7045,6 @@ const descriptiveQuestions = [
       of the Sale of Goods Act, 1930? Under what circumstances is the seller
       deemed to have reserved the right of disposal of goods?
     </p>
-
-    <p>
-      The Indian Partnership Act, 1932
-    </p>
   `,
 
     solution_html: `
@@ -7211,7 +7062,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (1) If the goods are shipped or delivered to a railway administration for carriage and by the bill of lading or railway receipt, as the case may be, the goods are deliverable to the order of the seller or his agent, then the seller will be prima facie deemed to have reserved the right of disposal. (sub section 2) (2) Where the seller draws a bill on the buyer for the price and sends to him the bill of exchange together with the bill of lading or (as REVISION TEST PAPER FOUNDATION EXAMINATION the case may be) the railway receipt to secure acceptance or payment thereof, the buyer must return the bill of lading, if he does not accept or pay the bill.
+    (1) If the goods are shipped or delivered to a railway administration for carriage and by the bill of lading or railway receipt, as the case may be, the goods are deliverable to the order of the seller or his agent, then the seller will be prima facie deemed to have reserved the right of disposal. (sub section 2) (2) Where the seller draws a bill on the buyer for the price and sends to him the bill of exchange together with the bill of lading or (as the case may be) the railway receipt to secure acceptance or payment thereof, the buyer must return the bill of lading, if he does not accept or pay the bill.
 
     <br><br>
 
@@ -7247,7 +7098,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER BUSINESS LAWS
+       BUSINESS LAWS
     </p>
   `,
 
@@ -7322,7 +7173,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS The test of good faith as required under Section 33(1) includes three things:
+     BUSINESS LAWS The test of good faith as required under Section 33(1) includes three things:
 
     <br><br>
 
@@ -7412,10 +7263,6 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION
-
-    <br><br>
-
     <strong>(ii)</strong> Liability of Firm for Misapplication by Partners (Section 27 of the Indian Partnership Act, 1932):<br><br>
 
     The two clauses of Section 27 bring out an important point of distinction between the two categories of cases of misapplication of money by partners.
@@ -7463,18 +7310,13 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      However, B is aware that these goods are stolen property. Despite REVISION
-      TEST PAPER FOUNDATION EXAMINATION this knowledge, B proceeds to purchase and
+      However, B is aware that these goods are stolen property. Despite this knowledge, B proceeds to purchase and
       sell some of these stolen goods. Moreover, B records proceeds from these
       sales in the firm’s books. Later A comes to know of the fact of B,s conduct
       on the transaction with C. So he decided to avoid his liability towards C,
       on the grounds of misconduct by B. In the light of the provisions of the
       Indian Partnership Act, 1932 discuss the liability of A and B towards C.
       Comment upon the decision of A in the said transaction.
-    </p>
-
-    <p>
-      The Limited Liability Partnership Act, 2008
     </p>
   `,
 
@@ -7495,7 +7337,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS Options available to Q and R Mutual Agreement to Dissolve the Partnership: Q and R can propose to P that the partnership be dissolved by mutual agreement. If P agrees, the partnership can be dissolved amicably.
+     BUSINESS LAWS Options available to Q and R Mutual Agreement to Dissolve the Partnership: Q and R can propose to P that the partnership be dissolved by mutual agreement. If P agrees, the partnership can be dissolved amicably.
 
     <br><br>
 
@@ -7544,10 +7386,6 @@ const descriptiveQuestions = [
       What are the consequences if LLP carries on business with less than the
       minimum number of partners as prescribed?
     </p>
-
-    <p>
-      The Companies Act, 2013
-    </p>
   `,
 
     solution_html: `
@@ -7573,7 +7411,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION Minimum number of partners (Section 6):
+       Minimum number of partners (Section 6):
 
     <br><br>
 
@@ -7697,7 +7535,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      REVISION TEST PAPER BUSINESS LAWS
+       BUSINESS LAWS
     </p>
   `,
 
@@ -7706,7 +7544,7 @@ const descriptiveQuestions = [
 
     <strong>(A)</strong> Perpetual Succession - A company on incorporation becomes a separate legal entity. It is an artificial legal person and have perpetual succession which means even if all the members of a company die, the company still continues to exist. It has permanent existence.<br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS The existence of a company is independent of the lives of its members. It has a perpetual succession. In this problem, the company will continue as a legal entity. The company&#x27;s existence is in no way affected by the death of all its members.
+     BUSINESS LAWS The existence of a company is independent of the lives of its members. It has a perpetual succession. In this problem, the company will continue as a legal entity. The company&#x27;s existence is in no way affected by the death of all its members.
 
     <br><br>
 
@@ -7781,10 +7619,6 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION
-
-    <br><br>
-
     <ul>
       <li>
         <strong>(i)</strong> To determine the character of the company i.e. to find
@@ -7826,17 +7660,13 @@ const descriptiveQuestions = [
 
     question_html: `
     <p>
-      Pacific Motors Limited is a Government Company . Rama Auto Private Limited
+      Pacific Motors Limited is a Government Company. Rama Auto Private Limited
       is a private company having share capital of ten crores in the form of ten
       lakh shares of ₹ 100 each. Pacific Motors Limited is holding five lakh five
       thousand shares in Rama Auto Private Limited. Rama Auto Private Limited
       claimed the status of Government Company. Advise as legal advisor, whether
       Rama Auto Private Limited is a Government Company under the provisions of
       the Companies Act, 2013?
-    </p>
-
-    <p>
-      The Negotiable Instruments Act, 1881
     </p>
   `,
 
@@ -7867,7 +7697,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    By virtue of provisions of Section 2(87) of the Companies Act, 2013, Rama Auto Private Limited is a subsidiary company of Pacific Motors Limited because Pacific Motors Limited holds more than one-half of the REVISION TEST PAPER BUSINESS LAWS total voting power in Rama Auto Private Limited. Further as per Section 2(45), a subsidiary company of Government Company is also termed as Government Company.
+    By virtue of provisions of Section 2(87) of the Companies Act, 2013, Rama Auto Private Limited is a subsidiary company of Pacific Motors Limited because Pacific Motors Limited holds more than one-half of the BUSINESS LAWS total voting power in Rama Auto Private Limited. Further as per Section 2(45), a subsidiary company of Government Company is also termed as Government Company.
 
     <br><br>
 
@@ -7904,9 +7734,7 @@ const descriptiveQuestions = [
       payment of the bill against Baban or the previous parties.
     </p>
 
-    <p>
-      REVISION TEST PAPER FOUNDATION EXAMINATION
-    </p>
+    
 
     <p>
       <strong>(ii)</strong> Reliable Limited, an Indian company, is a global
@@ -7947,7 +7775,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION In the instant case, Ankit the only son of Gagan delivered the bill to Akash on the next day as intended by his deceased father (Gagan) which is not valid.
+       In the instant case, Ankit the only son of Gagan delivered the bill to Akash on the next day as intended by his deceased father (Gagan) which is not valid.
 
     <br><br>
 
@@ -8024,7 +7852,7 @@ const descriptiveQuestions = [
       <li>
         <strong>(iii)</strong> if the instrument being payable at some other
         specified place, neither he nor any person authorised to pay it attends at
-        such place during the usual business hours, or REVISION TEST PAPER BUSINESS
+        such place during the usual business hours, or BUSINESS
         LAWS
       </li>
       <li>
@@ -8064,10 +7892,6 @@ const descriptiveQuestions = [
       Explain the types of laws in the Indian Legal System considering the Indian
       Regulatory Framework.
     </p>
-
-    <p>
-      The Indian Contract Act, 1872
-    </p>
   `,
 
     solution_html: `
@@ -8085,7 +7909,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Civil Law Matters of disputes between individuals or organisations are dealt with under Civil Law. Civil courts enforce the violation of certain rights and REVISION TEST PAPER BUSINESS LAWS obligations through the institution of a civil suit. Civil law primarily focuses on dispute resolution rather than punishment. The act of process and the administration of civil law are governed by the Code of Civil Procedure, 1908 (CPC). Civil law can be further classified into Law of Contract, Family Law, Property Law, and Law of Tort.
+    Civil Law Matters of disputes between individuals or organisations are dealt with under Civil Law. Civil courts enforce the violation of certain rights and BUSINESS LAWS obligations through the institution of a civil suit. Civil law primarily focuses on dispute resolution rather than punishment. The act of process and the administration of civil law are governed by the Code of Civil Procedure, 1908 (CPC). Civil law can be further classified into Law of Contract, Family Law, Property Law, and Law of Tort.
 
     <br><br>
 
@@ -8155,7 +7979,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION In the instant case, the Committee of Shri Shivay Temple trust entered into contract for renovation of temple for ₹ 5,00,000. Some members promised to contribute the funds and on the basis of those promises, the committee has extended the work for which cost was increased from ₹ 5,00,000 to ₹ 7,00,000. New members who promised to contribute did not turn up. The committee had filed the suit against the members who promised to contribute. But members denied the view that their contract with the committee to contribute was without any consideration, hence invalid.
+       In the instant case, the Committee of Shri Shivay Temple trust entered into contract for renovation of temple for ₹ 5,00,000. Some members promised to contribute the funds and on the basis of those promises, the committee has extended the work for which cost was increased from ₹ 5,00,000 to ₹ 7,00,000. New members who promised to contribute did not turn up. The committee had filed the suit against the members who promised to contribute. But members denied the view that their contract with the committee to contribute was without any consideration, hence invalid.
 
     <br><br>
 
@@ -8180,8 +8004,7 @@ const descriptiveQuestions = [
     <p>
       Sahil deals in pre-owned cars. Raju sold his accidental car to Sahil by
       fraud. Sahil could not find that the car was accidental. Akshay, a customer
-      visited the workshop of Sahil with intention to purchase a pre- REVISION
-      TEST PAPER FOUNDATION EXAMINATION owned car. Akshay informed Sahil his
+      visited the workshop of Sahil with intention to purchase a pre- owned car. Akshay informed Sahil his
       intention with the condition that car should be free from any accident.
       Sahil sold that car to Akshay on erroneously believing that car did not face
       any accident. Afterward, Akshay found that the car was actually an
@@ -8215,7 +8038,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS On the basis of the facts of the case, Sahil had no idea that the car was an accidental car, and sale of car by Sahil to Akshay is actually affected by misrepresentation not by fraud. Contract is voidable at the intention of Akshay. Therefore, Akshay has the right to avoid the contract, but he cannot claim damages.
+     BUSINESS LAWS On the basis of the facts of the case, Sahil had no idea that the car was an accidental car, and sale of car by Sahil to Akshay is actually affected by misrepresentation not by fraud. Contract is voidable at the intention of Akshay. Therefore, Akshay has the right to avoid the contract, but he cannot claim damages.
   `,
   },
   {
@@ -8293,7 +8116,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER BUSINESS LAWS
+       BUSINESS LAWS
     </p>
   `,
 
@@ -8308,7 +8131,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION In the instant case, M/s Ruchi Traders sued M/s Janta Machine Tools &amp; Co. for recovery of compensation of ₹ 3 Lakhs (i.e. ₹ 18 Lakhs – ₹ 15 Lakhs) plus ₹ 2 Lakhs given to M/s Shiksha Technologies.
+       In the instant case, M/s Ruchi Traders sued M/s Janta Machine Tools &amp; Co. for recovery of compensation of ₹ 3 Lakhs (i.e. ₹ 18 Lakhs – ₹ 15 Lakhs) plus ₹ 2 Lakhs given to M/s Shiksha Technologies.
 
     <br><br>
 
@@ -8357,7 +8180,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS 4. Performance A void contract If the aggrieved of contract cannot be party does not, performed. within reasonable time, exercise his right to avoid the contract, any party can sue the other for claiming the performance of the contract.
+     BUSINESS LAWS 4. Performance A void contract If the aggrieved of contract cannot be party does not, performed. within reasonable time, exercise his right to avoid the contract, any party can sue the other for claiming the performance of the contract.
 
     <br><br>
 
@@ -8400,7 +8223,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    On the basis of the above provisions and facts of the case, the surety Sudeep is discharged as variation is made in a contract of guarantee and REVISION TEST PAPER FOUNDATION EXAMINATION creditor Kishore extends the time for repayment without obtaining the consent of Sudeep.
+    On the basis of the above provisions and facts of the case, the surety Sudeep is discharged as variation is made in a contract of guarantee and creditor Kishore extends the time for repayment without obtaining the consent of Sudeep.
   `,
   },
   {
@@ -8418,10 +8241,6 @@ const descriptiveQuestions = [
       Explain in brief with reference to the provisions of the Indian Contract
       Act, 1872, what are the rights enjoyed by Surety against the Creditor, the
       Principal Debtor and Co-Sureties?
-    </p>
-
-    <p>
-      The Sale of Goods Act, 1930
     </p>
   `,
 
@@ -8484,7 +8303,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS
+     BUSINESS LAWS
 
     <br><br>
 
@@ -8550,7 +8369,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    In the instant case, it can be said that there was an agreement to sell between Ram Bilas Yadav and Anna Chips Company and not a sale because the goods under agreement was future goods. Even the payment was made by Anna Chips Company, the property in goods can be transferred only after the goods is ascertained. As the goods was not REVISION TEST PAPER FOUNDATION EXAMINATION ascertained, property is not passed to buyer. Hence, Ram Bilas Yadav must return the price to Anna Chips Company.
+    In the instant case, it can be said that there was an agreement to sell between Ram Bilas Yadav and Anna Chips Company and not a sale because the goods under agreement was future goods. Even the payment was made by Anna Chips Company, the property in goods can be transferred only after the goods is ascertained. As the goods was not ascertained, property is not passed to buyer. Hence, Ram Bilas Yadav must return the price to Anna Chips Company.
   `,
   },
   {
@@ -8638,7 +8457,7 @@ const descriptiveQuestions = [
     <p>
       Saurabh purchased electric scooter of Vivek for ₹ 5000 only on the gun
       point. Vivek decided to file the complaint and to avoid the contract on
-      REVISION TEST PAPER FOUNDATION EXAMINATION the basis of coercion applied
+         the basis of coercion applied
       against him by Saurabh. But before he could do that, Saurabh sold the
       scooter to Vinay who had no idea about the situation on which the scooter
       was purchased by Saurabh. Vivek sued Saurabh and Vinay for recovery of
@@ -8658,7 +8477,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    According to above provisions, even Saurabh purchased the electric scooter by applying coercion, Vinay got good title as he was an innocent buyer and purchased the scooter before setting aside the contract by REVISION TEST PAPER BUSINESS LAWS Vivek. Hence, Vivek cannot recover the scooter from Vinay. However, Vivek may claim damages from Saurabh.
+    According to above provisions, even Saurabh purchased the electric scooter by applying coercion, Vinay got good title as he was an innocent buyer and purchased the scooter before setting aside the contract by BUSINESS LAWS Vivek. Hence, Vivek cannot recover the scooter from Vinay. However, Vivek may claim damages from Saurabh.
   `,
   },
   {
@@ -8692,10 +8511,6 @@ const descriptiveQuestions = [
         1930.
       </li>
     </ul>
-
-    <p>
-      The Indian Partnership Act, 1932
-    </p>
   `,
 
     solution_html: `
@@ -8741,8 +8556,7 @@ const descriptiveQuestions = [
         larger than he contracted to sell, the buyer may accept the goods included
         in the contract and reject the rest, or he may reject the whole. If the
         buyer accepts the whole of the goods so delivered, he shall pay for them at
-        the contract rate. [Sub-section (2)] REVISION TEST PAPER FOUNDATION
-        EXAMINATION Where the seller delivers to the buyer the goods, he contracted
+        the contract rate. [Sub-section (2)] Where the seller delivers to the buyer the goods, he contracted
         to sell mixed with goods of a different description not included in the
         contract, the buyer may accept the goods which are in accordance with the
         contract and reject, or may reject the whole. [Sub-section (3)] The
@@ -8821,7 +8635,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS 2. Implied agency A partner is the agent A co-owner is not the of the other partners. agent of other co- owners.
+     BUSINESS LAWS 2. Implied agency A partner is the agent A co-owner is not the of the other partners. agent of other co- owners.
 
     <br><br>
 
@@ -8865,7 +8679,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      REVISION TEST PAPER BUSINESS LAWS
+       BUSINESS LAWS
     </p>
 
     <p>
@@ -8901,7 +8715,7 @@ const descriptiveQuestions = [
       <li>
         <strong>(iii)</strong> No, it is not a case of partnership Reason: Persons
         who share amongst themselves the rent derived from a piece of land are not
-        partners, rather they are REVISION TEST PAPER FOUNDATION EXAMINATION
+        partners, rather they are  
         co-owners. Because there is neither existence of business, nor mutual agency
         is there.
       </li>
@@ -8922,10 +8736,6 @@ const descriptiveQuestions = [
     <p>
       Explain about the registration procedure of a partnership firm as prescribed
       under the Indian Partnership Act, 1932.
-    </p>
-
-    <p>
-      The Limited Liability Partnership Act, 2008
     </p>
   `,
 
@@ -8973,7 +8783,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Registration (Section 59): When the Registrar is satisfied that the provisions of Section 58 have been duly complied with, he shall record an entry of the statement in a Register called the Register of Firms and shall file the statement. Then he shall issue a certificate of Registration. However, registration is deemed to be completed as soon as an application in the prescribed form with the prescribed fee and necessary details concerning the particulars of partnership is REVISION TEST PAPER BUSINESS LAWS delivered to the Registrar. The recording of an entry in the register of firms is a routine duty of Registrar.
+    Registration (Section 59): When the Registrar is satisfied that the provisions of Section 58 have been duly complied with, he shall record an entry of the statement in a Register called the Register of Firms and shall file the statement. Then he shall issue a certificate of Registration. However, registration is deemed to be completed as soon as an application in the prescribed form with the prescribed fee and necessary details concerning the particulars of partnership is BUSINESS LAWS delivered to the Registrar. The recording of an entry in the register of firms is a routine duty of Registrar.
 
     <br><br>
 
@@ -9008,10 +8818,6 @@ const descriptiveQuestions = [
         Partnership?
       </li>
     </ul>
-
-    <p>
-      The Companies Act, 2013
-    </p>
   `,
 
     solution_html: `
@@ -9023,7 +8829,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (1) Notwithstanding anything contained in sections 15 and 16, if through inadvertence or otherwise, a LLP , on its first registration or on its registration by a new body corporate, its registered name, is registered by a name which is identical with or too nearly resembles to —
+    (1) Notwithstanding anything contained in sections 15 and 16, if through inadvertence or otherwise, a LLP, on its first registration or on its registration by a new body corporate, its registered name, is registered by a name which is identical with or too nearly resembles to —
 
     <br><br>
 
@@ -9047,7 +8853,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (3) If the LLP is in default in complying with any direction given under sub-section (1), the Central Government shall allot a new name to the LLP in such manner as may be prescribed and the Registrar shall enter the new name in the register of REVISION TEST PAPER FOUNDATION EXAMINATION LLP in place of the old name and issue a fresh certificate of incorporation with new name, which the LLP shall use thereafter.
+    (3) If the LLP is in default in complying with any direction given under sub-section (1), the Central Government shall allot a new name to the LLP in such manner as may be prescribed and the Registrar shall enter the new name in the register of LLP in place of the old name and issue a fresh certificate of incorporation with new name, which the LLP shall use thereafter.
 
     <br><br>
 
@@ -9122,7 +8928,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS
+     BUSINESS LAWS
   `,
   },
   {
@@ -9193,14 +8999,6 @@ const descriptiveQuestions = [
       Referring to the provisions of the Companies Act, 2013 examine, whether the
       company can go for acquiring the status of a dormant company?
     </p>
-
-    <p>
-      REVISION TEST PAPER FOUNDATION EXAMINATION
-    </p>
-
-    <p>
-      The Negotiable Instruments Act, 1881
-    </p>
   `,
 
     solution_html: `
@@ -9217,8 +9015,6 @@ const descriptiveQuestions = [
     Therefore, XYZ Ltd. cannot acquire the status of dormant company.
 
     <br><br>
-
-    REVISION TEST PAPER FOUNDATION EXAMINATION
   `,
   },
   {
@@ -9318,7 +9114,7 @@ const descriptiveQuestions = [
       <li>
         <strong>(ii)</strong> if the instrument being payable at his place of
         business, he closes such place on a business day during the usual business
-        hours, or REVISION TEST PAPER BUSINESS LAWS
+        hours, or BUSINESS LAWS
       </li>
       <li>
         <strong>(iii)</strong> if the instrument being payable at some other
@@ -9362,10 +9158,6 @@ const descriptiveQuestions = [
       What is the significance of the Supreme Court and High Court in the Indian
       judiciary?
     </p>
-
-    <p>
-      The Indian Contract Act, 1872
-    </p>
   `,
 
     solution_html: `
@@ -9377,8 +9169,7 @@ const descriptiveQuestions = [
         judiciary. It was established on 26th January 1950. The Chief Justice of
         India is the highest authority appointed under Article 126. The principal
         bench of the Supreme Court consists of seven members including the Chief
-        Justice of India. Presently, the number has increased to 34 REVISION TEST
-        PAPER BUSINESS LAWS including the Chief Justice of India due to the rise in
+        Justice of India. Presently, the number has increased to 34 BUSINESS LAWS including the Chief Justice of India due to the rise in
         the number of cases and workload. An individual can seek relief in the
         Supreme Court by filing a writ petition under Article 32.
       </li>
@@ -9449,9 +9240,7 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <p>
-      REVISION TEST PAPER FOUNDATION EXAMINATION
-    </p>
+    
 
     <p>
       <strong>(iii)</strong> What would be the mode of adjustment/appropriation of
@@ -9476,10 +9265,6 @@ const descriptiveQuestions = [
     <strong>(ii)</strong> As per the provisions of 60 of the Act, where the debtor has omitted to intimate and there are no other circumstances indicating to which debt the payment is to be applied, the creditor may apply it at his discretion to any lawful debt actually due and payable to him from the debtor, where its recovery is or is not barred by the law in force for the time being as to the limitation of suits.<br><br>
 
     Hence in case Mr. Mukesh fails to specify the manner of appropriation of debt on part repayment, Mr. Sohan the creditor, can appropriate the payment as per his choice.
-
-    <br><br>
-
-    REVISION TEST PAPER FOUNDATION EXAMINATION
 
     <br><br>
 
@@ -9587,7 +9372,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS Thus, a finder of lost goods has:
+     BUSINESS LAWS Thus, a finder of lost goods has:
 
     <br><br>
 
@@ -9640,8 +9425,7 @@ const descriptiveQuestions = [
 
     <p>
       She will be a major on 1st January 2025 and only after that agreement can be
-      ratified. Explain by which of the following ways, Mr. Mittal will REVISION
-      TEST PAPER BUSINESS LAWS succeed in recovering the outstanding amount with
+      ratified. Explain by which of the following ways, Mr. Mittal will BUSINESS LAWS succeed in recovering the outstanding amount with
       reference to the Indian Contract Act, 1872.
     </p>
 
@@ -9732,7 +9516,7 @@ const descriptiveQuestions = [
 
     <strong>(i)</strong> The given agreement is valid.<br><br>
 
-    Reason: An agreement in restraint of legal proceeding is the one by which any party thereto is restricted absolutely from enforcing his rights under a contract through a Court (Section 28 of the Indian REVISION TEST PAPER FOUNDATION EXAMINATION Contract Act, 1872). A contract of this nature is void. However, in the given statement, no absolute restriction is marked on parties on filing of suit. As per the agreement, suit may be filed in one of the courts having jurisdiction.
+    Reason: An agreement in restraint of legal proceeding is the one by which any party thereto is restricted absolutely from enforcing his rights under a contract through a Court (Section 28 of the Indian Contract Act, 1872). A contract of this nature is void. However, in the given statement, no absolute restriction is marked on parties on filing of suit. As per the agreement, suit may be filed in one of the courts having jurisdiction.
 
     <br><br>
 
@@ -9775,7 +9559,7 @@ const descriptiveQuestions = [
       having a copper filter, while it actually has a normal filter? Neither P nor
       S was aware of this fact and upon discovering the truth, P refused to pay
       the price. In response to P&#x27;s refusal, R filed the suit against S, the
-      REVISION TEST PAPER FOUNDATION EXAMINATION guarantor. Explain with reference
+         guarantor. Explain with reference
       to the Indian Contract Act, 1872, whether S is liable to pay the balance
       price of water purifier to R?
     </p>
@@ -9800,7 +9584,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS According to Section 142 of the Act, any guarantee which has been obtained by means of misrepresentation made by the creditor, or with his knowledge and assent, concerning a material part of the transaction, is invalid. Here, guarantee is obtained by means of misrepresentation made by the creditor (R), and therefore the guarantee is invalid.
+     BUSINESS LAWS According to Section 142 of the Act, any guarantee which has been obtained by means of misrepresentation made by the creditor, or with his knowledge and assent, concerning a material part of the transaction, is invalid. Here, guarantee is obtained by means of misrepresentation made by the creditor (R), and therefore the guarantee is invalid.
 
     <br><br>
 
@@ -9840,10 +9624,6 @@ const descriptiveQuestions = [
         <strong>(B)</strong> Promise to pay time-barred debts
       </li>
     </ul>
-
-    <p>
-      The Sale of Goods Act, 1930
-    </p>
   `,
 
     solution_html: `
@@ -9906,7 +9686,7 @@ const descriptiveQuestions = [
         the Sale of Goods Act, 1930): In accordance with the provisions of the Sale
         of Goods Act, 1930 as contained in Section 7, a contract for the sale of
         specific goods is void, if at the time when the contract was made; the
-        REVISION TEST PAPER FOUNDATION EXAMINATION goods without the knowledge of
+           goods without the knowledge of
         the seller, perished or become so damaged as no longer to answer to their
         description in the contract, then the contract is void ab initio.
       </li>
@@ -9978,7 +9758,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    2. Warranty as to non-existence of encumbrances [Section 14(c)]: An implied warranty that the goods shall be free from REVISION TEST PAPER BUSINESS LAWS any charge or encumbrance in favour of any third party not declared or known to the buyer before or at the time the contract is entered into.
+    2. Warranty as to non-existence of encumbrances [Section 14(c)]: An implied warranty that the goods shall be free from BUSINESS LAWS any charge or encumbrance in favour of any third party not declared or known to the buyer before or at the time the contract is entered into.
 
     <br><br>
 
@@ -10032,7 +9812,7 @@ const descriptiveQuestions = [
     </ul>
 
     <p>
-      REVISION TEST PAPER BUSINESS LAWS
+       BUSINESS LAWS
     </p>
   `,
 
@@ -10044,10 +9824,6 @@ const descriptiveQuestions = [
     <br><br>
 
     <strong>(i)</strong> On the basis of above provisions and facts given in the question, it can be said that there is an agreement to sell between Shubhangi and Jeweller and not a sale. Even though the payment was made by Shubhangi, the property in goods can be transferred only after the fulfilment of conditions fixed between the buyer and the seller. As due to Sapphire Stones, the original design is disturbed, necklace is not in original position. Hence, Shubhangi has right to avoid the agreement to sell and can recover the price paid.<br><br>
-
-    REVISION TEST PAPER FOUNDATION EXAMINATION
-
-    <br><br>
 
     <strong>(ii)</strong> If Jeweller offers to bring the necklace in original position by repairing, he cannot charge extra cost from Shubhangi. Even though he has to bear some expenses for repair; he cannot charge it from Shubhangi.
   `,
@@ -10182,7 +9958,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    In the instant case, in the light of the provisions of Sub- Clause (b) of Sub- Section (2) of Section 17 of the Act, Mrs. Kanchan will not be REVISION TEST PAPER BUSINESS LAWS successful as she casually examined the sample of rice (which exactly corresponded to the entire lot) without noticing the fact that even though the sample was that of Basmati Rice but it contained a mix of long and short grains.
+    In the instant case, in the light of the provisions of Sub- Clause (b) of Sub- Section (2) of Section 17 of the Act, Mrs. Kanchan will not be BUSINESS LAWS successful as she casually examined the sample of rice (which exactly corresponded to the entire lot) without noticing the fact that even though the sample was that of Basmati Rice but it contained a mix of long and short grains.
 
     <br><br>
 
@@ -10206,12 +9982,8 @@ const descriptiveQuestions = [
       remaining 50 bags. Before Tushar receives delivery of 450 bags sent by road
       transport, he becomes bankrupt. Ravi being still unpaid, stops the bags in
       transit. The official receiver, on Tushar&#x27;s insolvency claims the
-      REVISION TEST PAPER FOUNDATION EXAMINATION bags. Decide the case with
+         bags. Decide the case with
       reference to the provisions of the Sale of Goods Act, 1930.
-    </p>
-
-    <p>
-      The Indian Partnership Act, 1932
     </p>
   `,
 
@@ -10279,8 +10051,7 @@ const descriptiveQuestions = [
         Indian Partnership Act, 1932): According to section 38, a continuing
         guarantee given to a firm or to third party in respect of the transaction of
         a firm is, in the absence of an agreement to the contrary, revoked as to
-        future transactions from the date of any REVISION TEST PAPER FOUNDATION
-        EXAMINATION change in the constitution of the firm. Such change may occur by
+        future transactions from the date of any change in the constitution of the firm. Such change may occur by
         the death, or retirement of a partner, or by introduction of a new partner.
       </li>
       <li>
@@ -10348,7 +10119,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS
+     BUSINESS LAWS
   `,
   },
   {
@@ -10436,11 +10207,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER BUSINESS LAWS
-    </p>
-
-    <p>
-      The Limited Liability Partnership Act, 2008
+       BUSINESS LAWS
     </p>
   `,
 
@@ -10466,8 +10233,6 @@ const descriptiveQuestions = [
     Hence Gopal is liable to Sundar and not to Madhav for the liability of the Firm.
 
     <br><br>
-
-    REVISION TEST PAPER FOUNDATION EXAMINATION
   `,
   },
   {
@@ -10504,10 +10269,6 @@ const descriptiveQuestions = [
         <strong>(iv)</strong> Artificial legal person
       </li>
     </ul>
-
-    <p>
-      The Companies Act, 2013
-    </p>
   `,
 
     solution_html: `
@@ -10580,7 +10341,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    REVISION TEST PAPER BUSINESS LAWS For the purposes of this section —
+     BUSINESS LAWS For the purposes of this section —
 
     <br><br>
 
@@ -10655,7 +10416,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION By virtue of provisions of Section 2(87) of Companies Act, 2013, Shah Auto Private Limited is a subsidiary company of Narendra Motors Limited because Narendra Motors Limited is holding more than one-half of the total voting power in Shah Auto Private Limited. Further as per Section 2(45), a subsidiary company of Government Company is also termed as Government Company. Hence, Shah Auto Private Limited being subsidiary of Narendra Motors Limited will also be considered as Government Company.
+       By virtue of provisions of Section 2(87) of Companies Act, 2013, Shah Auto Private Limited is a subsidiary company of Narendra Motors Limited because Narendra Motors Limited is holding more than one-half of the total voting power in Shah Auto Private Limited. Further as per Section 2(45), a subsidiary company of Government Company is also termed as Government Company. Hence, Shah Auto Private Limited being subsidiary of Narendra Motors Limited will also be considered as Government Company.
   `,
   },
   {
@@ -10680,15 +10441,11 @@ const descriptiveQuestions = [
 
     <p>
       (1) Government of India 20% (2) Life Insurance Corporation of India (Public
-      Institution) 8% REVISION TEST PAPER FOUNDATION EXAMINATION (3) Government of
+      Institution) 8% (3) Government of
       Tamil Nadu 10% (4) Government of Rajasthan 10% (5) ABC Limited (owned by
       Government Company) 15% As per the above shareholding, state whether XYZ
       limited be called a government company under the provisions of the Companies
       Act, 2013.
-    </p>
-
-    <p>
-      The Negotiable Instruments Act, 1881
     </p>
   `,
 
@@ -10758,7 +10515,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Dishonour of Cheque for Insufficiency, Etc., of funds in the accounts [Section 138 of the Negotiable Instruments Act, 1881] Where any cheque drawn by a person on an account maintained by him with a banker— REVISION TEST PAPER BUSINESS LAWS
+    Dishonour of Cheque for Insufficiency, Etc., of funds in the accounts [Section 138 of the Negotiable Instruments Act, 1881] Where any cheque drawn by a person on an account maintained by him with a banker— BUSINESS LAWS
 
     <br><br>
 
@@ -10842,7 +10599,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION In the instant case, the bill of exchange was:
+       In the instant case, the bill of exchange was:
 
     <br><br>
 
@@ -10878,10 +10635,6 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       What is Law and what is the process of making a law?
-    </p>
-
-    <p>
-      The Indian Contract Act, 1872
     </p>
   `,
 
@@ -10977,10 +10730,6 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION
-
-    <br><br>
-
     <strong>(ii)</strong> It is an implied contract and Rohan must pay for the services of the coolie.<br><br>
 
     Implied Contracts: Implied contracts come into existence by implication. Most often the implication is by law and or by action.
@@ -11048,8 +10797,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      He was going to retire after two years. Mr. Dev made a proposal to REVISION
-      TEST PAPER FOUNDATION EXAMINATION Mr. Shyam, to apply for voluntary
+      He was going to retire after two years. Mr. Dev made a proposal to Mr. Shyam, to apply for voluntary
       retirement from his post so that Mr. Dev can be appointed in his place. Mr.
       Dev offered a sum of ₹ 10 Lakhs as consideration to Mr. Shyam to induce him
       to retire.
@@ -11076,7 +10824,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS The given problem talks about entering into an agreement for sale of public office, which is opposed to public policy. Public policy requires that there should be no money consideration for the appointment to an office in which the public is interested. Such consideration paid, being opposed to public policy, is unlawful.
+     BUSINESS LAWS The given problem talks about entering into an agreement for sale of public office, which is opposed to public policy. Public policy requires that there should be no money consideration for the appointment to an office in which the public is interested. Such consideration paid, being opposed to public policy, is unlawful.
 
     <br><br>
 
@@ -11195,7 +10943,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Therefore, when a breach is committed by a party, the defendant shall be held liable for all such losses that naturally arise in the usual course REVISION TEST PAPER FOUNDATION EXAMINATION of business. Such damages are called ordinary damages. However, special damages are those which arise in unusual circumstances affecting the aggrieved party and such damages are recoverable only when the special circumstances were brought to the knowledge of the defendant. If no special notice is given, then the aggrieved party can only claim the ordinary damages.
+    Therefore, when a breach is committed by a party, the defendant shall be held liable for all such losses that naturally arise in the usual course of business. Such damages are called ordinary damages. However, special damages are those which arise in unusual circumstances affecting the aggrieved party and such damages are recoverable only when the special circumstances were brought to the knowledge of the defendant. If no special notice is given, then the aggrieved party can only claim the ordinary damages.
 
     <br><br>
 
@@ -11219,7 +10967,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER BUSINESS LAWS
+       BUSINESS LAWS
     </p>
   `,
 
@@ -11251,8 +10999,7 @@ const descriptiveQuestions = [
       <li>
         <strong>(iv)</strong> Remission: Every promisee may dispense with or remit,
         wholly or in part, the performance of the promise made to him, or may extend
-        the time for such performance or may accept instead of it REVISION TEST
-        PAPER BUSINESS LAWS any satisfaction which he thinks fit. In other words, a
+        the time for such performance or may accept instead of it BUSINESS LAWS any satisfaction which he thinks fit. In other words, a
         contract is discharged by remission. (Section 63)
       </li>
       <li>
@@ -11355,16 +11102,12 @@ const descriptiveQuestions = [
       State the duties of Mr. Stefen as Pawnee and advise Mr. Flemming about his
       rights in the given case.
     </p>
-
-    <p>
-      The Sale of Goods Act, 1930
-    </p>
   `,
 
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    According to section 163 of the Indian Contract Act, 1872, in the absence of any contract to the contrary, the bailee is bound to deliver to REVISION TEST PAPER FOUNDATION EXAMINATION the bailor, or according to his directions, any increase or profit which may have accrued from the goods bailed.
+    According to section 163 of the Indian Contract Act, 1872, in the absence of any contract to the contrary, the bailee is bound to deliver to the bailor, or according to his directions, any increase or profit which may have accrued from the goods bailed.
 
     <br><br>
 
@@ -11403,8 +11146,7 @@ const descriptiveQuestions = [
 
     <p>
       Mrs. Reema, a customer, came to the shop and asked for a specific type of
-      cloth suitable for making a suit for her daughter’s birthday. She REVISION
-      TEST PAPER FOUNDATION EXAMINATION specifically mentioned that she required
+      cloth suitable for making a suit for her daughter’s birthday. She specifically mentioned that she required
       cotton silk cloth which is best suited for the purpose.
     </p>
 
@@ -11462,8 +11204,7 @@ const descriptiveQuestions = [
         <strong>(v)</strong> Sale by sample
       </li>
       <li>
-        <strong>(vi)</strong> Goods by sample as well as description REVISION TEST
-        PAPER BUSINESS LAWS
+        <strong>(vi)</strong> Goods by sample as well as description BUSINESS LAWS
       </li>
       <li>
         <strong>(vii)</strong> Trade usage
@@ -11575,7 +11316,7 @@ const descriptiveQuestions = [
       <li>
         <strong>(i)</strong> Where under a contract of sale the property in the
         goods has passed to buyer and the buyer wrongfully neglects or refuses to
-        REVISION TEST PAPER FOUNDATION EXAMINATION pay for the goods, the seller may
+           pay for the goods, the seller may
         sue him for the price of the goods [Section 55(1)].
       </li>
       <li>
@@ -11617,13 +11358,9 @@ const descriptiveQuestions = [
       keeper. Kishore confirmed to Akash that he can take the delivery of wheat
       from him and till then he is holding wheat on Akash’s behalf. Before Akash
       picks the goods from warehouse, the whole wheat in the warehouse has flowed
-      in flood. Now Akash wants his price on the REVISION TEST PAPER BUSINESS LAWS
+      in flood. Now Akash wants his price on the BUSINESS LAWS
       contention that no delivery has been done by seller. Whether Akash is right
       with his views under the Sale of Goods Act, 1930.
-    </p>
-
-    <p>
-      The Indian Partnership Act, 1932
     </p>
   `,
 
@@ -11702,7 +11439,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS Further, in order that the estate of the deceased partner may be absolved from liability for the future obligations of the firm, it is not necessary to give any notice either to the public or the persons having dealings with the firm.
+     BUSINESS LAWS Further, in order that the estate of the deceased partner may be absolved from liability for the future obligations of the firm, it is not necessary to give any notice either to the public or the persons having dealings with the firm.
 
     <br><br>
 
@@ -11751,10 +11488,6 @@ const descriptiveQuestions = [
         derived from a piece of land.
       </li>
     </ul>
-
-    <p>
-      REVISION TEST PAPER FOUNDATION EXAMINATION
-    </p>
   `,
 
     solution_html: `
@@ -11799,10 +11532,6 @@ const descriptiveQuestions = [
       When does dissolution of a partnership firm take place under the provisions
       of the Indian Partnership Act, 1932? Explain.
     </p>
-
-    <p>
-      The Limited Liability Partnership Act, 2008
-    </p>
   `,
 
     solution_html: `
@@ -11812,7 +11541,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION The partnership terminates as between each and every partner of the firm.
+       The partnership terminates as between each and every partner of the firm.
 
     <br><br>
 
@@ -11872,10 +11601,6 @@ const descriptiveQuestions = [
       Partnership (LLP) and change therein as per provisions of the Limited
       Liability Partnership Act, 2008.
     </p>
-
-    <p>
-      The Companies Act, 2013
-    </p>
   `,
 
     solution_html: `
@@ -11899,7 +11624,7 @@ const descriptiveQuestions = [
         <strong>(ii)</strong> A document may be served on a LLP or a partner or
         designated partner thereof by sending it by post under a certificate of
         posting or by registered post or by any other manner, as may be prescribed,
-        at the registered office and any other address REVISION TEST PAPER BUSINESS
+        at the registered office and any other address BUSINESS
         LAWS specifically declared by the LLP for the purpose in such form and
         manner as may be prescribed.
       </li>
@@ -11977,7 +11702,7 @@ const descriptiveQuestions = [
         may, by order, if it is satisfied that it is essential in the public
         interest, direct that the company be wound up under this Act or amalgamated
         with another company registered under this section. However, no such
-        REVISION TEST PAPER FOUNDATION EXAMINATION order shall be made unless the
+           order shall be made unless the
         company is given a reasonable opportunity of being heard.
       </li>
       <li>
@@ -12068,20 +11793,16 @@ const descriptiveQuestions = [
       liable as he is just a shareholder. Explain, whether Mr. Samuel will be
       successful in recovering his dues from Mr. Innocent?
     </p>
-
-    <p>
-      The Negotiable Instruments Act, 1881
-    </p>
   `,
 
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Section 2(92) of Companies Act, 2013, provides that an unlimited company means a company not having any limit on the liability of its members. The liability of each member extends to the whole amount of the company’s debts and liabilities, but he will be entitled to claim contribution from other members. In case the company has share capital, the Articles of Association must state the amount of share REVISION TEST PAPER BUSINESS LAWS capital and the amount of each share. So long as the company is a going concern the liability on the shares is the only liability which can be enforced by the company. The creditors can institute proceedings for winding up of the company for their claims. The official liquidator may call the members for their contribution towards the liabilities and debts of the company, which can be unlimited.
+    Section 2(92) of Companies Act, 2013, provides that an unlimited company means a company not having any limit on the liability of its members. The liability of each member extends to the whole amount of the company’s debts and liabilities, but he will be entitled to claim contribution from other members. In case the company has share capital, the Articles of Association must state the amount of share BUSINESS LAWS capital and the amount of each share. So long as the company is a going concern the liability on the shares is the only liability which can be enforced by the company. The creditors can institute proceedings for winding up of the company for their claims. The official liquidator may call the members for their contribution towards the liabilities and debts of the company, which can be unlimited.
 
     <br><br>
 
-    On the basis of the above , it can be said that Mr. Samuel cannot directly claim his dues against the company from Mr. Innocent, the shareholder of the company even though the company is an unlimited company. Mr.
+    On the basis of the above, it can be said that Mr. Samuel cannot directly claim his dues against the company from Mr. Innocent, the shareholder of the company even though the company is an unlimited company. Mr.
 
     <br><br>
 
@@ -12105,7 +11826,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER BUSINESS LAWS
+       BUSINESS LAWS
     </p>
   `,
 
@@ -12148,7 +11869,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION EXAMINATION 8. The instrument should be delivered. Mere drawing of instrument does not create liability.
+. The instrument should be delivered. Mere drawing of instrument does not create liability.
   `,
   },
   {
@@ -12227,10 +11948,6 @@ const descriptiveQuestions = [
     <p>
       What do you understand by Indian Judicial System and what are its various
       functions?
-    </p>
-
-    <p>
-      The Indian Contract Act, 1872
     </p>
   `,
 
@@ -12328,7 +12045,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    According to section 133 of the Indian Contract Act, 1872, where there is any variance in the terms of contract between the principal debtor and REVISION TEST PAPER FOUNDATION COURSE creditor without surety’s consent, it would discharge the surety in respect of all transactions taking place subsequent to such variance.
+    According to section 133 of the Indian Contract Act, 1872, where there is any variance in the terms of contract between the principal debtor and FOUNDATION COURSE creditor without surety’s consent, it would discharge the surety in respect of all transactions taking place subsequent to such variance.
 
     <br><br>
 
@@ -12353,8 +12070,7 @@ const descriptiveQuestions = [
     <p>
       Rahul was a Disk Jockey at a five-star hotel. As per the contract, he is
       supposed to perform every weekend. (i.e. twice a week). Rahul will be paid ₹
-      2,500 per day. However, after a month, Rahul willfully absents REVISION TEST
-      PAPER FOUNDATION COURSE himself from the performance. Taking into account
+      2,500 per day. However, after a month, Rahul willfully absents FOUNDATION COURSE himself from the performance. Taking into account
       the provisions of the Indian Contract Act, 1872, answer the following:
     </p>
 
@@ -12457,7 +12173,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS
+     BUSINESS LAWS
 
     <br><br>
 
@@ -12531,7 +12247,7 @@ const descriptiveQuestions = [
         <strong>(ii)</strong> Mr. Sooraj promises Mr. Manoj to paint a family
         picture for ₹ 20,000 and assures to complete his assignment by 15th March,
         2023. Unfortunately, Mr. Sooraj died in a road accident on 1st March, 2023
-        and his assignment remains undone. Can REVISION TEST PAPER BUSINESS LAWS Mr.
+        and his assignment remains undone. Can BUSINESS LAWS Mr.
         Manoj bind the legal representative of Mr. Sooraj for the promise made by
         Mr. Sooraj? Suppose Mr. Sooraj had promised to deliver some photographs to
         Mr. Manoj on 15th March, 2023 against a payment of ₹ 10,000 but he dies
@@ -12562,7 +12278,7 @@ const descriptiveQuestions = [
 
     <strong>(ii)</strong> The parties to a contract must either perform, or offer to perform, their respective promises, unless such performance is dispensed with or excused under the provisions of this Act, or of any other law.<br><br>
 
-    Promises bind the representatives of the promisors in case of the death of such promisors before performance, unless a contrary REVISION TEST PAPER FOUNDATION COURSE intention appears from the contract. (Section 37 of the Indian Contract Act, 1872).
+    Promises bind the representatives of the promisors in case of the death of such promisors before performance, unless a contrary FOUNDATION COURSE intention appears from the contract. (Section 37 of the Indian Contract Act, 1872).
 
     <br><br>
 
@@ -12595,10 +12311,6 @@ const descriptiveQuestions = [
     <p>
       Explain the term ‘Quasi Contracts’ and state their characteristics.
     </p>
-
-    <p>
-      The Sale of Goods Act, 1930
-    </p>
   `,
 
     solution_html: `
@@ -12620,7 +12332,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS 4. Such a right is available against specific person(s) and not against the whole world.
+     BUSINESS LAWS 4. Such a right is available against specific person(s) and not against the whole world.
 
     <br><br>
 
@@ -12745,7 +12457,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER FOUNDATION COURSE According to the above provisions and fact, the property is not passed to Akansh i.e. buyer as no condition of Section 24 is satisfied. Hence, risk has not passed to buyer and the agreement is thereby avoided. Akansh is not liable to pay the price. The loss finally should be borne by Seller, Mr. Arvind.
+     FOUNDATION COURSE According to the above provisions and fact, the property is not passed to Akansh i.e. buyer as no condition of Section 24 is satisfied. Hence, risk has not passed to buyer and the agreement is thereby avoided. Akansh is not liable to pay the price. The loss finally should be borne by Seller, Mr. Arvind.
   `,
   },
   {
@@ -12768,7 +12480,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER FOUNDATION COURSE
+       FOUNDATION COURSE
     </p>
   `,
 
@@ -12826,10 +12538,6 @@ const descriptiveQuestions = [
         insolvent within five days of contract?
       </li>
     </ul>
-
-    <p>
-      The Indian Partnership Act, 1932
-    </p>
   `,
 
     solution_html: `
@@ -12860,7 +12568,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    REVISION TEST PAPER BUSINESS LAWS
+     BUSINESS LAWS
 
     <br><br>
 
@@ -12976,14 +12684,14 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER BUSINESS LAWS
+       BUSINESS LAWS
     </p>
   `,
 
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    According to Section 4 of the Indian Partnership Act, 1932, &quot;Partnership&quot; is the relation between persons who have agreed to share the profits of REVISION TEST PAPER FOUNDATION COURSE a business carried on by all or any of them acting for all. Therefore, for determining the existence of partnership, it must be proved:
+    According to Section 4 of the Indian Partnership Act, 1932, &quot;Partnership&quot; is the relation between persons who have agreed to share the profits of FOUNDATION COURSE a business carried on by all or any of them acting for all. Therefore, for determining the existence of partnership, it must be proved:
 
     <br><br>
 
@@ -13074,7 +12782,7 @@ const descriptiveQuestions = [
       <li>
         <strong>(a)</strong> if a partner derives any profit for himself from any
         transaction of the firm, or from the use of the property or business
-        connection of REVISION TEST PAPER BUSINESS LAWS the firm or the firm name,
+        connection of BUSINESS LAWS the firm or the firm name,
         he shall account for that profit and pay it to the firm;
       </li>
       <li>
@@ -13107,10 +12815,6 @@ const descriptiveQuestions = [
 
     <p>
       What are the rights of such a transferee?
-    </p>
-
-    <p>
-      The Limited Liability Partnership Act, 2008
     </p>
   `,
 
@@ -13164,7 +12868,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    REVISION TEST PAPER FOUNDATION COURSE By virtue of Section 31, no person can be introduced as a partner in a firm without the consent of all the partners. A partner cannot by transferring his own interest, make anybody else a partner in his place, unless the other partners agree to accept that person as a partner. At the same time, a partner is not debarred from transferring his interest. A partner’s interest in the partnership can be regarded as an existing interest and tangible property which can be assigned.
+     FOUNDATION COURSE By virtue of Section 31, no person can be introduced as a partner in a firm without the consent of all the partners. A partner cannot by transferring his own interest, make anybody else a partner in his place, unless the other partners agree to accept that person as a partner. At the same time, a partner is not debarred from transferring his interest. A partner’s interest in the partnership can be regarded as an existing interest and tangible property which can be assigned.
   `,
   },
   {
@@ -13184,10 +12888,6 @@ const descriptiveQuestions = [
       partnership or as a Limited Liability Partnership. As an advisor, enumerate
       the differences between the two forms of business highlighting the
       compliances &amp; other legal formalities.
-    </p>
-
-    <p>
-      The Companies Act, 2013
     </p>
   `,
 
@@ -13328,7 +13028,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    REVISION TEST PAPER BUSINESS LAWS but its existence continues forever.
+     BUSINESS LAWS but its existence continues forever.
 
     <br><br>
 
@@ -13505,7 +13205,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    REVISION TEST PAPER FOUNDATION COURSE statement of the registrar of firms.
+     FOUNDATION COURSE statement of the registrar of firms.
 
     <br><br>
 
@@ -13599,8 +13299,7 @@ const descriptiveQuestions = [
       customers of the company. After some time, he was fired from company. He set
       up his own business under proprietorship and undercut Sunmoon Timber Private
       Limited’s prices. On the legal advice from his legal consultant and to
-      refrain from the provisions of breach of contract, REVISION TEST PAPER
-      FOUNDATION COURSE he formed a new company under the name Seven Stars Timbers
+      refrain from the provisions of breach of contract, FOUNDATION COURSE he formed a new company under the name Seven Stars Timbers
       Private Limited. In this company, his wife and a friend of Mr. Dhruv were
       the sole shareholders and directors. They took over Dhruv’s business and
       continued it. Sunmoon Timber Private Limited filed a suit against Seven
@@ -13653,7 +13352,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    This case is governed by the ‘Doctrine of Ultra Vires’. According to this doctrine, any act done, or a contract made by the company which travels beyond the powers of the company conferred upon it by its Memorandum of Association is wholly void and inoperative in law and is REVISION TEST PAPER BUSINESS LAWS therefore not binding on the company. This is because the Memorandum of Association of the company is, in fact, its charter; it defines its constitution and the scope of the powers of the company.
+    This case is governed by the ‘Doctrine of Ultra Vires’. According to this doctrine, any act done, or a contract made by the company which travels beyond the powers of the company conferred upon it by its Memorandum of Association is wholly void and inoperative in law and is BUSINESS LAWS therefore not binding on the company. This is because the Memorandum of Association of the company is, in fact, its charter; it defines its constitution and the scope of the powers of the company.
 
     <br><br>
 
@@ -13695,10 +13394,6 @@ const descriptiveQuestions = [
       Analyze whether Mike LLC would be called a foreign company as per the
       provisions of the Companies Act, 2013? Also explain the meaning of foreign
       company.
-    </p>
-
-    <p>
-      The Negotiable Instruments Act, 1881
     </p>
   `,
 
@@ -13750,7 +13445,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    According to section 117 of the Negotiable Instruments Act, 1881, the compensation payable in case of dishonour of promissory note, bill of REVISION TEST PAPER FOUNDATION COURSE exchange or cheque, by any party liable to the holder or any endorsee, shall be determined by the following rules:
+    According to section 117 of the Negotiable Instruments Act, 1881, the compensation payable in case of dishonour of promissory note, bill of FOUNDATION COURSE exchange or cheque, by any party liable to the holder or any endorsee, shall be determined by the following rules:
 
     <br><br>
 
@@ -13801,7 +13496,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      REVISION TEST PAPER BUSINESS LAWS
+       BUSINESS LAWS
     </p>
   `,
 
@@ -13949,7 +13644,7 @@ const descriptiveQuestions = [
       </li>
       <li>
         <strong>(ii)</strong> Ministry of Home Affairs INDIAN REGULATORY FRAMEWORK 1
-        . 15
+. 15
       </li>
     </ul>
   `,
@@ -14076,7 +13771,7 @@ const descriptiveQuestions = [
 
     <strong>(i)</strong> It is an implied contract and A must pay for the services of the coolie detailed by him.<br><br>
 
-    Implied Contracts: Implied contracts come into existence by implication. Most often the implication is by law and or by action. Section 9 of the Act 2.46 BUSINESS LAWS contemplates such implied contracts when it lays down that in so far as such proposal or acceptance is made otherwise than in words, the promise is said to be implied.
+    Implied Contracts: Implied contracts come into existence by implication. Most often the implication is by law and or by action. Section 9 of the Act contemplates such implied contracts when it lays down that in so far as such proposal or acceptance is made otherwise than in words, the promise is said to be implied.
 
     <br><br>
 
@@ -14211,7 +13906,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN CONTRACT ACT, 1872 2 . 47
+    THE INDIAN CONTRACT ACT, 1872 2. 47
   `,
   },
   {
@@ -14236,10 +13931,6 @@ const descriptiveQuestions = [
     <p>
       Advise, with reference to provisions of the Indian Contract Act, 1872
       whether Mr. B can claim damages from Mr. A?
-    </p>
-
-    <p>
-      2.44 BUSINESS LAWS
     </p>
   `,
 
@@ -14343,7 +14034,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    2.48 BUSINESS LAWS Thus, offer can be revoked otherwise than by communication. The school&#x27;s action to cancel the admission of Vishal is valid.
+      Thus, offer can be revoked otherwise than by communication. The school&#x27;s action to cancel the admission of Vishal is valid.
   `,
   },
   {
@@ -14380,7 +14071,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      THE INDIAN CONTRACT ACT, 1872 2 . 45
+      THE INDIAN CONTRACT ACT, 1872 2. 45
     </p>
   `,
 
@@ -14429,9 +14120,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    <strong>(c)</strong> 2. (a) 3. (d) 4. (b) 5. (a) 6. (c)<br><br>
-
-    Answers to the Descriptive Questions 1. The law provides that a contract should be supported by consideration. So long as consideration exists, the Courts are not concerned to its adequacy, provided it is of some value. The adequacy of the consideration is for the parties to consider at the time of making the agreement, not for the Court when it is sought to be enforced (Bolton v. Modden). Consideration must however, be something to which the law attaches value though it need not be equivalent in value to the promise made.
+    The law provides that a contract should be supported by consideration. So long as consideration exists, the Courts are not concerned to its adequacy, provided it is of some value. The adequacy of the consideration is for the parties to consider at the time of making the agreement, not for the Court when it is sought to be enforced (Bolton v. Modden). Consideration must however, be something to which the law attaches value though it need not be equivalent in value to the promise made.
 
     <br><br>
 
@@ -14455,7 +14144,7 @@ const descriptiveQuestions = [
       amongst other details, that whosoever purchases the land is free to use 9
       acres as per his choice but the remaining 1 acre has to be allowed to be
       used by Mr. Chotelal, son of the seller for carrying out farming or other
-      activity of his choice. On 12th October, 2025 , Mr.
+      activity of his choice. On 12th October, 2025, Mr.
     </p>
 
     <p>
@@ -14536,7 +14225,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Therefore, taking into account the above provisions , Mr. A can claim 1.5 lakh from Mr. S.
+    Therefore, taking into account the above provisions, Mr. A can claim 1.5 lakh from Mr. S.
   `,
   },
   {
@@ -14821,7 +14510,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN CONTRACT ACT, 1872 2.101 A minor cannot become partner in a partnership firm. However, he may with the consent of all the partners, be admitted to the benefits of partnership (Section 30 of the Indian Partnership Act, 1932).
+      A minor cannot become partner in a partnership firm. However, he may with the consent of all the partners, be admitted to the benefits of partnership (Section 30 of the Indian Partnership Act, 1932).
 
     <br><br>
 
@@ -14903,10 +14592,6 @@ const descriptiveQuestions = [
       work at all. Now Suraj wants to rescind the contract. Decide giving reasons
       whether Suraj can rescind the contract?
     </p>
-
-    <p>
-      THE INDIAN CONTRACT ACT, 1872 2.99
-    </p>
   `,
 
     solution_html: `
@@ -14932,7 +14617,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    2.102 BUSINESS LAWS Accordingly, in the given case, Suraj could not rescind the contract, as his acceptance to the offer of Sohan to bear 40% of the cost of repairs impliedly amount to final acceptance of the sale.
+      Accordingly, in the given case, Suraj could not rescind the contract, as his acceptance to the offer of Sohan to bear 40% of the cost of repairs impliedly amount to final acceptance of the sale.
   `,
   },
   {
@@ -15048,7 +14733,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN CONTRACT ACT, 1872 2.103 a person sells the goodwill of a business and agrees with the buyer to refrain from carrying on a similar business, within specified local limits, so long as the buyer or his successor in interest carries on a like business therein, such an agreement is valid. The local limits within which the seller of the goodwill agrees not to carry on similar business must be reasonable.
+      a person sells the goodwill of a business and agrees with the buyer to refrain from carrying on a similar business, within specified local limits, so long as the buyer or his successor in interest carries on a like business therein, such an agreement is valid. The local limits within which the seller of the goodwill agrees not to carry on similar business must be reasonable.
 
     <br><br>
 
@@ -15141,10 +14826,6 @@ const descriptiveQuestions = [
       to Mr. Manoj. Decide whether Mr. Manoj can recover the amount promised by
       Mr. Vikas under the provisions of the Indian Contract Act, 1872?
     </p>
-
-    <p>
-      2.100 BUSINESS LAWS
-    </p>
   `,
 
     solution_html: `
@@ -15158,7 +14839,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    2.104 BUSINESS LAWS The given instance is a case of interference with the course of justice and results as opposed to public policy. This can also be called an agreement in restraint of legal proceedings. This agreement restricts one’s right to enforce his legal rights. Such an agreement has been expressly declared to be void under section 28 of the Indian Contract Act, 1872. Hence, Mr. Manoj in the given case cannot recover the amount of ₹ 10 lakh promised by Mr. Vikas because it is a void agreement and cannot be enforced by law.
+      The given instance is a case of interference with the course of justice and results as opposed to public policy. This can also be called an agreement in restraint of legal proceedings. This agreement restricts one’s right to enforce his legal rights. Such an agreement has been expressly declared to be void under section 28 of the Indian Contract Act, 1872. Hence, Mr. Manoj in the given case cannot recover the amount of ₹ 10 lakh promised by Mr. Vikas because it is a void agreement and cannot be enforced by law.
   `,
   },
   {
@@ -15298,9 +14979,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    <strong>(a)</strong> 2. (d) 3. (c) 4. (d) 5. (d) 6. (c) 7. (c) 8. (b) 9. (c) 10. (b) 11. (a) 12. (b) 2.130 BUSINESS LAWS<br><br>
-
-    Answer to the Descriptive Question 1. Section 42 of the Indian Contract Act, 1872 requires that when two or more persons have made a joint promise, then, unless a contrary intention appears from the contract, all such persons jointly must fulfill the promise. In the event of the death of any of them, his representative jointly with the survivors and in case of the death of all promisors, the representatives of all jointly must fulfill the promise.
+    Section 42 of the Indian Contract Act, 1872 requires that when two or more persons have made a joint promise, then, unless a contrary intention appears from the contract, all such persons jointly must fulfill the promise. In the event of the death of any of them, his representative jointly with the survivors and in case of the death of all promisors, the representatives of all jointly must fulfill the promise.
 
     <br><br>
 
@@ -15404,7 +15083,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    THE INDIAN CONTRACT ACT, 1872 2.131 received any advantage under such agreement or contract is bound to restore it, or to make compensation for it to the person from whom he received it.
+      received any advantage under such agreement or contract is bound to restore it, or to make compensation for it to the person from whom he received it.
 
     <br><br>
 
@@ -15425,7 +15104,7 @@ const descriptiveQuestions = [
     <p>
       Mr. JHUTH entered into an agreement with Mr. SUCH to purchase his (Mr.
       SUCH’s) motor car for ₹ 5,00,000/- within a period of three months. A
-      security amount of 2.128 BUSINESS LAWS ₹ 20,000/- was also paid by Mr. JHUTH
+      security amount of ₹ 20,000/- was also paid by Mr. JHUTH
       to Mr. SUCH in terms of the agreement. After completion of three months of
       entering into the agreement, Mr. SUCH tried to contact Mr. JHUTH to purchase
       the car in terms of the agreement. Even after lapse of another three month
@@ -15477,13 +15156,13 @@ const descriptiveQuestions = [
 
     question_html: `
     <p>
-      Mr. Murari owes payment of 3 bills to Mr. Girdhari as on 31st March, 2022 .
+      Mr. Murari owes payment of 3 bills to Mr. Girdhari as on 31st March, 2022.
     </p>
 
     <ul>
       <li>
-        <strong>(i)</strong> ₹ 12,120 which was due in May 2018 . (ii) ₹ 5,650 which
-        was due in August 2020 (iii) ₹ 9,680 which was due i n May 2021. Mr. Murari
+        <strong>(i)</strong> ₹ 12,120 which was due in May 2018. (ii) ₹ 5,650 which
+        was due in August 2020 (iii) ₹ 9,680 which was due in May 2021. Mr. Murari
         made payment on 1st April 2022 as below without any notice of how to
         appropriate them:
       </li>
@@ -15519,8 +15198,6 @@ const descriptiveQuestions = [
     Hence, Mr. Girdhari can appropriate the same against the debt of ₹ 12,120 which was due in 2016 and balance against ₹ 5650 which was due in August 2018.
 
     <br><br>
-
-    2.132 BUSINESS LAWS
   `,
   },
   {
@@ -15613,7 +15290,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      THE INDIAN CONTRACT ACT, 1872 2.129 made from its part, hence contract
+        made from its part, hence contract
       should not be cancelled. In this situation, whether Nitesh Gupta can avoid
       the contract under the Indian Contract Act, 1872?
     </p>
@@ -15714,7 +15391,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN CONTRACT ACT, 1872 2.133 In the present case, all the parties agreed that Horizon Infra Ltd. would replace Sunrise Constructions as the purchaser. Therefore, the original contract stood discharged and a new contract came into existence between Mr. Arvind and Horizon Infra Ltd.
+      In the present case, all the parties agreed that Horizon Infra Ltd. would replace Sunrise Constructions as the purchaser. Therefore, the original contract stood discharged and a new contract came into existence between Mr. Arvind and Horizon Infra Ltd.
 
     <br><br>
 
@@ -15787,9 +15464,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    <strong>(d)</strong> 2. (c) 3. (d) 4. (c) 5. (c) 6. (d) 7. (b) 8. (d) 9. (c) 10. (d)<br><br>
-
-    Answer of Descriptive Questions 1. An anticipatory breach of contract is a breach of contract occurring before the time fixed for performance has arrived. When the promisor refuses altogether to perform his promise and signifies his unwillingness even before the time for performance has arrived, it is called Anticipatory Breach. The law in this regard has very well summed up in Frost v. Knight and Hochster v. DelaTour:
+    An anticipatory breach of contract is a breach of contract occurring before the time fixed for performance has arrived. When the promisor refuses altogether to perform his promise and signifies his unwillingness even before the time for performance has arrived, it is called Anticipatory Breach. The law in this regard has very well summed up in Frost v. Knight and Hochster v. DelaTour:
 
     <br><br>
 
@@ -15797,7 +15472,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    (1) To either treat the contract as “rescinded and sue the other party for damages from breach of contract immediately without waiting until the due date of performance; or 2.148 BUSINESS LAWS (2) He may elect not to rescind but to treat the contract as still operative, and wait for the time of performance and then hold the other party responsible for the consequences of non-performance. But in this case, he will keep the contract alive for the benefit of the other party as well as his own, and the guilty party, if he so decides on re-consideration, may still perform his part of the contract and can also take advantage of any supervening impossibility which may have the effect of discharging the contract.
+    (1) To either treat the contract as “rescinded and sue the other party for damages from breach of contract immediately without waiting until the due date of performance; or (2) He may elect not to rescind but to treat the contract as still operative, and wait for the time of performance and then hold the other party responsible for the consequences of non-performance. But in this case, he will keep the contract alive for the benefit of the other party as well as his own, and the guilty party, if he so decides on re-consideration, may still perform his part of the contract and can also take advantage of any supervening impossibility which may have the effect of discharging the contract.
   `,
   },
   {
@@ -15881,7 +15556,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN CONTRACT ACT, 1872 2.149 But such compensation is not to be given for any remote and indirect loss or damage sustained by reason of the breach.
+      But such compensation is not to be given for any remote and indirect loss or damage sustained by reason of the breach.
 
     <br><br>
 
@@ -15919,7 +15594,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Section 73 of the Indian Contract Act, 1872 provides for consequences of breach of contract. According to it, when a contract has been broken, the part y who suffers by such breach is entitled to receive from the party who has broken the contract, compensation for any loss or damage caused to him there by which naturally arose in the usual course of things from such breach or which the parties kne w when t hey made th e contract, to be likely to result from the breach of it. Such compensation is not given for any remote and indirect loss or damage sustained by reason of the breach. It is further provided in the explanatio n to the secti on that i n estimating th e loss or damage from a breach of contract, the means which existed of remedying the inconvenience caused by the n on - performance of the contract must be taken into accou nt.
+    Section 73 of the Indian Contract Act, 1872 provides for consequences of breach of contract. According to it, when a contract has been broken, the part y who suffers by such breach is entitled to receive from the party who has broken the contract, compensation for any loss or damage caused to him there by which naturally arose in the usual course of things from such breach or which the parties kne w when t hey made the contract, to be likely to result from the breach of it. Such compensation is not given for any remote and indirect loss or damage sustained by reason of the breach. It is further provided in the explanatio n to the secti on that in estimating the loss or damage from a breach of contract, the means which existed of remedying the inconvenience caused by the n on - performance of the contract must be taken into accou nt.
 
     <br><br>
 
@@ -15962,10 +15637,6 @@ const descriptiveQuestions = [
       executed. Discuss the legal position with reference to the provisions of the
       Indian Contract Act, 1872.
     </p>
-
-    <p>
-      THE INDIAN CONTRACT ACT, 1872 2.147
-    </p>
   `,
 
     solution_html: `
@@ -15983,7 +15654,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    2.150 BUSINESS LAWS The object of allowing a claim on quantum meruit is to recompensate the party or person for value of work which he has done.
+      The object of allowing a claim on quantum meruit is to recompensate the party or person for value of work which he has done.
 
     <br><br>
 
@@ -16184,7 +15855,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      THE INDIAN CONTRACT ACT, 1872 2.165 ₹ 50,000 and argued that he has paid
+        ₹ 50,000 and argued that he has paid
       bill voluntarily because of his own interest. Decide with reference to
       provisions of the Indian Contract Act, 1872 whether Mr. M is entitled to be
       reimbursed by Mr. L?
@@ -16210,7 +15881,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN CONTRACT ACT, 1872 2.167 In the present case, D was lawfully bound to pay rent. P was interested in making the payment to D’s landlord as his carriage was seized by him. Hence being an interested party P made the payment and can recover the same from D.
+      In the present case, D was lawfully bound to pay rent. P was interested in making the payment to D’s landlord as his carriage was seized by him. Hence being an interested party P made the payment and can recover the same from D.
 
     <br><br>
 
@@ -16325,7 +15996,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    M is ₹ 15 Lakhs and this amount can be recovered from Mr. Y’s parents’ jewellery amounting to ₹ 4 Lakhs and rest from the house of Y’s Parents. (Assumption: Y has inherited the house property on the death of his parents) 2.168 BUSINESS LAWS
+    M is ₹ 15 Lakhs and this amount can be recovered from Mr. Y’s parents’ jewellery amounting to ₹ 4 Lakhs and rest from the house of Y’s Parents. (Assumption: Y has inherited the house property on the death of his parents)  
 
     <br><br>
 
@@ -16426,10 +16097,6 @@ const descriptiveQuestions = [
       Examine whether the contention of Fresh Foods Pvt. Ltd. is correct under the
       Indian Contract Act, 1872.
     </p>
-
-    <p>
-      2.166 BUSINESS LAWS
-    </p>
   `,
 
     solution_html: `
@@ -16512,10 +16179,6 @@ const descriptiveQuestions = [
       Define contract of indemnity and contract of guarantee and state the
       conditions when guarantee is considered invalid?
     </p>
-
-    <p>
-      2.188 BUSINESS LAWS
-    </p>
   `,
 
     solution_html: `
@@ -16549,8 +16212,6 @@ const descriptiveQuestions = [
     </ul>
 
     <br>
-
-    THE INDIAN CONTRACT ACT, 1872 2.191
   `,
   },
   {
@@ -16686,7 +16347,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    2.192 BUSINESS LAWS Hence, Mr. Pawan, will be liable as a surety for the act of Mr. Chetan before the change in the terms of the contract i.e., during the first six months. Variation in the terms of the contract (as to the reduction of salary) without consent of Mr. Pawan, will discharge Mr. Pawan from all the liabilities towards the act of the Mr. Chetan after such variation.
+      Hence, Mr. Pawan, will be liable as a surety for the act of Mr. Chetan before the change in the terms of the contract i.e., during the first six months. Variation in the terms of the contract (as to the reduction of salary) without consent of Mr. Pawan, will discharge Mr. Pawan from all the liabilities towards the act of the Mr. Chetan after such variation.
   `,
   },
   {
@@ -16773,7 +16434,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      THE INDIAN CONTRACT ACT, 1872 2.189 credit supply. What would be your answer
+        credit supply. What would be your answer
       in case Ranjan makes default in paying back Sharma for the goods already
       supplied on credit i.e. ₹ 40,000?
     </p>
@@ -16825,8 +16486,6 @@ const descriptiveQuestions = [
     In the instant case, C advances to B, ₹ 2,00,000 rupees on the guarantee of A. C has also taken a further security for ₹ 2,00,000 by mortgage of B’s furniture without knowledge of A. C cancels the mortgage. B becomes insolvent, and C sues A on his guarantee. A is discharged from liability to the amount of the value of the furniture i.e. ₹ 80,000 and will remain liable for balance ₹ 1,20,000.
 
     <br><br>
-
-    THE INDIAN CONTRACT ACT, 1872 2.193
   `,
   },
   {
@@ -16943,10 +16602,6 @@ const descriptiveQuestions = [
         6,00,000 instead of ₹ 4,00,000?
       </li>
     </ul>
-
-    <p>
-      2.190 BUSINESS LAWS
-    </p>
   `,
 
     solution_html: `
@@ -16960,7 +16615,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    2.194 BUSINESS LAWS In the instant case,
+      In the instant case,
 
     <br><br>
 
@@ -17040,10 +16695,6 @@ const descriptiveQuestions = [
     <p>
       Give differences between Bailment and Pledge.
     </p>
-
-    <p>
-      2.216 BUSINESS LAWS
-    </p>
   `,
 
     solution_html: `
@@ -17061,7 +16712,7 @@ const descriptiveQuestions = [
 
     <strong>(b)</strong> As to right of sale: The pledgee enjoys the right to sell only on default by the pledgor to repay the debt or perform his promise, that too only after giving due notice. In bailment the bailee, generally, cannot sell the goods. He can<br><br>
 
-    THE INDIAN CONTRACT ACT, 1872 2.219 either retain or sue for non- payment of dues.
+      either retain or sue for non- payment of dues.
 
     <br><br>
 
@@ -17218,7 +16869,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    M shall have to bear the loss since he failed to return the umbrella within the stipulated time and Section 161 clearly says that where a bailee fails to return the goods within the agreed time, he shall be responsible to the bailor for any loss, 2.220 BUSINESS LAWS destruction or deterioration of the goods from that time notwithstanding the exercise of reasonable care on his part.
+    M shall have to bear the loss since he failed to return the umbrella within the stipulated time and Section 161 clearly says that where a bailee fails to return the goods within the agreed time, he shall be responsible to the bailor for any loss, destruction or deterioration of the goods from that time notwithstanding the exercise of reasonable care on his part.
   `,
   },
   {
@@ -17349,7 +17000,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      THE INDIAN CONTRACT ACT, 1872 2.217 hand over the goods to his neighbour Mr.
+        hand over the goods to his neighbour Mr.
       Shah. Mrs. Shah was unaware of the fact that the Mamra Badam did not belong
       to them, mixed the Mamra Badam with California Almond.
     </p>
@@ -17375,7 +17026,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN CONTRACT ACT, 1872 2.221 It is the duty of bailee to return, or deliver according to the bailor&#x27;s directions, the goods bailed without demand, as soon as the time for which they were bailed, has expired, or the purpose for which they were bailed has been accomplished. [Section 160] If, by the default of the bailee, the goods are not returned, delivered or tendered at the proper time, he is responsible to the bailor for any loss, destruction or deterioration of the goods from that time. [Section 161] Conclusion: In the given question, Mrs. Shah mixed Mamra Badam with California Almond bailed by Mr. PK and then packed without information and delivered to Mr.
+      It is the duty of bailee to return, or deliver according to the bailor&#x27;s directions, the goods bailed without demand, as soon as the time for which they were bailed, has expired, or the purpose for which they were bailed has been accomplished. [Section 160] If, by the default of the bailee, the goods are not returned, delivered or tendered at the proper time, he is responsible to the bailor for any loss, destruction or deterioration of the goods from that time. [Section 161] Conclusion: In the given question, Mrs. Shah mixed Mamra Badam with California Almond bailed by Mr. PK and then packed without information and delivered to Mr.
 
     <br><br>
 
@@ -17464,8 +17115,6 @@ const descriptiveQuestions = [
     </ul>
 
     <br>
-
-    2.222 BUSINESS LAWS
   `,
   },
   {
@@ -17540,10 +17189,6 @@ const descriptiveQuestions = [
       Subsequently, Mr. Vivek rescinded the contract and demanded return of the
       necklace from National Finance Ltd. Examine the legal position.
     </p>
-
-    <p>
-      2.218 BUSINESS LAWS
-    </p>
   `,
 
     solution_html: `
@@ -17573,7 +17218,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       A appoints M, a minor, as his agent to sell his watch for cash at a price
-      not less than ₹ 7,000. M sells it to D for ₹ 3,500 . Is the sale valid?
+      not less than ₹ 7,000. M sells it to D for ₹ 3,500. Is the sale valid?
       Explain the legal position of M and D, referring to the provisions of the
       Indian Contract Act, 1872.
     </p>
@@ -17586,7 +17231,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN CONTRACT ACT, 1872 2.251 not competent to contract is appointed as an agent, the principal is liable to the third party for the acts of the agent. Thus, in the given case, D gets a good title to the watch. M is not liable to A for his negligence in the performance of his duties.
+      not competent to contract is appointed as an agent, the principal is liable to the third party for the acts of the agent. Thus, in the given case, D gets a good title to the watch. M is not liable to A for his negligence in the performance of his duties.
   `,
   },
   {
@@ -17717,7 +17362,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    2.252 BUSINESS LAWS In case of proper appointment of a sub-agent, by virtue of Section 192 of the Indian Contract Act, 1872 the principal is bound by and is held responsible for the acts of the sub-agent. Their relationship is treated to be as if the sub-agent is appointed by the principal himself.
+      In case of proper appointment of a sub-agent, by virtue of Section 192 of the Indian Contract Act, 1872 the principal is bound by and is held responsible for the acts of the sub-agent. Their relationship is treated to be as if the sub-agent is appointed by the principal himself.
 
     <br><br>
 
@@ -17813,7 +17458,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN CONTRACT ACT, 1872 2.253 Since, none of the above criteria is being fulfilled; Nalli would be successful in recovering its money.
+      Since, none of the above criteria is being fulfilled; Nalli would be successful in recovering its money.
   `,
   },
   {
@@ -17871,9 +17516,7 @@ const descriptiveQuestions = [
       the provisions of the Indian Contract Act, 1872:
     </p>
 
-    <p>
-      2.250 BUSINESS LAWS
-    </p>
+    
 
     <ul>
       <li>
@@ -17919,8 +17562,6 @@ const descriptiveQuestions = [
     Thus, when A revokes the authority of B (agent), it results in termination of authority of sub-agent appointed by B i.e. C (sub- agent).
 
     <br><br>
-
-    2.254 BUSINESS LAWS
   `,
   },
   {
@@ -17985,7 +17626,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN CONTRACT ACT, 1872 2.255 Case Scenarios for Practice 1. Seventeen-year- old Keshav represented himself as 19 years of age while purchasing a premium smartwatch worth ₹ 60,000 on credit from TechZone. During the same week, he obtained medicines worth ₹ 8,000 on credit from a pharmacy for treatment of a serious illness. On attaining recovery, Keshav refused to pay both amounts, pleading minority. On the basis of above facts and taking into account the applicable provisions of the Indian Contract Act, 1872, answer the following Multiple-Choice Questions:
+      Case Scenarios for Practice 1. Seventeen-year- old Keshav represented himself as 19 years of age while purchasing a premium smartwatch worth ₹ 60,000 on credit from TechZone. During the same week, he obtained medicines worth ₹ 8,000 on credit from a pharmacy for treatment of a serious illness. On attaining recovery, Keshav refused to pay both amounts, pleading minority. On the basis of above facts and taking into account the applicable provisions of the Indian Contract Act, 1872, answer the following Multiple-Choice Questions:
 
     <br><br>
 
@@ -18059,10 +17700,6 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <br>
-
-    2.256 BUSINESS LAWS
-
     <br><br>
 
     Answers to Multiple Choice Questions Question Correct Reasoning No Option 1.1 (c) A minor&#x27;s agreement is void ab initio, and misrepresentation of age does not make the agreement enforceable (Section 11) 1.2 (b) A supplier of necessaries is entitled to reimbursement from the minor&#x27;s property (Section 68) 1.3 (c) A minor&#x27;s agreement is void ab initio and cannot be ratified on attaining majority. A subsequent promise founded solely on such a void agreement is not enforceable. However, this does not affect the supplier&#x27;s right under Section 68 for necessaries, which is not applicable to the smartwatch (Section 11).
@@ -18102,10 +17739,6 @@ const descriptiveQuestions = [
     <br><br>
 
     <strong>(a)</strong> Not entitled to recover the amount.<br><br>
-
-    THE INDIAN CONTRACT ACT, 1872 2.257
-
-    <br><br>
 
     <ul>
       <li>
@@ -18152,7 +17785,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    3. Mr. Aarav purchased a pre-owned SUV from Elite Motors Pvt. Ltd. for ₹12 lakh after the dealer represented that the vehicle had never met with an accident, had its original engine and had run only 18,000 kilometres . After the purchase, Aarav discovered that the vehicle had previously suffered a major accident, the engine had been replaced and the odometer had been tampered with. It was further found that the dealer was aware of these facts but deliberately concealed them to induce the sale. On the basis of above facts and taking into account the applicable provisions of the Indian Contract Act, 1872, answer the following Multiple-Choice Questions:
+    3. Mr. Aarav purchased a pre-owned SUV from Elite Motors Pvt. Ltd. for ₹12 lakh after the dealer represented that the vehicle had never met with an accident, had its original engine and had run only 18,000 kilometres. After the purchase, Aarav discovered that the vehicle had previously suffered a major accident, the engine had been replaced and the odometer had been tampered with. It was further found that the dealer was aware of these facts but deliberately concealed them to induce the sale. On the basis of above facts and taking into account the applicable provisions of the Indian Contract Act, 1872, answer the following Multiple-Choice Questions:
 
     <br><br>
 
@@ -18161,10 +17794,6 @@ const descriptiveQuestions = [
     <br><br>
 
     <strong>(a)</strong> Misrepresentation, since the statements related to the quality of the vehicle.<br><br>
-
-    2.258 BUSINESS LAWS
-
-    <br><br>
 
     <ul>
       <li>
@@ -18265,7 +17894,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    In the given case, the new TV set is agreed to be sold for ₹ 30,000 and the price is payable partly in exchange of old TV set and partly in cash of ₹ 20,000. So, in this case, it is a valid contract of sale under the Sale of Goods Act , 1930.
+    In the given case, the new TV set is agreed to be sold for ₹ 30,000 and the price is payable partly in exchange of old TV set and partly in cash of ₹ 20,000. So, in this case, it is a valid contract of sale under the Sale of Goods Act, 1930.
   `,
   },
   {
@@ -18637,9 +18266,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    <strong>(c)</strong> 2. (c) 3. (d) 4. (d) 5. (c) 6. (c) 7. (b) 8. (a) 9. (b) 10. (a) 11. (a) 12. (b) 13. (b)<br><br>
-
-    Answer to Descriptive Questions 1. (i) Duty of the buyer according to the doctrine of “Caveat Emptor”: In case of sale of goods, the doctrine ‘Caveat Emptor’ means ‘let the buyer beware’. When sellers display their goods in the open market, it is for the buyers to make a proper selection or choice of the goods. If the goods turn out to be defective he cannot hold the seller liable. The seller is in no way responsible for the bad selection of the buyer. The seller is not bound to disclose the defects in the goods which he is selling.
+    (i) Duty of the buyer according to the doctrine of “Caveat Emptor”: In case of sale of goods, the doctrine ‘Caveat Emptor’ means ‘let the buyer beware’. When sellers display their goods in the open market, it is for the buyers to make a proper selection or choice of the goods. If the goods turn out to be defective he cannot hold the seller liable. The seller is in no way responsible for the bad selection of the buyer. The seller is not bound to disclose the defects in the goods which he is selling.
   `,
   },
   {
@@ -18708,7 +18335,7 @@ const descriptiveQuestions = [
     <p>
       Mrs. G bought a tweed coat from P. When she used the coat she got rashes on
       her skin as her skin was abnormally sensitive. But she did not make this
-      fact known to the seller i.e. P. Mrs. G filled a case against the seller to
+      fact known to the seller i.e. P. Mrs. G filed a case against the seller to
       recover damages. Can she recover damages under the Sale of Goods Act, 1930?
     </p>
   `,
@@ -18716,7 +18343,15 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Goods of Merchantable Quality
+    <strong>Statutory Provision:</strong> Under <strong>Section 16(1)</strong> of the Sale of Goods Act, 1930 (exception to the doctrine of <em>Caveat Emptor</em>), there is an implied condition as to quality or fitness for a particular purpose only where the buyer makes known to the seller the particular purpose for which the goods are required, relies on the seller's skill or judgment, and the goods are of a description which it is in the course of the seller's business to supply. However, this implied condition does <strong>not</strong> protect a buyer who suffers injury due to an abnormal or undisclosed personal condition (<em>Griffiths v. Peter Conway Ltd.</em>).
+
+    <br><br>
+
+    <strong>Facts &amp; Analysis:</strong> Mrs. G bought a tweed coat from P without disclosing that her skin was abnormally sensitive. The tweed coat was fit for a normal person and of merchantable quality for ordinary wear. The rash occurred solely because of her undisclosed skin sensitivity.
+
+    <br><br>
+
+    <strong>Conclusion:</strong> <strong>No.</strong> Mrs. G cannot recover damages from P under the Sale of Goods Act, 1930, because she failed to make known her abnormally sensitive skin condition to the seller.
   `,
   },
   {
@@ -18746,7 +18381,15 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Sale by sample
+    <strong>Statutory Provision:</strong> Under <strong>Section 17</strong> of the Sale of Goods Act, 1930 (Sale by Sample), there is an implied condition that the bulk shall correspond with the sample in quality. Normally, breach of a condition entitles the buyer to repudiate the contract and reject the goods. However, under <strong>Section 13(2)</strong>, where a buyer has accepted the goods (or part thereof, such as by reselling them to a sub-buyer), the breach of a condition can only be treated as a <strong>breach of warranty</strong> and not as a ground for rejecting the goods.
+
+    <br><br>
+
+    <strong>Facts &amp; Analysis:</strong> D rightly rejected the goods supplied by C because they did not correspond with the sample. However, both <strong>B</strong> (by reselling to C) and <strong>C</strong> (by reselling to D) had already accepted the goods and transferred them onward. Therefore, neither B nor C can now reject the goods or repudiate their respective contracts with A and B.
+
+    <br><br>
+
+    <strong>Conclusion:</strong> B and C must treat the breach of condition as a <strong>breach of warranty</strong>. Accordingly, <strong>C can recover damages from B</strong>, and <strong>B can recover damages from A</strong>, but neither can cancel the contract or force rejection back up the chain.
   `,
   },
   {
@@ -18795,7 +18438,7 @@ const descriptiveQuestions = [
       He immediately informed Mr. P about the delivery of wrong machine. Mr. P
       refused to exchange the same, saying that the contract was complete after
       the delivery of washing machine and payment of price. With reference to the
-      provisions of Sale of G oods Act,1930 discuss whether Mr. P is right in
+      provisions of Sale of Goods Act,1930 discuss whether Mr. P is right in
       refusing to exchange the washing machine?
     </p>
   `,
@@ -18803,7 +18446,15 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Trade usage
+    <strong>Statutory Provision:</strong> Under <strong>Section 16(1)</strong> of the Sale of Goods Act, 1930 (implied condition as to quality or fitness), where the buyer, expressly or by implication, makes known to the seller the particular purpose for which the goods are required, so as to show that the buyer relies on the seller's skill or judgment, and the goods are of a description which it is in the course of the seller's business to supply, there is an implied condition that the goods shall be reasonably fit for that purpose.
+
+    <br><br>
+
+    <strong>Facts &amp; Analysis:</strong> Mr. Q specifically asked Mr. P for a washing machine suitable for washing woollen clothes and relied on P's recommendation in selecting and paying for the machine. On delivery, the machine was found unfit for washing woollen clothes. Thus, there was a breach of the implied condition as to fitness for the particular purpose disclosed by the buyer.
+
+    <br><br>
+
+    <strong>Conclusion:</strong> <strong>No, Mr. P is not right</strong> in refusing to exchange the washing machine. Mr. Q is entitled to repudiate the contract and either obtain a replacement machine suitable for washing woollen clothes or claim a refund of the price paid.
   `,
   },
   {
@@ -18902,7 +18553,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    4. According to Section 16(1) of Sales of Goods Act, 1930, normally in a contract of sale there is no implied condition or warranty as to quality or fitness for any particular purpose of goods supplied. The general rule is that of “Caveat Emptor” that is “ let the buyer beware” . But where the buyer expressly or impliedly makes known to the seller the particular purpose for which the goods are required and also relies on the seller’s skill and judgement and that this is the business of the seller to sell such goods in the ordinary course of his business, the buyer can make the seller responsible.
+    4. According to Section 16(1) of Sales of Goods Act, 1930, normally in a contract of sale there is no implied condition or warranty as to quality or fitness for any particular purpose of goods supplied. The general rule is that of “Caveat Emptor” that is “ let the buyer beware”. But where the buyer expressly or impliedly makes known to the seller the particular purpose for which the goods are required and also relies on the seller’s skill and judgement and that this is the business of the seller to sell such goods in the ordinary course of his business, the buyer can make the seller responsible.
 
     <br><br>
 
@@ -18918,7 +18569,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    3. 48 BUSINESS LAWS 7. According to Section 15 of the Sale of G oods Act, 1930, whenever the goods are sold as per sample as well as by description, the implied condition is that the goods must correspond to both sample as well as description. Further under Sale of Goods Act, 1930 when the buyer makes known to the seller the particular purpose for which the goods are required and he relies on his judgment and skill of the seller, it is the duty of the seller to supply such goods which are fit for that purpose. Mr. Q has informed to Mr. P that he wanted the washing machine for washing woollen clothes. However, the machine which was delivered by Mr. P was unfit for the purpose for which Mr. Q wanted the machine. Therefore, Mr. Q can either repudiate the contract or claim the refund of the price paid by him.
+    3. 48 BUSINESS LAWS 7. According to Section 15 of the Sale of Goods Act, 1930, whenever the goods are sold as per sample as well as by description, the implied condition is that the goods must correspond to both sample as well as description. Further under Sale of Goods Act, 1930 when the buyer makes known to the seller the particular purpose for which the goods are required and he relies on his judgment and skill of the seller, it is the duty of the seller to supply such goods which are fit for that purpose. Mr. Q has informed to Mr. P that he wanted the washing machine for washing woollen clothes. However, the machine which was delivered by Mr. P was unfit for the purpose for which Mr. Q wanted the machine. Therefore, Mr. Q can either repudiate the contract or claim the refund of the price paid by him.
 
     <br><br>
 
@@ -19046,7 +18697,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Exceptions to the Rule Nemo dat Quod Non Habet : The term means, “none can give or transfer goods what he does not himself own”. Exceptions to the rule and the cases in which the Rule does not apply under the provisions of the Sale of Goods Act, 1930 are enumerated below:
+    Exceptions to the Rule Nemo dat Quod Non Habet: The term means, “none can give or transfer goods what he does not himself own”. Exceptions to the rule and the cases in which the Rule does not apply under the provisions of the Sale of Goods Act, 1930 are enumerated below:
 
     <br><br>
 
@@ -19116,7 +18767,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    [Section 30(1)] 3.72 BUSINESS LAWS
+    [Section 30(1)]  
 
     <br><br>
 
@@ -19284,8 +18935,7 @@ const descriptiveQuestions = [
     <ul>
       <li>
         <strong>(a)</strong> when the buyer signifies his approval or acceptance to
-        the seller or does any other act adopting the transaction; 3.74 BUSINESS
-        LAWS
+        the seller or does any other act adopting the transaction;  
       </li>
       <li>
         <strong>(b)</strong> if he does not signify his approval or acceptance to
@@ -19341,10 +18991,6 @@ const descriptiveQuestions = [
     <p>
       Decide in the light of provisions of Sales of Goods Act 1930, whether the
       sale between B and X is valid or not?
-    </p>
-
-    <p>
-      3.70 BUSINESS LAWS
     </p>
   `,
 
@@ -19519,7 +19165,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    3.76 BUSINESS LAWS The suit filed by A for the recovery of price from B is invalid and he cannot recover the price from B. [Section 24].
+      The suit filed by A for the recovery of price from B is invalid and he cannot recover the price from B. [Section 24].
 
     <br><br>
 
@@ -19734,10 +19380,6 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    3.98 BUSINESS LAWS
-
-    <br><br>
-
     <ul>
       <li>
         <strong>(i)</strong> Suit for price (Section 55): In the mentioned contract
@@ -19855,7 +19497,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    THE SALE OF GOODS ACT, 1930 3.99 This problem is based on above provisions. Hence, Suraj will succeed against Sohan for recovery of the remaining amount. Apart from this, Suraj is also entitled to:- (1) Interest on the remaining amount (2) Interest during the pendency of the suit.
+      This problem is based on above provisions. Hence, Suraj will succeed against Sohan for recovery of the remaining amount. Apart from this, Suraj is also entitled to:- (1) Interest on the remaining amount (2) Interest during the pendency of the suit.
 
     <br><br>
 
@@ -19915,7 +19557,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      3.96 BUSINESS LAWS Referring to the provisions of Sale of Goods Act, 1930,
+        Referring to the provisions of Sale of Goods Act, 1930,
       decide whether the Railway Authorities can stop the goods in transit as
       instructed by the seller?
     </p>
@@ -19928,7 +19570,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    This right can be exercised by an unpaid seller when he has lost his right of lien over the goods because the goods are delivered to a carrier for the purpose of taking the goods to the buyer. This right is available to the unpaid seller only when the buyer has become insolvent. The conditions necessary for exercising this right are:- 1 The buyer has not paid the total price to the seller 2 The seller has delivered the goods to a carrier thereby losing his right of lien 3 The buyer has become insolvent 4 The goods have not reached the buyer, they are in the course of transit. (Section 50, 51 and 52) 3.100 BUSINESS LAWS In the given case A, who is an agent of the buyer, had obtained the goods from the railway authorities and loaded the goods on his truck. After this the railway authorities received a notice from the seller B to stop the goods as the buyer had become insolvent.
+    This right can be exercised by an unpaid seller when he has lost his right of lien over the goods because the goods are delivered to a carrier for the purpose of taking the goods to the buyer. This right is available to the unpaid seller only when the buyer has become insolvent. The conditions necessary for exercising this right are:- 1 The buyer has not paid the total price to the seller 2 The seller has delivered the goods to a carrier thereby losing his right of lien 3 The buyer has become insolvent 4 The goods have not reached the buyer, they are in the course of transit. (Section 50, 51 and 52) In the given case A, who is an agent of the buyer, had obtained the goods from the railway authorities and loaded the goods on his truck. After this the railway authorities received a notice from the seller B to stop the goods as the buyer had become insolvent.
 
     <br><br>
 
@@ -20039,7 +19681,7 @@ const descriptiveQuestions = [
       An auction sale of certain goods was held on 7th March 2025 by the fall of
       hammer in favour of the highest bidder X. The payment of auction price was
       made on 8th March 2025 followed by the delivery of goods on 10th March 2025
-      . Based upon the provisions of the Sale of Goods Act, 1930, decide when the
+. Based upon the provisions of the Sale of Goods Act, 1930, decide when the
       auction sale is complete.
     </p>
   `,
@@ -20054,8 +19696,6 @@ const descriptiveQuestions = [
     In the given question, the auction sale is complete on 7th March, 2025.
 
     <br><br>
-
-    THE SALE OF GOODS ACT, 1930 3.101
   `,
   },
   {
@@ -20150,16 +19790,12 @@ const descriptiveQuestions = [
       suddenly stops before the auctioneer can utter any words. It is notified to
       everyone that there has been an unexpected rise in the market price for that
       particular sculpture, and therefore, it will not be sold on that particular
-      day . L contends that the auctioneer is bound to sell the sculpture to him
+      day. L contends that the auctioneer is bound to sell the sculpture to him
       at the price he bid because once he bid at the highest price in the auction
       and the hammer fell, the auction sale was completed and therefore, the
       auctioneer is under a contractual obligation to sell the sculpture. The
       auctioneer disagrees. Discuss the validity of L&#x27;s claim in reference to
       the provisions of the Sale of Goods Act, 1930.
-    </p>
-
-    <p>
-      THE SALE OF GOODS ACT, 1930 3.97
     </p>
   `,
 
@@ -20186,7 +19822,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    3.102 BUSINESS LAWS Case Scenarios for Practice 1. Prime Electronics agreed to sell 200 laptops to Tech Solutions at ₹50,000 per laptop.
+      Case Scenarios for Practice 1. Prime Electronics agreed to sell 200 laptops to Tech Solutions at ₹50,000 per laptop.
 
     <br><br>
 
@@ -20248,10 +19884,6 @@ const descriptiveQuestions = [
         <strong>(d)</strong> The fire occurred.
       </li>
     </ul>
-
-    <br>
-
-    THE SALE OF GOODS ACT, 1930 3.103
 
     <br><br>
 
@@ -20315,7 +19947,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    3.104 BUSINESS LAWS 2.3 Which of the following statements correctly distinguishes a sale by sample from a sale by description?
+      2.3 Which of the following statements correctly distinguishes a sale by sample from a sale by description?
 
     <br><br>
 
@@ -20361,7 +19993,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE SALE OF GOODS ACT, 1930 3.105 Multiple Choice Questions 3.1 Who is entitled to the ownership of the luxury watch?
+      Multiple Choice Questions 3.1 Who is entitled to the ownership of the luxury watch?
 
     <br><br>
 
@@ -20587,7 +20219,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN PARTNERSHIP ACT, 1932 4 . 25 they choose. But an agreement to share losses is not an essential requirement.
+    THE INDIAN PARTNERSHIP ACT, 1932 4. 25 they choose. But an agreement to share losses is not an essential requirement.
 
     <br><br>
 
@@ -20738,7 +20370,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      THE INDIAN PARTNERSHIP ACT, 1932 4 . 23
+      THE INDIAN PARTNERSHIP ACT, 1932 4. 23
     </p>
   `,
 
@@ -20767,7 +20399,7 @@ const descriptiveQuestions = [
 
     <strong>(a)</strong> There was an agreement between all the partners concerned;<br><br>
 
-    THE INDIAN PARTNERSHIP ACT, 1932 4 . 27
+    THE INDIAN PARTNERSHIP ACT, 1932 4. 27
 
     <br><br>
 
@@ -20965,7 +20597,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN PARTNERSHIP ACT, 1932 4 . 59 Rights:
+    THE INDIAN PARTNERSHIP ACT, 1932 4. 59 Rights:
 
     <br><br>
 
@@ -21008,7 +20640,7 @@ const descriptiveQuestions = [
       M/s XYZ &amp; Associates, a partnership firm with X, Y, Z as senior partners
       were engaged in the business of carpet manufacturing and exporting to
       foreign countries. On 25th August, 2024, they inducted Mr. G, an expert in
-      the field of carpet manufacturing as their partner. On 10th January 2026 ,
+      the field of carpet manufacturing as their partner. On 10th January 2026,
       Mr. G was blamed for unauthorized activities and thus expelled from the
       partnership by united approval of rest of the partners.
     </p>
@@ -21207,7 +20839,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    THE INDIAN PARTNERSHIP ACT, 1932 4 . 61
+    THE INDIAN PARTNERSHIP ACT, 1932 4. 61
   `,
   },
   {
@@ -21275,7 +20907,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      THE INDIAN PARTNERSHIP ACT, 1932 4 . 57 partners, P &amp; Q decided to leave
+      THE INDIAN PARTNERSHIP ACT, 1932 4. 57 partners, P &amp; Q decided to leave
       the partnership firm and started competitive business on 31st July, 2023, in
       the name of M/S PQ &amp; Co. Meanwhile, R &amp; S have continued using the
       property in the name of M/S PQRS &amp; Co. in which P &amp; Q also has a
@@ -21436,7 +21068,7 @@ const descriptiveQuestions = [
 
     <strong>(i)</strong> Liability of D: As per section 31 of the Indian Partnership Act, 1932, the liabilities of the new partner ordinarily commence from the date when he is<br><br>
 
-    THE INDIAN PARTNERSHIP ACT, 1932 4 . 63 admitted as a partner, unless he agrees to be liable for obligations incurred by the firm prior to the date. The new firm, including the new partner who joins it, may agree to assume liability for the existing debts of the old firm, and creditors may agree to accept the new firm as their debtor and discharge the old partners. The creditor’s consent is necessary in every case to make the transaction operative. The mere agreement amongst partners cannot operate as Novation. Thus, an agreement between the partners and the incoming partner that he shall be liable for existing debts will not ipso facto give creditors of the firm any right against him.
+    THE INDIAN PARTNERSHIP ACT, 1932 4. 63 admitted as a partner, unless he agrees to be liable for obligations incurred by the firm prior to the date. The new firm, including the new partner who joins it, may agree to assume liability for the existing debts of the old firm, and creditors may agree to accept the new firm as their debtor and discharge the old partners. The creditor’s consent is necessary in every case to make the transaction operative. The mere agreement amongst partners cannot operate as Novation. Thus, an agreement between the partners and the incoming partner that he shall be liable for existing debts will not ipso facto give creditors of the firm any right against him.
 
     <br><br>
 
@@ -21495,9 +21127,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    <strong>(b)</strong> 2. (b) 3. (a) 4. (d) 5. (d) 6. (d) 7. (a) 8. (a) 9. (d) 10. (c) 11. (b) 12. (a) 13. (a) 14. (d) 15. (d) 16. (b) 17. (b) 18. (c)<br><br>
-
-    Answer to Descriptive Questions 1. APPLICATION FOR REGISTRATION (SECTION 58):
+    APPLICATION FOR REGISTRATION (SECTION 58):
 
     <br><br>
 
@@ -21565,7 +21195,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN PARTNERSHIP ACT, 1932 4 . 81 dissolved, but the rest may decide to continue. In such cases, there is in practice, no dissolution of the firm. The particular partner goes out, but the remaining partners carry on the business of the Firm. In the case of dissolution of the firm, on the other hand, the whole firm is dissolved. The partnership terminates as between each and every partner of the firm.
+    THE INDIAN PARTNERSHIP ACT, 1932 4. 81 dissolved, but the rest may decide to continue. In such cases, there is in practice, no dissolution of the firm. The particular partner goes out, but the remaining partners carry on the business of the Firm. In the case of dissolution of the firm, on the other hand, the whole firm is dissolved. The partnership terminates as between each and every partner of the firm.
 
     <br><br>
 
@@ -21745,7 +21375,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN PARTNERSHIP ACT, 1932 4 . 83 the assets of the dissolved firm and A can claim it even if the firm is unregistered.
+    THE INDIAN PARTNERSHIP ACT, 1932 4. 83 the assets of the dissolved firm and A can claim it even if the firm is unregistered.
 
     <br><br>
 
@@ -21763,7 +21393,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    4.84 BUSINESS LAWS Case Scenarios for Practice 1. M/s Star Traders consisted of partners Amit, Bharat and Charan. On 1st April 2026, Charan retired from the firm by mutual consent. However, no public notice of his retirement was given and his name continued to appear on the firm&#x27;s signboard and invoices. Believing Charan to be a continuing partner, Zenith Suppliers supplied goods worth ₹ 10 lakh on credit to the firm. The firm failed to pay the amount, and Zenith sought to recover the dues from Charan. On the basis of above facts and taking into account the applicable provisions of the Indian Partnership Act, 1932 , answer the following Multiple-Choice Questions:
+      Case Scenarios for Practice 1. M/s Star Traders consisted of partners Amit, Bharat and Charan. On 1st April 2026, Charan retired from the firm by mutual consent. However, no public notice of his retirement was given and his name continued to appear on the firm&#x27;s signboard and invoices. Believing Charan to be a continuing partner, Zenith Suppliers supplied goods worth ₹ 10 lakh on credit to the firm. The firm failed to pay the amount, and Zenith sought to recover the dues from Charan. On the basis of above facts and taking into account the applicable provisions of the Indian Partnership Act, 1932, answer the following Multiple-Choice Questions:
 
     <br><br>
 
@@ -21829,10 +21459,6 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <br>
-
-    THE INDIAN PARTNERSHIP ACT, 1932 4.85
-
     <br><br>
 
     <ul>
@@ -21858,7 +21484,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    2. M/s Orbit Technologies was a partnership firm consisting of Aman, Bhavesh and Chirag. While negotiating a supply contract on behalf of the firm, Aman secretly accepted a commission of ₹ 3 lakh from the supplier without informing the other partners. To secure quicker delivery, Aman also entered into an unauthorized arrangement that resulted in a penalty of ₹ 5 lakh being imposed on the firm by a statutory authority. The remaining partners demanded that Aman hand over the commission received and reimburse the firm for the penalty. On the basis of above facts and taking into account the applicable provisions of the Indian Partnership Act, 1932 , answer the following Multiple-Choice Questions:
+    2. M/s Orbit Technologies was a partnership firm consisting of Aman, Bhavesh and Chirag. While negotiating a supply contract on behalf of the firm, Aman secretly accepted a commission of ₹ 3 lakh from the supplier without informing the other partners. To secure quicker delivery, Aman also entered into an unauthorized arrangement that resulted in a penalty of ₹ 5 lakh being imposed on the firm by a statutory authority. The remaining partners demanded that Aman hand over the commission received and reimburse the firm for the penalty. On the basis of above facts and taking into account the applicable provisions of the Indian Partnership Act, 1932, answer the following Multiple-Choice Questions:
 
     <br><br>
 
@@ -21876,10 +21502,6 @@ const descriptiveQuestions = [
         partnership deed prohibits such payments.
       </li>
     </ul>
-
-    <br>
-
-    4.86 BUSINESS LAWS
 
     <br><br>
 
@@ -21958,7 +21580,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE INDIAN PARTNERSHIP ACT, 1932 4.87 3. M/s Apex Chemicals, a partnership firm consisting of Anil, Bharat and Chirag, decided to dissolve the firm due to continuous losses. On dissolution, all the firm&#x27;s assets were realised and the sale proceeds, together with the available cash, amounted to ₹ 48 lakh.
+      3. M/s Apex Chemicals, a partnership firm consisting of Anil, Bharat and Chirag, decided to dissolve the firm due to continuous losses. On dissolution, all the firm&#x27;s assets were realised and the sale proceeds, together with the available cash, amounted to ₹ 48 lakh.
 
     <br><br>
 
@@ -22027,10 +21649,6 @@ const descriptiveQuestions = [
         <strong>(d)</strong> By the managing partner alone.
       </li>
     </ul>
-
-    <br>
-
-    4.88 BUSINESS LAWS
 
     <br><br>
 
@@ -22136,7 +21754,7 @@ const descriptiveQuestions = [
       </li>
       <li>
         <strong>•</strong> Perpetual Succession THE LIMITED LIABILITY PARTNERSHIP
-        ACT, 2008 5 . 23
+        ACT, 2008 5. 23
       </li>
       <li>
         <strong>•</strong> Separate legal entity
@@ -22360,7 +21978,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    THE LIMITED LIABILITY PARTNERSHIP ACT, 2008 5 . 25
+    THE LIMITED LIABILITY PARTNERSHIP ACT, 2008 5. 25
 
     <br><br>
 
@@ -22545,10 +22163,6 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE COMPANIES ACT, 2013 6.51
-
-    <br><br>
-
     <ul>
       <li>
         <strong>•</strong> promote the charitable objects of commerce, art, science,
@@ -22622,7 +22236,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    The impact of the doctrine of ultra vires is that a company can neither be sued on an ultra vires transaction, nor can it sue on it. Since the memorandum is a “public document”, it is open to public inspection. Therefore, when one deals with a company one is deemed to know about the powers of the company. If in spite of this you enter into a transaction which is ultra vires the company, you cannot enforce it against the company. For example, if you have supplied goods or performed service on such a contract or lent money, you cannot obtain payment or recover the money lent. But if the money advanced to the company has not been expended, the lender may stop the 6.52 BUSINESS LAWS company from parting with it by means of an injunction; this is because the company does not become the owner of the money, which is ultra vires the company. As the lender remains the owner, he can take back the property in specie. If the ultra vires loan has been utilised in meeting lawful debt of the company then the lender steps into the shoes of the debtor paid off and consequently he would be entitled to recover his loan to that extent from the company.
+    The impact of the doctrine of ultra vires is that a company can neither be sued on an ultra vires transaction, nor can it sue on it. Since the memorandum is a “public document”, it is open to public inspection. Therefore, when one deals with a company one is deemed to know about the powers of the company. If in spite of this you enter into a transaction which is ultra vires the company, you cannot enforce it against the company. For example, if you have supplied goods or performed service on such a contract or lent money, you cannot obtain payment or recover the money lent. But if the money advanced to the company has not been expended, the lender may stop the company from parting with it by means of an injunction; this is because the company does not become the owner of the money, which is ultra vires the company. As the lender remains the owner, he can take back the property in specie. If the ultra vires loan has been utilised in meeting lawful debt of the company then the lender steps into the shoes of the debtor paid off and consequently he would be entitled to recover his loan to that extent from the company.
 
     <br><br>
 
@@ -22669,11 +22283,11 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    Likewise, in Morris v Kansseen , a director could not defend an allotment of shares to him as he participated in the meeting, which made the allotment. His
+    Likewise, in Morris v Kansseen, a director could not defend an allotment of shares to him as he participated in the meeting, which made the allotment. His
 
     <br><br>
 
-    THE COMPANIES ACT, 2013 6.53 appointment as a director also fell through because none of the directors appointed him was validly in office.
+      appointment as a director also fell through because none of the directors appointed him was validly in office.
 
     <br><br>
 
@@ -22693,7 +22307,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    The plaintiff contended that whether the signature were genuine or forged was apart of the internal management, and therefore, the company should be 6.54 BUSINESS LAWS estopped from denying genuineness of the document. But it was held, that the rule has never been extended to cover such a complete forgery.
+    The plaintiff contended that whether the signature were genuine or forged was apart of the internal management, and therefore, the company should be estopped from denying genuineness of the document. But it was held, that the rule has never been extended to cover such a complete forgery.
   `,
   },
   {
@@ -22787,7 +22401,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE COMPANIES ACT, 2013 6.55 The doctrine helps protect external members from the company and states that the people are entitled to presume that internal proceedings are as per documents submitted with the Registrar of Companies.
+      The doctrine helps protect external members from the company and states that the people are entitled to presume that internal proceedings are as per documents submitted with the Registrar of Companies.
 
     <br><br>
 
@@ -22862,7 +22476,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      THE COMPANIES ACT, 2013 6.49 Foreign Company as it established a Liaison
+        Foreign Company as it established a Liaison
       office at Singapore as per the provisions of the Companies Act, 2013?
     </p>
   `,
@@ -22870,7 +22484,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    Foreign Company [Section 2(42) of the Companies Act, 2013]: It means any company or body corporate incorporated outside India which— 6.56 BUSINESS LAWS
+    Foreign Company [Section 2(42) of the Companies Act, 2013]: It means any company or body corporate incorporated outside India which—  
 
     <br><br>
 
@@ -23000,7 +22614,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE COMPANIES ACT, 2013 6.57 Hence in the given case, the contention of the members to distribute dividend from the profits earned is wrong.
+      Hence in the given case, the contention of the members to distribute dividend from the profits earned is wrong.
 
     <br><br>
 
@@ -23051,7 +22665,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    It was decided by the court in the case of Gilford Motor Co. Vs. Horne , that if the company is formed simply as a mere device to evade legal obligations, though this is only in limited and discrete circumstances, courts can pierce the corporate veil. In other words, if the company is a mere sham or cloak, the separate legal entity can be disregarded.
+    It was decided by the court in the case of Gilford Motor Co. Vs. Horne, that if the company is formed simply as a mere device to evade legal obligations, though this is only in limited and discrete circumstances, courts can pierce the corporate veil. In other words, if the company is a mere sham or cloak, the separate legal entity can be disregarded.
 
     <br><br>
 
@@ -23076,7 +22690,7 @@ const descriptiveQuestions = [
     </p>
 
     <p>
-      6.50 BUSINESS LAWS Pacific Motors Limited is holding five lacs five thousand
+        Pacific Motors Limited is holding five lacs five thousand
       shares in Rama Auto Private Limited. Rama Auto Private Limited claimed the
       status of Government Company. Advise as legal advisor, whether Rama Auto
       Private Limited is government company under the provisions of Companies Act,
@@ -23115,7 +22729,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    6.58 BUSINESS LAWS Case Scenarios for Practice 1. Silverline Trading Private Limited was incorporated by three individuals. Over time, the directors regularly transferred company funds to their personal accounts, entered into transactions solely to avoid repayment of creditors and used the company merely as a façade for carrying on their personal business. When creditors initiated legal proceedings, the directors contended that the company alone was liable because it was a separate legal entity. On the basis of above facts and taking into account the applicable provisions of the Companies Act, 2013, answer the following Multiple- Choice Questions:
+      Case Scenarios for Practice 1. Silverline Trading Private Limited was incorporated by three individuals. Over time, the directors regularly transferred company funds to their personal accounts, entered into transactions solely to avoid repayment of creditors and used the company merely as a façade for carrying on their personal business. When creditors initiated legal proceedings, the directors contended that the company alone was liable because it was a separate legal entity. On the basis of above facts and taking into account the applicable provisions of the Companies Act, 2013, answer the following Multiple- Choice Questions:
 
     <br><br>
 
@@ -23186,10 +22800,6 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <br>
-
-    THE COMPANIES ACT, 2013 6.59
-
     <br><br>
 
     Answers to Multiple Choice Questions Question Correct Reasoning No Option 1.1 (b) Where a company is used as a sham or façade to commit fraud or evade legal obligations, the court may lift the corporate veil and hold the persons behind the company personally liable.
@@ -23233,7 +22843,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    6.60 BUSINESS LAWS 2.2 Suppose Beta Industries Limited subsequently reduced its shareholding to 45% and Alpha Components continues to satisfy the prescribed financial limits.
+      2.2 Suppose Beta Industries Limited subsequently reduced its shareholding to 45% and Alpha Components continues to satisfy the prescribed financial limits.
 
     <br><br>
 
@@ -23302,7 +22912,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    THE COMPANIES ACT, 2013 6.61 3.2 The status of Eco Power Solutions Private Limited will be:
+      3.2 The status of Eco Power Solutions Private Limited will be:
 
     <br><br>
 
@@ -23428,7 +23038,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    7.32 BUSINESS LAWS So, the claim of N to have the other half of the P/N sent to him is not maintainable.
+      So, the claim of N to have the other half of the P/N sent to him is not maintainable.
 
     <br><br>
 
@@ -23537,7 +23147,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    THE NEGOTIABLE INSTRUMENTS ACT, 1881 7.33 Further, delivery of an instrument is essential whether the instrument is payable to bearer or order for effecting the negotiation. The delivery must be voluntary, and the object of delivery should be to pass the property in the instrument to the person to whom it is delivered. The delivery can be, actual or constructive. Actual delivery takes place when the instrument changes hand physically. Constructive delivery takes place when the instrument is delivered to the agent, clerk or servant of the indorsee on his behalf or when the indorser, after indorsement, holds the instrument as an agent of the indorsee.
+      Further, delivery of an instrument is essential whether the instrument is payable to bearer or order for effecting the negotiation. The delivery must be voluntary, and the object of delivery should be to pass the property in the instrument to the person to whom it is delivered. The delivery can be, actual or constructive. Actual delivery takes place when the instrument changes hand physically. Constructive delivery takes place when the instrument is delivered to the agent, clerk or servant of the indorsee on his behalf or when the indorser, after indorsement, holds the instrument as an agent of the indorsee.
 
     <br><br>
 
@@ -23561,7 +23171,7 @@ const descriptiveQuestions = [
     question_html: `
     <p>
       Utkarsh purchased some goods from Saksham for ₹ 50,000 on 14th August, 2025
-      .
+.
     </p>
 
     <p>
@@ -23586,7 +23196,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    In the instant case, Saksham drawn a bill of exchange on Utkarsh and on request of Utkarsh, he allowed 48 hours to accept the bill. The bill was sent at 3:00p.m on 14th August, 2025 . Bill was not accepted till 3:00 p.m. on 16th August, 2025. Saksham treated the bill as dishonoured for non-acceptance.
+    In the instant case, Saksham drawn a bill of exchange on Utkarsh and on request of Utkarsh, he allowed 48 hours to accept the bill. The bill was sent at 3:00p.m on 14th August, 2025. Bill was not accepted till 3:00 p.m. on 16th August, 2025. Saksham treated the bill as dishonoured for non-acceptance.
 
     <br><br>
 
@@ -23613,9 +23223,7 @@ const descriptiveQuestions = [
       provisions of the Negotiable Instruments Act, 1881?
     </p>
 
-    <p>
-      THE NEGOTIABLE INSTRUMENTS ACT, 1881 7.31
-    </p>
+    
 
     <p>
       <strong>(ii)</strong> Shiva gave a gift of ₹ 21,000 to his sister through a
@@ -23630,7 +23238,7 @@ const descriptiveQuestions = [
     solution_html: `
     <strong>Solution:</strong><br><br>
 
-    <strong>(i)</strong> Section 64 of the Negotiable Instruments Act, 1881 provides, Promissory notes, bill of exchange and cheques must be presented for payment to the maker, acceptor or drawee thereof respectively, by or on behalf of the holder as hereinafter provided. In default of such presentment, the other parties thereto are not liable thereon to such holder. However, where a promissory note is 7.34 BUSINESS LAWS payable on demand and is not payable at a specified place, no presentment is necessary in order to charge the maker thereof.<br><br>
+    <strong>(i)</strong> Section 64 of the Negotiable Instruments Act, 1881 provides, Promissory notes, bill of exchange and cheques must be presented for payment to the maker, acceptor or drawee thereof respectively, by or on behalf of the holder as hereinafter provided. In default of such presentment, the other parties thereto are not liable thereon to such holder. However, where a promissory note is payable on demand and is not payable at a specified place, no presentment is necessary in order to charge the maker thereof.<br><br>
 
     In the instant case, Advik issued a promissory note to Bhanu payable on demand without mentioning any specific place for payment. On maturity, the promissory note was not presented by Bhanu for payment.
 
@@ -23724,10 +23332,6 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <br>
-
-    THE NEGOTIABLE INSTRUMENTS ACT, 1881 7.35
-
     <br><br>
 
     <strong>•</strong> either because of the— o amount of money standing to the credit of that account is insufficient to honor the cheque, or o that it exceeds the amount arranged to be paid from that account by an agreement made with that bank, such person shall be deemed to have committed an offence and shall, be punished with imprisonment for a term which may extend to two years, or with fine which may extend to twice the amount of the cheque, or with both.<br><br>
@@ -23755,7 +23359,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    7.36 BUSINESS LAWS Case Scenarios for Practice 1. Global Textiles, Singapore, entered into a contract for the supply of textile machinery to Royal Traders, Chennai. Towards payment of the purchase price, Global Textiles drew a bill of exchange on Royal Traders, directing it to pay USD 50,000 three months after the date of the bill at Chennai. Royal Traders duly accepted the bill. Before its maturity, Global Textiles endorsed the bill for valuable consideration to National Bank of India, which accepted it in good faith and became its holder. On the due date, the bank presented the bill for payment at Chennai, but Royal Traders disputed its enforceability, contending that the bill was not an inland instrument since it had been drawn outside India. On the basis of above facts and taking into account the applicable provisions of the Negotiable Instruments Act, 1881, answer the following Multiple-Choice Questions:
+      Case Scenarios for Practice 1. Global Textiles, Singapore, entered into a contract for the supply of textile machinery to Royal Traders, Chennai. Towards payment of the purchase price, Global Textiles drew a bill of exchange on Royal Traders, directing it to pay USD 50,000 three months after the date of the bill at Chennai. Royal Traders duly accepted the bill. Before its maturity, Global Textiles endorsed the bill for valuable consideration to National Bank of India, which accepted it in good faith and became its holder. On the due date, the bank presented the bill for payment at Chennai, but Royal Traders disputed its enforceability, contending that the bill was not an inland instrument since it had been drawn outside India. On the basis of above facts and taking into account the applicable provisions of the Negotiable Instruments Act, 1881, answer the following Multiple-Choice Questions:
 
     <br><br>
 
@@ -23824,10 +23428,6 @@ const descriptiveQuestions = [
       </li>
     </ul>
 
-    <br>
-
-    THE NEGOTIABLE INSTRUMENTS ACT, 1881 7.37
-
     <br><br>
 
     Answers to Multiple Choice Questions Question Correct Reasoning No Option 1.1 (b) A bill drawn outside India is a foreign instrument, even if it is payable in India and accepted by a person resident in India.
@@ -23876,10 +23476,6 @@ const descriptiveQuestions = [
     <br><br>
 
     <strong>(a)</strong> Publishing a newspaper advertisement.<br><br>
-
-    7.38 BUSINESS LAWS
-
-    <br><br>
 
     <ul>
       <li>
@@ -24069,7 +23665,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    _________________________ _________________________ 1.iv iv [Name] [Name] [Signature] [Signature] 3. SPECIMEN DEED OF GUARANTEE FOR THE PERFORMANCE OF A CONTRACT THIS DEED OF GUARANTEE is made this ____ day of __, 20 , between Shri ______________, son of Shri ______________, residing at ______________ (hereinafter referred to as &quot;the Guarantor,&quot; which expression shall, unless repugnant to the context, include his heirs, legal representatives, assigns, etc.) of the one part, and Shri ______________, son of ______________, residing at ______________ (hereinafter referred to as &quot;the Principal,&quot; which expression shall, unless repugnant to the context, include his heirs, legal representatives, assigns, etc.) of the other part.
+    _________________________ _________________________ 1.iv iv [Name] [Name] [Signature] [Signature] 3. SPECIMEN DEED OF GUARANTEE FOR THE PERFORMANCE OF A CONTRACT THIS DEED OF GUARANTEE is made this ____ day of __, 20, between Shri ______________, son of Shri ______________, residing at ______________ (hereinafter referred to as &quot;the Guarantor,&quot; which expression shall, unless repugnant to the context, include his heirs, legal representatives, assigns, etc.) of the one part, and Shri ______________, son of ______________, residing at ______________ (hereinafter referred to as &quot;the Principal,&quot; which expression shall, unless repugnant to the context, include his heirs, legal representatives, assigns, etc.) of the other part.
 
     <br><br>
 
@@ -24121,7 +23717,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    I.................... son/ wife/ daughter of ............................ Resident of ........... do hereby agree to indemnify the Government of India for any loss that may occur on giving credit for the Certified Photostat copies of the TDS Certificates/ ................................./.............................../ ...................... for a sum of ₹ ........ being ... % of my share in the total TDS of ₹ ................ of .......................................... I further declare that the credit for consolidated TDS Certificate was not claimed in the hands of the Association of persons.
+    I.................... son/ wife/ daughter of............................ Resident of........... do hereby agree to indemnify the Government of India for any loss that may occur on giving credit for the Certified Photostat copies of the TDS Certificates/................................./.............................../...................... for a sum of ₹........ being... % of my share in the total TDS of ₹................ of.......................................... I further declare that the credit for consolidated TDS Certificate was not claimed in the hands of the Association of persons.
 
     <br><br>
 
@@ -24172,7 +23768,7 @@ const descriptiveQuestions = [
 
     <br>
 
-    I, -----------, s/o ----------, r/o ………………….., and partner of the firm M/s ------------------, with its registered office at ………………………….., do hereby appoint Mr. -------------, s/o ----- --------. ,r/o …………………….. as attorney of the firm above named and authorise him for the purpose hereinafter mentioned:
+    I, -----------, s/o ----------, r/o ………………….., and partner of the firm M/s ------------------, with its registered office at ………………………….., do hereby appoint Mr. -------------, s/o ----- --------.,r/o …………………….. as attorney of the firm above named and authorise him for the purpose hereinafter mentioned:
 
     <br><br>
 
@@ -24196,7 +23792,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    IN WITNESS WHEREOF I have signed this power of attorney in the presence of the following witnesses :
+    IN WITNESS WHEREOF I have signed this power of attorney in the presence of the following witnesses:
 
     <br><br>
 
@@ -24216,7 +23812,7 @@ const descriptiveQuestions = [
 
     <br><br>
 
-    I ................................................ son of .................................... aged ............................ years, residing at ......................................................................................................, hereby solemnly affirm and declare on oath as under:
+    I................................................ son of.................................... aged............................ years, residing at......................................................................................................, hereby solemnly affirm and declare on oath as under:
 
     <br><br>
 
