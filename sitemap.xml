@@ -1284,6 +1284,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.calciumnotes.com/bin/exam/final/afm/130317/130317.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.calciumnotes.com/bin/exam/final/afm/130317/130317_1.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.calciumnotes.com/bin/exam/final/audit/eaud.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -1298,6 +1310,18 @@
   <url>
     <loc>https://www.calciumnotes.com/bin/exam/final/audit/paud.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.calciumnotes.com/bin/exam/final/audit/130317/130317.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.calciumnotes.com/bin/exam/final/audit/130317/130317_1.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1320,6 +1344,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.calciumnotes.com/bin/exam/final/DT/130317/130317.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.calciumnotes.com/bin/exam/final/DT/130317/130317_1.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.calciumnotes.com/bin/exam/final/fr/efr.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -1334,6 +1370,18 @@
   <url>
     <loc>https://www.calciumnotes.com/bin/exam/final/fr/pffr.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.calciumnotes.com/bin/exam/final/fr/130317/130317.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.calciumnotes.com/bin/exam/final/fr/130317/130317_1.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
