@@ -7,6 +7,7 @@
 const mcqData = [
   {
     "case_id": "afm_bos_cs1",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Portfolio Management"
     ],
@@ -76,6 +77,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs2",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mutual Funds"
     ],
@@ -121,6 +123,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs3",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Portfolio Management"
     ],
@@ -166,6 +169,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs4",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Foreign Exchange Exposure and Risk Management"
     ],
@@ -223,6 +227,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs5",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Advanced Capital Budgeting Decisions",
       "Risk Management"
@@ -269,6 +274,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs6",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mutual Funds"
     ],
@@ -314,6 +320,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs7",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Derivatives Analysis and Valuation"
     ],
@@ -359,6 +366,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs8",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Foreign Exchange Exposure and Risk Management"
     ],
@@ -404,6 +412,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs9",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mergers, Acquisitions and Corporate Restructuring"
     ],
@@ -449,6 +458,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs10",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Derivatives Analysis and Valuation"
     ],
@@ -494,6 +504,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs11",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mergers, Acquisitions and Corporate Restructuring"
     ],
@@ -551,6 +562,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs12",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Business Valuation",
       "Financial Policy and Corporate Strategy"
@@ -621,6 +633,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs13",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Security Valuation"
     ],
@@ -690,6 +703,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs14",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Portfolio Management",
       "Security Valuation"
@@ -748,6 +762,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs15",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Security Valuation",
       "Interest Rate Risk Management"
@@ -794,6 +809,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs16",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Derivatives Analysis and Valuation"
     ],
@@ -851,6 +867,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs17",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mergers, Acquisitions and Corporate Restructuring"
     ],
@@ -896,6 +913,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs18",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Derivatives Analysis and Valuation",
       "Interest Rate Risk Management"
@@ -966,6 +984,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs19",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Foreign Exchange Exposure and Risk Management",
       "Derivatives Analysis and Valuation"
@@ -1036,6 +1055,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs20",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Portfolio Management"
     ],
@@ -1105,6 +1125,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs21",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Advanced Capital Budgeting Decisions"
     ],
@@ -1150,6 +1171,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs22",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Derivatives Analysis and Valuation",
       "Advanced Capital Budgeting Decisions"
@@ -1196,6 +1218,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs23",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Security Valuation"
     ],
@@ -1253,6 +1276,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs24",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mutual Funds",
       "Portfolio Management"
@@ -1299,6 +1323,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs25",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mergers, Acquisitions and Corporate Restructuring",
       "Business Valuation"
@@ -1357,6 +1382,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs26",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mutual Funds"
     ],
@@ -1414,6 +1440,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs27",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Security Valuation"
     ],
@@ -1471,6 +1498,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs28",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Security Valuation",
       "Security Analysis"
@@ -1517,6 +1545,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs29",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mergers, Acquisitions and Corporate Restructuring"
     ],
@@ -1574,6 +1603,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs30",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Business Valuation",
       "Financial Policy and Corporate Strategy"
@@ -1644,6 +1674,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs31",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Foreign Exchange Exposure and Risk Management"
     ],
@@ -1713,6 +1744,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs32",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Foreign Exchange Exposure and Risk Management",
       "International Financial Management"
@@ -1783,6 +1815,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs33",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Security Valuation"
     ],
@@ -1852,6 +1885,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs34",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Securitization"
     ],
@@ -1921,6 +1955,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs35",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Security Analysis"
     ],
@@ -1966,6 +2001,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs36",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Security Valuation"
     ],
@@ -2035,6 +2071,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs37",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Portfolio Management"
     ],
@@ -2104,6 +2141,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs38",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mutual Funds"
     ],
@@ -2173,6 +2211,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs39",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mutual Funds",
       "Portfolio Management"
@@ -2243,6 +2282,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs40",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Derivatives Analysis and Valuation",
       "Business Valuation"
@@ -2313,6 +2353,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs41",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Derivatives Analysis and Valuation",
       "Interest Rate Risk Management"
@@ -2383,6 +2424,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs42",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Advanced Capital Budgeting Decisions",
       "Risk Management"
@@ -2453,6 +2495,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs43",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Security Valuation",
       "Interest Rate Risk Management"
@@ -2523,6 +2566,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs44",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Security Valuation"
     ],
@@ -2592,6 +2636,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs45",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Foreign Exchange Exposure and Risk Management"
     ],
@@ -2661,6 +2706,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs46",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Portfolio Management",
       "Risk Management"
@@ -2731,6 +2777,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs47",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Advanced Capital Budgeting Decisions"
     ],
@@ -2800,6 +2847,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs48",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Portfolio Management"
     ],
@@ -2869,6 +2917,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs49",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Foreign Exchange Exposure and Risk Management",
       "Derivatives Analysis and Valuation"
@@ -2939,6 +2988,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs50",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Derivatives Analysis and Valuation",
       "Interest Rate Risk Management"
@@ -2997,6 +3047,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs51",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Financial Policy and Corporate Strategy"
     ],
@@ -3066,6 +3117,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs52",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Mergers, Acquisitions and Corporate Restructuring"
     ],
@@ -3111,6 +3163,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs53",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Derivatives Analysis and Valuation"
     ],
@@ -3156,6 +3209,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs54",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Portfolio Management",
       "Security Valuation"
@@ -3202,6 +3256,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs55",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Security Valuation"
     ],
@@ -3247,6 +3302,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_bos_cs56",
+    "source": "ICAI BOS Case Scenario Booklet (May 2026)",
     "case_chapter": [
       "Business Valuation"
     ],
@@ -3316,6 +3372,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_mtpsep24i_cs2",
+    "source": "ICAI AFM Mock Test Paper - Series I, September 2024",
     "case_chapter": [
       "Mutual Funds"
     ],
@@ -3395,6 +3452,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_mtpsep24i_cs3",
+    "source": "ICAI AFM Mock Test Paper - Series I, September 2024",
     "case_chapter": [
       "Derivatives"
     ],
@@ -3474,6 +3532,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_MAR25_I_cs1",
+    "source": "ICAI AFM Mock Test Paper - Series I, March 2025",
     "case_chapter": [
       "Mutual Funds",
       "Tracking Error",
@@ -3556,6 +3615,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_MAR25_I_cs2",
+    "source": "ICAI AFM Mock Test Paper - Series I, March 2025",
     "case_chapter": [
       "Foreign Exchange Management",
       "NOSTRO Account"
@@ -3636,6 +3696,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_MAR25_I_cs3",
+    "source": "ICAI AFM Mock Test Paper - Series I, March 2025",
     "case_chapter": [
       "Security Valuation",
       "Corporate Valuation",
@@ -3718,6 +3779,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_APR25_II_cs1",
+    "source": "ICAI AFM Mock Test Paper - Series II, April 2025",
     "case_chapter": [
       "Portfolio Management",
       "Security Valuation",
@@ -3728,7 +3790,7 @@ const mcqData = [
     "caseText": "\n      <p>Zenith Capital, a boutique investment firm, manages portfolios for high-net-worth individuals (HNIs). Their lead portfolio manager, Mr. R, has been closely analyzing market trends to optimize returns for their fixed-income portfolio. Over the past few months, he has observed fluctuations in interest rates and anticipates a significant shift in the near future.</p>\n      <p>To optimise returns, Mr. R is considering three different investment strategies for clients having ₹ 10 crore of fund and are interested in Fixed Income Portfolio. Each strategy is designed to align with the client’s risk appetite and future liquidity needs.</p>\n      <ul>\n        <li><strong>Strategy A:</strong> Investing the entire ₹ 10 crore in a single bond with a 7-year maturity to match a specific financial obligation in the future.</li>\n        <li><strong>Strategy B:</strong> Allocating ₹ 5 crore in short-term bonds (1-year maturity) and ₹ 5 crore in long-term bonds (7-year maturity) to balance risk and return.</li>\n        <li><strong>Strategy C:</strong> Spreading the ₹ 10 crore investment equally across bonds with maturities of 1 to 5 years to ensure periodic liquidity.</li>\n      </ul>\n      <p>Meanwhile, Mr. R is also considering forecasting models to predict interest rate movements. He is evaluating economic indicators such as inflation, historical rate trends, and a combination of multiple economic factors to enhance the firm's forecasting accuracy.</p>\n      <p>Mr. R suggested Strategy B for Mr. H (a HNI) having a sum of ₹ 10 crore for investment in Fixed Income Portfolio. As per the strategy half amount on fund is proposed to be invested in 7-year bonds yielding 8% per annum and balance in 1-year short term bond yielding 6% per annum. Interest on these bonds is compounded annually.</p>\n      <p><strong>Based on the above case scenario, choose the correct answer to the following questions:</strong></p>\n    ",
     "questions": [
       {
-        "question_id": "afm_mcq_cs1_0",
+        "question_id": "afm_APR25_II_cs1_0",
         "chapter_name": [
           "Fixed Income Securities"
         ],
@@ -3742,7 +3804,7 @@ const mcqData = [
         "answer": 1
       },
       {
-        "question_id": "afm_mcq_cs1_1",
+        "question_id": "afm_APR25_II_cs1_1",
         "chapter_name": [
           "Portfolio Strategies"
         ],
@@ -3756,7 +3818,7 @@ const mcqData = [
         "answer": 2
       },
       {
-        "question_id": "afm_mcq_cs1_2",
+        "question_id": "afm_APR25_II_cs1_2",
         "chapter_name": [
           "Portfolio Strategies"
         ],
@@ -3770,7 +3832,7 @@ const mcqData = [
         "answer": 1
       },
       {
-        "question_id": "afm_mcq_cs1_3",
+        "question_id": "afm_APR25_II_cs1_3",
         "chapter_name": [
           "Portfolio Strategies"
         ],
@@ -3784,7 +3846,7 @@ const mcqData = [
         "answer": 2
       },
       {
-        "question_id": "afm_mcq_cs1_4",
+        "question_id": "afm_APR25_II_cs1_4",
         "chapter_name": [
           "Bond Valuation"
         ],
@@ -3801,6 +3863,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_APR25_II_cs2",
+    "source": "ICAI AFM Mock Test Paper - Series II, April 2025",
     "case_chapter": [
       "Security Analysis",
       "Fundamental Analysis",
@@ -3809,7 +3872,7 @@ const mcqData = [
     "caseText": "\n      <p>An American institutional investor is exploring investment opportunities in different countries. Before proceeding, they believe a thorough analysis of options in the securities available to ensure a higher return while minimizing risk.</p>\n      <p>To achieve this objective, it formed a team consisting of following persons with respective assigned tasks:</p>\n      <ul>\n        <li><strong>Mr. A –</strong> He is entrusted with the task of analysing various Macro-economic factors e.g. historical performance of the economies in the past/ present and expectations in future, growth of different sectors of the economies in future with signs of stagnation/degradation at present. In addition to that he also analysed the trends in peoples’ income and expenditure.</li>\n        <li><strong>Ms. B –</strong> After receiving inputs/ recommendations from Mr. A she is entrusted with the task of assessment regarding all the conditions and factors relating to demand of the particular product, cost structure of the industry and other economic and Government constraints in the same country.</li>\n        <li><strong>Mr. C –</strong> After receiving inputs/ recommendations from Ms. B he is entrusted with the task of careful examination of the company's quantitative and qualitative fundamentals. Which includes a comparison of price earning ratios of different companies. Further, In addition to examine the financial solvency, liquidity of the company he is also advised for the evaluation of future growth prospects of the company identified.</li>\n      </ul>\n      <p><strong>Based on the above case scenario, choose the correct answer to the following questions:</strong></p>\n    ",
     "questions": [
       {
-        "question_id": "afm_mcq_cs2_0",
+        "question_id": "afm_APR25_II_cs2_0",
         "chapter_name": [
           "Economic Analysis"
         ],
@@ -3823,7 +3886,7 @@ const mcqData = [
         "answer": 2
       },
       {
-        "question_id": "afm_mcq_cs2_1",
+        "question_id": "afm_APR25_II_cs2_1",
         "chapter_name": [
           "Economic Analysis"
         ],
@@ -3837,7 +3900,7 @@ const mcqData = [
         "answer": 1
       },
       {
-        "question_id": "afm_mcq_cs2_2",
+        "question_id": "afm_APR25_II_cs2_2",
         "chapter_name": [
           "Industry Analysis"
         ],
@@ -3851,7 +3914,7 @@ const mcqData = [
         "answer": 2
       },
       {
-        "question_id": "afm_mcq_cs2_3",
+        "question_id": "afm_APR25_II_cs2_3",
         "chapter_name": [
           "Economic Analysis"
         ],
@@ -3865,7 +3928,7 @@ const mcqData = [
         "answer": 1
       },
       {
-        "question_id": "afm_mcq_cs2_4",
+        "question_id": "afm_APR25_II_cs2_4",
         "chapter_name": [
           "Security Analysis"
         ],
@@ -3882,6 +3945,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_aug25_II_cs3",
+    "source": "ICAI AFM Mock Test Paper – Series II, August 2025",
     "case_chapter": [
       "Financial Policy and Corporate Strategy"
     ],
@@ -3933,6 +3997,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_nov25_I_cs3",
+    "source": "ICAI AFM Mock Test Paper – Series I, November 2025",
     "case_chapter": [
       "Security Valuation",
       "Interest Rate Risk Management"
@@ -3986,6 +4051,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_dec25_II_cs3",
+    "source": "ICAI AFM Mock Test Paper – Series II, December 2025",
     "case_chapter": [
       "Derivatives Analysis and Valuation"
     ],
@@ -4037,6 +4103,7 @@ const mcqData = [
   },
   {
     "case_id": "afm_dec25_II_cs4",
+    "source": "ICAI AFM Mock Test Paper – Series II, December 2025",
     "case_chapter": [
       "Foreign Exchange Exposure and Risk Management"
     ],
