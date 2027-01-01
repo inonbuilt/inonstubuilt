@@ -863,9 +863,12 @@ function generateRandomPaper(aiPct = 50, diffDist = { diffEasy: 34, diffMed: 33,
 document.addEventListener("DOMContentLoaded", () => {
     currentExamDistribution = getExamDistribution();
 
-    if (typeof mcqData !== 'undefined' || typeof pf1_21_130317 !== 'undefined') {
+    if (typeof mcqData !== 'undefined' || typeof pf1_21_130317 !== 'undefined' || typeof aiAfmMcqData !== 'undefined') {
         const qbCases = (typeof mcqData !== 'undefined' && Array.isArray(mcqData)) ? mcqData : [];
-        const aiCases = (typeof pf1_21_130317 !== 'undefined' && Array.isArray(pf1_21_130317)) ? pf1_21_130317 : [];
+        const aiCases = [
+            ...((typeof pf1_21_130317 !== 'undefined' && Array.isArray(pf1_21_130317)) ? pf1_21_130317 : []),
+            ...((typeof aiAfmMcqData !== 'undefined' && Array.isArray(aiAfmMcqData)) ? aiAfmMcqData : [])
+        ];
         selectedMCQs = pickSessionMCQs(qbCases, aiCases, 3, currentExamDistribution.aiPct, currentExamDistribution);
     }
     if (typeof descriptiveQuestions !== 'undefined' || typeof icaibookData !== 'undefined' || typeof autquestion !== 'undefined' || typeof pfa1_21_17es !== 'undefined') {

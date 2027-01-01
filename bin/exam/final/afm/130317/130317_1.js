@@ -167,7 +167,10 @@ function orderUnseenFirst(blocks, seenSet) {
 
 function selectAfmMcqsFromBanks(chaps, aiPct, targetCount = TARGET_MCQ_COUNT) {
     const qbRaw = (typeof mcqData !== "undefined" && Array.isArray(mcqData)) ? mcqData : [];
-    const aiRaw = (typeof pf1_21_130317 !== "undefined" && Array.isArray(pf1_21_130317)) ? pf1_21_130317 : [];
+    const aiRaw = [
+        ...((typeof pf1_21_130317 !== "undefined" && Array.isArray(pf1_21_130317)) ? pf1_21_130317 : []),
+        ...((typeof aiAfmMcqData !== "undefined" && Array.isArray(aiAfmMcqData)) ? aiAfmMcqData : [])
+    ];
     const selectedIds = new Set((chaps || []).map(c => c.id));
 
     const qbBlocks = filterBlocksByChapters(qbRaw, "QB", selectedIds);

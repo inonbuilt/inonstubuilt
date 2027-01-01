@@ -539,8 +539,11 @@ function pickChapterMCQs(chapDef, aiPct = 50, diffDist = { diffEasy: 34, diffMed
     let chosen = [];
     let currentPaperSigs = new Set();
 
-    // 1. Filter AI Bank pool for this chapter (pf1_21_130317 has 21 cases per chapter)
-    const rawAiPool = (typeof pf1_21_130317 !== 'undefined' && Array.isArray(pf1_21_130317)) ? pf1_21_130317 : [];
+    // 1. Filter AI Bank pool for this chapter (pf1_21_130317 + aiAfmMcqData from PFAFMMCQ_0109.JS)
+    const rawAiPool = [
+        ...((typeof pf1_21_130317 !== 'undefined' && Array.isArray(pf1_21_130317)) ? pf1_21_130317 : []),
+        ...((typeof aiAfmMcqData !== 'undefined' && Array.isArray(aiAfmMcqData)) ? aiAfmMcqData : [])
+    ];
     let directAiCases = rawAiPool.filter(cs => {
         return (cs.case_chapter || []).some(ch => isExactChapterMatch(ch, chapDef.name));
     }).map(cs => Object.assign({}, cs, { _sourceBank: 'AI Bank' }));
@@ -753,7 +756,7 @@ document.addEventListener("DOMContentLoaded", () => {
     activeChapterDef = getSelectedChapterDef();
     currentChapDistribution = getChapterExamDistribution();
 
-    if (typeof mcqData !== 'undefined' || typeof pf1_21_130317 !== 'undefined') {
+    if (typeof mcqData !== 'undefined' || typeof pf1_21_130317 !== 'undefined' || typeof aiAfmMcqData !== 'undefined') {
         selectedMCQs = pickChapterMCQs(activeChapterDef, currentChapDistribution.aiPct, currentChapDistribution);
     }
     if (typeof descriptiveQuestions !== 'undefined' || typeof icaibookData !== 'undefined' || typeof autquestion !== 'undefined' || typeof pfa1_21_17es !== 'undefined') {
