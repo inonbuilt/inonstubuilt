@@ -1,6 +1,6 @@
 // ==========================================
 // CA FINAL PAPER 4 (DT) — 130317 MCQs ONLY EXAM ENGINE
-// Up to 23 Questions | 30 Marks | 40 Minutes | Local pdtmcq.js Bank
+// Up to 23 Questions | 30 Marks | 40 Minutes | Local pdtmcq_0109.js Bank (Income-tax Act, 2025)
 // ==========================================
 
 const SESSION_130317_MCQ_KEY = "cn_dt_130317_seen_mcqs";
@@ -69,7 +69,7 @@ function getSelectedChaptersConfig() {
 function selectDtMcqsFromLocalBank(chaps, targetCount = TARGET_MCQ_COUNT) {
     const rawPool = (typeof mcqData !== "undefined" && Array.isArray(mcqData)) ? mcqData : [];
     const cleanBlocks = (typeof deduplicateDtMcqBlocks === "function") ? deduplicateDtMcqBlocks(rawPool) : rawPool;
-    if (cleanBlocks.length === 0) throw new Error("Local DT MCQ database (pdtmcq.js) could not be loaded.");
+    if (cleanBlocks.length === 0) throw new Error("Local DT MCQ database (pdtmcq_0109.js) could not be loaded.");
     const selectedIds = new Set((chaps || []).map(c => c.id));
     const filteredBlocks = [];
     cleanBlocks.forEach(block => {
