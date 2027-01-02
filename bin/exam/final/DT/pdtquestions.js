@@ -1,11079 +1,5222 @@
 const descriptiveQuestions = [
   {
-  question_id: "DT_MTP24_I_1",
-  source: "Sample DT MTP",
-  chapter_name: "Profits and Gains of Business or Profession (PGBP) / MAT / Corporate Tax",
-  placement: 1,
-  marks: 14,
-  question_html: `
-    <p>
-      Sheetal Ltd. is a listed company located in Mumbai. It is engaged in multiple
-      activities at different locations. Books of account are maintained by each unit
-      separately. The head office maintains books relating to common transactions.
-      All the accounts are consolidated and the return of income is filed at Mumbai.
-    </p>
-
-    <p>
-      The following information is furnished unit wise for the year ended 31st March,
-      2024:
-    </p>
-
-    <p>
-      <strong>(a) Chemical manufacturing unit, Jaipur:</strong>
-    </p>
-
-    <p>
-      The Company has reported Net Profit of ₹300 lakhs in the books of account of
-      the said business unit.
-    </p>
-
-    <p>
-      It entered into an agreement for use of know-how owned by a renowned scientist.
-      The amount of royalty paid during the previous year 2023-24 was ₹40 lakhs.
-      The company deducted tax at source on the amounts paid upto November, 2023 and
-      omitted to deduct tax at source on the royalty of ₹10 lakhs due for the period
-      from November, 2023 to March, 2024.
-    </p>
-
-    <p>
-      The payee admitted the royalty income fully, paid tax and filed his return of
-      income before the "due date" specified in section 139(1).
-    </p>
-
-    <p>
-      The company paid ₹33,60,000 being 15% of basic salary plus DA of the employees
-      in notified pension scheme and the amount so paid is debited as expenditure in
-      the books of account.
-    </p>
-
-
-    <p>
-      <strong>(b) Furniture manufacturing unit, Pune:</strong>
-    </p>
-
-    <p>
-      The Company has a manufacturing unit at Pune. It reports a Net Profit of
-      ₹90 lakhs as per books of account of the unit.
-    </p>
-
-    <p>
-      It bought a trademark from Mr. Yellow for ₹25 lakhs on 01-06-2023 which is
-      charged as expenditure in the books of account.
-    </p>
-
-    <p>
-      The unit paid ₹3 lakhs as interest on loan taken from a non-resident Indian.
-      The tax was deducted at source in March, 2024 but it was remitted only on
-      06-05-2024.
-    </p>
-
-    <p>
-      The company paid ₹7 lakhs, being the amount of income-tax payable by the
-      employees on non-monetary perquisites provided by the company. This amount is
-      debited in the books of account as expenditure.
-    </p>
-
-
-    <p>
-      <strong>(c) Fertilizer producing unit, Narmada:</strong>
-    </p>
-
-    <p>
-      The Company established a fertilizer producing unit in Narmada, Gujarat which
-      became operational in July, 2023.
-    </p>
-
-    <p>
-      It has acquired a Land for ₹1 crore and put up a Building for ₹2.50 crores
-      and installed new Plant and Machinery for ₹3 crores.
-    </p>
-
-    <p>
-      The Net Profit as per books of account of the unit is ₹220 lakhs
-      (after deducting depreciation on Building of ₹25 lakhs and Plant and Machinery
-      of ₹45 lakhs).
-    </p>
-
-
-    <p>
-      <strong>(d) Warehousing facility for storage of edible oils at Delhi:</strong>
-    </p>
-
-    <p>
-      It established a warehousing facility for storage of edible oils from
-      01-08-2023.
-    </p>
-
-    <p>
-      It made investments such as cost of Land ₹2 crores, Building ₹3 crores and
-      Plant and Machinery (new) ₹5 crores.
-    </p>
-
-    <p>
-      The Net Profit as per books (without deducting depreciation) was ₹70 lakhs.
-    </p>
-
-
-    <p>
-      <strong>Additional information:</strong>
-    </p>
-
-    <ol>
-
-      <li>
-        The company mobilized capital during the previous year 2023-24 by public
-        issue of shares. The application money was kept in bank pending allotment of
-        shares. The interest income from the said deposit of ₹3,20,000 is credited to
-        general reserve.
-      </li>
-
-      <li>
-        The company declared interim dividend @10% of share capital being ₹40 lakhs
-        in December, 2023.
-      </li>
-
-      <li>
-        It has 27% shareholding in ABC Inc., New York from whom it received ₹56 lakhs
-        as dividend in February, 2024.
-      </li>
-
-      <li>
-        Both dividend received and paid were credited and debited, respectively, in
-        the Consolidated Statement of Profit and Loss.
-      </li>
-
-      <li>
-        The total turnover of the company for previous year 2021-22 was ₹390 crores
-        and for financial year 2022-23 was ₹405 crores.
-      </li>
-
-      <li>
-        The company has MAT credit of ₹20 lakhs of the assessment year 2015-16.
-      </li>
-
-      <li>
-        The book profit (computed) for the assessment year 2024-25 is ₹520 lakhs.
-      </li>
-
-    </ol>
-
-
-    <p>
-      Compute the total income of the company and optimum income-tax liability for
-      the assessment year 2024-25.
-    </p>
-
-    <p>
-      Assume company have not yet opted for concessional tax regime.
-    </p>
-
-    <p>
-      Your answer must give reasons for treatment of each item given above and also
-      for the tax liability.
-    </p>
-
-    <p>
-      <strong>(14 Marks)</strong>
-    </p>
-  `,
-  solution_html: `
-    
-
-    <strong>
-    Computation of Total Income of Sheetal Ltd. for A.Y. 2024-25 under the Regular Provisions of the Act
-    </strong>
-
-    <br><br>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-
-    <tr>
-    <th>Particulars</th>
-    <th>Amount (₹)</th>
-    <th>Amount (₹)</th>
-    </tr>
-
-
-    <tr>
-    <td colspan="3"><strong>Profits and Gains of Business or Profession</strong></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Net Profit from Chemical manufacturing unit, Jaipur
-    </td>
-    <td></td>
-    <td>3,00,00,000</td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Add: Items debited but to be disallowed
-    </td>
-    <td></td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Royalty on which tax is not deducted [30% of ₹10 lakhs, being payment of royalty
-    without deduction of tax would be disallowed under section 40(a)(ia)]
-    </td>
-    <td>3,00,000</td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Employer’s contribution to notified pension scheme
-    </td>
-    <td>11,20,000</td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    <strong>Working Note:</strong><br>
-    As per section 36(1)(iva), employer’s contribution to the account of an employee
-    under a Pension Scheme referred to in section 80CCD is allowed only to the extent
-    of 10% of salary and DA of employees.<br><br>
-
-    The company has contributed 15% of salary plus DA.
-    Therefore, excess contribution:
-    ₹33,60,000 × 5% / 15% = ₹11,20,000
-    </td>
-    <td></td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    <strong>Business Income of Chemical manufacturing unit</strong>
-    </td>
-    <td></td>
-    <td>3,14,20,000</td>
-    </tr>
-
-
-
-    <tr>
-    <td>
-    Net Profit from Furniture manufacturing unit, Pune
-    </td>
-    <td></td>
-    <td>90,00,000</td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Add: Trademark purchased and debited to Profit and Loss Account
-    </td>
-    <td>25,00,000</td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Interest on loan taken from non-resident Indian
-    </td>
-    <td>Nil</td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Add: Income-tax paid by employer on non-monetary perquisites
-    </td>
-    <td>7,00,000</td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Less: Depreciation on trademark u/s 32
-    (₹25 lakhs × 25%)
-    </td>
-    <td>(6,25,000)</td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    <strong>Business Income of Furniture manufacturing unit</strong>
-    </td>
-    <td></td>
-    <td>1,15,75,000</td>
-    </tr>
-
-
-
-    <tr>
-    <td>
-    Net Profit from Fertilizer producing unit, Narmada
-    </td>
-    <td></td>
-    <td>2,20,00,000</td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Add: Depreciation on Building and Plant & Machinery debited to Profit and Loss Account
-    </td>
-    <td>70,00,000</td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    <strong>Reason:</strong><br>
-    As per section 35AD, no deduction shall be allowed under any other section in
-    respect of capital expenditure referred to in section 35AD. Hence, depreciation
-    debited on building and plant and machinery is not allowable.
-    </td>
-    <td></td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Less: Deduction u/s 35AD
-    </td>
-    <td>(5,50,00,000)</td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    <strong>Working Note:</strong><br>
-    Fertilizer producing unit is a specified business eligible for deduction u/s 35AD
-    since it commenced operation after 01-04-2011.<br><br>
-
-    Deduction available:
-    <br>
-    Building = ₹2.50 crores
-    <br>
-    Plant and Machinery = ₹3 crores
-    <br>
-    Total = ₹5.50 crores
-    <br><br>
-
-    Land cost of ₹1 crore is not eligible for deduction.
-    </td>
-    <td></td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Loss from specified business u/s 35AD carried forward u/s 73A
-    </td>
-    <td></td>
-    <td>(2,60,00,000)</td>
-    </tr>
-
-
-
-    <tr>
-    <td>
-    Net Profit from Warehousing facility for storage of edible oils at Delhi
-    </td>
-    <td></td>
-    <td>70,00,000</td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Less: Depreciation u/s 32
-    </td>
-    <td></td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    On Building ₹3 crores × 10%
-    </td>
-    <td>30,00,000</td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    On Plant and Machinery ₹5 crores × 15%
-    </td>
-    <td>75,00,000</td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Total depreciation
-    </td>
-    <td>1,05,00,000</td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Business Loss from warehousing facility
-    </td>
-    <td></td>
-    <td>(35,00,000)</td>
-    </tr>
-
-
-    <tr>
-    <td>
-    <strong>Reason:</strong><br>
-    As per section 70(1), loss from one source under the same head can be set off
-    against income from another source under the same head.
-    </td>
-    <td></td>
-    <td></td>
-    </tr>
-
-
-    <tr>
-    <th>
-    Net Profit of Sheetal Ltd.
-    </th>
-    <th></th>
-    <th>3,94,95,000</th>
-    </tr>
-
-
-    <tr>
-    <td colspan="3"><strong>Income from Other Sources</strong></td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Dividend received from ABC Inc., New York (foreign company)
-    </td>
-    <td></td>
-    <td>56,00,000</td>
-    </tr>
-
-
-    <tr>
-    <th>
-    Gross Total Income
-    </th>
-    <th></th>
-    <th>4,50,95,000</th>
-    </tr>
-
-
-    <tr>
-    <td>
-    Less: Deduction u/s 80M in respect of inter-corporate dividend
-    </td>
-    <td></td>
-    <td>(40,00,000)</td>
-    </tr>
-
-
-    <tr>
-    <th>
-    Total Income
-    </th>
-    <th></th>
-    <th>4,10,95,000</th>
-    </tr>
-
-    </table>
-
-
-    <br><br>
-
-    <strong>Working Notes:</strong>
-
-    <br><br>
-
-    <strong>1. Royalty payment without deduction of TDS:</strong><br>
-
-    30% of ₹10 lakhs shall be disallowed u/s 40(a)(ia) in A.Y. 2024-25.
-    However, since the recipient has included the income in his return, paid tax and
-    filed return before due date u/s 139(1), the expenditure shall be allowed in the
-    previous year in which tax is deducted and paid.
-
-    <br><br>
-
-    <strong>2. Employer contribution to notified pension scheme:</strong><br>
-
-    Deduction u/s 36(1)(iva) is restricted to 10% of salary and DA.
-    The excess contribution of ₹11,20,000 is disallowed.
-
-    <br><br>
-
-    <strong>3. Trademark:</strong><br>
-
-    Trademark is an intangible asset eligible for depreciation u/s 32.
-    Therefore, purchase cost is added back and depreciation is allowed.
-
-    <br><br>
-
-    <strong>4. Interest on loan from non-resident:</strong><br>
-
-    No disallowance u/s 40(a)(i) since tax has been deducted during P.Y. 2023-24
-    and deposited before due date of filing return u/s 139(1).
-
-    <br><br>
-
-    <strong>5. Income-tax paid on non-monetary perquisites:</strong><br>
-
-    Tax paid by employer on behalf of employee is not allowable deduction u/s 40(a)(v).
-
-    <br><br>
-
-    <strong>6. Fertilizer producing unit:</strong><br>
-
-    The unit qualifies as specified business u/s 35AD.
-    Deduction is available for capital expenditure except land.
-    Loss from specified business can only be set off against another specified business
-    u/s 73A.
-
-    <br><br>
-
-    <strong>
-    Computation of Tax Liability of Sheetal Ltd. for A.Y. 2024-25 under Regular Provisions of the Act
-    </strong>
-
-    <br><br>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-
-    <tr>
-    <th>Particulars</th>
-    <th>Amount (₹)</th>
-    </tr>
-
-
-    <tr>
-    <td>
-    Tax liability on Total Income of ₹4,10,95,000 @25%
-    </td>
-    <td>
-    1,02,73,750
-    </td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Add: Surcharge @7% since total income exceeds ₹1 crore but does not exceed ₹10 crores
-    </td>
-    <td>
-    7,19,163
-    </td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Tax liability after surcharge
-    </td>
-    <td>
-    1,09,92,913
-    </td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Add: Health and Education Cess @4%
-    </td>
-    <td>
-    4,39,717
-    </td>
-    </tr>
-
-
-    <tr>
-    <th>
-    Tax Liability under Regular Provisions
-    </th>
-    <th>
-    1,14,32,630
-    </th>
-    </tr>
-
-    </table>
-
-
-    <br><br>
-
-
-    <strong>
-    Computation of Tax Liability of Sheetal Ltd. for A.Y. 2024-25 under Section 115JB
-    </strong>
-
-    <br><br>
-
-
-    <table border="1" cellspacing="0" cellpadding="5">
-
-    <tr>
-    <th>Particulars</th>
-    <th>Amount (₹)</th>
-    </tr>
-
-
-    <tr>
-    <td>
-    Book Profit as computed u/s 115JB
-    </td>
-    <td>
-    5,20,00,000
-    </td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Minimum Alternate Tax @15% on Book Profit
-    </td>
-    <td>
-    78,00,000
-    </td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Add: Surcharge @7% since book profit exceeds ₹1 crore but does not exceed ₹10 crores
-    </td>
-    <td>
-    5,46,000
-    </td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Tax liability after surcharge
-    </td>
-    <td>
-    83,46,000
-    </td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Add: Health and Education Cess @4%
-    </td>
-    <td>
-    3,33,840
-    </td>
-    </tr>
-
-
-    <tr>
-    <th>
-    Tax Liability under Section 115JB
-    </th>
-    <th>
-    86,79,840
-    </th>
-    </tr>
-
-    </table>
-
-
-    <br><br>
-
-
-    <strong>
-    Comparison of Normal Tax Liability and MAT Liability
-    </strong>
-
-    <br><br>
-
-
-    <table border="1" cellspacing="0" cellpadding="5">
-
-    <tr>
-    <th>Particulars</th>
-    <th>Amount (₹)</th>
-    </tr>
-
-    <tr>
-    <td>
-    Tax liability under regular provisions
-    </td>
-    <td>
-    1,14,32,630
-    </td>
-    </tr>
-
-    <tr>
-    <td>
-    Tax liability under section 115JB
-    </td>
-    <td>
-    86,79,840
-    </td>
-    </tr>
-
-    </table>
-
-
-    <br><br>
-
-    Since the regular income-tax liability is more than the minimum alternate tax
-    liability, Sheetal Ltd. is liable to pay tax under the regular provisions of the
-    Income-tax Act, 1961.
-
-    <br><br>
-
-
-    <table border="1" cellspacing="0" cellpadding="5">
-
-    <tr>
-    <th>Particulars</th>
-    <th>Amount (₹)</th>
-    </tr>
-
-
-    <tr>
-    <td>
-    Tax liability under regular provisions
-    </td>
-    <td>
-    1,14,32,630
-    </td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Less: MAT Credit available of A.Y. 2015-16
-    </td>
-    <td>
-    (20,00,000)
-    </td>
-    </tr>
-
-
-    <tr>
-    <th>
-    Final Tax Liability Payable
-    </th>
-    <th>
-    94,32,630
-    </th>
-    </tr>
-
-    </table>
-
-
-    <br><br>
-
-
-    <strong>
-    Computation of Tax Liability if Company Opts for Section 115BAA
-    </strong>
-
-    <br><br>
-
-    Sheetal Ltd. is eligible to opt for concessional tax regime under section 115BAA
-    where tax rate is 22% plus surcharge @10% and Health and Education Cess @4%.
-
-    <br><br>
-
-    However, in case the company opts for section 115BAA, deduction u/s 35AD will
-    not be available. Depreciation u/s 32 shall be allowed on building and plant and
-    machinery of fertilizer producing unit.
-
-    <br><br>
-
-
-    <table border="1" cellspacing="0" cellpadding="5">
-
-    <tr>
-    <th>Particulars</th>
-    <th>Amount (₹)</th>
-    </tr>
-
-
-    <tr>
-    <td>
-    Profit from Chemical manufacturing unit, Jaipur
-    </td>
-    <td>
-    3,14,20,000
-    </td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Profit from Furniture manufacturing unit, Pune
-    </td>
-    <td>
-    1,15,75,000
-    </td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Profit from Fertilizer producing unit, Narmada
-    </td>
-    <td>
-    2,20,00,000
-    </td>
-    </tr>
-
-
-    <tr>
-    <td>
-    Profit/(Loss) from Warehousing facility
-    </td>
-    <td>
-    (35,00,000)
-    </td>
-    </tr>
-
-
-    <tr>
-    <th>
-    Business Income
-    </th>
-    <th>
-    6,14,95,000
-    </th>
-    </tr>
-
-
-    <tr>
-    <td>
-    Dividend received from ABC Inc.
-    </td>
-    <td>
-    56,00,000
-    </td>
-    </tr>
-
-
-    <tr>
-    <th>
-    Gross Total Income
-    </th>
-    <th>
-    6,70,95,000
-    </th>
-    </tr>
-
-
-    <tr>
-    <td>
-    Less: Deduction u/s 80M
-    </td>
-    <td>
-    (40,00,000)
-    </td>
-    </tr>
-
-
-    <tr>
-    <th>
-    Total Income u/s 115BAA
-    </th>
-    <th>
-    6,30,95,000
-    </th>
-    </tr>
-
-    </table>
-
-
-    <br><br>
-
-
-    <strong>
-    Tax Liability under Section 115BAA
-    </strong>
-
-    <br><br>
-
-
-    Tax rate:
-
-    22% + surcharge @10% + Health and Education Cess @4%
-
-    Effective rate = 25.168%
-
-    <br><br>
-
-
-    <table border="1" cellspacing="0" cellpadding="5">
-
-    <tr>
-    <th>Particulars</th>
-    <th>Amount (₹)</th>
-    </tr>
-
-
-    <tr>
-    <td>
-    Tax on Total Income ₹6,30,95,000 @25.168%
-    </td>
-    <td>
-    1,58,79,750
-    </td>
-    </tr>
-
-
-    <tr>
-    <th>
-    Tax Liability under section 115BAA
-    </th>
-    <th>
-    1,58,79,750
-    </th>
-    </tr>
-
-    </table>
-
-
-    <br><br>
-
-
-    <strong>
-    Suggestion to Sheetal Ltd.
-    </strong>
-
-    <br><br>
-
-    Sheetal Ltd. should not opt for section 115BAA for Assessment Year 2024-25,
-    since the tax liability under section 115BAA is higher compared to the tax liability
-    under regular provisions after considering MAT credit.
-
-    <br><br>
-
-
-    <strong>
-    Final Tax Liability of Sheetal Ltd. for A.Y. 2024-25:
-    ₹94,32,630
-    </strong>
-
-
-    <br><br>
-
-
-    <strong>Reference:</strong><br>
-
-    1. CIT v. Sree Rama Multi Tech Ltd. [2018] 403 ITR 426 (SC) regarding interest
-    earned on share application money deposit being incidental and eligible for set-off
-    against share issue expenses.
-  `
-},
-  {
-  question_id: "DT_MTP_I_2a",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Conversion of Company into LLP",
-  placement: 2,
-  marks: 8,
-  question_html: `
-     ABC Pvt. Ltd was converted into limited liability partnership (LLP) as ABC LLP on 1-10-2023. You are provided with the following particulars of ABC Pvt. Ltd. as on 31-03-2023:</p>
-
-    <ol type="i">
-      <li>Business loss ₹ 54 lakhs (relating to P.Y.2019-20)</li>
-
-      <li>Written down value of the assets as per the Income-tax Act, 1961:
-        <ul>
-          <li>Plant and Machinery (15%) – ₹ 14 lakhs (Market Value ₹ 20 lakhs)</li>
-          <li>Plant and Machinery ₹ 75 lakhs (cost) – deduction claimed u/s 35AD</li>
-          <li>Building (10%) – ₹ 40 lakhs (Market Value ₹ 80 lakhs)</li>
-        </ul>
-      </li>
-
-      <li>Cost of land (acquired in year 2012) ₹ 80 lakhs (Market value ₹ 120 lakhs)</li>
-
-      <li>Expenditure on voluntary retirement incurred by the company during the P.Y.2021-22 is ₹ 28 lakhs. The company has been allowed a deduction of ₹ 5.6 lakhs for each year for the P.Y.2021-22 and P.Y.2022-23 u/s 35DDA.</li>
-
-      <li>Unadjusted MAT credit u/s 115JAA ₹ 8.6 lakhs</li>
-
-      <li>Unabsorbed depreciation ₹ 48 lakhs</li>
-    </ol>
-
-    <p><strong>Explain the tax treatment of each item stated above in the hands of LLP, assuming that the conversion satisfies all the conditions laid down in section 47(xiiib).</strong></p>
-  `,
-  solution_html: `
-    
-
-    <strong>Tax treatment in the hands of ABC LLP on conversion of ABC Pvt. Ltd. into ABC LLP</strong>
-
-    <p><strong>(i) Business loss of ₹ 54 lakhs (relating to P.Y. 2019-20)</strong></p>
-
-    <p>As per section 72A(6A), the business loss of ₹ 54 lakhs of ABC Pvt. Ltd. would be deemed to be the loss of ABC LLP for P.Y. 2023-24 and it would be able to set off and carry forward such loss.</p>
-
-    <p>The carry forward is for 8 assessment years subsequent to the assessment year 2024-25.</p>
-
-    <p>However, if subsequent to the conversion, ABC LLP fails to fulfill any of the conditions mentioned in section 47(xiiib), the set-off of business loss so made in any previous year would be deemed to be the income chargeable to tax in the year in which such conditions are not complied with.</p>
-
-    <br>
-
-    <p><strong>(ii) Depreciation and written down value of assets</strong></p>
-
-    <p>In case of conversion of ABC Pvt. Ltd. into ABC LLP, depreciation on assets shall be apportioned between the company and LLP in the ratio of the number of days for which the assets were used by them.</p>
-
-    <p><strong>Total Depreciation</strong></p>
-
-    <ul>
-      <li>Plant and Machinery (15%) = ₹ 14 lakhs × 15% = ₹ 2,10,000</li>
-      <li>Building (10%) = ₹ 40 lakhs × 10% = ₹ 4,00,000</li>
-    </ul>
-
-    <p><strong>In the hands of ABC LLP (for 183 days)</strong></p>
-
-    <ul>
-      <li>Plant and Machinery (15%) = ₹ 2,10,000 × 183/366 = ₹ 1,05,000</li>
-      <li>Building (10%) = ₹ 4,00,000 × 183/366 = ₹ 2,00,000</li>
-    </ul>
-
-    <p><strong>WDV in the hands of ABC LLP</strong></p>
-
-    <p>As per section 43(6), the actual cost of the block of assets in the hands of ABC LLP shall be the WDV of the block of assets as in the case of ABC Pvt. Ltd. on the date of conversion.</p>
-
-    <ul>
-      <li>WDV of Plant & Machinery (15%) = ₹ 14 lakhs − ₹ 1,05,000 = <strong>₹ 12,95,000</strong></li>
-      <li>WDV of Building (10%) = ₹ 40 lakhs − ₹ 2,00,000 = <strong>₹ 38,00,000</strong></li>
-    </ul>
-
-    <p>Actual cost of Plant and Machinery on which deduction has been allowed or is allowable under section 35AD would be <strong>'NIL'</strong> in the hands of both ABC Pvt. Ltd. and ABC LLP.</p>
-
-    <br>
-
-    <p><strong>(iii) Cost of land acquired in 2012 at ₹ 80 lakhs (Market value ₹ 120 lakhs)</strong></p>
-
-    <p>The cost of acquisition of land in the hands of ABC LLP would be the cost for which ABC Pvt. Ltd. acquired it, i.e., <strong>₹ 80 lakhs</strong>.</p>
-
-    <br>
-
-    <p><strong>(iv) Expenditure on voluntary retirement benefit of ₹ 28 lakhs</strong></p>
-
-    <p>As per section 35DDA, in case of conversion of ABC Pvt. Ltd. into ABC LLP, deduction would be available to ABC LLP for the remaining periods from the previous year in which conversion took place.</p>
-
-    <p>Since deduction of ₹ 5.6 lakhs each has been claimed by ABC Pvt. Ltd. in P.Y. 2021-22 and P.Y. 2022-23, ABC LLP would be eligible for deduction of ₹ 5.6 lakhs each for the remaining three previous years, namely:</p>
-
-    <ul>
-      <li>P.Y. 2023-24</li>
-      <li>P.Y. 2024-25</li>
-      <li>P.Y. 2025-26</li>
-    </ul>
-
-    <p>The deduction shall be allowed under section 35DDA.</p>
-
-    <br>
-
-    <p><strong>(v) Unadjusted MAT credit u/s 115JAA of ₹ 8.6 lakhs</strong></p>
-
-    <p>As per section 115JAA(7), in case of conversion of ABC Pvt. Ltd. into ABC LLP, the credit for MAT paid by ABC Pvt. Ltd. cannot be availed by the successor LLP, i.e., ABC LLP.</p>
-
-    <br>
-
-    <p><strong>(vi) Unabsorbed depreciation of ₹ 48 lakhs</strong></p>
-
-    <p>As per section 72A(6A), ABC LLP would be able to carry forward and set off the unabsorbed depreciation of ₹ 48 lakhs of ABC Pvt. Ltd.</p>
-
-    <p>However, if subsequent to the conversion, ABC LLP fails to fulfill any of the conditions mentioned in section 47(xiiib), the set-off of depreciation so made in any previous year would be deemed to be the income chargeable to tax in the year in which such conditions are not complied with.</p>
-  `
-},
-{
-  question_id: "DT_MTP_I_2b",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Double Taxation Relief",
-  placement: 2,
-  marks: 6,
-  question_html: `
-     Mr. Mani Prasad, aged 71 years furnished the following information in respect of income earned by him for the previous year ended 31-03-2024:</p>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>India</strong></td>
-      </tr>
-
-      <tr>
-        <td>Pension from State Government</td>
-        <td>4,80,000</td>
-      </tr>
-
-      <tr>
-        <td>Short-term capital gains on sale of plot</td>
-        <td>3,20,000</td>
-      </tr>
-
-      <tr>
-        <td>Deposit in PPF Account</td>
-        <td>1,50,000</td>
-      </tr>
-
-      <tr>
-        <td>Speculative Income</td>
-        <td>1,56,000</td>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>Country M</strong></td>
-      </tr>
-
-      <tr>
-        <td>Agricultural Income (gross)</td>
-        <td>86,000</td>
-      </tr>
-
-      <tr>
-        <td>Dividends from a company incorporated in Country M (gross) [Exempt in Country M]</td>
-        <td>68,000</td>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>Country N</strong></td>
-      </tr>
-
-      <tr>
-        <td>Business loss (proprietary business) [Not eligible for set off against other incomes in Country N]</td>
-        <td>1,16,000</td>
-      </tr>
-
-      <tr>
-        <td>Gross rental income from a house property (No statutory deduction was available in Country N)</td>
-        <td>3,20,000</td>
-      </tr>
-
-      <tr>
-        <td>Municipal taxes paid in respect of the above property (not allowed as deduction in Country N)</td>
-        <td>21,000</td>
-      </tr>
-    </table>
-
-    <br>
-
-    <p><strong>Additional Information:</strong></p>
-
-    <ol>
-      <li>There is no agreement under section 90 for relief for avoidance of double taxation between India and Country M and Country N where the incomes have accrued or arisen.</li>
-
-      <li>Mr. Mani Prasad is resident in India, and he has paid applicable taxes on incomes earned in Country M and Country N, where the applicable tax rates are 10% and 5%, respectively.</li>
-    </ol>
-
-    <p><strong>Compute the total income and net tax liability of Mr. Mani Prasad after providing relief under section 91 for A.Y. 2024-25. Mr. Mani Prasad is paying tax under default tax regime under section 115BAC.</strong></p>
-  `,
-  solution_html: `
-    
-
-    <p>Since Mr. Mani Prasad is resident in India for the P.Y. 2023-24, his global income would be subject to tax in India. Therefore, income earned by him in Country M and Country N would be taxable in India. He would, however, be entitled to deduction under section 91, since India does not have a DTAA with Country M and Country N, and all conditions under section 91 are satisfied.</p>
-
-    <br>
-
-    <strong>Computation of Total Income of Mr. Mani Prasad for A.Y. 2024-25</strong>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td><strong>Income under the head "Salaries"</strong></td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>
-          Pension from State Government<br>
-          Less: Standard deduction u/s 16(ia) [Allowable as per section 115BAC]
-        </td>
-        <td>
-          4,80,000<br>
-          (50,000)<br>
-          <strong>4,30,000</strong>
-        </td>
-      </tr>
-
-      <tr>
-        <td><strong>Income from House Property</strong></td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>
-          Rental income from property in Country N<br>
-          Less: Municipal taxes<br>
-          Less: Deduction u/s 24(a) @30%
-        </td>
-        <td>
-          3,20,000<br>
-          (21,000)<br>
-          (89,700)<br>
-          <strong>2,09,300</strong>
-        </td>
-      </tr>
-
-      <tr>
-        <td><strong>Profits and Gains of Business or Profession</strong></td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>
-          Speculative income in India<br>
-          Less: Set-off of business loss from proprietary business in Country N u/s 70
-        </td>
-        <td>
-          1,56,000<br>
-          (1,16,000)<br>
-          <strong>40,000</strong>
-        </td>
-      </tr>
-
-      <tr>
-        <td><strong>Capital Gains</strong><br>Short-term capital gains on sale of plot in India</td>
-        <td><strong>3,20,000</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Income from Other Sources</strong></td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>
-          Agricultural income from Country M [Not exempt u/s 10(1), since it is earned from land situated outside India]<br>
-          Dividend from a company in Country M
-        </td>
-        <td>
-          86,000<br>
-          68,000<br>
-          <strong>1,54,000</strong>
-        </td>
-      </tr>
-
-      <tr>
-        <th>Gross Total Income</th>
-        <th>11,53,300</th>
-      </tr>
-
-      <tr>
-        <td>Less: Deduction under Chapter VI-A [No deduction allowable as per section 115BAC]</td>
-        <td>Nil</td>
-      </tr>
-
-      <tr>
-        <th>Total Income</th>
-        <th>11,53,300</th>
-      </tr>
-    </table>
-
-    <br>
-
-    <strong>Computation of Net Tax Liability for A.Y. 2024-25</strong>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td>
-          Tax on ₹11,53,300<br>
-          Upto ₹3,00,000 - Nil<br>
-          ₹3,00,001 to ₹6,00,000 @5%<br>
-          ₹6,00,001 to ₹9,00,000 @10%<br>
-          ₹9,00,001 to ₹11,53,300 @15%
-        </td>
-        <td>
-          -<br>
-          15,000<br>
-          30,000<br>
-          37,995<br>
-          <strong>82,995</strong>
-        </td>
-      </tr>
-
-      <tr>
-        <td>Add: Health & Education Cess @4%</td>
-        <td>3,320</td>
-      </tr>
-
-      <tr>
-        <td>Total Tax Liability</td>
-        <td><strong>86,315</strong></td>
-      </tr>
-
-      <tr>
-        <td>Less: Rebate under section 91 (Working Note)</td>
-        <td>(11,101)</td>
-      </tr>
-
-      <tr>
-        <td><strong>Net Tax Liability</strong></td>
-        <td><strong>75,214</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Net Tax Liability (Rounded Off)</strong></td>
-        <td><strong>75,210</strong></td>
-      </tr>
-    </table>
-
-    <br>
-
-    <strong>Working Note – Calculation of Rebate under Section 91</strong>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td>Average rate of tax in India = (₹86,315 / ₹11,53,300 × 100)</td>
-        <td>7.484%</td>
-      </tr>
-
-      <tr>
-        <td><strong>Doubly Taxed Income – Country M</strong></td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>Agricultural Income</td>
-        <td>86,000</td>
-      </tr>
-
-      <tr>
-        <td>Dividend from company in Country M (Not includible since exempt in Country M)</td>
-        <td>—</td>
-      </tr>
-
-      <tr>
-        <td>Relief u/s 91 @7.484% (Lower of Indian rate 7.484% and Country M tax rate 10%)</td>
-        <td>6,436</td>
-      </tr>
-
-      <tr>
-        <td><strong>Doubly Taxed Income – Country N</strong></td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>Income from House Property less business loss set-off (₹2,09,300 − ₹1,16,000)</td>
-        <td>93,300</td>
-      </tr>
-
-      <tr>
-        <td>Relief u/s 91 @5% (Lower of Indian rate 7.484% and Country N tax rate 5%)</td>
-        <td>4,665</td>
-      </tr>
-
-      <tr>
-        <th>Total Relief under Section 91</th>
-        <th>11,101</th>
-      </tr>
-    </table>
-  `
-},
-{
-  question_id: "DT_MTP_I_3a",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Charitable Trusts, Electoral Trusts & Taxation of Anonymous Donations",
-  placement: 3,
-  marks: 8,
-  question_html: `
-     Examine the following based on the relevant provisions of the Income-tax Act, 1961 and judicial pronouncements:</p>
-
-    <ol type="i">
-      <li>
-        Satvik Public Charitable Trust sold one of its buildings which was held by it for charitable purposes, for ₹ 4.2 lakhs on 28th September, 2023. The asset was acquired on 25-06-2022 for ₹ 2.20 lakhs. It invested ₹ 3 lakhs in fixed deposits for the tenure of 2 years.
-      </li>
-
-      <li>
-        HelpAge, a trust established for the purpose of religious and charitable purposes, runs a temple and a school. During the year 2023-24, it received anonymous donations amounting to ₹ 3 crores for the temple and ₹ 8 crores for the school.
-      </li>
-
-      <li>
-        M/s XYZ, an electoral trust incorporated in the year 2022, provides the following information in respect of its transactions for the year 2023-24:
-        <ul>
-          <li>Total voluntary contributions received – ₹ 420 lakhs</li>
-          <li>Surplus brought forward from earlier previous years – ₹ 18 lakhs</li>
-          <li>Expenses incurred for the purpose of managing its affairs – ₹ 8 lakhs</li>
-        </ul>
-
-        What is the amount of surplus that can be distributed by the electoral trust, assuming all other conditions as provided under the Income-tax Act, 1961 are satisfied?
-      </li>
-    </ol>
-  `,
-  solution_html: `
-    
-
-    <p><strong>(i) Sale of Building by Satvik Public Charitable Trust</strong></p>
-
-    <p>As per section 11(1A), where a capital asset held under trust (building, in this case) is transferred and only a part of the net consideration is utilized for acquiring another capital asset, the amount of capital gains deemed to have been utilised for charitable or religious purposes shall be the excess of the proceeds utilised over the cost of the asset transferred.</p>
-
-    <p>In the present case, short-term capital gain of <strong>₹ 2,00,000</strong> (₹ 4,20,000 – ₹ 2,20,000) would arise on transfer of the building held under trust, since the building was held for not more than 24 months.</p>
-
-    <p>The trust invested <strong>₹ 3,00,000</strong> out of the net consideration of <strong>₹ 4,20,000</strong> in fixed deposits for a tenure of two years.</p>
-
-    <p>Where the net consideration on sale of a capital asset is invested in fixed deposits, it is regarded as utilisation for acquiring another capital asset. Accordingly, capital gains utilised for investing in fixed deposits are deemed to be applied for charitable purposes.</p>
-
-    <p>Since only part of the net consideration (₹ 3,00,000 out of ₹ 4,20,000) is utilised, the amount of short-term capital gain deemed to have been applied for charitable purposes is:</p>
-
-    <ul>
-      <li>Proceeds utilised = ₹ 3,00,000</li>
-      <li>Less: Cost of transferred asset = ₹ 2,20,000</li>
-      <li><strong>Amount deemed to be applied = ₹ 80,000</strong></li>
-    </ul>
-
-    <p>The balance capital gain of <strong>₹ 1,20,000</strong> is taxable in the hands of the trust. However, applying such income to the objects of the trust would make the transaction tax neutral.</p>
-
-    <br>
-
-    <p><strong>(ii) Anonymous Donations received by HelpAge Trust</strong></p>
-
-    <p>As per section 115BBC, anonymous donations received by a trust or institution referred to under section 11 are taxable at 30% to the extent they exceed the higher of:</p>
-
-    <ul>
-      <li>5% of the total donations received by the assessee; or</li>
-      <li>₹ 1 lakh.</li>
-    </ul>
-
-    <p>However, section 115BBC does not apply to anonymous donations received by trusts established wholly for religious and charitable purposes, except where such anonymous donations are specifically directed towards any university, educational institution, hospital or medical institution run by such trust.</p>
-
-    <p>HelpAge is a trust established for both religious and charitable purposes and runs a temple as well as a school.</p>
-
-    <ul>
-      <li>The anonymous donation of <strong>₹ 3 crores</strong> received for the temple is <strong>not liable</strong> to tax under section 115BBC.</li>
-      <li>The anonymous donation of <strong>₹ 8 crores</strong> received for the school is <strong>liable</strong> to tax under section 115BBC.</li>
-    </ul>
-
-    <br>
-
-    <p><strong>(iii) Distribution by Electoral Trust</strong></p>
-
-    <p>Any voluntary contribution received by an electoral trust is exempt if the trust:</p>
-
-    <ol>
-      <li>Distributes to a registered political party during the previous year at least 95% of the aggregate donations received during the year together with surplus brought forward from earlier previous years; and</li>
-      <li>Functions in accordance with the rules made by the Central Government.</li>
-    </ol>
-
-    <p>The electoral trust may spend for managing its affairs:</p>
-
-    <ul>
-      <li>Up to 5% of the total contributions received during the year; subject to</li>
-      <li>A maximum of ₹ 5 lakhs in the first year of incorporation; and</li>
-      <li>₹ 3 lakhs in subsequent years.</li>
-    </ul>
-
-    <p>The distributable contribution is computed as follows:</p>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹ in lakhs)</th>
-      </tr>
-      <tr>
-        <td>Voluntary contributions received</td>
-        <td>420</td>
-      </tr>
-      <tr>
-        <td>Add: Surplus brought forward</td>
-        <td>18</td>
-      </tr>
-      <tr>
-        <td>Less: Permissible management expenses (Lower of 5% of ₹420 lakhs or ₹3 lakhs)</td>
-        <td>(3)</td>
-      </tr>
-      <tr>
-        <th>Distributable Contribution</th>
-        <th>435</th>
-      </tr>
-    </table>
-
-    <br>
-
-    <p>Since the trust is in its subsequent year, the maximum permissible management expenditure is <strong>₹ 3 lakhs</strong> although the actual expenditure incurred is ₹ 8 lakhs.</p>
-
-    <p>Accordingly, <strong>M/s XYZ Electoral Trust can distribute ₹ 435 lakhs</strong>, which also exceeds the minimum required distribution of <strong>₹ 416.10 lakhs</strong> (95% of ₹ 438 lakhs).</p>
-  `
-},
-{
-  question_id: "DT_MTP_I_3b",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Transfer Pricing",
-  placement: 3,
-  marks: 6,
-  question_html: `
-    </p>
-
-    <ol type="i">
-      <li>
-        Trax & Co. is engaged in providing scientific research services to several non-resident clients. Such services are also provided to Olive Inc., which guarantees 12% of the total loans of Trax & Co.
-        <br><br>
-        Examine whether transfer pricing provisions are attracted in respect of this transaction.
-      </li>
-
-      <br>
-
-      <li>
-        Without prejudice to the answer to (i) above, assuming that transfer pricing provisions are attracted in this case and that the Assessing Officer had made a primary adjustment of ₹ 310 lakhs to the transfer price in the P.Y. 2021-22 vide order dated 31.03.2023 and the same was accepted by Trax & Co., what are the consequent requirements as per the Income-tax Act, 1961 and the implications of non-compliance with the said requirements?
-        <br><br>
-        Assume that the transaction is denominated in Indian Rupees and no amount has been repatriated upto 31.03.2024. The one-year marginal cost of fund lending rate of State Bank of India as on 01.04.2023 is 9%.
-      </li>
-    </ol>
-  `,
-  solution_html: `
-    
-
-    <p><strong>(i) Applicability of Transfer Pricing Provisions</strong></p>
-
-    <p>Provision of scientific research services falls within the scope of an international transaction under section 92B.</p>
-
-    <p>Trax & Co. and Olive Inc. are deemed to be associated enterprises as per section 92A(2)(d), since Olive Inc. guarantees not less than 10% of the total borrowings of Trax & Co.</p>
-
-    <p>In the present case, Olive Inc. guarantees <strong>12%</strong> of the total loans of Trax & Co. Hence, Trax & Co. and Olive Inc. are deemed to be associated enterprises.</p>
-
-    <p>Since there is an international transaction between associated enterprises, <strong>transfer pricing provisions are attracted</strong> in this case.</p>
-
-    <br>
-
-    <p><strong>(ii) Consequent Requirements and Implications of Non-compliance</strong></p>
-
-    <p>Where the Assessing Officer has made a primary adjustment of <strong>₹ 310 lakhs</strong> to the transfer price and the same has been accepted by Trax & Co., secondary adjustment has to be made in the books of account as per <strong>section 92CE</strong>, since:</p>
-
-    <ul>
-      <li>The primary adjustment exceeds <strong>₹ 100 lakhs</strong>; and</li>
-      <li>The primary adjustment relates to <strong>P.Y. 2021-22</strong>.</li>
-    </ul>
-
-    <p>The excess money determined based on the primary adjustment has to be repatriated to India within <strong>90 days</strong> from the date of the order.</p>
-
-    <p>If the excess money is not repatriated within the prescribed period, it shall be deemed to be an advance made by Trax & Co. to Olive Inc., and interest shall be computed at:</p>
-
-    <p><strong>One-year Marginal Cost of Funds Lending Rate (MCLR) of SBI + 3.25%</strong>, since the international transaction is denominated in Indian Rupees.</p>
-
-    <p>In the present case:</p>
-
-    <ul>
-      <li>One-year SBI MCLR = <strong>9%</strong></li>
-      <li>Add: 3.25%</li>
-      <li><strong>Applicable Interest Rate = 12.25%</strong></li>
-    </ul>
-
-    <p>Since no amount has been repatriated up to 31.03.2024, the excess money shall be deemed to be an advance, and interest shall be computed from <strong>01.04.2023</strong>, being the date of the Assessing Officer's order.</p>
-
-    <p><strong>Interest Computation:</strong></p>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-      <tr>
-        <td>Primary Adjustment</td>
-        <td>310,00,000</td>
-      </tr>
-      <tr>
-        <td>Interest Rate</td>
-        <td>12.25%</td>
-      </tr>
-      <tr>
-        <td><strong>Interest for P.Y. 2023-24</strong></td>
-        <td><strong>37,97,500</strong></td>
-      </tr>
-    </table>
-
-    <br>
-
-    <p><strong>Alternative Option:</strong></p>
-
-    <p>Trax & Co. may opt to pay additional income-tax under section 92CE at the rate of <strong>20.9664%</strong> (Tax @18% + Surcharge @12% + Health & Education Cess @4%) on the primary adjustment.</p>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-      <tr>
-        <td>Primary Adjustment</td>
-        <td>310,00,000</td>
-      </tr>
-      <tr>
-        <td>Additional Tax @20.9664%</td>
-        <td>64,99,584</td>
-      </tr>
-    </table>
-
-    <p>If such additional income-tax is paid, <strong>secondary adjustment is not required</strong> to be made.</p>
-  `
-},
-{
-  question_id: "DT_MTP_I_4a",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Tax Recovery and Collection",
-  placement: 4,
-  marks: 6,
-  question_html: `
-     Marigold Ltd. had a total turnover of ₹ 70 crores in the previous year 2022-23. It provides the facility of payment through debit cards, credit cards, net banking and mobile wallets but does not provide the facility for accepting payment through the prescribed electronic modes under section 269SU.</p>
-
-    <p>Examine the consequences under the Income-tax Act, 1961 for failure to provide the prescribed electronic modes of payment. Also state whether any relief is available from such penalty and the authority competent to impose the penalty.</p>
-  `,
-  solution_html: `
-    
-
-    <p>As per <strong>section 269SU</strong>, Marigold Ltd. is required to provide facility for accepting payment through the prescribed electronic modes, in addition to the facility for other electronic modes of payment of debit card or credit card provided by Marigold Ltd., since its total turnover in business during the immediately preceding previous year, i.e., P.Y. 2022-23 is <strong>₹ 70 crores</strong>, which exceeds the prescribed threshold of <strong>₹ 50 crores</strong>.</p>
-
-    <p><strong>The prescribed electronic modes are:</strong></p>
-
-    <ul>
-      <li>Debit Card powered by RuPay;</li>
-      <li>Unified Payments Interface (UPI) (BHIM-UPI); and</li>
-      <li>Unified Payments Interface Quick Response Code (UPI QR Code) (BHIM-UPI QR Code).</li>
-    </ul>
-
-    <p>The failure to provide facility for electronic modes of payment prescribed under section 269SU by Marigold Ltd. would attract a penalty under <strong>section 271DB</strong> of a sum of <strong>₹ 5,000 for every day</strong> during which such failure continues.</p>
-
-    <p>However, penalty shall <strong>not be imposed</strong>, if Marigold Ltd. proves that there were <strong>good and sufficient reasons</strong> for such failure.</p>
-
-    <p>Further, any such penalty shall be imposed by the <strong>Joint Commissioner</strong>.</p>
-  `
-},
-{
-  question_id: "DT_MTP_I_4b",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Tax Recovery",
-  placement: 4,
-  marks: 6,
-  question_html: `
-     Mr. Raghav is an assessee in default in respect of income-tax arrears. Five years ago, he had transferred a piece of land to his son, who was 40 years old at the time of transfer. On 05.10.2023, he gifted a diamond necklace to his son's wife. He also owns bank fixed deposits, receivables from S & Co. Ltd. and a residential apartment situated in Australia.</p>
-
-    <p>Examine the powers of the Tax Recovery Officer (TRO) to recover the tax arrears by attachment of the above properties under the provisions of the Income-tax Act, 1961.</p>
-  `,
-  solution_html: `
-    
-
-    <p>When an assessee is in default or is deemed to be in default in making a payment of tax, the <strong>Tax Recovery Officer (TRO)</strong> may draw up under his signature a statement in the prescribed form specifying the amount of arrears due from the assessee and shall proceed to recover from such assessee the amount specified in the certificate by, <em>inter alia</em>, attachment and sale of the assessee's movable or immovable property.</p>
-
-    <p>The assessee's movable or immovable property shall include any property which has been transferred, directly or indirectly, by the assessee to his spouse or minor child or son's wife or son's minor child, otherwise than for adequate consideration, and which is held by, or stands in the name of, any of the persons aforesaid.</p>
-
-    <p>In the present case, Mr. Raghav had transferred his land five years ago to his son, who was <strong>40 years old</strong> at that time. He also gifted a diamond necklace to his son's wife on <strong>05.10.2023</strong>. He also has bank fixed deposits, receivables from S & Co. Ltd. and a residential apartment in Australia.</p>
-
-    <p><strong>The Tax Recovery Officer can proceed to recover the tax by attaching:</strong></p>
-
-    <ul>
-      <li>Bank fixed deposits.</li>
-      <li>Receivables from S & Co. Ltd.</li>
-      <li>Residential apartment situated in Australia.</li>
-    </ul>
-
-    <p>He can also proceed to recover the tax by attaching the <strong>diamond necklace gifted to his son's wife</strong>.</p>
-
-    <p>However, he <strong>cannot</strong> proceed to recover the tax by attaching the <strong>land transferred to his son</strong>, since at the time of transfer, his son was a <strong>major</strong>.</p>
-  `
-},
-{
-  question_id: "DT_MTP_I_4c",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Income Deemed to Accrue or Arise in India",
-  placement: 4,
-  marks: 8,
-  question_html: `
-     Angelo and James, who are non-residents, transferred their shares in Flix Inc., a company incorporated in Country M, on 01.06.2023.</p>
-
-    <p>The following information is available:</p>
-
-    <ul>
-      <li>Book value of the assets of Flix Inc. on the last balance sheet date preceding the date of transfer = ₹ 1,000 crores.</li>
-      <li>Book value of the assets of Flix Inc. on the date of transfer = ₹ 1,300 crores.</li>
-      <li>Fair market value of the assets of Flix Inc. on the specified date = ₹ 1,100 crores.</li>
-      <li>Fair market value of the assets of XYZ Co. (Indian company) on the specified date = ₹ 600 crores.</li>
-    </ul>
-
-    <p>Examine whether the capital gains arising to Angelo and James on transfer of shares of Flix Inc. would be deemed to accrue or arise in India under the provisions of the Income-tax Act, 1961.</p>
-  `,
-  solution_html: `
-    
-
-    <p>Capital gain arising in the hands of Angelo and James from transfer of a capital asset situated in India would be deemed to accrue or arise in India.</p>
-
-    <p>Shares of Flix Inc., Country M, shall be deemed to be situated in India if those shares derive directly or indirectly, their value substantially from assets located in India.</p>
-
-    <p>Shares of Flix Inc. would be deemed to derive their value substantially from the assets located in India, if on the <strong>specified date</strong>, the fair market value of Indian assets (without reduction of liabilities):</p>
-
-    <ul>
-      <li>Exceeds <strong>₹ 10 crores</strong>; and</li>
-      <li>Represents at least <strong>50%</strong> of the value of all the assets owned by Flix Inc.</li>
-    </ul>
-
-    <p><strong>Specified date</strong> would be the date of transfer, i.e., <strong>01.06.2023</strong>, since the book value of the assets of Flix Inc. on the date of transfer, i.e., <strong>₹ 1,300 crores</strong>, exceeds the book value of the assets as on the last balance sheet date preceding the date of transfer, i.e., <strong>₹ 1,000 crores</strong>, by at least <strong>15%</strong>.</p>
-
-    <p>Shares of Flix Inc. derive their value substantially from assets located in India since the fair market value of assets located in India (without reduction of liabilities) on <strong>01.06.2023</strong>, being the specified date, i.e., <strong>₹ 600 crores</strong>, exceeds <strong>₹ 10 crores</strong> and represents more than <strong>50%</strong>, i.e., <strong>54.545%</strong>, of the fair market value of assets of Flix Inc., i.e., <strong>₹ 1,100 crores</strong>.</p>
-
-    <p>Hence, the shares of Flix Inc. would be deemed to be a <strong>capital asset situated in India</strong> and the capital gains from the transfer of shares of Flix Inc. by Angelo and James would be deemed to accrue or arise in India.</p>
-
-    <p>Accordingly, the capital gains arising from transfer of shares of Flix Inc. would be <strong>taxable in the hands of Angelo and James in India</strong> as per the provisions of the Income-tax Act, 1961.</p>
-  `
-},
-{
-  question_id: "DT_MTP_I_4c",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Income Deemed to Accrue or Arise in India",
-  placement: 4,
-  marks: 8,
-  question_html: `
-    Angelo and James, who are non-residents, transferred their shares in Flix Inc., a company incorporated in Country M, on 01.06.2023.</p>
-
-    <p>The following information is available:</p>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹ in crores)</th>
-      </tr>
-      <tr>
-        <td>Book value of the assets of Flix Inc. as on the balance sheet date immediately preceding the date of transfer</td>
-        <td>1,000</td>
-      </tr>
-      <tr>
-        <td>Book value of the assets of Flix Inc. on the date of transfer</td>
-        <td>1,300</td>
-      </tr>
-      <tr>
-        <td>Fair market value of all the assets of Flix Inc. on the specified date</td>
-        <td>1,100</td>
-      </tr>
-      <tr>
-        <td>Fair market value of the assets located in India (represented by investment in XYZ Co., an Indian company) on the specified date</td>
-        <td>600</td>
-      </tr>
-    </table>
-
-    <br>
-
-    <p><strong>Examine, with reasons, whether the capital gains arising to Angelo and James on transfer of shares of Flix Inc. would be deemed to accrue or arise in India under the provisions of the Income-tax Act, 1961.</strong></p>
-  `,
-  solution_html: `
-    
-
-    <p>As per section 9(1)(i), income arising through the transfer of a capital asset situated in India is deemed to accrue or arise in India.</p>
-
-    <p>Further, a share or interest in a company or entity registered or incorporated outside India shall be deemed to be situated in India if such share or interest derives, directly or indirectly, its value substantially from the assets located in India.</p>
-
-    <p>For this purpose, the share or interest shall be deemed to derive its value substantially from assets located in India if, on the <strong>specified date</strong>, the value of such Indian assets:</p>
-
-    <ul>
-      <li>Exceeds <strong>₹ 10 crores</strong>; and</li>
-      <li>Represents at least <strong>50%</strong> of the value of all the assets owned by the foreign company or entity.</li>
-    </ul>
-
-    <p><strong>Determination of Specified Date</strong></p>
-
-    <p>The specified date means:</p>
-
-    <ul>
-      <li>The date on which the accounting period of the foreign company ends immediately preceding the date of transfer; or</li>
-      <li>The date of transfer, if the book value of the assets on the date of transfer exceeds the book value of the assets on the last balance sheet date preceding the date of transfer by at least <strong>15%</strong>.</li>
-    </ul>
-
-    <p>In the present case:</p>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹ in crores)</th>
-      </tr>
-      <tr>
-        <td>Book value of assets as per last balance sheet</td>
-        <td>1,000</td>
-      </tr>
-      <tr>
-        <td>Book value of assets on date of transfer</td>
-        <td>1,300</td>
-      </tr>
-      <tr>
-        <td>Increase in book value</td>
-        <td>300</td>
-      </tr>
-      <tr>
-        <td>Percentage increase [(300 ÷ 1,000) × 100]</td>
-        <td>30%</td>
-      </tr>
-    </table>
-
-    <br>
-
-    <p>Since the increase in book value is <strong>30%</strong>, which is more than <strong>15%</strong>, the <strong>specified date is the date of transfer, i.e., 01.06.2023</strong>.</p>
-
-    <br>
-
-    <p><strong>Whether the shares derive substantial value from assets located in India</strong></p>
-
-    <table border="1" cellspacing="0" cellpadding="5">
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹ in crores)</th>
-      </tr>
-      <tr>
-        <td>Fair Market Value of Indian assets</td>
-        <td>600</td>
-      </tr>
-      <tr>
-        <td>Fair Market Value of all assets of Flix Inc.</td>
-        <td>1,100</td>
-      </tr>
-      <tr>
-        <td>Percentage of Indian assets [(600 ÷ 1,100) × 100]</td>
-        <td>54.545%</td>
-      </tr>
-    </table>
-
-    <br>
-
-    <ul>
-      <li>The value of Indian assets is <strong>₹ 600 crores</strong>, which exceeds <strong>₹ 10 crores</strong>.</li>
-      <li>The value of Indian assets represents <strong>54.545%</strong> of the value of all the assets of Flix Inc., which exceeds the prescribed limit of <strong>50%</strong>.</li>
-    </ul>
-
-    <p>Therefore, the shares of <strong>Flix Inc.</strong> are deemed to be situated in India under section 9(1)(i).</p>
-
-    <p>Accordingly, the capital gains arising to <strong>Angelo and James</strong>, being non-residents, on transfer of shares of Flix Inc. shall be <strong>deemed to accrue or arise in India</strong> and shall be chargeable to tax in India under the provisions of the Income-tax Act, 1961.</p>
-  `
-},
-{
-  question_id: "DT_MTP_I_5a",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Assessment Procedure, Appeals & Revision, Offences & Prosecution",
-  placement: 5,
-  marks: 8,
-  question_html: `
-     Answer any two of the following three sub-parts (i), (ii), (iii) on the basis of decided case laws, bringing out the following –</p>
-    <ol type="1">
-      <li>Issue involved</li>
-      <li>Relevant provisions of law</li>
-      <li>Analysis and Conclusion</li>
-    </ol>
-
-    <p><strong>(i)</strong> During the scrutiny assessment of Orange Ltd., a company engaged in manufacture and distribution of packaged Coconut water and fresh drinks, the Assessing Officer increased the income passed an order of demand. Aggrieved by the order, the assessee filed an appeal to CIT(A), who confirmed the order of Assessing Officer. The assessee further appealed to Appellate Tribunal requesting for the stay of collection of tax, which the Tribunal provided initially for 180 days on deposit of 20% of the amount of tax by Orange Ltd. Thereafter, the Bench was functioning intermittently and therefore, the disputed matter could not be disposed off. The company applied for extension of stay and was granted extension upto 365 days. The Appellate Tribunal did not dispose off the appeal before the time extended for collection of tax. The revenue served an order of demand citing the reason that the order of stay automatically gets vacated post the expiry of 365 days. The assessee seeks your opinion as to whether the contention of the revenue is justified.</p>
-
-    <p><strong>(ii)</strong> The assessment of Mr. Sharma was completed u/s 143(3) of the Income-tax Act 1961 with an addition of income of ₹ 8.5 lakhs to the returned income. Mr. Sharma contends that the order of assessment is bad in law as no notice was issued u/s 143(2) even though he had participated in the assessment proceedings. The Assessing Officer, relying on section 292BB, contends that since Mr. Sharma has participated in assessment proceedings, he cannot raise such objection. Examine the validity of the contentions of both Mr. Sharma as well as the Assessing Officer.</p>
-
-    <p><strong>(iii)</strong> Fast Construction Pvt. Ltd. is engaged in the construction of bridges and flyovers. During the previous year 2023-24, it made payment to various parties and deducted tax amounting to ₹ 18 lakhs. However, the company failed to deposit the said amount with the income-tax department within the time prescribed under the Income-tax Act, 1961. The company submitted that it is facing financial hardship since a large sum of money has been stuck-up with its debtors and also with the income-tax department in the form of tax refunds. It is further submitted that inspite of financial crisis, the company has suo-moto deposited the TDS amount along-with interest u/s 201(1A), before receiving any notice from the income-tax department in this regard. However, prosecution proceedings were initiated under section 276B against the company and its directors. The company has approached you to advise in the matter.</p>
-    <p style="text-align: right;"><strong>(2 x 4 = 8 Marks)</strong></p>
-  `,
-  solution_html: `
-    
-
-    <p><strong>(i) Stay of Demand and Automatic Vacation after 365 days</strong></p>
-    
-    <ul>
-      <li><strong>Issue Involved:</strong> The issue under consideration is whether the stay order can be automatically vacated upon expiry of extended period of stay of 365 days, where the delay in disposing of the appeal is not attributable to the assessee.</li>
-      <li><strong>Relevant provision of law:</strong> The third proviso to section 254(2A) provides that where the appeal filed before the Appellate Tribunal is not disposed of within the period of stay or extended period of stay granted by the Tribunal, the order of stay shall stand vacated after the expiry of 365 days, even if the delay in disposing of the appeal is not attributable to the assessee.</li>
-      <li><strong>Analysis & Conclusion:</strong> This provision would result in the automatic vacation of a stay upon the expiry of 365 days, even if the Appellate Tribunal could not take up the appeal in time for no fault of the assessee. Thus, the vacation of stay in favour of the Department would ensue even if the Department is itself responsible for the delay in hearing the appeal. This will cause undue hardship to the assessee, even where he is not at fault. In this sense, the provision is arbitrary and disproportionate so far as the assessee is concerned.<br><br>
-      The contention of the revenue is not justified. Any order of stay shall stand vacated after the expiry of the period or periods mentioned in the section, only if the delay in disposing of the appeal is attributable to the assessee.</li>
-    </ul>
-    <p><em><strong>Note –</strong> The facts given in the question are similar to the facts in <strong>DCIT v. Pepsi Foods Ltd (2021) 433 ITR 295</strong>, wherein the above issue came up before the Supreme Court. The above answer is based on the rationale of the Supreme Court ruling in that case.</em></p>
-
-    <hr style="border: 0; border-top: 1px dashed #ccc; margin: 20px 0;">
-
-    <p><strong>(ii) Validity of Notice u/s 143(2) vis-à-vis Section 292BB</strong></p>
-    
-    <ul>
-      <li><strong>Issue Involved:</strong> The issue under consideration is whether the participation by the assessee in assessment proceedings would make the omission to issue notice under section 143(2) a curable defect on account of the deeming provision under section 292BB.</li>
-      <li><strong>Relevant provision of law:</strong> As per section 292BB, any notice which is required to be served upon an assessee shall be deemed to have been duly served and the assessee would be precluded from taking any objection that the notice was -
-        <ol type="a">
-          <li>not served upon him; or</li>
-          <li>not served upon him in time; or</li>
-          <li>served upon him in an improper manner,</li>
-        </ol>
-        if he had appeared in any proceedings or co-operated in any enquiry relating to assessment or re-assessment.
-      </li>
-      <li><strong>Analysis & Conclusion:</strong> Issue of notice under section 143(2) is mandatory for making a regular assessment under section 143(3). Section 292BB is a deeming provision that seeks to cure defects in any notice issued under any provision of the Income-tax Act, 1961, if the assessee has participated in the proceedings.<br><br>
-      For section 292BB to apply, the notice must have emanated from the Department. It is only the infirmities in the manner of service of notice that the section seeks to cure. The section is not intended to cure the complete absence of notice itself.<br><br>
-      Accordingly, non-issuance of notice under section 143(2) is not a curable defect under section 292BB inspite of participation by the assessee in assessment proceedings.<br><br>
-      In the present case, since the assessment of Mr. Sharma was completed u/s 143(3) without issuing notice u/s 143(2), the assessment is bad in law and not a curable defect u/s 292BB. Therefore, the contention of Mr. Sharma is valid and the contention of the Assessing Officer is invalid in spite of the fact that Mr. Sharma participated in the assessment proceedings.</li>
-    </ul>
-    <p><em><strong>Note –</strong> The facts given in the question are similar to the facts in <strong>CIT v. Laxman Das Khandelwal (2019) 417 ITR 325</strong>, wherein the issue came up before the Supreme Court. The above answer is based on the rationale of the Supreme Court in the said case.</em></p>
-
-    <hr style="border: 0; border-top: 1px dashed #ccc; margin: 20px 0;">
-
-    <p><strong>(iii) Prosecution under Section 276B and Reasonable Cause under Section 278AA</strong></p>
-    
-    <ul>
-      <li><strong>Issue Involved:</strong> The issue under consideration is whether prosecution proceedings can be initiated where tax deducted has been deposited by the assessee suo moto, after the time prescribed under the Act but before receiving notice from the income-tax department, along with interest under section 201(1A) and the assessee has shown reasonable cause for such delay.</li>
-      <li><strong>Relevant provisions of law:</strong> Prosecution proceedings are attracted under section 276B, if a person fails to pay to the credit of the Central Government, the tax deducted at source by him as required under the provisions of the Act. The punishment is rigorous imprisonment for not less than 3 months but which may extend to 7 years and with fine.<br><br>
-      Section 278AA, however, provides that no person would be punishable for such failure if he proves that there was reasonable cause for the same.</li>
-      <li><strong>Analysis & Conclusion:</strong> The CBDT has, vide Circular No. 24/2019 dated 9.9.2019, in exercise of the powers under section 119, listed out the offences covered under Chapter XXII of the Income-tax Act, 1961 in respect of which prosecution proceedings shall be launched by Approving Authority being the Sanctioning Authority where the quantum of offences exceed the prescribed monetary threshold. Accordingly, in case of failure to pay TDS under section 276B or failure to pay TCS u/s 276BB, no prosecution will be processed if the TDS/TCS amount does not exceed ₹ 25 lakhs and delay in deposit is less than 60 days.<br><br>
-      In this case, the company has reasonable and sufficient cause since it was facing financial hardship on account of large sum of money stuck up with the debtors and also with the income-tax department on account of refunds. Inspite of the financial crisis, the company has suo moto deposited the TDS along with interest under section 201(1A) of the Act, before receiving any notice from the income-tax department in this regard.<br><br>
-      Since it has deposited the TDS along with interest suo moto before receiving any notice from the department and it has also shown reasonable cause for such delay in deposit, the company cannot be punishable for the delay in deposit of TDS. The initiation of prosecution proceedings under section 276B against the company and the directors is, therefore, not correct.</li>
-    </ul>
-    <p><em><strong>Note -</strong> The facts given in the question are similar to the facts in <strong>ACIT v. AT-Dev Prabha (JV) and others (2023) 454 ITR 59</strong>, wherein the above issue came up before the Supreme Court. The above answer is based on the rationale of the Supreme Court in the said case read along with the CBDT Circular.</em></p>
-  `
-},
-{
-  question_id: "DT_MTP_I_5b",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Transfer Pricing & Other Anti-Avoidance Measures",
-  placement: 5,
-  marks: 6,
-  question_html: `
-     Describe the three-tier structure for transfer pricing documentation mandated by BEPS Action Plan 13. Which provisions under the Income-tax Act, 1961 dealt with Master File and CbC reporting.</p>
-    <p style="text-align: right;"><strong>(6 Marks)</strong></p>
-  `,
-  solution_html: `
-    
-
-    <p>BEPS Action Plan 13 contains a <strong>three-tier standardized approach</strong> to transfer pricing documentation which consists of:</p>
-
-    <ul>
-      <li>
-        <strong>(i) Master file:</strong> Master file requires MNEs to provide tax administrations with high-level information regarding their global business operations and transfer pricing policies. The master file is to be delivered by MNEs directly to local tax administrations.
-      </li>
-      <li>
-        <strong>(ii) Local file:</strong> Local file requires maintaining of transactional information specific to each country in detail covering related-party transactions and the amounts involved in those transactions. In addition, relevant financial information regarding specific transactions, a comparability analysis and analysis of the selection and application of the most appropriate transfer pricing method should also be captured. The local file is to be delivered by MNEs directly to local tax administrations.
-      </li>
-      <li>
-        <strong>(iii) Country-by-Country (CbC) report:</strong> CbC report requires MNEs to provide an annual report of economic indicators viz. the amount of revenue, profit before income tax, income tax paid and accrued in relation to the tax jurisdiction in which they do business. CbC reports are required to be filed in the jurisdiction of tax residence of the ultimate parent entity, being subsequently shared between other jurisdictions through automatic exchange of information mechanism.
-      </li>
-    </ul>
-
-    <br>
-    <p><strong>Provisions under the Income-tax Act, 1961:</strong></p>
-    <p>A specific reporting regime in respect of CbC reporting and also the master file has been incorporated in the Income-tax Act, 1961. The essential elements have been incorporated in the Income-tax Act, 1961 while remaining aspects would be dealt with in detail in the Income-tax Rules, 1962.</p>
-
-    <ul>
-      <li><strong>Section 286</strong> of the Income-tax Act, 1961 contains the provisions relating to <strong>Country-by-Country (CbC) reporting</strong> requirement and related matters.</li>
-      <li><strong>Section 92D</strong> of the Income-tax Act, 1961 contains the provisions relating to maintenance and furnishing of the <strong>Master file</strong>.</li>
-    </ul>
-  `
-},
-{
-  question_id: "DT_MTP_I_6a",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "General Anti-Avoidance Rules (GAAR)",
-  placement: 6,
-  marks: 4,
-  question_html: `
-     Critically examine the following cases and discuss whether the provisions of General Anti-avoidance Rules (GAAR) can be invoked in these cases?</p>
-    <ol type="i">
-      <li>Shiva Ltd., an Indian company has 2 manufacturing units, unit X in the Special Economic Zone (SEZ) and unit Y in non-SEZ. Manufacturing activities are carried out in unit Y while unit X only does the packaging of the goods manufactured by unit Y. In its books of accounts, it shows the manufacturing to be carried out in unit X and claims allowable deductions.</li>
-      <li>Vishnu Ltd., an Indian company has 2 manufacturing units, unit M in the Special Economic Zone (SEZ) and unit N in non-SEZ. It transfers the goods manufactured by unit N to unit M at a price significantly lower than the market value of the goods and thus becomes eligible for higher deductions.</li>
-    </ol>
-  `,
-  solution_html: `
-    
-
-    <p><strong>Applicability of General Anti-Avoidance Rules (GAAR)</strong></p>
-    
-    <ul>
-      <li>
-        <strong>(i) Case of Shiva Ltd.:</strong> In the present case, Shiva Ltd., an Indian company has 2 manufacturing units, unit X in the SEZ and unit Y in non-SEZ. Though unit X only does the packaging of goods manufactured by unit Y, the company, in its books of account, shows the goods manufactured by unit Y as manufacture of goods by unit X to enjoy exemption under section 10AA. <br><br>
-        This is a case of <strong>misrepresentation of facts</strong> by showing manufacture of non-SEZ unit as manufacture of SEZ unit. Hence, this is an arrangement of <strong>tax evasion</strong> and not tax avoidance. Tax evasion, being unlawful, can be dealt with directly by establishing correct facts. <strong>GAAR provisions need not be invoked in such a case.</strong>
-      </li>
-      <br>
-      <li>
-        <strong>(ii) Case of Vishnu Ltd.:</strong> In this case, goods manufactured by unit N, a non-SEZ unit, being a non-eligible business, are transferred to unit M, a SEZ unit, being an eligible business, at a price significantly lower than the market value of the goods to claim higher deduction under section 10AA in respect of unit M.<br><br>
-        As there is no misrepresentation of facts or false submissions, it is <strong>not a case of tax evasion</strong>. The company has tried to take advantage of tax provisions by diverting profits from non-SEZ unit to SEZ unit. However, this is not the intention of the legislation.<br><br>
-        Such tax avoidance is specifically dealt with through the specific provisions contained in <strong>section 10AA(9)</strong>, as per which provisions of <strong>section 80-IA(8)</strong> would get attracted in such a case. Further, if the aggregate of such transactions entered into in the relevant previous year exceed the threshold of ₹ 20 crore, domestic transfer pricing regulations under <strong>section 92BA</strong> would be attracted. Hence, the Revenue <strong>need not invoke GAAR</strong> in such a case, though GAAR and SAAR can co-exist as per clarification given in the CBDT Circular.
-      </li>
-    </ul>
-  `
-},
-{
-  question_id: "DT_MTP_I_6b",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Deductions under Chapter VI-A & Professional Ethics",
-  placement: 6,
-  marks: 6,
-  question_html: `
-     Right & Co, a firm engaged in retail business, employed 30 new employees on 1.4.2022 on a monthly salary of ₹ 24,500 to be paid by account payee cheque. In addition, each employee was entitled to 10% employer contribution to recognised provident fund. The employees were also entitled to transport allowance of ₹ 3,500 p.m. paid in cash. The gross total income of Right & Co. included profits and gains from business of ₹ 75 lakhs.</p>
-    <p>The firm claimed deduction under section 80JJAA of ₹ 26,46,000, being 30% of ₹ 88,20,000 lakh (30 new employees x ₹ 24,500 p.m. x 12) on the basis of the report of the chartered accountant issued in Form 10DA. The same chartered accountant was also the tax auditor of the firm. The chartered accountant contended that “emoluments” do not include employer contribution to PF. Also, cash payments were not to be considered as “additional employee cost” for the purpose of section 80JJAA. Hence, only ₹ 24,500 p.m. per employee paid by account payee cheque has to be treated as additional employee cost. Since the same does not exceed the limit of ₹ 25,000 p.m. and the employees have been employed for more than 240 days in the P.Y.2022-23, the employees would qualify as “additional employees” for the purpose of deduction under section 80JJAA for A.Y.2023-24.</p>
-    <p>Is his contention correct? Examine the ethical implications in this case.</p>
-  `,
-  solution_html: `
-    
-
-    <p>Deduction under section 80JJAA is allowable to an assessee to whom section 44AB applies and whose gross total income includes any profits and gains derived from business, in respect of employment of new employees. The amount of deduction is 30% of additional employee cost incurred in the course of such business in the previous year, for three assessment years including the assessment year relevant to the previous year in which such employment is provided.</p>
-    
-    <ul>
-      <li><strong>Additional employee cost:</strong> Means the total emoluments paid or payable to additional employees employed during the previous year. However, in the case of an existing business, the additional employee cost shall be nil, if emoluments are paid otherwise than by an account payee cheque or account payee bank draft or use of ECS through bank account or other prescribed electronic mode.</li>
-      <li><strong>Emoluments:</strong> Means any sum paid or payable to an employee in lieu of his employment by whatever name called but does not include, <em>inter alia</em>, contribution by employer to provident fund.</li>
-      <li><strong>Additional employee:</strong> Means an employee who has been employed during the previous year and whose employment has the effect of increasing the total number of employees employed by the employer as on the last day of the preceding year, but does not include, <em>inter alia</em>, an employee whose total emoluments are more than ₹ 25,000 p.m.</li>
-    </ul>
-
-    <p><strong>Analysis of Contentions:</strong></p>
-    <ul>
-      <li>The contention of the chartered accountant that the emoluments do not include employer contribution to PF is <strong>correct</strong>.</li>
-      <li>However, emoluments <strong>include ₹ 3,500 paid in cash</strong> by way of transport allowance to the employee. Hence, the total emoluments per employee is <strong>₹ 28,000 p.m.</strong> (₹ 24,500 + ₹ 3,500).</li>
-      <li>Due to this reason, the 30 employees employed on 1.4.2022 <strong>will not qualify as “additional employees”</strong> for the purpose of deduction under section 80JJAA, since their total emoluments are more than ₹ 25,000 p.m.</li>
-    </ul>
-    <p>Hence, Right & Co. is <strong>not eligible for any deduction under section 80JJAA</strong> due to failure to fulfil the condition for being treated as an “additional employee”. The contention of the Chartered Accountant is therefore <strong>incorrect</strong>.</p>
-
-    <p><strong>Ethical Implications:</strong></p>
-    <p>In this case, the chartered accountant has failed to ensure compliance with the condition stipulated for claim of deduction under section 80JJAA and has wrongly issued the report in <strong>Form 10DA</strong> certifying the deduction claimed by the assessee under section 80JJAA.</p>
-    <p>Also, clause 33 of Form 3CD requires section-wise details of deductions, if any, admissible under Chapter VI-A. Here again, the tax auditor has to ensure that the assessee fulfils all the conditions specified in the section under which the deduction is claimed. However, in this case, the tax auditor has failed to do so.</p>
-    <p>On account of such failure, <strong>Clause (7) of Part I of the Second Schedule to the Chartered Accountants Act, 1949</strong> (gross negligence in the conduct of professional duties) may be invoked against the Chartered Accountant.</p>
-  `
-},
-{
-  question_id: "DT_MTP_I_6c",
-  source: "ICAI Mock Test Paper Series I - March 2024",
-  chapter_name: "Advance Rulings",
-  placement: 6,
-  marks: 4,
-  question_html: `
-    The Indian branch of D Co Ltd, Country K has carried out some transactions with LT Co Ltd, Bengaluru in the financial year 2023-24. The value of the transaction is ₹ 600 crores. LT Co Ltd. applied for advance ruling in January, 2024 to know exactly the tax consequences of its transactions with the non-resident D Co Ltd., Country K, both for itself and on non-resident. Application for ruling is accepted by Board for Advance Rulings (BAR). On 30.4.2024, BAR pronounced its ruling and said ruling was communicated to LT Co. Ltd. on the same date. LT Co. Ltd. was, however, not satisfied with said ruling.</p>
-    <p>State whether the advance ruling pronounced by BAR is binding on LT Co. Ltd. Is there any remedy available to LT Co. Ltd. if it is aggrieved with the said ruling? Examine.</p>
-  `,
-  solution_html: `
-
-    <p>The advance ruling pronounced by the Board for Advance Rulings (BAR) is <strong>not binding</strong> on LT Co. Ltd.</p>
-    
-    <p><strong>Remedy Available to the Assessee:</strong></p>
-    <p><strong>Section 245W</strong> provides that the applicant who is aggrieved by any ruling pronounced or order passed by the Board for Advance Rulings may <strong>appeal to the High Court</strong> against such ruling. He has to do so <strong>within sixty days</strong> from the date of the communication of that ruling or order, in the prescribed form and manner.</p>
-    <p>Accordingly, if LT Co. Ltd. is aggrieved by the advance ruling pronounced by BAR, it can file an appeal before the High Court <strong>on or before 29th June 2024</strong> (since the ruling was communicated on 30.4.2024).</p>
-    <p>The High Court can grant an extension of a <strong>further period of 30 days</strong> for filing the appeal, if it is satisfied, on an application made by LT Co. Ltd. in this behalf, that it was prevented by sufficient cause from presenting the appeal within the 60 days period as specified above.</p>
-  `
-},
-
-{
-  question_id: "DT_MTPMAY24_II_1",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "Computation of Total Income",
-    "Depreciation",
-    "Section 40A(2)",
-    "Capital Gains",
-    "MAT",
-    "Section 115BAB"
-  ],
-  placement: 1,
-  marks: 14,
-  question_html: `
-    <p>Fun Limited, a domestic company, set-up and commenced business of manufacturing of mixer grinder on 01-04-2023 in the State of Madhya Pradesh. The net profit of the company as per Statement of Profit and Loss for the year ended 31st March, 2024, revealed profit of <strong>₹ 1,47,50,000</strong> after debiting or crediting the following items:</p>
-
-    <ol type="i">
-      <li>Depreciation charged during the year amounted to <strong>₹ 34,00,000</strong>.</li>
-
-      <li>Lumpsum consideration of <strong>₹ 36 lakhs</strong> paid to a foreign company for obtaining designs & models of mixer grinder on <strong>12-12-2023</strong>.</li>
-
-      <li>Purchased raw material valued at <strong>₹ 96 lakhs</strong> from Gold Ltd. in which directors have substantial interest. The market value of the goods is <strong>₹ 82 lakhs</strong>.</li>
-
-      <li>Cash subsidy of <strong>₹ 15 lakhs</strong> received from State Government on acquisition of new plant & machinery [mentioned at point (c) in additional information] acquired on <strong>01-07-2023</strong> which was credited to Statement of Profit and Loss.</li>
-
-      <li>Legal expenses incurred for issue of bonus shares amounting to <strong>₹ 6 lakhs</strong> and legal expenses for issue of right shares amounting to <strong>₹ 8 lakhs</strong>.</li>
-
-      <li>Short-term capital gains of <strong>₹ 15 lakhs</strong> arising on transfer of a capital asset being equity shares in a company on which Securities Transaction Tax (STT) is chargeable.</li>
-    </ol>
-
-    <p><strong>Additional Information:</strong></p>
-
-    <ol type="a">
-      <li>Depreciation eligible under section 32 is <strong>₹ 36 lakhs</strong>.</li>
-
-      <li>During the previous year 2023-24, the company transferred unlisted equity shares for a consideration of <strong>₹ 22,00,000</strong> which were acquired on <strong>01-05-2023</strong>. The cost of acquisition of these shares was <strong>₹ 12,00,000</strong>.</li>
-
-      <li>New Plant & Machinery was acquired on <strong>01-07-2023</strong> for <strong>₹ 75 lakhs</strong>. Payment of <strong>₹ 10 lakhs</strong> was made by bearer cheque and the balance through RTGS. Depreciation on this machinery is not included in the depreciation amount given at point (a).</li>
-    </ol>
-
-    <p>The book profit for the previous year 2023-24 is <strong>₹ 320 lakhs</strong>.</p>
-
-    <p><strong>Compute the total income and tax liability of Fun Limited for the Assessment Year 2024-25 in the most beneficial manner, clearly stating the reasons for the treatment of each item.</strong></p>
-  `,
-  solution_html: `
-    <p><strong>Computation of Total Income and Tax Liability of Fun Limited for A.Y. 2024-25</strong></p>
-
-    <p><strong>Step 1: Compute Business Income</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-      <tr>
-        <td>Net Profit as per Statement of Profit & Loss</td>
-        <td>1,47,50,000</td>
-      </tr>
-      <tr>
-        <td>Add: Depreciation as per books</td>
-        <td>34,00,000</td>
-      </tr>
-      <tr>
-        <td>Add: Cost of designs & models (capital expenditure)</td>
-        <td>36,00,000</td>
-      </tr>
-      <tr>
-        <td>Add: Excess payment to related party u/s 40A(2) (₹96 lakh − ₹82 lakh)</td>
-        <td>14,00,000</td>
-      </tr>
-      <tr>
-        <td>Add: Legal expenses on issue of right shares (capital expenditure)</td>
-        <td>8,00,000</td>
-      </tr>
-      <tr>
-        <td><strong>Total Additions</strong></td>
-        <td><strong>92,00,000</strong></td>
-      </tr>
-      <tr>
-        <td>Adjusted Profit</td>
-        <td>2,39,50,000</td>
-      </tr>
-      <tr>
-        <td>Less: STCG on listed equity shares taxable under Capital Gains</td>
-        <td>15,00,000</td>
-      </tr>
-      <tr>
-        <td>Less: Government subsidy credited to P&L</td>
-        <td>15,00,000</td>
-      </tr>
-      <tr>
-        <td>Business Profit before depreciation</td>
-        <td>2,09,50,000</td>
-      </tr>
-      <tr>
-        <td>Less: Depreciation u/s 32 (including additional depreciation and depreciation on intangible asset)</td>
-        <td>58,00,000</td>
-      </tr>
-      <tr>
-        <td><strong>Business Income</strong></td>
-        <td><strong>1,51,50,000</strong></td>
-      </tr>
-    </table>
-
-    <p><strong>Notes:</strong></p>
-    <ul>
-      <li>Designs and models are capital assets eligible for depreciation as intangible assets under section 32.</li>
-      <li>Excess purchase price paid to Gold Ltd. is disallowed under section 40A(2).</li>
-      <li>Legal expenses for issue of bonus shares are allowable as revenue expenditure.</li>
-      <li>Legal expenses for issue of rights shares are capital expenditure and hence disallowed.</li>
-      <li>Government subsidy received for acquisition of plant and machinery is deducted from the actual cost and is therefore not taxable.</li>
-      <li>₹10 lakh paid through bearer cheque is excluded from the actual cost of the asset.</li>
-      <li>Additional depreciation is allowable since the company is engaged in manufacturing and the plant was put to use for more than 180 days.</li>
-    </ul>
-
-    <p><strong>Step 2: Capital Gains</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-      <tr>
-        <td>Short-term capital gain on listed equity shares (u/s 111A)</td>
-        <td>15,00,000</td>
-      </tr>
-      <tr>
-        <td>Short-term capital gain on unlisted equity shares (₹22,00,000 − ₹12,00,000)</td>
-        <td>10,00,000</td>
-      </tr>
-      <tr>
-        <td><strong>Total Capital Gains</strong></td>
-        <td><strong>25,00,000</strong></td>
-      </tr>
-    </table>
-
-    <p><strong>Total Income</strong></p>
-
-    <p>Business Income : <strong>₹1,51,50,000</strong></p>
-    <p>Add: Capital Gains : <strong>₹25,00,000</strong></p>
-    <p><strong>Total Income = ₹1,76,50,000</strong></p>
-
-    <p><strong>Tax Liability under Regular Provisions</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-      <tr>
-        <td>Tax on Business Income @25%</td>
-        <td>40,37,500</td>
-      </tr>
-      <tr>
-        <td>Tax on STCG u/s 111A @15%</td>
-        <td>2,25,000</td>
-      </tr>
-      <tr>
-        <td>Total Tax</td>
-        <td>42,62,500</td>
-      </tr>
-      <tr>
-        <td>Add: Surcharge @7%</td>
-        <td>2,98,375</td>
-      </tr>
-      <tr>
-        <td>Add: Health & Education Cess @4%</td>
-        <td>1,82,435</td>
-      </tr>
-      <tr>
-        <td><strong>Tax Liability under Regular Provisions</strong></td>
-        <td><strong>₹47,43,310</strong></td>
-      </tr>
-    </table>
-
-    <p><strong>Tax Liability under Section 115JB (MAT)</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-      <tr>
-        <td>Book Profit</td>
-        <td>3,20,00,000</td>
-      </tr>
-      <tr>
-        <td>MAT @15%</td>
-        <td>48,00,000</td>
-      </tr>
-      <tr>
-        <td>Add: Surcharge @7%</td>
-        <td>3,36,000</td>
-      </tr>
-      <tr>
-        <td>Add: Health & Education Cess @4%</td>
-        <td>2,05,440</td>
-      </tr>
-      <tr>
-        <td><strong>MAT Liability</strong></td>
-        <td><strong>₹53,41,440</strong></td>
-      </tr>
-    </table>
-
-    <p><strong>Tax Liability under Section 115BAB</strong></p>
-
-    <p>Since Fun Limited is a new domestic manufacturing company incorporated and commenced manufacturing within the prescribed period, it is eligible to opt for section 115BAB.</p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-      <tr>
-        <td>Total Income (after adding back additional depreciation)</td>
-        <td>1,86,50,000</td>
-      </tr>
-      <tr>
-        <td>Total Tax (including tax on special rate incomes)</td>
-        <td>28,67,500</td>
-      </tr>
-      <tr>
-        <td>Add: Surcharge @10%</td>
-        <td>2,86,750</td>
-      </tr>
-      <tr>
-        <td>Add: Health & Education Cess @4%</td>
-        <td>1,26,170</td>
-      </tr>
-      <tr>
-        <td><strong>Total Tax Liability under section 115BAB</strong></td>
-        <td><strong>₹32,80,420</strong></td>
-      </tr>
-    </table>
-
-    <p><strong>Conclusion:</strong></p>
-
-    <p>Tax liability under section <strong>115BAB (₹32,80,420)</strong> is lower than the tax liability under the regular provisions (<strong>₹47,43,310</strong>) and the MAT liability under section 115JB (<strong>₹53,41,440</strong>).</p>
-
-    <p><strong>Hence, Fun Limited should opt for the concessional tax regime under section 115BAB, since it results in the minimum tax liability.</strong></p>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_2a",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "Assessment of Partnership Firms",
-    "Section 40(b)",
-    "Section 10AA",
-    "Capital Gains",
-    "Section 54EC",
-    "Depreciation"
-  ],
-  placement: 2,
-  marks: 8,
-  question_html: `
-    <p>The Profit and Loss Account of <strong>Heros and Sons</strong>, a partnership firm, showed a net profit of <strong>₹ 80 lakhs</strong> after debiting/crediting the following sums:</p>
-
-    <ol type="i">
-      <li>Interest on capital @14% - <strong>₹ 7,00,000</strong>.</li>
-
-      <li>Interest on loan taken from one of the partners @15% - <strong>₹ 90,000</strong>.</li>
-
-      <li>Interest on bank fixed deposits made out of surplus funds - <strong>₹ 25,000 (Gross)</strong>.</li>
-
-      <li>Depreciation as per books of account - <strong>₹ 1,02,000</strong>.</li>
-
-      <li>A building purchased in the year 2018 having a WDV as on 01.04.2023 of <strong>₹ 36.45 lakhs</strong> was sold on <strong>05.11.2023</strong> for <strong>₹ 90 lakhs</strong>. The differential amount was credited to the Profit and Loss Account. The building was the only asset in the block.</li>
-    </ol>
-
-    <p><strong>Additional Information:</strong></p>
-
-    <ol type="a">
-      <li>The firm has four partners. Only two are working partners. The partnership deed authorises payment of interest to partners in the range of <strong>12% to 16%</strong> and also payment of remuneration to all the four partners @ <strong>₹ 20,000 per month</strong> (not debited to Profit and Loss Account).</li>
-
-      <li>The firm applied for establishing a unit in SEZ and the Letter of Approval was granted on <strong>30.03.2020</strong>. However, it started operations in the SEZ only on <strong>15.10.2020</strong>. The total turnover, export turnover received in convertible foreign exchange up to <strong>30.09.2024</strong> and net profit for the year ended 31.03.2024 were <strong>₹ 120 lakhs</strong>, <strong>₹ 40 lakhs</strong> and <strong>₹ 7.5 lakhs</strong>, respectively. The net profit is included in the profit of ₹ 80 lakhs mentioned above.</li>
-
-      <li>Out of the amount received from sale of building, the firm invested <strong>₹ 60 lakhs</strong> on <strong>02.04.2024</strong> in 5-year specified bonds of the National Highways Authority of India (NHAI). The bonds were issued on <strong>31.05.2024</strong>.</li>
-
-      <li>Depreciation as per the Income-tax Rules, 1962 is <strong>₹ 14,000</strong>, excluding depreciation on assets mentioned in (e) and (f) below.</li>
-
-      <li>WDV of Motor Car as on <strong>01.04.2023</strong> - <strong>₹ 6,80,000</strong>.</li>
-
-      <li>Cost of mobile phones (purchased and put to use on <strong>11.10.2023</strong>) - <strong>₹ 20,000</strong>.</li>
-    </ol>
-
-    <p><strong>Compute the Total Income of the firm for the Assessment Year 2024-25 giving reasons/explanations for the treatment of each item under the normal provisions of the Income-tax Act, 1961.</strong></p>
-  `,
-  solution_html: `
-    <p><strong>Computation of Total Income of Heros and Sons for A.Y. 2024-25</strong></p>
-
-    <p><strong>I. Profits and Gains of Business or Profession</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td>Net Profit as per Profit and Loss Account</td>
-        <td>80,00,000</td>
-      </tr>
-
-      <tr>
-        <td>Add: Interest on partners' capital disallowed u/s 40(b) [Interest allowable only up to 12%; excess 2% i.e., ₹7,00,000 × 2/14]</td>
-        <td>1,00,000</td>
-      </tr>
-
-      <tr>
-        <td>Add: Interest on partner's loan disallowed u/s 40(b) [Interest allowable only up to 12%; excess 3% i.e., ₹90,000 × 3/15]</td>
-        <td>18,000</td>
-      </tr>
-
-      <tr>
-        <td>Add: Depreciation as per books</td>
-        <td>1,02,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Additions</strong></td>
-        <td><strong>2,20,000</strong></td>
-      </tr>
-
-      <tr>
-        <td>Adjusted Profit</td>
-        <td>82,20,000</td>
-      </tr>
-
-      <tr>
-        <td>Less: Interest on bank fixed deposits assessable under the head "Income from Other Sources"</td>
-        <td>25,000</td>
-      </tr>
-
-      <tr>
-        <td>Less: Profit on sale of building taxable under the head "Capital Gains"</td>
-        <td>53,55,000</td>
-      </tr>
-
-      <tr>
-        <td>Business Profit before depreciation</td>
-        <td>28,40,000</td>
-      </tr>
-
-      <tr>
-        <td>Less: Depreciation under the Income-tax Rules:</td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>&nbsp;&nbsp;&nbsp;Depreciation on other assets</td>
-        <td>14,000</td>
-      </tr>
-
-      <tr>
-        <td>&nbsp;&nbsp;&nbsp;Motor Car (₹6,80,000 × 15%)</td>
-        <td>1,02,000</td>
-      </tr>
-
-      <tr>
-        <td>&nbsp;&nbsp;&nbsp;Mobile Phone (₹20,000 × 15% × 50%)</td>
-        <td>1,500</td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Depreciation</strong></td>
-        <td><strong>1,17,500</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Business Profit</strong></td>
-        <td><strong>27,22,500</strong></td>
-      </tr>
-    </table>
-
-    <br>
-
-    <p><strong>Book Profit for the purpose of Section 40(b)</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td>Business Profit</td>
-        <td>27,22,500</td>
-      </tr>
-
-      <tr>
-        <td>Less: Remuneration to working partners allowable under section 40(b)</td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>&nbsp;&nbsp;&nbsp;90% of first ₹3,00,000</td>
-        <td>2,70,000</td>
-      </tr>
-
-      <tr>
-        <td>&nbsp;&nbsp;&nbsp;60% of balance ₹24,22,500</td>
-        <td>14,53,500</td>
-      </tr>
-
-      <tr>
-        <td>Maximum permissible remuneration</td>
-        <td>17,23,500</td>
-      </tr>
-
-      <tr>
-        <td>Actual remuneration payable (₹20,000 × 12 × 2 working partners)</td>
-        <td>4,80,000</td>
-      </tr>
-
-      <tr>
-        <td>Deduction allowable (Lower of above)</td>
-        <td>4,80,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Business Income</strong></td>
-        <td><strong>22,42,500</strong></td>
-      </tr>
-    </table>
-
-    <br>
-
-    <p><strong>II. Capital Gains</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td>Sale consideration of building</td>
-        <td>90,00,000</td>
-      </tr>
-
-      <tr>
-        <td>Less: WDV of building block</td>
-        <td>36,45,000</td>
-      </tr>
-
-      <tr>
-        <td>Short-term Capital Gain under section 50</td>
-        <td>53,55,000</td>
-      </tr>
-
-      <tr>
-        <td>Less: Exemption under section 54EC (restricted to ₹50 lakhs)</td>
-        <td>50,00,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Taxable Short-term Capital Gain</strong></td>
-        <td><strong>3,55,000</strong></td>
-      </tr>
-    </table>
-
-    <p><strong>Note:</strong></p>
-
-    <ul>
-      <li>Although the capital gain arises under section 50, exemption under section 54EC is available because the building is a long-term capital asset.</li>
-
-      <li>The investment was made within six months from the date of transfer. The allotment of bonds after expiry of six months does not affect the exemption.</li>
-
-      <li>The maximum exemption under section 54EC is restricted to ₹50 lakhs.</li>
-    </ul>
-
-    <br>
-
-    <p><strong>III. Income from Other Sources</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td>Interest on bank fixed deposits</td>
-        <td>25,000</td>
-      </tr>
-    </table>
-
-    <br>
-
-    <p><strong>Gross Total Income</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td>Business Income</td>
-        <td>22,42,500</td>
-      </tr>
-
-      <tr>
-        <td>Capital Gains</td>
-        <td>3,55,000</td>
-      </tr>
-
-      <tr>
-        <td>Income from Other Sources</td>
-        <td>25,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Gross Total Income</strong></td>
-        <td><strong>26,22,500</strong></td>
-      </tr>
-    </table>
-
-    <br>
-
-    <p><strong>Less: Deduction under Section 10AA</strong></p>
-
-    <p>The unit is eligible for deduction under section 10AA since:</p>
-
-    <ul>
-      <li>Letter of Approval was obtained on or before 31.03.2020.</li>
-      <li>The unit commenced operations before 31.03.2021.</li>
-    </ul>
-
-    <p>Deduction = ₹7,50,000 × ₹40,00,000 / ₹1,20,00,000 = <strong>₹2,50,000</strong>.</p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td>Gross Total Income</td>
-        <td>26,22,500</td>
-      </tr>
-
-      <tr>
-        <td>Less: Deduction under section 10AA</td>
-        <td>2,50,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Income</strong></td>
-        <td><strong>₹23,72,500</strong></td>
-      </tr>
-    </table>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_2b",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "Residential Status",
-    "Salary",
-    "Capital Gains",
-    "Indirect Transfer",
-    "Income from Other Sources",
-    "Section 9"
-  ],
-  placement: 2,
-  marks: 6,
-  question_html: `
-    <p>Mr. Albert, a non-resident and American citizen, is employed in an American company. The American company has a Permanent Establishment (PE) in India. Albert visited India during the Financial Year 2023-24 on official work and stayed in India for <strong>80 days</strong>. His salary for that period was <strong>₹ 25,00,000</strong>, which is borne by the Indian PE.</p>
-
-    <p>Albert held <strong>1,200 shares</strong> of Shine Pvt. Ltd. (SPL), an Indian company, since <strong>31.12.2018</strong>, which he acquired for <strong>₹ 35 per share</strong>. For acquiring the shares, he remitted <strong>USD 50,000</strong> to India on <strong>15.12.2018</strong>. He sold these shares on <strong>20.08.2023</strong> for <strong>₹ 63 per share</strong>.</p>
-
-    <p>Albert also held <strong>2,000 equity shares</strong> of YoC Inc., another American company, which he had acquired for dollars equivalent to <strong>₹ 145 per share</strong> in 2018. YoC Inc. follows April to March as its financial year. He sold all these shares for dollars equivalent to <strong>₹ 615 per share</strong> to Mishel, another non-resident, on <strong>10.10.2023</strong>.</p>
-
-    <p>The relevant information of YoC Inc. as on <strong>31.03.2024</strong> is as follows:</p>
-
-    <ol type="i">
-      <li>Total value of assets - <strong>₹ 15 crores</strong>.</li>
-      <li>Total value of immovable properties worldwide - <strong>₹ 12 crores</strong>.</li>
-      <li>Immovable properties held in India (included above) - <strong>₹ 8 crores</strong>.</li>
-    </ol>
-
-    <p>Dividend from YoC Inc. received in India on <strong>28.06.2023</strong> amounted to <strong>₹ 1,32,000</strong>.</p>
-
-    <p><strong>You are required to compute the total income taxable in India of Mr. Albert, ignoring the provisions of the DTAA between India and USA.</strong></p>
-
-    <p><strong>Exchange Rates (1 USD):</strong></p>
-
-    <table>
-      <tr>
-        <th>Date</th>
-        <th>Buying Rate</th>
-        <th>Selling Rate</th>
-      </tr>
-      <tr>
-        <td>15.12.2018</td>
-        <td>₹66</td>
-        <td>₹68</td>
-      </tr>
-      <tr>
-        <td>31.12.2018</td>
-        <td>₹68</td>
-        <td>₹70</td>
-      </tr>
-      <tr>
-        <td>20.08.2023</td>
-        <td>₹90</td>
-        <td>₹92</td>
-      </tr>
-    </table>
-  `,
-  solution_html: `
-    <p><strong>Computation of Total Income of Mr. Albert for A.Y. 2024-25</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>Income under the head "Salaries"</strong></td>
-      </tr>
-
-      <tr>
-        <td>Salary received for services rendered in India</td>
-        <td>25,00,000</td>
-      </tr>
-
-      <tr>
-        <td>Less: Standard Deduction under section 16(ia)</td>
-        <td>(50,000)</td>
-      </tr>
-
-      <tr>
-        <td><strong>Income from Salary</strong></td>
-        <td><strong>24,50,000</strong></td>
-      </tr>
-
-      <tr>
-        <td colspan="2">
-          <strong>Note:</strong>
-          <ul>
-            <li>Salary is deemed to accrue or arise in India under section 9(1)(ii), since it is received for services rendered in India.</li>
-            <li>Exemption under section 10(6)(vi) is not available because the salary is borne by the Indian Permanent Establishment (PE) of the foreign employer, even though Mr. Albert stayed in India for less than 90 days.</li>
-          </ul>
-        </td>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>Capital Gains</strong></td>
-      </tr>
-
-      <tr>
-        <td>Sale consideration of 1,200 shares of Shine Pvt. Ltd.<br><small>(1,200 × ₹63 ÷ 91, being average of TTBR ₹90 and TTSR ₹92)</small></td>
-        <td>USD 830.77</td>
-      </tr>
-
-      <tr>
-        <td>Less: Cost of acquisition<br><small>(1,200 × ₹35 ÷ 69, being average of TTBR ₹68 and TTSR ₹70)</small></td>
-        <td>USD 608.70</td>
-      </tr>
-
-      <tr>
-        <td>Long-term Capital Gain = USD 222.07 × TTBR ₹90</td>
-        <td>19,986</td>
-      </tr>
-
-      <tr>
-        <td colspan="2">
-          <strong>Note:</strong>
-          <ul>
-            <li>Capital gain on transfer of shares of Shine Pvt. Ltd. is taxable in India since the shares are situated in India.</li>
-          </ul>
-        </td>
-      </tr>
-
-      <tr>
-        <td>Capital Gain on transfer of shares of YoC Inc.</td>
-        <td>Nil</td>
-      </tr>
-
-      <tr>
-        <td colspan="2">
-          <strong>Reason:</strong>
-          <ul>
-            <li>Shares of a foreign company are taxable in India only if they derive their value substantially from assets located in India.</li>
-            <li>Indian assets = ₹8 crores, which does not exceed the threshold of ₹10 crores.</li>
-            <li>Hence, capital gain on transfer of YoC Inc. shares is <strong>not taxable in India</strong>.</li>
-          </ul>
-        </td>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>Income from Other Sources</strong></td>
-      </tr>
-
-      <tr>
-        <td>Dividend received from YoC Inc. in India</td>
-        <td>1,32,000</td>
-      </tr>
-
-      <tr>
-        <td colspan="2">
-          <strong>Reason:</strong>
-          <ul>
-            <li>The dividend is taxable in India since it is received in India.</li>
-          </ul>
-        </td>
-      </tr>
-
-      <tr>
-        <td><strong>Gross Total Income / Total Income</strong></td>
-        <td><strong>26,01,986</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Income (Rounded Off)</strong></td>
-        <td><strong>₹26,01,990</strong></td>
-      </tr>
-    </table>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_3a",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "Trusts and Institutions",
-    "Section 11",
-    "Section 11(1)(d)",
-    "Section 11(5)",
-    "Charitable Purpose",
-    "Corpus Donation"
-  ],
-  placement: 3,
-  marks: 4,
-  question_html: `
-
-    <p>The Head of Accounts of <strong>Healthy Wealthy Foundation</strong>, a trust established for the purpose of promotion of Yoga has approached you to guide about the tax implications of the following:</p>
-
-    <p><strong>(i)</strong> During the financial year 2023-24, it received a voluntary contribution of <strong>₹ 150 lakhs</strong> with a specific direction that it should form part of the corpus of the trust. The trust invested such amount in the shares of <strong>M/s. ABC Private Ltd.</strong>, a private sector company.</p>
-
-    <p><strong>(ii)</strong> Apart from the above-mentioned <strong>₹ 150 lakhs</strong>, during the financial year 2023-24, it received <strong>₹ 80 lakhs</strong> as other voluntary contributions and <strong>₹ 50 lakhs</strong> as fees towards providing Yoga classes.</p>
-
-    <p class="marks">(4 Marks)</p>
-  `,
-  solution_html: `
-    <p><strong>(i)</strong> Voluntary contribution of <strong>₹ 150 lakhs</strong> received with a specific direction that it will form part of the corpus of the trust would be exempt from tax only if it is invested in any of the modes specified under <strong>section 11(5)</strong> specifically maintained for such corpus.</p>
-
-    <p>If the same is not so invested, then, it would not be exempt under <strong>section 11(1)(d)</strong> for P.Y. 2023-24.</p>
-
-    <p>Investment in shares of a private company is <strong>not a specified mode</strong> under <strong>section 11(5)</strong>.</p>
-
-    <p>Hence, the corpus donation of <strong>₹ 150 lakhs</strong> received by <strong>Healthy Wealthy Foundation</strong> would <strong>not be exempt under section 11</strong>.</p>
-
-    <br>
-
-    <p><strong>(ii)</strong> Yoga is specifically included in the definition of <strong>"charitable purpose"</strong> under <strong>section 2(15)</strong>.</p>
-
-    <p>Accordingly, the following receipts are treated as income derived from property held under trust for charitable purposes:</p>
-
-    <ul>
-      <li>Voluntary contributions of <strong>₹ 80 lakhs</strong>.</li>
-      <li>Fees towards providing Yoga classes amounting to <strong>₹ 50 lakhs</strong>.</li>
-    </ul>
-
-    <p>These receipts would be eligible for the <strong>unconditional exemption of 15%</strong> under <strong>section 11</strong>.</p>
-
-    <p>The exemption under section 11 would, however, be available only <strong>subject to fulfilment of all the prescribed conditions</strong> under the Income-tax Act, 1961.</p>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_3b",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "Trusts and Institutions",
-    "Section 12A",
-    "Section 12AB",
-    "Section 13",
-    "Specified Persons",
-    "Medical Relief"
-  ],
-  placement: 3,
-  marks: 4,
-  question_html: `
-    <p>Mr. Shyam is the founder of <strong>UVX Trust</strong>, a public charitable trust registered under section 12A of the Income-tax Act, 1961. The trust runs a hospital for the treatment of various diseases.</p>
-
-    <p>Mr. Umesh, son of Mr. Shyam, was admitted in May 2023 in the hospital for treatment. He was charged a total fee of <strong>₹ 2.20 lakhs</strong> as against the amount of <strong>₹ 3.50 lakhs</strong> charged by the hospital for similar treatment to the general public.</p>
-
-    <p>The Board of Trustees were served with a notice by the Income-tax authorities for cancellation of registration under section 12AB.</p>
-
-    <p><strong>Discuss whether registration can be denied to the trust. What are the further tax implications?</strong></p>
-  `,
-  solution_html: `
-    <p>As per <strong>section 13(6)</strong>, UVX Trust shall <strong>not be denied the benefit of exemption under section 11</strong> in respect of its entire income merely because medical facilities have been provided to <strong>Mr. Umesh</strong>, son of <strong>Mr. Shyam</strong>, who is a <strong>specified person</strong>.</p>
-
-    <p>Accordingly, the registration of <strong>UVX Trust</strong> <strong>cannot be cancelled</strong> by the Income-tax authorities on this basis.</p>
-
-    <p>However, as per <strong>section 12(2)</strong>, the value of medical facilities provided to Mr. Umesh, being a specified person, at a concessional rate shall be <strong>deemed to be the income of the trust</strong>, and such income shall <strong>not be eligible for exemption under section 11</strong>.</p>
-
-    <p>The concessional benefit provided is computed as follows:</p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-      <tr>
-        <td>Normal charges recovered from the general public</td>
-        <td>3,50,000</td>
-      </tr>
-      <tr>
-        <td>Charges recovered from Mr. Umesh</td>
-        <td>2,20,000</td>
-      </tr>
-      <tr>
-        <td><strong>Concessional value of medical services deemed as income</strong></td>
-        <td><strong>1,30,000</strong></td>
-      </tr>
-    </table>
-
-    <p>Hence, <strong>₹ 1,30,000</strong>, being the concessional value of medical services, would be deemed to be the income of <strong>UVX Trust</strong>.</p>
-
-    <p>The <strong>remaining income</strong> of the trust would continue to be eligible for exemption under <strong>section 11</strong>, subject to fulfillment of the prescribed conditions.</p>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_3c",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "Residential Status",
-    "Relief from Double Taxation",
-    "Section 91",
-    "Income from House Property",
-    "Foreign Income",
-    "Chapter VI-A"
-  ],
-  placement: 3,
-  marks: 6,
-  question_html: `
-    <p>Mr. Sarthak, an Indian citizen aged 51 years, left India for the first time on <strong>1st April, 2020</strong> to settle in Country Y. However, owing to certain unavoidable personal circumstances, he returned to India permanently on <strong>1st June, 2023</strong>.</p>
-
-    <p>He owns a residential property in Country Y from which he earned an income of <strong>$ 32,000</strong> for the year ended <strong>31st March, 2024</strong>. He is eligible for a basic exemption limit of <strong>$ 9,000</strong> in Country Y and paid income-tax @ <strong>20%</strong> on the balance income. The tax was paid on <strong>10th May, 2024</strong> from his bank account in India.</p>
-
-    <p>His income from business in India for the year ended <strong>31st March, 2024</strong> is <strong>₹ 6,20,000</strong>.</p>
-
-    <p>He also received:</p>
-
-    <ul>
-      <li>Dividend of <strong>₹ 2,25,000</strong> from an Indian company; and</li>
-      <li>Interest of <strong>₹ 13,500</strong> on savings bank account with SBI during the year.</li>
-    </ul>
-
-    <p>The exchange rates of 1$ on various dates are as under:</p>
-
-    <table>
-      <tr>
-        <th>Date</th>
-        <th>Exchange Rate</th>
-      </tr>
-      <tr>
-        <td>01.04.2023</td>
-        <td>₹ 74</td>
-      </tr>
-      <tr>
-        <td>31.03.2024</td>
-        <td>₹ 75</td>
-      </tr>
-      <tr>
-        <td>30.04.2024</td>
-        <td>₹ 75.5</td>
-      </tr>
-    </table>
-
-    <p><strong>Compute the net tax liability of Mr. Sarthak in India for the Assessment Year 2024-25 after providing relief under section 91 (ignore Foreign Tax Credit Rules) on the assumption that there is no DTAA between India and Country Y.</strong></p>
-
-    <p><strong>Assume that Mr. Sarthak shifted out of the provisions of section 115BAC.</strong></p>
-  `,
-  solution_html: `
-    <p><strong>Residential Status</strong></p>
-
-    <p>Mr. Sarthak is a <strong>resident in India</strong> for A.Y. 2024-25, since his stay in India during the P.Y. 2023-24 is <strong>305 days</strong>, which exceeds the minimum required stay of <strong>182 days</strong> during the previous year.</p>
-
-    <p>Further, his stay in India exceeds <strong>730 days</strong> during the seven previous years immediately preceding P.Y. 2023-24 and he was resident in India in <strong>7 out of the 10 previous years</strong> immediately preceding P.Y. 2023-24, since he left India for the first time only on <strong>1st April, 2020</strong>.</p>
-
-    <p>Accordingly, he is a <strong>Resident and Ordinarily Resident (ROR)</strong> in India for A.Y. 2024-25.</p>
-
-    <p>Hence, his <strong>global income</strong> is taxable in India. However, he is eligible for relief under <strong>section 91</strong> in respect of doubly taxed income earned in Country Y.</p>
-
-    <br>
-
-    <p><strong>Computation of Total Income of Mr. Sarthak for A.Y. 2024-25</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td><strong>Income from House Property</strong></td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>Annual Value [Residential property in Country Y] ($32,000 × ₹75)</td>
-        <td>24,00,000</td>
-      </tr>
-
-      <tr>
-        <td>Less: Deduction under section 24 (30% of NAV)</td>
-        <td>(7,20,000)</td>
-      </tr>
-
-      <tr>
-        <td><strong>Income from House Property</strong></td>
-        <td><strong>16,80,000</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Profits and Gains of Business or Profession</strong></td>
-        <td>6,20,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Income from Other Sources</strong></td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>Dividend from Indian company [₹2,25,000 × 100/90]</td>
-        <td>2,50,000</td>
-      </tr>
-
-      <tr>
-        <td>Interest on savings bank account with SBI</td>
-        <td>13,500</td>
-      </tr>
-
-      <tr>
-        <td><strong>Income from Other Sources</strong></td>
-        <td><strong>2,63,500</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Gross Total Income</strong></td>
-        <td><strong>25,63,500</strong></td>
-      </tr>
-
-      <tr>
-        <td>Less: Deduction under Chapter VI-A</td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>Deduction under section 80TTA (Actual interest ₹13,500 or ₹10,000, whichever is lower)</td>
-        <td>(10,000)</td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Income</strong></td>
-        <td><strong>25,53,500</strong></td>
-      </tr>
-    </table>
-
-    <br>
-
-    <p><strong>Computation of Net Tax Liability for A.Y. 2024-25</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td>Tax on Total Income [30% of ₹15,53,500 + ₹1,12,500]</td>
-        <td>5,78,550</td>
-      </tr>
-
-      <tr>
-        <td>Add: Health & Education Cess @4%</td>
-        <td>23,142</td>
-      </tr>
-
-      <tr>
-        <td><strong>Tax Liability</strong></td>
-        <td><strong>6,01,692</strong></td>
-      </tr>
-
-      <tr>
-        <td>Less: Relief under section 91 (See Working Note)</td>
-        <td>(2,41,500)</td>
-      </tr>
-
-      <tr>
-        <td><strong>Net Tax Liability</strong></td>
-        <td><strong>3,60,192</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Net Tax Liability (Rounded Off)</strong></td>
-        <td><strong>₹3,60,200</strong></td>
-      </tr>
-    </table>
-
-    <br>
-
-    <p><strong>Working Note: Computation of Relief under Section 91</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount</th>
-      </tr>
-
-      <tr>
-        <td>Average rate of tax in India [₹6,01,692 ÷ ₹25,53,500 × 100]</td>
-        <td>23.56%</td>
-      </tr>
-
-      <tr>
-        <td>Average rate of tax in Country Y [20% of ($32,000 − $9,000) = $4,600 ÷ $32,000 ×100]</td>
-        <td>14.375%</td>
-      </tr>
-
-      <tr>
-        <td>Income from House Property (Doubly Taxed Income)</td>
-        <td>₹16,80,000</td>
-      </tr>
-
-      <tr>
-        <td>Relief under section 91 [₹16,80,000 × 14.375% (being the lower of Indian average rate of tax and foreign average rate of tax)]</td>
-        <td><strong>₹2,41,500</strong></td>
-      </tr>
-    </table>
-
-    <p><strong>Note:</strong> Rental income has been taken as the Gross Annual Value in the absence of information relating to fair rent, municipal value, etc., in accordance with the ICAI solution.</p>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_4a",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "Tax Deduction at Source (TDS)",
-    "Tax Collection at Source (TCS)",
-    "Section 194Q",
-    "Section 194-IC",
-    "Section 206C"
-  ],
-  placement: 4,
-  marks: 8,
-  question_html: `
-    <p>In respect of the following independent case scenarios, you are required to discuss the provisions related to tax deducted/collected at source and amount of tax deductible/collectible for the year ended 31st March, 2024:</p>
-
-    <p><strong>(i)</strong> During the previous year 2023-24, Mr. Amit purchased scrap of <strong>₹ 65 lakhs</strong> from Mr. Bharat for the purpose of his manufacturing unit. Mr. Amit also furnished a declaration to Mr. Bharat that the scrap shall be utilized for manufacturing process carried on by him and shall not be used for trading purposes. Mr. Amit made the payment of <strong>₹ 49 lakhs</strong> during F.Y. 2023-24 to Mr. Bharat. Assume turnover of both Mr. Amit and Mr. Bharat from the business carried on by them exceeds <strong>₹ 10 crores</strong> in the financial year 2022-23.</p>
-
-    
-
-    <p><strong>(ii)</strong> Cloud Ltd., a real estate development company, entered into a Joint Development Agreement with Mr. Ashok, a resident individual, whereby Mr. Ashok would transfer a plot of land measuring 10 acres for a part consideration of <strong>₹ 6.5 crores</strong> to be paid on the date of agreement, i.e., 1.6.2023. Cloud Ltd. has planned to develop a high-rise apartment complex on such land by 31.3.2026. Upon completion of the project, Cloud Ltd. would transfer 6 flats in the apartment to Mr. Ashok as final settlement. The FMV of the flats is estimated to be <strong>₹ 1.35 crores each</strong> as on 31.3.2026.</p>
-
-    <p><strong>(2 Marks)</strong></p>
-
-    <p><strong>(iii)</strong> State Government of Madhya Pradesh grants a lease of coal mine to M/s Maple Co. Ltd. on 01.09.2023 and charged <strong>₹ 12 crores</strong> for the lease. M/s Maple Co. Ltd. sold coal for <strong>₹ 1 crore</strong> to M/s DL (P) Ltd. during the previous year 2023-24. The turnover of M/s Maple Co. Ltd. and M/s DL (P) Ltd. for the financial year 2022-23 amounted to <strong>₹ 7 crores</strong> and <strong>₹ 8 crores</strong>, respectively.</p>
-
-    <p><strong>(2 Marks)</strong></p>
-  `,
-  solution_html: `
-    <p><strong>(i)</strong></p>
-
-    <p>By virtue of <strong>section 206C(1A)</strong>, Mr. Bharat is not required to collect tax at source under <strong>section 206C(1)</strong>, since Mr. Amit has furnished a declaration to Mr. Bharat that the scrap purchased by him is for manufacturing process carried on by him and not for trading purposes.</p>
-
-    <p>However, as clarified vide <strong>Circular No. 13/2021 dated 30.6.2021</strong> and <strong>Circular No. 20/2021 dated 25.11.2021</strong>, TDS under <strong>section 194Q</strong> will be attracted in the hands of the buyer in such cases covered under section 206C(1A), if the conditions specified under section 194Q are fulfilled.</p>
-
-    <p>In this case, tax is required to be deducted at source under <strong>section 194Q</strong> by the buyer, Mr. Amit, since his turnover in the immediately preceding financial year i.e., F.Y. 2022-23 exceeds <strong>₹ 10 crores</strong> and he has purchased goods of the value or aggregate of such value exceeding <strong>₹ 50 lakhs</strong> in F.Y. 2023-24.</p>
-
-    <p>TDS under section 194Q would be <strong>0.1%</strong> of the sum exceeding <strong>₹ 50 lakhs</strong> and has to be deducted at the time of payment or credit of such sum to the account of the resident seller, whichever is earlier.</p>
-
-    <p>Therefore, Mr. Amit is required to deduct tax at source @ <strong>0.1%</strong> on <strong>₹ 15,00,000</strong>, being the amount exceeding ₹50 lakhs (₹49,00,000 being the payment made plus ₹16,00,000 being the amount credited to the account of Mr. Bharat).</p>
-
-    <p><strong>Note:</strong> Section 206C(1H) would not apply where section 194Q is applicable.</p>
-
-    <hr>
-
-    <p><strong>(ii)</strong></p>
-
-    <p>Mr. Ashok, a resident, is entering into an agreement with Cloud Ltd., a real estate developer, to develop a high-rise apartment complex on his land for a consideration of <strong>₹ 6.5 crores</strong> and 6 flats. This is a specified agreement under <strong>section 45(5A)</strong>.</p>
-
-    <p>As per <strong>section 194-IC</strong>, Cloud Ltd. is required to deduct tax at source @ <strong>10%</strong> on <strong>₹ 6.5 crores</strong>, being the consideration paid other than consideration in kind, under a specified agreement to Mr. Ashok.</p>
-
-    <p>Tax is to be deducted at the time of credit of such sum or payment, whichever is earlier.</p>
-
-    <p><strong>TDS under section 194-IC = ₹ 6.5 crores × 10% = ₹ 65 lakhs.</strong></p>
-
-    <hr>
-
-    <p><strong>(iii)</strong></p>
-
-    <p>State Government is required to collect tax at source @ <strong>2%</strong> under <strong>section 206C(1C)</strong> on <strong>₹ 12 crores</strong>, being the charges for lease of coal mine.</p>
-
-    <p><strong>TCS = 2% × ₹ 12 crores = ₹ 24,00,000.</strong></p>
-
-    <p>M/s Maple Co. Ltd. is required to collect tax at source @ <strong>1%</strong> under <strong>section 206C(1)</strong> on sale of coal to M/s DL (P) Ltd.</p>
-
-    <p><strong>TCS = 1% × ₹ 1 crore = ₹ 1,00,000.</strong></p>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_4b",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "Transfer Pricing",
-    "Arm's Length Price",
-    "Cost Plus Method",
-    "Associated Enterprise",
-    "International Transaction"
-  ],
-  placement: 4,
-  marks: 6,
-  question_html: `
-    <p>Aster Ltd., Australia, holds <strong>30% equity shares</strong> in Bhuvan Ltd., India. Bhuvan Ltd. develops software and also provides related support services.</p>
-
-    <p>Bhuvan Ltd. during the year billed Aster Ltd., Australia for <strong>150 man-hours</strong> at the rate of <strong>₹ 2,700 per man hour</strong>. The total cost (direct and indirect) for executing this work amounted to <strong>₹ 4,52,000</strong>.</p>
-
-    <p>However, Bhuvan Ltd. billed Gaurav Ltd., India at the rate of <strong>₹ 3,800 per man hour</strong> for the similar level of manpower and earned <strong>Gross Profit of 40%</strong> on its cost.</p>
-
-    <p>The transactions of Bhuvan Ltd. with Aster Ltd. and Gaurav Ltd. are comparable, subject to the following differences:</p>
-
-    <ol type="i">
-      <li>While Bhuvan Ltd. also derives technological support from Aster Ltd., there is no such support from Gaurav Ltd. The value of technological support received from Aster Ltd. may be put at <strong>15% of normal gross profits.</strong></li>
-
-      <li>As Aster Ltd. gives business in large volumes, Bhuvan Ltd. offered to Aster Ltd. a quantity discount which may be valued at <strong>10% of the normal gross profits.</strong></li>
-
-      <li>In the case of rendering services to Aster Ltd., Bhuvan Ltd. neither runs any risk nor incurs any marketing costs. On the other hand, in the case of services to Gaurav Ltd., Bhuvan Ltd. has to assume all the risks and costs associated with the marketing function which may be estimated at <strong>20% of the normal gross profits.</strong></li>
-
-      <li>Bhuvan Ltd. offered one month credit to Aster Ltd. The cost of providing such credit may be valued at <strong>5% of the normal gross profits.</strong> No such credit was given to Gaurav Ltd.</li>
-    </ol>
-
-    <p><strong>Compute the Arm's Length Price along with income to be adjusted under the Cost Plus Method.</strong></p>
-  `,
-  solution_html: `
-    <p>Two enterprises are deemed to be associated enterprises where one enterprise, directly or indirectly, holds shares carrying not less than <strong>26%</strong> of the voting power in the other enterprise.</p>
-
-    <p>In this case, since Aster Ltd., a foreign company, holds <strong>30% equity shares</strong> in Bhuvan Ltd., an Indian company, Aster Ltd. and Bhuvan Ltd. are deemed to be associated enterprises.</p>
-
-    <p>Since the transaction of developing software and providing related support service by Bhuvan Ltd. to Aster Ltd. is an international transaction between associated enterprises, the provisions of transfer pricing would be attracted in this case.</p>
-
-    <p><strong>Computation of Arm's Length Price as per Cost Plus Method</strong></p>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>%</th>
-      </tr>
-
-      <tr>
-        <td>Gross Profit mark-up on cost in case of Gaurav Ltd. (an unrelated party)</td>
-        <td>40%</td>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>Less: Adjustments for functional and other differences</strong></td>
-      </tr>
-
-      <tr>
-        <td>Value of technology support [Aster Ltd. provides technology support, but Gaurav Ltd. does not provide such support. Therefore, value of technology support shall be adjusted] [15% of 40%, being gross profit]</td>
-        <td>6%</td>
-      </tr>
-
-      <tr>
-        <td>Quantity discount to Aster Ltd. [Quantity discount is allowed to Aster Ltd. as it gives business in large volumes, but the same is not provided to Gaurav Ltd. Therefore, it shall be adjusted] [10% of 40%, being gross profit]</td>
-        <td>4%</td>
-      </tr>
-
-      <tr>
-        <td>Risk and cost associated with marketing [Bhuvan Ltd. has to bear all the risk and costs associated with the marketing function in case of Gaurav Ltd., while there is no such risk in case of services to Aster Ltd. Therefore, market risk and cost shall be adjusted] [20% of 40%, being gross profit]</td>
-        <td>8%</td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Adjustments</strong></td>
-        <td><strong>18%</strong></td>
-      </tr>
-
-      <tr>
-        <td>Adjusted Gross Profit Mark-up to Cost</td>
-        <td><strong>22%</strong></td>
-      </tr>
-
-      <tr>
-        <td>Add: Cost of credit to Aster Ltd. [Bhuvan Ltd. has provided credit of one month to Aster Ltd. but not to the unrelated party. Therefore, adjustment for the cost of such credit has to be carried out to arrive at the ALP] [(5% of 40%, being gross profit)]</td>
-        <td>2%</td>
-      </tr>
-
-      <tr>
-        <td><strong>Arm's Length Gross Profit Mark-up to Cost</strong></td>
-        <td><strong>24%</strong></td>
-      </tr>
-    </table>
-
-    <br>
-
-    <table>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-      </tr>
-
-      <tr>
-        <td>Cost incurred by Bhuvan Ltd. for executing Aster Ltd.'s work</td>
-        <td>4,52,000</td>
-      </tr>
-
-      <tr>
-        <td>Add: Adjusted Gross Profit (₹ 4,52,000 × 24%)</td>
-        <td>1,08,480</td>
-      </tr>
-
-      <tr>
-        <td><strong>Arm's Length Billed Value</strong></td>
-        <td><strong>5,60,480</strong></td>
-      </tr>
-
-      <tr>
-        <td>Less: Actual Billed Income from Aster Ltd. (₹ 2,700 × 150 man-hours)</td>
-        <td>4,05,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Income of Bhuvan Ltd. to be increased by</strong></td>
-        <td><strong>1,55,480</strong></td>
-      </tr>
-    </table>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_5a",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "Case Laws",
-    "Appeal to High Court",
-    "Section 260A",
-    "Section 14A",
-    "Section 80P",
-    "Chapter VI-A",
-    "Section 56(2)(x)",
-    "Bonus Shares",
-    "Income from Other Sources"
-  ],
-  placement: 5,
-  marks: 8,
-  question_html: `
-    <p>Answer any <strong>two</strong> of the following three sub-parts (i), (ii), (iii) on the basis of decided case laws, bringing out the following –</p>
-
-    <ol>
-      <li>Issue involved</li>
-      <li>Relevant provisions of law</li>
-      <li>Analysis and Conclusion</li>
-    </ol>
-
-    <p><strong>(i)</strong> In the case of M/s Hyper Ltd., the Income-tax Appellate Tribunal decided against the assessee and issued order under section 254. The assessee filed an appeal to the jurisdictional High Court by framing the substantial question of law under section 260A(2)(c). The High Court, without framing the question of law u/s 260A(3) at the time of admission of appeal, issued notices, heard both the parties and decided the appeal affirming the order of the Tribunal on the questions raised by the assessee appellant.</p>
-
-    <p>You are required to discuss whether the High Court was justified in not formulating the substantial question of law as required under section 260A(3) and adjudicating merely on the questions put forth by the appellant under section 260A(2)(c).</p>
-
-    <p><strong>(ii)</strong> Krishna Cooperative Society, the assessee is engaged in marketing of fertilizers and purchase and processing of seeds. The assessee had claimed deduction under section 80P(2)(d) on dividend income received from NAFED and one Cooperative bank and also on interest on deposits with Co-operative banks. The Assessing Officer contended that the aforesaid income were not included in the total income and wants to invoke section 14A by disallowing the expenditure incurred with respect to earning income which is not liable to income tax.</p>
-
-    <p>Discuss whether the action taken by the Assessing Officer is tenable in law.</p>
-
-    <p><strong>(iii)</strong> On 1st May 2023, M Sudarshan, a resident individual, received 1,500 bonus shares from Sugam Pvt. Ltd. in which he held 3,000 equity shares. The Assessing Officer held that since the assessee has not paid any consideration for bonus shares, he was under an obligation in law to offer the market value as income from other sources under section 56(2)(x) of the Act. The Assessing Officer computed the fair value of these bonus shares and added the amount to the income of M Sudarshan as "Income from other sources". Whether the decision of the Assessing Officer is correct in law?</p>
-  `,
-  solution_html: `
-    <p><strong>(i)</strong></p>
-
-    <p><strong>Issue Involved:</strong> The issue under consideration is whether the High Court is justified in not framing any substantial question of law itself and adjudicating merely on the questions put forth by the appellant.</p>
-
-    <p><strong>Relevant provision of law:</strong> Section 260A(1) provides that an appeal shall lie to the High Court from every order passed in appeal by the Appellate Tribunal, if the High Court is satisfied that the case involves a substantial question of law. As per section 260A(3) and 260A(4), if the High Court is so satisfied, it shall formulate that question and the appeal shall be heard only on the question so formulated.</p>
-
-    <p><strong>Analysis & Conclusion:</strong> There lies a distinction between the questions proposed by the appellant for admission of the appeal to the High Court and the questions framed by the High Court. The questions, which are proposed by the appellant, fall under section 260A(2)(c) whereas the questions framed by the High Court fall under section 260A(3). Section 260A(4) provides that the appeal is to be heard on merits only on the questions formulated by the High Court under section 260A(3) and not on the questions proposed by the appellant.</p>
-
-    <p>In case the High Court is of the view that the appeal did not involve any substantial question of law, it should have recorded a categorical finding to that effect that the questions proposed by the appellant either do not arise in the case or/and are not substantial questions of law so as to attract the rigour of section 260A for its admission and accordingly, should have dismissed the appeal at the preliminary stage itself. However, this was not done in this case. Instead, the appeal was heard only on the questions urged by the appellant u/s 260A(2)(c).</p>
-
-    <p>The High Court was, therefore, not justified since it did not decide the appeal in conformity with the mandatory procedure prescribed in section 260A.</p>
-
-    <p><strong>Note –</strong> The facts given in the question are similar to the facts in <strong>CIT v. A.A. Estate Pvt. Ltd. [2019] 413 ITR 438</strong>, wherein the issue came up before the Supreme Court. The above answer is based on the rationale of the Supreme Court in the said case.</p>
-
-    <hr>
-
-    <p><strong>(ii)</strong></p>
-
-    <p><strong>Issue Involved:</strong> The issue under consideration is whether the provisions of section 14A can be invoked in disallowing the expenditure incurred in respect of the income for which deduction is claimed under Chapter VI-A.</p>
-
-    <p><strong>Provisions applicable:</strong> As per section 14A, expenditure incurred in relation to income which does not form part of the total income under the Act, will not be allowed in computing the total income of the assessee.</p>
-
-    <p><strong>Analysis:</strong> Deduction under section 80P covered in Chapter VI-A is different from the exclusions/exemptions provided under Chapter III. Section 14A is applicable only if an income is not included in the total income as per the provisions of Chapter III of the Income-tax Act, 1961.</p>
-
-    <p>Income which qualifies for deductions under section 80C to 80U has to be first included in the gross total income of the assessee and then allowed as a deduction.</p>
-
-    <p>Therefore, no disallowance can be made u/s 14A in respect of income included in total income in respect of which deduction is allowable u/s 80C to 80U.</p>
-
-    <p><strong>Conclusion:</strong> Accordingly, the action taken by the Assessing Officer in disallowing the expenditure incurred with respect to income for which deduction under Chapter VI-A is claimed, by invoking the provisions of section 14A is, therefore, not tenable in law.</p>
-
-    <p><strong>Note –</strong> The facts given in the question are similar to the facts in <strong>CIT v. Kribhco (2012) 349 ITR 0618</strong>, wherein the issue came up before the Delhi High Court. The above answer is based on the rationale of the Delhi High Court in the said case.</p>
-
-    <hr>
-
-    <p><strong>(iii)</strong></p>
-
-    <p><strong>Issue Involved:</strong> The issue under consideration is whether bonus shares received by shareholders would be taxable under the head <strong>'Income from other sources'</strong> as per the provisions of section 56(2)(x), as they are received without consideration.</p>
-
-    <p><strong>Provision Applicable:</strong> Section 56(2)(x) brings to tax any sum of money or value of property received by any person without consideration or for inadequate consideration from any person.</p>
-
-    <p><strong>Analysis:</strong> The issue of bonus shares by capitalization of reserves is merely a reallocation of the company's funds. There is no inflow of fresh funds or increase in the capital employed, which remains the same. Thus, there is no addition or alteration to the profit-making apparatus and the total funds available with the company remain the same.</p>
-
-    <p>On the other hand, when a shareholder gets bonus shares, the value of the original shares held by him goes down and the market value as well as intrinsic value of the two shares put together will be the same or nearly the same as the value of original share before the issue of bonus shares.</p>
-
-    <p>Thus, any profit derived by the assessee shareholder on account of receipt of bonus shares is adjusted by depreciation in the value of equity shares originally held by him.</p>
-
-    <p><strong>Conclusion:</strong> Accordingly, the action of the Assessing Officer in including the fair value of bonus shares as Income from other sources of M Sudarshan is incorrect.</p>
-
-    <p><strong>Note –</strong> The facts given in the question are similar to the facts in <strong>PCIT v. Dr. Ranjan Pai (2021) 431 ITR 250</strong>, wherein the issue came up before the Karnataka High Court. The above answer is based on the rationale of the Karnataka High Court in the said case.</p>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_5b",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "International Taxation",
-    "Digital Economy",
-    "E-Commerce",
-    "OECD BEPS Action Plan 1",
-    "Equalisation Levy",
-    "Permanent Establishment"
-  ],
-  placement: 5,
-  marks: 6,
-  question_html: `
-    <p>What is meant by <strong>Digital economy</strong>? What are the taxation issues in <strong>E-Commerce</strong>? List out the <strong>OECD recommendations under Action Plan 1</strong> which deals with the digital economy.</p>
-  `,
-  solution_html: `
-    <p>In digital economy transactions like sale, purchase, payment, rendering services are performed through digital or virtual mode. In the digital domain, business does not actually occur in any physical location but instead takes place in <strong>"cyberspace."</strong></p>
-
-    <p><strong>Taxation issues in e-commerce</strong></p>
-
-    <p>The typical taxation issues relating to e-commerce are:</p>
-
-    <ol type="i">
-      <li>the difficulty in characterizing the nature of payment and establishing a nexus or link between taxable transaction, activity and a taxing jurisdiction,</li>
-
-      <li>the difficulty of locating the transaction, activity and identifying the taxpayer for income tax purposes.</li>
-    </ol>
-
-    <p><strong>The following are OECD recommendations under Action Plan 1 dealing with digital economy:</strong></p>
-
-    <ol>
-      <li>
-        <strong>Modifying the existing permanent establishment rule</strong> to provide for whether an enterprise engaged in fully de-materialized digital activities would constitute a PE, if it maintained a significant digital presence in another country's economy.
-      </li>
-
-      <li>
-        <strong>a virtual fixed place of business</strong> in the concept of permanent establishments i.e., creation of a PE when the enterprise maintains a website on a server of another enterprise located in a jurisdiction and carries on business through that website.
-      </li>
-
-      <li>
-        <strong>Imposition of a final withholding tax</strong> on certain payments for digital goods or services provided by a foreign e-commerce provider or imposition of <strong>equalisation levy</strong> on consideration for certain digital transactions received by a non-resident from a resident or from a non-resident having permanent establishment in other contracting state.
-      </li>
-    </ol>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_6a",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "General Anti-Avoidance Rules (GAAR)",
-    "Impermissible Avoidance Arrangement",
-    "Round Tripping of Funds",
-    "Grandfathering Provisions"
-  ],
-  placement: 6,
-  marks: 4,
-  question_html: `
-    <p>In the following independent circumstances, discuss whether the provisions of GAAR would be applicable:</p>
-
-    <p><strong>(i)</strong> Right Inc., a company incorporated in Country M, holds 1200 equity shares in PS Ltd., an Indian listed entity since 1.4.2016. On 1.5.2023, PS Ltd. issued 1200 bonus shares to Right Inc. As per the treaty between India and Country M, the capital gain is taxable in the country where the transferor of shares is a resident. The tax laws of Country M exempt capital gains. Right Inc. sells all the shareholding in PS Ltd. on 1.1.2024 and earned a capital gain of ₹ 5 crores.</p>
-
-    <p><strong>(ii)</strong> D Ltd., an Indian company, incorporates a wholly owned subsidiary Company C, in Country X which is a Low Tax Jurisdiction with equity share capital of ₹ 1 crore. Out of the equity capital, company C gives loan to C Ltd., an Indian company at the rate of 5%. There is no other activity in Company C.</p>
-  `,
-  solution_html: `
-    <p><strong>(i)</strong></p>
-
-    <p><strong>Applicability of GAAR</strong></p>
-
-    <p>In case of investment made prior to <strong>1.4.2017</strong>, income arising from transfer thereof would not be subject to GAAR. Accordingly, income from transfer of shares acquired on <strong>1.4.2016</strong> by Right Inc. would not attract GAAR.</p>
-
-    <p>If the original shares are acquired before <strong>1.4.2017</strong>, but bonus shares are issued after that date, GAAR provisions would not be attracted on transfer of such bonus shares also.</p>
-
-    <hr>
-
-    <p><strong>(ii)</strong></p>
-
-    <p>An <strong>impermissible avoidance arrangement</strong> means an arrangement, the main purpose or one of the main purposes of which is to obtain a tax benefit and also, inter alia, lacks commercial substance or is deemed to lack commercial substance.</p>
-
-    <p>An arrangement is deemed to lack commercial substance if it involves, inter alia, <strong>round tripping of funds.</strong></p>
-
-    <p>In this case, the arrangement of routing money through wholly owned subsidiary Company C in Country X, a low tax jurisdiction, to an Indian company (C Ltd.) involves round tripping of funds even though funds emanating from D Ltd. are not traced back to D Ltd.</p>
-
-    <p>The alternate course available in this case is direct advance to C Ltd., an Indian company, in which case the interest income would have been chargeable to tax in the hands of D Ltd.</p>
-
-    <p>Therefore, the agreement is deemed to lack commercial substance as it involves round tripping of funds. Also, its main purpose is to obtain tax benefit and there is no other activity in Company C.</p>
-
-    <p>However, if the tax benefit in the relevant assessment year arising, in aggregate, to all the parties to the arrangement does not exceed <strong>₹ 3 crore</strong>, then, GAAR provisions would not be invoked.</p>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_6b",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "Professional Ethics",
-    "Form 15CB",
-    "Tax Audit",
-    "Section 44AB",
-    "Chartered Accountants Act, 1949"
-  ],
-  placement: 6,
-  marks: 6,
-  question_html: `
-    <p><strong>(i)</strong> The Income-tax department collected documents from MNO Bank which revealed that M/s. Aster Travels and Consultancy Services (Aster Travels) had remitted substantial amounts abroad. The documents collected include Form 15CB issued by the chartered accountant, list of passengers, copy of their passports, date of travel and invoice raised by the foreign party. On enquiring from the passengers and verifying their passports, it is found that they did not travel abroad during the dates mentioned in the documents. Further, the passengers denied any sort of transactions with Aster Travels. The department, therefore, concluded that the amounts were remitted abroad on the basis of false invoices and for wrong reasons, leading to FEMA violations and that the Form 15CB issued by the chartered accountant facilitated such violations. During the nine-month period in question, the chartered accountant had issued 105 certificates in Form 15CB approximately involving remittances of ₹ 22 crores in favour of Aster Travels.</p>
-
-    <p>The chartered accountant submitted that he had issued Form 15CB based on invoices produced by the company and verifying the KYC documents of the signatory to the invoices. He however, failed to bring on record the invoices. He further submitted that since he was not the statutory auditor of the company, he did not examine the books of account before issue of Form 15CB or conduct due diligence of its business activities. He had charged ₹ 3,500 per certificate. Mostly, the fees was collected in cash. Some part of the fee was credited to his bank account.</p>
-
-    <p>Examine the ethical implications in this case.</p>
-
-    <p><strong>(ii)</strong> XYZ & Co., a partnership firm engaged in trading of electronic goods, furnished the following information:</p>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Particulars</th>
-          <th>₹</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Total turnover of F.Y. 2023-24</td>
-          <td>2,78,00,000</td>
-        </tr>
-        <tr>
-          <td>Aggregate of all receipts during the year (including amount received for turnover mentioned in (i) above)</td>
-          <td>4,56,00,000</td>
-        </tr>
-        <tr>
-          <td>Cash receipts out of (i) above</td>
-          <td>13,00,000</td>
-        </tr>
-        <tr>
-          <td>Cash receipts out of (ii) above (This is inclusive of the figure mentioned in (iii) above)</td>
-          <td>19,00,000</td>
-        </tr>
-        <tr>
-          <td>Aggregate of all payments during the year</td>
-          <td>2,38,00,000</td>
-        </tr>
-        <tr>
-          <td>Cash payments out of (v) above</td>
-          <td>3,80,000</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <p>Examine whether XYZ & Co. is required to get its books of account audited mandatorily as per section 44AB from the above information.</p>
-  `,
-  solution_html: `
-    <p><strong>(i)</strong></p>
-
-    <p>Form 15CB is a certificate of an accountant wherein he certifies that he has examined the agreement between the remitter and the beneficiary requiring such remittance as well as the relevant documents and books of account required for ascertaining the nature of remittance and for determining the rate of deduction of tax at source.</p>
-
-    <p>The chartered accountant certifying the form undertakes to have verified the agreement between the remitter and the beneficiary as well as the relevant documents and books of account to ascertain the nature of remittance and determine the rate of TDS.</p>
-
-    <p>In this case, however, the chartered accountant mentioned that he had only verified KYC of signatory to invoice and the invoices thereof. He had not only failed to justify as to how verification of invoices was considered as sufficient compliance for certifying the forms but also failed to bring on record the said invoices. Thus, he failed to provide any basis on which he relied for issuing Form 15CB certificates to the company.</p>
-
-    <p>On account of such failure, <strong>clauses (7) and (8) of Part I of the Second Schedule to the Chartered Accountants Act, 1949</strong> for failure to exercise due diligence in discharging his professional responsibilities and failure to obtain sufficient information may be invoked.</p>
-
-    <hr>
-
-    <p><strong>(ii)</strong></p>
-
-    <p>As per section 44AB, every person carrying on business or profession is required to get his accounts audited before the <strong>specified date</strong> by a Chartered Accountant, if the total sales, turnover or gross receipts in business exceeds <strong>₹ 1 crore</strong> in any previous year.</p>
-
-    <p>However, tax audit is not required in case of such person carrying on business whose total sales, turnover or gross receipts in business ≤ <strong>₹ 10 crore</strong> in the relevant previous year (P.Y.), if:</p>
-
-    <ul>
-      <li>aggregate cash receipts including amount received for sales, turnover, gross receipts in the relevant previous year ≤ <strong>5%</strong> of such receipts; and</li>
-      <li>aggregate cash payments including amount incurred for expenditure in the relevant previous year ≤ <strong>5%</strong> of such payments.</li>
-    </ul>
-
-    <p>In this case, the turnover of XYZ & Co. exceeds ₹ 1 crore but does not exceed ₹ 10 crore. Accordingly, it has to be seen whether cash receipts exceed 5% of aggregate receipts and cash payments exceed 5% of aggregate payments, to determine whether tax audit is compulsory.</p>
-
-    <p>In this case, the percentage of cash receipts of ₹ 19 lakhs to aggregate receipts of ₹ 456 lakhs is <strong>4.16%</strong> and the percentage of cash payments to aggregate payments is <strong>15.97%</strong>.</p>
-
-    <p>Since the cash payments made during the year exceed 5% of aggregate payments, the firm is required to get its accounts audited under section 44AB and furnish audit report before the specified date, irrespective of the fact that its turnover does not exceed ₹ 10 crores and its cash receipts do not exceed 5% of total receipts.</p>
-  `
-},
-{
-  question_id: "DT_MTPMAY24_II_6c",
-  source: "ICAI Mock Test Paper Series II - April 2024",
-  chapter_name: [
-    "Board for Advance Rulings (BOAR)",
-    "Advance Ruling",
-    "Appeal against Advance Ruling",
-    "Public Sector Undertaking"
-  ],
-  placement: 6,
-  marks: 4,
-  question_html: `
-    <p>Explain the correctness or otherwise of the following statements giving proper reasons thereof:</p>
-
-    <p><strong>(i)</strong> Mr. Rakul, a resident individual, is aggrieved by an order passed by the Board for Advance Ruling on 1.10.2023. Since the decision of the Board is binding on the applicant, he has no other option but to accept the ruling of the Board.</p>
-
-    <p><strong>(ii)</strong> M/s Sun Ltd., an Indian public sector company, wants to seek advance ruling from the Board for Advance Rulings (BOAR) in respect of a matter relating to computation of its total income involving a question of law relating to such computation. However, the matter is already pending before the Income-tax Appellate Tribunal (ITAT) as on the date of application for advance ruling i.e., 12.12.2023. It cannot seek the BOAR ruling till the matter is pending before the ITAT.</p>
-  `,
-  solution_html: `
-    <p><strong>(i)</strong></p>
-
-    <p><strong>The statement is not correct.</strong></p>
-
-    <p>An applicant who is aggrieved by any ruling pronounced by the Board for Advance Rulings may appeal to the High Court against such ruling or order of the Board of Advance Rulings. He has to do so within <strong>sixty days</strong> from the date of the communication of that ruling, in the prescribed form and manner.</p>
-
-    <p>Therefore, Mr. Rakul may appeal to the High Court against such order within sixty days from the date of the communication of that order.</p>
-
-    <hr>
-
-    <p><strong>(ii)</strong></p>
-
-    <p><strong>The statement is not correct.</strong></p>
-
-    <p>A resident falling within any class or category of persons as notified by the Central Government, i.e., a <strong>public sector undertaking</strong>, can seek advance ruling even if the question raised is pending before the Appellate Tribunal.</p>
-  `
-},
-{
-  question_id: "DT_SepMTP24_I_1",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Computation of Total Income",
-    "Section 115BAA",
-    "Business Income",
-    "Capital Gains"
-  ],
-  placement: 1,
-  marks: 14,
-  question_html: `
-    <p><strong>Sunshine Industries Limited</strong>, a domestic company, is engaged in the manufacturing of washing machines since 01-11-2021 in the State of Rajasthan. The net profit of the company as per Statement of Profit and Loss for the year ended 31st March, 2024, revealed profit of <strong>₹ 1,47,50,000</strong> after debiting or crediting the following items:</p>
-
-    <ol type="i">
-      <li>Depreciation charged during the year amounted to <strong>₹ 34,00,000</strong>.</li>
-
-      <li>Lumpsum consideration of <strong>₹ 36 lakhs</strong> paid to a foreign company for obtaining designs & models of washing machines on 12.12.2023.</li>
-
-      <li>Purchased washing machine panels valued at <strong>₹ 96 lakhs</strong> from Shine Ltd. in which directors have substantial interest. The market value of the goods is <strong>₹ 82 lakhs</strong>.</li>
-
-      <li>Cash subsidy of <strong>₹ 15 lakhs</strong> received from State Government on acquisition of new plant & machinery [mentioned at point (c) in additional information] acquired on 01.07.2023 which was credited to Statement of Profit and Loss.</li>
-
-      <li>Legal expenses incurred for issue of bonus shares at <strong>₹ 6 lakhs</strong> and legal expenses for issue of right shares at <strong>₹ 8 lakhs</strong>.</li>
-
-      <li>Short-term capital gains of <strong>₹ 15 lakhs</strong> arising on transfer of a capital asset being equity shares in a company on which securities transaction tax is charged.</li>
-
-      <li>Long-term capital gains (arrived at after taking indexation benefit) on transfer of Zero-Coupon Bonds: <strong>₹ 8 lakhs</strong>.</li>
-    </ol>
-
-    <p><strong>Additional Information:</strong></p>
-
-    <ol type="a">
-      <li>Depreciation eligible under section 32 is <strong>₹ 36 lakhs</strong>.</li>
-
-      <li>During the previous year 2023-24, the company transferred unlisted equity shares for a consideration of <strong>₹ 22,00,000</strong> which were acquired on 12.12.2022. Cost of these shares acquired is <strong>₹ 12,00,000</strong>.</li>
-
-      <li>New Plant & Machinery acquired on 01.07.2023 for <strong>₹ 75 lakhs</strong> and payment of <strong>₹ 10 lakhs</strong> made by bearer cheque and balance by way of transfer through RTGS. Depreciation on this machinery not included in depreciation amount given at point (a).</li>
-    </ol>
-
-    <p><strong>Compute the total income and tax liability for the Assessment Year 2024-25, if company has opted for concessional rate of tax under section 115BAA.</strong></p>
-  `,
-  solution_html: `
-    <p><strong>Computation of Total Income and Tax Liability of Sunshine Industries Ltd. for A.Y. 2024-25 in accordance with the provisions of section 115BAA</strong></p>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Particulars</th>
-          <th>₹</th>
-          <th>₹</th>
-        </tr>
-      </thead>
-      <tbody>
-
-        <tr>
-          <td colspan="3"><strong>Profits and Gains of Business or Profession</strong></td>
-        </tr>
-
-        <tr>
-          <td>Net profit as per Statement of Profit and Loss</td>
-          <td></td>
-          <td>1,47,50,000</td>
-        </tr>
-
-        <tr>
-          <td colspan="3"><strong>Add: Items debited but to be disallowed</strong></td>
-        </tr>
-
-        <tr>
-          <td>Depreciation as per books of account</td>
-          <td>34,00,000</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td>
-            Consideration for designs &amp; models
-            <br><br>
-            <em>
-            Consideration for designs &amp; models of washing machines is in the nature of capital expenditure and hence, is an intangible asset eligible for depreciation under section 32. Since the lump sum consideration has been debited to Statement of Profit and Loss, the same has to be added back while computing business income.
-            </em>
-          </td>
-          <td>36,00,000</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td>
-            Purchased washing machine panels at a price higher than the fair market value.
-            <br><br>
-            <em>
-            As per section 40A(2), the difference between the purchase price (₹96 lakhs) and fair market value (₹82 lakhs) has to be added back since the purchase is from a related party, i.e., Shine Ltd., a company in which directors have substantial interest.
-            </em>
-          </td>
-          <td>14,00,000</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td>
-            Legal expenses for issue of bonus shares.
-            <br><br>
-            <em>
-            There is no fresh inflow of funds or increase in capital employed. Hence legal expenses for bonus issue are revenue expenditure and allowable as deduction.
-            </em>
-          </td>
-          <td>Nil</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td>
-            Legal expenses for issue of right shares.
-            <br><br>
-            <em>
-            Expenses incurred in relation to rights issue are capital in nature. Since already debited to Statement of Profit and Loss, the same is added back.
-            </em>
-          </td>
-          <td>8,00,000</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td></td>
-          <td><strong>92,00,000</strong></td>
-          <td><strong>2,39,50,000</strong></td>
-        </tr>
-
-        <tr>
-          <td colspan="3"><strong>Less: Items credited but to be considered separately</strong></td>
-        </tr>
-
-        <tr>
-          <td>Short-term capital gains on equity shares [Not taxable under this head]</td>
-          <td>15,00,000</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td>Long-term capital gains on Zero Coupon Bonds [Not taxable under this head]</td>
-          <td>8,00,000</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td>
-            Cash Subsidy
-            <br><br>
-            <em>
-            Subsidy received from State Government for acquisition of asset reduces the actual cost of the asset. Since subsidy has already been credited to Statement of Profit and Loss, the same is reduced while computing business income.
-            </em>
-          </td>
-          <td>15,00,000</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td></td>
-          <td><strong>38,00,000</strong></td>
-          <td><strong>2,01,50,000</strong></td>
-        </tr>
-
-        <tr>
-          <td colspan="3"><strong>Less: Depreciation as per Income-tax Rules</strong></td>
-        </tr>
-
-        <tr>
-          <td>Depreciation</td>
-          <td>36,00,000</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td>
-            Depreciation on New Plant &amp; Machinery
-            <br>
-            (₹50 lakhs × 15%, asset put to use for more than 180 days)
-            <br><br>
-            <em>
-            ₹10 lakhs paid by bearer cheque and ₹15 lakhs subsidy are excluded from actual cost in accordance with section 43(1).
-            </em>
-          </td>
-          <td>7,50,000</td>
-          <td></td>
-        </tr>
-                <tr>
-          <td>
-            Depreciation on Intangible Asset, being designs &amp; models of washing
-            machines<br>
-            (₹36 lakhs × 25% × 50%, since put to use for less than 180 days during
-            P.Y. 2023-24)
-          </td>
-          <td>4,50,000</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td>
-            No additional depreciation is allowable under section 32(1)(iia) since
-            the assessee has opted for the provisions of section 115BAA.
-          </td>
-          <td>Nil</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td></td>
-          <td><strong>48,00,000</strong></td>
-          <td><strong>1,53,50,000</strong></td>
-        </tr>
-
-        <tr>
-          <td colspan="3"><strong>Capital Gains</strong></td>
-        </tr>
-
-        <tr>
-          <td>Short-term capital gains on transfer of listed equity shares</td>
-          <td></td>
-          <td>15,00,000</td>
-        </tr>
-
-        <tr>
-          <td>Long-term capital gains on transfer of Zero Coupon Bonds (after indexation benefit)</td>
-          <td></td>
-          <td>8,00,000</td>
-        </tr>
-
-        <tr>
-          <td>
-            Short-term capital gains on transfer of unlisted equity shares
-            (Since not held for more than 24 months)
-            <br><br>
-            Full value of consideration &nbsp;&nbsp;&nbsp;&nbsp; ₹22,00,000
-            <br>
-            Less: Cost of acquisition &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ₹12,00,000
-          </td>
-          <td>10,00,000</td>
-          <td></td>
-        </tr>
-
-        <tr>
-          <td><strong>Gross Total Income / Total Income</strong></td>
-          <td></td>
-          <td><strong>1,86,50,000</strong></td>
-        </tr>
-
-      </tbody>
-    </table>
-
-    <br>
-
-    <p><strong>Computation of Tax Payable under section 115BAA</strong></p>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Particulars</th>
-          <th>₹</th>
-        </tr>
-      </thead>
-
-      <tbody>
-
-        <tr>
-          <td>Tax u/s 115BAA on business income (₹1,53,50,000 × 22%)</td>
-          <td>33,77,000</td>
-        </tr>
-
-        <tr>
-          <td>Tax u/s 111A on short-term capital gains on listed equity shares (₹15,00,000 × 15%)</td>
-          <td>2,25,000</td>
-        </tr>
-
-        <tr>
-          <td>Tax u/s 112 on long-term capital gains on Zero Coupon Bonds (₹8,00,000 × 20%)</td>
-          <td>1,60,000</td>
-        </tr>
-
-        <tr>
-          <td>Tax u/s 115BAA on short-term capital gains on transfer of unlisted equity shares (₹10,00,000 × 22%)</td>
-          <td>2,20,000</td>
-        </tr>
-
-        <tr>
-          <td><strong>Total Tax</strong></td>
-          <td><strong>39,82,000</strong></td>
-        </tr>
-
-        <tr>
-          <td>Add: Surcharge @10%</td>
-          <td>3,98,200</td>
-        </tr>
-
-        <tr>
-          <td><strong>Subtotal</strong></td>
-          <td><strong>43,80,200</strong></td>
-        </tr>
-
-        <tr>
-          <td>Add: Health &amp; Education Cess @4%</td>
-          <td>1,75,208</td>
-        </tr>
-
-        <tr>
-          <td><strong>Tax Liability</strong></td>
-          <td><strong>45,55,408</strong></td>
-        </tr>
-
-        <tr>
-          <td><strong>Tax Liability (Rounded off)</strong></td>
-          <td><strong>45,55,410</strong></td>
-        </tr>
-
-      </tbody>
-    </table>
-
-    <br>
-
-    <p><strong>Judicial Pronouncements:</strong></p>
-
-    <ol>
-      <li>
-        <strong>CIT v. General Insurance Corporation (2006) 286 ITR 232 (SC)</strong> -
-        Legal expenses incurred for issue of bonus shares are revenue expenditure.
-      </li>
-
-      <li>
-        <strong>CIT v. Motor Industries Ltd. (1998) 229 ITR 137 (Kar.)</strong> -
-        Expenses incurred in relation to rights issue are capital expenditure.
-      </li>
-    </ol>
-  `
-},
-{
-  question_id: "DT_SepMTP24_I_2A",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Partnership Firms",
-    "Business Income",
-    "Section 40(b)",
-    "Capital Gains",
-    "Section 54EC",
-    "Section 10AA"
-  ],
-  placement: 2,
-  marks: 8,
-  question_html: `
-  <p><strong>(a)</strong> The profit and loss account of <strong>LS & Associates</strong>, a partnership firm, showed a net profit of <strong>₹80 lakhs</strong> after debiting/crediting the following sums:</p>
-
-  <ol type="i">
-    <li>Interest on capital @13% - <strong>₹7,15,000</strong>.</li>
-
-    <li>Interest on loan taken from one of the partners @15% - <strong>₹90,000</strong>.</li>
-
-    <li>Interest on bank fixed deposits made out of surplus funds - <strong>₹35,000 (Gross)</strong>.</li>
-
-    <li>Depreciation as per books of accounts - <strong>₹1,15,650</strong>.</li>
-
-    <li>
-      A building purchased in the year 2020 having a WDV as on
-      <strong>01.04.2023 of ₹36.45 lakhs</strong> was sold on
-      <strong>10.10.2023 for ₹90 lakhs</strong>. The differential amount
-      was credited to the profit and loss account. The building was the
-      only asset in the block.
-    </li>
-  </ol>
-
-  <p><strong>Additional Information:</strong></p>
-
-  <ol type="a">
-    <li>
-      The firm has four partners. Only two are working partners.
-      Partnership deed authorised payment of interest to partners in the
-      range of 12%-16% and also payment of remuneration (not debited in
-      P&L A/c) to all the four partners @ ₹20,000 per month.
-    </li>
-
-    <li>
-      It applied for establishing a unit in SEZ and the letter of approval
-      was granted on 30.03.2020. However, it started the operation of SEZ
-      only on 15.10.2020. The total turnover, export turnover and net
-      profit for the year ended 31.03.2024 were ₹120 lakhs, ₹40 lakhs and
-      ₹7.5 lakhs respectively. The net profit is included in the profit of
-      ₹80 lakhs mentioned above.
-    </li>
-
-    <li>
-      Out of the amount received from sale of building, the firm invested
-      ₹60 lakhs on 05.04.2024 in 5-year specified bonds of the National
-      Highways Authority of India. The bonds were issued on 31.05.2024.
-    </li>
-
-    <li>
-      Depreciation as per Income-tax Rules, 1962 is ₹14,000 excluding
-      depreciation on assets mentioned in (e) and (f) below.
-    </li>
-
-    <li>
-      WDV of Motor Car as on 01.04.2023 (purchased and put to use on
-      01.01.2020) - ₹6,80,000.
-    </li>
-
-    <li>
-      Cost of mobile phones (purchased and put to use on 11.10.2023) -
-      ₹20,000.
-    </li>
-  </ol>
-
-  <p>
-    <strong>
-      Compute the total income of the firm for the A.Y.2024-25 giving
-      reasons/explanations for the treatment of each item under the normal
-      provisions of the Income-tax Act.
-    </strong>
-  </p>
-  `,
-
-  solution_html: `
-
-  <h3>Computation of Total Income of M/s LS & Associates for A.Y.2024-25</h3>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Particulars</th>
-        <th>Amount (₹)</th>
-        <th>Amount (₹)</th>
-      </tr>
-    </thead>
-
-    <tbody>
-
-      <tr>
-        <td colspan="3"><strong>I. Profits and Gains of Business or Profession</strong></td>
-      </tr>
-
-      <tr>
-        <td>Net Profit as per Profit & Loss Account</td>
-        <td></td>
-        <td>80,00,000</td>
-      </tr>
-
-      <tr>
-        <td colspan="3"><strong>Add : Items debited but to be considered separately / disallowed</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Interest to partners on capital<br><br>
-
-          <em>
-          As per section 40(b), interest to partners authorised by the
-          partnership deed is allowable only up to 12% p.a.
-          </em>
-        </td>
-
-        <td>55,000</td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>
-          Interest on loan taken from partner<br><br>
-
-          <em>
-          Interest on loan from partner is also covered under section
-          40(b). Interest in excess of 12% is disallowed.
-          </em>
-        </td>
-
-        <td>18,000</td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>Depreciation as per books</td>
-
-        <td>1,15,650</td>
-
-        <td></td>
-      </tr>
-
-      <tr>
-
-        <td></td>
-
-        <td><strong>1,88,650</strong></td>
-
-        <td><strong>81,88,650</strong></td>
-
-      </tr>
-
-      <tr>
-        <td colspan="3">
-          <strong>Less : Items credited but taxable under another head / expenses allowable though not debited</strong>
-        </td>
-      </tr>
-
-      <tr>
-        <td>
-          Interest on bank fixed deposits made out of surplus funds.<br><br>
-
-          <em>
-          Interest received from bank on surplus fixed deposits is taxable
-          under the head "Income from Other Sources". Hence deducted from
-          business income.
-          </em>
-        </td>
-
-        <td>35,000</td>
-
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>
-          Profit on sale of building.<br><br>
-
-          <em>
-          Capital gain on sale of building is taxable under the head
-          "Capital Gains". Since credited to Profit & Loss Account, it is
-          deducted while computing business income.
-          </em>
-        </td>
-
-        <td>53,55,000</td>
-
-        <td></td>
-      </tr>
-            <tr>
-        <td></td>
-        <td><strong>53,90,000</strong></td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td></td>
-        <td></td>
-        <td><strong>27,98,650</strong></td>
-      </tr>
-
-      <tr>
-        <td colspan="3">
-          <strong>Less : Depreciation as per Income-tax Rules, 1962</strong>
-        </td>
-      </tr>
-
-      <tr>
-        <td>
-          Depreciation as per Income-tax Rules
-        </td>
-        <td>14,000</td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>
-          Depreciation on Motor Car<br>
-          <em>(₹6,80,000 × 30%)</em>
-        </td>
-        <td>2,04,000</td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>
-          Mobile Phones<br>
-          <em>(₹20,000 × 15% × 50%, since put to use for less than 180 days)</em>
-        </td>
-        <td>1,500</td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td></td>
-        <td><strong>2,19,500</strong></td>
-        <td><strong>25,79,150</strong></td>
-      </tr>
-
-      <tr>
-        <td colspan="3"><strong>Less : Salary to Working Partners</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Maximum remuneration allowable u/s 40(b)
-          <br><br>
-          On first ₹3,00,000 @90% = ₹2,70,000
-          <br>
-          On balance ₹22,79,150 @60% = ₹13,67,490
-          <br><br>
-          Total permissible remuneration = ₹16,37,490
-          <br><br>
-          Actual remuneration paid
-          (₹20,000 × 12 × 2 working partners)
-          = ₹4,80,000
-          <br><br>
-          Deduction allowable = Lower of above
-        </td>
-
-        <td>4,80,000</td>
-        <td><strong>20,99,150</strong></td>
-      </tr>
-
-      <tr>
-        <td colspan="3">
-          <strong>II. Capital Gains</strong>
-        </td>
-      </tr>
-
-      <tr>
-        <td>
-          Short-term Capital Gain on sale of building forming part of block
-          of assets (Since building was the only asset in the block)
-          <br><br>
-
-          Full value of consideration .............. ₹90,00,000
-          <br>
-          Less : WDV as on 01.04.2023 ........ ₹36,45,000
-        </td>
-
-        <td>53,55,000</td>
-
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>
-          Less : Exemption u/s 54EC
-          <br><br>
-
-          Investment made in specified bonds of NHAI within six months.
-          Maximum exemption allowable = ₹50,00,000.
-
-          <br><br>
-
-          <em>
-          Exemption is available even though allotment of bonds was after
-          expiry of six months, since investment was made within six months
-          from the date of transfer.
-          </em>
-        </td>
-
-        <td>50,00,000</td>
-
-        <td><strong>3,55,000</strong></td>
-      </tr>
-
-      <tr>
-        <td colspan="3">
-          <strong>III. Income from Other Sources</strong>
-        </td>
-      </tr>
-
-      <tr>
-        <td>
-          Interest on Bank Fixed Deposits
-        </td>
-
-        <td></td>
-
-        <td><strong>35,000</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Gross Total Income</strong></td>
-
-        <td></td>
-
-        <td><strong>24,89,150</strong></td>
-      </tr>
-
-      <tr>
-        <td colspan="3">
-          <strong>Less : Deduction under section 10AA</strong>
-        </td>
-      </tr>
-
-      <tr>
-        <td>
-          Eligible deduction
-
-          <br><br>
-
-          = ₹7,50,000 × ₹40,00,000 ÷ ₹1,20,00,000
-
-          <br><br>
-
-          Unit in SEZ is eligible since Letter of Approval was granted on
-          or before 31.03.2020 and commercial operations commenced before
-          31.03.2021.
-        </td>
-
-        <td>2,50,000</td>
-
-        <td></td>
-      </tr>
-            <tr>
-        <td><strong>Total Income</strong></td>
-        <td></td>
-        <td><strong>22,39,150</strong></td>
-      </tr>
-
-    </tbody>
-  </table>
-
-  <br>
-
-  <h4>Notes / Explanations</h4>
-
-  <ol>
-
-    <li>
-      <strong>Interest to Partners [Section 40(b)]</strong><br>
-      Interest paid to partners is allowable only to the extent of
-      <strong>12% per annum</strong>, even if the partnership deed authorises
-      a higher rate. Therefore, interest paid in excess of 12% is disallowed.
-    </li>
-
-    <br>
-
-    <li>
-      <strong>Interest on Loan from Partner</strong><br>
-      Interest paid on loan taken from a partner is also governed by
-      section 40(b). Accordingly, the excess over 12% is not deductible.
-    </li>
-
-    <br>
-
-    <li>
-      <strong>Interest on Bank Fixed Deposits</strong><br>
-      Interest earned on bank fixed deposits made out of surplus funds is
-      assessable under the head
-      <strong>"Income from Other Sources"</strong> and not under the head
-      "Profits and Gains of Business or Profession".
-    </li>
-
-    <br>
-
-    <li>
-      <strong>Depreciation</strong><br>
-      Depreciation under the Income-tax Act is allowable only as per the
-      provisions of section 32 read with the Income-tax Rules, irrespective
-      of the depreciation charged in the books of account.
-    </li>
-
-    <br>
-
-    <li>
-      <strong>Remuneration to Partners</strong><br>
-      Salary/remuneration to partners is allowable only to
-      <strong>working partners</strong> and only up to the limits prescribed
-      under section 40(b). Since actual remuneration paid is lower than the
-      maximum permissible amount, the entire remuneration paid to the working
-      partners is deductible.
-    </li>
-
-    <br>
-
-    <li>
-      <strong>Capital Gain on Sale of Building</strong><br>
-      Since the building was the only asset in the block of assets, the
-      difference between the sale consideration and the WDV of the block is
-      taxable as <strong>Short-term Capital Gain</strong> under section 50.
-    </li>
-
-    <br>
-
-    <li>
-      <strong>Exemption under Section 54EC</strong><br>
-      Investment was made in the specified bonds of NHAI within
-      <strong>six months</strong> from the date of transfer. Hence,
-      exemption is available up to the statutory limit of
-      <strong>₹50,00,000</strong>, even though the bonds were issued after the
-      expiry of the six-month period.
-    </li>
-
-    <br>
-
-    <li>
-      <strong>Deduction under Section 10AA</strong><br>
-      The SEZ unit is eligible for deduction since:
-      <ul>
-        <li>Letter of Approval was granted on or before 31.03.2020.</li>
-        <li>Manufacture/operations commenced before 31.03.2021.</li>
-        <li>The deduction is computed as:</li>
-      </ul>
-
-      <p style="margin-left:20px;">
-        <strong>
-          Profit of SEZ Unit × Export Turnover ÷ Total Turnover
-        </strong>
-      </p>
-
-      = ₹7,50,000 × ₹40,00,000 ÷ ₹1,20,00,000 = <strong>₹2,50,000</strong>.
-    </li>
-
-  </ol>
-
-  <br>
-
-  <p><strong>Relevant Judicial Pronouncement</strong></p>
-
-  <ul>
-    <li>
-      <strong>Hindustan Unilever Ltd. v. DCIT</strong> -
-      Investment in specified bonds within the prescribed period qualifies
-      for exemption under section 54EC even if the bonds are allotted after
-      the expiry of the six-month period, provided the investment itself is
-      made within the prescribed time.
-    </li>
-  </ul>
-
-  `
-},
-{
-  question_id: "DT_SepMTP24_I_2B",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Double Taxation Relief",
-    "Section 91",
-    "Residential Status",
-    "Set-off of Losses",
-    "House Property",
-    "Default Tax Regime (Section 115BAC)"
-  ],
-  placement: 2,
-  marks: 6,
-
-  question_html: `
-    <p><strong>(b)</strong> Compute the total income and net tax liability after providing relief under section 91 by <strong>Mr. Gaurav</strong>, aged <strong>73 years</strong>, for the Assessment Year 2024-25 from the following information in respect of income earned by him in various places for the previous year ended 31.03.2024:</p>
-
-    <h4>Income in India</h4>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Particulars</th>
-          <th>Amount (₹)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Pension from State Government</td>
-          <td>3,90,000</td>
-        </tr>
-        <tr>
-          <td>Short-term capital gains on sale of plot</td>
-          <td>2,10,000</td>
-        </tr>
-        <tr>
-          <td>Deposit in PPF Account</td>
-          <td>1,50,000</td>
-        </tr>
-        <tr>
-          <td>Speculative Income</td>
-          <td>1,16,000</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <h4>Income in Country M</h4>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Particulars</th>
-          <th>Amount (₹)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Agricultural Income (Gross)</td>
-          <td>90,000</td>
-        </tr>
-        <tr>
-          <td>Dividend from a company incorporated in Country M (Gross) [Exempt in Country M]</td>
-          <td>64,000</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <h4>Income in Country N</h4>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Particulars</th>
-          <th>Amount (₹)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Business loss (Proprietary business) [Not eligible for set-off against other incomes in Country N]</td>
-          <td>1,06,000</td>
-        </tr>
-        <tr>
-          <td>Gross Rental Income from property</td>
-          <td>3,00,000</td>
-        </tr>
-        <tr>
-          <td>Municipal taxes paid (not allowed in Country N)</td>
-          <td>20,000</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <p><strong>Additional Information:</strong></p>
-
-    <ol>
-      <li>There is no agreement under section 90 for avoidance of double taxation between India and Country M or Country N.</li>
-      <li>Mr. Gaurav is resident in India and has paid tax in Country M @10% and Country N @5%.</li>
-      <li>Assume Mr. Gaurav is taxable under the default tax regime under section 115BAC.</li>
-    </ol>
-
-    <p><strong>Compute the Total Income and Net Tax Liability after allowing relief under section 91.</strong></p>
-  `,
-
-  solution_html: `
-
-  <p><strong>Note:</strong></p>
-
-  <p>
-    Since Mr. Gaurav is a resident in India for the Previous Year 2023-24,
-    his global income is taxable in India. Since India does not have a
-    Double Taxation Avoidance Agreement with Country M and Country N,
-    relief under section 91 is available, subject to fulfilment of the
-    prescribed conditions.
-  </p>
-
-  <h3>Computation of Total Income</h3>
-
-  <table>
-
-    <thead>
-      <tr>
-        <th>Particulars</th>
-        <th>₹</th>
-      </tr>
-    </thead>
-
-    <tbody>
-
-      <tr>
-        <td colspan="2"><strong>Income under the head "Salaries"</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Pension from State Government
-          <br>
-          Less: Standard Deduction under section 16(ia)
-        </td>
-        <td>
-          3,90,000
-          <br>
-          (50,000)
-        </td>
-      </tr>
-
-      <tr>
-        <td><strong>Income from Salary</strong></td>
-        <td><strong>3,40,000</strong></td>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>Income from House Property</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Rental Income from property situated in Country N
-          <br>
-          Less: Municipal Taxes
-          <br>
-          Less: Deduction under section 24(a) @30%
-        </td>
-
-        <td>
-          3,00,000
-          <br>
-          (20,000)
-          <br>
-          (84,000)
-        </td>
-      </tr>
-
-      <tr>
-        <td><strong>Income from House Property</strong></td>
-        <td><strong>1,96,000</strong></td>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>Profits & Gains of Business or Profession</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Speculative Income
-          <br>
-          Less: Set-off of Business Loss from Country N under section 70
-        </td>
-
-        <td>
-          1,16,000
-          <br>
-          (1,06,000)
-        </td>
-      </tr>
-
-      <tr>
-        <td><strong>Business Income</strong></td>
-        <td><strong>10,000</strong></td>
-      </tr>
-
-      <tr>
-        <td>Short-term Capital Gain on sale of plot</td>
-        <td>2,10,000</td>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>Income from Other Sources</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Agricultural Income from Country M
-          <br>
-          <em>(Not exempt under section 10(1), since land is situated outside India)</em>
-        </td>
-
-        <td>90,000</td>
-      </tr>
-
-      <tr>
-        <td>
-          Dividend from Company in Country M
-        </td>
-
-        <td>64,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Income from Other Sources</strong></td>
-        <td><strong>1,54,000</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Gross Total Income</strong></td>
-        <td><strong>9,10,000</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Less: Deduction under Chapter VI-A
-          <br>
-          <em>No deduction allowable under section 115BAC.</em>
-        </td>
-
-        <td>Nil</td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Income</strong></td>
-        <td><strong>9,10,000</strong></td>
-      </tr>
-            <br>
-
-      <tr>
-        <td colspan="2">
-          <strong>Computation of Net Tax Liability</strong>
-        </td>
-      </tr>
-
-    </tbody>
-  </table>
-
-  <table>
-
-    <thead>
-      <tr>
-        <th>Particulars</th>
-        <th>₹</th>
-      </tr>
-    </thead>
-
-    <tbody>
-
-      <tr>
-        <td>
-          Tax on Total Income of ₹9,10,000
-        </td>
-        <td></td>
-      </tr>
-
-      <tr>
-        <td>Up to ₹3,00,000</td>
-        <td>Nil</td>
-      </tr>
-
-      <tr>
-        <td>₹3,00,001 to ₹6,00,000 @5%</td>
-        <td>15,000</td>
-      </tr>
-
-      <tr>
-        <td>₹6,00,001 to ₹9,00,000 @10%</td>
-        <td>30,000</td>
-      </tr>
-
-      <tr>
-        <td>₹9,00,001 to ₹9,10,000 @15%</td>
-        <td>1,500</td>
-      </tr>
-
-      <tr>
-        <td><strong>Income-tax</strong></td>
-        <td><strong>46,500</strong></td>
-      </tr>
-
-      <tr>
-        <td>Add: Health & Education Cess @4%</td>
-        <td>1,860</td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Tax before Relief</strong></td>
-        <td><strong>48,360</strong></td>
-      </tr>
-
-      <tr>
-        <td>Less: Relief under section 91</td>
-        <td><strong>9,283</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Net Tax Payable</strong></td>
-        <td><strong>39,077</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Tax Payable (Rounded off)</strong></td>
-        <td><strong>39,080</strong></td>
-      </tr>
-
-    </tbody>
-
-  </table>
-
-  <br>
-
-  <h3>Working Note - Computation of Relief under Section 91</h3>
-
-  <table>
-
-    <thead>
-      <tr>
-        <th>Particulars</th>
-        <th>₹</th>
-      </tr>
-    </thead>
-
-    <tbody>
-
-      <tr>
-        <td>
-          Average Rate of Indian Tax
-
-          <br><br>
-
-          = ₹48,360 ÷ ₹9,10,000 × 100
-
-        </td>
-
-        <td><strong>5.314%</strong></td>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>Country M</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Agricultural Income
-        </td>
-
-        <td>90,000</td>
-      </tr>
-
-      <tr>
-        <td>
-          Dividend from Company in Country M
-
-          <br>
-
-          <em>
-          Not considered since exempt in Country M.
-          </em>
-
-        </td>
-
-        <td>—</td>
-      </tr>
-
-      <tr>
-        <td>
-          Doubly Taxed Income
-        </td>
-
-        <td><strong>90,000</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Relief under section 91
-
-          <br>
-
-          ₹90,000 × 5.314%
-
-          <br>
-
-          (Lower of Indian average tax rate 5.314% and Country M tax rate 10%)
-
-        </td>
-
-        <td><strong>4,783</strong></td>
-      </tr>
-
-      <tr>
-        <td colspan="2"><strong>Country N</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Income from House Property
-          less Business Loss set-off
-
-          <br>
-
-          ₹1,96,000 − ₹1,06,000
-
-        </td>
-
-        <td><strong>90,000</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Relief under section 91
-
-          <br>
-
-          ₹90,000 × 5%
-
-          <br>
-
-          (Lower of Indian average tax rate 5.314% and Country N tax rate 5%)
-
-        </td>
-
-        <td><strong>4,500</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Relief under section 91</strong></td>
-        <td><strong>9,283</strong></td>
-      </tr>
-
-    </tbody>
-
-  </table>
-
-  `
-},
-{
-  question_id: "DT_SepMTP24_I_3A",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Charitable Trusts",
-    "Section 11",
-    "Section 10(23C)",
-    "Corpus Donation",
-    "Application of Income"
-  ],
-  placement: 3,
-  marks: 8,
-
-  question_html: `
-
-<h4>(a)(i)</h4>
-
-<p>
-A public charitable trust registered under section 12AB, for the previous year ending
-31.03.2024, derived gross income of <strong>₹21 lakhs</strong>, consisting of:
-</p>
-
-<table>
-
-<thead>
-<tr>
-<th>Particulars</th>
-<th>₹ (Lakhs)</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td>Income from properties held under trust</td>
-<td>10</td>
-</tr>
-
-<tr>
-<td>Income from business (incidental to main objects)</td>
-<td>4</td>
-</tr>
-
-<tr>
-<td>Voluntary contributions from public</td>
-<td>7</td>
-</tr>
-
-</tbody>
-</table>
-
-<p>
-
-The trust applied <strong>₹11.60 lakhs</strong> towards charitable purposes during the
-year, which includes repayment of loan borrowed in P.Y.2020-21 for construction
-of orphanage of <strong>₹3.60 lakhs</strong>.
-
-</p>
-
-<p>
-
-The entire expenditure incurred on construction of the orphanage was allowed as
-application of income in P.Y.2020-21.
-
-</p>
-
-<p>
-
-Determine the taxable income of the trust for A.Y.2024-25.
-
-</p>
-
-<hr>
-
-<h4>(a)(ii)</h4>
-
-<p>
-
-A not-for-profit trust undertakes philanthropic activities through an educational
-institution and a hospital.
-
-</p>
-
-<p>
-
-During P.Y.2023-24, the trust had annual receipts of:
-
-</p>
-
-<table>
-
-<thead>
-<tr>
-<th>Institution</th>
-<th>Annual Receipts (₹)</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td>Educational Institution</td>
-<td>3 Crores</td>
-</tr>
-
-<tr>
-<td>Hospital</td>
-<td>4 Crores</td>
-</tr>
-
-</tbody>
-</table>
-
-<p>
-
-The trust desires to claim exemption under section 10(23C)(iiiad) and
-section 10(23C)(iiiae), since the receipts of each activity are less than
-₹5 crore individually.
-
-</p>
-
-<p>
-
-Examine whether such exemption is available.
-
-</p>
-`,
-
-solution_html: `
-
-<h3>(a)(i) Computation of Taxable Income of Public Charitable Trust</h3>
-
-<table>
-
-<thead>
-<tr>
-<th>Particulars</th>
-<th>₹</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td>Income from property held under trust</td>
-<td>10,00,000</td>
-</tr>
-
-<tr>
-<td>Income from business (incidental to main objects)</td>
-<td>4,00,000</td>
-</tr>
-
-<tr>
-<td>Voluntary contributions from public</td>
-<td>7,00,000</td>
-</tr>
-
-<tr>
-
-<td>
-
-Voluntary contributions are includible in income since there is no specific
-direction that they shall form part of the corpus under section 11(1)(d).
-
-</td>
-
-<td>-</td>
-
-</tr>
-
-<tr>
-
-<td><strong>Gross Income</strong></td>
-
-<td><strong>21,00,000</strong></td>
-
-</tr>
-
-<tr>
-
-<td>
-
-Less: 15% of income eligible for accumulation without any conditions
-
-</td>
-
-<td>3,15,000</td>
-
-</tr>
-
-<tr>
-
-<td><strong>Balance</strong></td>
-
-<td><strong>17,85,000</strong></td>
-
-</tr>
-
-<tr>
-
-<td>
-
-Less: Application of Income
-
-<br><br>
-
-Amount actually spent for charitable purposes
-
-<br>
-
-(₹11,60,000 − ₹3,60,000)
-
-</td>
-
-<td>8,00,000</td>
-
-</tr>
-      <tr>
-        <td>
-          Repayment of loan for construction of orphanage
-        </td>
-
-        <td>Nil</td>
-      </tr>
-
-      <tr>
-        <td>
-          <em>
-          Repayment of loan is <strong>not treated as application of income</strong>
-          since the expenditure incurred on construction of the orphanage
-          had already been allowed as application of income in P.Y.2020-21.
-          Allowing the repayment again would result in double deduction.
-          </em>
-        </td>
-
-        <td>-</td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Application of Income</strong></td>
-        <td><strong>8,00,000</strong></td>
-      </tr>
-
-      <tr>
-        <td><strong>Taxable Income</strong></td>
-        <td><strong>9,85,000</strong></td>
-      </tr>
-
-    </tbody>
-
-  </table>
-
-  <br>
-
-  <h4>Note</h4>
-
-  <p>
-
-  As per <strong>Explanation 4(ii) to section 11(1)</strong>, application of income
-  made out of loan or borrowing is not treated as application in the year in which
-  such expenditure is incurred.
-
-  However, the repayment of such loan shall subsequently be treated as application
-  of income only if the expenditure financed through the loan was <strong>not already
-  allowed as application</strong>.
-
-  </p>
-
-  <p>
-
-  In the present case, expenditure on construction of the orphanage was already
-  treated as application of income in P.Y.2020-21. Therefore, repayment of the loan
-  cannot again be treated as application of income, as it would amount to
-  <strong>double deduction</strong>.
-
-  </p>
-
-  <hr>
-
-  <h3>(a)(ii) Exemption under Sections 10(23C)(iiiad) and 10(23C)(iiiae)</h3>
-
-  <p>
-
-  As per the <strong>Explanation below section 10(23C)(iiiae)</strong>, the threshold
-  limit of <strong>₹5 crore</strong> is to be applied <strong>qua the taxpayer</strong>
-  and not separately for each activity.
-
-  </p>
-
-  <p>
-
-  Therefore, where a trust carries on both educational and medical activities,
-  the receipts from both activities have to be aggregated for determining the
-  applicability of exemption.
-
-  </p>
-
-  <table>
-
-    <thead>
-      <tr>
-        <th>Particulars</th>
-        <th>₹</th>
-      </tr>
-    </thead>
-
-    <tbody>
-
-      <tr>
-        <td>Receipts from Educational Institution</td>
-        <td>3,00,00,000</td>
-      </tr>
-
-      <tr>
-        <td>Receipts from Hospital</td>
-        <td>4,00,00,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Aggregate Annual Receipts</strong></td>
-        <td><strong>7,00,00,000</strong></td>
-      </tr>
-
-    </tbody>
-
-  </table>
-
-  <br>
-
-  <p>
-
-  Since the aggregate annual receipts of the trust amount to
-  <strong>₹7 crore</strong>, which exceeds the prescribed limit of
-  <strong>₹5 crore</strong>, exemption under
-  <strong>section 10(23C)(iiiad)</strong> as well as
-  <strong>section 10(23C)(iiiae)</strong> is <strong>not available</strong>,
-  even though the receipts of each individual activity do not exceed ₹5 crore.
-
-  </p>
-
-  `
-},
-{
-  question_id: "DT_SepMTP24_I_3B",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Special Provisions for Non-Residents",
-    "Section 44C",
-    "Head Office Expenditure"
-  ],
-  placement: 3,
-  marks: 6,
-
-  question_html: `
-
-<h4>(b)</h4>
-
-<p>
-
-Tip Inc., a foreign company headquartered in Malaysia, has a branch in India.
-For the financial year ended 31.03.2024, the branch has shown a net profit of
-<strong>₹28 lakhs</strong> after charging the following expenses:
-
-</p>
-
-<table>
-
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td>Depreciation for the current financial year</td>
-<td>15,00,000</td>
-</tr>
-
-<tr>
-<td>Unabsorbed depreciation of the previous financial year</td>
-<td>17,00,000</td>
-</tr>
-
-<tr>
-<td>
-Capital expenditure incurred for promoting family planning amongst employees
-(₹7 lakhs represents one-fifth of the total expenditure)
-</td>
-<td>7,00,000</td>
-</tr>
-
-<tr>
-<td>Expenditure incurred on scientific research</td>
-<td>11,00,000</td>
-</tr>
-
-<tr>
-<td>Business loss brought forward for A.Y. 2023-24</td>
-<td>25,00,000</td>
-</tr>
-
-<tr>
-<td>Deductions under Chapter VI-A</td>
-<td>20,00,000</td>
-</tr>
-
-<tr>
-<td>Head Office expenses allocated to the Indian branch</td>
-<td>1,20,00,000</td>
-</tr>
-
-</tbody>
-
-</table>
-
-<p>
-
-Compute the income to be declared by the branch in its return of income for
-A.Y.2024-25.
-
-</p>
-
-`,
-
-solution_html: `
-
-<h3>Computation of Head Office Expenses allowable under section 44C</h3>
-
-<table>
-
-<thead>
-<tr>
-<th>Particulars</th>
-<th>₹</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td>Net Profit of the Branch</td>
-<td>28,00,000</td>
-</tr>
-
-<tr>
-<td>Add: Head Office expenses debited to Profit & Loss Account</td>
-<td>1,20,00,000</td>
-</tr>
-
-<tr>
-<td>Add: Unabsorbed Depreciation</td>
-<td>17,00,000</td>
-</tr>
-
-<tr>
-<td>Add: Capital expenditure on Family Planning</td>
-<td>7,00,000</td>
-</tr>
-
-<tr>
-<td>Add: Brought Forward Business Loss</td>
-<td>25,00,000</td>
-</tr>
-
-<tr>
-<td>Add: Deductions under Chapter VI-A</td>
-<td>20,00,000</td>
-</tr>
-
-<tr>
-<td><strong>Adjusted Total Income</strong></td>
-<td><strong>2,17,00,000</strong></td>
-</tr>
-
-<tr>
-<td colspan="2">
-
-<strong>Note:</strong> Depreciation for the current financial year and capital
-expenditure on scientific research are <strong>not required to be added back</strong>
-while computing Adjusted Total Income under section 44C.
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-Head Office expenses allowable under section 44C:
-
-<br><br>
-
-Lower of:
-
-<ul>
-<li>5% of Adjusted Total Income = ₹10,85,000</li>
-<li>Actual Head Office Expenses = ₹1,20,00,000</li>
-</ul>
-
-</td>
-
-<td><strong>10,85,000</strong></td>
-
-</tr>
-      <tr>
-        <td colspan="2">
-          <strong>Computation of Income to be declared in the Return of Income</strong>
-        </td>
-      </tr>
-
-    </tbody>
-
-  </table>
-
-  <br>
-
-  <table>
-
-    <thead>
-      <tr>
-        <th>Particulars</th>
-        <th>₹</th>
-      </tr>
-    </thead>
-
-    <tbody>
-
-      <tr>
-        <td>Net Profit as per Profit & Loss Account</td>
-        <td>28,00,000</td>
-      </tr>
-
-      <tr>
-        <td>
-          Add: Unabsorbed Depreciation of earlier year
-        </td>
-        <td>17,00,000</td>
-      </tr>
-
-      <tr>
-        <td>
-          Add: Capital expenditure on family planning debited
-          <br>
-          <em>(Not allowable for a foreign company)</em>
-        </td>
-        <td>7,00,000</td>
-      </tr>
-
-      <tr>
-        <td>
-          Add: Head Office expenses debited
-        </td>
-        <td>1,20,00,000</td>
-      </tr>
-
-      <tr>
-        <td>
-          Add: Business loss brought forward
-        </td>
-        <td>25,00,000</td>
-      </tr>
-
-      <tr>
-        <td>
-          Add: Deduction under Chapter VI-A
-        </td>
-        <td>20,00,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Total</strong></td>
-        <td><strong>2,17,00,000</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Less: Allowable Head Office Expenses under section 44C
-        </td>
-        <td>10,85,000</td>
-      </tr>
-
-      <tr>
-        <td>
-          Less: Current year's depreciation
-        </td>
-        <td>15,00,000</td>
-      </tr>
-
-      <tr>
-        <td>
-          Less: Deduction for scientific research expenditure
-        </td>
-        <td>11,00,000</td>
-      </tr>
-
-      <tr>
-        <td>
-          Less: One-fifth of capital expenditure on family planning
-          <br>
-          <em>Not allowable since the assessee is a foreign company.</em>
-        </td>
-        <td>Nil</td>
-      </tr>
-
-      <tr>
-        <td>
-          Less: Set-off of brought forward business loss
-        </td>
-        <td>25,00,000</td>
-      </tr>
-
-      <tr>
-        <td>
-          Less: Set-off of unabsorbed depreciation
-        </td>
-        <td>17,00,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Gross Total Income</strong></td>
-        <td><strong>1,38,15,000</strong></td>
-      </tr>
-
-      <tr>
-        <td>
-          Less: Deduction under Chapter VI-A
-        </td>
-        <td>20,00,000</td>
-      </tr>
-
-      <tr>
-        <td><strong>Total Income</strong></td>
-        <td><strong>1,18,15,000</strong></td>
-      </tr>
-
-    </tbody>
-
-  </table>
-
-  <br>
-
-  <h4>Notes</h4>
-
-  <ol>
-    <li>
-      As per <strong>section 44C</strong>, head office expenditure of a non-resident is
-      restricted to the lower of:
-      <ul>
-        <li>Actual head office expenditure allocable to the Indian business; or</li>
-        <li>5% of the Adjusted Total Income.</li>
-      </ul>
-    </li>
-
-    <li>
-      Current year's depreciation under section 32 and deduction for scientific
-      research under section 35 are allowable in full while computing business income.
-    </li>
-
-    <li>
-      Capital expenditure on family planning under section 36(1)(ix) is allowable
-      only to an Indian company. Hence, no deduction is available to a foreign company.
-    </li>
-  </ol>
-
-  `
-},
-{
-  question_id: "DT_SepMTP24_I_4A",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Tax Deduction at Source (TDS)",
-    "Section 194C",
-    "Section 194H",
-    "Section 194M",
-    "Updated Return"
-  ],
-  placement: 4,
-  marks: 4,
-
-  question_html: `
-
-
-
-<h4>(i)</h4>
-
-<p>
-
-Mr. Mukesh, an individual carrying on retail business with turnover of
-₹3.2 crores in the P.Y.2022-23. He made contract payment for repair of
-residential house of ₹3 lakhs and ₹75,000 towards commission to
-Mr. Varun for business purposes. Examine whether TDS provisions
-would be attracted, if yes, specify the rate and amount of TDS
-applicable.
-
-</p>
-
-<p><strong>(2 Marks)</strong></p>
-
-<hr>
-
-<h4>(ii)</h4>
-
-<p>
-
-Mr. Rajesh, who gets his accounts audited under section 44AB filed
-his original return of income under section 139 for A.Y.2021-22 on
-28.12.2021 declaring income of ₹12 lakhs and for A.Y.2022-23 on
-31.10.2022 declaring loss of ₹5 lakhs.
-
-</p>
-
-<p>
-
-He wants to file an updated return of income under section 139(8A)
-for A.Y.2022-23 on 30.11.2023 declaring total income of ₹7 lakhs.
-Can he do so? Examine.
-
-</p>
-
-<p><strong>(2 Marks)</strong></p>
-
-`,
-
-  solution_html: `
-
-
-
-<h4>(i)</h4>
-
-<p>
-
-TDS under section 194C is not attracted since the payment of ₹3 lakhs
-for repair of residential house is for personal purpose. TDS under
-section 194M is also not attracted as aggregate of contract payment to
-the payee in the P.Y.2023-24 does not exceed ₹50 lakhs.
-
-</p>
-
-<p>
-
-However, on payment of ₹75,000 towards commission to Mr. Mukesh
-for business purposes, tax is required to be deducted at source
-u/s 194H @5%, since the payment exceeds ₹15,000, and
-Mr. Mukesh's turnover from business exceeds ₹1 crore in the
-P.Y.2022-23.
-
-</p>
-
-<p>
-
-Accordingly, amount of <strong>₹3,750 (₹75,000 × 5%)</strong> is required
-to be deducted at source.
-
-</p>
-
-<hr>
-
-<h4>(ii)</h4>
-<p>
-
-Yes, he can do so. If a person has a loss in any previous year and has
-furnished a return of loss under section 139(3) on or before the due
-date of filing return of income u/s 139(1), he shall be allowed to furnish
-an updated return, if such updated return is a return of income.
-
-</p>
-
-<p>
-
-Accordingly, in this case, since the original return of Mr. Rajesh was
-filed on the due date u/s 139(1) i.e., on 31.10.2022, he can file an
-updated return within 2 years from the end of A.Y.2022-23, i.e., on or
-before 31.3.2025.
-
-</p>
-
-<p>
-
-Accordingly, he can file an updated return of income on 30.11.2023
-declaring total income of ₹7 lakhs, after paying tax due on such total
-income along with interest under section 234B and section 234C and
-additional income-tax at <strong>25%</strong> of aggregate of tax and interest
-payable (since the updated return is filed before 31.3.2024, i.e., before
-12 months from the end of A.Y.2022-23).
-
-</p>
-
-`
-},
-{
-  question_id: "DT_SepMTP24_I_4B",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Tax Deduction at Source (TDS)",
-    "Section 194-I"
-  ],
-  placement: 4,
-  marks: 4,
-
-  question_html: `
-
-
-
-<p>
-
-S Ltd. took on sub-lease a building from Jim, an individual, with effect
-from 1.9.2023 on a rent of ₹20,000 per month. It also took on hire
-machinery from Jim with effect from 1.10.2023 on hire charges of
-₹18,000 per month. S Ltd. entered into two separate agreements with
-Jim for sub-lease of building and hiring of machinery. The rent of
-building and hire charges of machinery for the financial year 2023-24
-were ₹1,40,000 and ₹1,08,000, respectively, which were credited by
-S Ltd. to the account of Jim in its books of account on 31.3.2024.
-Examine the obligation of S Ltd. with regard to deduction of tax at
-source in respect of the rent and hire charges.
-
-</p>
-
-
-
-`,
-
-  solution_html: `
-
-<p>
-
-As per section 194-I dealing with deduction of tax at source from
-payment of rent, the rate of TDS applicable is <strong>2%</strong> for machinery
-hire charges and <strong>10%</strong> for building lease rent. The scope of the
-section includes within its ambit, rent for machinery, plant and
-equipment. Tax is required to be deducted at source from payment of
-rent, by whatever name called, under any lease, sub-lease, tenancy or
-any other agreement or arrangement for the use of building and
-machinery, irrespective of whether such assets are owned or not by the
-payee.
-
-</p>
-
-<p>
-
-The limit of <strong>₹2,40,000</strong> for tax deduction at source will apply to
-the aggregate rent of all the assets. Even if two separate agreements
-are entered into, one for sub-lease of building and another for hiring of
-machinery, rent and hire charges under the two agreements have to be
-aggregated for the purpose of application of the threshold limit of
-₹2,40,000.
-
-</p>
-
-<p>
-
-In this case, since the payment for rent and hire charges credited to the
-account of James, the payee, aggregates to
-<strong>₹2,48,000 (₹1,40,000 + ₹1,08,000)</strong>, tax is deductible at source
-under section 194-I.
-
-</p>
-
-<table>
-
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-<th>Rate</th>
-<th>TDS (₹)</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td>Rent of Building</td>
-<td>1,40,000</td>
-<td>10%</td>
-<td>14,000</td>
-</tr>
-
-<tr>
-<td>Hire Charges of Machinery</td>
-<td>1,08,000</td>
-<td>2%</td>
-<td>2,160</td>
-</tr>
-
-<tr>
-<td><strong>Total TDS</strong></td>
-<td><strong>2,48,000</strong></td>
-<td>-</td>
-<td><strong>16,160</strong></td>
-</tr>
-
-</tbody>
-
-</table>
-
-<p>
-
-Tax is deductible <strong>@10% on ₹1,40,000 (rent of building)</strong> and
-<strong>@2% on ₹1,08,000 (hire charges of machinery)</strong>.
-
-</p>
-
-`
-},
-{
-  question_id: "DT_SepMTP24_I_4C",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Capital Gains",
-    "Section 45",
-    "Section 50AA",
-    "Section 54F",
-    "Section 112A"
-  ],
-  placement: 4,
-  marks: 6,
-
-  question_html: `
-
-<p>
-
-Mr. Sarthak is a resident in India aged 58 years. He had an impressive
-investment portfolio in various mutual funds. He redeemed his entire
-mutual fund investment portfolio and bought a villa in Gurugram for
-₹2.00 crores to spend rest of his life there. The details of mutual funds
-are as under –
-
-</p>
-
-<table>
-
-<thead>
-<tr>
-<th>S. No.</th>
-<th>Type of Mutual Fund</th>
-<th>Date of Investment</th>
-<th>Date of Redemption</th>
-<th>Amount Invested (₹ lakhs)</th>
-<th>Amount Redeemed (₹ lakhs)</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td>1</td>
-<td>SLR Growth Fund</td>
-<td>03.04.2020</td>
-<td>05.06.2023</td>
-<td>120</td>
-<td>140</td>
-</tr>
-
-<tr>
-<td>2</td>
-<td>XYZ Strategic Fund</td>
-<td>04.05.2023</td>
-<td>02.02.2024</td>
-<td>46</td>
-<td>50</td>
-</tr>
-
-<tr>
-<td>3</td>
-<td>MNO Midcap Fund</td>
-<td>02.12.2022</td>
-<td>05.07.2023</td>
-<td>115</td>
-<td>118</td>
-</tr>
-
-<tr>
-<td>4</td>
-<td>TBA Growth Fund</td>
-<td>08.11.2021</td>
-<td>12.12.2023</td>
-<td>110</td>
-<td>120</td>
-</tr>
-
-</tbody>
-
-</table>
-
-<p>
-
-The funds stated at 1 and 2 have invested 30% of their proceeds in
-equity shares of domestic companies and funds stated at 3 and 4 have
-invested 70% of their proceeds in equity shares of domestic companies.
-The investment pattern of funds remained unchanged over all the years.
-STT is paid at the time of acquisition and redemption of mutual fund,
-wherever applicable.
-
-</p>
-
-<p>
-
-You are required to compute the capital gains chargeable to tax in the
-hands of Mr. Sarthak for A.Y.2024-25.
-
-CII:
-2020-21: 301;
-2021-22: 317;
-2022-23: 331;
-2023-24: 348.
-
-</p>
-
-`,
-
-  solution_html: `
-  <table>
-
-<thead>
-<tr>
-<th>Particulars</th>
-<th>₹</th>
-<th>₹</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td colspan="3"><strong>Redemption of SLR Growth Fund</strong></td>
-</tr>
-
-<tr>
-<td>Full value of consideration [Redemption value]</td>
-<td></td>
-<td>1,40,00,000</td>
-</tr>
-
-<tr>
-<td>
-Less: Indexed cost of acquisition
-<br>
-[₹1,20,00,000 × 348/301]
-</td>
-<td></td>
-<td>1,38,73,754</td>
-</tr>
-
-<tr>
-<td>
-Long-term capital gains
-<br>
-<em>
-[Since it is debt fund (as not more than 65% of the proceeds are invested
-in equity shares of domestic companies) and it was held by Mr. Sarthak
-for more than 36 months immediately preceding the date of its transfer]
-</em>
-</td>
-<td></td>
-<td><strong>1,26,246</strong></td>
-</tr>
-
-<tr>
-<td colspan="3"><strong>Redemption of XYZ Strategic Fund</strong></td>
-</tr>
-
-<tr>
-<td>Full value of consideration [Redemption value]</td>
-<td></td>
-<td>50,00,000</td>
-</tr>
-
-<tr>
-<td>Less: Cost of acquisition</td>
-<td></td>
-<td>46,00,000</td>
-</tr>
-
-<tr>
-<td>
-Short-term capital gains
-<br>
-<em>
-[Since it is a specified mutual fund (as not more than 35% of its proceeds
-are invested in equity shares of domestic companies) which is acquired
-on or after 1.4.2023, this fund would be considered as short-term capital
-asset as per section 50AA irrespective of the period of holding]
-</em>
-</td>
-<td></td>
-<td><strong>4,00,000</strong></td>
-</tr>
-
-<tr>
-<td colspan="3"><strong>Redemption of MNO Midcap Fund</strong></td>
-</tr>
-
-<tr>
-<td>Full value of consideration [Redemption value]</td>
-<td></td>
-<td>1,18,00,000</td>
-</tr>
-
-<tr>
-<td>Less: Cost of acquisition</td>
-<td></td>
-<td>1,15,00,000</td>
-</tr>
-
-<tr>
-<td>
-Short-term capital gains
-<br>
-<em>
-[Since it is equity-oriented fund (as more than 65% of its proceeds are
-invested in equity shares of domestic companies) and it was held by
-Mr. Sarthak for not more than 12 months immediately preceding the
-date of its transfer]
-</em>
-</td>
-<td></td>
-<td><strong>3,00,000</strong></td>
-</tr>
-
-<tr>
-<td colspan="3"><strong>Redemption of TBA Growth Fund</strong></td>
-</tr>
-
-<tr>
-<td>Full value of consideration [Redemption value]</td>
-<td></td>
-<td>1,20,00,000</td>
-</tr>
-
-<tr>
-<td>
-Less: Cost of acquisition
-<br>
-<em>
-[Indexation benefit would not be available in case of income taxable
-under section 112A]
-</em>
-</td>
-<td></td>
-<td>1,10,00,000</td>
-</tr>
-
-<tr>
-<td>
-Long-term capital gains
-<br>
-<em>
-[Since it is equity-oriented fund (as more than 65% of its proceeds are
-invested in equity shares of domestic companies) and it was held by
-Mr. Sarthak for more than 12 months immediately preceding the date
-of its transfer]
-</em>
-</td>
-<td></td>
-<td><strong>10,00,000</strong></td>
-</tr>
-
-<tr>
-<td><strong>Total Capital Gains</strong></td>
-<td></td>
-<td><strong>18,26,246</strong></td>
-</tr>
-
-</tbody>
-
-</table>
-
-<hr>
-
-<table>
-
-<thead>
-<tr>
-<th>Particulars</th>
-<th>₹</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td>
-Less: Exemption under section 54F
-<br><br>
-
-Capital gain arising on transfer of a long-term capital asset other than a
-residential house shall not be chargeable to tax to the extent such capital
-gain is invested in the purchase of one residential house property in India
-within one year before or two years after the date of transfer of original
-asset.
-
-<br><br>
-
-Therefore, in the present case, the exemption would be available only in
-respect of long-term capital gains from redemption of SLR Growth Fund
-and TBA Growth Fund.
-</td>
-<td></td>
-</tr>
-
-<tr>
-<td>
-Exemption from long-term capital gains from redemption of
-TBA Growth Fund
-<br>
-[₹10,00,000 × ₹1,20,00,000 / ₹1,20,00,000]
-</td>
-<td>10,00,000</td>
-</tr>
-
-<tr>
-<td>
-Exemption from long-term capital gains from redemption of
-SLR Growth Fund
-<br>
-[₹1,26,246 × ₹80,00,000 (₹2 crores − ₹1.20 crores)
-/ ₹1,40,00,000]
-</td>
-<td>72,141</td>
-</tr>
-
-<tr>
-<td><strong>Capital Gains chargeable to tax for A.Y.2024-25</strong></td>
-<td><strong>7,54,105</strong></td>
-</tr>
-
-</tbody>
-
-</table>
-
-`
-},
-{
-  question_id: "DT_SepMTP24_I_5A",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Assessment Procedure",
-    "Section 144C",
-    "Section 132B",
-    "Section 143(2)",
-    "Section 292BB"
-  ],
-  placement: 5,
-  marks: 8,
-
-  question_html: `
-
-<p><strong>Attempt any two out of sub-part (i), (ii) or (iii) of the following:</strong></p>
-
-<p><strong>(i)</strong></p>
-
-<p>
-
-XYZ Ltd. received the draft order from the Assessing Officer as per
-section 144C of the Income-tax Act, 1961 due to variations determined
-by the Transfer Pricing Officer in the arm's length price. But XYZ Ltd.
-did not prefer to file the objection against the draft order before the
-Dispute Resolution Panel, instead, he prefer to do appeal before the
-CIT (Appeals) under section 246A against the final order received from
-the Assessing Officer.
-
-</p>
-
-<p>
-
-You are required to advise XYZ Ltd., whether his contentions are
-tenable? Discuss the issue with reference to provisions of section 144C
-of the Income-tax Act, 1961.
-
-</p>
-
-<hr>
-
-<p><strong>(ii)</strong></p>
-
-<p>
-
-During search conducted on premises of an assessee, some gold bars
-were seized by the department from lockers of assessee. Assessee
-voluntarily disclosed some income during course of search. Assessee
-moved an application before Assessing Officer, for adjustment of tax
-liability on income surrendered during search by sale of seized gold
-bars. However, said application was turned down by the Assessing
-Officer. Explain whether action of the AO is justified, in light of relevant
-case laws?
-
-</p>
-
-<hr>
-
-<p><strong>(iii)</strong></p>
-
-<p>
-
-T Ltd. filed its return of income for assessment year 2023-24 on
-25th October 2023. The return is selected for regular assessment
-under section 143(3) for which notice under section 143(2) is served
-on the company on 9th July 2024. The company responded to the notice
-under section 143(2). Examine whether the service of the notice is
-within time and if not, whether the assessment order can be challenged
-by the assessee.
-
-</p>
-
-`,
-
-  solution_html: `
-
-<h4>(i)</h4>
-
-<p>
-
-Section 144C requires the eligible assessee, XYZ Ltd., to file his
-objections within 30 days of the receipt of draft assessment order from
-the Assessing Officer with the DRP and the Assessing Officer.
-
-</p>
-
-<p>
-
-If he fails to do so, the Assessing Officer will proceed to complete the
-assessment on the basis of the draft order.
-
-</p>
-
-<p>
-
-The CBDT has clarified that the assessee has a choice whether to file
-an objection before the DRP against the draft assessment order or not
-to exercise this option and file an appeal later before CIT (Appeals)
-against the final assessment order passed by the Assessing Officer.
-
-</p>
-
-<p>
-
-Therefore, XYZ Ltd. can choose to file an appeal before Commissioner
-(Appeals) against the final assessment order instead of filing objection
-before the DRP against the draft assessment order passed by the
-Assessing Officer.
-
-</p>
-
-<p>
-
-In case XYZ Ltd. files objection before the DRP, then, he has the right
-to appeal to Appellate Tribunal, if he is aggrieved by the final order
-passed by the Assessing Officer in pursuance of the directions of the
-DRP.
-
-</p>
-
-<hr>
-
-<h4>(ii)</h4>
-<p>
-
-As per section 132B, the amount of existing liability under the
-Income-tax Act and the amount of liability determined on completion of
-assessment under section 148 may be recovered out of assets seized
-under section 132. The words <strong>“existing liability”</strong> postulates a
-liability that is crystallized by adjudication.
-
-</p>
-
-<p>
-
-Likewise, <strong>“a liability is determined”</strong> only on completion of the
-assessment. Until the assessment is complete, it cannot be postulated
-that a liability has been crystallized.
-
-</p>
-
-<p>
-
-It is only when the liability is determined on the completion of
-assessment that it would stand crystallized and in pursuance of which
-a demand can be raised and recovery can be initiated.
-
-</p>
-
-<p>
-
-Accordingly, the assessee may make an application to the Assessing
-Officer within 30 days from the end of the month in which the asset was
-seized, for release of the assets seized.
-
-</p>
-
-<p>
-
-However, in the present case, the assessee moved an application
-before the Assessing Officer for adjustment of tax liability on income
-surrendered during search by sale of seized gold bars.
-
-</p>
-
-<p>
-
-In this case, assessment is not complete and the liability has not been
-crystallised.
-
-</p>
-
-<p>
-
-Therefore, the action of the Assessing Officer in turning down the
-application of the assessee is in order, since the assets seized cannot
-be adjusted against tax liability on income surrendered during search<sup>5</sup>.
-
-</p>
-
-<hr>
-
-<h4>(iii)</h4>
-
-<p>
-
-The time limit for service of notice under section 143(2) is three months
-from the end of the financial year in which the return of income was
-furnished by the assessee.
-
-</p>
-
-<p>
-
-The return of income for assessment year 2023-24 was filed by the
-assessee on 25th October, 2023. Therefore, the notice under section
-143(2) has to be served by <strong>30th June, 2024</strong>.
-
-</p>
-
-<p>
-
-However, the notice was served on the assessee only on
-<strong>9th July, 2024</strong>. Hence, the notice issued under section 143(2)
-is time-barred.
-
-</p>
-
-<p>
-
-However, as per section 292BB, where an assessee had appeared in
-any proceedings or co-operated in any enquiry relating to an
-assessment or reassessment, it shall be deemed that any notice
-required to be served upon him, has been duly served upon him in time
-in accordance with the provisions of the Act and such assessee shall
-be precluded from raising any objection in any proceeding or enquiry
-that the notice was—
-
-</p>
-
-<ul>
-<li>not served upon him; or</li>
-<li>not served upon him in time; or</li>
-<li>served upon him in an improper manner.</li>
-</ul>
-
-<p>
-
-The above provision shall not be applicable where the assessee has
-raised such objection before the completion of such assessment or
-reassessment.
-
-</p>
-
-<p>
-
-Therefore, in the instant case, if the assessee, T Ltd., had raised an
-objection to the proceeding, on the ground of non-service of the notice
-under section 143(2) on time, then, the validity of the assessment order
-can be challenged.
-
-</p>
-
-<p>
-
-In absence of such objection, the assessment order cannot be
-challenged.
-
-</p>
-
-`
-},
-{
-  question_id: "DT_SepMTP24_I_5B",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "International Taxation",
-    "BEPS Action Plan 5",
-    "Section 115BBF",
-    "Patent Box Regime"
-  ],
-  placement: 5,
-  marks: 6,
-
-  question_html: `
-
-<p>
-
-Explain the nexus approach recommended by OECD in BEPS Action Plan 5
-which has been adopted in the Income-tax Act, 1961.
-
-</p>
-
-`,
-
-  solution_html: `
-
-<p>
-
-In India, the Finance Act, 2016 has introduced a concessional taxation
-regime for royalty income from patents for the purpose of promoting
-indigenous research and development and making India a global hub for
-research and development.
-
-</p>
-
-<p>
-
-The purpose of the concessional taxation regime is to encourage entities
-to retain and commercialise existing patents and for developing new
-innovative patented products. Further, this beneficial taxation regime
-will incentivise entities to locate the high-value jobs associated with the
-development, manufacture and exploitation of patents in India.
-
-</p>
-
-<p>
-
-The nexus approach has been recommended by the OECD under BEPS
-Action Plan 5. This approach requires attribution and taxation of income
-arising from exploitation of Intellectual Property (IP) in the jurisdiction
-where substantial research and development (R&D) activities are
-undertaken instead of the jurisdiction of legal ownership.
-
-</p>
-
-<p>
-
-Accordingly, section 115BBF has been inserted in the Income-tax Act,
-1961 to provide that where the total income of the eligible assessee
-(being a person resident in India who is the true and first inventor of the
-invention and whose name is entered in the patent register as the
-patentee in accordance with the Patents Act, 1970 and includes every
-such person, being the true and first inventor of the invention, where
-more than one person is registered as patentee under the Patents Act,
-1970 in respect of that patent) includes any income by way of royalty in
-respect of a patent developed and registered in India, then such royalty
-shall be taxable at the rate of <strong>10%</strong> (plus applicable surcharge and
-cess).
-
-</p>
-
-<p>
-
-For this purpose, <strong>"developed"</strong> means at least <strong>75%</strong> of the
-expenditure should be incurred in India by the eligible assessee for any
-invention in respect of which patent is granted under the
-<strong>Patents Act, 1970</strong>.
-
-</p>
-
-`
-},
-{
-  question_id: "DT_SepMTP24_I_6A",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Equalisation Levy",
-    "Section 10(50)",
-    "Online Advertisement",
-    "International Taxation"
-  ],
-  placement: 6,
-  marks: 3,
-
-  question_html: `
-
-<p>
-
-NI Ltd. is an Indian Company involved in manufacturing and trading in
-cotton garments under the brand name “COTT”. In order to expand its
-exports sale, it launched a massive publicity campaign in overseas
-market. For the purpose of online advertising, it hired SK Inc., a New
-York based company which has no permanent establishment in India
-and paid ₹10 lakhs for its services in the previous year 2023-24.
-
-</p>
-
-<p>
-
-Discuss the tax and TDS implications of such transaction both in the
-hands of NI Ltd. and SK Inc.
-
-</p>
-
-`,
-
-  solution_html: `
-
-<p>
-
-Equalisation levy of <strong>6%</strong> is attracted in respect of the amount of
-consideration exceeding <strong>₹1 lakh</strong> for, inter alia, online advertisement,
-received or receivable by a non-resident not having permanent
-establishment in India, from, inter alia, a resident in India who carries on
-business or profession.
-
-</p>
-
-<p>
-
-In this case, the payment of <strong>₹10 lakhs</strong> by NI Ltd., a resident in India
-(since it is an Indian company) to SK Inc., New York, a non-resident not
-having PE in India, for online advertisement services would be subject
-to Equalisation Levy <strong>@6%</strong>.
-
-</p>
-
-<p>
-
-Such income is, however, exempt under the Income-tax Act, 1961 by
-virtue of <strong>section 10(50)</strong> thereof.
-
-</p>
-
-<p>
-
-NI Ltd. is required to deduct Equalisation Levy of
-<strong>₹60,000 (₹10,00,000 × 6%)</strong> from such payment.
-
-</p>
-
-`
-},
-{
-  question_id: "DT_SepMTP24_I_6B",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Section 115BAC",
-    "Default Tax Regime",
-    "Section 80D",
-    "Section 80GGC",
-    "House Property"
-  ],
-  placement: 6,
-  marks: 5,
-
-  question_html: `
-
-<p>
-
-Aryan (25 years) and Aditya (32 years) are two individuals, resident in
-India, and they earned salary of ₹13 lakhs each during the previous year
-2023-24.
-
-</p>
-
-<p>
-
-Aditya had paid interest of ₹2,20,000 on loan taken in respect of a
-self-occupied house property.
-
-</p>
-
-<p>
-
-Aryan had paid ₹24,000 towards medical insurance of himself and his
-spouse. Payment was made through net banking.
-
-</p>
-
-<p>
-
-Aditya contributed ₹1,50,000 to a political party by cheque.
-
-</p>
-
-<p>
-
-You, as a consultant, are required to advise them whether they should
-opt out of default tax regime under section 115BAC or otherwise,
-showing the tax liability of both individuals.
-
-</p>
-
-`,
-
-  solution_html: `
-
-<table>
-
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Mr. Aryan (₹)</th>
-<th>Mr. Aditya (₹)</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td colspan="3"><strong>Computation of Tax Liability as per section 115BAC</strong></td>
-</tr>
-
-<tr>
-<td>Salary</td>
-<td>13,00,000</td>
-<td>13,00,000</td>
-</tr>
-
-<tr>
-<td>Less: Standard deduction u/s 16(ia)</td>
-<td>(50,000)</td>
-<td>(50,000)</td>
-</tr>
-
-<tr>
-<td>Less: Set-off of loss from house property in respect of interest on loan for self-occupied property [Not allowable as deduction u/s 115BAC]</td>
-<td>–</td>
-<td>–</td>
-</tr>
-
-<tr>
-<td><strong>Total Income as per section 115BAC</strong></td>
-<td><strong>12,50,000</strong></td>
-<td><strong>12,50,000</strong></td>
-</tr>
-
-<tr>
-<td>Tax before cess</td>
-<td>1,00,000</td>
-<td>1,00,000</td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td>4,000</td>
-<td>4,000</td>
-</tr>
-
-<tr>
-<td><strong>Tax Liability</strong></td>
-<td><strong>1,04,000</strong></td>
-<td><strong>1,04,000</strong></td>
-</tr>
-
-</tbody>
-
-</table>
-
-<hr>
-
-<table>
-
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Mr. Aryan (₹)</th>
-<th>Mr. Aditya (₹)</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td colspan="3"><strong>Computation of Tax Liability as per Regular Provisions</strong></td>
-</tr>
-
-<tr>
-<td>Salary</td>
-<td>13,00,000</td>
-<td>13,00,000</td>
-</tr>
-
-<tr>
-<td>Less: Standard deduction u/s 16(ia)</td>
-<td>(50,000)</td>
-<td>(50,000)</td>
-</tr>
-
-<tr>
-<td>Less: Set-off of loss from house property in respect of interest on loan borrowed for self-occupied property (restricted to ₹2,00,000 u/s 71(3A))</td>
-<td>–</td>
-<td>(2,00,000)</td>
-</tr>
-
-<tr>
-<td>Gross Total Income</td>
-<td>12,50,000</td>
-<td>10,50,000</td>
-</tr>
-
-<tr>
-<td>Less: Deduction u/s 80D</td>
-<td>(24,000)</td>
-<td>–</td>
-</tr>
-
-<tr>
-<td>Less: Deduction u/s 80GGC</td>
-<td>–</td>
-<td>(1,50,000)</td>
-</tr>
-
-<tr>
-<td><strong>Total Income</strong></td>
-<td><strong>12,26,000</strong></td>
-<td><strong>9,00,000</strong></td>
-</tr>
-
-<tr>
-<td>Tax before cess</td>
-<td>1,80,300</td>
-<td>92,500</td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td>7,212</td>
-<td>3,700</td>
-</tr>
-
-<tr>
-<td><strong>Tax Liability</strong></td>
-<td><strong>1,87,512</strong></td>
-<td><strong>96,200</strong></td>
-</tr>
-
-<tr>
-<td><strong>Tax Liability (Rounded Off)</strong></td>
-<td><strong>1,87,510</strong></td>
-<td><strong>96,200</strong></td>
-</tr>
-
-</tbody>
-
-</table>
-
-<p>
-
-Since the tax liability of <strong>Mr. Aryan</strong> under section 115BAC
-(<strong>₹1,04,000</strong>) is lower than the tax liability under the regular
-provisions (<strong>₹1,87,510</strong>), it is advisable for him <strong>not to opt out of
-section 115BAC</strong>.
-
-</p>
-
-<p>
-
-However, in the case of <strong>Mr. Aditya</strong>, since the tax liability under the
-regular provisions (<strong>₹96,200</strong>) is lower than the tax liability under
-section 115BAC (<strong>₹1,04,000</strong>), it is advisable for him to
-<strong>opt out of the default tax regime under section 115BAC</strong> and pay
-tax under the regular provisions.
-
-</p>
-
-`
-},
-{
-  question_id: "DT_SepMTP24_I_6C",
-  source: "ICAI Mock Test Paper - Series I: September 2024",
-  chapter_name: [
-    "Transfer Pricing",
-    "Specified Domestic Transaction",
-    "Notified Jurisdictional Area (NJA)",
-    "Comparable Uncontrolled Price (CUP) Method"
-  ],
-  placement: 6,
-  marks: 6,
-
-  question_html: `
-
-<p>
-
-TI Ltd., the assessee, has sold goods on 12.01.2024 to LMP Ltd., located
-in notified jurisdictional area (NJA), for ₹9.50 crores.
-
-</p>
-
-<p>
-
-During the current financial year, TI Ltd. charged ₹10.50 crores from
-TOP Inc. of Country X and ₹11 crores from MON Inc. of Country Y for
-sale of identical goods and both of which are neither associated
-enterprise of TI Ltd. nor they are situated in any NJA.
-
-</p>
-
-<p>
-
-While sales to TOP Inc. and MON Inc. were on CIF basis, the sale to
-LMP Ltd. was on FOB basis, which paid ocean freight and insurance
-amounting to ₹20 lakhs on purchases from TI Ltd.
-
-</p>
-
-<p>
-
-If sales to TOP Inc. and MON Inc. are made on FOB basis, the cost of
-freight and insurance would amount to ₹18 lakhs.
-
-</p>
-
-<p>
-
-The assessee has a policy of providing after-sales support service to the
-tune of ₹13 lakhs to all customers except LMP Ltd., which procured the
-same locally at a cost of ₹17 lakhs.
-
-</p>
-
-<p>
-
-Compute the ALP for the sales made to LMP Ltd. and the amount of
-consequent increase, if any, in the profit of the assessee-company.
-
-</p>
-
-`,
-
-  solution_html: `
-
-<p>
-
-A transaction where one of the parties thereto is a person located in a
-Notified Jurisdictional Area (NJA) would be deemed to be an
-international transaction and all parties to the transaction would be
-deemed as associated enterprises.
-
-</p>
-
-<p>
-
-Accordingly, all the provisions of transfer pricing would be attracted in
-case of such a transaction.
-
-</p>
-
-<p>
-
-Hence, the transactions between TI Ltd. and LMP Ltd., located in NJA,
-would be deemed to be international transactions between associated
-enterprises.
-
-</p>
-
-<p>
-
-The transactions of TI Ltd. with TOP Inc. of Country X and MON Inc. of
-Country Y for sale of identical goods are comparable uncontrolled
-international transactions, since they are neither associated enterprises
-of TI Ltd. nor are they situated in NJA. Hence, the
-<strong>Comparable Uncontrolled Price (CUP) Method</strong> can be used to
-determine the ALP.
-
-</p>
-
-<p>
-
-Where more than one price is determined by the most appropriate
-method, CUP method in this case, then, the arithmetic mean has to be
-taken in cases where the number of entries in the dataset is less than 6
-(in this case it is only 2). Moreover, the benefit of permissible variation
-between the ALP and the transfer price based on the rate notified by the
-Central Government (i.e., maximum of 3% of transaction price) would
-not be available in respect of such transaction.
-
-</p>
-
-<table>
-
-<thead>
-<tr>
-<th>Particulars</th>
-<th>TOP Inc. (₹ Crores)</th>
-<th>MON Inc. (₹ Crores)</th>
-</tr>
-</thead>
-
-<tbody>
-
-<tr>
-<td>Price charged by TI Ltd. (CIF basis)</td>
-<td>10.50</td>
-<td>11.00</td>
-</tr>
-
-<tr>
-<td>Less: Ocean freight and insurance</td>
-<td>(0.18)</td>
-<td>(0.18)</td>
-</tr>
-
-<tr>
-<td>Price on FOB basis</td>
-<td>10.32</td>
-<td>10.82</td>
-</tr>
-
-<tr>
-<td>Less: Cost of after-sales support service</td>
-<td>(0.13)</td>
-<td>(0.13)</td>
-</tr>
-
-<tr>
-<td><strong>Arm's Length Price</strong></td>
-<td><strong>10.19</strong></td>
-<td><strong>10.69</strong></td>
-</tr>
-
-<tr>
-<td><strong>Arithmetic Mean [(₹10.19 + ₹10.69)/2]</strong></td>
-<td colspan="2" align="center"><strong>₹10.44 Crores</strong></td>
-</tr>
-
-<tr>
-<td>Less: Price charged to LMP Ltd.</td>
-<td colspan="2" align="center">₹9.50 Crores</td>
-</tr>
-
-<tr>
-<td><strong>Increase in Profit of TI Ltd.</strong></td>
-<td colspan="2" align="center"><strong>₹0.94 Crores</strong></td>
-</tr>
-
-</tbody>
-
-</table>
-
-`
-},
-
-{
-  question_id: "DT_OctMTP24_II_1",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Computation of Business Income",
-    "House Property",
-    "Income from Other Sources",
-    "Depreciation",
-    "Section 40A(3)",
-    "Section 40(a)(ia)",
-    "Section 43B",
-    "Section 80GGB",
-    "Section 115BBG",
-    "ICDS II",
-    "Additional Depreciation"
-  ],
-  placement: 1,
-  marks: 14,
-
-  question_html: `
-
-<p>
-Statement of Profit and Loss of SJ Industries Ltd., engaged in production and marketing of diversified products, shows a net profit of ₹72,00,000 for the financial year ended 31st March, 2024 after charge of the following items:
-</p>
-
-<p><strong>A. Items debited to the Statement of Profit and Loss:</strong></p>
-
-<ol type="i">
-<li>Depreciation as per Companies Act, 2013: ₹24,00,000.</li>
-
-<li>Interest amounting to ₹60,000 for short payment of advance tax paid as per section 234B relating to Assessment Year 2023-24.</li>
-
-<li>Interest and borrowing costs amounting to ₹9,50,000 and ₹7,00,000 though not meeting the criteria for recognition as a component of cost, included in cost of opening and closing inventory, respectively.</li>
-
-<li>Expenditure of ₹41,000 paid in cash comprising of ₹22,000 directly paid to producer of dairy farming products and ₹19,000 paid towards printing and stationery items to a trader.</li>
-
-<li>₹3,50,000 paid to a contractor for carrying out repair work at factory premises. Tax was not deducted at source on this payment.</li>
-
-<li>₹35,000 towards expenditure for earning income from transfer of carbon credits.</li>
-
-<li>Contribution to electoral trust: ₹3,00,000 paid by way of cheque.</li>
-
-<li>Expenditure towards advertising charges in a brochure of a political party registered under section 29A of the Representation of the People Act, 1951: ₹40,000 paid by way of cheque.</li>
-
-<li>Interest on term loan obtained from Co-operative Bank not paid before the due date of filing of return of income: ₹2,60,000.</li>
-
-<li>Actual contribution to the pension scheme of employees: ₹1,50,000.</li>
-</ol>
-
-<p><strong>B. Items credited to the Statement of Profit and Loss:</strong></p>
-
-<ol type="i">
-<li>Unrealised rent of ₹3,80,000 pertaining to financial years 2020-21 and 2021-22 recovered during the year in respect of a commercial property owned by the company, which was sold by the company on 23.03.2024.</li>
-
-<li>Dividend from a specified foreign company: ₹1,60,000.</li>
-
-<li>Profit of ₹3,00,000 received from hedging contract entered into for meeting loss in foreign currency payments towards an imported printing machinery valued at ₹95 lakhs, installed on 15th December, 2023 and put to use from that date.</li>
-
-<li>Interest from banks on fixed deposits (net of TDS @10%): ₹1,35,000.</li>
-</ol>
-
-<p><strong>Additional Information:</strong></p>
-
-<ol>
-<li>Depreciation as per Income-tax Rules: ₹28,00,000 exclusive of depreciation on the imported printing machinery referred to in item B(iii).</li>
-
-<li>Expenditure pertaining to previous financial year allowed on due basis, but paid in current financial year in cash on 18.01.2024: ₹35,000.</li>
-
-<li>Audit fee for the previous year 2022-23: ₹75,000. TDS deducted but not paid in the relevant previous year. However, TDS was paid on 31.12.2023.</li>
-
-<li>Income from transfer of Carbon Credits amounting to ₹4,00,000 included in Net Profit (before tax).</li>
-
-<li>The eligible salary and dearness allowance for the pension scheme referred to under section 80CCD is ₹10,00,000.</li>
-</ol>
-
-<p>
-Compute the total income of SJ Industries Ltd. for Assessment Year 2024-25 as per the normal provisions of the Income-tax Act, 1961. Give brief reasons for the treatment given to each of the items considered in computation of income of the company.
-</p>
-
-<p>
-Assume that the company does not opt for taxation under section 115BAA.
-</p>
-
-`,
-
-  solution_html: `
-
-<h4>Computation of Total Income of SJ Industries Ltd. for A.Y. 2024-25</h4>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td colspan="2"><strong>I. Income from House Property</strong></td>
-</tr>
-
-<tr>
-<td>Unrealised rent taxable under section 25A</td>
-<td>3,80,000</td>
-</tr>
-
-<tr>
-<td>Less: Deduction under section 24(a) @30%</td>
-<td>(1,14,000)</td>
-</tr>
-
-<tr>
-<td><strong>Income from House Property</strong></td>
-<td><strong>2,66,000</strong></td>
-</tr>
-
-<tr>
-<td colspan="2"><strong>II. Profits and Gains from Business or Profession</strong></td>
-</tr>
-
-<tr>
-<td>Net Profit as per Statement of Profit and Loss</td>
-<td>72,00,000</td>
-</tr>
-
-<tr>
-<td colspan="2"><strong>Add: Items debited but to be considered separately / disallowed</strong></td>
-</tr>
-
-<tr>
-<td>Depreciation as per Companies Act, 2013</td>
-<td>24,00,000</td>
-</tr>
-
-<tr>
-<td>
-Interest under section 234B for short payment of advance tax. Interest for default in payment of income-tax is not allowable under section 40(a)(ii).
-</td>
-<td>60,000</td>
-</tr>
-
-<tr>
-<td>
-Interest and borrowing cost wrongly included in opening and closing inventory as per ICDS-II (₹9,50,000 − ₹7,00,000).
-</td>
-<td>2,50,000</td>
-</tr>
-
-<tr>
-<td>
-Cash payment towards printing & stationery in excess of ₹10,000 disallowable under section 40A(3). Payment to producer of dairy products is covered by Rule 6DD and hence allowable.
-</td>
-<td>19,000</td>
-</tr>
-
-<tr>
-<td>
-30% of payment to contractor without deduction of tax at source [Section 40(a)(ia)].
-</td>
-<td>1,05,000</td>
-</tr>
-
-<tr>
-<td>
-Expenditure relating to transfer of Carbon Credits. No deduction is allowable since income is taxable under section 115BBG.
-</td>
-<td>35,000</td>
-</tr>
-
-<tr>
-<td>
-Contribution to Electoral Trust (added back while computing business income).
-</td>
-<td>3,00,000</td>
-</tr>
-
-<tr>
-<td>
-Advertisement in brochure of political party disallowable under section 37(2B).
-</td>
-<td>40,000</td>
-</tr>
-
-<tr>
-<td>
-Interest payable to Co-operative Bank not paid before due date of return [Section 43B].
-</td>
-<td>2,60,000</td>
-</tr>
-
-<tr>
-<td>
-Contribution towards pension scheme in excess of allowable limit under section 36(1)(iva).
-</td>
-<td>50,000</td>
-</tr>
-
-<tr>
-<td><strong>Total Additions</strong></td>
-<td><strong>35,19,000</strong></td>
-</tr>
-
-<tr>
-<td><strong>Business Income before further adjustments</strong></td>
-<td><strong>1,07,19,000</strong></td>
-</tr>
-
-<tr>
-<td>
-Add: Cash payment of ₹35,000 allowed in earlier year but paid in cash during current year [Section 40A(3A)].
-</td>
-<td>35,000</td>
-</tr>
-
-<tr>
-<td><strong>Total</strong></td>
-<td><strong>1,07,54,000</strong></td>
-</tr>
-
-<tr>
-<td colspan="2"><strong>Less: Items credited but not taxable under Business Head / allowable deductions</strong></td>
-</tr>
-
-<tr>
-<td>Unrealised rent taxable under House Property</td>
-<td>(3,80,000)</td>
-</tr>
-
-<tr>
-<td>Dividend from specified foreign company taxable under Income from Other Sources</td>
-<td>(1,60,000)</td>
-</tr>
-
-<tr>
-<td>Profit on hedging contract adjusted against cost of imported machinery</td>
-<td>(3,00,000)</td>
-</tr>
-
-<tr>
-<td>Interest on bank fixed deposits taxable under Income from Other Sources</td>
-<td>(1,35,000)</td>
-</tr>
-
-<tr>
-<td>Audit fee of earlier year allowable on payment of TDS (30% of ₹75,000)</td>
-<td>(22,500)</td>
-</tr>
-
-<tr>
-<td>Income from transfer of Carbon Credits – already credited; no further adjustment required</td>
-<td>Nil</td>
-</tr>
-
-<tr>
-<td><strong>Total deductions</strong></td>
-<td><strong>(9,97,500)</strong></td>
-</tr>
-
-<tr>
-<td><strong>Business Income before depreciation under Income-tax Act</strong></td>
-<td><strong>97,56,500</strong></td>
-</tr>
-<tr>
-<td colspan="2"><strong>Less: Depreciation under section 32</strong></td>
-</tr>
-
-<tr>
-<td>Depreciation as per Income-tax Rules</td>
-<td>(28,00,000)</td>
-</tr>
-
-<tr>
-<td>Add: Depreciation @7.5% on imported printing machinery [₹95,00,000 − ₹3,00,000 = ₹92,00,000], since the machinery was put to use for less than 180 days</td>
-<td>(6,90,000)</td>
-</tr>
-
-<tr>
-<td>Add: Additional depreciation @10% on ₹92,00,000, assuming the conditions for claiming additional depreciation are satisfied</td>
-<td>(9,20,000)</td>
-</tr>
-
-<tr>
-<td><strong>Total depreciation allowable</strong></td>
-<td><strong>(44,10,000)</strong></td>
-</tr>
-
-<tr>
-<td><strong>Profits and Gains from Business or Profession</strong></td>
-<td><strong>53,46,500</strong></td>
-</tr>
-
-<tr>
-<td colspan="2"><strong>III. Income from Other Sources</strong></td>
-</tr>
-
-<tr>
-<td>Dividend from specified foreign company</td>
-<td>1,60,000</td>
-</tr>
-
-<tr>
-<td>Interest on bank fixed deposits (Gross) [₹1,35,000 × 100/90]</td>
-<td>1,50,000</td>
-</tr>
-
-<tr>
-<td><strong>Income from Other Sources</strong></td>
-<td><strong>3,10,000</strong></td>
-</tr>
-
-<tr>
-<td><strong>Gross Total Income</strong></td>
-<td><strong>59,22,500</strong></td>
-</tr>
-
-<tr>
-<td>Less: Deduction under section 80GGB in respect of contribution to Electoral Trust and advertisement expenditure treated as contribution to political party [₹3,00,000 + ₹40,000]</td>
-<td>(3,40,000)</td>
-</tr>
-
-<tr>
-<td><strong>Total Income</strong></td>
-<td><strong>55,82,500</strong></td>
-</tr>
-
-</tbody>
-</table>
-
-<p><strong>Notes:</strong></p>
-
-<ol>
-
-<li>
-Interest payable under section 234B is not allowable as deduction since it is in the nature of interest for default in payment of income-tax [Section 40(a)(ii)].
-</li>
-
-<li>
-Interest and borrowing costs not satisfying the recognition criteria under ICDS-II cannot form part of inventory valuation.
-</li>
-
-<li>
-Cash payment of ₹19,000 for printing and stationery is disallowable under section 40A(3). Payment of ₹22,000 to the producer of dairy farming products is covered under Rule 6DD and is therefore allowable.
-</li>
-
-<li>
-Since tax was not deducted at source on the contractor payment, 30% of such expenditure is disallowable under section 40(a)(ia).
-</li>
-
-<li>
-No deduction is allowable for expenditure incurred in relation to transfer of Carbon Credits taxable under section 115BBG.
-</li>
-
-<li>
-Contribution to an Electoral Trust and advertisement expenditure in the brochure of a registered political party are first added back while computing business income and are subsequently allowed as deduction under section 80GGB.
-</li>
-
-<li>
-Interest payable to the Co-operative Bank is disallowable under section 43B since it was not paid before the due date of filing the return.
-</li>
-
-<li>
-Employer's contribution to the pension scheme referred to in section 80CCD is allowable only up to 10% of eligible salary. Therefore, the excess contribution of ₹50,000 is disallowed.
-</li>
-
-<li>
-Profit on the hedging contract is adjusted against the actual cost of the imported machinery and is not separately taxable as business income.
-</li>
-
-<li>
-Additional depreciation has been allowed at 10% since the machinery was put to use for less than 180 days during the previous year. The balance additional depreciation can be claimed in the succeeding assessment year.
-</li>
-
-</ol>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_2A",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Minimum Alternate Tax (MAT)",
-    "Section 115JB",
-    "Book Profit",
-    "MAT Computation"
-  ],
-  placement: 2,
-  marks: 8,
-
-  question_html: `
-
-<p>
-G Ltd., a domestic company, provides the following information from its Statement of Profit and Loss for the year ended 31.03.2024. It earned a profit of ₹20,00,000 after debiting/crediting the following items:
-</p>
-
-<p><strong>Items debited to Statement of Profit and Loss:</strong></p>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>Provision for loss of subsidiary</td><td>1,70,000</td></tr>
-<tr><td>Provision for doubtful debts</td><td>1,75,000</td></tr>
-<tr><td>Provision for income-tax</td><td>2,05,000</td></tr>
-<tr><td>Provision for gratuity based on actuarial valuation</td><td>3,00,000</td></tr>
-<tr><td>Depreciation</td><td>4,60,000</td></tr>
-<tr><td>Interest to financial institution (unpaid before filing of return)</td><td>2,00,000</td></tr>
-<tr><td>Penalty for infraction of law</td><td>1,50,000</td></tr>
-</tbody>
-</table>
-
-<p><strong>Items credited to Statement of Profit and Loss:</strong></p>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>Profit from unit established in 2019 in Special Economic Zone</td><td>6,00,000</td></tr>
-<tr><td>Share in income of an AOP as a member</td><td>2,00,000</td></tr>
-<tr><td>Income from units of UTI</td><td>1,75,000</td></tr>
-</tbody>
-</table>
-
-<p><strong>Other Information:</strong></p>
-
-<ol>
-<li>Provision for income-tax includes ₹55,000 towards interest payable on income-tax.</li>
-<li>Depreciation includes ₹2,50,000 on account of revaluation of fixed assets.</li>
-<li>Depreciation as per Income-tax Rules is ₹3,80,000.</li>
-<li>Brought forward loss of ₹11 lakhs includes unabsorbed depreciation of ₹5 lakhs.</li>
-<li>The AOP has paid tax at Maximum Marginal Rate.</li>
-</ol>
-
-<p>
-Compute the Minimum Alternate Tax under section 115JB of the Income-tax Act, 1961 for A.Y. 2024-25, assuming that G Ltd. is not required to comply with the Indian Accounting Standards.
-</p>
-
-`,
-
-  solution_html: `
-
-<h4>Computation of Book Profit under section 115JB</h4>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>Net Profit as per Statement of Profit and Loss</td>
-<td>20,00,000</td>
-</tr>
-
-<tr>
-<td colspan="2"><strong>Add: Items to be added as per Explanation 1 to section 115JB</strong></td>
-</tr>
-
-<tr>
-<td>Provision for loss of subsidiary</td>
-<td>1,70,000</td>
-</tr>
-
-<tr>
-<td>Provision for doubtful debts (provision for diminution in value of asset)</td>
-<td>1,75,000</td>
-</tr>
-
-<tr>
-<td>
-Provision for income-tax (including interest payable on income-tax)
-</td>
-<td>2,05,000</td>
-</tr>
-
-<tr>
-<td>Depreciation</td>
-<td>4,60,000</td>
-</tr>
-
-<tr>
-<td><strong>Total Additions</strong></td>
-<td><strong>10,10,000</strong></td>
-</tr>
-
-<tr>
-<td><strong>Adjusted Book Profit</strong></td>
-<td><strong>30,10,000</strong></td>
-</tr>
-
-<tr>
-<td colspan="2"><strong>Less: Items deductible under Explanation 1 to section 115JB</strong></td>
-</tr>
-
-<tr>
-<td>
-Share in income of AOP taxable at Maximum Marginal Rate under section 86
-</td>
-<td>(2,00,000)</td>
-</tr>
-
-<tr>
-<td>
-Income from units of UTI (No deduction allowable)
-</td>
-<td>Nil</td>
-</tr>
-
-<tr>
-<td>
-Depreciation (excluding depreciation on revaluation) [₹4,60,000 − ₹2,50,000]
-</td>
-<td>(2,10,000)</td>
-</tr>
-
-<tr>
-<td>
-Lower of brought forward business loss or unabsorbed depreciation as per books (Lower of ₹6,00,000 and ₹5,00,000)
-</td>
-<td>(5,00,000)</td>
-</tr>
-
-<tr>
-<td><strong>Total Deductions</strong></td>
-<td><strong>(9,10,000)</strong></td>
-</tr>
-
-<tr>
-<td><strong>Book Profit under section 115JB</strong></td>
-<td><strong>21,00,000</strong></td>
-</tr>
-
-</tbody>
-</table>
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>Book Profit under section 115JB</td>
-<td>21,00,000</td>
-</tr>
-
-<tr>
-<td>Minimum Alternate Tax @15%</td>
-<td>3,15,000</td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td>12,600</td>
-</tr>
-
-<tr>
-<td><strong>Minimum Alternate Tax Liability</strong></td>
-<td><strong>3,27,600</strong></td>
-</tr>
-
-</tbody>
-</table>
-
-<p><strong>Notes:</strong></p>
-
-<ol>
-
-<li>
-Only the specific adjustments prescribed in <strong>Explanation 1 to section 115JB</strong> can be made to the net profit as per the Statement of Profit and Loss while computing Book Profit.
-</li>
-
-<li>
-Accordingly, the following items <strong>cannot be adjusted</strong> while computing Book Profit:
-<ul>
-<li>Interest to financial institution remaining unpaid before filing the return.</li>
-<li>Penalty for infraction of law.</li>
-</ul>
-</li>
-
-<li>
-Provision for gratuity based on actuarial valuation represents an <strong>ascertained liability</strong> and therefore is <strong>not added back</strong> while computing Book Profit.
-</li>
-
-<li>
-Income from the unit established in the Special Economic Zone is <strong>not deductible</strong> while computing Book Profit in view of the proviso to section 115JB(6). Hence, such profit is liable to MAT.
-</li>
-
-<li>
-Share in income of the AOP is deducted since the AOP has already paid tax at the <strong>Maximum Marginal Rate</strong> and such income is exempt in the hands of the member under section 86.
-</li>
-
-<li>
-Income from units of UTI is <strong>not deductible</strong> because it is not one of the permissible deductions specified in Explanation 1 to section 115JB.
-</li>
-
-<li>
-While reducing depreciation, only the depreciation other than that attributable to <strong>revaluation of assets</strong> is deductible.
-</li>
-
-<li>
-The lower of <strong>brought forward business loss</strong> or <strong>unabsorbed depreciation</strong>, as per books of account, is allowable as deduction while computing Book Profit.
-</li>
-
-</ol>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_2B",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Residential Status",
-    "Foreign Income",
-    "Royalty",
-    "Income from House Property",
-    "Section 91",
-    "Section 80E",
-    "Section 80QQB",
-    "Double Taxation Relief"
-  ],
-  placement: 2,
-  marks: 6,
-
-  question_html: `
-
-<p>
-Compute the total income and net tax liability of Mr. Nitin, an individual resident in India, aged 25 years, for the Assessment Year 2024-25 from the following information furnished by him for the previous year ended 31.03.2024:
-</p>
-
-<ul>
-<li>Mr. Nitin earned royalty income of ₹18 lakhs from PT Inc. of Country X for writing articles in journals and newspapers. However, he received only ₹13.60 lakhs during the previous year 2023-24 and the balance remained outstanding as on 31.03.2024. He maintains the cash system of accounting for royalty income.</li>
-
-<li>He earned gross rental income of ₹3.60 lakhs from a house situated in Country X. Municipal taxes paid amounted to ₹12,000, which are not allowed as deduction in Country X.</li>
-
-<li>No DTAA exists between India and Country X. In Country X, all incomes are taxable @15%.</li>
-
-<li>He received dividend of ₹5.50 lakhs from M Ltd., an Indian company.</li>
-
-<li>On 01.04.2023, he obtained an educational loan from a bank for his son pursuing MBA. During the year, repayment of principal amounted to ₹1.40 lakhs and interest paid amounted to ₹36,000.</li>
-
-<li>Assume that Mr. Nitin has opted out of the default tax regime under section 115BAC.</li>
-</ul>
-
-`,
-
-  solution_html: `
-
-<h4>Computation of Total Income of Mr. Nitin for A.Y. 2024-25</h4>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td colspan="2"><strong>Income from House Property</strong></td>
-</tr>
-
-<tr>
-<td>Gross Annual Value</td>
-<td>3,60,000</td>
-</tr>
-
-<tr>
-<td>Less: Municipal taxes paid</td>
-<td>(12,000)</td>
-</tr>
-
-<tr>
-<td>Net Annual Value</td>
-<td>3,48,000</td>
-</tr>
-
-<tr>
-<td>Less: Deduction under section 24(a) @30%</td>
-<td>(1,04,400)</td>
-</tr>
-
-<tr>
-<td><strong>Income from House Property</strong></td>
-<td><strong>2,43,600</strong></td>
-</tr>
-
-<tr>
-<td colspan="2"><strong>Profits and Gains of Business or Profession</strong></td>
-</tr>
-
-<tr>
-<td>
-Royalty received from Country X for writing articles (Cash system followed, hence taxable on receipt basis)
-</td>
-<td>13,60,000</td>
-</tr>
-
-<tr>
-<td colspan="2"><strong>Income from Other Sources</strong></td>
-</tr>
-
-<tr>
-<td>Dividend from M Ltd.</td>
-<td>5,50,000</td>
-</tr>
-
-<tr>
-<td><strong>Gross Total Income</strong></td>
-<td><strong>21,53,600</strong></td>
-</tr>
-
-<tr>
-<td colspan="2"><strong>Less: Deduction under Chapter VI-A</strong></td>
-</tr>
-
-<tr>
-<td>Section 80E - Interest on education loan for son pursuing MBA</td>
-<td>(36,000)</td>
-</tr>
-
-<tr>
-<td>
-Section 80QQB - No deduction allowable since royalty is for writing articles in journals/newspapers and not for writing books
-</td>
-<td>Nil</td>
-</tr>
-
-<tr>
-<td><strong>Total Income</strong></td>
-<td><strong>21,17,600</strong></td>
-</tr>
-
-</tbody>
-</table>
-
-<h4>Computation of Net Tax Liability</h4>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>Tax on Total Income [30% of ₹11,17,600 + ₹1,12,500]</td>
-<td>4,47,780</td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td>17,911</td>
-</tr>
-
-<tr>
-<td><strong>Tax before relief</strong></td>
-<td><strong>4,65,691</strong></td>
-</tr>
-
-<tr>
-<td colspan="2"><strong>Relief under section 91</strong></td>
-</tr>
-
-<tr>
-<td>Average rate of Indian tax [₹4,65,691 ÷ ₹21,17,600 × 100]</td>
-<td>21.991%</td>
-</tr>
-
-<tr>
-<td>Average rate of tax in Country X</td>
-<td>15%</td>
-</tr>
-
-<tr>
-<td>Doubly taxed income (₹2,43,600 + ₹13,60,000)</td>
-<td>16,03,600</td>
-</tr>
-
-<tr>
-<td>Relief under section 91 @15% (lower of the two average rates)</td>
-<td>(2,40,540)</td>
-</tr>
-
-<tr>
-<td><strong>Net Tax Liability</strong></td>
-<td><strong>2,25,151</strong></td>
-</tr>
-
-<tr>
-<td><strong>Net Tax Liability (Rounded off)</strong></td>
-<td><strong>2,25,150</strong></td>
-</tr>
-
-</tbody>
-</table>
-
-<p><strong>Notes:</strong></p>
-
-<ol>
-
-<li>
-Since Mr. Nitin follows the <strong>cash system of accounting</strong>, only the royalty actually received during the previous year (₹13,60,000) is taxable.
-</li>
-
-<li>
-The house property situated outside India is taxable in India because Mr. Nitin is a <strong>resident</strong>.
-</li>
-
-<li>
-Dividend received from an Indian company is taxable under the head <strong>Income from Other Sources</strong>.
-</li>
-
-<li>
-Deduction under <strong>section 80E</strong> is available only in respect of the interest component of the education loan. Repayment of principal is not deductible.
-</li>
-
-<li>
-No deduction under <strong>section 80QQB</strong> is available because the royalty relates to writing articles in journals and newspapers and not books.
-</li>
-
-<li>
-Since no DTAA exists between India and Country X, relief is available under <strong>section 91</strong>. The deduction is computed at the lower of the average Indian rate of tax and the foreign tax rate on the doubly taxed income.
-</li>
-
-</ol>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_3A",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Charitable Trusts",
-    "Section 115TD",
-    "Exit Tax",
-    "Accreted Income",
-    "Section 12AB"
-  ],
-  placement: 3,
-  marks: 8,
-
-  question_html: `
-
-<p>
-The Balance Sheet of M/s SN Charitable Trust as on 31.01.2024 and the following additional information are furnished:
-</p>
-
-<table>
-<thead>
-<tr>
-<th>Liabilities</th>
-<th>₹ (Lakhs)</th>
-<th>Assets</th>
-<th>₹ (Lakhs)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Capital Fund</td>
-<td>800.00</td>
-<td>Land (purchased in 2009)</td>
-<td>100.00</td>
-</tr>
-
-<tr>
-<td>Sundry Creditors</td>
-<td>335.00</td>
-<td>Land & Building (purchased in 2015)</td>
-<td>800.00</td>
-</tr>
-
-<tr>
-<td></td>
-<td></td>
-<td>2,000 Equity Shares of M/s XP Ltd.</td>
-<td>20.00</td>
-</tr>
-
-<tr>
-<td></td>
-<td></td>
-<td>Balance in Current Account</td>
-<td>10.00</td>
-</tr>
-
-<tr>
-<td></td>
-<td></td>
-<td>Fixed Deposits with Scheduled Banks</td>
-<td>200.00</td>
-</tr>
-
-<tr>
-<td></td>
-<td></td>
-<td>Cash in Hand</td>
-<td>3.50</td>
-</tr>
-
-<tr>
-<td></td>
-<td></td>
-<td>TDS</td>
-<td>1.50</td>
-</tr>
-
-<tr>
-<th>Total</th>
-<th>1135.00</th>
-<th>Total</th>
-<th>1135.00</th>
-</tr>
-</tbody>
-</table>
-
-<p>
-The Trust applied for registration on 15.04.2012 and registration under section 12AB was granted on 01.07.2012. The registration was cancelled on 31.01.2024. The appeal against cancellation was dismissed and the order confirming cancellation was received on 31.03.2024.
-</p>
-
-<p><strong>Additional Information:</strong></p>
-
-<ol>
-
-<li>Stamp duty value of land purchased in 2009 was ₹120 lakhs and open market value certified by registered valuer was ₹250 lakhs.</li>
-
-<li>Land and Building purchased in 2015 would fetch ₹1,000 lakhs in open market. Stamp duty value on 31.01.2024 was ₹1,050 lakhs.</li>
-
-<li>The highest and lowest quoted prices of M/s XP Ltd. shares on 31.01.2024 were ₹1,099 and ₹1,051 respectively.</li>
-
-<li>Sundry creditors include ₹30 lakhs provided on estimated basis for contractors for which no bills were received.</li>
-
-</ol>
-
-<p>
-Based on the above information, calculate the Exit Tax payable by the Charitable Trust and state the latest date on which such tax has to be paid.
-</p>
-
-`,
-
-  solution_html: `
-
-<p>
-Since the registration granted under section 12AB has been cancelled and the cancellation has become final, the Trust is liable to pay tax on <strong>Accreted Income</strong> under section 115TD at the <strong>Maximum Marginal Rate (34.944%)</strong>.
-</p>
-
-<h4>Computation of Exit Tax</h4>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>Aggregate Fair Market Value of total assets on the specified date (Refer Working Note 1)</td>
-<td>12,85,00,000</td>
-</tr>
-
-<tr>
-<td>Less: Total liabilities as per prescribed valuation method (Refer Working Note 2)</td>
-<td>(3,05,00,000)</td>
-</tr>
-
-<tr>
-<td><strong>Accreted Income</strong></td>
-<td><strong>9,80,00,000</strong></td>
-</tr>
-
-<tr>
-<td>Tax @34.944%</td>
-<td><strong>3,42,45,120</strong></td>
-</tr>
-
-</tbody>
-</table>
-<h4>Working Note 1 – Aggregate Fair Market Value of Assets</h4>
-
-<table>
-<thead>
-<tr>
-<th>Asset</th>
-<th>Fair Market Value (₹)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>
-Land purchased in 2009 (Higher of Stamp Duty Value ₹120 lakhs or Registered Valuer's Value ₹250 lakhs)
-</td>
-<td>2,50,00,000</td>
-</tr>
-
-<tr>
-<td>
-Land & Building purchased in 2015 (Higher of Stamp Duty Value ₹1,050 lakhs or Open Market Value ₹1,000 lakhs)
-</td>
-<td>10,50,00,000</td>
-</tr>
-
-<tr>
-<td>
-2,000 Equity Shares of M/s XP Ltd.
-[(₹1,099 + ₹1,051) ÷ 2 = ₹1,075 per share]
-</td>
-<td>21,50,000</td>
-</tr>
-
-<tr>
-<td>Balance in Current Account</td>
-<td>10,00,000</td>
-</tr>
-
-<tr>
-<td>Fixed Deposits with Scheduled Banks</td>
-<td>2,00,00,000</td>
-</tr>
-
-<tr>
-<td>Cash in Hand</td>
-<td>3,50,000</td>
-</tr>
-
-<tr>
-<td>TDS Receivable</td>
-<td>1,50,000</td>
-</tr>
-
-<tr>
-<td><strong>Aggregate Fair Market Value</strong></td>
-<td><strong>12,85,00,000</strong></td>
-</tr>
-
-</tbody>
-</table>
-
-<h4>Working Note 2 – Value of Liabilities</h4>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>Sundry Creditors as per Balance Sheet</td>
-<td>3,35,00,000</td>
-</tr>
-
-<tr>
-<td>Less: Unascertained liability (Estimated provision for contractors)</td>
-<td>(30,00,000)</td>
-</tr>
-
-<tr>
-<td><strong>Liabilities allowable for section 115TD</strong></td>
-<td><strong>3,05,00,000</strong></td>
-</tr>
-
-</tbody>
-</table>
-
-<p>
-The order confirming cancellation of registration was received on <strong>31.03.2024</strong>. Accordingly, tax under section 115TD is required to be paid within <strong>14 days</strong> from the date of receipt of such order.
-</p>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Date</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>Date of receipt of order</td>
-<td>31.03.2024</td>
-</tr>
-
-<tr>
-<td><strong>Last date for payment of Exit Tax</strong></td>
-<td><strong>14.04.2024</strong></td>
-</tr>
-
-</tbody>
-</table>
-
-<p><strong>Notes:</strong></p>
-
-<ol>
-
-<li>
-Under section 115TD, <strong>Accreted Income</strong> is the excess of the aggregate Fair Market Value of the assets over the liabilities determined in the prescribed manner on the specified date.
-</li>
-
-<li>
-For immovable property, the Fair Market Value is taken as the <strong>higher of the Stamp Duty Value and the value determined by the prescribed valuation rules</strong>.
-</li>
-
-<li>
-For quoted equity shares, Fair Market Value is the <strong>average of the highest and lowest quoted prices</strong> on the valuation date.
-</li>
-
-<li>
-Only genuine and ascertained liabilities are deductible. <strong>Unascertained liabilities</strong>, such as estimated provisions without supporting bills, are ignored while determining liabilities.
-</li>
-
-<li>
-The tax on Accreted Income is chargeable at the <strong>Maximum Marginal Rate (34.944%)</strong> applicable for A.Y. 2024-25.
-</li>
-
-<li>
-Section 115TD requires payment of the tax within <strong>14 days</strong> from the date of receipt of the order confirming cancellation of registration.
-</li>
-
-</ol>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_3B",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Transfer Pricing",
-    "Associated Enterprise",
-    "International Transaction",
-    "Arm's Length Price",
-    "Primary Adjustment",
-    "Secondary Adjustment"
-  ],
-  placement: 3,
-  marks: 6,
-
-  question_html: `
-
-<p>
-STP Ltd. is an Indian company engaged in the manufacturing of supreme quality cotton bedsheets. It has total borrowings of ₹60 crores by way of loan as on 01.04.2023.
-</p>
-
-<p>
-Fix Ltd. of Canada imported 4 lakh bedsheets from STP Ltd. for resale in Canada @ ₹2,200 per unit. STP Ltd. sold similar bedsheets to other dealers in Canada @ ₹2,300 per unit.
-</p>
-
-<p>
-STP Ltd. received a bank guarantee on 01.04.2023 for availing a cash credit limit of ₹9 crores for which Fix Ltd. was the guarantor.
-</p>
-
-<p>
-The terms of trade for other dealers were payment within one month from the date of sale, whereas Fix Ltd. was allowed a credit period of three months from the date of sale of goods.
-</p>
-
-<p>
-The cost of capital was 12% per annum and the supply of goods is assumed to be uniform throughout the year.
-</p>
-
-<p>
-You are required to determine whether STP Ltd. and Fix Ltd. are Associated Enterprises. If yes, compute the Arm's Length Price of the transaction between them and the amount to be added to the income of STP Ltd., if any, by way of an ALP adjustment.
-</p>
-
-<p>
-Assuming that the above adjustment to the transfer price has been made <em>suo motu</em> by STP Ltd. in its return of income, what is the time limit for repatriation of such excess money? What are the implications if the excess money is not repatriated within the prescribed time limit?
-</p>
-
-`,
-
-  solution_html: `
-
-<p><strong>(1) Whether STP Ltd. and Fix Ltd. are Associated Enterprises</strong></p>
-
-<p>
-STP Ltd. and Fix Ltd. are deemed to be <strong>Associated Enterprises</strong> since Fix Ltd., a Canadian company, has provided a guarantee for the loan of ₹9 crores taken by STP Ltd., which is <strong>15% of the total borrowings</strong> of STP Ltd. (₹9 crores out of ₹60 crores), i.e., not less than 10%.
-</p>
-
-<p>
-Accordingly, under section 92A, STP Ltd. and Fix Ltd. are Associated Enterprises and the sale of bedsheets between them is an <strong>international transaction</strong> under section 92B.
-</p>
-
-<p>
-Since STP Ltd. has sold identical bedsheets to unrelated dealers in Canada, such uncontrolled transaction can be adopted as the Comparable Uncontrolled Price (CUP), subject to suitable adjustments.
-</p>
-
-<h4>Computation of Arm's Length Price</h4>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>Selling price per bedsheet charged to unrelated dealers</td>
-<td>2,300</td>
-</tr>
-
-<tr>
-<td>
-Add: Adjustment for additional credit period<br>
-(12% × ₹2,300 × 2/12)
-</td>
-<td>46</td>
-</tr>
-
-<tr>
-<td><strong>Arm's Length Price per bedsheet</strong></td>
-<td><strong>2,346</strong></td>
-</tr>
-
-<tr>
-<td>Arm's Length Price of 4,00,000 bedsheets (A)</td>
-<td>93,84,00,000</td>
-</tr>
-
-<tr>
-<td>Actual sale value to Fix Ltd. (B)</td>
-<td>88,00,00,000</td>
-</tr>
-
-<tr>
-<td><strong>Transfer Pricing Adjustment (A − B)</strong></td>
-<td><strong>5,84,00,000</strong></td>
-</tr>
-
-<h4>Repatriation of Excess Money</h4>
-
-<p>
-Since the primary adjustment has been made <strong>suo motu</strong> by STP Ltd. in its return of income, the excess money of <strong>₹5.84 crores</strong> is required to be repatriated to India within <strong>90 days from the due date of filing the return of income under section 139(1)</strong>.
-</p>
-
-<p>
-Assuming the due date under section 139(1) is <strong>30.11.2024</strong>, the last date for repatriation is <strong>28.02.2025</strong>.
-</p>
-
-<h4>Implications if Excess Money is not Repatriated</h4>
-
-<ol>
-
-<li>
-The excess money remaining with Fix Ltd. shall be deemed to be an <strong>advance</strong> made by STP Ltd. to its Associated Enterprise.
-</li>
-
-<li>
-Interest shall be computed on such deemed advance at the rate of <strong>one-year SBI MCLR as on 01.04.2024 plus 3.25%</strong>, since the international transaction is denominated in Indian Rupees.
-</li>
-
-<li>
-Alternatively, STP Ltd. may opt to pay <strong>additional income-tax @20.9664%</strong> (18% + 12% surcharge + 4% Health & Education Cess) on the excess money instead of repatriating the amount.
-</li>
-
-<li>
-Where such additional income-tax is paid, no secondary adjustment or notional interest computation is required.
-</li>
-
-<li>
-The additional income-tax so paid shall be treated as the <strong>final tax</strong> on the excess money and no credit shall be available to STP Ltd. or any other person in respect thereof.
-</li>
-
-</ol>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_4A",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Tax Deduction at Source (TDS)",
-    "Section 194N",
-    "Section 195"
-  ],
-  placement: 4,
-  marks: 4,
-
-  question_html: `
-
-<p>Examine whether TDS provisions are attracted in the following cases:</p>
-
-<p><strong>(i)</strong></p>
-
-<p>
-Kite & Co. LLP withdrew from its bank account ₹68 lakhs in cash for buying agricultural produce from farmers/agriculturists, being raw material required for manufacture of finished products by it and ₹58 lakhs for the purpose of other business activities. It files its return of income on time regularly.
-</p>
-
-<p><strong>(ii)</strong></p>
-
-<p>
-Interest of ₹98,000 on Capital Gains Bond issued by Power Finance Corporation Ltd. to Mr. Ajay (aged 52 years), a non-resident individual.
-</p>
-
-`,
-
-  solution_html: `
-
-<p><strong>(i) Cash withdrawal by Kite & Co. LLP</strong></p>
-
-<p><strong>Relevant Provision:</strong></p>
-
-<p>
-Section 194N provides that every banking company, co-operative bank or post office responsible for paying, in cash, any sum or aggregate of sums exceeding ₹1 crore during the previous year to any person from one or more accounts maintained by such person shall deduct tax at source at the rate of <strong>2%</strong> on the amount exceeding ₹1 crore, where the recipient has regularly filed the return of income.
-</p>
-
-<p><strong>Analysis:</strong></p>
-
-<ul>
-<li>Total cash withdrawn = ₹68 lakhs + ₹58 lakhs = <strong>₹1.26 crores</strong>.</li>
-<li>The aggregate cash withdrawal exceeds ₹1 crore.</li>
-<li>The purpose of withdrawal (including purchase of agricultural produce from farmers) is not relevant for the applicability of section 194N.</li>
-<li>Since Kite & Co. LLP has regularly filed its return of income, the threshold of ₹1 crore applies.</li>
-</ul>
-
-<p><strong>Conclusion:</strong></p>
-
-<p>
-The bank is required to deduct tax at source under <strong>section 194N</strong> at the rate of <strong>2%</strong> on the amount exceeding ₹1 crore, i.e., on <strong>₹26 lakhs</strong>.
-</p>
-
-<hr>
-
-<p><strong>(ii) Interest on Capital Gains Bond paid to Mr. Ajay</strong></p>
-
-<p><strong>Relevant Provision:</strong></p>
-
-<p>
-Section 195 provides that any person responsible for paying to a non-resident (other than a company) or to a foreign company any interest (other than interest covered under sections 194LB, 194LC or 194LD) or any other sum chargeable to tax under the Income-tax Act shall deduct tax at source at the rates in force.
-</p>
-
-<p><strong>Analysis:</strong></p>
-
-<ul>
-<li>Mr. Ajay is a <strong>non-resident individual</strong>.</li>
-<li>Interest of ₹98,000 received on Capital Gains Bonds is chargeable to tax in India.</li>
-<li>The payment is not covered under sections 194LB, 194LC or 194LD.</li>
-</ul>
-
-<p><strong>Conclusion:</strong></p>
-
-<p>
-Accordingly, the provisions of <strong>section 195</strong> are applicable, and tax is required to be deducted at source at the rates in force on the interest payment of ₹98,000.
-</p>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_4B",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Tax Recovery",
-    "Recovery of Tax",
-    "Tax Recovery Officer",
-    "Attachment of Property"
-  ],
-  placement: 4,
-  marks: 4,
-
-  question_html: `
-
-<p>
-The tax assessment of Mr. Pramod was completed on 25.12.2023 and the tax due was determined as ₹115 lakhs.
-</p>
-
-<p>
-The assessee has the following assets:
-</p>
-
-<ol>
-
-<li>Bank Fixed Deposit with Canara Bank – ₹22 lakhs.</li>
-
-<li>Receivable from T & Co. Ltd. – ₹27 lakhs.</li>
-
-<li>Land gifted to his son (aged 35 years) five years ago, whose present market value is ₹28 lakhs.</li>
-
-<li>Diamond necklace gifted to his son's wife under a gift deed dated 05.10.2021.</li>
-
-</ol>
-
-<p>
-Discuss against which of the movable/immovable properties the Tax Recovery Officer can proceed for recovery of tax.
-</p>
-
-`,
-
-  solution_html: `
-
-<p>
-Where an assessee is in default or is deemed to be in default in making payment of tax, the <strong>Tax Recovery Officer (TRO)</strong> may draw up a certificate specifying the amount of arrears due and proceed to recover the amount by attachment and sale of the assessee's movable or immovable property.
-</p>
-
-<p>
-The property of the assessee also includes any property transferred, directly or indirectly, otherwise than for adequate consideration, to:
-</p>
-
-<ul>
-
-<li>his spouse;</li>
-
-<li>his minor child;</li>
-
-<li>his son's wife; or</li>
-
-<li>his son's minor child.</li>
-
-</ul>
-
-<p>
-Such transferred property may also be attached for recovery of tax.
-</p>
-
-<p>
-In the present case:
-</p>
-
-<ul>
-
-<li><strong>Bank Fixed Deposit with Canara Bank (₹22 lakhs)</strong> – The TRO can proceed against this asset for recovery of tax.</li>
-
-<li><strong>Receivable from T & Co. Ltd. (₹27 lakhs)</strong> – The TRO can also attach this receivable for recovery of tax.</li>
-
-<li><strong>Diamond necklace gifted to the son's wife</strong> – Since the property was transferred without consideration to the son's wife, it is deemed to be the assessee's property for recovery purposes. Therefore, the TRO can proceed against this asset.</li>
-
-<li><strong>Land gifted to the son</strong> – The TRO cannot proceed against this land because the gift was made to a major son (aged 30 years at the time of transfer). The deeming provisions apply only to transfers made to a spouse, minor child, son's wife or son's minor child.</li>
-
-</ul>
-
-<p><strong>Conclusion:</strong></p>
-
-<p>
-Accordingly, the Tax Recovery Officer can recover the tax dues by attaching:
-</p>
-
-<ul>
-
-<li>Bank Fixed Deposit with Canara Bank;</li>
-
-<li>Receivable from T & Co. Ltd.; and</li>
-
-<li>Diamond necklace gifted to the son's wife.</li>
-
-</ul>
-
-<p>
-The land gifted to the major son cannot be attached for recovery of tax.
-</p>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_4C",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Interest Limitation",
-    "Section 94B",
-    "Associated Enterprise",
-    "Thin Capitalisation"
-  ],
-  placement: 4,
-  marks: 6,
-
-  question_html: `
-
-<p>
-XYZ Ltd. provides you the following Profit and Loss Account figures for the Financial Years 2022-23 and 2023-24:
-</p>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>F.Y. 2022-23 (₹ in lakhs)</th>
-<th>F.Y. 2023-24 (₹ in lakhs)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Employees Benefit Expenses</td>
-<td>390</td>
-<td>402</td>
-</tr>
-<tr>
-<td>Interest paid to L & T Inc.</td>
-<td>562</td>
-<td>389</td>
-</tr>
-<tr>
-<td>Depreciation</td>
-<td>250</td>
-<td>254</td>
-</tr>
-<tr>
-<td>Income Tax</td>
-<td>271</td>
-<td>332</td>
-</tr>
-<tr>
-<td>Profit transferred to Reserves</td>
-<td>557</td>
-<td>403</td>
-</tr>
-<tr>
-<th>Gross Profit</th>
-<th>2030</th>
-<th>1780</th>
-</tr>
-</tbody>
-</table>
-
-<p>
-On 23rd June, 2022, XYZ Ltd., an Indian company, borrowed ₹120 crores from L & T Inc., a company incorporated in Country R. The loan is repayable over a period of four years.
-</p>
-
-<p>
-The loan is guaranteed by SAM Ltd., a company incorporated in Country Y. SAM Ltd. holds 36% shares in XYZ Ltd.
-</p>
-
-<p>
-Calculate the income under the head <strong>"Profits and Gains of Business or Profession"</strong> of XYZ Ltd. for the Assessment Year 2024-25, assuming the Gross Profit is calculated as per the provisions of the Income-tax Act and depreciation is also as per the Income-tax Rules.
-</p>
-
-<p>
-Assume none of the companies are engaged in the business of banking.
-</p>
-
-`,
-
-  solution_html: `
-
-<p>
-Section 94B provides that where an Indian company incurs expenditure by way of interest in respect of debt issued by its non-resident Associated Enterprise and such interest exceeds ₹1 crore, the interest paid or payable in excess of <strong>30% of EBITDA</strong> or the actual interest paid to the Associated Enterprise, whichever is lower, shall not be allowed as deduction.
-</p>
-
-<p>
-Further, where the debt is issued by a lender which is not an Associated Enterprise but an Associated Enterprise provides an explicit or implicit guarantee for such debt, the debt shall be deemed to have been issued by an Associated Enterprise.
-</p>
-
-<p>
-In the present case, SAM Ltd. holds <strong>36%</strong> of the shares of XYZ Ltd. and is therefore an <strong>Associated Enterprise</strong>. Since the loan taken from L & T Inc. is guaranteed by SAM Ltd., the debt is deemed to have been issued by an Associated Enterprise and section 94B is applicable.
-</p>
-
-<h4>Working for A.Y. 2023-24 (Carry Forward of Disallowed Interest)</h4>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹ in lakhs)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>Gross Profit</td>
-<td>2,030</td>
-</tr>
-
-<tr>
-<td>Less: Employees Benefit Expenses</td>
-<td>(390)</td>
-</tr>
-
-<tr>
-<td><strong>EBITDA</strong></td>
-<td><strong>1,640</strong></td>
-</tr>
-
-<tr>
-<td>Interest paid to L & T Inc.</td>
-<td>562</td>
-</tr>
-
-<tr>
-<td>30% of EBITDA</td>
-<td>492</td>
-</tr>
-
-<tr>
-<td>Interest disallowed under section 94B (562 − 492)</td>
-<td><strong>70</strong></td>
-</tr>
-
-</tbody>
-</table>
-
-<h4>Working for A.Y. 2024-25</h4>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹ in lakhs)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>Gross Profit</td>
-<td>1,780</td>
-</tr>
-
-<tr>
-<td>Less: Employees Benefit Expenses</td>
-<td>(402)</td>
-</tr>
-
-<tr>
-<td><strong>EBITDA</strong></td>
-<td><strong>1,378</strong></td>
-</tr>
-
-<tr>
-<td>Interest paid to L & T Inc.</td>
-<td>389</td>
-</tr>
-
-<tr>
-<td>30% of EBITDA</td>
-<td>413.40</td>
-</tr>
-
-<tr>
-<td>Interest disallowable under section 94B</td>
-<td><strong>Nil</strong></td>
-</tr>
-
-<tr>
-<td>Maximum brought forward interest allowable [₹413.40 − ₹389]</td>
-<td><strong>24.40</strong></td>
-</tr>
-
-<tr>
-<td>Total interest allowable [₹389 + ₹24.40]</td>
-<td><strong>413.40</strong></td>
-</tr>
-
-<tr>
-<td>Balance interest to be carried forward [₹70 − ₹24.40]</td>
-<td><strong>45.60</strong></td>
-</tr>
-
-</tbody>
-</table>
-
-<h4>Computation of Income under the head "Profits and Gains of Business or Profession"</h4>
-
-<table>
-<thead>
-<tr>
-<th>Particulars</th>
-<th>Amount (₹ in lakhs)</th>
-</tr>
-</thead>
-<tbody>
-
-<tr>
-<td>EBITDA</td>
-<td>1,378.00</td>
-</tr>
-
-<tr>
-<td>Less: Interest allowable under section 94B</td>
-<td>(413.40)</td>
-</tr>
-
-<tr>
-<td>Less: Depreciation (as per Income-tax Rules)</td>
-<td>(254.00)</td>
-</tr>
-
-<tr>
-<td><strong>Income under the head "Profits and Gains of Business or Profession"</strong></td>
-<td><strong>710.60</strong></td>
-</tr>
-
-</tbody>
-</table>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_5A",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Case Laws",
-    "Transfer Pricing",
-    "Section 260A",
-    "Section 254",
-    "Section 132B",
-    "Search and Seizure"
-  ],
-  placement: 5,
-  marks: 8,
-
-  question_html: `
-
-<p>
-Answer <strong>any two</strong> out of the following three sub-parts:
-</p>
-
-<p><strong>(i)</strong></p>
-
-<p>
-"The arm's length price (ALP) determined by the Tribunal, which is the final fact-finding authority, is final and cannot be the subject matter of scrutiny by the High Court as it does not give rise to a substantial question of law; accordingly, in an appeal under section 260A, the High Court is precluded from examining the correctness of determination of the ALP."
-</p>
-
-<p>
-Examine the correctness of the above statement with reference to a recent Supreme Court ruling.
-</p>
-
-<hr>
-
-<p><strong>(ii)</strong></p>
-
-<p>
-Tangram Limited entered into a contract for purchase of patented process with M/s Dash Inc., a non-resident company based in Country X. It filed an application under section 195(2) before the Assessing Officer to make payment to the non-resident company for purchase of patented process without deducting tax at source.
-</p>
-
-<p>
-The assessee, Tangram Limited, contended that the said non-resident company had no Permanent Establishment in India and, in terms of the DTAA between India and Country X, no tax was deductible in India.
-</p>
-
-<p>
-The Assessing Officer rejected the assessee's application on the ground that consideration for patented process constituted royalty under section 9(1)(vi) and was liable to tax in India and, accordingly, the assessee was directed to deduct tax at source at the rate of 10% on the royalty payment.
-</p>
-
-<p>
-On appeal, the Commissioner (Appeals) passed an order in favour of the assessee. On further appeal, the Tribunal upheld the order passed by the Assessing Officer on the ground that payments made for purchase of patented processes were in the nature of royalty and tax had to be deducted at source.
-</p>
-
-<p>
-The assessee company filed a miscellaneous application for rectification under section 254(2) before the Tribunal. The assessee had also filed an appeal before the High Court.
-</p>
-
-<p>
-The Tribunal allowed the application in exercise of its powers under section 254(2), reheard the entire appeal on merits, recalled its original order and passed an order in favour of the assessee. Thereafter, the writ petition filed by the assessee before the High Court was withdrawn.
-</p>
-
-<p>
-Is the Tribunal justified in recalling its original order?
-</p>
-
-<hr>
-
-<p><strong>(iii)</strong></p>
-
-<p>
-On 31.12.2023, a search under section 132 was conducted in the business and residential premises of Mr. Yatin and some gold bars were seized from the locker.
-</p>
-
-<p>
-Mr. Yatin voluntarily disclosed income of ₹12.50 crores during the course of search. Later, he filed an application for sale of the seized gold bars weighing 5 kilograms for adjustment towards the tax liability even before completion of assessment by the Assessing Officer.
-</p>
-
-<p>
-However, the Assessing Officer rejected the application and observed that such action can be taken only after the assessment is completed and a demand has been quantified.
-</p>
-
-<p>
-Is the Assessing Officer justified in rejecting the application? Examine.
-</p>
-
-`,
-
-  solution_html: `
-
-<p><strong>(i) Arm's Length Price determined by Tribunal</strong></p>
-
-<p><strong>Issue Involved:</strong></p>
-
-<p>
-The issue under consideration is whether the Arm's Length Price (ALP) determined by the Tribunal, being the final fact-finding authority, is final and cannot be the subject matter of scrutiny by the High Court as it does not give rise to a substantial question of law.
-</p>
-
-<p><strong>Relevant Provision of Law:</strong></p>
-
-<p>
-As per section 260A(1), an appeal shall lie to the High Court from every order passed in appeal by the Appellate Tribunal if the High Court is satisfied that the case involves a substantial question of law.
-</p>
-
-<p><strong>Analysis & Conclusion:</strong></p>
-
-<ul>
-
-<li>
-While determining the ALP, the Tribunal has to follow the guidelines stipulated under Chapter X of the Income-tax Act, 1961, namely sections 92 to 92F and Rules 10A to 10E of the Income-tax Rules, 1962.
-</li>
-
-<li>
-Any determination of the ALP not in accordance with the relevant provisions of the Income-tax Act and the Rules can be considered perverse and such perversity itself may constitute a substantial question of law.
-</li>
-
-<li>
-Therefore, there cannot be an absolute proposition that in every case where the Tribunal has determined the ALP, the same is final and cannot be examined by the High Court in an appeal under section 260A.
-</li>
-
-<li>
-When the determination of the ALP is challenged before the High Court, it is open to the High Court to examine whether the ALP has been determined after taking into consideration the relevant provisions of the Act and the Rules.
-<li>
-The High Court can examine the question of comparability of two companies, the selection of filters and whether the same has been done judiciously and on the basis of the relevant material/evidence on record.
-</li>
-
-<li>
-The High Court can also examine whether comparable transactions have been properly considered and whether non-comparable transactions have been wrongly treated as comparable transactions.
-</li>
-
-<li>
-Therefore, in an appeal challenging the determination of the Arm's Length Price, it is always open to the High Court to examine, within the parameters of section 260A, whether while determining the ALP the guidelines laid down under the Income-tax Act, 1961 and the Income-tax Rules, 1962 have been followed and whether the findings recorded by the Tribunal are perverse.
-</li>
-
-</ul>
-
-<p>
-Accordingly, the statement is <strong>not correct</strong>.
-</p>
-
-<p><strong>Case Law:</strong></p>
-
-<p>
-<i>SAP Labs India Pvt. Ltd. v. ITO</i> [2023] 454 ITR 121 (SC).
-</p>
-
-<hr>
-
-<p><strong>(ii) Recall of Tribunal Order under section 254(2)</strong></p>
-
-<p><strong>Issue Involved:</strong></p>
-
-<p>
-The issue under consideration is whether the powers under section 254(2) can be exercised by the Tribunal to recall an order and rehear the entire appeal on merits.
-</p>
-
-<p><strong>Relevant Provision of Law:</strong></p>
-
-<p>
-Section 254(1) empowers the Appellate Tribunal to pass such orders as it thinks fit after giving both parties an opportunity of being heard.
-</p>
-
-<p>
-Under section 254(2), the Appellate Tribunal may amend an order passed under section 254(1) with a view to rectifying any mistake apparent from the record.
-</p>
-
-<p><strong>Analysis & Conclusion:</strong></p>
-
-<ul>
-
-<li>
-The power under section 254(2) is confined only to rectification of a mistake apparent from the record. Therefore, the Tribunal must restrict itself within these statutory limits.
-</li>
-
-<li>
-In the present case, the Tribunal had earlier passed a detailed order upholding the order of the Assessing Officer.
-</li>
-
-<li>
-While allowing the rectification application under section 254(2), the Tribunal reheard the entire appeal on merits as though it was deciding the appeal afresh against the order of the Commissioner (Appeals).
-</li>
-
-<li>
-Such an exercise amounts to review of its earlier order, which is beyond the scope of section 254(2).
-</li>
-
-<li>
-Accordingly, the subsequent order passed by the Tribunal recalling its earlier order is beyond the scope and ambit of the powers conferred under section 254(2) and is not tenable in law.
-</li>
-
-</ul>
-
-<p><strong>Case Law:</strong></p>
-
-<p>
-<i>Reliance Telecom Ltd./Reliance Communications Ltd.</i> [2022] 440 ITR 1 (SC).
-</p>
-
-<hr>
-
-<p><strong>(iii) Adjustment of seized assets towards tax liability</strong></p>
-
-<p><strong>Issue Involved:</strong></p>
-
-<p>
-The issue involved is whether Mr. Yatin's application for adjustment of tax liability by sale of seized gold bars can be entertained when the assessment has not yet been completed.
-</p>
-
-<p><strong>Relevant Provision of Law:</strong></p>
-
-<p>
-Section 132B(1) lays down the manner in which assets seized under section 132 may be dealt with. An assessee is entitled to make an application to the Assessing Officer for adjustment of seized assets towards existing tax liability.
-</p>
-
-<p><strong>Analysis & Conclusion:</strong></p>
-
-<ul>
-
-<li>
-In the present case, the application made by the assessee is not for adjustment of an existing liability but towards the tax liability which is yet to be determined.
-</li>
-
-<li>
-Section 132B uses the expression <strong>"the amount of the liability determined"</strong>.
-</li>
-<li>
-A liability can be said to be "determined" only upon completion of the assessment. Until the assessment proceedings are completed, it cannot be said that the tax liability has crystallized.
-</li>
-
-<li>
-Therefore, the seized assets cannot be adjusted towards an anticipated tax liability before the assessment is completed and the demand is quantified.
-</li>
-
-<li>
-Accordingly, the action of the Assessing Officer in rejecting the application on the ground that such adjustment can be made only after completion of assessment and determination of demand is legally justified.
-</li>
-
-</ul>
-
-<p>
-Hence, the Assessing Officer is <strong>justified</strong> in rejecting the application.
-</p>
-
-<p><strong>Case Law:</strong></p>
-
-<p>
-<i>Hemant Kumar Sindhi & Another v. CIT</i> (2014) 364 ITR 555 (Allahabad High Court).
-</p>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_5B",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Transfer Pricing",
-    "BEPS Action Plan 13",
-    "Transfer Pricing Documentation",
-    "Master File",
-    "Country-by-Country Reporting"
-  ],
-  placement: 5,
-  marks: 6,
-
-  question_html: `
-
-<p>
-Describe the three-tier structure for transfer pricing documentation mandated by BEPS Action Plan 13. Which provisions under the Income-tax Act, 1961 deal with Master File and Country-by-Country (CbC) reporting?
-</p>
-
-`,
-
-  solution_html: `
-
-<p>
-BEPS Action Plan 13 contains a <strong>three-tier standardized approach</strong> to transfer pricing documentation consisting of the following:
-</p>
-
-<p><strong>1. Master File</strong></p>
-
-<ul>
-<li>
-The Master File requires Multinational Enterprises (MNEs) to provide tax administrations with high-level information regarding their global business operations and transfer pricing policies.
-</li>
-
-<li>
-The Master File is required to be furnished directly by the MNE to the local tax administration.
-</li>
-</ul>
-
-<p><strong>2. Local File</strong></p>
-
-<ul>
-<li>
-The Local File requires maintenance of detailed transactional information specific to each country covering related-party transactions and the amounts involved.
-</li>
-
-<li>
-It should also contain the relevant financial information relating to such transactions, comparability analysis and analysis of the selection and application of the most appropriate transfer pricing method.
-</li>
-
-<li>
-The Local File is also furnished directly by the MNE to the local tax administration.
-</li>
-</ul>
-
-<p><strong>3. Country-by-Country (CbC) Report</strong></p>
-
-<ul>
-<li>
-The CbC Report requires MNEs to furnish an annual report containing economic indicators such as:
-<ul>
-<li>Revenue;</li>
-<li>Profit before income-tax;</li>
-<li>Income-tax paid;</li>
-<li>Income-tax accrued; and</li>
-<li>Other prescribed information relating to each tax jurisdiction in which they carry on business.</li>
-</ul>
-</li>
-
-<li>
-The CbC Report is required to be filed in the jurisdiction of tax residence of the Ultimate Parent Entity and is subsequently shared with other jurisdictions through the automatic exchange of information mechanism.
-</li>
-</ul>
-
-<p>
-A specific reporting regime relating to <strong>Country-by-Country (CbC) reporting</strong> and the <strong>Master File</strong> has been incorporated under the Income-tax Act, 1961. The essential provisions are contained in the Act, while the detailed procedural aspects are prescribed under the Income-tax Rules, 1962.
-</p>
-
-<p><strong>Relevant Provisions under the Income-tax Act, 1961</strong></p>
-
-<ul>
-<li>
-<strong>Section 286</strong> contains the provisions relating to <strong>Country-by-Country (CbC) Reporting</strong> and related matters.
-</li>
-
-<li>
-<strong>Section 92D</strong> contains the provisions relating to the <strong>maintenance and furnishing of the Master File</strong>.
-</li>
-</ul>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_6A",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Tax Audit",
-    "TDS",
-    "Section 194C",
-    "Section 194-I",
-    "Form 3CD",
-    "Professional Ethics"
-  ],
-  placement: 6,
-  marks: 4,
-
-  question_html: `
-
-<p>
-TMP Ltd. is engaged in transportation of building material and transportation of goods to contractors. It made payment for hiring dumpers for this purpose. The company has not deducted tax at source on the ground that since the payment was for transportation of goods and not renting out machinery and equipment, such payments could not be termed as rent paid for use of machinery under section 194-I and hence, no tax was deductible at source.
-</p>
-
-<p>
-The tax auditor is, however, of the view that the transactions being in the nature of contracts for shifting of goods from one place to another would be covered under works contracts, thereby attracting the provisions of section 194C. He relied upon the Gujarat High Court ruling in <em>CIT (TDS) v. Shree Mahalaxmi Transport Co.</em> (2011) 339 ITR 484.
-</p>
-
-<p>
-What is the reporting responsibility of the tax auditor in such a case and the consequent ethical implications? Examine.
-</p>
-
-`,
-
-  solution_html: `
-
-<p>
-In clause <strong>34(a) of Form 3CD</strong>, the tax auditor is required to report whether the assessee is required to deduct or collect tax as per the provisions of <strong>Chapter XVII-B</strong> or <strong>Chapter XVII-BB</strong> and, if yes, furnish the prescribed particulars.
-</p>
-
-<p>
-While examining the applicability of the provisions relating to deduction or collection of tax at source, several debatable issues may arise before both the assessee and the tax auditor. The tax auditor may differ from the assessee regarding the applicability of the TDS provisions on a particular payment.
-</p>
-
-<p>
-In the present case, the assessee has taken the view that no tax was deductible at source since the payment was made for transportation of goods and not for renting machinery under section 194-I. However, the tax auditor is of the opinion that the payments are in the nature of works contracts and are liable for deduction of tax under section 194C, relying on the Gujarat High Court decision in <em>CIT (TDS) v. Shree Mahalaxmi Transport Co.</em> (2011) 339 ITR 484.
-</p>
-
-<p>
-In such circumstances, the tax auditor should appropriately report the difference of opinion as an <strong>observation in paragraph 3 of Form 3CA</strong>. This reporting requirement is specifically contained in the <strong>Guidance Note on Tax Audit</strong>.
-</p>
-
-<p>
-Further, under <strong>clause 21(b)(ii) of Form 3CD</strong>, the amount inadmissible under <strong>section 40(a)(ia)</strong>, if any, is also required to be reported.
-</p>
-
-<p><strong>Ethical Implications</strong></p>
-
-<p>
-If the tax auditor fails to comply with the above reporting requirements and does not appropriately disclose the difference of opinion in paragraph 3 of Form 3CA, <strong>clause (7) of Part I of the Second Schedule to the Chartered Accountants Act, 1949</strong> may be attracted for failure to exercise due diligence in the performance of professional duties.
-</p>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_6B",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Depreciation",
-    "Additional Depreciation",
-    "Section 32",
-    "Section 115BAA",
-    "Tax Rates for Domestic Companies"
-  ],
-  placement: 6,
-  marks: 4,
-
-  question_html: `
-
-<p>
-SD Ltd., a pharmaceutical company incorporated in the year 2000-01, purchased a new plant and machinery for ₹12 lakhs on 01.04.2023. The total income of the company for Assessment Year 2024-25 before allowing additional depreciation in respect of the new plant and machinery is ₹22 lakhs.
-</p>
-
-<p>
-SD Ltd. has not opted for the concessional tax regime under section 115BAA or section 115BA so far.
-</p>
-
-<p>
-Compute the tax liability of SD Ltd. in the most beneficial manner for A.Y. 2024-25 assuming its turnover for the previous year 2021-22 was ₹338 crores. Ignore the provisions of MAT.
-</p>
-
-`,
-
-  solution_html: `
-
-<p><strong>Computation of Tax Liability under the Regular Provisions of the Income-tax Act</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td>Total Income before allowing additional depreciation</td>
-<td align="right">22,00,000</td>
-</tr>
-
-<tr>
-<td>Less: Additional depreciation under section 32(1)(iia) [₹12,00,000 × 20%]</td>
-<td align="right">(2,40,000)</td>
-</tr>
-
-<tr>
-<td><strong>Total Income</strong></td>
-<td align="right"><strong>19,60,000</strong></td>
-</tr>
-
-<tr>
-<td>Applicable tax rate (Turnover of P.Y. 2021-22 less than ₹400 crores)</td>
-<td align="right">25%</td>
-</tr>
-
-<tr>
-<td>Income-tax</td>
-<td align="right">4,90,000</td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td align="right">19,600</td>
-</tr>
-
-<tr>
-<td><strong>Tax Liability</strong></td>
-<td align="right"><strong>5,09,600</strong></td>
-</tr>
-
-</table>
-
-<br>
-
-<p><strong>Computation of Tax Liability under Section 115BAA</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td>Total Income before allowing additional depreciation</td>
-<td align="right">22,00,000</td>
-</tr>
-
-<tr>
-<td>Less: Additional depreciation under section 32(1)(iia)</td>
-<td align="right">Not allowable under section 115BAA</td>
-</tr>
-
-<tr>
-<td><strong>Total Income</strong></td>
-<td align="right"><strong>22,00,000</strong></td>
-</tr>
-
-<tr>
-<td>Applicable tax rate</td>
-<td align="right">22%</td>
-</tr>
-
-<tr>
-<td>Income-tax</td>
-<td align="right">4,84,000</td>
-</tr>
-
-<tr>
-<td>Add: Surcharge @10%</td>
-<td align="right">48,400</td>
-</tr>
-
-<tr>
-<td>Sub-total</td>
-<td align="right">5,32,400</td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td align="right">21,296</td>
-</tr>
-
-<tr>
-<td><strong>Tax Liability</strong></td>
-<td align="right"><strong>5,53,696</strong></td>
-</tr>
-
-<tr>
-<td><strong>Rounded off</strong></td>
-<td align="right"><strong>5,53,700</strong></td>
-</tr>
-
-</table>
-
-<br>
-
-<p><strong>Conclusion:</strong></p>
-
-<p>
-Since the tax payable under the regular provisions of the Income-tax Act (<strong>₹5,09,600</strong>) is lower than the tax payable under <strong>section 115BAA (₹5,53,700)</strong>, it is more beneficial for <strong>SD Ltd. not to opt for section 115BAA</strong> for the Assessment Year 2024-25.
-</p>
-
-`
-},
-{
-  question_id: "DT_OctMTP24_II_6C",
-  source: "ICAI Mock Test Paper - Series II: October 2024",
-  chapter_name: [
-    "Taxation of Non-Residents",
-    "Section 115A",
-    "Section 115AC",
-    "Royalty",
-    "Fees for Technical Services",
-    "Dividend",
-    "Business Income",
-    "DTAA"
-  ],
-  placement: 6,
-  marks: 6,
-
-  question_html: `
-
-<p>
-Strawberry Ltd., a non-resident German company, has the following incomes in India during the year ended on 31.03.2024:
-</p>
-
-<ol type="i">
-<li>
-Dividend income of ₹12,50,000 from XY Ltd., an Indian company listed on a recognised stock exchange.
-</li>
-
-<li>
-8% debentures of ₹20,00,000 received from X Ltd., an Indian company, on 01.10.2023 in consideration of providing technical know-how (date of payment of interest being 31st March every year).
-</li>
-
-<li>
-Dividend of ₹5,50,000 on Global Depository Receipts (GDRs) of Y Ltd., an Indian company, issued under a scheme of the Central Government against the initial issue of shares of the company and purchased by Strawberry Ltd. in foreign currency through an approved intermediary.
-</li>
-
-<li>
-Business income of ₹8,00,000 from a unit established at Mumbai.
-</li>
-
-<li>
-Income by way of royalty (other than referred to in section 44DA) amounting to ₹10,00,000 from Z Ltd., an Indian company, in pursuance of an agreement approved by the Central Government. As per the DTAA between the two countries, such royalty is taxable @22%.
-</li>
-</ol>
-
-<p>
-With brief reasons for the treatment of the above incomes, compute the tax liability of Strawberry Ltd. for the Assessment Year 2024-25.
-</p>
-
-`,
-
-  solution_html: `
-
-<p><strong>Computation of Total Income of Strawberry Ltd. for A.Y. 2024-25</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td><strong>Profits and Gains from Business or Profession</strong></td>
-<td></td>
-</tr>
-
-<tr>
-<td>Business income from unit established at Mumbai</td>
-<td align="right">8,00,000</td>
-</tr>
-
-<tr>
-<td><strong>Income from Other Sources</strong></td>
-<td></td>
-</tr>
-
-<tr>
-<td>Dividend income from XY Ltd., an Indian company</td>
-<td align="right">12,50,000</td>
-</tr>
-
-<tr>
-<td>Fees for Technical Services (equivalent to value of debentures received from X Ltd. for providing technical know-how)</td>
-<td align="right">20,00,000</td>
-</tr>
-
-<tr>
-<td>Interest on 8% debentures [₹20,00,000 × 8% × 6/12]</td>
-<td align="right">80,000</td>
-</tr>
-
-<tr>
-<td>Dividend on Global Depository Receipts (GDRs)</td>
-<td align="right">5,50,000</td>
-</tr>
-
-<tr>
-<td>Royalty received from Z Ltd.</td>
-<td align="right">10,00,000</td>
-</tr>
-
-<tr>
-<td><strong>Gross Total Income / Total Income</strong></td>
-<td align="right"><strong>56,80,000</strong></td>
-</tr>
-
-</table>
-
-<br>
-
-<p><strong>Computation of Tax Liability</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-
-<tr>
-<th>Particulars</th>
-<th>Tax (₹)</th>
-</tr>
-
-<tr>
-<td>
-Dividend income of ₹12,50,000 taxable @20% under section 115A
-</td>
-<td align="right">2,50,000</td>
-</tr>
-
-<tr>
-<td>
-Dividend on GDRs of ₹5,50,000 taxable @10% under section 115AC
-</td>
-<td align="right">55,000</td>
-</tr>
-
-<tr>
-<td>
-Royalty of ₹10,00,000 taxable @20% under section 115A since it is received pursuant to an agreement approved by the Central Government (being more beneficial than DTAA rate of 22%)
-</td>
-<td align="right">2,00,000</td>
-</tr>
-
-<tr>
-<td>
-Fees for Technical Services of ₹20,00,000 taxable @40% since it is not in pursuance of an agreement approved by the Central Government
-</td>
-<td align="right">8,00,000</td>
-</tr>
-
-<tr>
-<td>
-Interest on debentures of ₹80,000 taxable @40% since the debt is incurred in Indian currency and hence not eligible for the concessional rate under section 115A
-</td>
-<td align="right">32,000</td>
-</tr>
-
-<tr>
-<td>
-Business income of ₹8,00,000 taxable @40%
-</td>
-<td align="right">3,20,000</td>
-</tr>
-
-<tr>
-<td><strong>Total Tax</strong></td>
-<td align="right"><strong>16,57,000</strong></td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td align="right">66,280</td>
-</tr>
-
-<tr>
-<td><strong>Total Tax Liability</strong></td>
-<td align="right"><strong>17,23,280</strong></td>
-</tr>
-
-</table>
-
-`
-},
-{
-  question_id: "dt_marmtp25_I_1",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "Computation of Business Income",
-    "Profits and Gains of Business or Profession",
-    "Deductions and Disallowances"
-  ],
-  placement: 1,
-  marks: 14,
-  question_html: `
-<p>Narmada Ltd. is engaged in the business of manufacturing car spare parts since 1<sup>st</sup> April, 2021. Its Statement of Profit and Loss shows a net profit of <strong>₹350 lakhs</strong> for the year ended 31-03-2025, after debiting and crediting the following items:</p>
-
-<ul>
-<li>Fees of <strong>₹1 lakh</strong> paid to independent directors for attending Board meeting without deduction of tax at source under section 194J.</li>
-
-<li>The opening and closing stock for the year were <strong>₹200 lakhs</strong> and <strong>₹255 lakhs</strong>, respectively. They were overvalued by <strong>10%</strong>.</li>
-
-<li>Depreciation provided in accounts as per straight line basis <strong>₹50 lakhs</strong>.</li>
-
-<li><strong>₹9 lakhs</strong> contribution to a National Laboratory approved under section 35(2AA).</li>
-
-<li>GST of <strong>₹2.10 lakhs</strong>, pertaining to P.Y. 2024-25, was paid on <strong>27-12-2025</strong>.</li>
-
-<li>The company has also purchased goods of <strong>₹63 lakhs</strong> from M/s. Saraswati Ltd. in which directors have substantial interest. The market value of the goods is <strong>₹58 lakhs</strong>.</li>
-
-<li>The company has made cash payments for purchases of <strong>₹5 lakhs</strong> on <strong>17-08-2024</strong> due to cash demanded by the supplier. It also made cash payments to transport operator for hiring of lorry on the following dates:</li>
-</ul>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Date</th>
-<th>Amount (₹)</th>
-</tr>
-<tr>
-<td>06-06-2024</td>
-<td>40,000</td>
-</tr>
-<tr>
-<td>03-07-2024</td>
-<td>35,000</td>
-</tr>
-<tr>
-<td>15-01-2025</td>
-<td>52,000</td>
-</tr>
-</table>
-
-<ul>
-<li>The company has incurred legal expenses of <strong>₹5 lakhs</strong> and <strong>₹4 lakhs</strong> for issue of bonus shares and for issue of right shares, respectively.</li>
-
-<li>Donation paid to a registered political party by way of cheque <strong>₹17 lakhs</strong>.</li>
-</ul>
-
-<p><strong>Additional Information:</strong></p>
-
-<ol>
-<li>Normal depreciation allowable as per the Income-tax Rules, 1962 is <strong>₹62 lakhs</strong>.</li>
-
-<li>A debt of <strong>₹4 lakhs</strong> was claimed as bad debt in the previous year 2022-23. A sum of <strong>₹2 lakhs</strong> was recovered during the P.Y. 2024-25. The effect of recovery of bad debt was not given in the books of account.</li>
-</ol>
-
-<p>The total turnover of the company for the previous year 2022-23 was <strong>₹390 crores</strong> and for the financial year 2023-24 was <strong>₹405 crores</strong>.</p>
-
-<p><strong>You are required to compute the total income of the company as per the Income-tax Act, 1961 for the Assessment Year 2025-26 indicating reasons for treatment of each item, assuming that the company has not opted for the special provisions under section 115BAA or section 115BAB. Ignore the provisions of MAT.</strong></p>
-`,
-  solution_html: `
-<p><strong>Computation of Total Income of Narmada Ltd. for A.Y. 2025-26</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td><strong>Profits and Gains from Business and Profession</strong></td>
-<td></td>
-</tr>
-
-<tr>
-<td>Net Profit as per Statement of Profit and Loss</td>
-<td>3,50,00,000</td>
-</tr>
-
-<tr>
-<td><strong>Add: Items debited but to be considered separately or disallowed</strong></td>
-<td></td>
-</tr>
-
-<tr>
-<td>30% of director's fees disallowed u/s 40(a)(ia) for non-deduction of TDS</td>
-<td>30,000</td>
-</tr>
-
-<tr>
-<td>Depreciation as per books</td>
-<td>50,00,000</td>
-</tr>
-
-<tr>
-<td>GST disallowed u/s 43B</td>
-<td>2,10,000</td>
-</tr>
-
-<tr>
-<td>Excess payment to related concern disallowed u/s 40A(2)</td>
-<td>5,00,000</td>
-</tr>
-
-<tr>
-<td>Cash purchases disallowed u/s 40A(3)</td>
-<td>5,00,000</td>
-</tr>
-
-<tr>
-<td>Cash payment to transport operators disallowed u/s 40A(3)</td>
-<td>92,000</td>
-</tr>
-
-<tr>
-<td>Legal expenses for issue of right shares</td>
-<td>4,00,000</td>
-</tr>
-
-<tr>
-<td>Donation to political party</td>
-<td>17,00,000</td>
-</tr>
-
-<tr>
-<td>Bad debts recovered taxable u/s 41(4)</td>
-<td>2,00,000</td>
-</tr>
-
-<tr>
-<td><strong>Total Additions</strong></td>
-<td><strong>86,32,000</strong></td>
-</tr>
-
-<tr>
-<td><strong>Total</strong></td>
-<td><strong>4,36,32,000</strong></td>
-</tr>
-
-<tr>
-<td><strong>Less: Allowable deductions</strong></td>
-<td></td>
-</tr>
-
-<tr>
-<td>Depreciation under Income-tax Rules</td>
-<td>62,00,000</td>
-</tr>
-
-<tr>
-<td>Reduction for overvaluation of stock</td>
-<td>5,00,000</td>
-</tr>
-
-<tr>
-<td><strong>Total Deductions</strong></td>
-<td><strong>67,00,000</strong></td>
-</tr>
-
-<tr>
-<td><strong>Business Income</strong></td>
-<td><strong>3,69,32,000</strong></td>
-</tr>
-
-<tr>
-<td>Less: Deduction u/s 80GGB (Donation to registered political party)</td>
-<td>17,00,000</td>
-</tr>
-
-<tr>
-<td><strong>Total Income</strong></td>
-<td><strong>3,52,32,000</strong></td>
-</tr>
-</table>
-
-<br>
-
-<p><strong>Computation of Tax Liability</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td>Income Tax @25%</td>
-<td>88,08,000</td>
-</tr>
-
-<tr>
-<td>Add: Surcharge @7%</td>
-<td>6,16,560</td>
-</tr>
-
-<tr>
-<td>Tax + Surcharge</td>
-<td>94,24,560</td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td>3,76,982</td>
-</tr>
-
-<tr>
-<td><strong>Total Tax Liability</strong></td>
-<td><strong>98,01,542</strong></td>
-</tr>
-
-<tr>
-<td><strong>Rounded off</strong></td>
-<td><strong>₹98,01,540</strong></td>
-</tr>
-</table>
-
-<p><strong>Reasons for treatment:</strong></p>
-
-<ul>
-<li>30% of directors' fees is disallowed under section 40(a)(ia) for failure to deduct TDS under section 194J.</li>
-<li>Book depreciation is added back and depreciation under the Income-tax Rules is allowed.</li>
-<li>Contribution to National Laboratory under section 35(2AA) is fully allowable; hence no adjustment is required.</li>
-<li>GST paid after the due date is disallowed under section 43B.</li>
-<li>Excess payment to related party is disallowed under section 40A(2).</li>
-<li>Cash purchases exceeding the prescribed limit are disallowed under section 40A(3).</li>
-<li>Cash payments to transport operators exceeding ₹35,000 per day are disallowed.</li>
-<li>Legal expenses for issue of bonus shares are revenue in nature and allowable.</li>
-<li>Legal expenses for issue of right shares are capital in nature and not allowable.</li>
-<li>Donation to a political party is not allowable as business expenditure but is deductible under section 80GGB.</li>
-<li>Recovery of bad debts previously allowed is taxable under section 41(4).</li>
-<li>Adjustment is made to eliminate the effect of overvaluation of opening and closing stock.</li>
-</ul>
-`
-},
-{
-  question_id: "dt_marmtp25_I_2a",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "Special Economic Zone (SEZ)",
-    "Section 10AA",
-    "Alternate Minimum Tax (AMT)",
-    "Computation of Total Income of LLP"
-  ],
-  placement: 2,
-  marks: 8,
-  question_html: `
-<p>PNG LLP, a limited liability partnership in India, is involved in the development of software and providing IT-enabled services through two distinct units: <strong>Unit A</strong> and <strong>Unit B</strong>. Unit A is located in a <strong>Special Economic Zone (SEZ)</strong>, while Unit B is situated in the <strong>Domestic Tariff Area (DTA)</strong>.</p>
-
-<p>For the <strong>6th year</strong> of its operations, which ended on <strong>31st March, 2025</strong>, the LLP has provided the following information relating to its activities and financial performance:</p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>Unit A (₹ in lakhs)</th>
-<th>Unit B (₹ in lakhs)</th>
-</tr>
-<tr>
-<td>Export Turnover</td>
-<td>1,200</td>
-<td>920</td>
-</tr>
-<tr>
-<td>Domestic Turnover</td>
-<td>200</td>
-<td>460</td>
-</tr>
-<tr>
-<td>Duty Drawback</td>
-<td>38</td>
-<td>38</td>
-</tr>
-<tr>
-<td>Profit on sale of Import Entitlement</td>
-<td>24</td>
-<td>Nil</td>
-</tr>
-<tr>
-<td>Salaries paid</td>
-<td>540</td>
-<td>192</td>
-</tr>
-<tr>
-<td>Other expenses</td>
-<td>420</td>
-<td>502</td>
-</tr>
-<tr>
-<td>Net Profit of the year</td>
-<td>502</td>
-<td>753</td>
-</tr>
-</table>
-
-<p><strong>Additional Information:</strong></p>
-
-<ol>
-<li><strong>Unit A:</strong>
-<ul>
-<li>Expenses of <strong>₹24 lakhs</strong> are disallowable under section 43B.</li>
-<li>Export sale proceeds received in India amounted to <strong>₹1,040 lakhs</strong>.</li>
-<li>Export sales of <strong>₹1,200 lakhs</strong> include freight and insurance of <strong>₹200 lakhs</strong>.</li>
-<li>The realization of <strong>₹1,040 lakhs</strong> includes freight and insurance of <strong>₹140 lakhs</strong>.</li>
-</ul>
-</li>
-
-<li><strong>Unit B:</strong>
-<ul>
-<li>Export sale proceeds received in India amounted to <strong>₹850 lakhs</strong>.</li>
-<li>Expenses of <strong>₹47 lakhs</strong> are disallowable under section 40A(3).</li>
-</ul>
-</li>
-</ol>
-
-<p><strong>Compute the tax payable by PNG LLP for the Assessment Year 2025-26.</strong></p>
-`,
-  solution_html: `
-<p><strong>Computation of Total Income of PNG LLP</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>₹ (in lakhs)</th>
-</tr>
-
-<tr>
-<td>Profit from Unit A [₹502 + ₹24 disallowance u/s 43B]</td>
-<td>526</td>
-</tr>
-
-<tr>
-<td>Profit from Unit B [₹753 + ₹47 disallowance u/s 40A(3)]</td>
-<td>800</td>
-</tr>
-
-<tr>
-<td><strong>Business Income</strong></td>
-<td><strong>1,326</strong></td>
-</tr>
-
-<tr>
-<td>Less: Deduction under section 10AA</td>
-<td>174</td>
-</tr>
-
-<tr>
-<td><strong>Total Income</strong></td>
-<td><strong>1,152</strong></td>
-</tr>
-
-<tr>
-<td>Income-tax @30%</td>
-<td>345.60</td>
-</tr>
-
-<tr>
-<td>Add: Surcharge @12%</td>
-<td>41.47</td>
-</tr>
-
-<tr>
-<td>Tax including surcharge</td>
-<td>387.07</td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td>15.48</td>
-</tr>
-
-<tr>
-<td><strong>Tax liability under normal provisions</strong></td>
-<td><strong>₹402.55 lakhs</strong></td>
-</tr>
-</table>
-
-<br>
-
-<p><strong>Computation of Adjusted Total Income and Alternate Minimum Tax (AMT)</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>₹ (in lakhs)</th>
-</tr>
-
-<tr>
-<td>Total Income</td>
-<td>1,152</td>
-</tr>
-
-<tr>
-<td>Add: Deduction under section 10AA</td>
-<td>174</td>
-</tr>
-
-<tr>
-<td><strong>Adjusted Total Income</strong></td>
-<td><strong>1,326</strong></td>
-</tr>
-
-<tr>
-<td>AMT @18.5%</td>
-<td>254.31</td>
-</tr>
-
-<tr>
-<td>Add: Surcharge @12%</td>
-<td>29.44</td>
-</tr>
-
-<tr>
-<td>Tax including surcharge</td>
-<td>274.75</td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td>10.99</td>
-</tr>
-
-<tr>
-<td><strong>Alternate Minimum Tax (AMT)</strong></td>
-<td><strong>₹285.74 lakhs</strong></td>
-</tr>
-</table>
-
-<p>Since the tax payable under the normal provisions (<strong>₹402.55 lakhs</strong>) is higher than the Alternate Minimum Tax (<strong>₹285.74 lakhs</strong>), the tax payable by PNG LLP for A.Y. 2025-26 shall be <strong>₹402.55 lakhs</strong>.</p>
-
-<br>
-
-<p><strong>Working Note: Computation of deduction under section 10AA for Unit A</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>₹ (in lakhs)</th>
-</tr>
-
-<tr>
-<td>Total Turnover [₹1,200 + ₹200 − ₹200 freight & insurance]</td>
-<td>1,200</td>
-</tr>
-
-<tr>
-<td>Export sale proceeds received in India</td>
-<td>1,040</td>
-</tr>
-
-<tr>
-<td>Less: Freight & insurance not includible in export turnover</td>
-<td>(140)</td>
-</tr>
-
-<tr>
-<td><strong>Export Turnover</strong></td>
-<td><strong>900</strong></td>
-</tr>
-
-<tr>
-<td>Net Profit</td>
-<td>502</td>
-</tr>
-
-<tr>
-<td>Add: Disallowance under section 43B</td>
-<td>24</td>
-</tr>
-
-<tr>
-<td>Profit before exclusion of ancillary income</td>
-<td>526</td>
-</tr>
-
-<tr>
-<td>Less: Duty Drawback</td>
-<td>38</td>
-</tr>
-
-<tr>
-<td>Less: Profit on sale of Import Entitlement</td>
-<td>24</td>
-</tr>
-
-<tr>
-<td><strong>Profit derived from Unit A</strong></td>
-<td><strong>464</strong></td>
-</tr>
-
-<tr>
-<td>Deduction u/s 10AA = 50% × ₹464 × (₹900 ÷ ₹1,200)</td>
-<td><strong>₹174 lakhs</strong></td>
-</tr>
-</table>
-`
-},
-{
-  question_id: "dt_marmtp25_I_2b",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "Double Taxation Relief",
-    "Foreign Tax Credit",
-    "Residential Status",
-    "Section 115BAC",
-    "Rule 115"
-  ],
-  placement: 2,
-  marks: 6,
-  question_html: `
-<p>Lokesh, who is <strong>50 years old</strong>, has been serving as the CEO of Platinum India Ltd. since 1st April, 2019. His total income in India is derived from multiple sources.</p>
-
-<p>During the Previous Year 2024-25, he receives a salary of <strong>₹23 lakhs</strong> before any standard deduction is applied. Additionally, he paid <strong>₹1,80,000</strong> towards interest on loan borrowed for a self-occupied house property. Furthermore, he receives <strong>₹1,60,000</strong> as interest on bank fixed deposits.</p>
-
-<p>For the year ending 31st March, 2025, Lokesh has also earned income from several sources in Country 'A':</p>
-
-<ul>
-<li>Business income – <strong>USD 25,000</strong></li>
-<li>Rent from house property – <strong>USD 4,500</strong></li>
-<li>Municipal taxes paid – <strong>USD 450</strong> (not deductible in Country A)</li>
-<li>Dividend from shares – <strong>USD 10,000</strong>, declared and paid in March 2025</li>
-<li>Short-term capital gain on sale of shares of companies registered in Country A – <strong>USD 5,000</strong>, sale proceeds credited to his bank account outside India on <strong>28th March, 2025</strong></li>
-</ul>
-
-<p>India has a DTAA with Country 'A' and the tax paid in Country 'A' is eligible for tax credit in India. The fiscal year for income-tax is the same in both India and Country 'A'. Income-tax was paid by Lokesh in Country 'A' on <strong>25.05.2025</strong> at the rate of <strong>20%</strong> on all incomes.</p>
-
-<p><strong>TT Buying Rate of 1 USD:</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Date</th>
-<th>Rate (₹)</th>
-</tr>
-<tr><td>28.02.2025</td><td>70</td></tr>
-<tr><td>28.03.2025</td><td>70.50</td></tr>
-<tr><td>31.03.2025</td><td>71</td></tr>
-<tr><td>30.04.2025</td><td>72</td></tr>
-<tr><td>25.05.2025</td><td>73</td></tr>
-</table>
-
-<p><strong>Compute the total income and net tax liability of Lokesh for the Assessment Year 2025-26. Assume Lokesh pays tax under the default regime under section 115BAC.</strong></p>
-`,
-  solution_html: `
-<p><strong>Computation of Total Income of Lokesh for A.Y. 2025-26 under section 115BAC</strong></p>
-
-<p>Since Lokesh is a resident in India during the Previous Year 2024-25, his global income is taxable in India.</p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td><strong>Income from Salary</strong></td>
-<td></td>
-</tr>
-
-<tr>
-<td>Salary from Platinum India Ltd.</td>
-<td>23,00,000</td>
-</tr>
-
-<tr>
-<td>Less: Standard Deduction u/s 16(ia)</td>
-<td>(75,000)</td>
-</tr>
-
-<tr>
-<td><strong>Income from Salary</strong></td>
-<td><strong>22,25,000</strong></td>
-</tr>
-
-<tr>
-<td><strong>Income from House Property (Country A)</strong></td>
-<td></td>
-</tr>
-
-<tr>
-<td>Gross Annual Value [USD 4,500 × ₹71]</td>
-<td>3,19,500</td>
-</tr>
-
-<tr>
-<td>Less: Municipal Taxes [USD 450 × ₹71]</td>
-<td>(31,950)</td>
-</tr>
-
-<tr>
-<td>Net Annual Value</td>
-<td>2,87,550</td>
-</tr>
-
-<tr>
-<td>Less: Deduction u/s 24 (30%)</td>
-<td>(86,265)</td>
-</tr>
-
-<tr>
-<td><strong>Income from House Property</strong></td>
-<td><strong>2,01,285</strong></td>
-</tr>
-
-<tr>
-<td>Loss from self-occupied property in India</td>
-<td>Nil (Interest deduction not allowable u/s 115BAC)</td>
-</tr>
-
-<tr>
-<td><strong>Profits and Gains of Business or Profession</strong></td>
-<td></td>
-</tr>
-
-<tr>
-<td>Business income [USD 25,000 × ₹71]</td>
-<td>17,75,000</td>
-</tr>
-
-<tr>
-<td><strong>Capital Gains</strong></td>
-<td></td>
-</tr>
-
-<tr>
-<td>Short-term Capital Gain [USD 5,000 × ₹70]</td>
-<td>3,50,000</td>
-</tr>
-
-<tr>
-<td><strong>Income from Other Sources</strong></td>
-<td></td>
-</tr>
-
-<tr>
-<td>Interest on Bank Fixed Deposits</td>
-<td>1,60,000</td>
-</tr>
-
-<tr>
-<td>Dividend [USD 10,000 × ₹70]</td>
-<td>7,00,000</td>
-</tr>
-
-<tr>
-<td><strong>Income from Other Sources</strong></td>
-<td><strong>8,60,000</strong></td>
-</tr>
-
-<tr>
-<td><strong>Gross Total Income / Total Income</strong></td>
-<td><strong>54,11,285</strong></td>
-</tr>
-
-<tr>
-<td><strong>Total Income (Rounded Off)</strong></td>
-<td><strong>₹54,11,290</strong></td>
-</tr>
-
-</table>
-
-<br>
-
-<p><strong>Computation of Tax Liability</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr><td>Up to ₹3,00,000</td><td>Nil</td></tr>
-
-<tr><td>₹3,00,001 – ₹7,00,000 @5%</td><td>20,000</td></tr>
-
-<tr><td>₹7,00,001 – ₹10,00,000 @10%</td><td>30,000</td></tr>
-
-<tr><td>₹10,00,001 – ₹12,00,000 @15%</td><td>30,000</td></tr>
-
-<tr><td>₹12,00,001 – ₹15,00,000 @20%</td><td>60,000</td></tr>
-
-<tr><td>₹15,00,001 – ₹54,11,290 @30%</td><td>11,73,387</td></tr>
-
-<tr>
-<td><strong>Income Tax</strong></td>
-<td><strong>13,13,387</strong></td>
-</tr>
-
-<tr>
-<td>Add: Surcharge @10%</td>
-<td>1,31,339</td>
-</tr>
-
-<tr>
-<td>Tax plus Surcharge</td>
-<td>14,44,726</td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td>57,789</td>
-</tr>
-
-<tr>
-<td><strong>Gross Tax Liability</strong></td>
-<td><strong>15,02,515</strong></td>
-</tr>
-
-<tr>
-<td>Less: Foreign Tax Credit</td>
-<td>6,40,800</td>
-</tr>
-
-<tr>
-<td><strong>Net Tax Liability</strong></td>
-<td><strong>8,61,715</strong></td>
-</tr>
-
-<tr>
-<td><strong>Rounded Off</strong></td>
-<td><strong>₹8,61,720</strong></td>
-</tr>
-
-</table>
-
-<br>
-
-<p><strong>Working Note – Foreign Tax Credit</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td>Indian tax attributable to foreign income (27.767% of ₹30,26,285)</td>
-<td>8,40,309</td>
-</tr>
-
-<tr>
-<td>Tax paid in Country A [USD 44,500 × 20% × ₹72]</td>
-<td>6,40,800</td>
-</tr>
-
-<tr>
-<td><strong>Foreign Tax Credit (Lower of the above)</strong></td>
-<td><strong>₹6,40,800</strong></td>
-</tr>
-
-</table>
-`
-},
-{
-  question_id: "dt_marmtp25_I_3a",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "Charitable Trusts",
-    "Section 115TD",
-    "Accreted Income",
-    "Exit Tax",
-    "Valuation Rules"
-  ],
-  placement: 3,
-  marks: 8,
-  question_html: `
-<p><strong>"Feed the People"</strong>, a charitable trust registered under section 12AB of the Income-tax Act, 1961, merged with another entity on <strong>1st April, 2024</strong>, which is not eligible for registration under section 12AB or approval under section 10(23C).</p>
-
-<p>As a result of the merger, all the assets and liabilities of the original trust were transferred to the merged entity. The trust engaged a registered valuer to determine the value of its assets and liabilities.</p>
-
-<p>Based on the following information, compute the tax liability arising from the merger:</p>
-
-<ol type="i">
-<li>Stamp duty value of land held – <strong>₹15 lakhs</strong>. However, if this land is sold in the open market, it would ordinarily fetch <strong>₹17 lakhs</strong>. The book value of the land is <strong>₹20 lakhs</strong>.</li>
-
-<li><strong>75,000 equity shares</strong> in Ink Ltd., traded on the Delhi Stock Exchange. The lowest price per share on 01.04.2024 was <strong>₹75</strong> and the highest price on that day was <strong>₹85</strong>. The book value was <strong>₹67 lakhs</strong>.</li>
-
-<li><strong>55,000 preference shares</strong> held in N Ltd. The shares would fetch <strong>₹44 lakhs</strong> if sold in the open market on 01.04.2024. The book value was <strong>₹25 lakhs</strong>.</li>
-
-<li>Corpus Fund as on 01.04.2024 – <strong>₹15 lakhs</strong>.</li>
-
-<li>Outside liabilities – <strong>₹90 lakhs</strong>.</li>
-
-<li>Provision for taxation – <strong>₹5 lakhs</strong>.</li>
-
-<li>Liabilities in respect of payment of various utility bills – <strong>₹6 lakhs</strong>.</li>
-</ol>
-
-<p><strong>Compute the tax liability arising from the merger.</strong></p>
-`,
-  solution_html: `
-<p><strong>As per section 115TD</strong>, where a trust registered under section 12AB merges with an entity which is not eligible for registration under section 12AB or approval under section 10(23C), the accreted income of the trust is chargeable to tax at the maximum marginal rate.</p>
-
-<p>For A.Y. 2025-26, the effective tax rate is:</p>
-
-<ul>
-<li>Income-tax : 30%</li>
-<li>Surcharge : 12%</li>
-<li>Health & Education Cess : 4%</li>
-<li><strong>Effective Rate : 34.944%</strong></li>
-</ul>
-
-<p><strong>Computation of Accreted Income</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td>Aggregate Fair Market Value of Total Assets (Working Note 1)</td>
-<td>1,21,00,000</td>
-</tr>
-
-<tr>
-<td>Less: Total Liabilities (Working Note 2)</td>
-<td>(96,00,000)</td>
-</tr>
-
-<tr>
-<td><strong>Accreted Income</strong></td>
-<td><strong>25,00,000</strong></td>
-</tr>
-
-<tr>
-<td>Tax @34.944%</td>
-<td>8,73,600</td>
-</tr>
-
-<tr>
-<td><strong>Tax Liability</strong></td>
-<td><strong>₹8,73,600</strong></td>
-</tr>
-</table>
-
-<br>
-
-<p><strong>Working Note 1 - Aggregate Fair Market Value of Assets</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Asset</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td>Land (Higher of SDV ₹15 lakhs or Open Market Value ₹17 lakhs)</td>
-<td>17,00,000</td>
-</tr>
-
-<tr>
-<td>Quoted Equity Shares of Ink Ltd. [75,000 × ₹80]<br><small>(Average of highest ₹85 and lowest ₹75)</small></td>
-<td>60,00,000</td>
-</tr>
-
-<tr>
-<td>Preference Shares of N Ltd. (Open Market Value)</td>
-<td>44,00,000</td>
-</tr>
-
-<tr>
-<td><strong>Total FMV of Assets</strong></td>
-<td><strong>1,21,00,000</strong></td>
-</tr>
-</table>
-
-<br>
-
-<p><strong>Working Note 2 - Total Liabilities</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Liability</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td>Outside Liabilities</td>
-<td>90,00,000</td>
-</tr>
-
-<tr>
-<td>Utility Bills (Ascertained Liability)</td>
-<td>6,00,000</td>
-</tr>
-
-<tr>
-<td>Corpus Fund</td>
-<td>Not deductible</td>
-</tr>
-
-<tr>
-<td>Provision for Taxation</td>
-<td>Not deductible</td>
-</tr>
-
-<tr>
-<td><strong>Total Liabilities</strong></td>
-<td><strong>96,00,000</strong></td>
-</tr>
-</table>
-`
-},
-{
-  question_id: "dt_marmtp25_I_3b",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "Taxation of Foreign Institutional Investors (FII)",
-    "Section 115AD",
-    "Capital Gains",
-    "Dividend Income",
-    "Interest on Securities"
-  ],
-  placement: 3,
-  marks: 6,
-  question_html: `
-<p><strong>FASHION Inc.</strong>, a notified Foreign Institutional Investor (FII), derived the following incomes during the financial year 2024-25:</p>
-
-<ol>
-<li>Dividend from listed shares of Indian companies – <strong>₹7,15,000</strong>.</li>
-
-<li>Interest on securities – <strong>₹16,72,000</strong> (Expenses of <strong>₹95,000</strong> has been incurred to earn such income).</li>
-
-<li>Income from sale of securities and shares:</li>
-</ol>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Security / Share</th>
-<th>Purchase Date</th>
-<th>Sale Date</th>
-<th>Sale Consideration (₹)</th>
-<th>Purchase Cost (₹)</th>
-</tr>
-
-<tr>
-<td>Bonds of January Ltd.</td>
-<td>05.05.2018</td>
-<td>07.03.2025</td>
-<td>58,00,000</td>
-<td>33,00,000</td>
-</tr>
-
-<tr>
-<td>Listed Shares of Exe Ltd.</td>
-<td>02.05.2024</td>
-<td>09.02.2025</td>
-<td>14,50,000</td>
-<td>9,90,000</td>
-</tr>
-
-<tr>
-<td>Unlisted Equity Shares of May Ltd.</td>
-<td>01.07.2024</td>
-<td>07.03.2025</td>
-<td>7,90,000</td>
-<td>3,22,000</td>
-</tr>
-</table>
-
-<p><strong>Cost Inflation Index (CII):</strong></p>
-
-<ul>
-<li>F.Y. 2017-18 : <strong>272</strong></li>
-<li>F.Y. 2023-24 : <strong>348</strong></li>
-</ul>
-
-<p>In case of listed securities, Securities Transaction Tax (STT) has been paid both at the time of purchase and sale.</p>
-
-<p><strong>Compute the total income and tax liability of the FII, FASHION Inc., for the Assessment Year 2025-26 as per section 115AD, assuming that no other income is derived by FASHION Inc. during the F.Y. 2024-25.</strong></p>
-`,
-  solution_html: `
-<p><strong>Computation of Total Income of FASHION Inc. for A.Y. 2025-26</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td>Dividend Income</td>
-<td>7,15,000</td>
-</tr>
-
-<tr>
-<td>Interest on Securities<br><small>(No deduction is allowable in respect of expenses incurred for earning such income)</small></td>
-<td>16,72,000</td>
-</tr>
-
-<tr>
-<td><strong>Total Dividend & Interest Income</strong></td>
-<td><strong>23,87,000</strong></td>
-</tr>
-
-<tr>
-<td>Long-term Capital Gain on Bonds of January Ltd.<br>
-Sale Consideration ₹58,00,000<br>
-Less: Cost of Acquisition ₹33,00,000<br>
-<small>(Indexation benefit is not allowable)</small></td>
-<td>25,00,000</td>
-</tr>
-
-<tr>
-<td>Short-term Capital Gain on Listed Shares of Exe Ltd.<br>
-Sale Consideration ₹14,50,000<br>
-Less: Cost of Acquisition ₹9,90,000</td>
-<td>4,60,000</td>
-</tr>
-
-<tr>
-<td>Short-term Capital Gain on Unlisted Equity Shares of May Ltd.<br>
-Sale Consideration ₹7,90,000<br>
-Less: Cost of Acquisition ₹3,22,000</td>
-<td>4,68,000</td>
-</tr>
-
-<tr>
-<td><strong>Total Income</strong></td>
-<td><strong>₹58,15,000</strong></td>
-</tr>
-</table>
-
-<br>
-
-<p><strong>Computation of Tax Liability</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>Amount (₹)</th>
-</tr>
-
-<tr>
-<td>Tax @20% on Dividend and Interest Income (20% × ₹23,87,000)</td>
-<td>4,77,400</td>
-</tr>
-
-<tr>
-<td>Tax @10% on Long-term Capital Gain on Bonds (10% × ₹25,00,000)</td>
-<td>2,50,000</td>
-</tr>
-
-<tr>
-<td>Tax @20% on Short-term Capital Gain on Listed Shares (20% × ₹4,60,000)</td>
-<td>92,000</td>
-</tr>
-
-<tr>
-<td>Tax @30% on Short-term Capital Gain on Unlisted Equity Shares (30% × ₹4,68,000)</td>
-<td>1,40,400</td>
-</tr>
-
-<tr>
-<td><strong>Total Tax</strong></td>
-<td><strong>9,59,800</strong></td>
-</tr>
-
-<tr>
-<td>Add: Health & Education Cess @4%</td>
-<td>38,392</td>
-</tr>
-
-<tr>
-<td><strong>Total Tax Liability</strong></td>
-<td><strong>9,98,192</strong></td>
-</tr>
-
-<tr>
-<td><strong>Tax Liability (Rounded Off)</strong></td>
-<td><strong>₹9,98,190</strong></td>
-</tr>
-</table>
-`
-},
-{
-  question_id: "dt_marmtp25_I_4a",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "Tax Deduction at Source (TDS)",
-    "Section 194-IA",
-    "Section 194LB",
-    "Section 194C",
-    "Section 194I",
-    "Section 192",
-    "Section 94A",
-    "Section 89"
-  ],
-  placement: 4,
-  marks: 8,
-  question_html: `
-<p><strong>Examine the liability for tax deduction at source in the following cases for the Assessment Year 2025-26:</strong></p>
-
-<p><strong>(i)</strong> On 21st July, 2024, Mr. Anuj, a resident, bought a house property in Chennai from Mr. Josh for <strong>₹85 lakhs</strong>. Additionally, he acquired an urban plot in Mumbai from Mr. Anant for <strong>₹49,00,000</strong> and rural agricultural land from Mr. Digvijay for <strong>₹55 lakhs</strong> in two independent transactions. The Stamp Duty Value of the urban plot is <strong>₹54 lakhs</strong>.</p>
-
-<p><strong>(ii)</strong> Under section 10(47) of the Income-tax Act, 1961, a notified infrastructure debt fund paid <strong>₹6 lakhs</strong> as interest to a Hong Kong based company, which incurred <strong>₹15,000</strong> as expenses to earn such income. It also made an interest payment of <strong>₹2.5 lakhs</strong> to Mr. Aman, a resident of a notified jurisdictional area.</p>
-
-<p><strong>(iii)</strong> Vikasa Ltd. has incurred an expenditure of <strong>₹18 lakhs</strong> towards landing and parking charges, paid to the Airports Authority of India, for the year ending 31st March, 2025.</p>
-
-<p><strong>(iv)</strong> An employee of the Central Government who receives arrears of salary for the past three years wants to know whether tax is to be deducted on the entire amount during the current year.</p>
-`,
-  solution_html: `
-<p><strong>(i) Purchase of Immovable Property</strong></p>
-
-<ul>
-<li>Since the consideration for transfer of the house property at Chennai exceeds <strong>₹50 lakhs</strong>, Mr. Anuj is required to deduct tax under <strong>section 194-IA</strong> @ <strong>1%</strong> on the consideration of <strong>₹85 lakhs</strong>.</li>
-
-<li>For the urban plot purchased from Mr. Anant, the consideration is ₹49 lakhs but the Stamp Duty Value is <strong>₹54 lakhs</strong>. Since the higher of consideration or Stamp Duty Value exceeds ₹50 lakhs, tax is required to be deducted under <strong>section 194-IA</strong> @ <strong>1%</strong> on <strong>₹54 lakhs</strong>.</li>
-
-<li>No tax is required to be deducted under section 194-IA on purchase of rural agricultural land from Mr. Digvijay, since rural agricultural land is specifically excluded from the definition of immovable property for the purpose of section 194-IA.</li>
-</ul>
-
-<p><strong>(ii) Interest paid by Infrastructure Debt Fund</strong></p>
-
-<ul>
-<li>Under <strong>section 194LB</strong>, interest paid by a notified infrastructure debt fund to a foreign company is subject to TDS @ <strong>5%</strong>. Since the payee is a foreign company, Health & Education Cess @4% is also applicable.</li>
-
-<li>Accordingly, tax deductible = <strong>₹31,200</strong> (₹6,00,000 × 5.20%).</li>
-
-<li>Where interest is paid to a resident of a notified jurisdictional area, <strong>section 94A</strong> overrides the concessional rate under section 194LB.</li>
-
-<li>Accordingly, tax is deductible @ <strong>30%</strong> plus Health & Education Cess @4%, i.e., <strong>31.2%</strong>.</li>
-
-<li>TDS on payment of ₹2,50,000 to Mr. Aman = <strong>₹78,000</strong>.</li>
-</ul>
-
-<p><strong>(iii) Landing and Parking Charges</strong></p>
-
-<ul>
-<li>Landing and parking charges paid to the Airports Authority of India are not merely for use of land but also for various facilities such as air traffic services, navigational aids, meteorological services and ground safety services.</li>
-
-<li>Accordingly, these payments are not in the nature of rent under section 194-I.</li>
-
-<li>Following the decision of the Supreme Court in <em>Japan Airlines Co. Ltd. v. CIT / CIT v. Singapore Airlines Ltd.</em> (2015) 377 ITR 372 (SC), tax is deductible under <strong>section 194C</strong> @ <strong>2%</strong> on ₹18 lakhs.</li>
-</ul>
-
-<p><strong>(iv) Arrears of Salary</strong></p>
-
-<ul>
-<li>Under section 192, tax is deductible at source on salary including arrears of salary.</li>
-
-<li>However, the employee is entitled to relief under <strong>section 89</strong>.</li>
-
-<li>The employee has to furnish the prescribed particulars in <strong>Form No. 10E</strong>.</li>
-
-<li>The employer shall compute the relief admissible under section 89 and consider such relief while deducting tax at source from salary.</li>
-</ul>
-`
-},
-{
-  question_id: "dt_marmtp25_I_4b",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "Advance Pricing Agreement (APA)",
-    "Rollback Provisions",
-    "Transfer Pricing",
-    "Section 92CC",
-    "Rule 10MA"
-  ],
-  placement: 4,
-  marks: 6,
-  question_html: `
-<p><strong>ASHA (P) Ltd.</strong>, located in Cochin, is engaged in the manufacturing of toys and exports them to various associated enterprises and other enterprises across Southern Countries. The company has consistently furnished reports regarding its international transactions with its associated enterprises in compliance with the transfer pricing regulations.</p>
-
-<p>On <strong>15th February, 2024</strong>, ASHA (P) Ltd. applied for an <strong>Advance Pricing Agreement (APA)</strong>, which was subsequently signed on <strong>5th May, 2024</strong>, to ensure pricing certainty for its international transactions.</p>
-
-<p>The company also applied for the <strong>rollback benefit</strong> in respect of the international transactions covered by the APA, which was agreed to and signed in <strong>January, 2025</strong>.</p>
-
-<p>The status of the income-tax assessments is as follows:</p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Assessment Year</th>
-<th>Status of Assessment / Dispute</th>
-</tr>
-
-<tr>
-<td>2019-20</td>
-<td>The matter is pending before the High Court with regard to acquisition of a company by the assessee and the dispute relates to set-off of loss of the erstwhile company.</td>
-</tr>
-
-<tr>
-<td>2020-21 & 2021-22</td>
-<td>There is no dispute and the assessments have been completed.</td>
-</tr>
-
-<tr>
-<td>2022-23</td>
-<td>The assessment was completed after reference to the Transfer Pricing Officer, who enhanced the Arm's Length Price (ALP) by <strong>₹500 lakhs</strong>.</td>
-</tr>
-
-<tr>
-<td>2023-24</td>
-<td>The ALP adjustment was disputed before the Tribunal, which set aside the order for fresh consideration by the Assessing Officer in November, 2024.</td>
-</tr>
-
-<tr>
-<td>2024-25</td>
-<td>The Income-tax Return was filed on <strong>29th December, 2024</strong>.</td>
-</tr>
-</table>
-
-<p>If the APA is applied, the ALP determined for <strong>A.Y. 2022-23</strong> would be enhanced by <strong>₹300 lakhs</strong> as against <strong>₹500 lakhs</strong> originally determined by the Transfer Pricing Officer.</p>
-
-<p><strong>Discuss the applicability of the rollback agreement for the various assessment years in the case of ASHA (P) Ltd.</strong></p>
-`,
-  solution_html: `
-<p><strong>Rollback year</strong> means any previous year falling within the period of <strong>four previous years</strong> preceding the first of the five consecutive previous years for which the Advance Pricing Agreement (APA) is applicable.</p>
-
-<p>Since ASHA (P) Ltd. applied for an APA on <strong>15.02.2024</strong> and the APA relates to continuing international transactions, the APA is applicable from <strong>A.Y. 2025-26</strong>. Therefore, the rollback period covers <strong>A.Y. 2021-22 to A.Y. 2024-25</strong>, subject to fulfillment of the prescribed conditions.</p>
-
-<p><strong>Applicability of Rollback Provisions</strong></p>
-
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Assessment Year</th>
-<th>Applicability</th>
-<th>Reason</th>
-</tr>
-
-<tr>
-<td>2019-20</td>
-<td>No</td>
-<td>Falls outside the four rollback years. Hence, rollback provisions are not applicable.</td>
-</tr>
-
-<tr>
-<td>2020-21</td>
-<td>No</td>
-<td>Also falls outside the permissible rollback period.</td>
-</tr>
-
-<tr>
-<td>2021-22</td>
-<td>Yes</td>
-<td>Falls within the four rollback years. Hence, rollback provisions are applicable.</td>
-</tr>
-
-<tr>
-<td>2022-23</td>
-<td>Yes</td>
-<td>Rollback provisions are applicable even though the APA reduces the Transfer Pricing adjustment from ₹500 lakhs to ₹300 lakhs, since such reduction does not reduce the total income or increase the total loss originally declared in the return of income.</td>
-</tr>
-
-<tr>
-<td>2023-24</td>
-<td>Yes</td>
-<td>The Tribunal has only set aside the order for fresh consideration and the assessment has not attained finality. Hence, rollback provisions can be applied.</td>
-</tr>
-
-<tr>
-<td>2024-25</td>
-<td>No</td>
-<td>The return of income was filed belatedly under section 139(4) on 29.12.2024. Therefore, rollback provisions are not available.</td>
-</tr>
-
-</table>
-
-<p><strong>Conclusion:</strong> Rollback provisions are applicable only for <strong>A.Ys. 2021-22, 2022-23 and 2023-24</strong>. They are not available for <strong>A.Ys. 2019-20, 2020-21 and 2024-25</strong>.</p>
-`
-},
-{
-  question_id: "dt_marmtp25_I_5a",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "Appeals",
-    "CBDT Monetary Limits",
-    "Prosecution",
-    "Section 276CC",
-    "Black Money Act, 2015"
-  ],
-  placement: 5,
-  marks: 8,
-  question_html: `
-<p><strong>Attempt any two out of the following three sub-parts:</strong></p>
-
-<p><strong>(i)</strong> An Income-tax authority did not file an appeal to the Income-tax Appellate Tribunal against an order of the Commissioner (Appeals) decided against the Income-tax Department on a particular issue in the case of one assessee, Bela, for the Assessment Year 2024-25 on the ground that the tax effect of such dispute was less than the monetary limit prescribed by CBDT.</p>
-
-<p>In the Assessment Year 2025-26, a similar issue arose in the assessments of Shweta and her sister Shefali, which was decided by the Commissioner (Appeals) against the Department.</p>
-
-<p>Can the Income-tax Department move an appeal to the Tribunal in respect of A.Y. 2025-26 against the orders of the Commissioner (Appeals) for Shweta and her sister Shefali?</p>
-
-<hr>
-
-<p><strong>(ii)</strong> The Assessing Officer filed a complaint against M/s D & G, a firm, for failure to furnish its return of income for the A.Y. 2018-19 within the due date under section 139(1). The complaint was filed under section 276CC of the Income-tax Act, 1961.</p>
-
-<p>The tax payable on the assessed income, after reducing advance tax and TDS, was ₹70,000. Subsequently, the Commissioner (Appeals) allowed the appeal of the firm, and the Assessing Officer passed an order giving effect to such order, whereby the tax payable was reduced to ₹9,100. The Assessing Officer accepted the appellate order and did not file any further appeal.</p>
-
-<p>Examine whether the prosecution proceedings are maintainable.</p>
-
-<hr>
-
-<p><strong>(iii)</strong> In March 2013, Mr. Rajiv, an Indian national, returned to India to take charge as CEO of BOS (P) Ltd. and continued in that position from 1st April, 2013 to 31st March, 2020. Prior to this, he worked for Orange Inc. in Singapore from May 2000 to February 2013. He again returned to Orange Inc. in Singapore in April 2020 and permanently settled there. During his stay in Singapore, he visits India every year only for one month.</p>
-
-<p>It was discovered that during his tenure as CEO of BOS (P) Ltd., he accumulated undisclosed foreign assets comprising:</p>
-
-<ol type="i">
-<li>Shares of listed companies in Singapore acquired on 10th December, 2012;</li>
-<li>An apartment in Canada acquired on 20th April, 2015;</li>
-<li>A leather goods manufacturing factory in Malaysia established on 15th April, 2020.</li>
-</ol>
-
-<p>The above undisclosed assets came to the notice of the Assessing Officer in April 2024 and notice under the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015 was issued in July 2024.</p>
-
-<p>Examine whether the notice issued by the Assessing Officer is legally tenable.</p>
-`,
-  solution_html: `
-<p><strong>(i) Appeal by the Department</strong></p>
-
-<p>Under section 268A(1), CBDT may issue orders prescribing monetary limits for filing appeals by the Income-tax Department.</p>
-
-<p>As per section 268A(2), merely because the Department has not filed an appeal in one case due to low tax effect, it is <strong>not precluded</strong> from filing an appeal on the same issue in the case of another assessee or even the same assessee for another assessment year where the tax effect exceeds the prescribed monetary limit.</p>
-
-<p>Therefore, the Income-tax Department can file appeals before the Tribunal in the cases of <strong>Shweta and Shefali</strong>, provided the tax effect exceeds the prescribed monetary limit. The assessees cannot contend that the Department has accepted the earlier decision merely because no appeal was filed in Bela's case.</p>
-
-<hr>
-
-<p><strong>(ii) Prosecution under section 276CC</strong></p>
-
-<p>Section 276CC provides for prosecution for wilful failure to furnish the return of income within the prescribed time.</p>
-
-<p>Where the tax sought to be evaded does not exceed ₹25 lakh, imprisonment may range from three months to two years along with fine.</p>
-
-<p>However, prosecution is not attracted where the tax payable on regular assessment, after reducing advance tax and TDS, does not exceed ₹10,000.</p>
-
-<p>Although the original assessment resulted in tax payable of ₹70,000, after the Commissioner (Appeals)' order and the consequential order of the Assessing Officer, the tax payable stood reduced to <strong>₹9,100</strong>.</p>
-
-<p>Since the final tax liability is below ₹10,000, prosecution is not maintainable. This view is supported by the Supreme Court decision in <em>Guru Nanak Enterprises v. ITO (2005) 279 ITR 30</em>.</p>
-
-<hr>
-
-<p><strong>(iii) Notice under the Black Money Act, 2015</strong></p>
-
-<p>Section 2(2) of the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015 defines an assessee to include:</p>
-
-<ul>
-<li>A resident in India during the relevant previous year; or</li>
-<li>A non-resident or not ordinarily resident who was resident in India either in the year in which the undisclosed foreign income relates or in the year in which the undisclosed foreign asset was acquired.</li>
-</ul>
-
-<p>Mr. Rajiv was:</p>
-
-<ul>
-<li>Non-resident in P.Y. 2012-13 (when Singapore shares were acquired);</li>
-<li>Resident in P.Y. 2015-16 (when the Canadian apartment was acquired);</li>
-<li>Non-resident in P.Y. 2020-21 (when the Malaysian factory was established); and</li>
-<li>Non-resident in P.Y. 2024-25 when the assets came to the notice of the Assessing Officer.</li>
-</ul>
-
-<p>Accordingly:</p>
-
-<ul>
-<li>The notice is <strong>valid</strong> in respect of the apartment in Canada since Mr. Rajiv was resident in India in the year of its acquisition.</li>
-<li>The notice is <strong>not valid</strong> in respect of the Singapore shares and the Malaysian factory since Mr. Rajiv was non-resident both in the year of acquisition and in the year when the assets came to the notice of the Assessing Officer.</li>
-</ul>
-`
-},
-{
-  question_id: "dt_marmtp25_I_5b",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "International Taxation",
-    "BEPS",
-    "Hybrid Mismatch Arrangements",
-    "Branch Mismatch",
-    "BEPS Action Plan 2"
-  ],
-  placement: 5,
-  marks: 6,
-  question_html: `
-<p><strong>What does a hybrid mismatch mean, and how is it different from a branch mismatch?</strong></p>
-
-<p>Describe briefly the reasons for hybrid mismatch arrangements.</p>
-
-<p>Which BEPS Action Plan provides recommendations in this regard?</p>
-`,
-  solution_html: `
-<p><strong>Hybrid Mismatch</strong></p>
-
-<p>A hybrid mismatch is an arrangement that exploits differences in the tax treatment of an entity or a financial instrument under the laws of two or more tax jurisdictions to achieve <strong>double non-taxation</strong>.</p>
-
-<p><strong>Branch Mismatch</strong></p>
-
-<p>Branch mismatches arise where the ordinary rules for allocating income and expenditure between the branch and the head office result in a portion of the taxpayer's net income escaping taxation in both the branch jurisdiction and the residence jurisdiction.</p>
-
-<p>Unlike hybrid mismatches, which arise because of differences in the legal characterization of entities or financial instruments, branch mismatches arise due to differences in the allocation of income and expenditure between the head office and the branch.</p>
-
-<p><strong>Reasons for Hybrid Mismatch Arrangements</strong></p>
-
-<ul>
-<li>Creation of two deductions for a single borrowing.</li>
-<li>Generation of deductions without corresponding income inclusion.</li>
-<li>Misuse of foreign tax credit.</li>
-<li>Participation exemption regimes.</li>
-<li>Specific country laws allowing taxpayers to opt for different tax treatment of domestic and foreign entities.</li>
-</ul>
-
-<p><strong>BEPS Action Plan</strong></p>
-
-<p><strong>BEPS Action Plan 2</strong> contains recommendations to neutralise the effects of hybrid mismatch arrangements. The recommendations include:</p>
-
-<ul>
-<li>General amendments to domestic tax laws.</li>
-<li>Specific anti-hybrid mismatch rules.</li>
-<li>Treaty-based measures to eliminate hybrid mismatches.</li>
-<li>The 2017 report also contains recommendations to address branch mismatches by prescribing domestic law changes and targeted branch mismatch rules that neutralise the tax benefit without disturbing other commercial or regulatory consequences.</li>
-</ul>
-`
-},
-{
-  question_id: "dt_marmtp25_I_6a",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "Survey",
-    "Section 133A",
-    "Powers of Income-tax Authorities"
-  ],
-  placement: 6,
-  marks: 4,
-  question_html: `
-<p>The Assessing Officer conducted a survey at <strong>9:30 p.m.</strong> at a well-known gym under his jurisdiction called <strong>"Silver"</strong> for collecting information which may be useful for the purposes of the Income-tax Act, 1961.</p>
-
-<p>The gym remains open for business every day from <strong>5:00 a.m. to 10:00 p.m.</strong>.</p>
-
-<p>The owner of the gym contends that the Assessing Officer could not enter the business premises after sunset and late in the night.</p>
-
-<p>The Assessing Officer also wanted to take away the books of account and cash kept at the premises of the gym.</p>
-
-<p><strong>Determine whether the owner's claim is correct and whether the Assessing Officer's proposed course of action is in accordance with the provisions of the Income-tax Act, 1961.</strong></p>
-`,
-  solution_html: `
-<p>Under <strong>section 133A</strong>, the Assessing Officer may exercise the power of survey only after obtaining the approval of the Principal Director General/Director General/Principal Chief Commissioner/Chief Commissioner, as the case may be.</p>
-
-<p>Assuming that such approval has been obtained, the Assessing Officer is empowered to enter any place of business within his jurisdiction <strong>only during the hours at which such place is open for the conduct of business.</strong></p>
-
-<p>In the present case, the gym <strong>"Silver"</strong> remains open from <strong>5:00 a.m. to 10:00 p.m.</strong>. Since the Assessing Officer entered the premises at <strong>9:30 p.m.</strong>, which is within the business hours, the owner's contention that entry after sunset is not permissible is <strong>not valid</strong>.</p>
-
-<p>Further, as per <strong>section 133A(3)(ia)</strong>, the Assessing Officer may impound and retain in his custody any books of account or other documents inspected during the survey after recording reasons for doing so.</p>
-
-<p>However:</p>
-
-<ul>
-<li>The Assessing Officer <strong>cannot seize or remove cash</strong> found at the business premises during a survey.</li>
-<li>The books of account or documents cannot be retained for a period exceeding <strong>15 days (excluding holidays)</strong> without obtaining the approval of the Principal Chief Commissioner/Chief Commissioner/Principal Director General/Director General/Principal Commissioner/Commissioner/Principal Director/Director, as the case may be.</li>
-</ul>
-
-<p><strong>Conclusion:</strong></p>
-
-<ul>
-<li>The owner's objection regarding entry at 9:30 p.m. is not sustainable, since the survey was conducted during business hours.</li>
-<li>The Assessing Officer may impound the books of account after recording reasons but cannot remove the cash kept at the gym. Retention of books beyond 15 days requires the prescribed approval.</li>
-</ul>
-`
-},
-{
-  question_id: "dt_marmtp25_I_6b",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "Tax Planning",
-    "Tax Management",
-    "Tax Evasion"
-  ],
-  placement: 6,
-  marks: 4,
-  question_html: `
-<p><strong>Determine whether the following practices fall under the categories of (i) Tax Planning, (ii) Tax Management, or (iii) Tax Evasion.</strong> Briefly explain your answer.</p>
-
-<p><strong>(I)</strong> Ms. Kanika deposits <strong>₹1,50,000</strong> in her Public Provident Fund (PPF) account to reduce her total income from <strong>₹5,90,000</strong> to <strong>₹4,70,000</strong>, so as to fall within the 5% tax slab.</p>
-
-<p><strong>(II)</strong> A corporate entity installed an air-conditioner costing <strong>₹70,000</strong> at a director's residence in accordance with the terms of his appointment. However, it was shown in the books as if it had been installed in the factory's quality control section so that it could be treated as a plant for claiming a higher rate of depreciation.</p>
-`,
-  solution_html: `
-<table border="1" cellspacing="0" cellpadding="6">
-<tr>
-<th>Particulars</th>
-<th>Category</th>
-<th>Reason</th>
-</tr>
-
-<tr>
-<td><strong>(I)</strong> Deposit in PPF to reduce taxable income</td>
-<td><strong>Tax Planning</strong></td>
-<td>Investment in PPF and claiming deduction under section 80C is fully permitted under the Income-tax Act, 1961. It is a legitimate method of reducing tax liability by availing a deduction expressly allowed by law.</td>
-</tr>
-
-<tr>
-<td><strong>(II)</strong> Showing an air-conditioner installed at the director's residence as installed in the factory</td>
-<td><strong>Tax Evasion</strong></td>
-<td>An air-conditioner installed at a director's residence qualifies as furniture eligible for depreciation at a lower rate, whereas an air-conditioner installed in a factory qualifies as plant eligible for a higher rate of depreciation. Misrepresenting its location to claim higher depreciation amounts to furnishing false particulars with the intention of reducing tax liability and therefore constitutes tax evasion.</td>
-</tr>
-
-</table>
-`
-},
-{
-  question_id: "dt_marmtp25_I_6c",
-  source: "Mock Test Paper - Series I: March 2025",
-  chapter_name: [
-    "Tax Deduction at Source (TDS)",
-    "Section 194E",
-    "Section 194B",
-    "Section 115BBA",
-    "Section 115BB",
-    "Return of Income"
-  ],
-  placement: 6,
-  marks: 3,
-  question_html: `
-<p>A foreign national hockey player who is a non-resident in India, <strong>Mr. Robert Jonson</strong>, won <strong>₹45 lakhs</strong> by competing in hockey competitions in India. In addition, he received <strong>₹10,000</strong> for writing an article about hockey for an Indian sports magazine. He also earned lottery winnings of <strong>₹69,100 (net)</strong>.</p>
-
-<p>With reference to the provisions of the Income-tax Act, 1961, you are required to:</p>
-
-<p><strong>(i)</strong> Examine whether the above incomes are subject to deduction of tax at source.</p>
-
-<p><strong>(ii)</strong> Decide whether it is necessary for him to file his return of income for the Assessment Year 2025-26.</p>
-`,
-  solution_html: `
-<p><strong>(i) Tax Deduction at Source</strong></p>
-
-<p>Yes, the above incomes are subject to deduction of tax at source.</p>
-
-<ul>
-<li>Income referred to in <strong>section 115BBA</strong>, namely:
-  <ul>
-    <li>Income from participation in hockey competitions in India; and</li>
-    <li>Income from contribution of an article relating to the sport of hockey in an Indian sports magazine,</li>
-  </ul>
-  is subject to deduction of tax at source under <strong>section 194E</strong> at the rate of <strong>20%</strong>.
-</li>
-
-<li>Income referred to in <strong>section 115BB</strong>, namely winnings from lotteries, is subject to deduction of tax at source under <strong>section 194B</strong> at the rate of <strong>30%</strong>.</li>
-
-<li>Since Mr. Robert Jonson is a <strong>non-resident</strong>, the amount of tax deductible at the above rates shall be increased by <strong>Health and Education Cess @ 4%</strong>.</li>
-</ul>
-
-<p><strong>(ii) Requirement to File Return of Income</strong></p>
-
-<p>Section <strong>115BBA</strong> provides that where the total income of a non-resident sportsman or non-resident entertainer consists <strong>only</strong> of the income referred to in that section and tax has been fully deducted at source, it is not necessary to furnish a return of income.</p>
-
-<p>In the present case, although Mr. Robert Jonson is a non-resident sportsman, he has also earned <strong>lottery winnings</strong>, which are not covered by section 115BBA.</p>
-
-<p>Accordingly, he <strong>cannot avail the exemption from filing the return of income</strong> under section 115BBA and, therefore, <strong>he is required to file his return of income for the Assessment Year 2025-26.</strong></p>
-`
-},
-  {
-    "question_id": "dt_aprmtp25_II_1",
-    "source": "Mock Test Paper - Series II: April 2025",
+    "question_id": "dt_may27_ch1_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts)",
     "chapter_name": [
-      "Profits and Gains of Business or Profession (PGBP)",
-      "Section 115BAA",
+      "Basic Concepts",
+      "Diversion vs Application of Income"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Mr. Bhargava, a leading advocate on corporate law, decided to reduce his practice and to accept briefs only for paying his taxes and making charities with the fees received on such briefs. In a particular case, he agreed to appear to defend one company in the Supreme Court on the condition that he would be provided with ₹ 5 lakhs for a public charitable trust that he would create. He defended the company and was paid the sum by the company. He created a trust of that sum by executing a trust deed. Decide whether the amount received by Mr. Bhargava is assessable in his hands as income from profession.</p>",
+    "solution_html": "<p>In the instant case, the trust was created by Mr. Bhargava himself out of his professional income. The client did not create the trust. The client did not impose any obligation in the nature of a trust binding on Mr. Bhargava.</p>\n<p>Thus, there is no diversion of the money to the trust before it became professional income in the hands of Mr. Bhargava. This case is one of <strong>application of professional income</strong> and not of diversion of income by overriding title.</p>\n<p>Therefore, the amount of <strong>₹ 5 lakhs</strong> received by Mr. Bhargava is chargeable to tax in his hands under the head <strong>“Profits and gains of business or profession”</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch1_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts)",
+    "chapter_name": [
+      "Basic Concepts",
+      "Diversion vs Application of Income"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>XYZ Ltd. took over the running business of a sole-proprietor by a sale deed. As per the sale deed, XYZ Ltd. undertook to pay overriding charges of ₹ 15,000 p.a. to the wife of the sole-proprietor in addition to the sale consideration. The sale deed also specifically mentioned that the amount was charged on the net profits of XYZ Ltd., who had accepted that obligation as a condition of purchase of the going concern. Is the payment of overriding charges by XYZ Ltd. to the wife of the sole-proprietor in the nature of diversion of income or application of income? Discuss.</p>",
+    "solution_html": "<p>This issue came up for consideration before the Allahabad High Court in <em>Jit &amp; Pal X-Rays (P.) Ltd. v. CIT (2004) 267 ITR 370 (All)</em>.</p>\n<p>The Allahabad High Court observed that the overriding charge which had been created in favour of the wife of the sole-proprietor was an integral part of the sale deed by which the going concern was transferred to the assessee. The obligation, therefore, was attached to the very source of income i.e., the going concern transferred to the assessee by the sale deed.</p>\n<p>The sale deed also specifically mentioned that the amount in question was charged on the net profits of the assessee-company and the assessee-company had accepted that obligation as a condition of purchase of the going concern.</p>\n<p>Hence, it is clearly a case of <strong>diversion of income by an overriding charge</strong> and not a mere application of income.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch1_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts)",
+    "chapter_name": [
+      "Basic Concepts",
+      "Diversion vs Application of Income"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>MKG Agency is a partnership firm consisting of Mr. Mohan and his three major sons. The partnership deed provided that after the death of Mr. Mohan, the business shall be continued by the sons, subject to the condition that the firm shall pay 20% of the profits to their mother, Lakshmi. Mr. Mohan died in March, 2026. In the tax year 2026-27, the reconstituted firm paid ₹ 1 lakh (equivalent to 20% of the profits) to Lakshmi and claimed the amount as deduction from its income. Examine the correctness of the claim of the firm.</p>",
+    "solution_html": "<p>The issue raised in the problem is based on the concept of <strong>diversion of income by overriding title</strong>, which is well recognised in the income-tax law.</p>\n<p>In the instant case, the amount of ₹ 1 lakh, being 20% of profits of the firm, paid to Lakshmi gets diverted at source by the charge created in her favour as per the terms of the partnership deed. Such income does not reach the assessee-firm.</p>\n<p>Rather, such income stands diverted to the other person as such other person has a better title on such income than the title of the assessee. The firm might have received the said amount, but it so received for and on behalf of Lakshmi, who possesses the overriding title.</p>\n<p>Therefore, the amount of <strong>₹ 1 lakh paid to Lakshmi should be excluded from the income of the firm</strong>. The claim of the firm is correct. This view has been confirmed in <em>CIT vs. Nariman B. Bharucha &amp; Sons (1981) 130 ITR 863 (Bom)</em>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch1_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts)",
+    "chapter_name": [
+      "Basic Concepts",
+      "Definition of Person - HUF"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Anand was the Karta of HUF. He died leaving behind his major son Prem, his widow, his grandmother and brother’s wife. Can the HUF retain its status as such or the surviving persons would become co-owners?</p>",
+    "solution_html": "<p>In the case of <em>Gowli Buddanna v. CIT (1966) 60 ITR 293</em>, the Supreme Court has made it clear that there need not be more than one male member to form a HUF as a taxable entity under the Income-tax Act, 2025. The expression “Hindu Undivided Family” in the Act is used in the sense in which it is understood under the personal law of the Hindus.</p>\n<p>Under the Hindu system of law, a joint family may consist of a single male member and the widows of the deceased male members, and the Income-tax Act, 2025 does not mandate that it should consist of at least two male members.</p>\n<p>Therefore, the property of a joint Hindu family does not cease to belong to the family merely because the family is represented by a single co-parcener who possesses the right which an owner of property may possess.</p>\n<p>Accordingly, <strong>the HUF would retain its status as such</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch1_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts)",
+    "chapter_name": [
+      "Basic Concepts",
+      "Undisclosed Sources of Income",
+      "Section 106"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. C borrowed on Hundi, a sum of ₹ 25,000 by way of bearer cheque on 11.09.2026 and repaid the same with interest amounting to ₹ 30,000 by account payee cheque on 12.10.2026.</p>\n<p>The Assessing Officer (AO) wants to treat the amount borrowed as income during the tax year. Is the action of the Assessing Officer valid?</p>",
+    "solution_html": "<p><strong>Section 106</strong> provides that where any amount is borrowed on a hundi or any amount due thereon is repaid otherwise than by way of an account-payee cheque drawn on a bank, the amount so borrowed or repaid shall be deemed to be the income of the person borrowing or repaying the amount for the tax year in which the amount was so borrowed or repaid.</p>\n<p>In this case, Mr. C has borrowed ₹ 25,000 on Hundi by way of a <strong>bearer cheque</strong>. Therefore, it shall be deemed to be income of Mr. C for the <strong>tax year 2026-27</strong>.</p>\n<p>Since the repayment of the same along with interest was made by way of an account payee cheque, the repayment would not be hit by the provisions of section 106.</p>\n<p>Therefore, the action of the Assessing Officer treating the amount borrowed (₹ 25,000) as income during the tax year is <strong>valid in law</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch1_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts)",
+    "chapter_name": [
+      "Basic Concepts",
+      "Undisclosed Sources of Income",
+      "Section 105"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>The Assessing Officer found, during the course of assessment of a firm, that it had paid rent in respect of its business premises amounting to ₹ 60,000, which was not debited in the books of account for the year ending 31.3.2027. The firm did not explain the source for payment of rent. The Assessing Officer proposes to make an addition of ₹ 60,000 in the hands of the firm for the tax year 2026-27. The firm claims that even if the addition is made, the sum of ₹ 60,000 should be allowed as deduction while computing its business income since it has been expended for purposes of its business. Examine the claim of the firm.</p>",
+    "solution_html": "<p>The claim of the firm for deduction of the sum of ₹ 60,000 in computing its business income is <strong>not tenable</strong>.</p>\n<p>The action of the Assessing Officer in making the addition of ₹ 60,000, being the payment of rent not debited in the books of account (for which the firm failed to explain the source of payment), is correct in law since the same is an <strong>unexplained expenditure under section 105</strong>.</p>\n<p><strong>Section 105(2)</strong> states that irrespective of any other provision of this Act, such unexplained expenditure, which is deemed to be the income of the assessee, shall <strong>not be allowed as a deduction</strong> under the Act.</p>\n<p>Therefore, the claim of the firm is not tenable.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch1_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts) - Illustration 3",
+    "chapter_name": [
+      "Basic Concepts",
+      "Tax Rates",
+      "Surcharge and Marginal Relief"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>Compute the tax liability of Mr. Veer (aged 51) under the default tax regime, having total income of ₹ 1,01,00,000 for the Tax Year 2026-27. Assume that his total income comprises of salary income, income from house property and interest on fixed deposit.</p>",
+    "solution_html": "<p><strong>Computation of tax liability of Mr. Veer for the T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td colspan=\"2\"><strong>(A) Income tax (including surcharge) computed on total income of ₹ 1,01,00,000</strong></td>\n  </tr>\n  <tr>\n    <td>Upto ₹ 4,00,000 – Nil</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>₹ 4,00,001 – ₹ 8,00,000 @ 5%</td>\n    <td>20,000</td>\n  </tr>\n  <tr>\n    <td>₹ 8,00,001 – ₹ 12,00,000 @ 10%</td>\n    <td>40,000</td>\n  </tr>\n  <tr>\n    <td>₹ 12,00,001 – ₹ 16,00,000 @ 15%</td>\n    <td>60,000</td>\n  </tr>\n  <tr>\n    <td>₹ 16,00,001 – ₹ 20,00,000 @ 20%</td>\n    <td>80,000</td>\n  </tr>\n  <tr>\n    <td>₹ 20,00,001 – ₹ 24,00,000 @ 25%</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td>₹ 24,00,001 – ₹ 1,01,00,000 @ 30%</td>\n    <td>23,10,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total</strong></td>\n    <td><strong>26,10,000</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Surcharge @ 15%</td>\n    <td>3,91,500</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability without marginal relief</strong></td>\n    <td><strong>30,01,500</strong></td>\n  </tr>\n  <tr>\n    <td colspan=\"2\"><strong>(B) Income tax plus surcharge computed in (A) cannot exceed W<sub>n</sub> = U<sub>n</sub> + V<sub>n</sub></strong></td>\n  </tr>\n  <tr>\n    <td>U<sub>n</sub> = Income tax computed on total income of ₹ 1 crore (₹ 3,00,000 + ₹ 22,80,000)</td>\n    <td>25,80,000</td>\n  </tr>\n  <tr>\n    <td>Add: Surcharge @ 10%</td>\n    <td>2,58,000</td>\n  </tr>\n  <tr>\n    <td></td>\n    <td>28,38,000</td>\n  </tr>\n  <tr>\n    <td>V<sub>n</sub> = Total Income less ₹ 1 crore</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>W<sub>n</sub> = U<sub>n</sub> + V<sub>n</sub></strong></td>\n    <td><strong>29,38,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>(C) Tax liability: lower of (A) &amp; (B)</strong></td>\n    <td><strong>29,38,000</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Health and education cess @ 4%</td>\n    <td>1,17,520</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability (including cess)</strong></td>\n    <td><strong>30,55,520</strong></td>\n  </tr>\n  <tr>\n    <td><strong>(D) Marginal relief (A − B)</strong></td>\n    <td><strong>63,500</strong></td>\n  </tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch1_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts) - Illustration 5",
+    "chapter_name": [
+      "Basic Concepts",
+      "Tax Rates",
+      "Surcharge and Marginal Relief",
+      "Section 202"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>Compute the tax liability of Mr. Akhil (aged 65) in a most beneficial manner. He is having total income of ₹ 5,01,00,000 for the Tax Year 2026-27. Assume that his total income comprises of salary income, income from house property and interest on fixed deposit and is the same under both tax regimes.</p>",
+    "solution_html": "<p><strong>Computation of tax liability of Mr. Akhil under default tax regime for the T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td>Upto ₹ 4,00,000 – Nil</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>₹ 4,00,001 – ₹ 8,00,000 @ 5%</td>\n    <td>20,000</td>\n  </tr>\n  <tr>\n    <td>₹ 8,00,001 – ₹ 12,00,000 @ 10%</td>\n    <td>40,000</td>\n  </tr>\n  <tr>\n    <td>₹ 12,00,001 – ₹ 16,00,000 @ 15%</td>\n    <td>60,000</td>\n  </tr>\n  <tr>\n    <td>₹ 16,00,001 – ₹ 20,00,000 @ 20%</td>\n    <td>80,000</td>\n  </tr>\n  <tr>\n    <td>₹ 20,00,001 – ₹ 24,00,000 @ 25%</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td>₹ 24,00,001 – ₹ 5,01,00,000 @ 30%</td>\n    <td>1,43,10,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total</strong></td>\n    <td><strong>1,46,10,000</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Surcharge @ 25%</td>\n    <td>36,52,500</td>\n  </tr>\n  <tr>\n    <td></td>\n    <td>1,82,62,500</td>\n  </tr>\n  <tr>\n    <td>Add: Health and education cess @ 4%</td>\n    <td>7,30,500</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability</strong></td>\n    <td><strong>1,89,93,000</strong></td>\n  </tr>\n</table>\n<br>\n<p><strong>Computation of tax liability of Mr. Akhil under optional tax regime for the T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td colspan=\"2\"><strong>(A) Income-tax (including surcharge) computed on total income of ₹ 5,01,00,000</strong></td>\n  </tr>\n  <tr>\n    <td>Upto ₹ 3,00,000 – Nil</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>₹ 3,00,001 – ₹ 5,00,000 @ 5%</td>\n    <td>10,000</td>\n  </tr>\n  <tr>\n    <td>₹ 5,00,001 – ₹ 10,00,000 @ 20%</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td>₹ 10,00,001 – ₹ 5,01,00,000 @ 30%</td>\n    <td>1,47,30,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total</strong></td>\n    <td><strong>1,48,40,000</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Surcharge @ 37%</td>\n    <td>54,90,800</td>\n  </tr>\n  <tr>\n    <td></td>\n    <td>2,03,30,800</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\"><strong>(B) Income-tax plus surcharge computed in (A) cannot exceed W<sub>n</sub> = U<sub>n</sub> + V<sub>n</sub></strong></td>\n  </tr>\n  <tr>\n    <td>U<sub>n</sub> = Income-tax computed on total income of ₹ 5 crore (₹ 10,000 + ₹ 1,00,000 + ₹ 1,47,00,000)</td>\n    <td>1,48,10,000</td>\n  </tr>\n  <tr>\n    <td>Add: Surcharge @ 25%</td>\n    <td>37,02,500</td>\n  </tr>\n  <tr>\n    <td></td>\n    <td>1,85,12,500</td>\n  </tr>\n  <tr>\n    <td>V<sub>n</sub> = Total Income less ₹ 5 crore</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>W<sub>n</sub> = U<sub>n</sub> + V<sub>n</sub></strong></td>\n    <td><strong>1,86,12,500</strong></td>\n  </tr>\n  <tr>\n    <td><strong>(C) Tax liability: lower of (A) &amp; (B)</strong></td>\n    <td><strong>1,86,12,500</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Health and education cess @ 4%</td>\n    <td>7,44,500</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability (including cess)</strong></td>\n    <td><strong>1,93,57,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>(D) Marginal Relief (A − B)</strong></td>\n    <td><strong>17,18,300</strong></td>\n  </tr>\n</table>\n<p><strong>Conclusion:</strong> It is beneficial for Mr. Akhil to pay tax under the default tax regime under section 202, since his tax liability would be lower by <strong>₹ 3,64,000</strong> (₹ 1,93,57,000 − ₹ 1,89,93,000).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch1_ill7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts) - Illustration 7",
+    "chapter_name": [
+      "Basic Concepts",
+      "Tax Rates",
       "Corporate Taxation",
-      "Capital Gains",
-      "Income from Other Sources"
+      "Surcharge and Marginal Relief"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Compute the marginal relief available to Y Ltd., a domestic company, assuming that the total income of Y Ltd. for T.Y. 2026-27 is ₹ 10,01,00,000 and the total income does not include any income in the nature of capital gains. Assume that the company has not exercised option under section 200 or 201.</p>\n<p><em>Note – The gross receipts of Y Ltd. for the T.Y. 2024-25 is ₹ 410 crore.</em></p>",
+    "solution_html": "<p>Since the gross receipts of Y Ltd. for T.Y. 2024-25 exceed ₹ 400 crore, the applicable corporate tax rate for T.Y. 2026-27 is <strong>30%</strong>.</p>\n<p>The tax payable on total income of ₹ 10,01,00,000 of Y Ltd. computed @ 33.6% (including surcharge @ 12%) is <strong>₹ 3,36,33,600</strong>. However, the tax cannot exceed <strong>₹ 3,22,00,000</strong>, being W<sub>n</sub> i.e., U<sub>n</sub> + V<sub>n</sub>.</p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td>U<sub>n</sub> = Total amount payable as income-tax and surcharge on ₹ 10 crore @ 32.1% (30% + 7% surcharge)</td>\n    <td>3,21,00,000</td>\n  </tr>\n  <tr>\n    <td>V<sub>n</sub> = Total income (−) ₹ 10 crore</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>W<sub>n</sub> = U<sub>n</sub> + V<sub>n</sub></strong></td>\n    <td><strong>3,22,00,000</strong></td>\n  </tr>\n</table>\n<p><strong>Marginal relief</strong> = ₹ 3,36,33,600 − ₹ 3,22,00,000 = <strong>₹ 14,33,600</strong>.</p>\n<p>Therefore, the tax payable on ₹ 10,01,00,000 would be <strong>₹ 3,34,88,000</strong> (i.e., ₹ 3,22,00,000 plus health and education cess @ 4% of ₹ 12,88,000).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch1_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts) - Illustration 1",
+    "chapter_name": [
+      "Basic Concepts",
+      "Tax Rates",
+      "Optional Tax Regime"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. Arjun has a total income of ₹ 16,00,000 for T.Y. 2026-27, comprising of income from house property and interest on fixed deposits. Compute his tax liability for T.Y. 2026-27 assuming his age is –</p>\n<ol type=\"a\">\n  <li>52 years</li>\n  <li>64 years</li>\n  <li>83 years</li>\n</ol>\n<p>Assume that Mr. Arjun has exercised the option to shift out / opt out of the default tax regime.</p>",
+    "solution_html": "<p><strong>(a) Computation of Tax liability of Mr. Arjun (aged 52 years)</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td>First ₹ 2,50,000 – Nil</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>Next ₹ 2,50,001 – ₹ 5,00,000 @ 5% of ₹ 2,50,000</td>\n    <td>12,500</td>\n  </tr>\n  <tr>\n    <td>Next ₹ 5,00,001 – ₹ 10,00,000 @ 20% of ₹ 5,00,000</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td>Balance i.e., ₹ 16,00,000 minus ₹ 10,00,000 @ 30% of ₹ 6,00,000</td>\n    <td>1,80,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total</strong></td>\n    <td><strong>2,92,500</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Health and Education cess @ 4%</td>\n    <td>11,700</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability</strong></td>\n    <td><strong>3,04,200</strong></td>\n  </tr>\n</table>\n<br>\n<p><strong>(b) Computation of Tax liability of Mr. Arjun (aged 64 years)</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td>First ₹ 3,00,000 – Nil</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>Next ₹ 3,00,001 – ₹ 5,00,000 @ 5% of ₹ 2,00,000</td>\n    <td>10,000</td>\n  </tr>\n  <tr>\n    <td>Next ₹ 5,00,001 – ₹ 10,00,000 @ 20% of ₹ 5,00,000</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td>Balance i.e., ₹ 16,00,000 minus ₹ 10,00,000 @ 30% of ₹ 6,00,000</td>\n    <td>1,80,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total</strong></td>\n    <td><strong>2,90,000</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Health and Education cess @ 4%</td>\n    <td>11,600</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability</strong></td>\n    <td><strong>3,01,600</strong></td>\n  </tr>\n</table>\n<br>\n<p><strong>(c) Computation of Tax liability of Mr. Arjun (aged 83 years)</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td>First ₹ 5,00,000 – Nil</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>Next ₹ 5,00,001 – ₹ 10,00,000 @ 20% of ₹ 5,00,000</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td>Balance i.e., ₹ 16,00,000 minus ₹ 10,00,000 @ 30% of ₹ 6,00,000</td>\n    <td>1,80,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total</strong></td>\n    <td><strong>2,80,000</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Health and Education cess @ 4%</td>\n    <td>11,200</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability</strong></td>\n    <td><strong>2,91,200</strong></td>\n  </tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch1_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts) - Illustration 2",
+    "chapter_name": [
+      "Basic Concepts",
+      "Tax Rates",
+      "Surcharge and Marginal Relief",
+      "Optional Tax Regime"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Compute the tax liability of Mr. Arpit (aged 42), having total income of ₹ 51 lakhs for the Tax Year 2026-27. Assume that his total income comprises of salary income, income from house property and interest on fixed deposit. Assume that Mr. Arpit has exercised the option to shift out of section 202.</p>",
+    "solution_html": "<p><strong>Computation of tax liability of Mr. Arpit for the T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td colspan=\"2\"><strong>(A) Income tax (including surcharge) computed on total income of ₹ 51,00,000</strong></td>\n  </tr>\n  <tr>\n    <td>₹ 2,50,000 – ₹ 5,00,000 @ 5%</td>\n    <td>12,500</td>\n  </tr>\n  <tr>\n    <td>₹ 5,00,001 – ₹ 10,00,000 @ 20%</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td>₹ 10,00,001 – ₹ 51,00,000 @ 30%</td>\n    <td>12,30,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total</strong></td>\n    <td><strong>13,42,500</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Surcharge @ 10%</td>\n    <td>1,34,250</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability without marginal relief</strong></td>\n    <td><strong>14,76,750</strong></td>\n  </tr>\n  <tr>\n    <td colspan=\"2\"><strong>(B) Income tax plus surcharge computed in (A) cannot exceed W<sub>n</sub> = U<sub>n</sub> + V<sub>n</sub></strong></td>\n  </tr>\n  <tr>\n    <td>U<sub>n</sub> = Income tax computed on total income of ₹ 50 lakhs (₹ 12,500 + ₹ 1,00,000 + ₹ 12,00,000)</td>\n    <td>13,12,500</td>\n  </tr>\n  <tr>\n    <td>V<sub>n</sub> = Total Income less ₹ 50 lakhs</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>W<sub>n</sub> = U<sub>n</sub> + V<sub>n</sub></strong></td>\n    <td><strong>14,12,500</strong></td>\n  </tr>\n  <tr>\n    <td><strong>(C) Tax liability: lower of (A) and (B)</strong></td>\n    <td><strong>14,12,500</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Health and education cess @ 4%</td>\n    <td>56,500</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability (including cess)</strong></td>\n    <td><strong>14,69,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>(D) Marginal Relief (A − B)</strong></td>\n    <td><strong>64,250</strong></td>\n  </tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch1_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts) - Illustration 4",
+    "chapter_name": [
+      "Basic Concepts",
+      "Tax Rates",
+      "Surcharge and Marginal Relief",
+      "Optional Tax Regime"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Compute the tax liability of Mr. Varun (aged 58), having total income of ₹ 2,01,00,000 for the Tax Year 2026-27. Assume that his total income comprises of salary income, income from house property and interest on fixed deposit. Assume that Mr. Varun has exercised the option to shift out of section 202(1).</p>",
+    "solution_html": "<p><strong>Computation of tax liability of Mr. Varun for the T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td colspan=\"2\"><strong>(A) Income-tax (including surcharge) computed on total income of ₹ 2,01,00,000</strong></td>\n  </tr>\n  <tr>\n    <td>₹ 2,50,000 – ₹ 5,00,000 @ 5%</td>\n    <td>12,500</td>\n  </tr>\n  <tr>\n    <td>₹ 5,00,001 – ₹ 10,00,000 @ 20%</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td>₹ 10,00,001 – ₹ 2,01,00,000 @ 30%</td>\n    <td>57,30,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total</strong></td>\n    <td><strong>58,42,500</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Surcharge @ 25%</td>\n    <td>14,60,625</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability without marginal relief</strong></td>\n    <td><strong>73,03,125</strong></td>\n  </tr>\n  <tr>\n    <td colspan=\"2\"><strong>(B) Income-tax plus surcharge computed in (A) cannot exceed W<sub>n</sub> = U<sub>n</sub> + V<sub>n</sub></strong></td>\n  </tr>\n  <tr>\n    <td>U<sub>n</sub> = Income-tax computed on total income of ₹ 2 crore (₹ 12,500 + ₹ 1,00,000 + ₹ 57,00,000)</td>\n    <td>58,12,500</td>\n  </tr>\n  <tr>\n    <td>Add: Surcharge @ 15%</td>\n    <td>8,71,875</td>\n  </tr>\n  <tr>\n    <td></td>\n    <td>66,84,375</td>\n  </tr>\n  <tr>\n    <td>V<sub>n</sub> = Total Income less ₹ 2 crore</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>W<sub>n</sub> = U<sub>n</sub> + V<sub>n</sub></strong></td>\n    <td><strong>67,84,375</strong></td>\n  </tr>\n  <tr>\n    <td><strong>(C) Tax liability (A) or (B), whichever is lower</strong></td>\n    <td><strong>67,84,375</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Health and education cess @ 4%</td>\n    <td>2,71,375</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability (including cess)</strong></td>\n    <td><strong>70,55,750</strong></td>\n  </tr>\n  <tr>\n    <td><strong>(D) Marginal relief (A − B)</strong></td>\n    <td><strong>5,18,750</strong></td>\n  </tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch1_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts) - Illustration 6",
+    "chapter_name": [
+      "Basic Concepts",
+      "Tax Rates",
+      "Corporate Taxation",
+      "Surcharge and Marginal Relief"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Compute the marginal relief available to X Ltd., a domestic company, assuming that the total income of X Ltd. is ₹ 1,01,00,000 for T.Y. 2026-27 and the total income does not include any income in the nature of capital gains. Assume that the company has not exercised option under section 200 or 201.</p>\n<p><em>Note – The gross receipts of X Ltd. for the T.Y. 2024-25 is ₹ 402 crore.</em></p>",
+    "solution_html": "<p>Since the gross receipts of X Ltd. for T.Y. 2024-25 exceed ₹ 400 crore, the applicable corporate tax rate for T.Y. 2026-27 is <strong>30%</strong>.</p>\n<p>The tax payable on total income of ₹ 1,01,00,000 of X Ltd. computed @ 32.1% (including surcharge @ 7%) is <strong>₹ 32,42,100</strong>. However, the tax cannot exceed <strong>₹ 31,00,000</strong>, being W<sub>n</sub> i.e., U<sub>n</sub> + V<sub>n</sub>.</p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td>U<sub>n</sub> = Total amount payable as income-tax on ₹ 1 crore @ 30%</td>\n    <td>30,00,000</td>\n  </tr>\n  <tr>\n    <td>V<sub>n</sub> = Total income (−) ₹ 1 crore</td>\n    <td>1,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>W<sub>n</sub> = U<sub>n</sub> + V<sub>n</sub></strong></td>\n    <td><strong>31,00,000</strong></td>\n  </tr>\n</table>\n<p><strong>Marginal relief</strong> = ₹ 32,42,100 − ₹ 31,00,000 = <strong>₹ 1,42,100</strong>.</p>\n<p>Therefore, the tax payable on ₹ 1,01,00,000 would be <strong>₹ 32,24,000</strong> (₹ 31,00,000 plus health and education cess @ 4% of ₹ 1,24,000).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch1_ill8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts) - Illustration 8",
+    "chapter_name": [
+      "Basic Concepts",
+      "Rebate under Section 156",
+      "Section 202"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mr. Mahesh aged 32 years and a resident in India, has a total income of ₹ 10,50,000, comprising his salary income and interest on bank fixed deposit. Compute his tax liability for T.Y. 2026-27 under default tax regime under section 202.</p>",
+    "solution_html": "<p><strong>Computation of tax liability of Mr. Mahesh for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td>Tax on total income of ₹ 10,50,000:<br>Tax @ 10% of ₹ 2,50,000 plus ₹ 20,000</td>\n    <td>45,000</td>\n  </tr>\n  <tr>\n    <td>Less: Rebate u/s 156 (Lower of tax payable or ₹ 60,000)</td>\n    <td>45,000</td>\n  </tr>\n  <tr>\n    <td><strong>Tax Liability</strong></td>\n    <td><strong>Nil</strong></td>\n  </tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch1_ill9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts) - Illustration 9",
+    "chapter_name": [
+      "Basic Concepts",
+      "Rebate under Section 156",
+      "Marginal Relief",
+      "Section 202"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Mr. Nitin aged 42 years and a resident in India, has a total income of ₹ 12,15,000, comprising his salary income and interest on bank fixed deposit. Compute his tax liability for T.Y. 2026-27 under default tax regime under section 202.</p>",
+    "solution_html": "<p><strong>Computation of tax liability of Mr. Nitin for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td>Step 1: Total Income of ₹ 12,15,000 − ₹ 12,00,000 (A)</td>\n    <td>15,000</td>\n  </tr>\n  <tr>\n    <td>Step 2: Tax on total income of ₹ 12,15,000<br>Tax @ 15% of ₹ 15,000 + ₹ 60,000 (B)</td>\n    <td>62,250</td>\n  </tr>\n  <tr>\n    <td>Step 3: Since B &gt; A, rebate u/s 156 would be B − A (₹ 62,250 − ₹ 15,000)</td>\n    <td>47,250</td>\n  </tr>\n  <tr>\n    <td><strong>Tax after rebate</strong></td>\n    <td><strong>15,000</strong></td>\n  </tr>\n  <tr>\n    <td>Add: HEC @ 4%</td>\n    <td>600</td>\n  </tr>\n  <tr>\n    <td><strong>Tax Liability</strong></td>\n    <td><strong>15,600</strong></td>\n  </tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch1_ill10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 1 (Basic Concepts) - Illustration 10",
+    "chapter_name": [
+      "Basic Concepts",
+      "Rebate under Section 156",
+      "Optional Tax Regime"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. Manish, aged 47 years and a resident in India, has a total income of ₹ 4,15,000, comprising his salary income and interest on bank fixed deposit. Compute his tax liability for T.Y. 2026-27 if he exercises the option to shift out of the default tax regime.</p>",
+    "solution_html": "<p><strong>Computation of tax liability of Mr. Manish for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in (₹)</th>\n  </tr>\n  <tr>\n    <td>Tax on total income of ₹ 4,15,000:<br>Tax @ 5% of ₹ 1,65,000</td>\n    <td>8,250</td>\n  </tr>\n  <tr>\n    <td>Less: Rebate u/s 156 (Lower of tax payable or ₹ 12,500)</td>\n    <td>8,250</td>\n  </tr>\n  <tr>\n    <td><strong>Tax Liability</strong></td>\n    <td><strong>Nil</strong></td>\n  </tr>\n</table>\n<p><em>Note: Rebate under section 156 is allowed from income-tax computed before adding Health and Education cess on income-tax.</em></p>"
+  },
+  {
+    "question_id": "dt_may27_ch2_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 2 (Incomes which do not form part of Total Income) - Illustration 1",
+    "chapter_name": [
+      "Incomes which do not form part of Total Income",
+      "Agricultural Income",
+      "Composite Income"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Mr. Amar grows sugarcane and uses the same for the purpose of manufacturing sugar in his factory. 40% of sugarcane produce is sold for ₹ 12 lakhs, and the cost of cultivation of such sugarcane is ₹ 6 lakhs. The cost of cultivation of the balance sugarcane (60%) is ₹ 15 lakhs and the market value of the same is ₹ 25 lakhs. After incurring ₹ 1.5 lakhs in the manufacturing process on the balance sugarcane, the sugar was sold for ₹ 30 lakhs. Compute Amar’s business income and agricultural income.</p>",
+    "solution_html": "<p><strong>Computation of Business Income and Agricultural Income of Mr. Amar</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Business Income (₹)</th>\n    <th>Agricultural Income (₹)</th>\n  </tr>\n  <tr>\n    <td colspan=\"3\"><strong>Sale of Sugar (60% sugarcane)</strong></td>\n  </tr>\n  <tr>\n    <td>Sale proceeds of sugar</td>\n    <td>30,00,000</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>Less: Market value of sugarcane (60%)</td>\n    <td>(25,00,000)</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>Less: Manufacturing expenses</td>\n    <td>(1,50,000)</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td><strong>Business Income</strong></td>\n    <td><strong>3,50,000</strong></td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>Market value of sugarcane (60%)</td>\n    <td>-</td>\n    <td>25,00,000</td>\n  </tr>\n  <tr>\n    <td>Less: Cost of cultivation</td>\n    <td>-</td>\n    <td>(15,00,000)</td>\n  </tr>\n  <tr>\n    <td>Agricultural income from 60% sugarcane</td>\n    <td>-</td>\n    <td>10,00,000</td>\n  </tr>\n  <tr>\n    <td colspan=\"3\"><strong>Sale of Sugarcane (40% sugarcane)</strong></td>\n  </tr>\n  <tr>\n    <td>Sale proceeds of sugarcane (40%)</td>\n    <td>-</td>\n    <td>12,00,000</td>\n  </tr>\n  <tr>\n    <td>Less: Cost of cultivation</td>\n    <td>-</td>\n    <td>(6,00,000)</td>\n  </tr>\n  <tr>\n    <td>Agricultural income from 40% sugarcane</td>\n    <td>-</td>\n    <td>6,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total Income</strong></td>\n    <td><strong>3,50,000</strong></td>\n    <td><strong>16,00,000</strong></td>\n  </tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch2_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 2 (Incomes which do not form part of Total Income) - Illustration 2",
+    "chapter_name": [
+      "Incomes which do not form part of Total Income",
+      "Agricultural Income",
+      "Rule 271"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mr. Nilesh manufactures latex from the rubber plants grown by him in India. These are then sold in the market for ₹ 36 lakhs. The cost of growing rubber plants is ₹ 16 lakhs and that of manufacturing latex is ₹ 12 lakhs. Compute his total income.</p>",
+    "solution_html": "<p>The total income of Mr. Nilesh comprises of agricultural income and business income as per <strong>Rule 271</strong> (income from manufacture of rubber in India is apportioned as 65% agricultural income and 35% business income).</p>\n<p>Total profits from the sale of latex = ₹ 36 lakhs − ₹ 16 lakhs − ₹ 12 lakhs = <strong>₹ 8 lakhs</strong>.</p>\n<ul>\n  <li><strong>Agricultural income</strong> (exempt under Schedule II, Table: Sl. No. 1) = 65% of ₹ 8 lakhs = <strong>₹ 5.20 lakhs</strong></li>\n  <li><strong>Business income</strong> (taxable) = 35% of ₹ 8 lakhs = <strong>₹ 2.80 lakhs</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch2_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 2 (Incomes which do not form part of Total Income) - Illustration 3",
+    "chapter_name": [
+      "Incomes which do not form part of Total Income",
+      "Agricultural Income",
+      "Section 2(5)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Ankur, the owner of a land situated in Kerala used for growing thereon different types of fruits, paddy, vegetables and flowers, received from Yahoo Movies Ltd., Chennai, ₹ 5 lakhs as rent towards the use of this land for shooting of a film. The amount so received was accounted by him in the books as revenue derived from land and claimed to be exempt under Schedule II, Table: Sl. No. 1. He now wants to confirm from you whether the amount has been correctly treated by him as agricultural income.</p>",
+    "solution_html": "<p>The income received by Mr. Ankur from a filmmaker for allowing them to shoot a film in the agricultural land owned by him is <strong>not in the nature of agricultural income</strong> because it was neither received by him against the sale of agricultural produce obtained nor for carrying out the normal agricultural operations on the land. The amount paid was only for shooting of a film on such land.</p>\n<p>To claim exemption in respect of agricultural income under Schedule II, Table: Sl. No. 1, the conditions contained in <strong>section 2(5)(a) to (d)</strong> have to be first complied with / fulfilled by the assessee.</p>\n<p>The Madras High Court in <em>B. Nagi Reddi v. CIT (2002) 258 ITR 719</em>, following the judgment of the Apex Court in <em>CIT v. Raja Benoy Kumar Sahas Roy (1957) 32 ITR 466</em>, has held, on identical facts, that income derived for allowing a shooting of film in agricultural land cannot be treated as agricultural income, as it has no nexus with the land, except that it was carried out on agricultural land.</p>\n<p>Therefore, the amount of <strong>₹ 5 lakhs is not exempt</strong> as agricultural income and is chargeable to tax.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch2_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 2 (Incomes which do not form part of Total Income) - Illustration 4",
+    "chapter_name": [
+      "Incomes which do not form part of Total Income",
+      "Partial Integration of Agricultural Income",
+      "Section 202"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Mr. X, a resident, has provided the following particulars of his income for the tax year 2026-27:</p>\n<ol type=\"i\">\n  <li>Income from salary (computed): ₹ 11,50,000</li>\n  <li>Income from house property (computed): ₹ 3,80,000</li>\n  <li>Agricultural income from a land in Assam: ₹ 4,50,000</li>\n  <li>Expenses incurred for earning agricultural income: ₹ 1,60,000</li>\n</ol>\n<p>Compute his tax liability for tax year 2026-27 under both default tax regime and normal provisions of the Act, assuming his age is:</p>\n<ol type=\"a\">\n  <li>40 years</li>\n  <li>75 years</li>\n</ol>",
+    "solution_html": "<p><strong>(a) Computation of tax liability (age 40 years)</strong></p>\n<p>Mr. X satisfies both conditions for partial integration: (1) Net agricultural income (₹ 4,50,000 − ₹ 1,60,000 = ₹ 2,90,000) exceeds ₹ 5,000 p.a., and (2) Non-agricultural income (₹ 15,30,000) exceeds the basic exemption limit under both regimes.</p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Default Regime u/s 202(1) (₹)</th>\n    <th>Normal Provisions (₹)</th>\n  </tr>\n  <tr>\n    <td>Income from salary</td>\n    <td>11,50,000</td>\n    <td>11,50,000</td>\n  </tr>\n  <tr>\n    <td>Income from house property</td>\n    <td>3,80,000</td>\n    <td>3,80,000</td>\n  </tr>\n  <tr>\n    <td>Net agricultural income (₹ 2,90,000) – Exempt u/s Schedule II, Table: Sl. No. 1</td>\n    <td>-</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td><strong>Total Income</strong></td>\n    <td><strong>15,30,000</strong></td>\n    <td><strong>15,30,000</strong></td>\n  </tr>\n  <tr>\n    <td>X<sub>n</sub>: Tax on Aggregate Income (₹ 15,30,000 + ₹ 2,90,000 = ₹ 18,20,000)</td>\n    <td>1,64,000</td>\n    <td>3,58,500</td>\n  </tr>\n  <tr>\n    <td>Y<sub>n</sub>: Tax on (Net agri income ₹ 2,90,000 + Basic Exemption Limit)</td>\n    <td>14,500<br><em>(on ₹ 6,90,000)</em></td>\n    <td>20,500<br><em>(on ₹ 5,40,000)</em></td>\n  </tr>\n  <tr>\n    <td><strong>Income-tax (Z<sub>n</sub> = X<sub>n</sub> − Y<sub>n</sub>)</strong></td>\n    <td><strong>1,49,500</strong></td>\n    <td><strong>3,38,000</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Health and Education Cess @ 4%</td>\n    <td>5,980</td>\n    <td>13,520</td>\n  </tr>\n  <tr>\n    <td><strong>Tax Liability</strong></td>\n    <td><strong>1,55,480</strong></td>\n    <td><strong>3,51,520</strong></td>\n  </tr>\n</table>\n<br>\n<p><strong>(b) Computation of tax liability (age 75 years)</strong></p>\n<ul>\n  <li><strong>Under default tax regime u/s 202:</strong> Tax liability remains the same regardless of age, i.e., <strong>₹ 1,55,480</strong>.</li>\n  <li><strong>Under normal provisions of the Act (Senior citizen, basic exemption limit ₹ 3,00,000):</strong></li>\n</ul>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount (₹)</th>\n  </tr>\n  <tr>\n    <td>X<sub>n</sub>: Tax on Aggregate Income of ₹ 18,20,000 (5% of ₹ 2,00,000 + 20% of ₹ 5,00,000 + 30% of ₹ 8,20,000)</td>\n    <td>3,56,000</td>\n  </tr>\n  <tr>\n    <td>Y<sub>n</sub>: Tax on ₹ 5,90,000 (₹ 2,90,000 + ₹ 3,00,000) (5% of ₹ 2,00,000 + 20% of ₹ 90,000)</td>\n    <td>28,000</td>\n  </tr>\n  <tr>\n    <td><strong>Income-tax (Z<sub>n</sub> = X<sub>n</sub> − Y<sub>n</sub>)</strong></td>\n    <td><strong>3,28,000</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Health and Education Cess @ 4%</td>\n    <td>13,120</td>\n  </tr>\n  <tr>\n    <td><strong>Tax Liability</strong></td>\n    <td><strong>3,41,120</strong></td>\n  </tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch2_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 2 (Incomes which do not form part of Total Income) - Illustration 5",
+    "chapter_name": [
+      "Incomes which do not form part of Total Income",
+      "Disaster Compensation",
+      "Schedule III"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>An amount of ₹ 5 lakhs was paid on 17.3.2027 to the parents of Amit by the Government of Chhattisgarh as compensation to the aggrieved family, whose only son Amit lost his life in Maoist local bus bomb blast in Dantewada.</p>\n<p>Examine with reasons, whether the amount of compensation received is chargeable to tax in T.Y. 2026-27.</p>",
+    "solution_html": "<p>As per Note 1 to Schedule III, the meaning of “disaster” shall be derived from the Disaster Management Act, 2005, which defines disaster to mean a catastrophe, mishap, calamity or grave occurrence in any area, arising from natural or manmade causes, or by accident or negligence. It should have the effect of causing substantial loss of life or human suffering or damage to, and destruction of property, or damage to, or degradation of environment, and should be of such a nature or magnitude to be beyond the coping capacity of the community of the affected area.</p>\n<p>If, for this reason, any compensation is paid by the Central Government or by a State Government or by a local authority, then the same will be exempt from tax.</p>\n<p>Accordingly, the amount of <strong>₹ 5 lakhs</strong> received by the parents of deceased Amit from the Government of Chhattisgarh for the disaster because of the Dantewada bus bomb blast is <strong>exempt under Schedule III, Table: Sl. No. 3</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch2_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 2 (Incomes which do not form part of Total Income)",
+    "chapter_name": [
+      "Incomes which do not form part of Total Income",
+      "Agricultural Income",
+      "Schedule III"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Examine with reasons, based on the provisions of the Act, as to chargeability of the following receipts to tax in the tax year 2026-27:</p>\n<ol type=\"i\">\n  <li>Rent of ₹ 60,000 charged from tenants occupying houses constructed on the land situated in India and used for agricultural purposes. The tenants, working in the nearby industrial area, occupy these houses for their own residential purposes.</li>\n  <li>Income of ₹ 75,000 derived by Anand Nursery from the sale of seedlings grown without carrying out all the basic operations on land.</li>\n  <li>Mr. Gaitonde, born and brought up in the State of Sikkim, had a net profit of ₹ 2,25,000 from the business located in Sikkim and interest of ₹ 55,000 on the securities/bonds issued by the Government of Rajasthan.</li>\n</ol>",
+    "solution_html": "<p><strong>(i)</strong> As per Schedule II, Table: Sl. No. 1, agricultural income is exempt from tax. The meaning and scope of agricultural income is defined in section 2(5). According to section 2(5), any income derived from any building from the use of such building for any purpose (including letting for residential purposes or for the purpose of any business or profession) other than agriculture shall not be agricultural income.</p>\n<p>Therefore, the rent of ₹ 60,000 from letting out of houses constructed on agricultural land for residential purposes of industrial workers shall <strong>not be treated as agricultural income</strong> by virtue of section 2(5). Hence, such income would be <strong>chargeable to tax</strong>.</p>\n<br>\n<p><strong>(ii)</strong> Section 2(5)(d) provides that the income derived from saplings or seedlings grown in a nursery shall be deemed to be agricultural income. Accordingly, the income of ₹ 75,000 derived by Anand Nursery from the sale of seedlings grown without carrying out all the basic operations on land shall be treated as <strong>agricultural income</strong> and <strong>exempt from tax</strong> under Schedule II, Table: Sl. No. 1.</p>\n<br>\n<p><strong>(iii)</strong> Schedule III, Table: Sl. No. 20 exempts the income which accrues or arises to a Sikkimese individual from any source in the State of Sikkim and the income by way of dividend or interest on securities. Therefore, the income of Mr. Gaitonde from a business located in Sikkim (₹ 2,25,000) and interest income on the securities/bonds of Government of Rajasthan (₹ 55,000) shall <strong>not be subject to tax</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch2_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 2 (Incomes which do not form part of Total Income)",
+    "chapter_name": [
+      "Incomes which do not form part of Total Income",
+      "Agricultural Income",
+      "Rule 271"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mr. Akash, a resident Indian, earns income of ₹ 22 lakhs from sale of rubber manufactured from latex obtained from rubber plants grown by him in India and ₹ 30 lakhs from sale of rubber manufactured from latex obtained from rubber plants grown by him in Malaysia during the T.Y. 2026-27. What would be his business income, assuming he has no other business?</p>",
+    "solution_html": "<p>Since Mr. Akash is a resident, his global income would be taxable in India.</p>\n<ul>\n  <li>Income of ₹ 30 lakhs from sale of rubber manufactured from latex obtained from rubber plants grown by him in <strong>Malaysia</strong> would be his <strong>business income</strong> in full, since it is from rubber plants grown outside India.</li>\n  <li>For rubber manufactured from latex obtained from rubber plants grown in <strong>India</strong> (₹ 22 lakhs), <strong>35%</strong> would be taxable as business income and the balance 65% would be exempt as agricultural income.</li>\n</ul>\n<p><strong>Business income</strong> = 35% of ₹ 22 lakhs + ₹ 30 lakhs = ₹ 7.70 lakhs + ₹ 30 lakhs = <strong>₹ 37.70 lakhs</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch2_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 2 (Incomes which do not form part of Total Income)",
+    "chapter_name": [
+      "Incomes which do not form part of Total Income",
+      "Agricultural Income",
+      "Rule 271"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Mr. Ram, a resident Indian, earns income of ₹ 15 lakhs from sale of coffee grown and cured in India during the T.Y. 2026-27. His friend, Mr. Shyam, a resident Indian, earns income of ₹ 25 lakhs from sale of coffee grown, cured, roasted and grounded by him in India during the T.Y. 2026-27. What would be the business income chargeable to tax in India of Mr. Ram and Mr. Shyam?</p>",
+    "solution_html": "<p>Under Rule 271:</p>\n<ul>\n  <li>In case of income derived from the sale of coffee <strong>grown and cured</strong> by the seller in India, <strong>25%</strong> of such income is taxable as business income (balance 75% is exempt agricultural income).</li>\n  <li>In case of income derived from the sale of coffee <strong>grown, cured, roasted and grounded</strong> by the seller in India, <strong>40%</strong> of such income is taxable as business income (balance 60% is exempt agricultural income).</li>\n</ul>\n<p>Accordingly:</p>\n<ul>\n  <li><strong>Business income of Mr. Ram</strong> = 25% of ₹ 15 lakhs = <strong>₹ 3.75 lakhs</strong></li>\n  <li><strong>Business income of Mr. Shyam</strong> = 40% of ₹ 25 lakhs = <strong>₹ 10.00 lakhs</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 1",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Employer Contribution to Pension Scheme",
+      "Section 29(1)(b)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>X Ltd. contributes 20% of basic salary for each employee under a pension scheme referred to in section 124. Dearness Allowance is 40% of basic salary and it forms part of pay of the employees.</p>\n<p>Compute the amount of deduction allowable under section 29(1)(b), if the basic salary of the employees aggregate to ₹ 10 lakhs.</p>",
+    "solution_html": "<p><strong>Computation of deduction u/s 29(1)(b)</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount (₹)</th>\n  </tr>\n  <tr>\n    <td>Basic Salary</td>\n    <td>10,00,000</td>\n  </tr>\n  <tr>\n    <td>Dearness Allowance @ 40% of basic salary (DA forms part of pay)</td>\n    <td>4,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Salary for the purpose of section 29(1)(b) (Basic Salary + DA)</strong></td>\n    <td><strong>14,00,000</strong></td>\n  </tr>\n  <tr>\n    <td>Actual contribution (20% of basic salary, i.e., 20% of ₹ 10 lakhs)</td>\n    <td>2,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Permissible deduction under section 29(1)(b)</strong> [14% of (basic salary + dearness pay) = 14% of ₹ 14,00,000]</td>\n    <td><strong>1,96,000</strong></td>\n  </tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 2",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Depreciation",
+      "Section 33"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>XYZ (P) Ltd., engaged in manufacturing business since 2016, furnishes the following particulars:</p>\n<table border=\"1\">\n  <tr>\n    <th>Sl. No.</th>\n    <th>Particulars</th>\n    <th>Amount (₹)</th>\n  </tr>\n  <tr>\n    <td>(1)</td>\n    <td>Opening WDV of plant and machinery as on 1.4.2026</td>\n    <td>30,00,000</td>\n  </tr>\n  <tr>\n    <td>(2)</td>\n    <td>New plant and machinery purchased and put to use on 08.06.2026</td>\n    <td>20,00,000</td>\n  </tr>\n  <tr>\n    <td>(3)</td>\n    <td>New plant and machinery acquired and put to use on 15.12.2026</td>\n    <td>8,00,000</td>\n  </tr>\n  <tr>\n    <td>(4)</td>\n    <td>Computer acquired and installed in the office premises on 2.1.2027</td>\n    <td>3,00,000</td>\n  </tr>\n</table>\n<p>Compute the amount of depreciation and additional depreciation as per the Income-tax Act, 2025 for the T.Y. 2026-27. Assume that all the assets were purchased by way of account payee cheque and that the company does not opt for section 200.</p>",
+    "solution_html": "<p><strong>Computation of depreciation and additional depreciation for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Plant &amp; Machinery (15%) (₹)</th>\n    <th>Computer (40%) (₹)</th>\n  </tr>\n  <tr>\n    <td><strong>Normal depreciation:</strong></td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>• @ 15% on ₹ 50,00,000 (₹ 30,00,000 opening WDV + ₹ 20,00,000 put to use ≥ 180 days)</td>\n    <td>7,50,000</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>• @ 7.5% (50% of 15%, put to use &lt; 180 days) on ₹ 8,00,000</td>\n    <td>60,000</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>• @ 20% (50% of 40%, put to use &lt; 180 days) on ₹ 3,00,000</td>\n    <td>-</td>\n    <td>60,000</td>\n  </tr>\n  <tr>\n    <td><strong>Additional depreciation u/s 33(8):</strong></td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>• @ 20% on ₹ 20,00,000 (new P&amp;M put to use ≥ 180 days)</td>\n    <td>4,00,000</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>• @ 10% (50% of 20%, put to use &lt; 180 days) on ₹ 8,00,000</td>\n    <td>80,000</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td><strong>Total depreciation</strong></td>\n    <td><strong>12,90,000</strong></td>\n    <td><strong>60,000</strong></td>\n  </tr>\n</table>\n<p><strong>Notes:</strong></p>\n<ol>\n  <li>As per section 33(4) and 33(9)(b), assets acquired during the tax year and put to use for less than 180 days are restricted to 50% of normal and additional depreciation. Balance 50% additional depreciation (₹ 80,000) on the ₹ 8,00,000 P&amp;M is allowable in T.Y. 2027-28.</li>\n  <li>Under section 33(8), additional depreciation is not allowable on computers installed in office premises.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 3",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Depreciation",
+      "Section 33"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>A newly qualified Chartered Accountant, Mr. Dhaval, commenced practice and has acquired the following assets in his office during T.Y. 2026-27 at the cost shown against each item. Calculate the amount of depreciation that can be claimed from his professional income for T.Y. 2026-27. Assume that all the assets were purchased by way of account payee cheque.</p>\n<table border=\"1\">\n  <tr>\n    <th>Sl. No.</th>\n    <th>Description</th>\n    <th>Date of acquisition</th>\n    <th>Date when put to use</th>\n    <th>Amount (₹)</th>\n  </tr>\n  <tr><td>1.</td><td>Computer including computer software</td><td>27 Sept., 26</td><td>1 Oct., 26</td><td>35,000</td></tr>\n  <tr><td>2.</td><td>Computer UPS</td><td>2 Oct., 26</td><td>8 Oct., 26</td><td>8,500</td></tr>\n  <tr><td>3.</td><td>Computer printer</td><td>1 Oct., 26</td><td>1 Oct., 26</td><td>12,500</td></tr>\n  <tr><td>4.</td><td>Books (of which annual publications are ₹ 12,000)</td><td>1 Apr., 26</td><td>1 Apr., 26</td><td>13,000</td></tr>\n  <tr><td>5.</td><td>Office furniture (Acquired from a practising C.A.)</td><td>1 Apr., 26</td><td>1 Apr., 26</td><td>3,00,000</td></tr>\n  <tr><td>6.</td><td>Laptop</td><td>26 Sep., 26</td><td>8 Oct., 26</td><td>43,000</td></tr>\n</table>",
+    "solution_html": "<p><strong>Computation of depreciation allowable for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Block of Assets</th>\n    <th>Rate</th>\n    <th>Depreciation (₹)</th>\n  </tr>\n  <tr>\n    <td><strong>Block 1: Furniture</strong> (put to use ≥ 180 days: ₹ 3,00,000 @ 10%)</td>\n    <td>10%</td>\n    <td>30,000</td>\n  </tr>\n  <tr>\n    <td><strong>Block 2: Plant</strong><br>• Computer incl. software (≥ 180 days): ₹ 35,000 @ 40% = ₹ 14,000<br>• Computer UPS (&lt; 180 days): ₹ 8,500 @ 20% = ₹ 1,700<br>• Computer Printer (≥ 180 days): ₹ 12,500 @ 40% = ₹ 5,000<br>• Laptop (&lt; 180 days): ₹ 43,000 @ 20% = ₹ 8,600<br>• Books (annual &amp; others, ≥ 180 days): ₹ 13,000 @ 40% = ₹ 5,200</td>\n    <td>40%</td>\n    <td>34,500</td>\n  </tr>\n  <tr>\n    <td><strong>Total depreciation allowable</strong></td>\n    <td></td>\n    <td><strong>64,500</strong></td>\n  </tr>\n</table>\n<p><em>Note:</em> Assets acquired during the tax year and put to use for less than 180 days (i.e., Computer UPS and Laptop put to use on 8 Oct., 2026) are restricted to 50% of the prescribed rate.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 4",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Depreciation in Amalgamation",
+      "Section 33(5)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Sai Ltd. has a block of assets carrying 15% rate of depreciation, whose WDV as on 1.4.2026 was ₹ 40 lakhs. It purchased another asset (second-hand plant and machinery) of the same block on 01.11.2026 for ₹ 14.40 lakhs and put to use on the same day. Sai Ltd. was amalgamated with Shirdi Ltd. with effect from 01.01.2027.</p>\n<p>You are required to compute the depreciation allowable to Sai Ltd. &amp; Shirdi Ltd. for the tax year 2026-27 assuming that the assets were transferred to Shirdi Ltd. at ₹ 60 lakhs. Also assume that the plant and machinery were purchased by way of account payee cheque.</p>",
+    "solution_html": "<p><strong>Computation of depreciation allowable to Sai Ltd. &amp; Shirdi Ltd. for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount (₹)</th>\n  </tr>\n  <tr>\n    <td>Opening WDV as on 1.4.2026</td>\n    <td>40,00,000</td>\n  </tr>\n  <tr>\n    <td>Addition during T.Y. 2026-27 (used for less than 180 days)</td>\n    <td>14,40,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total</strong></td>\n    <td><strong>54,40,000</strong></td>\n  </tr>\n  <tr>\n    <td>Depreciation on ₹ 40,00,000 @ 15%</td>\n    <td>6,00,000</td>\n  </tr>\n  <tr>\n    <td>Depreciation on ₹ 14,40,000 @ 7.5%</td>\n    <td>1,08,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total depreciation for T.Y. 2026-27</strong></td>\n    <td><strong>7,08,000</strong></td>\n  </tr>\n</table>\n<p><strong>Apportionment between two companies (pro-rata on number of days u/s 33(5)):</strong></p>\n<ul>\n  <li><strong>Amalgamating company, Sai Ltd.:</strong> (₹ 6,00,000 × 275/365) + (₹ 1,08,000 × 61/151) = ₹ 4,52,055 + ₹ 43,629 = <strong>₹ 4,95,684</strong></li>\n  <li><strong>Amalgamated company, Shirdi Ltd.:</strong> (₹ 6,00,000 × 90/365) + (₹ 1,08,000 × 90/151) = ₹ 1,47,945 + ₹ 64,371 = <strong>₹ 2,12,316</strong></li>\n</ul>\n<p><em>Note:</em> The transfer price of ₹ 60 lakhs has no implication in computing eligible depreciation.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 5",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Depreciation",
+      "Section 33"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Lights and Power Ltd., engaged in the business of generation of power, furnishes the following particulars pertaining to T.Y. 2026-27. Compute the depreciation allowable under section 33 for T.Y. 2026-27 and the opening balance of written down value of the block of assets as on 01.04.2027. The company has opted for the depreciation allowance on the basis of written down value. Assume that all assets were purchased by account payee cheque and that the company has not opted for section 200 or 201.</p>\n<table border=\"1\">\n  <tr>\n    <th>Sl. No.</th>\n    <th>Particulars</th>\n    <th>Amount (₹)</th>\n  </tr>\n  <tr><td>1.</td><td>Opening WDV of Plant and Machinery (15% block) as on 01.04.2026 (Purchase value ₹ 8,00,000)</td><td>5,78,000</td></tr>\n  <tr><td>2.</td><td>Purchase of second hand machinery (15% block) on 29.12.2026 for business purpose</td><td>2,00,000</td></tr>\n  <tr><td>3.</td><td>Machinery Y (15% block) purchased and installed on 12.07.2026 for power generation</td><td>8,00,000</td></tr>\n  <tr><td>4.</td><td>Acquired and installed for use a new air pollution control equipment on 31.7.2026</td><td>2,50,000</td></tr>\n  <tr><td>5.</td><td>New air conditioner purchased and installed in office premises on 8.9.2026</td><td>3,00,000</td></tr>\n  <tr><td>6.</td><td>New machinery Z (15% block) acquired and installed on 23.11.2026 for power generation</td><td>3,25,000</td></tr>\n  <tr><td>7.</td><td>Sale value of old machinery X sold during the year (Purchase value ₹ 4,80,000, WDV as on 01.04.2026 ₹ 3,46,800)</td><td>3,10,000</td></tr>\n</table>",
+    "solution_html": "<p><strong>Computation of depreciation allowance under section 33 for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Plant &amp; Machinery (15%) (₹)</th>\n    <th>Plant &amp; Machinery (40%) (₹)</th>\n  </tr>\n  <tr><td>Opening WDV as on 01.04.2026</td><td>5,78,000</td><td>-</td></tr>\n  <tr><td>Add: Additions during the year (₹ 2,00,000 + ₹ 8,00,000 + ₹ 3,00,000 + ₹ 3,25,000; Air pollution control ₹ 2,50,000)</td><td>16,25,000</td><td>2,50,000</td></tr>\n  <tr><td>Less: Asset sold during the year</td><td>(3,10,000)</td><td>Nil</td></tr>\n  <tr><td><strong>WDV as on 31.3.2027 before depreciation</strong></td><td><strong>18,93,000</strong></td><td><strong>2,50,000</strong></td></tr>\n  <tr><td>Normal depreciation @ 40% on air pollution control equipment</td><td>-</td><td>1,00,000</td></tr>\n  <tr><td>Normal depreciation @ 7.5% on assets put to use &lt; 180 days (₹ 2,00,000 + ₹ 3,25,000 = ₹ 5,25,000)</td><td>39,375</td><td>-</td></tr>\n  <tr><td>Normal depreciation @ 15% on balance WDV (₹ 13,68,000 × 15%)</td><td>2,05,200</td><td>-</td></tr>\n  <tr><td>Additional depreciation: Machinery Y (₹ 8,00,000 × 20%) + Machinery Z (₹ 3,25,000 × 10%) + Air pollution control (₹ 2,50,000 × 20%)</td><td>1,92,500</td><td>50,000</td></tr>\n  <tr><td><strong>Total depreciation</strong></td><td><strong>4,37,075</strong></td><td><strong>1,50,000</strong></td></tr>\n  <tr><td><strong>Opening WDV as on 01.04.2027</strong></td><td><strong>14,55,925</strong></td><td><strong>1,00,000</strong></td></tr>\n</table>\n<p><em>Note:</em> Second-hand machinery and office air conditioner do not qualify for additional depreciation. Balance 50% additional depreciation on Machinery Z (₹ 32,500) can be claimed in T.Y. 2027-28.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 6",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Scientific Research",
+      "Section 45"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>A Ltd., engaged in the business of manufacturing since 2015, furnishes the following particulars for the T.Y. 2026-27. Compute the deduction allowable under section 45 for T.Y. 2026-27, assuming that it does not opt for special tax regime under section 200.</p>\n<table border=\"1\">\n  <tr><th>Sl. No.</th><th>Particulars</th><th>Amount (₹)</th></tr>\n  <tr><td>1.</td><td>Amount paid to notified approved Indian Institute of Science, Bangalore, for scientific research</td><td>1,00,000</td></tr>\n  <tr><td>2.</td><td>Amount paid to IIT, Delhi for an approved scientific research programme</td><td>2,50,000</td></tr>\n  <tr><td>3.</td><td>Amount paid to X Ltd., an Indian company registered with main object of scientific R&amp;D, approved by prescribed authority</td><td>4,00,000</td></tr>\n  <tr><td>4.</td><td>In-house R&amp;D facility approved by prescribed authority:<br>(a) Revenue expenditure on scientific research<br>(b) Capital expenditure (including cost of acquisition of land ₹ 5,00,000)</td><td>3,00,000<br>7,50,000</td></tr>\n</table>",
+    "solution_html": "<p><strong>Computation of deduction under section 45 for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr><th>Particulars</th><th>Amount (₹)</th><th>Section</th><th>%</th><th>Deduction (₹)</th></tr>\n  <tr><td>Indian Institute of Science</td><td>1,00,000</td><td>45(3)(a)</td><td>100%</td><td>1,00,000</td></tr>\n  <tr><td>IIT, Delhi</td><td>2,50,000</td><td>45(3)(c)</td><td>100%</td><td>2,50,000</td></tr>\n  <tr><td>X Ltd.</td><td>4,00,000</td><td>45(3)(b)</td><td>100%</td><td>4,00,000</td></tr>\n  <tr><td>In-house R&amp;D: Revenue expenditure</td><td>3,00,000</td><td>45(2)</td><td>100%</td><td>3,00,000</td></tr>\n  <tr><td>In-house R&amp;D: Capital expenditure (excluding cost of land ₹ 5,00,000)</td><td>2,50,000</td><td>45(2)</td><td>100%</td><td>2,50,000</td></tr>\n  <tr><td colspan=\"4\"><strong>Total deduction allowable under section 45</strong></td><td><strong>13,00,000</strong></td></tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 7",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Specified Business",
+      "Section 46"
+    ],
+    "placement": 2,
+    "marks": 8,
+    "question_html": "<p>Mr. A commenced operations of the businesses of setting up a warehousing facility for storage of food grains, sugar and edible oil on 1.4.2026. He incurred capital expenditure of ₹ 80 lakhs, ₹ 60 lakhs and ₹ 50 lakhs, respectively, on purchase of land and building during January 2026 to March 2026 exclusively for the above businesses, and capitalized the same as on 1st April, 2026. The cost of land included in the above figures is ₹ 50 lakhs, ₹ 40 lakhs and ₹ 30 lakhs, respectively. During T.Y. 2026-27, he incurred capital expenditure of ₹ 20 lakhs, ₹ 15 lakhs &amp; ₹ 10 lakhs, respectively, for extension/reconstruction of the building used exclusively for the above businesses.</p>\n<p>The profits before claiming deduction u/s 46 and s. 33 for T.Y. 2026-27 are ₹ 16 lakhs, ₹ 14 lakhs and ₹ 31 lakhs, respectively. Payments were made by account payee cheque/ECS. Compute PGBP income for T.Y. 2026-27 and loss to be carried forward, assuming Mr. A shifts out of the default tax regime and opts for section 46.</p>",
+    "solution_html": "<p><strong>1. Non-specified business (Warehousing for edible oil):</strong></p>\n<ul>\n  <li>Profit before depreciation = ₹ 31 lakhs</li>\n  <li>Less: Depreciation u/s 33 @ 10% on building [₹ 50L − ₹ 30L + ₹ 10L = ₹ 30L] = ₹ 3 lakhs</li>\n  <li><strong>PGBP Income chargeable to tax = ₹ 28 lakhs</strong></li>\n</ul>\n<p><strong>2. Specified businesses u/s 46 (Food grains &amp; Sugar warehousing):</strong></p>\n<table border=\"1\">\n  <tr><th>Particulars</th><th>Food Grains (₹ L)</th><th>Sugar (₹ L)</th><th>Total (₹ L)</th></tr>\n  <tr><td>Profits before deduction u/s 46</td><td>16</td><td>14</td><td>30</td></tr>\n  <tr><td>Less: Pre-commencement capex (excl. land)</td><td>(30)</td><td>(20)</td><td>(50)</td></tr>\n  <tr><td>Less: Capex during T.Y. 2026-27</td><td>(20)</td><td>(15)</td><td>(35)</td></tr>\n  <tr><td><strong>Loss u/s 46 carried forward u/s 114</strong></td><td><strong>(34)</strong></td><td><strong>(21)</strong></td><td><strong>(55)</strong></td></tr>\n</table>\n<p><em>Note:</em> Loss of ₹ 55 lakhs from specified businesses cannot be set off against profits of ₹ 28 lakhs from the non-specified edible oil warehousing business, and is carried forward indefinitely u/s 114.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 8",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Specified Business",
+      "Section 46"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>XYZ Ltd. commenced operations of a new three-star hotel in Madurai on 1.4.2026. It incurred capital expenditure of ₹ 50 lakhs during Jan–Mar 2026 (capitalized on 1.4.2026) and ₹ 2 crores during T.Y. 2026-27 (including ₹ 1.50 crores for land) exclusively for this business. Profits from the Madurai hotel (before s. 46) are ₹ 25 lakhs. XYZ Ltd. also runs an existing four-star hotel in Coimbatore earning profits of ₹ 120 lakhs for T.Y. 2026-27. It does not opt for section 200. Compute PGBP income for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of PGBP for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr><th>Particulars</th><th>₹ (in lakhs)</th></tr>\n  <tr><td>Profits from specified business of new hotel in Madurai (before s. 46)</td><td>25</td></tr>\n  <tr><td>Less: Deduction u/s 46 — T.Y. 2026-27 capex (excl. land: ₹ 200L − ₹ 150L = ₹ 50L) + Pre-commencement capex (₹ 50L)</td><td>(100)</td></tr>\n  <tr><td>Loss from specified business of Madurai hotel</td><td>(75)</td></tr>\n  <tr><td>Add: Profit from existing four-star hotel in Coimbatore (another specified business)</td><td>120</td></tr>\n  <tr><td><strong>Net PGBP after set-off u/s 114</strong></td><td><strong>45</strong></td></tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 9",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Specified Business",
+      "Section 46(9)(b)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>ABC Ltd. has two units – Unit A carries on specified business of setting up and operating a warehousing facility for storage of sugar; Unit B carries on non-specified business of operating a warehousing facility for storage of edible oil. Unit A commenced operations on 1.4.2025 and claimed deduction of ₹ 100 lakhs incurred on purchase of two buildings for ₹ 50 lakhs each for T.Y. 2025-26. In February 2027, Unit A transferred one of its buildings to Unit B. Examine the tax implications of such transfer in the hands of ABC Ltd.</p>",
+    "solution_html": "<p>Since the capital asset in respect of which deduction of ₹ 50 lakhs was claimed has been transferred from Unit A (specified business) to Unit B (non-specified business) in T.Y. 2026-27, the deeming provision under <strong>section 46(9)(b)</strong> is attracted:</p>\n<ul>\n  <li>Deduction allowed u/s 46 for T.Y. 2025-26: ₹ 50,00,000</li>\n  <li>Less: Depreciation allowable for T.Y. 2025-26 (10% of ₹ 50,00,000): ₹ 5,00,000</li>\n  <li><strong>Deemed business income for T.Y. 2026-27: ₹ 45,00,000</strong></li>\n</ul>\n<p>For claiming depreciation u/s 33 in Unit B for T.Y. 2026-27, the actual cost of the building in Unit B will be <strong>₹ 45,00,000</strong> (₹ 50,00,000 − ₹ 5,00,000).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 10",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Telecom Licence Amortisation",
+      "Section 52"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>X Ltd., providing telecommunication services, acquired a telecom licence at cost of ₹ 50 lakhs on 01.04.2024 for a period of 10 years. Assuming the telecom licence is transferred by X Ltd. in T.Y. 2026-27 for: (a) ₹ 32 lakhs; (b) ₹ 43 lakhs; or (c) ₹ 52 lakhs, explain how the transfer shall be dealt with under the Income-tax Act, 2025 if: (i) Whole of the licence is transferred; (ii) Part of the licence is transferred.</p>",
+    "solution_html": "<p>Cost of licence = ₹ 50 lakhs; Deduction u/s 52 allowed for T.Y. 2024-25 (₹ 5L) &amp; T.Y. 2025-26 (₹ 5L) = ₹ 10 lakhs. Expenditure remaining unallowed = <strong>₹ 40 lakhs</strong> (remaining life: 8 years).</p>\n<p><strong>(i) Whole of the licence is transferred:</strong></p>\n<ul>\n  <li>(a) Transferred for ₹ 32L: Deduction allowed u/s 52 in T.Y. 2026-27 = ₹ 40L − ₹ 32L = <strong>₹ 8 lakhs</strong>.</li>\n  <li>(b) Transferred for ₹ 43L: Taxable as PGBP = lower of (₹ 43L − ₹ 40L = ₹ 3L) or ₹ 10L = <strong>₹ 3 lakhs</strong>.</li>\n  <li>(c) Transferred for ₹ 52L: Taxable as PGBP = lower of (₹ 52L − ₹ 40L = ₹ 12L) or ₹ 10L = <strong>₹ 10 lakhs</strong>; balance ₹ 52L − ₹ 40L − ₹ 10L = <strong>₹ 2 lakhs Short-Term Capital Gains</strong>.</li>\n</ul>\n<p><strong>(ii) Part of the licence is transferred:</strong></p>\n<ul>\n  <li>(a) Transferred for ₹ 32L: Deduction allowed u/s 52 in T.Y. 2026-27 and remaining 7 years = (₹ 40L − ₹ 32L) / 8 = <strong>₹ 1 lakh p.a.</strong></li>\n  <li>(b) Transferred for ₹ 43L: Taxable as PGBP = <strong>₹ 3 lakhs</strong>.</li>\n  <li>(c) Transferred for ₹ 52L: Taxable as PGBP = <strong>₹ 10 lakhs</strong>; <strong>Short-Term Capital Gains = ₹ 2 lakhs</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 11",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Computation of Business Income",
+      "Section 34",
+      "Section 45",
+      "Section 47"
     ],
     "placement": 1,
     "marks": 14,
-    "question_html": "<p>M/s Suraj Industries Ltd., an Indian company, is engaged in manufacturing and assembling of automobiles and auto components in Pune, Maharashtra. The net profit after debit/credit of the following amounts to its Statement of Profit and Loss for the year ended 31-03-2025 was ₹ 9,50,00,000.</p>\n<ol type=\"i\">\n  <li>Depreciation calculated as per useful life of its assets ₹ 2,80,00,000.</li>\n  <li>Donation of ₹ 12,00,000 given to a political party by way of account payee cheque.</li>\n  <li>On 15-08-2024, the company contributed ₹ 50,00,000 to a research institution recognized and notified by the Central Government, which is engaged in scientific research.</li>\n  <li>Dividend received from foreign company of ₹ 15,00,000 in which it holds 30% of the equity share capital.</li>\n  <li>On 15-05-2024, a long-term capital gain of ₹ 4,00,000 was realized from the sale of equity shares on which STT was paid at the time of acquisition and sale.</li>\n  <li>Interest at 10% p.a. on ₹ 4,20,00,000, being amount borrowed from State Bank of India on 01-06-2024 for purchase of machinery. The interest outstanding as on 31-03-2025 was paid on 01-12-2025.</li>\n  <li>Profit of ₹ 8,00,000 was earned from the sale of a plot of land to PQR Limited, an Indian company wholly owned by Suraj Industries Ltd. The plot was originally acquired on 30-06-2023.</li>\n  <li>Salary of ₹ 1,00,00,000 to foreign technicians for installation of machinery at the factory premises was paid.</li>\n  <li>The company sold automobile parts for ₹ 22,00,000 to M/s ABC Co Engineers, a sole proprietary concern, on 01.11.2022. On 01.02.2024 ₹ 12,00,000 was written off in the books as bad debts. The sole proprietor died on 01.03.2025 and the company managed to collect ₹ 11,00,000 towards full and final settlement on 30.03.2025. The entire amount collected was shown as bad debts recovered and credited to Statement of Profit and Loss.</li>\n</ol>\n<p><strong>Additional Information:</strong></p>\n<ol>\n  <li>Depreciation computed as per Income-tax Rules, 1962 is ₹ 1,50,00,000 other than on the additions in assets made during the year.</li>\n  <li>During the year, the company made additions to its assets, including:\n    <ul>\n      <li>Office building worth ₹ 3,00,00,000 [Put to use on 15-12-2024]</li>\n      <li>Computers valued at ₹ 25,00,000 [Put to use on 11-05-2024]</li>\n      <li>Plant and machinery amounting to ₹ 5,00,00,000 [Installed and put to use on 31-12-2024]</li>\n    </ul>\n  </li>\n  <li>The company declared and distributed dividend for the financial year 2024-25 on 31.5.2025 for ₹ 12,00,000.</li>\n</ol>\n<p>Compute the total income of the company and tax liability for the assessment year 2025-26, assuming company opts for concessional tax regime under section 115BAA. Total turnover of the company for the P.Y. 2022-23 was ₹ 402 crores.</p>",
-    "solution_html": "<p><strong>Computation of total income and tax liability of M/s Suraj Industries Ltd. for the A.Y. 2025-26 as per section 115BAA</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in ₹</th>\n  </tr>\n  <tr>\n    <td><strong>I Profits and gains of business and profession</strong><br>Net profit as per Statement of Profit and Loss</td>\n    <td>9,50,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Add: Items debited but to be considered separately or to be disallowed</strong></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>(i) Depreciation as per useful life of assets</td>\n    <td>2,80,00,000</td>\n  </tr>\n  <tr>\n    <td>(ii) Donation to political party<br><em>[Since donation to political party is not wholly and exclusively for the purpose of business or profession, it is not allowable as deduction u/s 37. Since the amount of contribution is debited to statement of profit and loss, the same has to be added back]</em></td>\n    <td>12,00,000</td>\n  </tr>\n  <tr>\n    <td>(iii) Contribution to research institution approved and notified by the Central Government for scientific research<br><em>[As per section 35(1)(ii), 100% deduction is allowed for amount paid to a research institution undertaking scientific research, if such institution is approved for this purpose and notified by the Central Government. However, since company is opting for section 115BAA, deduction in respect of this contribution is not allowed. Since the amount of contribution is debited to statement of profit and loss, the same is required to be added]</em></td>\n    <td>50,00,000</td>\n  </tr>\n  <tr>\n    <td>(vi) Interest on borrowing to State Bank of India (SBI) [10% x ₹ 420 lakhs x 10/12]<br><em>[Interest on borrowing from SBI upto 31.12.2024, being the date when machinery is installed and put to use, is not allowable as deduction since it has to be capitalized as part of the cost of the asset. Interest for January, February and March 2025 is disallowed as per section 43B since it is not paid on or before the due date of filing return of income i.e., 31.10.2025. Since the entire interest has been debited to the statement of profit and loss, it has to be added back while computing business income]</em></td>\n    <td>35,00,000</td>\n  </tr>\n  <tr>\n    <td>(viii) Salary for installation of machinery<br><em>[As per ICDS V, expenses which are specifically attributable for bringing the fixed asset to working condition would form part of actual cost. Therefore, salary to foreign technicians for installation of machinery is a capital expenditure and not allowable as deduction. Since it has been debited to the statement of profit and loss, it has to be added back while computing business income]</em></td>\n    <td>1,00,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total Additions</strong></td>\n    <td><strong>4,77,00,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Total after additions</strong></td>\n    <td><strong>14,27,00,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Less: Items credited but not chargeable to tax or chargeable to tax under other head of income/expenses allowed but not debited</strong></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>(iv) Dividend received from foreign company<br><em>[Dividend received from foreign company is taxable under the head \"Income from other Source\". Since the same has been credited to Statement of Profit and loss, it has to be deducted while computing business income.]</em></td>\n    <td>15,00,000</td>\n  </tr>\n  <tr>\n    <td>(v) Long-term capital gain on sale of equity shares<br><em>[Long-term capital gain on sale of equity shares is taxable under the head \"Capital Gains\". Since the same has been credited to Statement of Profit and loss, it has to be deducted while computing business income.]</em></td>\n    <td>4,00,000</td>\n  </tr>\n  <tr>\n    <td>(vii) Profit on sale of plot of land<br><em>[Capital gains arising on sale of plot of land are taxable under the \"Capital Gains\". Since the same has been credited to the statement of profit and loss, the same has to be reduced while computing business income]</em></td>\n    <td>8,00,000</td>\n  </tr>\n  <tr>\n    <td>(ix) Bad debt recovered<br><em>[The deduction of bad debt allowed u/s 36 was ₹ 12 lakhs out of the total debt of ₹ 22 lakhs; The excess of amount recovered i.e., ₹ 11 lakhs over the amount due after bad debt allowance i.e., ₹ 10 lakhs will be taxable as business income. Since the entire amount of ₹ 11 lakhs recovered has been credited to the statement of profit and loss, ₹ 10 lakhs has to be reduced while computing business income.]</em></td>\n    <td>10,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total Reductions</strong></td>\n    <td><strong>37,00,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Total after reductions</strong></td>\n    <td><strong>13,90,00,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Less: Depreciation as per Income-tax Rules, 1962</strong></td>\n    <td>1,50,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Depreciation on assets acquired during the P.Y. 2024-25</strong></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>- Office building<br>Purchased and put to use on 15.12.2024 [₹ 300 lakhs x 10% x 50%, since it has been put to use for less than 180 days during the year]</td>\n    <td>15,00,000</td>\n  </tr>\n  <tr>\n    <td>- Computer<br>Purchased and put to use on 11.5.2024 [₹ 25 lakhs x 40%, since it has been put to use for 180 days or more during the year]</td>\n    <td>10,00,000</td>\n  </tr>\n  <tr>\n    <td>- Plant and machinery<br>On P & M installed and put to use on 31.12.2024 [₹ 624.5 lakhs (₹ 500 lakhs + ₹ 100 lakhs of salary for installation + ₹ 24.5 lakhs, being interest from 1.6.2024 to 31.12.2024) x 15% x 50%, since it has been put to use for less than 180 days during the year]</td>\n    <td>46,83,750</td>\n  </tr>\n  <tr>\n    <td>Total Depreciation during the year</td>\n    <td><strong>2,21,83,750</strong></td>\n  </tr>\n  <tr>\n    <td>- Additional depreciation (since company is opting for section 115BAA, additional depreciation is not allowed)</td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td><strong>Profits and gains from business or profession</strong></td>\n    <td><strong>11,68,16,250</strong></td>\n  </tr>\n  <tr>\n    <td><strong>II Capital Gains</strong></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Profit on sale of plot of land<br><em>[Short-term capital gains arise on sale of plot of land held for less than 24 months. However, in this case, since the transfer is to a 100% subsidiary company, which is an Indian company, the same would not constitute a transfer for levy of capital gains tax as per section 47(iv)]</em></td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>Long-term capital gain on listed equity shares</td>\n    <td>4,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total Capital Gains</strong></td>\n    <td><strong>4,00,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>III Income from Other Sources</strong></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Dividend received from a foreign company</td>\n    <td>15,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Gross Total Income</strong></td>\n    <td><strong>11,87,16,250</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Less: Deduction under Chapter VI-A</strong></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Deduction under section 80GGB <em>[Donation to political party is not allowable as deduction to Suraj Industries Ltd., since the company is opting for section 115BAA]</em></td>\n    <td>-</td>\n  </tr>\n  <tr>\n    <td>Deduction under section 80M allowable, even if, company is opting for section 115BAA, to the extent of lower of dividend received and dividend distributed. Therefore, ₹ 12,00,000, being the amount of dividend distributed allowable as deduction</td>\n    <td>12,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total Income</strong></td>\n    <td><strong>11,75,16,250</strong></td>\n  </tr>\n</table>\n<br>\n<p><strong>Computation of tax liability as per section 115BAA</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>Amount in ₹</th>\n  </tr>\n  <tr>\n    <td>Tax payable on LTCG @10% u/s 112A on ₹ 2,75,000, being the LTCG in excess of ₹ 1,25,000</td>\n    <td>27,500</td>\n  </tr>\n  <tr>\n    <td>Tax @ 22% on ₹ 11,71,16,250</td>\n    <td>2,57,65,575</td>\n  </tr>\n  <tr>\n    <td><strong>Sub-Total</strong></td>\n    <td><strong>2,57,93,075</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Surcharge @ 10% <em>[Domestic company opting for section 115BAA, rate of surcharge is 10%]</em></td>\n    <td>25,79,308</td>\n  </tr>\n  <tr>\n    <td><strong>Sub-Total</strong></td>\n    <td><strong>2,83,72,383</strong></td>\n  </tr>\n  <tr>\n    <td>Add: Health and education cess @4%</td>\n    <td>11,34,895</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability</strong></td>\n    <td><strong>2,95,07,278</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability (rounded off)</strong></td>\n    <td><strong>2,95,07,280</strong></td>\n  </tr>\n</table>"
+    "question_html": "<p>Isac Limited is a company engaged in the business of biotechnology. The net profit of the company for the financial year ended 31.03.2027 is ₹ 35,25,890 after debiting the following items:</p>\n<table border=\"1\">\n  <tr><th>S. No.</th><th>Particulars</th><th>Amount (₹)</th></tr>\n  <tr><td>1.</td><td>Purchase price of raw material used for the purpose of in-house research and development</td><td>11,80,000</td></tr>\n  <tr><td>2.</td><td>Purchase price of asset used for in-house research and development:<br>(a) Land<br>(b) Building</td><td>5,00,000<br>3,00,000</td></tr>\n  <tr><td>3.</td><td>Expenditure incurred on notified agricultural extension project</td><td>25,50,000</td></tr>\n  <tr><td>4.</td><td>Expenditure on notified skill development project:<br>(a) Purchase of land<br>(b) Expenditure on training for skill development</td><td>40,00,000<br>32,50,000</td></tr>\n  <tr><td>5.</td><td>Expenditure incurred on advertisement in the souvenir published by a political party</td><td>75,000</td></tr>\n  <tr><td>6.</td><td>Expenditure incurred on issue of right shares</td><td>80,000</td></tr>\n  <tr><td>7.</td><td>Expenditure incurred on issue of debentures</td><td>50,000</td></tr>\n  <tr><td>8.</td><td>Penalty paid under GST Act</td><td>35,000</td></tr>\n  <tr><td>9.</td><td>Interest paid on loan taken from bank for payment of advance income-tax</td><td>60,000</td></tr>\n  <tr><td>10.</td><td>Provision for loss of subsidiary</td><td>85,000</td></tr>\n</table>\n<p>Compute the income under the head “Profits and gains of business or profession” for the T.Y. 2026-27 of Isac Ltd. assuming that the company does not opt for the provisions of section 200.</p>",
+    "solution_html": "<p><strong>Computation of income under the head “Profits and gains of business or profession” for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr><th>Particulars</th><th>Amount (₹)</th><th>Amount (₹)</th></tr>\n  <tr><td>Net profit as per profit and loss account</td><td></td><td>35,25,890</td></tr>\n  <tr><td colspan=\"3\"><strong>Add: Items debited to P&amp;L A/c, but to be disallowed:</strong></td></tr>\n  <tr><td>1. Raw material for in-house R&amp;D (100% allowable u/s 45(2))</td><td>-</td><td></td></tr>\n  <tr><td>2(a). Purchase price of land for in-house R&amp;D (not allowable u/s 45)</td><td>5,00,000</td><td></td></tr>\n  <tr><td>2(b). Purchase price of building for in-house R&amp;D (100% allowable u/s 45(1))</td><td>-</td><td></td></tr>\n  <tr><td>3. Notified agricultural extension project (100% allowable u/s 47)</td><td>-</td><td></td></tr>\n  <tr><td>4(a). Land for notified skill development project (not allowable u/s 47)</td><td>40,00,000</td><td></td></tr>\n  <tr><td>4(b). Training for skill development (100% allowable u/s 47)</td><td>-</td><td></td></tr>\n  <tr><td>5. Advertisement in souvenir of political party (disallowed u/s 34(2)(c))</td><td>75,000</td><td></td></tr>\n  <tr><td>6. Issue of right shares (capital expenditure, not allowable)</td><td>80,000</td><td></td></tr>\n  <tr><td>7. Issue of debentures (allowable revenue expenditure)</td><td>-</td><td></td></tr>\n  <tr><td>8. Penalty paid under GST Act (not allowable)</td><td>35,000</td><td></td></tr>\n  <tr><td>9. Interest on loan for payment of advance income-tax (not for business)</td><td>60,000</td><td></td></tr>\n  <tr><td>10. Provision for loss of subsidiary (not allowable)</td><td>85,000</td><td>48,35,000</td></tr>\n  <tr><td><strong>Profits and gains from business</strong></td><td></td><td><strong>83,60,890</strong></td></tr>\n</table>\n<p><em>Note:</em> Expenditure of ₹ 75,000 on advertisement in the souvenir of a political party is disallowed u/s 34(2)(c) under PGBP, but is eligible for deduction u/s 136 from Gross Total Income (if paid otherwise than by cash).</p>"
   },
   {
-    "question_id": "dt_aprmtp25_II_2a",
-    "source": "Mock Test Paper - Series II: April 2025",
+    "question_id": "dt_may27_ch3_ill12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 12",
     "chapter_name": [
-      "Set off and Carry Forward of Losses",
-      "Section 72A",
+      "Profits and Gains of Business or Profession",
+      "TDS Disallowance",
+      "Section 35(b)(i)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Delta Ltd. credited the following amounts to the account of resident payees in the month of March, 2027 without deduction of tax at source. What would be the consequence of non-deduction of tax at source by Delta Ltd. during T.Y. 2026-27, assuming the payees have not paid the tax?</p>\n<ol>\n  <li>Salary to its employees (credited and paid in March, 2027): ₹ 14,00,000</li>\n  <li>Directors’ remuneration (credited in March, 2027 and paid in April, 2027): ₹ 28,000</li>\n</ol>\n<p>Would your answer change if Delta Ltd. has deducted tax on directors’ remuneration in April, 2027 at the time of payment and remitted the same in July, 2027?</p>",
+    "solution_html": "<p>Non-deduction of tax at source on any sum payable to a resident on which tax is deductible under Chapter XIX-B attracts <strong>30% disallowance under section 35(b)(i)</strong>:</p>\n<ul>\n  <li><strong>Salary (₹ 14,00,000):</strong> Tax is deductible u/s 392 at the time of payment (March 2027). Disallowance @ 30% = <strong>₹ 4,20,000</strong>.</li>\n  <li><strong>Directors’ remuneration (₹ 28,000):</strong> Tax is deductible u/s 393(1) [Table: S.No. 6(iii)(c)] without any threshold limit at credit or payment, whichever is earlier (March 2027). Disallowance @ 30% = <strong>₹ 8,400</strong>.</li>\n</ul>\n<p><strong>Total disallowance u/s 35(b)(i) in T.Y. 2026-27 = ₹ 4,28,400.</strong></p>\n<p>If tax on directors’ remuneration is deducted in April 2027 at payment and remitted in July 2027, then <strong>₹ 8,400</strong> will be allowed as deduction while computing business income of <strong>T.Y. 2027-28</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill13",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 13",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "TDS Disallowance",
+      "Section 35(b)(i)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>During the tax year 2026-27, the following payments/expenditure were made/incurred by Mr. Yuvan Raja, a resident individual (whose turnover during the year ended 31.3.2026 was ₹ 99 lakhs):</p>\n<ol type=\"i\">\n  <li>Interest of ₹ 45,000 was paid to Rehman &amp; Co., a resident partnership firm, without deduction of tax at source;</li>\n  <li>₹ 15,00,000 was paid as salary to a resident individual without deduction of tax at source;</li>\n  <li>Commission of ₹ 26,000 was paid to Mr. Vidyasagar, a resident, on 2.7.2026 without deduction of tax at source.</li>\n</ol>\n<p>Briefly discuss whether any disallowance arises under section 35(b)(i) assuming the payees have not paid the tax.</p>",
+    "solution_html": "<ol type=\"i\">\n  <li><strong>Interest of ₹ 45,000 to Rehman &amp; Co.:</strong> Obligation to deduct TDS u/s 393(1) [Table: S.No. 5(iii)] applies to an individual only if turnover in the immediately preceding tax year (T.Y. 2025-26) exceeds ₹ 1 crore. Since turnover was ₹ 99 lakhs, no TDS was required and <strong>no disallowance u/s 35(b)(i)</strong> is attracted.</li>\n  <li><strong>Salary of ₹ 15,00,000:</strong> Obligation to deduct TDS on salary u/s 392 applies to all employers irrespective of turnover. Hence, 30% disallowance u/s 35(b)(i) is attracted = <strong>₹ 4,50,000</strong>.</li>\n  <li><strong>Commission of ₹ 26,000 to Mr. Vidyasagar:</strong> Turnover in T.Y. 2025-26 is below ₹ 1 crore (so s. 393(1) [Table: S.No. 1(ii)] does not apply) and aggregate commission does not exceed ₹ 50 lakhs (so S.No. 6(ii)(c) does not apply). Hence, <strong>no disallowance u/s 35(b)(i)</strong> is attracted.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill14",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 14",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Partner Remuneration",
+      "Section 35(e)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>A firm assessed as such has paid ₹ 8,50,000 as remuneration to its partners for the T.Y. 2026-27, as authorized by its partnership deed, and it has a book profit of ₹ 10 lakhs as computed under section 35(e). What is the remuneration allowable as deduction?</p>",
+    "solution_html": "<p>The allowable remuneration calculated as per the limits specified in <strong>section 35(e)(iii)</strong> is:</p>\n<ul>\n  <li>On first ₹ 6 lakh of book profit (₹ 6,00,000 × 90%): ₹ 5,40,000</li>\n  <li>On balance ₹ 4 lakh of book profit (₹ 4,00,000 × 60%): ₹ 2,40,000</li>\n  <li><strong>Maximum allowable remuneration = ₹ 7,80,000</strong></li>\n</ul>\n<p>The excess amount of <strong>₹ 70,000</strong> (₹ 8,50,000 − ₹ 7,80,000) would be disallowed under section 35(e)(iii).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill15",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 15",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Partner Remuneration",
+      "Section 35(e)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Rao &amp; Jain, a partnership firm consisting of two partners, reports a net profit of ₹ 17,00,000 before deduction of the following items:</p>\n<ol>\n  <li>Salary of ₹ 40,000 each per month payable to two working partners of the firm (as authorized by the deed of partnership).</li>\n  <li>Depreciation on plant and machinery under section 33 (computed): ₹ 1,50,000.</li>\n  <li>Interest on capital at 15% per annum (as per deed). Capital eligible for interest is ₹ 5,00,000.</li>\n</ol>\n<p>Compute: (i) Book-profit of the firm u/s 35(e); (ii) Allowable working partner salary for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>(i) Computation of Book Profit u/s 35(e):</strong></p>\n<ul>\n  <li>Net Profit (before depreciation, salary and interest): ₹ 17,00,000</li>\n  <li>Less: Depreciation u/s 33: ₹ 1,50,000</li>\n  <li>Less: Interest @ 12% p.a. (maximum allowable u/s 35(e)) on ₹ 5,00,000: ₹ 60,000</li>\n  <li><strong>Book Profit = ₹ 14,90,000</strong></li>\n</ul>\n<p><strong>(ii) Allowable working partner salary u/s 35(e)(iii):</strong></p>\n<ul>\n  <li>On first ₹ 6,00,000 of book profit (higher of ₹ 3,00,000 or 90%): ₹ 5,40,000</li>\n  <li>On balance ₹ 8,90,000 of book profit @ 60%: ₹ 5,34,000</li>\n  <li><strong>Maximum allowable partners’ salary = ₹ 10,74,000</strong></li>\n</ul>\n<p>Since actual salary paid is ₹ 40,000 × 2 × 12 = <strong>₹ 9,60,000</strong>, the entire <strong>₹ 9,60,000</strong> is allowable as deduction.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill16",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 16",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Certain Deductions on Actual Payment",
+      "Section 37"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Hari, an individual, borrowed loans from Andhra Pradesh State Financial Corporation (APSFC) and Indian Bank and has not paid interest of ₹ 15,00,000 (to APSFC) and ₹ 30,00,000 (to Indian Bank). Both institutions converted the unpaid interest into a loan repayable in 60 equal installments during 2026-27. During the year ended 31.3.2027, Hari paid 5 installments to APSFC and 3 installments to Indian Bank. Hari claimed the entire ₹ 45,00,000 as expenditure. Examine his claim and compute allowable interest.</p>",
+    "solution_html": "<p>Under <strong>section 37</strong>, interest payable on term loans to specified financial entities (SFC, scheduled bank) is allowed only in the year of actual payment. Conversion of unpaid interest into a loan is <strong>not</strong> treated as actual payment; deduction is allowed only when the converted loan installments are actually paid.</p>\n<ul>\n  <li><strong>APSFC:</strong> ₹ 15,00,000 / 60 = ₹ 25,000 per installment × 5 installments paid = <strong>₹ 1,25,000</strong></li>\n  <li><strong>Indian Bank:</strong> ₹ 30,00,000 / 60 = ₹ 50,000 per installment × 3 installments paid = <strong>₹ 1,50,000</strong></li>\n</ul>\n<p><strong>Total interest eligible for deduction in T.Y. 2026-27 = ₹ 2,75,000.</strong> Hari’s claim for ₹ 45,00,000 is not valid.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill17",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 17",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Maintenance of Books of Account",
+      "Section 62"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Vinod is a person carrying on profession as film artist. His gross receipts from profession are as under: F.Y. 2023-24: ₹ 1,15,000; F.Y. 2024-25: ₹ 1,80,000; F.Y. 2025-26: ₹ 2,10,000. What is his obligation regarding maintenance of books of accounts for Tax Year 2026-27 under section 62 of Income-tax Act, 2025?</p>",
+    "solution_html": "<p>Under <strong>section 62(1)</strong> read with <strong>Rule 46(2) and 46(3)</strong>, a person carrying on a notified profession (film artist) is required to maintain specified books of account only if his gross receipts in the profession have exceeded <strong>₹ 1,50,000 in all the three years</strong> immediately preceding the relevant tax year (or are likely to exceed ₹ 1,50,000 in the case of a newly set-up profession).</p>\n<p>Since Vinod’s gross receipts did not exceed ₹ 1,50,000 in F.Y. 2023-24 (₹ 1,15,000), he is <strong>not compulsorily required to maintain the prescribed books of account</strong> for T.Y. 2026-27. However, he must maintain such books of account as would enable the Assessing Officer to compute his total income.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill18",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 18",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Presumptive Taxation",
+      "Section 58",
+      "Section 63"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Mr. Praveen engaged in retail trade, reports a turnover of ₹ 2,98,50,000 for T.Y. 2026-27. Amount received in cash during T.Y. 2026-27 is ₹ 14,00,000 and balance through specified banking and online mode on or before 31st August 2027. His income as per books of account is ₹ 15,00,000. T.Y. 2025-26 was the first year for which he declared his business income u/s 58.</p>\n<ol type=\"i\">\n  <li>Is Mr. Praveen eligible for presumptive determination of his income for T.Y. 2026-27?</li>\n  <li>If so, determine his income as per section 58.</li>\n  <li>If he wants to declare profits as per books of account (₹ 15,00,000), what are his obligations?</li>\n  <li>What is the due date for filing his return of income under both options?</li>\n</ol>",
+    "solution_html": "<ol type=\"i\">\n  <li><strong>Yes.</strong> Cash receipts (₹ 14,00,000 / ₹ 2,98,50,000 = 4.69%) do not exceed 5% of total turnover and total turnover is below ₹ 3 crores, so he is eligible u/s 58 (Table: Sl. No. 1).</li>\n  <li><strong>Presumptive income u/s 58:</strong> (8% of ₹ 14,00,000 = ₹ 1,12,000) + (6% of ₹ 2,84,50,000 = ₹ 17,07,000) = <strong>₹ 18,19,000</strong>.</li>\n  <li>Since he declared profit u/s 58 in T.Y. 2025-26, if he declares lower profit (₹ 15,00,000) in T.Y. 2026-27, he will <strong>not be eligible for presumptive taxation for 5 subsequent tax years</strong> (T.Y. 2027-28 to T.Y. 2031-32), and must <strong>maintain books of account and get them audited u/s 63</strong>.</li>\n  <li><strong>Due date for return:</strong> Under section 58: <strong>31st August, 2027</strong>. Under books/audit option: <strong>31st October, 2027</strong>.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill19",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 19",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Presumptive Taxation - Goods Carriages",
+      "Section 58"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>Mr. X commenced the business of operating goods vehicles on 1.4.2026. He purchased the following vehicles during T.Y. 2026-27:</p>\n<table border=\"1\">\n  <tr><th>Sl. No.</th><th>Gross Vehicle Weight (kg)</th><th>Number</th><th>Date of purchase</th></tr>\n  <tr><td>(1)</td><td>7,000</td><td>2</td><td>10.04.2026</td></tr>\n  <tr><td>(2)</td><td>6,500</td><td>1</td><td>15.03.2027</td></tr>\n  <tr><td>(3)</td><td>10,000</td><td>3</td><td>16.07.2026</td></tr>\n  <tr><td>(4)</td><td>11,000</td><td>1</td><td>02.01.2027</td></tr>\n  <tr><td>(5)</td><td>15,000</td><td>2</td><td>29.08.2026</td></tr>\n  <tr><td>(6)</td><td>15,000</td><td>1</td><td>23.02.2027</td></tr>\n</table>\n<p>Compute his income under section 58 for T.Y. 2026-27. Would your answer change if the two goods vehicles purchased in April, 2026 were put to use only in July, 2026?</p>",
+    "solution_html": "<p>Since Mr. X does not own more than 10 vehicles at any time during T.Y. 2026-27, he is eligible u/s 58:</p>\n<ul>\n  <li><strong>Heavy goods vehicles (&gt; 12,000 kg, i.e., 15 tons):</strong> (2 vehicles × 8 months) + (1 vehicle × 2 months) = 18 vehicle-months × ₹ 1,000/ton × 15 tons = <strong>₹ 2,70,000</strong>.</li>\n  <li><strong>Other than heavy goods vehicles (≤ 12,000 kg):</strong> (2 × 12) + (1 × 1) + (3 × 9) + (1 × 3) = 55 vehicle-months × ₹ 7,500 = <strong>₹ 4,12,500</strong>.</li>\n</ul>\n<p><strong>Total presumptive income u/s 58 = ₹ 6,82,500.</strong></p>\n<p>The answer would <strong>not change</strong> even if the two vehicles purchased in April 2026 were put to use in July 2026, as presumptive income is calculated per month (or part of month) of <em>ownership</em>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill20",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 20",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Co-operative Bank Reorganisation",
+      "Section 64"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Alpha Co-operative Bank amalgamated with Beta Co-operative Bank on 1.12.2026. The depreciation for the year ended 31.3.2027 calculated as per Income-tax Rules, 2026, allowable to Alpha Co-operative Bank had the amalgamation not taken place amounts to ₹ 2,40,000. Compute the deduction on account of depreciation allowable in the hands of Alpha Co-operative Bank and Beta Co-operative Bank for T.Y. 2026-27.</p>",
+    "solution_html": "<p>Under <strong>section 64</strong>, total depreciation A = ₹ 2,40,000 is apportioned based on number of days (C = 365 days):</p>\n<ul>\n  <li><strong>Alpha Co-operative Bank (predecessor, 1.4.2026 to 30.11.2026, B = 244 days):</strong> ₹ 2,40,000 × 244 / 365 = <strong>₹ 1,60,438</strong></li>\n  <li><strong>Beta Co-operative Bank (successor, 1.12.2026 to 31.3.2027, D = 121 days):</strong> ₹ 2,40,000 × 121 / 365 = <strong>₹ 79,562</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch3_ill21",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession) - Illustration 21",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Composite Income",
+      "Rule 271"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Miss Vivitha, a resident and ordinarily resident in India, has derived the following income from various operations (relating to plantations and estates owned by her) during the year ended 31-3-2027:</p>\n<ol type=\"i\">\n  <li>Income from sale of centrifuged latex processed from rubber plants grown in Darjeeling: ₹ 3,00,000</li>\n  <li>Income from sale of coffee grown and cured in Yercaud, Tamil Nadu: ₹ 1,00,000</li>\n  <li>Income from sale of coffee grown, cured, roasted and grounded in Colombo (sale consideration received at Chennai): ₹ 2,50,000</li>\n  <li>Income from sale of tea grown and manufactured in Shimla: ₹ 4,00,000</li>\n  <li>Income from sapling and seedling grown in a nursery at Cochin (basic operations not carried out on land): ₹ 80,000</li>\n</ol>\n<p>Compute the business income and agricultural income of Miss Vivitha for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of business income and agricultural income for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr><th>Source of income</th><th>Gross (₹)</th><th>Business %</th><th>Business Income (₹)</th><th>Agricultural Income (₹)</th></tr>\n  <tr><td>(i) Centrifuged latex from rubber plants grown in India</td><td>3,00,000</td><td>35%</td><td>1,05,000</td><td>1,95,000</td></tr>\n  <tr><td>(ii) Coffee grown and cured in India</td><td>1,00,000</td><td>25%</td><td>25,000</td><td>75,000</td></tr>\n  <tr><td>(iii) Coffee grown, cured, roasted &amp; grounded outside India (Colombo)</td><td>2,50,000</td><td>100%</td><td>2,50,000</td><td>-</td></tr>\n  <tr><td>(iv) Tea grown and manufactured in India</td><td>4,00,000</td><td>40%</td><td>1,60,000</td><td>2,40,000</td></tr>\n  <tr><td>(v) Saplings and seedlings grown in nursery in India (s. 2(5)(d))</td><td>80,000</td><td>-</td><td>Nil</td><td>80,000</td></tr>\n  <tr><td><strong>Total</strong></td><td></td><td></td><td><strong>5,40,000</strong></td><td><strong>5,90,000</strong></td></tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch3_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession)",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Depreciation on Discarded Asset",
+      "Upfront Interest on Debentures"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Examine critically the following cases in the context of provisions contained in the Income-tax Act, 2025 relevant for Tax Year 2026-27. Support the answers with relevant case laws:</p>\n<ol type=\"a\">\n  <li>Mr. Janak is proprietor of M/s. Yash Texnit. The entire block of Plant &amp; Machinery (15%) has 20 machinery items as at 31-03-2027. One packing machinery became obsolete and was discarded in July 2026. Assessee claimed total depreciation of ₹ 40 lakhs (including ₹ 4 lakhs on the discarded machinery). The A.O. disallowed ₹ 4 lakhs. Comment on the validity of the A.O.’s action.</li>\n  <li>X Ltd. issued 5-year debentures in T.Y. 2026-27 with an option of one-time upfront interest payment of ₹ 60 per debenture. Company paid the upfront interest in the first year and claimed full deduction in its return, though it wrote it off over 5 years in books. The A.O. restricted deduction to 1/5th in T.Y. 2026-27. Examine the correctness of the A.O.’s action.</li>\n</ol>",
+    "solution_html": "<p><strong>(a)</strong> Following <em>CIT v. Yamaha Motor India Pvt. Ltd. (2010) 328 ITR 297 (Del)</em>, the expression “used for the purposes of the business” in section 33 covers use in earlier years as well, provided the block continues to exist. Since the discarded machinery was not sold or disposed of, there is no “moneys payable” u/s 66(13) to deduct from the WDV of the block. Hence, <strong>the A.O.’s action in disallowing ₹ 4 lakhs is invalid</strong>.</p>\n<br>\n<p><strong>(b)</strong> Following <em>Taparia Tools Ltd. v. JCIT (2015) 372 ITR 605 (SC)</em>, under section 32(b), once the liability to pay upfront interest arose, was quantified, and was discharged in T.Y. 2026-27, the entire upfront interest is allowable in T.Y. 2026-27 regardless of its deferred treatment in the books of account. Hence, <strong>the A.O.’s action in restricting deduction to 1/5th is incorrect</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession)",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Depreciation",
+      "Section 33"
+    ],
+    "placement": 3,
+    "marks": 8,
+    "question_html": "<p>Compute the quantum of depreciation available under section 33 in respect of the following items of Plant and Machinery purchased by PQR Textile Ltd. (newly started during T.Y. 2026-27, manufacturing textile fabrics, paying by account payee cheque, not opting for section 200) for the year ended 31-3-2027, and compute WDV as on 1.4.2027:</p>\n<table border=\"1\">\n  <tr><th>Particulars</th><th>₹ in crores</th></tr>\n  <tr><td>New machinery installed on 1-5-2026</td><td>84</td></tr>\n  <tr><td>New Windmill purchased and installed on 18-6-2026</td><td>22</td></tr>\n  <tr><td>Lorries for transporting goods to sales depots (put to use in July, 2026)</td><td>3</td></tr>\n  <tr><td><strong>Items purchased after 30th November 2026:</strong></td><td></td></tr>\n  <tr><td>Fork-lift trucks, used inside factory</td><td>4</td></tr>\n  <tr><td>Computers installed in office premises</td><td>1</td></tr>\n  <tr><td>Computers installed in factory</td><td>2</td></tr>\n  <tr><td>New imported machinery (arrived 30-03-2027, installed 3-4-2027)</td><td>12</td></tr>\n</table>",
+    "solution_html": "<p><strong>Computation of Depreciation u/s 33 for T.Y. 2026-27 (₹ in crores)</strong></p>\n<ul>\n  <li><strong>15% Block (≥ 180 days):</strong> New machinery (84) + Lorries (3) = 87.00 → Normal @ 15% = <strong>13.05</strong>; Additional @ 20% on 84 (lorries ineligible) = <strong>16.80</strong>.</li>\n  <li><strong>15% Block (&lt; 180 days):</strong> Fork-lift trucks (4.00) → Normal @ 7.5% = <strong>0.30</strong>; Additional @ 10% = <strong>0.40</strong> (fork-lift used inside factory is not a road transport vehicle).</li>\n  <li><strong>40% Block (≥ 180 days):</strong> Windmill (22.00) → Normal @ 40% = <strong>8.80</strong>; Additional @ 20% = <strong>4.40</strong>.</li>\n  <li><strong>40% Block (&lt; 180 days):</strong> Office computers (1.00) + Factory computers (2.00) = 3.00 → Normal @ 20% = <strong>0.60</strong>; Additional @ 10% on factory computers (2.00) = <strong>0.20</strong> (office computers ineligible).</li>\n  <li><strong>New imported machinery (12.00):</strong> Not installed/put to use in T.Y. 2026-27 → <strong>Nil depreciation</strong>.</li>\n</ul>\n<p><strong>Total Depreciation u/s 33 = ₹ 44.55 crores</strong> (Normal: ₹ 22.75 cr + Additional: ₹ 21.80 cr).</p>\n<p><strong>Closing WDV as on 1.4.2027:</strong> 15% Block = 103.00 − 13.35 − 17.20 = <strong>₹ 72.45 crores</strong>; 40% Block = 25.00 − 9.40 − 4.60 = <strong>₹ 11.00 crores</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession)",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Allowability of Expenditure",
+      "Section 34(2)(a)",
+      "Section 35(b)(ii)",
+      "Section 37"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p><strong>(A)</strong> Examine the taxability and/or allowability for T.Y. 2026-27:</p>\n<ol type=\"i\">\n  <li>Secret commission was paid during T.Y. 2026-27.</li>\n  <li>P Ltd. paid dollars equivalent to ₹ 50 lakhs as sales commission without TDS to Mr. Rodrigues, a UK citizen and non-resident who acted as agent for booking orders from customers outside India.</li>\n</ol>\n<p><strong>(B)</strong> Can the following transactions be covered under section 37 for disallowance?</p>\n<ol type=\"i\">\n  <li>A bank guarantee given by a company towards disputed tax liabilities.</li>\n  <li>Interest payable to Goods and Services Tax Department but not paid before the due date specified in section 263(1).</li>\n</ol>",
+    "solution_html": "<p><strong>(A)(i) Secret commission:</strong> Under <strong>section 34(2)(a)</strong>, expenditure incurred for any purpose which is an offence or prohibited by law is not allowable. Hence, secret commission is <strong>disallowed</strong>.</p>\n<p><strong>(A)(ii) Commission to non-resident agent outside India:</strong> Since Mr. Rodrigues rendered services outside India and commission is not chargeable to tax in India, TDS is not deductible and <strong>disallowance u/s 35(b)(ii) is not attracted</strong>.</p>\n<p><strong>(B)(i) Bank guarantee:</strong> Following <em>CIT v. McDowell &amp; Co. Ltd. (2009) 314 ITR 167 (SC)</em>, furnishing a bank guarantee is not “actual payment” as required u/s 37; hence <strong>deduction cannot be claimed</strong>.</p>\n<p><strong>(B)(ii) Interest payable to GST Department:</strong> Following <em>Mewar Motors v. CIT (2003) 260 ITR 218 (Raj)</em>, interest on GST is part of GST and if not paid before the due date u/s 263(1), it <strong>attracts disallowance u/s 37</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession)",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Computation of Total Income",
+      "Section 26",
+      "Section 36(4)",
+      "Section 37",
+      "Section 38"
+    ],
+    "placement": 1,
+    "marks": 14,
+    "question_html": "<p>ILT Limited is engaged in manufacturing of pipes and tubes. The profit and loss account of the company for the year ended 31st March, 2027 shows a net profit of ₹ 405 lakhs. Compute total income of the company for T.Y. 2026-27 indicating reasons for treatment of each item, assuming it has not opted for section 200 or 201:</p>\n<ol type=\"i\">\n  <li>A group free air ticket was provided by a supplier for reaching a certain volume of purchase during F.Y. 2026-27. The same is encashed by the company for ₹ 10 lakhs in April 2026 and credited to General Reserve Account.</li>\n  <li>A regular supplier of raw materials agreed for settlement of ₹ 8 lakhs instead of ₹ 10 lakhs for poor quality of material supplied during the tax year, which was not given effect in the running account of the supplier.</li>\n  <li>Andhra Bank sanctioned and disbursed a term loan in F.Y. 2023-24 for ₹ 50 lakhs. Interest of ₹ 8 lakhs was in arrears. The bank converted arrear interest into a new loan repayable in 10 equal instalments. During the year, the company paid 2 instalments and reduced them from Funded Interest in the Balance Sheet.</li>\n  <li>The company remitted ₹ 5 lakhs as interest to a USA company on a loan taken 2 years ago. Tax deducted u/s 393(2) was deposited on 15th July, 2027. The said interest was debited to P&amp;L A/c.</li>\n  <li>Sandeep, a sales executive stationed at HO Delhi, was on official tour in Bangalore from 31st May to 18th June 2026 and 28th Sept to 15th Oct 2026. The company paid Sandeep’s salary in cash from its Bangalore office for May 2026 (₹ 45,000) and Sept 2026 (₹ 47,000) (net of TDS), as Sandeep has no bank account at Bangalore.</li>\n  <li>The company contributed ₹ 50,000 by account payee cheque to an electoral trust, included under “General Expenses”.</li>\n</ol>",
+    "solution_html": "<p><strong>Computation of total income of ILT Ltd. for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr><th>Particulars</th><th>₹ (in lakhs)</th><th>₹ (in lakhs)</th></tr>\n  <tr><td>Net profit as per profit and loss account</td><td></td><td>405.00</td></tr>\n  <tr><td colspan=\"3\"><strong>Add: Items disallowed / income not credited to P&amp;L:</strong></td></tr>\n  <tr><td>(i) Value of free air ticket encashed (taxable u/s 26(2)(f))</td><td>10.00</td><td></td></tr>\n  <tr><td>(ii) Waiver of ₹ 2 lakhs by raw material supplier (deemed income u/s 38(1)(a))</td><td>2.00</td><td></td></tr>\n  <tr><td>(iv) Interest to USA company: TDS deposited before due date u/s 263(1) → no disallowance u/s 35(b)(ii)</td><td>-</td><td></td></tr>\n  <tr><td>(v) Cash salary to Sandeep on temporary posting ≥ 15 days without bank account in Bangalore → covered by Rule 26, no disallowance u/s 36(4)</td><td>-</td><td></td></tr>\n  <tr><td>(vi) Contribution to electoral trust (disallowed in PGBP)</td><td>0.50</td><td>12.50</td></tr>\n  <tr><td></td><td></td><td><strong>417.50</strong></td></tr>\n  <tr><td><strong>Less:</strong> (iii) Funded interest actually paid u/s 37(1) (2 instalments × ₹ 0.80 lakh)</td><td></td><td>(1.60)</td></tr>\n  <tr><td><strong>Business Income / Gross Total Income</strong></td><td></td><td><strong>415.90</strong></td></tr>\n  <tr><td>Less: Deduction u/s 136 for contribution to electoral trust</td><td></td><td>(0.50)</td></tr>\n  <tr><td><strong>Total Income</strong></td><td></td><td><strong>415.40</strong></td></tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch3_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession)",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Tea Development Account",
+      "Section 48"
+    ],
+    "placement": 5,
+    "marks": 8,
+    "question_html": "<p>G Ltd., engaged in growing and manufacturing tea in India, had composite business profits before allowing deduction u/s 48 of ₹ 60,00,000 for the year ended 31.03.2026. On 01.09.2026, it deposited ₹ 11,00,000 in the Tea Development Account. During T.Y. 2024-25, G Ltd. incurred a business loss of ₹ 14,00,000 (carried forward). On 25.01.2027, it withdrew ₹ 10 lakhs from the deposit account and utilized it as under: ₹ 6,00,000 for purchase of non-depreciable asset as per scheme; ₹ 3,00,000 for machinery installed in office premises; ₹ 1,00,000 spent for scheme on 5.4.2027.</p>\n<p>(i) Determine business income of G Ltd. and tax consequences in T.Y. 2026-27.<br>(ii) What will be the consequence if the asset purchased for ₹ 6,00,000 is sold for ₹ 8,00,000 in April 2027?</p>",
+    "solution_html": "<p><strong>(i) Tax consequences in T.Y. 2026-27:</strong></p>\n<ul>\n  <li><strong>₹ 6,00,000</strong> (non-depreciable asset as per scheme): Not taxable (no further deduction u/s 48 as ₹ 11L deposit was already allowed in T.Y. 2025-26).</li>\n  <li><strong>₹ 3,00,000</strong> (machinery installed in office premises): Non-permissible utilization → deemed composite income under para 3(3) of Schedule IX.</li>\n  <li><strong>₹ 1,00,000</strong> (spent on 05.04.2027, after T.Y. 2026-27): Deemed composite income under para 3(4) of Schedule IX.</li>\n  <li><strong>Segregation:</strong> On total deemed income of ₹ 4,00,000, <strong>40% = ₹ 1,60,000 is taxable business income</strong> and <strong>60% = ₹ 2,40,000 is exempt agricultural income</strong>.</li>\n</ul>\n<p><em>(Working Note for T.Y. 2025-26: Composite profit ₹ 60,00,000 − s. 48 deduction ₹ 11,00,000 = ₹ 49,00,000 → 40% business income ₹ 19,60,000 − b/f loss ₹ 14,00,000 = ₹ 5,60,000.)</em></p>\n<p><strong>(ii) Sale of ₹ 6,00,000 asset for ₹ 8,00,000 in April 2027 (within 8 years):</strong></p>\n<ul>\n  <li>Cost of asset (₹ 6,00,000) is deemed composite business income in T.Y. 2027-28: <strong>40% = ₹ 2,40,000 taxable business income</strong>; 60% = ₹ 3,60,000 agricultural income.</li>\n  <li><strong>Short-term capital gain:</strong> ₹ 8,00,000 − ₹ 6,00,000 = <strong>₹ 2,00,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch3_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession)",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Computation of Total Income",
+      "Section 46",
+      "Section 35(b)(i)",
+      "Section 36(2)"
+    ],
+    "placement": 1,
+    "marks": 14,
+    "question_html": "<p>The trading and profit and loss account of Pingu Trading Pvt. Ltd. for the year ended 31.03.2027 shows: Opening Stock ₹ 3,75,000; Purchases ₹ 1,25,75,000; Freight &amp; Cartage ₹ 1,26,000; Sales ₹ 1,55,50,000; Closing Stock ₹ 4,50,000; Gross Profit ₹ 29,24,000. P&amp;L credits: Gross Profit ₹ 29,24,000; Income-tax refund ₹ 20,000; Warehousing charges ₹ 15,00,000. P&amp;L debits: Bonus to staff ₹ 47,500; Rent of premises ₹ 53,500; Advertisement ₹ 5,000; Bad Debts ₹ 75,000; Interest on loans ₹ 1,67,500; Depreciation ₹ 71,500; GST demand paid ₹ 1,08,350; Miscellaneous expenses ₹ 5,25,650; Net profit ₹ 33,90,000.</p>\n<p>Additional information:</p>\n<ol type=\"i\">\n  <li>Survey u/s 253 on 31.3.2027 revealed opening stock on 31.3.2026 was ₹ 8,75,000, unrecorded sale of ₹ 75,000 on 13.3.2027, and accepted closing stock on 31.3.2027 of ₹ 12,50,000.</li>\n  <li>Income-tax refund includes ₹ 4,570 interest.</li>\n  <li>Bonus includes ₹ 7,500 paid in Dec 2026 (provided on 31.03.2026).</li>\n  <li>Rent includes ₹ 5,500 on repairs (not obligatory per agreement).</li>\n  <li>Advertisement includes ₹ 2,500 for political party souvenir (account payee cheque).</li>\n  <li>Miscellaneous expenses include: (a) ₹ 15,000 contractual penalty for non-delivery; (b) ₹ 1,00,000 to director’s wife (junior lawyer) for legal opinion (normal fee ₹ 25,000); (c) ₹ 1,00,000 to Electoral Trust by cheque.</li>\n  <li>GST demand includes ₹ 5,300 penalty for delayed return filing and ₹ 12,750 interest for delayed tax deposit.</li>\n  <li>Company invested ₹ 25 lakhs in constructing a rural warehouse for agricultural produce (available from 15.09.2026; income credited as Warehousing charges).</li>\n  <li>Depreciation under Income-tax Act, 2025 is ₹ 65,000.</li>\n  <li>Interest on loans includes ₹ 80,000 paid to Mr. X (resident) without TDS.</li>\n</ol>\n<p>Compute total income for T.Y. 2026-27 ignoring MAT and section 200.</p>",
+    "solution_html": "<p><strong>Computation of Total Income of Pingu Trading Pvt. Ltd. for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr><th>Particulars</th><th>Amount (₹)</th></tr>\n  <tr><td>Net profit as per P&amp;L A/c</td><td>33,90,000</td></tr>\n  <tr><td>Less: Income-tax refund credited (₹ 15,430 exempt; ₹ 4,570 IFOS)</td><td>(20,000)</td></tr>\n  <tr><td>Add: Advertisement in political party souvenir u/s 34(2)(c)</td><td>2,500</td></tr>\n  <tr><td>Add: Excess payment to director’s wife u/s 36(2) (₹ 1,00,000 − ₹ 25,000)</td><td>75,000</td></tr>\n  <tr><td>Add: Payment to electoral trust by cheque</td><td>1,00,000</td></tr>\n  <tr><td>Add: GST penalty for delayed return filing</td><td>5,300</td></tr>\n  <tr><td>Add: Depreciation as per books</td><td>71,500</td></tr>\n  <tr><td>Add: 30% of ₹ 80,000 interest to Mr. X without TDS u/s 35(b)(i)</td><td>24,000</td></tr>\n  <tr><td>Less: Depreciation under Income-tax Act, 2025</td><td>(65,000)</td></tr>\n  <tr><td>Less: Warehousing charges (specified business u/s 46 considered separately)</td><td>(15,00,000)</td></tr>\n  <tr><td><strong>Income from business (other than specified business)</strong></td><td><strong>20,83,300</strong></td></tr>\n  <tr><td>Add: Undisclosed GP difference from survey u/s 253 (Revised GP ₹ 32,99,000 − ₹ 29,24,000)</td><td>3,75,000</td></tr>\n  <tr><td><strong>Total PGBP (Specified business u/s 46: ₹ 15,00,000 − ₹ 25,00,000 = ₹ 10,00,000 loss c/f u/s 114)</strong></td><td><strong>24,58,300</strong></td></tr>\n  <tr><td>Add: Income from Other Sources (Interest on IT refund)</td><td>4,570</td></tr>\n  <tr><td><strong>Gross Total Income</strong></td><td><strong>24,62,870</strong></td></tr>\n  <tr><td>Less: Deduction u/s 136 (Political party ₹ 2,500 + Electoral trust ₹ 1,00,000)</td><td>(1,02,500)</td></tr>\n  <tr><td><strong>Total Income</strong></td><td><strong>23,60,370</strong></td></tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch3_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession)",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Pre-payment Premium",
+      "Emergency Spares"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p><strong>(a)</strong> A Ltd. paid IDBI Bank a lump sum pre-payment premium of ₹ 1.2 lakhs on 7.4.2027 for restructuring its debts and reducing its rate of interest. It claimed the entire sum as business expenditure for T.Y. 2026-27. The A.O. held it should be amortised over 10 years (loan tenure) and allowed only 10%. Discuss whether A Ltd.’s contention is correct or the A.O.’s.</p>\n<p><strong>(b)</strong> Explain the tax treatment of emergency spares (of plant and machinery) acquired during the year which, even though kept ready for use, have not actually been used during the relevant tax year.</p>",
+    "solution_html": "<p><strong>(a)</strong> Following <em>CIT v. Gujarat Guardian Ltd. (2009) 177 Taxman 434 (Del)</em>, pre-payment premium is “interest” u/s 2(59), deductible u/s 32(b), and governed by <strong>section 37(2)(e)</strong> (actual payment to specified financial entity IDBI Bank). Thus, the entire lump-sum is deductible in the year of actual payment. Hence, <strong>A Ltd.’s contention is correct</strong> (note: since paid on 7.4.2027, if paid before due date u/s 263(1) for T.Y. 2026-27, it is allowable in T.Y. 2026-27).</p>\n<br>\n<p><strong>(b)</strong> As per ICDS V and <em>CIT v. Insilco Ltd. (2010) 320 ITR 322 (Del)</em>, emergency spares specific to an item of plant and machinery with irregular use are capitalised as part of the fixed asset. The expression “used for the purposes of business” u/s 33 embraces both active and <strong>passive use</strong> (kept ready for use). Hence, the assessee is entitled to <strong>capitalise and claim depreciation</strong> on such emergency spares.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch3_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession)",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Telecom Licence Amortisation",
+      "Section 52"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>“Easy Call Ltd.”, to provide telecom services in Mumbai, obtained a licence on 1.4.2024 for a period of 10 years ending on 31.3.2034 against a fee of ₹ 27 lakhs to be paid in 3 installments of ₹ 9 lakhs each by April 2024, April 2025 and April 2026, respectively. The company commenced business on 1.4.2025. Explain how the payment shall be dealt with under the Income-tax Act, 2025 and the amount deductible for T.Y. 2026-27.</p>",
+    "solution_html": "<p>Under <strong>section 52</strong>, telecom licence fee actually paid is amortised equally over the unexpired period of the licence (commencing from the year of commencement of business, i.e., T.Y. 2025-26, or year of payment if later):</p>\n<table border=\"1\">\n  <tr><th>Tax year of payment</th><th>Unexpired period</th><th>Instalment paid (₹)</th><th>Deduction per year (₹)</th></tr>\n  <tr><td>2024-25</td><td>9 years (from 2025-26)</td><td>9,00,000</td><td>1,00,000</td></tr>\n  <tr><td>2025-26</td><td>9 years</td><td>9,00,000</td><td>1,00,000</td></tr>\n  <tr><td>2026-27</td><td>8 years</td><td>9,00,000</td><td>1,12,500</td></tr>\n  <tr><td colspan=\"3\"><strong>Total deduction u/s 52 for T.Y. 2026-27</strong></td><td><strong>3,12,500</strong></td></tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch3_tyk9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession)",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Computation of Business Income",
+      "Section 36(2)",
+      "Section 36(4)",
+      "Section 45(2)"
+    ],
+    "placement": 3,
+    "marks": 8,
+    "question_html": "<p>Alpha Ltd., a manufacturing company, has disclosed a net profit of ₹ 12.50 lakhs for the year ended 31st March, 2027. Compute the taxable income (ignore section 200) for T.Y. 2026-27, explaining each adjustment:</p>\n<ol type=\"i\">\n  <li>Advertisement expenditure debited to P&amp;L A/c includes ₹ 60,000 paid in cash to the sister concern of a director (market value ₹ 52,000).</li>\n  <li>Repairs of plant and machinery includes ₹ 1.80 lakhs towards replacement of worn-out parts (does not increase future benefit beyond previously assessed standard).</li>\n  <li>₹ 6,000 liability foregone by a creditor taken to general reserve (original purchase debited to P&amp;L in T.Y. 2022-23).</li>\n  <li>Sale proceeds of import entitlements of ₹ 1 lakh credited to P&amp;L A/c (claimed as capital receipt).</li>\n  <li>In-house R&amp;D (approved by prescribed authority, biotechnology business): Research equipment ₹ 1,50,000 + Remuneration to scientists ₹ 50,000 = ₹ 2,00,000 debited to P&amp;L A/c.</li>\n</ol>",
+    "solution_html": "<p><strong>Computation of taxable income of Alpha Ltd. for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr><th>Particulars</th><th>Amount (₹)</th></tr>\n  <tr><td>Net profit as per P&amp;L A/c</td><td>12,50,000</td></tr>\n  <tr><td>1(i). Excess payment to relative disallowed u/s 36(2) (₹ 60,000 − ₹ 52,000)</td><td>8,000</td></tr>\n  <tr><td>1(ii). Balance ₹ 52,000 paid in cash (&gt; ₹ 10,000) disallowed u/s 36(4)</td><td>52,000</td></tr>\n  <tr><td>2. Replacement of worn-out parts: Current repairs u/s 28 (allowable; no adjustment)</td><td>-</td></tr>\n  <tr><td>3. Liability foregone by creditor credited to reserve (taxable u/s 38(1)(a))</td><td>6,000</td></tr>\n  <tr><td>4. Sale proceeds of import entitlements (taxable u/s 26(2)(e); already credited)</td><td>-</td></tr>\n  <tr><td>5. In-house R&amp;D expenditure: 100% allowable u/s 45(2)(i) (already debited)</td><td>-</td></tr>\n  <tr><td><strong>Taxable Income</strong></td><td><strong>13,16,000</strong></td></tr>\n</table>"
+  },
+  {
+    "question_id": "dt_may27_ch3_tyk10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 3 (Profits and Gains of Business or Profession)",
+    "chapter_name": [
+      "Profits and Gains of Business or Profession",
+      "Depreciation - Ownership",
+      "Bad Debts - Succession"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<ol type=\"i\">\n  <li>A corporation was set up by the State Government transferring all the buses owned by it for ₹ 75 lakhs, discharged by issue of equity shares. Can depreciation be denied in the Corporation’s hands on the ground that there was no registration of the buses in favour of the Corporation?</li>\n  <li>Ravi succeeded to his father’s business in 2024. In T.Y. 2026-27, Ravi wrote off the balance in the name of ‘Y’ relating to supplies made by his father. Is the write-off eligible for deduction?</li>\n</ol>",
+    "solution_html": "<p><strong>(i)</strong> Following <em>Mysore Minerals Ltd. v. CIT (1999) 239 ITR 775 (SC)</em>, anyone in possession of property in his own title exercising dominion over it to the exclusion of others is the owner for claiming depreciation u/s 33. Registration is only a formality to perfect title. Therefore, <strong>depreciation cannot be denied</strong>.</p>\n<br>\n<p><strong>(ii)</strong> Following <em>CIT v. T. Veerabhadra Rao, K. Koteswara Rao &amp; Co. (1985) 155 ITR 152 (SC)</em>, bad debt written off u/s 31(2) is allowable even to the successor of a business in respect of debts relating to supplies made by the predecessor. Hence, <strong>Ravi is eligible for deduction</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 1",
+    "chapter_name": [
       "Capital Gains",
-      "Section 50C",
-      "Section 54"
+      "Conversion of Capital Asset into Stock-in-Trade",
+      "Section 67(6)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>X converts his capital asset (shares of company acquired on June 10, 2020 for ₹ 60,000) into stock-in-trade on March 10, 2026. The fair market value on the date of the above conversion was ₹ 5,50,000. He subsequently sells the stock-in-trade so converted for ₹ 6,00,000 on June 10, 2026. Examine the tax implication.</p>",
+    "solution_html": "<p>Since the capital asset is converted into stock-in-trade on March 10, 2026, it is a transfer u/s 2(109) during T.Y. 2025-26, but capital gains are chargeable to tax in <strong>T.Y. 2026-27</strong> (year of sale of stock-in-trade) u/s 67(6).</p>\n<ul>\n  <li><strong>Long-term capital gains (T.Y. 2026-27):</strong> FMV on conversion (₹ 5,50,000) − Cost of acquisition (₹ 60,000) = <strong>₹ 4,90,000</strong>.</li>\n  <li><strong>Business profits (T.Y. 2026-27):</strong> Sale price (₹ 6,00,000) − FMV on conversion (₹ 5,50,000) = <strong>₹ 50,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 2",
+    "chapter_name": [
+      "Capital Gains",
+      "Exempt Transfers",
+      "Section 70(1)(f)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>M held 2,000 shares in company ABC Ltd. This company amalgamated with another company during the Tax year ending 31-3-2027. Under the scheme of amalgamation, M was allotted 1,000 shares in the new company. The market value of shares allotted is higher by ₹ 50,000 than the value of holding in ABC Ltd.</p>\n<p>The Assessing Officer proposes to treat the transaction as exchange and to tax ₹ 50,000 as capital gain. Is he justified?</p>",
+    "solution_html": "<p>Assuming that the amalgamated company is an Indian company, the transaction is squarely covered by the exemption under <strong>section 70(1)(f)</strong> (transfer of shares by a shareholder in a scheme of amalgamation in consideration of allotment of shares in the amalgamated Indian company is not regarded as transfer). Therefore, the proposal of the Assessing Officer to treat the transaction as an exchange and tax ₹ 50,000 is <strong>not justified</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 3",
+    "chapter_name": [
+      "Capital Gains",
+      "Exempt Transfers",
+      "Section 70"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>In which of the following situations capital gains tax liability does not arise?</p>\n<ol type=\"i\">\n  <li>Mr. A purchased gold in 1970 for ₹ 2,500. In T.Y. 2026-27, he gifted it to his son at the time of marriage (FMV on date of gift: ₹ 1,00,000).</li>\n  <li>A house property is purchased by a HUF in 1967 for ₹ 20,000. It is given to one of the family members in T.Y. 2026-27 at the time of partition of the family (FMV: ₹ 12,00,000).</li>\n  <li>Mr. B purchased 74 convertible debentures for ₹ 40,000 in 1995 which are converted into 740 shares worth ₹ 85,000 in November 2026 by the company.</li>\n</ol>",
+    "solution_html": "<p>Capital gains tax liability does <strong>not</strong> arise in any of the three situations:</p>\n<ol type=\"i\">\n  <li><strong>Gift by individual:</strong> Under <strong>section 70(1)(b)</strong>, transfer of a capital asset by an individual under a gift is not regarded as transfer.</li>\n  <li><strong>HUF partition:</strong> Under <strong>section 70(1)(a)</strong>, transfer of a capital asset (in kind) on total or partial partition of a HUF is not regarded as transfer.</li>\n  <li><strong>Conversion of debentures into shares:</strong> Under <strong>section 70(1)(z)</strong>, transfer by way of conversion of bonds/debentures of a company into shares or debentures of that company is not regarded as transfer.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 4",
+    "chapter_name": [
+      "Capital Gains",
+      "Reverse Mortgage",
+      "Section 70(1)(zh)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Mr. Abhishek, a senior citizen, mortgaged his residential house with a bank under a notified reverse mortgage scheme. He was getting loan from bank in monthly installments. Mr. Abhishek did not repay the loan on maturity and hence gave possession of the house to the bank to discharge his loan. How will the treatment of long-term capital gain be on such reverse mortgage transaction?</p>",
+    "solution_html": "<p>Under <strong>section 70(1)(zh)</strong>, any transfer of a capital asset in a transaction of reverse mortgage under a scheme made and notified by the Central Government is not regarded as a transfer for capital gains. Hence, mortgaging the house with the bank attracts <strong>no capital gains tax</strong>.</p>\n<p>Further, under <strong>Schedule III (Table: S. No. 35)</strong>, the monthly instalment amounts received as a loan by the senior citizen are <strong>exempt from income-tax</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 5",
+    "chapter_name": [
+      "Capital Gains",
+      "Succession of Sole Proprietorship",
+      "Section 70(1)(zf)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Neerja was carrying on textile business under a proprietorship concern, Neerja Textiles. On 30.12.2026, the business was succeeded by New Look Textile Pvt. Ltd., all assets and liabilities became those of the company, and Neerja was given 52% share in the share capital (no other consideration). The assets included urban land acquired by Neerja on 19.7.2013 for ₹ 9,80,000, which the company sold on 30.03.2027 for ₹ 16,00,000. Examine the tax implications.</p>",
+    "solution_html": "<p><strong>1. On succession (30.12.2026):</strong> All conditions of <strong>section 70(1)(zf)</strong> are satisfied (all assets/liabilities transferred, ≥ 50% voting power held by sole proprietor, no other consideration). Hence, <strong>no capital gains tax arises</strong> on transfer to the company (provided Neerja holds ≥ 50% voting power for 5 years).</p>\n<p><strong>2. On sale of urban land by company (30.03.2027):</strong> Under s. 73(1) (Table: S. No. 1) and s. 2(101)(c)(B)(I), cost and holding period of Neerja are included (total &gt; 24 months → LTCA):</p>\n<ul>\n  <li>Net Sale Consideration: ₹ 16,00,000</li>\n  <li>Less: Cost of acquisition (cost to Neerja): ₹ 9,80,000</li>\n  <li><strong>Long-term capital gain = ₹ 6,20,000</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 6",
+    "chapter_name": [
+      "Capital Gains",
+      "Conversion of Capital Asset into Stock-in-Trade",
+      "Section 67(6)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>ABC Ltd. converts its capital asset acquired for ₹ 50,000 in June, 2004 into stock-in-trade in November, 2025. The fair market value on the date of conversion is ₹ 4,50,000. The stock-in-trade was sold for ₹ 6,50,000 in September, 2026. What will be the tax treatment?</p>",
+    "solution_html": "<p>Both capital gains and business income are taxable in <strong>T.Y. 2026-27</strong> (year of sale of stock-in-trade):</p>\n<ul>\n  <li><strong>Long-Term Capital Gains:</strong> FMV on conversion (₹ 4,50,000) − Cost of acquisition (₹ 50,000) = <strong>₹ 4,00,000</strong>.</li>\n  <li><strong>Profits and Gains from Business or Profession:</strong> Sale proceeds (₹ 6,50,000) − FMV on conversion (₹ 4,50,000) = <strong>₹ 2,00,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 7",
+    "chapter_name": [
+      "Capital Gains",
+      "Bonus Shares",
+      "Cost of Acquisition"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Ms. Usha purchases 1,000 equity shares in X (P) Ltd., an unlisted company, at ₹ 30 per share (brokerage 1%) in January 1996. She gets 100 bonus shares in August 2000, and 1,100 bonus shares in February 2006. FMV on April 1, 2001 is ₹ 80. On 1st January 2027, she transfers all her shares @ ₹ 200 per share (brokerage 2%). Compute the capital gains taxable in the hands of Ms. Usha for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of Long-Term Capital Gains for T.Y. 2026-27</strong></p>\n<table border=\"1\">\n  <tr><th>Particulars</th><th>1,000 Original</th><th>100 Bonus (2000)</th><th>1,100 Bonus (2006)</th></tr>\n  <tr><td>Sale proceeds @ ₹ 200</td><td>2,00,000</td><td>20,000</td><td>2,20,000</td></tr>\n  <tr><td>Less: Brokerage @ 2%</td><td>(4,000)</td><td>(400)</td><td>(4,400)</td></tr>\n  <tr><td>Net sale consideration</td><td>1,96,000</td><td>19,600</td><td>2,15,600</td></tr>\n  <tr><td>Less: Cost of acquisition (FMV on 1.4.2001 = ₹ 80 for pre-2001 shares; Nil for post-2001 bonus)</td><td>(80,000)</td><td>(8,000)</td><td>Nil</td></tr>\n  <tr><td><strong>Long-Term Capital Gain</strong></td><td><strong>1,16,000</strong></td><td><strong>11,600</strong></td><td><strong>2,15,600</strong></td></tr>\n</table>\n<p><strong>Total Long-Term Capital Gain = ₹ 3,43,200</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 8",
+    "chapter_name": [
+      "Capital Gains",
+      "Right Shares & Renunciation",
+      "Cost of Acquisition"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>Mr. R holds 1,000 shares in Star Minus Ltd. (unlisted), acquired in 2001-02 for ₹ 75,000. He is offered right shares in April 2026 at ₹ 160/share (2 for every 5 held). He retains 50% of the rights and renounces the balance in favour of Mr. Q for ₹ 30/share in May 2026. All shares are sold by Mr. R at ₹ 300/share on 15.7.2026 and Mr. Q sells his shares in December 2026 at ₹ 280/share. Compute capital gains for Mr. R and Mr. Q.</p>",
+    "solution_html": "<p><strong>In the hands of Mr. R (T.Y. 2026-27):</strong></p>\n<ul>\n  <li><strong>1,000 Original shares (LTCG):</strong> (1,000 × ₹ 300) − ₹ 75,000 = <strong>₹ 2,25,000</strong>.</li>\n  <li><strong>200 Right shares (STCG):</strong> (200 × ₹ 300) − (200 × ₹ 160) = ₹ 60,000 − ₹ 32,000 = <strong>₹ 28,000</strong>.</li>\n  <li><strong>Sale of Right Entitlement (200 rights, STCG):</strong> (200 × ₹ 30) − Nil = <strong>₹ 6,000</strong>.</li>\n  <li><strong>Total Capital Gains of Mr. R = ₹ 2,59,000</strong> (LTCG ₹ 2,25,000 + STCG ₹ 34,000).</li>\n</ul>\n<p><strong>In the hands of Mr. Q (T.Y. 2026-27):</strong></p>\n<ul>\n  <li><strong>200 shares (STCG):</strong> (200 × ₹ 280) − [200 × (₹ 30 + ₹ 160)] = ₹ 56,000 − ₹ 38,000 = <strong>₹ 18,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 9",
+    "chapter_name": [
+      "Capital Gains",
+      "Cost of Improvement",
+      "Section 90(1)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>X &amp; sons, HUF, purchased a land for ₹ 1,20,000 in T.Y. 2002-03. In T.Y. 2006-07, a partition took place when Mr. A, a coparcener, was allotted this plot valued at ₹ 1,50,000. In T.Y. 2007-08, he incurred ₹ 2,35,000 towards fencing of the plot. Mr. A sells this plot for ₹ 15,00,000 in June 2026 after incurring transfer expenses of ₹ 20,000. Compute capital gain for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of taxable capital gains for T.Y. 2026-27</strong></p>\n<ul>\n  <li>Sale consideration: ₹ 15,00,000</li>\n  <li>Less: Expenses on transfer: ₹ 20,000 → Net sale consideration: ₹ 14,80,000</li>\n  <li>Less: Cost of acquisition (cost to previous owner HUF): ₹ 1,20,000</li>\n  <li>Less: Cost of improvement (fencing): ₹ 2,35,000</li>\n  <li><strong>Long-term capital gains = ₹ 11,25,000</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 10",
+    "chapter_name": [
+      "Capital Gains",
+      "FMV as on 1.4.2001 & Cost of Improvement",
+      "Section 90"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. C purchases a house property for ₹ 1,06,000 on May 15, 1975. He incurred: (a) first floor construction in 1982-83: ₹ 3,10,000; (b) second floor construction in 2002-03: ₹ 7,35,000; (c) reconstruction in 2012-13: ₹ 5,50,000. FMV on 1.4.2001 is ₹ 8,50,000 and stamp duty value on 1.4.2001 is ₹ 8,10,000. Sold on July 10, 2026 for ₹ 78,00,000 (transfer expenses: ₹ 50,000). Compute capital gain for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of capital gain of Mr. C for T.Y. 2026-27</strong></p>\n<ul>\n  <li>Net sale consideration: ₹ 78,00,000 − ₹ 50,000 = ₹ 77,50,000</li>\n  <li>Less: Cost of acquisition (FMV on 1.4.2001 restricted to SDV on 1.4.2001): ₹ 8,10,000</li>\n  <li>Less: Cost of improvement (1982-83 ignored as pre-1.4.2001; ₹ 7,35,000 + ₹ 5,50,000): ₹ 12,85,000</li>\n  <li><strong>Long-term capital gain = ₹ 56,55,000</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 11",
+    "chapter_name": [
+      "Capital Gains",
+      "Depreciable Assets",
+      "Section 74"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Rajawat &amp; Co., a sole proprietorship owns six machines (15% block). Opening WDV for T.Y. 2026-27 was ₹ 8,50,000. Three old machines were sold on 10th June, 2026 for ₹ 11,00,000. A second-hand plant was bought for ₹ 8,50,000 on 30th November, 2026.</p>\n<p>(i) Determine depreciation for T.Y. 2026-27.<br>(ii) Compute capital gains for T.Y. 2026-27.<br>(iii) If the three machines were sold for ₹ 21,00,000, what would change?</p>",
+    "solution_html": "<p><strong>(i) Depreciation for T.Y. 2026-27:</strong> Opening WDV (₹ 8,50,000) + Addition (₹ 8,50,000) − Sale (₹ 11,00,000) = Closing WDV ₹ 6,00,000. Since new asset is put to use &lt; 180 days, depreciation @ 7.5% = <strong>₹ 45,000</strong>.</p>\n<p><strong>(ii) Capital gains:</strong> <strong>Nil</strong>, as block continues to exist and sale consideration is less than WDV of block.</p>\n<p><strong>(iii) If sold for ₹ 21,00,000:</strong> Sale consideration (₹ 21,00,000) exceeds Opening WDV + Additions (₹ 17,00,000) → <strong>Short-Term Capital Gains u/s 74 = ₹ 4,00,000</strong> (depreciation = Nil).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 12",
+    "chapter_name": [
+      "Capital Gains",
+      "Slump Sale",
+      "Section 77"
+    ],
+    "placement": 3,
+    "marks": 8,
+    "question_html": "<p>M/s Sriram Enterprises, a proprietorship having 2 units, transferred Unit 1 (started in 2005-06) on 1.4.2026 by way of slump sale for ₹ 14 lakhs (transfer expenses: ₹ 38,000). Balance Sheet as on 31.3.2026: Own Capital ₹ 17L, Revaluation Reserve (Unit 1 land) ₹ 5L, Bank Loan ₹ 4L (70% Unit 1), Trade Creditors ₹ 3.50L (25% Unit 1). Unit 1 Assets: Land ₹ 13L (SDV on 1.4.2026: ₹ 10L), Machinery (WDV as per Act) ₹ 4L, Debtors ₹ 2L, Patents (acquired 1.7.2024, no depreciation charged) ₹ 2.50L. Compute capital gain for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of Capital Gains on Slump Sale of Unit 1</strong></p>\n<ul>\n  <li><strong>FMV1 (Net FMV of assets):</strong> Land SDV (₹ 10,00,000) + Machinery (₹ 4,00,000) + Debtors (₹ 2,00,000) + Patents (₹ 2,50,000) − Liabilities [Bank loan 70% of ₹ 4L (₹ 2,80,000) + Creditors 25% of ₹ 3.50L (₹ 87,500) = ₹ 3,67,500] = <strong>₹ 14,82,500</strong>.</li>\n  <li><strong>FMV2 (Monetary consideration):</strong> ₹ 14,00,000.</li>\n  <li><strong>Full value of consideration</strong> (higher of FMV1 or FMV2) = ₹ 14,82,500; Less: Expenses ₹ 38,000 = <strong>Net consideration ₹ 14,44,500</strong>.</li>\n  <li><strong>Net Worth:</strong> Land excl. revaluation (₹ 8,00,000) + Machinery (₹ 4,00,000) + Debtors (₹ 2,00,000) + Patents WDV u/s 41(1)(c) [₹ 2,50,000 − 25% − 25% = ₹ 1,40,625] − Liabilities (₹ 3,67,500) = <strong>₹ 11,73,125</strong>.</li>\n  <li><strong>Long-Term Capital Gain = ₹ 14,44,500 − ₹ 11,73,125 = ₹ 2,71,375</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill13",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 13",
+    "chapter_name": [
+      "Capital Gains",
+      "Forfeiture of Advance by Previous Owner",
+      "Section 73"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Mr. Kay purchases a house property on April 10, 1992 for ₹ 65,000 (FMV on 1.4.2001: ₹ 2,70,000; SDV on 1.4.2001: ₹ 2,20,000). On August 31, 2004, Mr. Kay entered into a sale agreement with Mr. Jay and forfeited ₹ 60,000 advance. In May 2008, Mr. Kay constructed the first floor for ₹ 2,35,000. In January 2009, Mr. Kay gifted the house to his brother Mr. Dee. On June 10, 2026, Mr. Dee sold the house for ₹ 15,00,000. Compute capital gains in the hands of Mr. Dee for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of taxable capital gains of Mr. Dee for T.Y. 2026-27</strong></p>\n<ul>\n  <li>Sale consideration: ₹ 15,00,000</li>\n  <li>Less: Cost of acquisition (FMV on 1.4.2001 restricted to SDV on 1.4.2001; advance forfeited by <em>previous owner</em> Mr. Kay is <strong>not</strong> deducted): ₹ 2,20,000</li>\n  <li>Less: Cost of improvement (first floor by previous owner): ₹ 2,35,000</li>\n  <li><strong>Long-term capital gain = ₹ 10,45,000</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill14",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 14",
+    "chapter_name": [
+      "Capital Gains",
+      "Advance Money Forfeited",
+      "Section 81"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Mr. X purchases a house property in December 1993 for ₹ 5,25,000 and spent ₹ 1,75,000 on improvement in March 1997. He forfeited ₹ 40,000 advance from Mr. Z in May 2007 and sold the property to Mr. Y in March 2027 for ₹ 52,00,000. FMV on 1.4.2001 was ₹ 11,90,000 and SDV on 1.4.2001 was ₹ 10,20,000. Compute capital gain for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Capital gains in the hands of Mr. X for T.Y. 2026-27</strong></p>\n<ul>\n  <li>Sale proceeds: ₹ 52,00,000</li>\n  <li>Less: Cost of acquisition [SDV on 1.4.2001 (₹ 10,20,000) − Advance forfeited pre-1.4.2014 (₹ 40,000)]: ₹ 9,80,000</li>\n  <li>Less: Cost of improvement (1997 improvement ignored as pre-1.4.2001): Nil</li>\n  <li><strong>Long-term capital gains = ₹ 42,20,000</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill15",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 15",
+    "chapter_name": [
+      "Capital Gains",
+      "Compulsory Acquisition of Urban Agricultural Land",
+      "Schedule III"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. Kumar has an agricultural land costing ₹ 6 lakhs in Lucknow on 1.4.2003 and has been using it for agricultural purposes till 1.8.2012 when the Government took over compulsory acquisition of this land. A compensation of ₹ 12 lakhs was settled and received by Mr. Kumar on 1.7.2026. Compute the amount of capital gains taxable in the hands of Mr. Kumar.</p>",
+    "solution_html": "<p>Under <strong>Schedule III (Table: Sl. No. 18)</strong>, capital gains arising to an individual from compulsory acquisition of urban agricultural land used for agricultural purposes for at least 2 years immediately preceding the date of transfer (with compensation received on or after 1.4.2004) are <strong>fully exempt</strong>. Hence, taxable capital gain = <strong>Nil</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill16",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 16",
+    "chapter_name": [
+      "Capital Gains",
+      "Urban Agricultural Land - Voluntary Sale",
+      "Schedule III"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Mr. Kumar acquired urban agricultural land in Lucknow for ₹ 6 lakhs on 1.4.2003 and used it for agricultural purposes until 1.8.2012, when he voluntarily sold it to his friend Mr. Sharma for ₹ 12 lakhs (consideration received on 1.7.2026). Would exemption under Schedule III (Table: Sl. No. 18) be available? Examine.</p>",
+    "solution_html": "<p>Under <strong>Schedule III (Table: Sl. No. 18)</strong>, exemption is available only in case of <strong>compulsory acquisition</strong> of urban agricultural land. Since the sale to Mr. Sharma is a voluntary sale out of his own will, the exemption is <strong>not available</strong> and the capital gains (₹ 6,00,000) will be taxable in the hands of Mr. Kumar.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill17",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 17",
+    "chapter_name": [
+      "Capital Gains",
+      "Compulsory Acquisition of Urban Agricultural Land",
+      "Schedule III"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mr. Kumar has an urban agricultural land costing ₹ 6 lakhs in Lucknow on 1.4.2003, which was compulsorily acquired by the Government on 1.8.2012 for ₹ 12 lakhs (compensation received on 1.7.2026). However, Mr. Kumar had not used this land for agricultural activities. Examine and compute taxable capital gains.</p>",
+    "solution_html": "<p>Under <strong>Schedule III (Table: Sl. No. 18)</strong>, exemption is available only when the urban agricultural land has been used for agricultural purposes during the preceding 2 years by the individual or his parent. Since it was not used for agricultural activities, exemption is <strong>not available</strong>:</p>\n<ul>\n  <li>Sale consideration: ₹ 12,00,000</li>\n  <li>Less: Cost of acquisition: ₹ 6,00,000</li>\n  <li><strong>Long-term capital gains = ₹ 6,00,000</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill18",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 18",
+    "chapter_name": [
+      "Capital Gains",
+      "Compulsory Acquisition - Company",
+      "Schedule III"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>ABC Ltd. owned an urban agricultural land used for agricultural purposes, which was compulsorily acquired by the Government and compensation was received by the company in T.Y. 2026-27. Can ABC Ltd. claim exemption under Schedule III (Table: Sl. No. 18)?</p>",
+    "solution_html": "<p><strong>No.</strong> Schedule III (Table: Sl. No. 18) exempts capital gains arising only to an <strong>individual or a HUF</strong> from transfer of agricultural land by way of compulsory acquisition. Since the land belongs to ABC Ltd. (a company), the exemption is <strong>not available</strong> and the capital gains will be taxable in the hands of ABC Ltd.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill19",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 19",
+    "chapter_name": [
+      "Capital Gains",
+      "Deduction u/s 82",
+      "Short-Term Capital Asset"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Mr. Cee purchased a residential house on July 20, 2024 for ₹ 10,00,000 and made additions incurring ₹ 2,00,000 in August 2024. He sold the house property in April, 2026 for ₹ 20,00,000 and spent ₹ 5,00,000 to purchase another house in September, 2026. Compute taxable capital gains for T.Y. 2026-27.</p>",
+    "solution_html": "<p>Since the house is sold before 24 months from purchase, it is a <strong>short-term capital asset</strong>:</p>\n<ul>\n  <li>Sale consideration: ₹ 20,00,000</li>\n  <li>Less: Cost of acquisition (₹ 10,00,000) + Cost of improvement (₹ 2,00,000) = ₹ 12,00,000</li>\n  <li><strong>Short-term capital gains = ₹ 8,00,000</strong></li>\n</ul>\n<p><em>Note:</em> Deduction u/s 82 is available only on long-term capital gains, so Mr. Cee cannot claim s. 82 deduction.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill20",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 20",
+    "chapter_name": [
+      "Capital Gains",
+      "Compulsory Acquisition of Industrial Land",
+      "Section 84"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>PQR Ltd. purchased a land for industrial undertaking in May 2004 at ₹ 3,50,000. It was compulsorily acquired by the State Government for ₹ 13,00,000 in January 2027 (received in February 2027). The company purchased another land for its industrial undertaking at ₹ 2,00,000 in March 2027. Compute taxable capital gains for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of capital gains of PQR Ltd. for T.Y. 2026-27</strong></p>\n<ul>\n  <li>Sale proceeds (Compensation received): ₹ 13,00,000</li>\n  <li>Less: Cost of acquisition: ₹ 3,50,000 → LTCG = ₹ 9,50,000</li>\n  <li>Less: Deduction u/s 84 (new land purchased for industrial undertaking): ₹ 2,00,000</li>\n  <li><strong>Taxable long-term capital gain = ₹ 7,50,000</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill21",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 21",
+    "chapter_name": [
+      "Capital Gains",
+      "Investment in Bonds",
+      "Section 85"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Long-term capital gain of ₹ 75 lakhs arising from transfer of building on 1.5.2026 will be fully exempt from tax if such capital gain is invested in the bonds redeemable after five years, issued by NHAI under section 85. Examine with reasons whether the given statement is true or false.</p>",
+    "solution_html": "<p><strong>False.</strong> Under <strong>section 85</strong>, the maximum investment in long-term specified assets (bonds of NHAI, RECL, etc., redeemable after 5 years) qualifying for deduction is capped at <strong>₹ 50 lakhs</strong>. Hence, deduction u/s 85 can be availed only up to ₹ 50 lakhs (provided invested before 1.11.2026), and the balance ₹ 25 lakhs will be taxable.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill22",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 22",
+    "chapter_name": [
+      "Capital Gains",
+      "Investment in Residential House",
+      "Section 86"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Compute taxable capital gains of Mr. D for T.Y. 2026-27: Cost of jewellery (purchased in F.Y. 2005-06): ₹ 4,52,000; Sale price of jewellery sold in June 2026: ₹ 14,50,000; Expenses on transfer: ₹ 7,000; Residential house purchased in March 2027: ₹ 5,00,000.</p>",
+    "solution_html": "<p><strong>Computation of taxable capital gains for T.Y. 2026-27</strong></p>\n<ul>\n  <li>Net consideration: ₹ 14,50,000 − ₹ 7,000 = ₹ 14,43,000</li>\n  <li>Less: Cost of acquisition: ₹ 4,52,000 → LTCG = ₹ 9,91,000</li>\n  <li>Less: Deduction u/s 86: ₹ 9,91,000 × (₹ 5,00,000 / ₹ 14,43,000) = ₹ 3,43,382</li>\n  <li><strong>Taxable long-term capital gains = ₹ 6,47,618</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_ill23",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains) - Illustration 23",
+    "chapter_name": [
+      "Capital Gains",
+      "Tax Liability Computation",
+      "Section 197",
+      "Section 198",
+      "Section 156"
+    ],
+    "placement": 4,
+    "marks": 8,
+    "question_html": "<p>Calculate the income-tax liability for T.Y. 2026-27 in the following cases under (i) default tax regime u/s 202(1), and (ii) optional tax regime:</p>\n<table border=\"1\">\n  <tr><th>Particulars</th><th>Mr. A (45)</th><th>Mrs. B (62)</th><th>Mr. C (81)</th><th>Mr. D (82)</th></tr>\n  <tr><td>Status</td><td>Non-resident</td><td>Non-resident</td><td>Resident</td><td>Non-resident</td></tr>\n  <tr><td>Other income (₹)</td><td>2,40,000</td><td>4,10,000</td><td>5,90,000</td><td>4,80,000</td></tr>\n  <tr><td>LTCG (₹)</td><td>85,000 (vacant site)</td><td>10,000 (listed equity, STT paid)</td><td>60,000 (rural agri land)</td><td>Nil</td></tr>\n</table>",
+    "solution_html": "<p><strong>(i) Under Default Tax Regime u/s 202(1) (BEL ₹ 4,00,000 for all):</strong></p>\n<ul>\n  <li><strong>Mr. A (NR):</strong> LTCG ₹ 85,000 @ 12.5% u/s 197 = ₹ 10,625 (no BEL adjustment/rebate for NR) + 4% HEC = <strong>₹ 11,050</strong>.</li>\n  <li><strong>Mrs. B (NR):</strong> LTCG ₹ 10,000 exempt u/s 198 (&lt; ₹ 1,25,000); Other income ₹ 4,10,000 → tax ₹ 500 + 4% HEC = <strong>₹ 520</strong>.</li>\n  <li><strong>Mr. C (Resident):</strong> Rural agri land not a capital asset (exempt); Tax on ₹ 5,90,000 = ₹ 9,500 − Rebate u/s 156 ₹ 9,500 = <strong>Nil</strong>.</li>\n  <li><strong>Mr. D (NR):</strong> Tax on ₹ 4,80,000 = ₹ 4,000 + 4% HEC = <strong>₹ 4,160</strong>.</li>\n</ul>\n<p><strong>(ii) Under Optional Tax Regime (NR gets BEL ₹ 2,50,000 regardless of age &amp; no s. 156 rebate; Resident 81 yrs gets BEL ₹ 5,00,000):</strong></p>\n<ul>\n  <li><strong>Mr. A (NR):</strong> ₹ 10,625 + 4% HEC = <strong>₹ 11,050</strong>.</li>\n  <li><strong>Mrs. B (NR):</strong> Tax on ₹ 4,10,000 (BEL ₹ 2,50,000) = ₹ 8,000 + 4% HEC = <strong>₹ 8,320</strong>.</li>\n  <li><strong>Mr. C (Resident, 81 yrs):</strong> Tax on ₹ 5,90,000 (BEL ₹ 5,00,000) = ₹ 18,000 (no s. 156 rebate as TI &gt; ₹ 5L) + 4% HEC = <strong>₹ 18,720</strong>.</li>\n  <li><strong>Mr. D (NR):</strong> Tax on ₹ 4,80,000 (BEL ₹ 2,50,000) = ₹ 11,500 + 4% HEC = <strong>₹ 11,960</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Forfeiture of Advance",
+      "Deduction u/s 82"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Hari acquired a residential house in Delhi on 15th April, 2002 for ₹ 9,00,000, forfeited ₹ 25,000 advance from Ms. Pari on 3rd May, 2005, and sold the house to Mr. Suri on 3rd June, 2026 for ₹ 43,00,000. On 4th April, 2026, he purchased a residential house in Delhi for ₹ 7,00,000 (paid full amount, no legal title/registration till 31.3.2027). He purchased another old house in Chennai on 14th October, 2026 for ₹ 5,00,000 (registered). Determine taxable capital gain for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of taxable capital gain of Mr. Hari for T.Y. 2026-27</strong></p>\n<ul>\n  <li>Sale proceeds: ₹ 43,00,000</li>\n  <li>Less: Cost of acquisition [₹ 9,00,000 − ₹ 25,000 advance forfeited pre-1.4.2014]: ₹ 8,75,000 → <strong>LTCG = ₹ 34,25,000</strong></li>\n  <li>Less: Deduction u/s 82 (since LTCG ≤ ₹ 2 crore, option for 2 houses in India available once in lifetime):<br>• House in Delhi (full payment made within 1 year before sale; registration not mandatory per <em>Balraj v. CIT</em>): ₹ 7,00,000<br>• House in Chennai: ₹ 5,00,000</li>\n  <li><strong>Taxable Long-Term Capital Gain = ₹ 22,25,000</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Deduction u/s 82",
+      "Adjacent Flats"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. Ganesh sold his residential house in Mumbai and earned LTCG of ₹ 2.5 crores. He purchased two adjacent residential flats on the same day vide two separate registered sale deeds from two different persons, and the builder certified modification to make them one residential apartment. The A.O. restricted s. 82 deduction to one flat citing LTCG &gt; ₹ 2 crore, separate sale deeds, and prior occupation by two different tenants. Examine the correctness of the A.O.’s contention.</p>",
+    "solution_html": "<p>Following <em>CIT v. D. Ananda Basappa (2009) 309 ITR 329 (Kar)</em>, where adjacent flats are modified by the builder into one single residential unit, it is immaterial that they were purchased through separate sale deeds or previously occupied by two different tenants. Thus, the two flats constitute <strong>one residential house</strong>, and Mr. Ganesh is entitled to s. 82 deduction for both flats. <strong>The A.O.’s contention is not correct.</strong></p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Deduction u/s 82",
+      "Release Deed by Co-owners"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Vijay sold one of his three let-out residential houses in T.Y. 2026-27 and utilised the entire LTCG within a month to pay his four brothers for executing a release deed of their equal shares in a co-owned residential house in his favour. Vijay has let out this house to a tenant for residential purposes. Is Vijay eligible for deduction u/s 82, and will non-use for self-residence disentitle him?</p>",
+    "solution_html": "<p>Following <em>CIT v. T.N. Arvinda Reddy (1979) 120 ITR 46 (SC)</em>, release by co-owners of their shares in favour of Vijay for monetary consideration amounts to “purchase” for section 82. Further, section 82 only requires the new house to be utilised for residential purposes (chargeable under House Property), not self-occupation by the assessee. Hence, <strong>Vijay is eligible for full deduction u/s 82</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Liquidation of Company",
+      "Section 68(2)",
+      "Section 2(40)(c)"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>Aries Tubes Pvt. Ltd. went into liquidation on 1.6.2026 with Share Capital (issued 1.4.2013): ₹ 5,00,000; Reserves: ₹ 3,00,000; Excess realization on liquidation: ₹ 5,00,000 (Total ₹ 13,00,000). Each of the 5 shareholders received ₹ 2,60,000 in full settlement and desires to invest the capital gain u/s 85. Advise the shareholders on their income-tax liability.</p>",
+    "solution_html": "<p>Under <strong>section 68(1)</strong>, distribution of assets on liquidation is not a transfer in the company’s hands. For each of the 5 shareholders (receiving ₹ 2,60,000):</p>\n<ul>\n  <li><strong>Deemed dividend u/s 2(40)(c) (taxable under IFOS):</strong> 1/5th of Reserves (₹ 3,00,000) = <strong>₹ 60,000</strong>.</li>\n  <li><strong>Full value of consideration u/s 68(2):</strong> ₹ 2,60,000 − ₹ 60,000 = ₹ 2,00,000.</li>\n  <li><strong>Long-term capital gain:</strong> ₹ 2,00,000 − Cost of shares (₹ 1,00,000) = <strong>₹ 1,00,000</strong> (taxable @ 12.5% u/s 197).</li>\n  <li><strong>Deduction u/s 85:</strong> Not available, both because liquidation is a deemed transfer (not actual transfer) and because s. 85 applies only to land or building or both.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Inherited Property & Mortgage Clearance",
+      "Section 73"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Xavier took a loan under registered mortgage deed against his house purchased on 26.5.2002 for ₹ 5 lakhs. The property was inherited by his son Abraham in F.Y. 2009-10 as per Will. For obtaining clear title, Abraham paid the outstanding loan of ₹ 15 lakhs on 12.2.2010 and sold the house on 16.4.2026 for ₹ 55 lakhs. Compute taxable capital gains for T.Y. 2026-27.</p>",
+    "solution_html": "<p>Under <strong>section 73(1) (Table: S. No. 1)</strong>, cost to previous owner is ₹ 5,00,000. Following <em>RM. Arunachalam v. CIT (1997) 227 ITR 222 (SC)</em>, payment of predecessor’s mortgage loan by the successor to obtain clear title forms part of cost of acquisition:</p>\n<ul>\n  <li>Sale consideration: ₹ 55,00,000</li>\n  <li>Less: Cost of acquisition [₹ 5,00,000 + ₹ 15,00,000]: ₹ 20,00,000</li>\n  <li><strong>Long-term capital gains = ₹ 35,00,000</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Shifting of Industrial Undertaking",
+      "Section 87"
+    ],
+    "placement": 5,
+    "marks": 8,
+    "question_html": "<p>Gama Ltd., located within corporation limits, decided in Dec 2026 to shift its industrial undertaking to a non-urban area and sold assets in March 2027 &amp; purchased new assets in July 2027 (₹ in lakhs): Land (Sale 8, Cost 4, New 4); Building (Sale 18, Cost 10, WDV 4, New 7); Plant &amp; Machinery (Sale 16, Cost 12, WDV 5, New 17); Furniture (Sale 3, Cost 2, WDV 2, New 2). Compute capital gains for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Capital Gains before s. 87:</strong></p>\n<ul>\n  <li>Land (LTCG): ₹ 8L − ₹ 4L = ₹ 4 lakhs</li>\n  <li>Building (STCG u/s 74): ₹ 18L − ₹ 4L = ₹ 14 lakhs</li>\n  <li>Plant &amp; Machinery (STCG u/s 74): ₹ 16L − ₹ 5L = ₹ 11 lakhs</li>\n  <li>Furniture (STCG u/s 74): ₹ 3L − ₹ 2L = ₹ 1 lakh (<em>not eligible for s. 87</em>)</li>\n</ul>\n<p><strong>Deduction u/s 87:</strong> Total eligible new assets = ₹ 4L + ₹ 7L + ₹ 17L = ₹ 28 lakhs (furniture excluded). Exhausted first against STCG (Building ₹ 14L + P&amp;M ₹ 11L = ₹ 25L → STCG Nil), balance ₹ 3L against Land LTCG (₹ 4L − ₹ 3L = ₹ 1L).</p>\n<p><strong>Taxable Capital Gains:</strong> LTCG = <strong>₹ 1,00,000</strong> (@ 12.5% u/s 197); STCG (Furniture) = <strong>₹ 1,00,000</strong> (normal rates). Total = <strong>₹ 2,00,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Insurance Compensation on Destruction",
+      "Section 67(2)",
+      "Section 74"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>A company manufacturing art-silk cloth purchased machinery worth ₹ 4 lakhs on 1.5.2020 (WDV on 1.4.2026: ₹ 1,87,850) and insured it under a reinstatement policy. A fire broke out in August 2026 destroying the machinery completely, and ₹ 4 lakhs was received from the insurer on 15th March, 2027. Examine the tax treatment.</p>",
+    "solution_html": "<p>Under <strong>section 67(2)</strong>, insurance money received on destruction of a capital asset by accidental fire is chargeable to capital gains in the year of receipt (T.Y. 2026-27), with money received deemed as full value of consideration. Assuming it was the only asset in the block, under <strong>section 74</strong>:</p>\n<ul>\n  <li>Full value of consideration: ₹ 4,00,000</li>\n  <li>Less: WDV as on 1.4.2026: ₹ 1,87,850</li>\n  <li><strong>Short-term capital gains = ₹ 2,12,150</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Conversion into Stock-in-Trade",
+      "Section 67(6)",
+      "Section 85"
     ],
     "placement": 2,
     "marks": 8,
-    "question_html": "<p><strong>(i)</strong> Pigeon Limited was amalgamated with Laksh Limited on 01.04.2024. All the conditions of section 2(1B) were satisfied.</p>\n<p>Pigeon Limited has the following carried forward losses as assessed till the Assessment Year 2024-25:</p>\n<ul>\n  <li>Speculative Loss: ₹ 5.5 lakhs</li>\n  <li>Unabsorbed Depreciation: ₹ 20 lakhs</li>\n  <li>Unabsorbed Capital Expenditure on Scientific Research: ₹ 2.5 lakhs</li>\n  <li>Business Loss: ₹ 125 lakhs</li>\n</ul>\n<p>Laksh Limited has computed a profit of ₹ 160 lakhs for the Financial Year 2024-25, which is before adjusting the eligible losses of Pigeon Limited but after accounting for depreciation at 15% on ₹ 150 lakhs, the consideration at which plant and machinery were transferred upon amalgamation. However, as per Income-tax records, the written down value (WDV) of the assets in the hands of Pigeon Limited as on 1st April 2024 was ₹ 100 lakhs.</p>\n<p>The profit of Laksh Limited of ₹ 160 lakhs also includes a speculative profit of ₹ 10 lakhs.</p>\n<p>Compute the total income of Laksh Limited for Assessment Year 2025-26 and indicate the losses/ other allowances to be carried forward by it. <strong>(5 Marks)</strong></p>\n<br>\n<p><strong>(ii)</strong> Mrs. Urvashi, aged 56 years, a resident individual acquired a residential house at Ayodhya on 01.04.1993 for ₹ 45,00,000. The Fair market value of the property as on 01.04.2001 was ₹ 1,20,00,000 and the stamp duty value as on 01.04.2001 was ₹ 1,02,00,000.</p>\n<p>Mrs. Urvashi sold her residential house located at Ayodhya to Mr. Sandeep Kumar on 15.10.2024 for ₹ 15,50,00,000. The value determined by the Stamp Duty Authority on 15.10.2024 was ₹ 17,00,00,000. Mr. Sandeep Kumar was handed over the possession of the property on 15.10.2024 and the registration process was completed on the same date. He paid the sale proceeds in full on the date of registration.</p>\n<p>After recovering the sale proceeds from Sandeep Kumar, Mrs. Urvashi purchased one residential plot at Amritsar for ₹ 8 crores on 18.02.2025. She also deposited ₹ 3 crores in a Saving account opened with State Bank of India, Amritsar under Capital gain account scheme on 31.03.2025 for the construction of the residential house on above plot.</p>\n<p>You are required to calculate the taxable capital gain in the hands of Mrs. Urvashi for the A.Y. 2025-26 as per the provisions of Income-tax Act, 1961. Cost Inflation Index for F.Y. 2001-02: 100 and 2024-25: 363. <strong>(3 Marks)</strong></p>",
-    "solution_html": "<p><strong>(i) Computation of total income of Laksh Limited for the A.Y. 2025-26</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>₹ (in lakhs)</th>\n  </tr>\n  <tr>\n    <td>Business income before setting off brought forward losses of Pigeon Ltd.</td>\n    <td>160.00</td>\n  </tr>\n  <tr>\n    <td>Add: Excess depreciation claimed in the scheme of amalgamation of Pigeon Limited with Laksh Limited.<br>\n    Value at which assets are transferred by Pigeon Ltd.: 150<br>\n    WDV in the books of Pigeon Ltd.: 100<br>\n    Excess accounted: 50<br>\n    Excess depreciation claimed in computing taxable income of Laksh Ltd. [₹ 50 lakhs × 15%] [Explanation 2 to section 43(6)]</td>\n    <td>7.50</td>\n  </tr>\n  <tr>\n    <td><strong>Sub-Total</strong></td>\n    <td><strong>167.50</strong></td>\n  </tr>\n  <tr>\n    <td>Set-off of brought forward business loss of Pigeon Ltd. (See Notes 2 & 4)</td>\n    <td>(125.00)</td>\n  </tr>\n  <tr>\n    <td>Set-off of unabsorbed depreciation under section 32(2) read with section 72A (See Notes 2 & 4)</td>\n    <td>(20.00)</td>\n  </tr>\n  <tr>\n    <td>Set-off of unabsorbed capital expenditure under section 35(1)(iv) read with section 35(4) (See Note 5)</td>\n    <td>(2.50)</td>\n  </tr>\n  <tr>\n    <td><strong>Business income</strong></td>\n    <td><strong>20.00</strong></td>\n  </tr>\n</table>\n<p><strong>Notes:</strong></p>\n<ol>\n  <li>It is presumed that the amalgamation is within the meaning of section 72A of the Income-tax Act, 1961.</li>\n  <li>In the case of amalgamation of companies, the unabsorbed losses and unabsorbed depreciation of the amalgamating company shall be deemed to be the loss or unabsorbed depreciation of the amalgamated company for the previous year in which the amalgamation was effected and such business loss and unabsorbed depreciation shall be carried forward and set-off by the amalgamated company for a period of 8 years and indefinitely, respectively.</li>\n  <li>As per section 72A(7), the accumulated loss to be carried forward specifically excludes loss sustained in a speculative business. Therefore, speculative loss of ₹ 5.5 lakhs of Pigeon Ltd. cannot be carried forward by Laksh Ltd.</li>\n  <li>Section 72(2) provides that where any allowance or part thereof unabsorbed under section 32(2) (i.e., unabsorbed depreciation) or section 35(4) (i.e., unabsorbed scientific research capital expenditure) is to be carried forward, effect has to be first given to brought forward business losses under section 72.</li>\n  <li>Section 35(4) provides that the provisions of section 32(2) relating to unabsorbed depreciation shall apply in relation to deduction allowable under section 35(1)(iv) in respect of capital expenditure on scientific research related to the business carried on by the assessee. Therefore, unabsorbed capital expenditure on scientific research can be set-off and carried forward in the same manner as unabsorbed depreciation.</li>\n  <li>The restriction contained in section 73 is only regarding set-off of loss computed in respect of speculative business. Such a loss can be set-off only against profits of another speculation business and not non-speculation business. However, there is no restriction under the Income-tax Act, 1961 regarding set-off of normal business losses against speculative income. Therefore, normal business losses can be set-off against profits of a speculative business.</li>\n</ol>\n<p>Consequently, there is no loss or allowance to be carried forward by Laksh Ltd. to the A.Y. 2026-27.</p>\n<br>\n<p><strong>(ii) Computation of taxable Capital gain in the hands of Mrs. Urvashi for A.Y.2025-26</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>₹</th>\n  </tr>\n  <tr>\n    <td><strong>Full value of consideration</strong><br><em>As per section 50C, the full value of consideration would be actual sales consideration since the stamp duty value as on 15.10.2024 of ₹ 17,00,00,000 does not exceed 110% of actual consideration of ₹ 15,50,00,000.</em></td>\n    <td>15,50,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Less: Cost of acquisition</strong><br><em>[₹ 1,02,00,000 (Higher of actual cost of ₹ 45,00,000 and Fair market value as on 1.4.2001 of ₹ 1,20,00,000, but restricted to stamp duty value as on 1.4.2001 of ₹ 1,02,00,000)]<br>[Indexation benefit would not available while computing capital gains since the property is transferred on or after 23.7.2024]</em></td>\n    <td>1,02,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Sub-Total</strong></td>\n    <td><strong>14,48,00,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Less: Exemption under section 54</strong><br><em>[Purchase of one residential plot of ₹ 8 crores on 18.2.2025 and deposit of ₹ 3 crores in Capital Gain Account Scheme on 31.3.2025 (before the date of filing of return of income) provided that the construction thereon is completed within the stipulated time of three years, but restricted to maximum of ₹ 10 crores]</em></td>\n    <td>10,00,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Taxable long term capital gains</strong></td>\n    <td><strong>4,48,00,000</strong></td>\n  </tr>\n</table>"
+    "question_html": "<p>Tani purchased land for ₹ 35 lakhs in F.Y. 2004-05 and converted it into stock-in-trade of her real estate business on 1st June, 2025 (FMV: ₹ 210 lakhs). She constructed 15 equal flats (construction cost: ₹ 10 lakhs each, completed Jan 2027) and sold 10 flats at ₹ 30 lakhs each during Jan–Mar 2027 (5 flats in stock on 31.3.2027). She invested ₹ 50 lakhs in NHAI bonds on 31.3.2027 and ₹ 50 lakhs in RECL bonds in April 2027. Compute capital gains and business income for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>1. Capital Gains u/s 67(6) (proportionate to 10/15 = 2/3rd flats sold in T.Y. 2026-27):</strong></p>\n<ul>\n  <li>Total LTCG on land: ₹ 2,10,00,000 − ₹ 35,00,000 = ₹ 1,75,00,000</li>\n  <li>Proportionate LTCG for T.Y. 2026-27 (2/3rd): ₹ 1,16,66,666</li>\n  <li>Less: Deduction u/s 85 (capped at <strong>₹ 50,00,000</strong> across T.Y. 2026-27 &amp; 2027-28): ₹ 50,00,000</li>\n  <li><strong>Taxable LTCG = ₹ 66,66,666</strong></li>\n</ul>\n<p><strong>2. Business Income (T.Y. 2026-27):</strong></p>\n<ul>\n  <li>Sale price of 10 flats (10 × ₹ 30L): ₹ 3,00,00,000</li>\n  <li>Less: FMV of 2/3rd land (₹ 1,40,00,000) + Construction cost (₹ 1,00,00,000) = ₹ 2,40,00,000</li>\n  <li><strong>Taxable Business Income = ₹ 60,00,000</strong></li>\n</ul>"
   },
   {
-    "question_id": "dt_aprmtp25_II_2b",
-    "source": "Mock Test Paper - Series II: April 2025",
+    "question_id": "dt_may27_ch4_tyk9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "House Property & Capital Gains",
+      "Section 78",
+      "Section 82",
+      "Section 85"
+    ],
+    "placement": 3,
+    "marks": 8,
+    "question_html": "<p>Mr. Singh furnishes for F.Y. 2026-27 (optional tax regime): Bangalore house property: Rent ₹ 3,00,000, Standard Rent ₹ 2,50,000, Fair Rent ₹ 2,80,000; Municipal/water tax paid: current ₹ 35,000, arrears ₹ 1,50,000; Interest on loan for major repairs: ₹ 1,50,000; Arrears of rent received: ₹ 30,000. Chennai house (gifted by father on 1.3.2007, acquired by father in April 2006 for ₹ 1,25,000) sold on 10.8.2026 for ₹ 25,00,000 (stamp duty paid @ 13% = ₹ 3,90,000). Out of proceeds: (a) bought two adjacent flats on 2.1.2027 by separate deeds for ₹ 8L &amp; ₹ 7L and modified into one unit; (b) invested ₹ 10L in NHAI bonds on 10.10.2026 (allotted 1.2.2027). Compute taxable income.</p>",
+    "solution_html": "<p><strong>1. Income from House Property:</strong> GAV ₹ 3,00,000 − Municipal tax ₹ 1,85,000 = NAV ₹ 1,15,000 − 30% (₹ 34,500) − Interest ₹ 1,50,000 = (₹ 69,500) + Arrears of rent net of 30% (₹ 21,000) = <strong>Loss (₹ 48,500)</strong> (set off against LTCG).</p>\n<p><strong>2. Capital Gains:</strong> Stamp Duty Value = ₹ 3,90,000 / 13% = ₹ 30,00,000 (&gt; 110% of ₹ 25,00,000) → Full Value of Consideration u/s 78 = ₹ 30,00,000 − Cost to father ₹ 1,25,000 = LTCG ₹ 28,75,000. Less: s. 82 (adjacent flats as one unit per <em>Ananda Basappa</em>) ₹ 15,00,000 + s. 85 (NHAI bonds paid within 6 months per <em>Hindustan Unilever</em>) ₹ 10,00,000 = <strong>Taxable LTCG ₹ 3,75,000</strong>.</p>\n<p><strong>Total Income:</strong> ₹ 3,75,000 − ₹ 48,500 (HP loss set-off) = <strong>₹ 3,26,500</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Demerger",
+      "Section 70",
+      "Section 73",
+      "Section 86"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>SS(P) Ltd. (net worth ₹ 40 crores) demerged its cement division (net book value ₹ 10 crores) to RV(P) Ltd. (both Indian companies) in January 2027, issuing 2 equity shares of ₹ 10 each of RV(P) Ltd. for each share of SS(P) Ltd. Mr. N.K. held 25,000 shares in SS(P) Ltd. (acquired in F.Y. 2004-05 for ₹ 6,00,000), received 50,000 shares of RV(P) Ltd., and sold all 50,000 shares for ₹ 8,00,000 in March 2027. Answer: (i) Taxability of demerger for SS(P) Ltd. &amp; RV(P) Ltd.; (ii) CG on receipt of shares; (iii) CG on sale of shares; (iv) Effect on companies’ tax benefits; (v) Exemption available to Mr. N.K.</p>",
+    "solution_html": "<ol type=\"i\">\n  <li><strong>No tax liability</strong> for SS(P) Ltd. or RV(P) Ltd. u/s 70(1)(j).</li>\n  <li><strong>No capital gains</strong> on receipt of shares by Mr. N.K. u/s 70(1)(k).</li>\n  <li><strong>LTCG on sale of RV(P) Ltd. shares:</strong> Sale ₹ 8,00,000 − Cost u/s 73(1) Table S. No. 14 [₹ 6,00,000 × (10 cr / 40 cr) = ₹ 1,50,000] = <strong>₹ 6,50,000</strong>.</li>\n  <li><strong>No effect</strong> on tax benefits of SS(P) Ltd. or RV(P) Ltd. (no post-demerger holding lock-in for shareholders).</li>\n  <li>Mr. N.K. can claim <strong>deduction u/s 86</strong> by investing net consideration in one residential house in India.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Slump Sale",
+      "Section 77",
+      "Tax Planning"
+    ],
+    "placement": 5,
+    "marks": 8,
+    "question_html": "<p>PQR Ltd. sold its software unit (in existence since May 2015) by way of slump sale on 31.3.2027 for ₹ 385 lakhs to S Ltd. (74% subsidiary). Balance Sheet (₹ in lakhs): Share Capital 300, General Reserve 150, Share Premium 50, Revaluation Reserve 120, Current Liabilities (Hardware 40, Software 90); Fixed Assets (Hardware 170, Software 200 [includes land cost 40, revalued 60, SDV on 31.3.2027 is 55; other FA book value 140, tax WDV u/s 41(1) is 90]), Debtors (Hardware 140, Software 110), Inventories (Hardware 95, Software 35). (a) Ascertain tax liability of PQR Ltd. (ignoring s. 200); (b) Suggest tax-saving restructuring advice.</p>",
+    "solution_html": "<p><strong>(a) Tax liability on Slump Sale u/s 77:</strong></p>\n<ul>\n  <li><strong>FMV1:</strong> Land SDV (55) + Other FA (140) + Debtors (110) + Inventories (35) − Software Liabilities (90) = ₹ 250 lakhs. <strong>FMV2:</strong> ₹ 385 lakhs. Full value of consideration = <strong>₹ 385 lakhs</strong>.</li>\n  <li><strong>Net Worth:</strong> Land excl. revaluation (40) + Tax WDV of FA (90) + Debtors (110) + Inventories (35) − Liabilities (90) = <strong>₹ 185 lakhs</strong>.</li>\n  <li><strong>LTCG:</strong> ₹ 385L − ₹ 185L = <strong>₹ 200 lakhs</strong>. Tax @ 12.5% u/s 197 (₹ 25.00L) + 7% surcharge (₹ 1.75L) + 4% HEC (₹ 1.07L) = <strong>₹ 27.82 lakhs</strong>.</li>\n</ul>\n<p><strong>(b) Tax advice:</strong> (i) Acquire remaining 26% shares in S Ltd. to make it a 100% Indian subsidiary so the slump sale is exempt u/s 70(1)(c) (maintain 100% holding for 8 years); or (ii) Demerge the Software Unit u/s 70(1)(j).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Grandfathering u/s 198",
+      "Listed Equity & Mutual Funds"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>Determine LTCG and tax u/s 198 for T.Y. 2026-27 (STT paid): (i) Mr. Prasun bought 300 shares of A Ltd. on 20.5.2017 at ₹ 400/share and sold on 31.5.2026 at ₹ 1,200/share (NSE on 31.1.2018: High ₹ 700, Avg ₹ 680, Low ₹ 660). (ii) Mr. Raj bought 200 units each of Fund A &amp; Fund B on 1.2.2017 at ₹ 550/unit (unlisted then; Fund A listed on 1.1.2018, Fund B listed on 1.2.2018) and sold all on 3.8.2026 at ₹ 900/unit. Fund A on 31.1.2018: High ₹ 750, NAV ₹ 800; Fund B on 1.2.2018: High ₹ 800, NAV on 31.1.2018: ₹ 950.</p>",
+    "solution_html": "<p><strong>(i) Mr. Prasun:</strong> FMV on 31.1.2018 = ₹ 700 (highest quoted price). COA = higher of ₹ 400 or lower of (₹ 700, ₹ 1,200) = ₹ 700. LTCG = (₹ 1,200 − ₹ 700) × 300 = <strong>₹ 1,50,000</strong>. Tax u/s 198 @ 12.5% on excess over ₹ 1,25,000 (₹ 25,000) + 4% HEC = <strong>₹ 3,250</strong>.</p>\n<p><strong>(ii) Mr. Raj:</strong></p>\n<ul>\n  <li><strong>Fund A (listed on 31.1.2018):</strong> FMV = ₹ 750 (highest price) → COA = ₹ 750 → LTCG = (₹ 900 − ₹ 750) × 200 = <strong>₹ 30,000</strong>.</li>\n  <li><strong>Fund B (unlisted on 31.1.2018):</strong> FMV = ₹ 950 (NAV on 31.1.2018) → COA = higher of ₹ 550 or lower of (₹ 950, ₹ 900) = ₹ 900 → LTCG = <strong>Nil</strong>.</li>\n  <li>Total LTCG = ₹ 30,000 (&lt; ₹ 1,25,000) → <strong>Tax = Nil</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch4_tyk13",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 4 (Capital Gains)",
+    "chapter_name": [
+      "Capital Gains",
+      "Stamp Duty Value",
+      "Advance Money Forfeited"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Mr. Shyam purchased a house on 15.2.1989 for ₹ 3,24,000 (+ stamp duty @ 10% on SDV ₹ 3,50,000 = ₹ 35,000). He forfeited ₹ 1,11,000 advance in April 2008 and ₹ 1,51,000 advance in May 2015. In August 2015, he constructed the first floor for ₹ 3,90,000. On 15.11.2026, he agreed to sell to Mr. Manish for ₹ 30,50,000 (₹ 1,50,000 received by account payee cheque; SDV on 15.11.2026: ₹ 39,00,000) and transferred on 20.2.2027 (SDV: ₹ 41,00,000; brokerage 1%). FMV on 1.4.2001: ₹ 11,85,000; SDV on 1.4.2001: ₹ 10,70,000. Compute capital gains for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of Capital Gains of Mr. Shyam for T.Y. 2026-27</strong></p>\n<ul>\n  <li><strong>Deemed Full Value of Consideration u/s 78:</strong> SDV on date of agreement (15.11.2026) = <strong>₹ 39,00,000</strong> (advance received by account payee cheque on agreement date &amp; SDV &gt; 110% of ₹ 30,50,000).</li>\n  <li>Less: Brokerage @ 1% of ₹ 30,50,000 = ₹ 30,500 → <strong>Net sale consideration = ₹ 38,69,500</strong>.</li>\n  <li>Less: Cost of acquisition = SDV on 1.4.2001 (₹ 10,70,000) − Advance forfeited in 2008 (₹ 1,11,000) = <strong>₹ 9,59,000</strong> (2015 forfeiture of ₹ 1,51,000 was taxable under IFOS, not reduced).</li>\n  <li>Less: Cost of improvement (2015 first floor) = <strong>₹ 3,90,000</strong>.</li>\n  <li><strong>Long-term capital gain = ₹ 25,20,500</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch5_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 5 (Income from Other Sources) - Illustration 1",
+    "chapter_name": [
+      "Income from Other Sources",
+      "Deemed Dividend",
+      "Section 2(40)(e)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Dhaval is in the business of manufacturing customized kitchen equipments. He is also the Managing Director and holds nearly 65% of the paid-up share capital of Aarav (P) Ltd. A substantial part of Dhaval’s business is obtained through Aarav (P) Ltd., which passed on advances received from its customers to Dhaval to execute job work entrusted to him. The Assessing Officer treated the advance money as deemed dividend u/s 2(40)(e). Examine whether the A.O.’s action is tenable in law.</p>",
+    "solution_html": "<p>Following <em>CIT v. Rajkumar (2009) 318 ITR 462 (Del)</em>, <em>CIT v. Ambassador Travels (P) Ltd. (2009) 318 ITR 376 (Del)</em>, and CBDT Circular No. 19/2017, trade advances in the nature of commercial transactions do not fall within the ambit of “advance” u/s 2(40)(e). Since the payment to Dhaval was for executing job work in the course of a commercial business transaction, it cannot be treated as deemed dividend. Hence, <strong>the action of the A.O. is not tenable in law</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch5_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 5 (Income from Other Sources) - Illustration 2",
+    "chapter_name": [
+      "Income from Other Sources",
+      "Deemed Dividend",
+      "Section 2(40)(e)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>MNO (P) Ltd. is a closely held company. K holds 15% of its equity shares. Accumulated profits as on 1.10.2026 amounted to ₹ 10,00,000. The company lent ₹ 1,00,000 to K by an account payee bank draft on 1.10.2026 (not connected with business). K repaid the loan on 30.3.2027. Examine the effect of borrowal and repayment on K’s total income for T.Y. 2026-27.</p>",
+    "solution_html": "<p>Under <strong>section 2(40)(e)</strong>, any loan/advance by a closely held company to a shareholder holding ≥ 10% voting power is deemed dividend to the extent of accumulated profits. Liability arises the moment the loan is borrowed, and subsequent repayment before year-end (on 30.3.2027) is immaterial. Thus, <strong>₹ 1,00,000 is taxable as deemed dividend</strong> in K’s hands at normal tax rates.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch5_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 5 (Income from Other Sources) - Illustration 3",
+    "chapter_name": [
+      "Income from Other Sources",
+      "Gifts & Inadequate Consideration",
+      "Section 92(2)(m)"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Mr. A, a dealer in shares, received without consideration during T.Y. 2026-27 from his friend Mr. B: (1) Cash gift of ₹ 75,000; (2) Bullion (FMV ₹ 60,000); (3) Plot of land at Faridabad on 1.7.2026 (SDV ₹ 5 lakh). Mr. A also purchased 1,000 shares of X Ltd. from his friend Mr. C (dealer in shares) @ ₹ 400 each (FMV ₹ 600 each) and sold them in business on 23.6.2026. Further, on 1.11.2026, Mr. A took possession of a building booked 2 years back at ₹ 20 lakh (SDV on 1.11.2026: ₹ 32 lakh; SDV on booking date: ₹ 23 lakh; ₹ 1 lakh paid by account payee cheque on booking date). On 1.3.2027, he sold the Faridabad plot for ₹ 7 lakh. Compute IFOS and Capital Gains for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>1. Income from Other Sources (u/s 92(2)(m)):</strong></p>\n<ul>\n  <li>Cash gift (&gt; ₹ 50,000): ₹ 75,000</li>\n  <li>Bullion (FMV &gt; ₹ 50,000): ₹ 60,000</li>\n  <li>Plot of land at Faridabad (SDV): ₹ 5,00,000</li>\n  <li>1,000 shares of X Ltd. from Mr. C: Nil (stock-in-trade, not capital asset)</li>\n  <li>Building booked 2 years back: SDV on booking date (₹ 23L) − Consideration (₹ 20L) = ₹ 3,00,000 (exceeds higher of ₹ 50,000 or 10% of ₹ 20L)</li>\n  <li><strong>Total IFOS = ₹ 9,35,000</strong></li>\n</ul>\n<p><strong>2. Capital Gains on sale of Faridabad plot (1.3.2027):</strong> Sale ₹ 7,00,000 − Deemed COA u/s 73(1) (Table Sl. No. 17) ₹ 5,00,000 = <strong>Short-term capital gain ₹ 2,00,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch5_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 5 (Income from Other Sources) - Illustration 4",
+    "chapter_name": [
+      "Income from Other Sources",
+      "Gifts & Inadequate Consideration",
+      "Section 92(2)(m)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Discuss the taxability under section 92(2)(m) in the hands of the recipient:</p>\n<ol type=\"i\">\n  <li>Akhil HUF received ₹ 75,000 in cash from niece of Akhil (daughter of Akhil’s sister). Akhil is Karta.</li>\n  <li>Nitisha, a member of her father’s HUF, transferred a house property (SDV ₹ 9,00,000) to the HUF without consideration.</li>\n  <li>Mr. Akshat received 100 shares of A Ltd. (FMV ₹ 100/share) from his friend and jewellery worth ₹ 45,000 from his nephew on the same day.</li>\n  <li>Kishan HUF gifted a car (FMV ₹ 5,25,000) to son of Karta.</li>\n</ol>",
+    "solution_html": "<ol type=\"i\">\n  <li><strong>Taxable (₹ 75,000):</strong> Daughter of Karta’s sister is not a member of Akhil HUF, hence not a relative of the HUF.</li>\n  <li><strong>Non-taxable (Nil):</strong> Nitisha is a member (relative) of the HUF. (However, income from such asset will be clubbed in Nitisha’s hands u/s 99(3)).</li>\n  <li><strong>Taxable (₹ 55,000):</strong> Aggregate FMV of shares (₹ 10,000) + jewellery (₹ 45,000) = ₹ 55,000 &gt; ₹ 50,000; entire ₹ 55,000 is taxable.</li>\n  <li><strong>Non-taxable (Nil):</strong> Car is not included in the definition of “property” u/s 92(2)(m).</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch5_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 5 (Income from Other Sources) - Illustration 5",
+    "chapter_name": [
+      "Income from Other Sources",
+      "Stamp Duty Value",
+      "Section 53",
+      "Section 78",
+      "Section 92(2)(m)"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Mr. Hari, a property dealer, sold a building (purchased on 12.7.2025 for ₹ 75 lakh) to his friend Mr. Rajesh (dealer in automobile spare parts) for ₹ 90 lakh on 1.1.2027 (SDV: ₹ 150 lakh). Agreement was entered into on 1.9.2026 (SDV: ₹ 140 lakh) with down payment of ₹ 15 lakh by crossed cheque. Discuss tax implications in the hands of Hari and Rajesh. Would your answer differ if Hari was a share broker instead of a property dealer?</p>",
+    "solution_html": "<p><strong>Case 1: Mr. Hari is a property dealer:</strong></p>\n<ul>\n  <li><strong>In Hari’s hands (s. 53):</strong> Since down payment was by <em>crossed cheque</em> (not specified banking/online mode), SDV on registration date (₹ 150L) applies → Business income = ₹ 150L − ₹ 75L = <strong>₹ 75 lakhs</strong>.</li>\n  <li><strong>In Rajesh’s hands (s. 92(2)(m)):</strong> Building is a capital asset; SDV on registration date (₹ 150L) − Consideration (₹ 90L) = <strong>₹ 60 lakhs taxable under IFOS</strong>.</li>\n</ul>\n<p><strong>Case 2: Mr. Hari is a share broker:</strong> Building is a capital asset for Hari, so <strong>s. 78</strong> applies → <strong>Short-term capital gains = ₹ 75 lakhs</strong> (₹ 150L − ₹ 75L). Taxability in Rajesh’s hands remains unchanged (<strong>₹ 60 lakhs under IFOS</strong>).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch5_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 5 (Income from Other Sources) - Illustration 6",
+    "chapter_name": [
+      "Income from Other Sources",
+      "Interest on Enhanced Compensation",
+      "Section 92(2)(i)",
+      "Section 93(1)(f)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Interest on enhanced compensation received by Mr. G during T.Y. 2026-27 is ₹ 5,00,000 (₹ 1,50,000 relates to T.Y. 2021-22; ₹ 1,65,000 to T.Y. 2022-23; ₹ 1,85,000 to T.Y. 2023-24). Discuss the tax implication for T.Y. 2026-27.</p>",
+    "solution_html": "<p>The entire interest of ₹ 5,00,000 is taxable in the year of receipt (T.Y. 2026-27) u/s 92(2)(i):</p>\n<ul>\n  <li>Interest on enhanced compensation received: ₹ 5,00,000</li>\n  <li>Less: Flat deduction u/s 93(1)(f) @ 50%: ₹ 2,50,000</li>\n  <li><strong>Taxable under IFOS = ₹ 2,50,000</strong></li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch5_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 5 (Income from Other Sources)",
+    "chapter_name": [
+      "Income from Other Sources",
+      "Deemed Dividend",
+      "Section 2(40)(e)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Parimal, Managing Director of Heavens Engg. Pvt. Ltd., holds 70% of its paid-up capital of ₹ 20 lakhs (General Reserve as at 31.03.2026: ₹ 6 lakhs). On 1.04.2026, the company gave an interest-free loan of ₹ 5 lakhs to its Supervisor, who on 15.4.2026 advanced the said ₹ 5 lakhs to Shri Parimal. The A.O. treated it as deemed dividend. Is the A.O.’s action correct?</p>",
+    "solution_html": "<p>Following <em>L. Alagusundaram Chettiar v. CIT (2001) 252 ITR 893 (SC)</em>, an interest-free loan given by a closely held company to an employee who in turn advances it to the Managing Director (holding ≥ 10% voting power) is a payment “for the individual benefit” of such shareholder u/s 2(40)(e). Since accumulated profits (₹ 6 lakhs) exceed ₹ 5 lakhs, <strong>the A.O.’s action treating ₹ 5 lakhs as deemed dividend is correct</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch5_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 5 (Income from Other Sources)",
+    "chapter_name": [
+      "Income from Other Sources",
+      "Deemed Dividend",
+      "Section 2(40)(e)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Mr. Santhanam (holding 25% voting power in VKS Manufacturing Pvt. Ltd.) mortgaged his personal land to a bank to enable the company to obtain a loan. When he requested release of the property, the company could not do so and instead gave him an advance of ₹ 10 lakhs (accumulated profits: ₹ 50 lakhs) to retain the bank loan benefit. The A.O. proposes to treat ₹ 10 lakhs as deemed dividend u/s 2(40)(e). Is the A.O. correct?</p>",
+    "solution_html": "<p>Following <em>Pradip Kumar Malhotra v. CIT (2011) 338 ITR 538 (Cal)</em>, section 2(40)(e) covers gratuitous loans/advances to a shareholder, not an advance given in return for an advantage/benefit conferred upon the company by the shareholder (non-release of mortgaged personal property). Hence, <strong>the A.O.’s proposition is not correct in law</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch5_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 5 (Income from Other Sources)",
+    "chapter_name": [
+      "Income from Other Sources",
+      "Leasing of Assets",
+      "Section 92(2)(g)",
+      "Section 93(1)(c)"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>An enterprise discontinued manufacturing steel balls and leased out its factory building, plant &amp; machinery and furniture from 1.4.2026 on a consolidated lease rent of ₹ 50,000 p.m. Compute IFOS for T.Y. 2026-27 from: (i) Interest received on deposits: ₹ 1,00,000; (ii) Brokerage on hundi loan: ₹ 2,000; (iii) Interest paid on hundi/other loans given as deposits: ₹ 75,000 (includes ₹ 25,000 remitted to NR outside India without TDS); (iv) Repairs of building/P&amp;M: ₹ 15,000; (v) Fire insurance premium: ₹ 12,000; (vi) Depreciation: ₹ 1,47,500; (vii) Legal fees for lease agreement: ₹ 1,500; (viii) Factory licence fees: ₹ 1,000; (ix) Unabsorbed depreciation of T.Y. 2024-25 &amp; 2025-26: ₹ 2,75,000.</p>",
+    "solution_html": "<p><strong>Computation of Income from Other Sources for T.Y. 2026-27</strong></p>\n<ul>\n  <li><strong>(A) Lease Rent (u/s 92(2)(g)):</strong> ₹ 50,000 × 12 = ₹ 6,00,000<br>Less: Repairs (₹ 15,000) + Fire insurance (₹ 12,000) + Legal fees (₹ 1,500) + Factory licence (₹ 1,000) + Depreciation (₹ 1,47,500) + Unabsorbed depreciation (₹ 2,75,000) = ₹ 4,52,000 → Net = <strong>₹ 1,48,000</strong>.</li>\n  <li><strong>(B) Interest on Deposits:</strong> ₹ 1,00,000<br>Less: Brokerage (₹ 2,000) + Interest on hundi loans excluding ₹ 25,000 without TDS u/s 94(1)(ii) (₹ 50,000) = ₹ 52,000 → Net = <strong>₹ 48,000</strong>.</li>\n  <li><strong>Total IFOS = ₹ 1,96,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch5_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 5 (Income from Other Sources)",
+    "chapter_name": [
+      "Income from Other Sources",
+      "Gift of Car",
+      "Section 92(2)(m)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>In July 2026, Mr. Pervez, employed as Marketing Manager in a Pharma company, received a Maruti car (estimated value ₹ 2,60,000) as gift from a distributor of the company. Is the value of the car taxable as income? If so, under what head?</p>",
+    "solution_html": "<p>Since there is no employer-employee relationship between the distributor and Mr. Pervez, it is not taxable under “Salaries”. Under <strong>section 92(2)(m)</strong> (IFOS), “property” covers only immovable property, shares/securities, jewellery, archaeological collections, drawings, paintings, sculptures, any work of art, bullion, or virtual digital assets. Since a <strong>car is not included in the definition of “property”</strong>, the value of the car is <strong>not taxable</strong> under section 92(2)(m).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch6_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income) - Illustration 1",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Remuneration of Spouse",
+      "Section 99"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mr. Arun holds shares carrying 55% voting power in MNO (P) Ltd. Mrs. Anamika, wife of Mr. Arun, is working as a computer software programmer in MNO (P) Ltd. at a salary of ₹ 35,000 p.m. She is, however, not qualified for the job. The other incomes of Mr. Arun and Mrs. Anamika are ₹ 7,30,000 and ₹ 4,20,000, respectively. Compute the gross total income of Mr. Arun and Mrs. Anamika for T.Y. 2026-27 under the default tax regime.</p>",
+    "solution_html": "<p>Mr. Arun holds a substantial interest (55% voting power) in MNO (P) Ltd., and Mrs. Anamika is employed there without professional qualifications. Hence, her salary is clubbed in Mr. Arun’s hands:</p>\n<ul>\n  <li><strong>Gross Total Income of Mr. Arun:</strong> Mrs. Anamika’s salary (₹ 35,000 × 12 = ₹ 4,20,000 − Standard deduction u/s 19(1) ₹ 75,000 = ₹ 3,45,000) + Other income (₹ 7,30,000) = <strong>₹ 10,75,000</strong>.</li>\n  <li><strong>Gross Total Income of Mrs. Anamika:</strong> <strong>₹ 4,20,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch6_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income) - Illustration 2",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Remuneration of Spouse",
+      "Section 99"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Mr. Arun holds 55% voting power in MNO (P) Ltd. His wife Mrs. Anamika works as a computer software programmer in MNO (P) Ltd. at ₹ 35,000 p.m. and is professionally qualified for the job. Their other incomes are ₹ 7,30,000 and ₹ 4,20,000, respectively. Compute their gross total income for T.Y. 2026-27 under the default tax regime.</p>",
+    "solution_html": "<p>Since Mrs. Anamika possesses professional qualifications for the job, clubbing provisions do <strong>not</strong> apply:</p>\n<ul>\n  <li><strong>Gross Total Income of Mr. Arun:</strong> <strong>₹ 7,30,000</strong> (other income only).</li>\n  <li><strong>Gross Total Income of Mrs. Anamika:</strong> Salary (₹ 4,20,000 − Standard deduction u/s 19(1) ₹ 75,000 = ₹ 3,45,000) + Other income (₹ 4,20,000) = <strong>₹ 7,65,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch6_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income) - Illustration 3",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Remuneration of Spouse",
+      "Section 99"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Mr. Binu holds 33% voting power in Yamma (P) Ltd. Mrs. Babita works as an accountant in Yamma (P) Ltd. getting computed salary of ₹ 3,60,000 without any qualification in accountancy. Mr. Binu also receives ₹ 32,000 as interest on securities. Mrs. Babita owns a let-out house property fetching ₹ 6,500 p.m. Compute the gross total income of Mr. Binu and Mrs. Babita for T.Y. 2026-27.</p>",
+    "solution_html": "<p>Since Mrs. Babita lacks qualification in accountancy, her salary is clubbed in Mr. Binu’s hands:</p>\n<ul>\n  <li><strong>Gross Total Income of Mr. Binu:</strong> Mrs. Babita’s computed salary (₹ 3,60,000) + Interest on securities (₹ 32,000) = <strong>₹ 3,92,000</strong>.</li>\n  <li><strong>Gross Total Income of Mrs. Babita:</strong> House Property GAV (₹ 6,500 × 12 = ₹ 78,000) − 30% deduction u/s 22(1)(a) (₹ 23,400) = <strong>₹ 54,600</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch6_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income) - Illustration 4",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Transfer of Asset to Spouse",
+      "Section 99(1)(a)(ii)",
+      "Section 99(2)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. Rahul started a proprietary business on 1.4.2025 with capital of ₹ 6,00,000 and incurred a loss of ₹ 3,00,000 during 2025-26. On 1.4.2026, his wife Mrs. Radha gifted ₹ 7,00,000, which Rahul immediately invested in the business. He earned a profit of ₹ 5,00,000 during 2026-27. Compute the amount to be clubbed in Mrs. Radha’s hands for T.Y. 2026-27. What if Mrs. Radha gave the amount as a bona fide loan?</p>",
+    "solution_html": "<p>Under <strong>section 99(1)(a)(ii) read with section 99(2)</strong>, proportionate business profit is clubbed in Mrs. Radha’s hands using A = B × (C / D):</p>\n<ul>\n  <li>B (Profit for T.Y. 2026-27) = ₹ 5,00,000</li>\n  <li>C (Gifted asset invested on 1.4.2026) = ₹ 7,00,000</li>\n  <li>D (Total capital on 1.4.2026: ₹ 6L − ₹ 3L + ₹ 7L) = ₹ 10,00,000</li>\n  <li><strong>Income clubbed in Mrs. Radha’s hands</strong> = ₹ 5,00,000 × (7,00,000 / 10,00,000) = <strong>₹ 3,50,000</strong>.</li>\n</ul>\n<p>If given as a <strong>bona fide loan</strong>, clubbing provisions would <strong>not</strong> be attracted.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch6_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income) - Illustration 5",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Minor Child",
+      "Deemed Ownership",
+      "Section 99(1)(c)",
+      "Section 25(a)"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Mr. Arvind has three minor children – twin daughters (aged 12, income ₹ 2,500 p.a. each) and one son (aged 16, income ₹ 1,200 p.a.). Mrs. Avani (wife) transferred her flat to her minor son on 1.4.2026 out of natural love and affection, which was let out at ₹ 10,000 p.m. Mr. Arvind’s total income is higher than Mrs. Avani’s (before clubbing), and both opt out of the default tax regime. Compute income of minor children to be included in the hands of Mr. Arvind and Mrs. Avani.</p>",
+    "solution_html": "<p><strong>1. In the hands of Mr. Arvind (u/s 99(1)(c)):</strong></p>\n<ul>\n  <li>Twin daughters: (₹ 2,500 × 2) − Exemption under Schedule III (Table: Sl. No. 17) (₹ 1,500 × 2) = <strong>₹ 2,000</strong>.</li>\n  <li>Minor son: ₹ 1,200 − Exemption ₹ 1,200 = <strong>Nil</strong>.</li>\n  <li><strong>Total clubbed in Mr. Arvind’s hands = ₹ 2,000.</strong></li>\n</ul>\n<p><strong>2. In the hands of Mrs. Avani (u/s 25(a)):</strong> Mrs. Avani is deemed owner of the house property transferred to her minor son without adequate consideration. Hence, House Property income = ₹ 1,20,000 − 30% (₹ 36,000) = <strong>₹ 84,000</strong> is taxable directly in her hands (no ₹ 1,500 exemption available as it is taxed u/s 25(a), not u/s 99(1)(c)).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch6_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income) - Illustration 6",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Transfer for Benefit of Son's Wife",
+      "Section 99(1)(d)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mrs. Komal transferred her immovable property to TPS Co. Ltd. subject to a condition that out of the rental income, ₹ 42,000 per annum shall be utilized for the benefit of her son’s wife. Mrs. Komal claims ₹ 42,000 should not be included in her total income as she no longer owns the property. Examine the validity of her claim.</p>",
+    "solution_html": "<p>Under <strong>section 99(1)(d)</strong>, where an asset is transferred directly or indirectly, otherwise than for adequate consideration, to any person/AOP, any income therefrom for the immediate or deferred benefit of the transferor’s spouse or son’s wife is clubbed in the transferor’s total income. Hence, <strong>₹ 42,000 is chargeable to tax in Mrs. Komal’s hands</strong> and her contention is <strong>not valid in law</strong> (assuming transfer was without adequate consideration).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch6_ill7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income) - Illustration 7",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Cross Transfers",
+      "Section 99(1)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Mr. Madan gifted ₹ 6.5 lakhs to his brother’s wife on 14-6-2026. On 12-7-2026, his brother gifted ₹ 5.2 lakhs to Mr. Madan’s wife. Both amounts were invested in bank FDs on 1-8-2026 @ 9% p.a. interest. Examine the tax consequences in the hands of Mr. Madan and his brother.</p>",
+    "solution_html": "<p>Following <em>CIT v. Keshavji Morarji (1967) 66 ITR 142 (SC)</em>, these inter-connected transactions constitute <strong>cross transfers</strong>. Therefore, under <strong>section 99(1)</strong>, interest income is clubbed in the hands of the indirect transferors to the extent of the matched cross-transfer amount (<strong>₹ 5.2 lakhs</strong>):</p>\n<ul>\n  <li>Interest on ₹ 5.2 lakhs FD earned by Mrs. Madan is clubbed in <strong>Mr. Madan’s hands</strong>.</li>\n  <li>Interest on ₹ 5.2 lakhs (out of ₹ 6.5 lakhs) FD earned by brother’s wife is clubbed in <strong>Mr. Madan’s brother’s hands</strong> (interest on remaining ₹ 1.3 lakhs is taxable in the brother’s wife’s hands).</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch6_ill8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income) - Illustration 8",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Conversion of Self-Acquired Property into HUF Property",
+      "Section 99(3)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Mr. A transferred his self-acquired property to his HUF consisting of himself, his wife Mrs. A (housewife), minor son X and major son Y. Annual income from the property is ₹ 1,00,000. Discuss tax implications for T.Y. 2026-27 (shifting out of default regime), and also on partition of the transferred property among HUF members.</p>",
+    "solution_html": "<p><strong>1. Before partition:</strong> Under <strong>section 99(3)</strong>, the entire annual income of <strong>₹ 1,00,000</strong> is clubbed in the hands of <strong>Mr. A</strong>.</p>\n<p><strong>2. On partition (1/4th share = ₹ 25,000 each):</strong></p>\n<ul>\n  <li>Mr. A’s own share: ₹ 25,000</li>\n  <li>Mrs. A’s share (₹ 25,000): Deemed indirect transfer u/s 99(3) → clubbed in Mr. A’s hands (Mrs. A: Nil).</li>\n  <li>Minor son X’s share (₹ 25,000): Clubbed in Mr. A’s hands u/s 99(1)(c) − ₹ 1,500 exemption = ₹ 23,500 (Minor son X: Nil).</li>\n  <li><strong>Total taxable in Mr. A’s hands = ₹ 73,500</strong>; <strong>Major son Y = ₹ 25,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch6_ill9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income) - Illustration 9",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Recovery of Tax from Transferee",
+      "Section 100",
+      "Section 25(a)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. Ravi gifted his only house property to his wife, Mrs. Ravi, and his married daughter, Mrs. Divya. The Assessing Officer served a notice of demand on Mr. Ravi for payment of tax on the entire income derived from the said house property. Examine the validity of the A.O.’s action.</p>",
+    "solution_html": "<p>Under <strong>section 25(a)</strong>, Mr. Ravi is deemed owner only of the share transferred to his wife <strong>Mrs. Ravi</strong>, and <strong>not</strong> of the share transferred to his married daughter <strong>Mrs. Divya</strong> (whose share of income is taxable in her own hands). Further, u/s 100, notice of demand for tax attributable to Mrs. Ravi’s share can also be served on Mrs. Ravi. Thus, the A.O.’s action serving demand notice on Mr. Ravi for the <em>entire</em> property’s income is <strong>not valid</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch6_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income)",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Partner Capital from Spouse Gift",
+      "Section 99(1)(a)(ii)",
+      "Section 99(2)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Mrs. E, wife of Mr. F, is a partner in a firm. Her capital as on 1.4.2026 was ₹ 5 lakhs (₹ 3 lakhs own + ₹ 2 lakhs gift from Mr. F). She further invested ₹ 2 lakhs on 1.5.2026 out of funds gifted by Mr. F. The firm paid interest on capital of ₹ 80,000 and share of profit of ₹ 60,000 for F.Y. 2026-27. Advise Mr. F on applicability of section 99(1)(a).</p>",
+    "solution_html": "<p>Under <strong>section 99(1)(a)(ii) read with section 99(2)</strong>, clubbing of interest on capital is based on capital contribution as on the first day of the tax year (1.4.2026):</p>\n<ul>\n  <li><strong>Interest clubbed in Mr. F’s hands:</strong> ₹ 80,000 × (₹ 2,00,000 / ₹ 5,00,000) = <strong>₹ 32,000</strong>.</li>\n  <li><strong>Share of profit (₹ 60,000):</strong> Exempt under Schedule III (Table: Sl. No. 2), hence not clubbed.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch6_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income)",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Transfer to Son's Wife",
+      "Section 25(a)",
+      "Section 99(1)(b)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mr. A gifted a house property (₹ 50 lakhs) to his wife Mrs. B, who in turn gifted it to Mrs. C, their daughter-in-law. The house was let out at ₹ 25,000 p.m. throughout the year. Compute total income of Mr. A and Mrs. C. Would your answer differ if the property was gifted to his son (husband of Mrs. C)?</p>",
+    "solution_html": "<p>Annual let-out income = (₹ 25,000 × 12 = ₹ 3,00,000) − 30% u/s 22(1)(a) (₹ 90,000) = <strong>₹ 2,10,000</strong>.</p>\n<ul>\n  <li><strong>When gifted to Mrs. C (via Mrs. B):</strong> Under <strong>section 25(a) &amp; section 99(1)(b)</strong> (indirect transfer to son’s wife without adequate consideration), <strong>₹ 2,10,000 is taxable in Mr. A’s hands</strong> and <strong>Nil in Mrs. C’s hands</strong>.</li>\n  <li><strong>If gifted to adult son:</strong> Clubbing provisions u/s 99 do not apply; <strong>₹ 2,10,000 is taxable in the son’s hands</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch6_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income)",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Income on Accretion",
+      "Section 99(1)(a)(ii)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Mr. Korani transferred 2,000 debentures of ₹ 100 each of Wild Fox Ltd. to his wife Mrs. Rekha Korani on 1.4.2026 without consideration. The company paid interest of ₹ 30,000 in September 2026, which Mrs. Korani deposited with Kartar Finance Co. in October 2026, earning ₹ 3,000 interest upto March 2027. How would both interest incomes be taxed in T.Y. 2026-27?</p>",
+    "solution_html": "<p>Under <strong>section 99(1)(a)(ii)</strong>, income from the transferred asset is clubbed, but income arising on accretion/reinvestment of such income is not clubbed:</p>\n<ul>\n  <li>Debenture interest of <strong>₹ 30,000</strong> is clubbed in the hands of <strong>Mr. Korani</strong>.</li>\n  <li>Interest of <strong>₹ 3,000</strong> earned on reinvested interest is taxable in the individual hands of <strong>Mrs. Rekha Korani</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch6_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income)",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Income on Accretion",
+      "Section 99(1)(a)(ii)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Mr. Rose, out of his own funds, took an FDR of ₹ 10,00,000 @ 10% p.a. in the name of his wife, Lilly. The interest earned during T.Y. 2026-27 of ₹ 1,00,000 was invested by Mrs. Lilly in a business of packed spices, yielding a net profit of ₹ 55,000 for the year ended 31.03.2027. How shall both incomes be taxed for T.Y. 2026-27?</p>",
+    "solution_html": "<p>Following <em>CIT v. M.S.S. Rajan (2001) 252 ITR 126 (Mad)</em> and <strong>section 99(1)(a)(ii)</strong>:</p>\n<ul>\n  <li>FDR interest of <strong>₹ 1,00,000</strong> is clubbed in <strong>Mr. Rose’s hands</strong>.</li>\n  <li>Business profit of <strong>₹ 55,000</strong> earned by investing the interest income (accretion) is taxable in <strong>Mrs. Lilly’s own hands</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch6_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 6 (Income of Other Persons included in Assessee's Total Income)",
+    "chapter_name": [
+      "Clubbing of Income",
+      "Professional Qualification of Spouse",
+      "Section 99(1)(a)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Naresh is a fashion designer having a lucrative business. His wife is a model, to whom Naresh pays a monthly salary of ₹ 10,000. The Assessing Officer admitted the salary as an admissible deduction but clubbed the wife’s salary in Naresh’s hands u/s 99(1)(a). Discuss the correctness of the A.O.’s action.</p>",
+    "solution_html": "<p>Following <em>CIT v. Smt. R. Bharati (1999) 240 ITR 697 (Mad)</em>, “professional qualifications” and “knowledge” u/s 99(1)(a) are not confined to university degrees; they encompass skill, experience, and competence in a line of work. A model possessing skill, competence, and experience in her profession is professionally qualified. Hence, <strong>the action of the A.O. in clubbing her salary is not correct</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch7_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 7 (Set Off or Carry Forward) - Illustration 1",
+    "chapter_name": [
+      "Set Off or Carry Forward of Losses",
+      "House Property & Business Loss",
+      "Section 109(1)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mr. Kamal (aged 35 years) submits the following particulars for T.Y. 2026-27: Income from salary (computed) ₹ 4,20,000; Loss from let-out property (−) ₹ 2,30,000; Business loss (−) ₹ 1,20,000; Bank interest (FD) received ₹ 85,000. Compute his total income for T.Y. 2026-27 assuming (i) he shifts out of the default tax regime, and (ii) he pays tax under the default tax regime.</p>",
+    "solution_html": "<p><strong>(i) Under Normal Provisions (shifting out of default regime):</strong></p>\n<ul>\n  <li>Salary ₹ 4,20,000 − Let-out HP loss set off u/s 109(1) restricted to ₹ 2,00,000 = <strong>₹ 2,20,000</strong> (balance HP loss ₹ 30,000 carried forward).</li>\n  <li>Bank FD interest ₹ 85,000 − Business loss ₹ 85,000 = <strong>Nil</strong> (balance business loss ₹ 35,000 carried forward; cannot be set off against salary).</li>\n  <li><strong>Total Income = ₹ 2,20,000</strong>.</li>\n</ul>\n<p><strong>(ii) Under Default Tax Regime:</strong></p>\n<ul>\n  <li>Let-out HP loss (₹ 2,30,000) can neither be set off against other heads nor carried forward.</li>\n  <li>Bank FD interest ₹ 85,000 − Business loss ₹ 85,000 = Nil (balance business loss ₹ 35,000 carried forward).</li>\n  <li><strong>Total Income = ₹ 4,20,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch7_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 7 (Set Off or Carry Forward) - Illustration 2",
+    "chapter_name": [
+      "Set Off or Carry Forward of Losses",
+      "Capital Losses",
+      "Section 111"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>During T.Y. 2026-27, Mr. Chetan has: STCG on sale of shares ₹ 1,75,000; Brought forward LTCL (T.Y. 2025-26) (₹ 96,000); Brought forward STCL (T.Y. 2025-26) (₹ 42,000); LTCG u/s 197 ₹ 85,000. Compute the capital gain taxable in Mr. Chetan’s hands for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Taxable capital gains of Mr. Chetan for T.Y. 2026-27:</strong></p>\n<ul>\n  <li>STCG on sale of shares (₹ 1,75,000) − B/f STCL (₹ 42,000) = <strong>₹ 1,33,000</strong>.</li>\n  <li>LTCG u/s 197 (₹ 85,000) − B/f LTCL set off to extent of ₹ 85,000 = <strong>Nil</strong> (balance LTCL of ₹ 11,000 cannot be set off against STCG and is carried forward).</li>\n  <li><strong>Taxable STCG = ₹ 1,33,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch7_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 7 (Set Off or Carry Forward) - Illustration 3",
+    "chapter_name": [
+      "Set Off or Carry Forward of Losses",
+      "Default Tax Regime",
+      "Section 111",
+      "Section 112",
+      "Section 113"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Mr. Vikas, a resident individual paying tax u/s 202(1), furnishes for T.Y. 2026-27: Salaries (computed) ₹ 8,50,000; House Property (₹ 24,000); Non-speculative business (₹ 24,000); Speculative business (₹ 6,000); Short-term capital losses ₹ 25,000; LTCG u/s 197 ₹ 21,000. Compute total income for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Total income of Mr. Vikas for T.Y. 2026-27:</strong></p>\n<ul>\n  <li>Income from salaries: <strong>₹ 8,50,000</strong></li>\n  <li>HP loss (₹ 24,000): Neither set off nor carried forward under default tax regime u/s 202(1).</li>\n  <li>Non-speculative business loss (₹ 24,000) &amp; speculative loss (₹ 6,000): Cannot be set off against salary; carried forward.</li>\n  <li>LTCG u/s 197 (₹ 21,000) − STCL set off to extent of ₹ 21,000 = <strong>Nil</strong> (balance STCL ₹ 4,000 carried forward).</li>\n  <li><strong>Taxable income = ₹ 8,50,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch7_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 7 (Set Off or Carry Forward) - Illustration 4",
+    "chapter_name": [
+      "Set Off or Carry Forward of Losses",
+      "Owning and Maintaining Race Horses",
+      "Section 115"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. Dinesh has for T.Y. 2026-27: Income from owning and maintaining race horses ₹ 75,000; Income from textile business ₹ 95,000; B/f textile business loss (T.Y. 2025-26) ₹ 50,000; B/f loss from owning and maintaining race horses (T.Y. 2025-26) ₹ 96,000. Compute total income for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Total income of Mr. Dinesh for T.Y. 2026-27:</strong></p>\n<ul>\n  <li>Race horses income (₹ 75,000) − B/f race horses loss (set off ₹ 75,000) = <strong>Nil</strong> (balance ₹ 21,000 race horses loss carried forward to T.Y. 2027-28; cannot be set off against any other head).</li>\n  <li>Textile business income (₹ 95,000) − B/f textile business loss (₹ 50,000) = <strong>₹ 45,000</strong>.</li>\n  <li><strong>Total Income = ₹ 45,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch7_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 7 (Set Off or Carry Forward) - Illustration 5",
+    "chapter_name": [
+      "Set Off or Carry Forward of Losses",
+      "Speculation & Casual Income"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Mr. Varun furnishes for T.Y. 2026-27: Salaries (computed) ₹ 1,70,000; Speculation business income ₹ 60,000; Non-speculation business loss (₹ 40,000); Short-term capital gain ₹ 90,000; B/f LTCL (T.Y. 2024-25) (₹ 30,000); Winnings from lotteries (gross) ₹ 20,000. Compute taxable income for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of taxable income of Mr. Varun for T.Y. 2026-27:</strong></p>\n<ul>\n  <li>Income from salaries: ₹ 1,70,000</li>\n  <li>Speculation business income (₹ 60,000) − Non-speculation business loss (₹ 40,000) = ₹ 20,000</li>\n  <li>Short-term capital gain: ₹ 90,000 (B/f LTCL ₹ 30,000 cannot be set off against STCG; carried forward)</li>\n  <li>Winnings from lotteries: ₹ 20,000</li>\n  <li><strong>Taxable income = ₹ 3,00,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch7_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 7 (Set Off or Carry Forward) - Illustration 6",
+    "chapter_name": [
+      "Set Off or Carry Forward of Losses",
+      "Gross Total Income",
+      "Composite Tea Income"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Compute Gross Total Income of Mr. Fadnis for T.Y. 2026-27: House property (computed) ₹ 1,25,000; Business income before depreciation ₹ 1,35,000; STCG on shares ₹ 56,000; B/f LTCL on property (T.Y. 2023-24) (₹ 90,000); Income from tea business ₹ 1,20,000; Dividend from Indian companies carrying on agricultural operations (gross) ₹ 1,20,000; Current year depreciation ₹ 26,000; B/f business loss (6 years ago) (₹ 45,000).</p>",
+    "solution_html": "<p><strong>Gross Total Income of Mr. Fadnis for T.Y. 2026-27:</strong></p>\n<ul>\n  <li>Income from house property: ₹ 1,25,000</li>\n  <li>Business income: (₹ 1,35,000 − ₹ 26,000 depreciation = ₹ 1,09,000) + Tea business 40% (₹ 48,000) − B/f business loss (₹ 45,000) = ₹ 1,12,000</li>\n  <li>Capital Gains: STCG ₹ 56,000 (B/f LTCL ₹ 90,000 carried forward)</li>\n  <li>IFOS: Dividend from Indian companies = ₹ 1,20,000</li>\n  <li><strong>Gross Total Income = ₹ 4,13,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch7_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 7 (Set Off or Carry Forward)",
+    "chapter_name": [
+      "Set Off or Carry Forward of Losses",
+      "Succession by Inheritance",
+      "Section 119(2)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>X carrying on a business as sole proprietor died on 31st March, 2027. On his death, the same business was continued by his legal heirs by forming a partnership firm. As on 31st March, 2027, a determined business loss of ₹ 5 lakhs is to be carried forward. Does the firm get a right to adjust this loss against its current income?</p>",
+    "solution_html": "<p>Under <strong>section 119(2)</strong>, where a business is succeeded otherwise than by inheritance, the successor cannot carry forward the predecessor’s loss. However, following <em>CIT v. Madhukant M. Mehta (2001) 247 ITR 805 (SC)</em>, where business passes by inheritance and the legal heirs continue it by constituting a partnership firm, the exception of inheritance applies. Hence, <strong>the firm is entitled to carry forward and set off the ₹ 5 lakhs business loss of X</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch7_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 7 (Set Off or Carry Forward)",
+    "chapter_name": [
+      "Set Off or Carry Forward of Losses",
+      "Amalgamation",
+      "Section 116"
+    ],
+    "placement": 5,
+    "marks": 8,
+    "question_html": "<p>ABC Ltd. (owning an industrial undertaking) amalgamated with XYZ Ltd. on 1.4.2026 satisfying s. 2(6). ABC Ltd.’s carried forward losses (T.Y. 2025-26) (₹ in lakhs): Speculative loss 4; Unabsorbed depreciation 18; Unabsorbed capital expenditure on scientific research 2; Business loss 120. XYZ Ltd. computed profit of ₹ 140 lakhs for T.Y. 2026-27 (including speculative profit of ₹ 10 lakhs) after providing 15% depreciation on ₹ 150 lakhs (transfer consideration of P&amp;M; WDV in ABC Ltd.’s books on 1.4.2026 was ₹ 100 lakhs). Compute total income of XYZ Ltd. for T.Y. 2026-27 and losses to be carried forward.</p>",
+    "solution_html": "<p><strong>Computation of Total Income of XYZ Ltd. for T.Y. 2026-27 (₹ in lakhs)</strong></p>\n<ul>\n  <li>Business income before setting off ABC Ltd.’s losses: ₹ 140.00</li>\n  <li>Add: Excess depreciation claimed u/s 41(2) [15% of (₹ 150L − ₹ 100L)]: ₹ 7.50 → <strong>₹ 147.50</strong></li>\n  <li>Less: B/f business loss of ABC Ltd. u/s 116 (can be set off against speculative profit too): (₹ 120.00)</li>\n  <li>Less: Unabsorbed depreciation u/s 33(11) r.w.s. 116: (₹ 18.00)</li>\n  <li>Less: Unabsorbed scientific research capital expenditure u/s 45(1)(a) r.w.s. 45(7): (₹ 2.00)</li>\n  <li><strong>Business Income / Total Income = ₹ 7.50 lakhs</strong>.</li>\n</ul>\n<p><em>Note:</em> Speculative loss of ₹ 4 lakhs of ABC Ltd. cannot be carried forward by XYZ Ltd. u/s 116(13). No loss remains to be carried forward.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch7_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 7 (Set Off or Carry Forward)",
+    "chapter_name": [
+      "Set Off or Carry Forward of Losses",
+      "Owning and Maintaining Camels for Races",
+      "Section 115"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Examine in brief the tax treatment for T.Y. 2026-27: A loss of ₹ 85,000 was sustained by Simran in the activity of owning and maintaining camels for races.</p>",
+    "solution_html": "<p><strong>Section 115</strong> restricts set-off and carry forward of losses only for the activity of owning and maintaining <strong>race horses</strong>, not camels. Therefore, assuming the activity amounts to business, the loss of ₹ 85,000 is governed by <strong>section 112</strong> and can be set off against any current-year income (other than salary), with any unadjusted loss carried forward for up to 8 tax years to be set off against business income.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch7_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 7 (Set Off or Carry Forward)",
+    "chapter_name": [
+      "Set Off or Carry Forward of Losses",
+      "Change in Constitution of Firm",
+      "Section 119(1)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>M/s. JKLM, a firm of four partners (J, K, L, M) sharing profits equally in 2025-26, has assessed b/f business loss of ₹ 3,60,000 for T.Y. 2025-26. On 1.4.2026, a new deed changed their profit-sharing ratio to 15:15:20:50. Business income for T.Y. 2026-27 is ₹ 3,30,000. Compute the business loss the firm can set off in T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Section 119(1)</strong> applies only when there is retirement or death of a partner, <strong>not</strong> when existing partners merely change their profit-sharing ratio. Therefore, the firm can set off its b/f business loss of ₹ 3,60,000 to the extent of <strong>₹ 3,30,000</strong> against T.Y. 2026-27 business income u/s 112(1), and carry forward the balance <strong>₹ 30,000</strong> to T.Y. 2027-28.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch7_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 7 (Set Off or Carry Forward)",
+    "chapter_name": [
+      "Set Off or Carry Forward of Losses",
+      "Belated Return & Unabsorbed Depreciation",
+      "Section 263"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>An assessee sustained unabsorbed depreciation in T.Y. 2026-27 which could not be set off against other heads. The return was not filed within the due date u/s 263(1), but was filed within the time allowed u/s 263(4). Can the assessee carry forward such unabsorbed depreciation to T.Y. 2027-28?</p>",
+    "solution_html": "<p><strong>Yes.</strong> Section 263(1)(viii) requires timely filing u/s 263(1) only for carrying forward losses under PGBP or Capital Gains (and not for unabsorbed depreciation). Since the return was filed within the time allowed u/s 263(4), the assessee is <strong>entitled to carry forward the unabsorbed depreciation</strong> to T.Y. 2027-28.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 1",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Mandatory Return Filing",
+      "Section 122(5)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Examine the following statements under the Income-tax Act, 2025:</p>\n<ol type=\"a\">\n  <li>For grant of deduction u/s 141, filing of audit report in prescribed form is a must for a corporate assessee; filing of return within the due date laid down in section 263(1) is not required.</li>\n  <li>Filing of belated return under section 263(4) will debar a company from claiming deduction under section 143.</li>\n</ol>",
+    "solution_html": "<ol type=\"a\">\n  <li><strong>Incorrect.</strong> Section 122(5) stipulates compulsory filing of return of income on or before the due date specified u/s 263(1) as a pre-condition for availing deduction u/s 141.</li>\n  <li><strong>Correct.</strong> Under section 122(5), a company must furnish its return on or before the due date u/s 263(1) to claim deduction u/s 143.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 2",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Life Insurance Premium",
+      "Section 123"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Compute the eligible deduction u/s 123 for T.Y. 2026-27 in respect of life insurance premium paid by Mr. Hari (shifting out of default tax regime):</p>\n<table border=\"1\">\n  <tr><th>Date of issue</th><th>Person insured</th><th>Sum Assured (₹)</th><th>Premium Paid (₹)</th></tr>\n  <tr><td>30/3/2012</td><td>Self</td><td>9,00,000</td><td>48,000</td></tr>\n  <tr><td>1/5/2019</td><td>Spouse</td><td>1,50,000</td><td>20,000</td></tr>\n  <tr><td>1/6/2022</td><td>Handicapped son (s. 154 disability)</td><td>4,00,000</td><td>80,000</td></tr>\n</table>",
+    "solution_html": "<p><strong>Eligible deduction u/s 123 for T.Y. 2026-27:</strong></p>\n<ul>\n  <li>Self (issued ≤ 31.3.2012, up to 20% of ₹ 9,00,000 = ₹ 1,80,000): <strong>₹ 48,000</strong></li>\n  <li>Spouse (issued ≥ 1.4.2013, up to 10% of ₹ 1,50,000): <strong>₹ 15,000</strong></li>\n  <li>Handicapped son u/s 154 (issued ≥ 1.4.2013, up to 15% of ₹ 4,00,000): <strong>₹ 60,000</strong></li>\n</ul>\n<p><strong>Total deduction u/s 123 = ₹ 1,23,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 3",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Default Tax Regime",
+      "Section 123",
+      "Section 202(1)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. Hari paid life insurance premiums during T.Y. 2026-27 of ₹ 48,000 (Self), ₹ 20,000 (Spouse) and ₹ 80,000 (Handicapped son u/s 154). What deduction u/s 123 can he claim if he pays tax under the default tax regime u/s 202(1)?</p>",
+    "solution_html": "<p>If Mr. Hari pays tax under the default tax regime under <strong>section 202(1)</strong>, he is <strong>not eligible for any deduction under section 123</strong> (i.e., Nil).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 4",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "PPF & LIC",
+      "Section 123"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>An individual resident assessee (shifting out of default tax regime) made the following payments in T.Y. 2026-27: Contribution to PPF ₹ 1,50,000; Insurance premium on life of spouse (policy taken 1.4.2019, Sum Assured ₹ 3,00,000) ₹ 36,000. Compute deduction allowable u/s 123.</p>",
+    "solution_html": "<p>PPF contribution (₹ 1,50,000) + Spouse LIC premium restricted to 10% of ₹ 3,00,000 (₹ 30,000) = ₹ 1,80,000. Under <strong>section 123</strong>, aggregate deduction is restricted to the maximum ceiling of <strong>₹ 1,50,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 5",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Ceiling Limit with Casual Income",
+      "Section 123"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mr. Binu (aged 40, shifting out of default tax regime) earned lottery income of ₹ 1,30,000 (gross) and interest on FD of ₹ 35,000 during T.Y. 2026-27. He invested ₹ 20,000 in PPF and ₹ 34,000 in 5-year Post Office time deposit. Compute his total income for T.Y. 2026-27.</p>",
+    "solution_html": "<p>Gross Total Income = ₹ 35,000 (FD interest) + ₹ 1,30,000 (Lottery) = ₹ 1,65,000. Eligible investments u/s 123 = ₹ 20,000 + ₹ 34,000 = ₹ 54,000, but Chapter VIII deduction cannot exceed GTI excluding lottery winnings (₹ 1,65,000 − ₹ 1,30,000 = <strong>₹ 35,000</strong>). Hence, <strong>Total Income = ₹ 1,30,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 6",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "NPS Contribution",
+      "Section 124"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>Mr. Arjun’s basic salary is ₹ 1,00,000 p.m. and DA is 40% of basic salary (50% forms part of pay for retirement benefits). Both Arjun and his employer contribute 15% of basic salary to the Central Government notified pension scheme. Examine the tax treatment in Arjun’s hands under (i) optional tax regime, and (ii) default tax regime u/s 202(1).</p>",
+    "solution_html": "<p>Salary for s. 123/124 = ₹ 12,00,000 + (50% of ₹ 4,80,000) = ₹ 14,40,000. Employer’s contribution (₹ 1,80,000) is included in salary u/s 16(k).</p>\n<p><strong>(i) Optional Tax Regime:</strong></p>\n<ul>\n  <li>Employee’s contribution (₹ 1,80,000): ₹ 1,44,000 (10% of salary) u/s 123 + ₹ 36,000 u/s 124(3) [or ₹ 50,000 u/s 124(3) + ₹ 1,30,000 u/s 123].</li>\n  <li>Employer’s contribution: Restricted to 10% of salary = <strong>₹ 1,44,000</strong> u/s 124(1).</li>\n</ul>\n<p><strong>(ii) Default Tax Regime u/s 202(1):</strong> Employee gets no deduction u/s 123 or 124(3); employer’s contribution is deductible up to 14% of salary (₹ 2,01,600) u/s 124(1)/(2), so entire <strong>₹ 1,80,000</strong> is deductible.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 7",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Overall Limit u/s 123"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>GTI of Mr. Neeraj (shifting out of default tax regime) for T.Y. 2026-27 is ₹ 9,00,000. He paid: PPF ₹ 1,30,000; Tuition fees for son in Class X ₹ 95,000; Housing loan principal repayment to Canara Bank ₹ 30,000; LIC approved pension fund ₹ 1,05,000. Compute eligible deduction u/s 123.</p>",
+    "solution_html": "<p>Total eligible payments (₹ 1,30,000 + ₹ 95,000 + ₹ 30,000 + ₹ 1,05,000) = ₹ 3,60,000. Under <strong>section 123</strong>, aggregate deduction is restricted to <strong>₹ 1,50,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 8",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Medical Insurance Premium",
+      "Section 126"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. Ravi (aged 45, shifting out of default regime) paid medical insurance premium of ₹ 22,000 (self &amp; spouse) and ₹ 47,000 (father, aged 65, not dependent), contributed ₹ 4,600 to CGHS, and spent ₹ 3,000 in cash on preventive health check-up of self/spouse and ₹ 4,500 by cheque on preventive health check-up of father. Compute deduction u/s 126 for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Deduction u/s 126 for T.Y. 2026-27:</strong></p>\n<ul>\n  <li><strong>Self &amp; Spouse (max ₹ 25,000):</strong> Insurance ₹ 22,000 + CGHS ₹ 3,000 (restricted) + Preventive check-up Nil = <strong>₹ 25,000</strong>.</li>\n  <li><strong>Father, senior citizen (max ₹ 50,000):</strong> Mediclaim ₹ 47,000 + Preventive check-up ₹ 3,000 (restricted) = <strong>₹ 50,000</strong>.</li>\n</ul>\n<p><strong>Total deduction u/s 126 = ₹ 75,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 9",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Medical Insurance & Senior Citizen Expenditure",
+      "Section 126"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Mr. Yatin (aged 48, shifting out of default regime) paid medical insurance premium of ₹ 23,000 (self, spouse &amp; dependent children) and ₹ 35,000 (mother, aged 71, not dependent), medical expenditure of ₹ 24,000 on father (aged 78, not covered by mediclaim, not dependent), and ₹ 6,500 to CGHS. Compute deduction u/s 126 for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Deduction u/s 126 for T.Y. 2026-27:</strong></p>\n<ul>\n  <li>Self, spouse &amp; children: ₹ 23,000 + ₹ 6,500 (CGHS) = ₹ 29,500 → restricted to <strong>₹ 25,000</strong>.</li>\n  <li>Parents (senior citizens): Mother’s mediclaim (₹ 35,000) + Father’s medical expenditure (₹ 24,000) = ₹ 59,000 → restricted to <strong>₹ 50,000</strong>.</li>\n</ul>\n<p><strong>Total deduction u/s 126 = ₹ 75,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 10",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Interest on Education Loan",
+      "Section 129"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mr. Gopal (shifting out of default regime) took three education loans on 1.4.2026: Loan 1 (Self, MBA, ₹ 6,00,000; interest repaid ₹ 24,000); Loan 2 (Son, B.Tech., ₹ 3,00,000; interest repaid ₹ 12,000); Loan 3 (Daughter, B.Tech., ₹ 4,50,000; interest repaid ₹ 16,000). Compute deduction u/s 129 for T.Y. 2026-27.</p>",
+    "solution_html": "<p>Under <strong>section 129</strong>, interest paid on education loans for higher education of self, spouse, or children is 100% deductible without upper limit: ₹ 24,000 + ₹ 12,000 + ₹ 16,000 = <strong>₹ 52,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 11",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Interest on Housing Loan",
+      "Section 130"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Mr. Ankur (shifting out of default regime) purchased a self-occupied residential house at ₹ 48 lakhs on 1.4.2017 with a housing loan of ₹ 35 lakhs from Bank of India @ 11% p.a. sanctioned on 10.3.2017 (entire loan outstanding on 31.3.2027; owns no other house). Compute eligible interest deductions for T.Y. 2026-27.</p>",
+    "solution_html": "<p>Total interest = ₹ 35,00,000 × 11% = ₹ 3,85,000:</p>\n<ul>\n  <li>Under House Property (<strong>s. 22</strong>): Restricted to <strong>₹ 2,00,000</strong>.</li>\n  <li>Under Chapter VIII (<strong>s. 130</strong>): Balance ₹ 1,85,000 restricted to <strong>₹ 50,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 12",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Affordable Housing & Electric Vehicle",
+      "Section 131",
+      "Section 132"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Compute interest deduction for T.Y. 2026-27 (shifting out of default regime; no principal repaid) for salaried individuals: Mr. Arun (₹ 43L loan from HFC, sanctioned 1.4.2021, house SDV ₹ 45L, 9% p.a.); Mr. Barun (₹ 45L loan from NBFC, sanctioned 1.4.2020, house SDV ₹ 48L, 9% p.a.); Mr. Chetan (₹ 20L loan from NBFC, sanctioned 1.4.2020, EV cost ₹ 22L, 10% p.a.); Mr. Dinesh (₹ 12L loan from PSU bank, sanctioned 30.3.2019, EV cost ₹ 18L, 10% p.a.).</p>",
+    "solution_html": "<ul>\n  <li><strong>Mr. Arun:</strong> Interest ₹ 3,87,000 → <strong>₹ 2,00,000</strong> u/s 22(1)(b) + <strong>₹ 1,50,000</strong> u/s 131 (all conditions met).</li>\n  <li><strong>Mr. Barun:</strong> Interest ₹ 4,05,000 → <strong>₹ 2,00,000</strong> u/s 22(1)(b) + <strong>Nil</strong> u/s 131 (loan from NBFC, not HFC, and SDV &gt; ₹ 45L).</li>\n  <li><strong>Mr. Chetan:</strong> EV interest ₹ 2,00,000 → restricted to <strong>₹ 1,50,000</strong> u/s 132.</li>\n  <li><strong>Mr. Dinesh:</strong> <strong>Nil</strong> u/s 132 (loan sanctioned before 1.4.2019).</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill13",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 13",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Donations",
+      "Section 133"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>Mr. Arjun (aged 45, shifting out of default regime) has GTI of ₹ 8,85,000. He paid: (i) LIC premium for major daughter (policy 1.4.2019, Sum Assured ₹ 1,80,000) ₹ 20,000; (ii) Mediclaim self ₹ 14,000 &amp; spouse ₹ 15,000; (iii) Donation to Public Charitable Trust (registered NPO) ₹ 50,000 by cheque; (iv) LIC Pension Fund ₹ 60,000; (v) National Children’s Fund ₹ 25,000 by cheque; (vi) PM CARES Fund ₹ 10,000 by cheque; (vii) Approved family planning institution ₹ 40,000 by cheque; (viii) PPF ₹ 1,20,000. Compute total income for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of Total Income of Mr. Arjun for T.Y. 2026-27:</strong></p>\n<ul>\n  <li>GTI: ₹ 8,85,000</li>\n  <li>Less: s. 123 [PPF ₹ 1,20,000 + LIC Pension ₹ 60,000 + LIC daughter ₹ 18,000 (10% of ₹ 1.80L) = ₹ 1,98,000 → restricted to <strong>₹ 1,50,000</strong>]</li>\n  <li>Less: s. 126 [₹ 29,000 → restricted to <strong>₹ 25,000</strong>]</li>\n  <li>Less: s. 133 [Adjusted GTI = ₹ 8,85,000 − ₹ 1,75,000 = ₹ 7,10,000; 10% qualifying limit = ₹ 71,000. National Children’s Fund (₹ 25,000) + PM CARES (₹ 10,000) + Family planning (₹ 40,000, 100% within limit) + Charitable Trust (50% of remaining limit ₹ 31,000 = ₹ 15,500) = <strong>₹ 90,500</strong>]</li>\n  <li><strong>Total Income = ₹ 6,19,500</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill14",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 14",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Rent Paid",
+      "Section 134"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Mr. Rakesh, a businessman (shifting out of default regime), has total income (before s. 134) of ₹ 4,60,000 for T.Y. 2026-27 and paid house rent of ₹ 12,000 p.m. in Mumbai. Compute deduction u/s 134.</p>",
+    "solution_html": "<p>Least of: (i) Rent paid − 10% of total income = ₹ 1,44,000 − ₹ 46,000 = ₹ 98,000; (ii) 25% of ₹ 4,60,000 = ₹ 1,15,000; (iii) ₹ 5,000 p.m. = <strong>₹ 60,000</strong>. Deduction u/s 134 = <strong>₹ 60,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill15",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 15",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Political Contributions",
+      "Section 136"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>During T.Y. 2026-27, Sky Ltd., an Indian company (not opting for s. 200), contributed ₹ 3.5 lakh to an electoral trust and incurred ₹ 52,000 on advertisement in a brochure of a political party (both by cheque). Is Sky Ltd. eligible for deduction and what is the quantum?</p>",
+    "solution_html": "<p>Under <strong>section 136</strong>, expenditure on advertisement in a political party’s brochure is deemed a contribution (disallowed in PGBP u/s 34(2)(c) but deductible from GTI u/s 136). Thus, Sky Ltd. is eligible for deduction of ₹ 3,50,000 + ₹ 52,000 = <strong>₹ 4,02,000 u/s 136</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill16",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 16",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "SEZ Unit Deduction",
+      "Section 144"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>ABC Ltd. commenced operations in SEZ (Unit A) and DTA (Unit B) in 2019-20. For T.Y. 2026-27: Unit A total turnover ₹ 120 lakhs, profit ₹ 45 lakhs, export turnover received in convertible FX by 30.9.2027 ₹ 60 lakhs; Unit B turnover ₹ 225 lakhs, profit ₹ 25 lakhs. Compute deduction u/s 144.</p>",
+    "solution_html": "<p>T.Y. 2026-27 is the 8th year of operations in SEZ (eligible for 50% deduction u/s 144). Deduction = ₹ 45 lakhs × (₹ 60 lakhs / ₹ 120 lakhs) × 50% = <strong>₹ 11.25 lakhs</strong> (no deduction for DTA Unit B).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill17",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 17",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Additional Employee Cost",
+      "Section 146"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Mr. Vikas commenced manufacturing computers on 1.4.2026 (profits ₹ 90 lakhs, turnover ₹ 11.48 crores) and employed 420 new employees: (i) 75 regular on 1.4.2026 @ ₹ 24,000 p.m.; (ii) 125 regular on 1.5.2026 @ ₹ 26,000 p.m.; (iii) 120 casual on 1.7.2026 @ ₹ 24,500 p.m. (no RPF); (iv) 100 regular on 1.9.2026 @ ₹ 24,000 p.m. Regular employees participate in RPF. Compute deduction u/s 146 for T.Y. 2026-27, and state how it changes if he manufactures leather products.</p>",
+    "solution_html": "<p><strong>I. Manufacture of computers (240 days threshold):</strong> Only 75 regular employees joined on 1.4.2026 qualify (125 earn &gt; ₹ 25,000; 120 are casual/no RPF; 100 joined on 1.9.2026 worked &lt; 240 days). Additional employee cost = ₹ 24,000 × 12 × 75 = ₹ 2,16,00,000 → Deduction u/s 146 @ 30% = <strong>₹ 64,80,000</strong>.</p>\n<p><strong>II. Manufacture of leather products (150 days threshold):</strong> The 100 regular employees joined on 1.9.2026 also qualify (&gt; 150 days). Additional cost = ₹ 2,16,00,000 + (₹ 24,000 × 7 × 100) = ₹ 3,84,00,000 → Deduction u/s 146 @ 30% = <strong>₹ 1,15,20,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill18",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 18",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Royalty on Books",
+      "Section 151"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. Aakash (shifting out of default regime) earned royalty of ₹ 2,88,000 from a foreign country for a literary book (rate 18% of book value; expenses ₹ 40,000). Amount remitted to India till 30.9.2027 is ₹ 2,30,000 (balance unremitted till 31.3.2028). Compute income includible in GTI and deduction u/s 151.</p>",
+    "solution_html": "<p>Net royalty includible in GTI = ₹ 2,88,000 − ₹ 40,000 = <strong>₹ 2,48,000</strong>. Royalty capped at 15% = ₹ 2,88,000 × 15/18 = ₹ 2,40,000, further restricted to amount remitted within time (₹ 2,30,000) minus expenses allowed (₹ 40,000) = <strong>₹ 1,90,000 deduction u/s 151</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_ill19",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income) - Illustration 19",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Senior Citizen Interest Deduction",
+      "Section 153"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Mr. Shivpal (resident, aged 64, shifting out of default regime) earned business income ₹ 1,40,000, lottery income ₹ 1,60,000 (gross), and bank FD interest ₹ 51,000 during T.Y. 2026-27. He invested ₹ 1,50,000 in PPF. Compute his total income for T.Y. 2026-27.</p>",
+    "solution_html": "<p>GTI = ₹ 1,40,000 + ₹ 51,000 + ₹ 1,60,000 = ₹ 3,51,000. Eligible Chapter VIII deductions = ₹ 1,50,000 (PPF u/s 123) + ₹ 50,000 (FD interest u/s 153 for senior citizen) = ₹ 2,00,000, restricted to GTI excluding lottery winnings (₹ 3,51,000 − ₹ 1,60,000 = <strong>₹ 1,91,000</strong>). Hence, <strong>Total Income = ₹ 1,60,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income)",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Section 123"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>Mr. Srinivasan (aged 61, shifting out of default regime) furnishes for T.Y. 2026-27: (a) LIC premium ₹ 15,000 (Sum Assured ₹ 2,30,000, policy 31.3.2012); (b) PPF ₹ 40,000 in father’s name; (c) Tuition fee ₹ 8,000 each for 2 sons (full-time graduation in Calcutta) and ₹ 2.50 lakhs for daughter (PhD in USA); (d) Housing loan principal ₹ 32,000 to Axis Bank (property under construction); (e) Housing loan principal ₹ 70,000 to relative (self-occupied Pune house); (f) SCSS deposit ₹ 15,000; (g) 5-year PO Time Deposit ₹ 50,000; (h) NSC ₹ 70,000. Compute deduction u/s 123.</p>",
+    "solution_html": "<p>Eligible investments u/s 123: LIC (₹ 15,000) + Father’s PPF (Nil) + Tuition fees for 2 sons in India (₹ 16,000; USA PhD ineligible) + Axis Bank loan for under-construction house (Nil) + Loan from relative (Nil) + SCSS (₹ 15,000) + 5-yr PO TD (₹ 50,000) + NSC (₹ 70,000) = ₹ 1,66,000 → restricted to <strong>₹ 1,50,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income)",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Set-off of Eligible Unit Loss",
+      "Section 138",
+      "Section 108(1)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>X Ltd. has Unit N (power generation, eligible u/s 138, profit ₹ 100 lakhs, windmill depreciation ₹ 120 lakhs) and Unit Y (wires, non-eligible, profit ₹ 70 lakhs). X Ltd. set off the ₹ 20 lakhs balance depreciation of Unit N against Unit Y’s profit. The A.O. disallowed this set-off, insisting it be carried forward against future eligible business income. Examine the correctness of the A.O.’s action.</p>",
+    "solution_html": "<p>Following <em>CIT v. Swarnagiri Wire Insulations Pvt. Ltd. (2012) 349 ITR 245 (Kar)</em>, the deeming provision of s. 138 does not override s. 108(1). Thus, X Ltd. can set off the ₹ 20 lakhs loss of Unit N against Unit Y’s profit of ₹ 70 lakhs (taxing ₹ 50 lakhs in T.Y. 2026-27), though Unit N’s profits in T.Y. 2027-28 will be reduced by ₹ 20 lakhs for computing s. 138 deduction. <strong>The A.O.’s action is not correct.</strong></p>"
+  },
+  {
+    "question_id": "dt_may27_ch8_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income)",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Comprehensive Total Income",
+      "Section 123",
+      "Section 126",
+      "Section 133",
+      "Section 137"
+    ],
+    "placement": 5,
+    "marks": 8,
+    "question_html": "<p>Compute total income for T.Y. 2026-27 (shifting out of default regime): Mr. A (Salary ₹ 9,25,000, FD interest ₹ 75,000); Mr. B (Salary ₹ 10,45,000, FD interest ₹ 85,000); Mr. C (Salary ₹ 11,15,000, FD interest ₹ 95,000). Other details: (1) A deposited ₹ 1,50,000 in PPF; (2) C paid LIC premiums: Self ₹ 15,000 (policy 31.3.2012, SA ₹ 2,48,000), Spouse ₹ 15,000 (11.6.2020, SA ₹ 1,25,000), Handicapped son u/s 154 ₹ 32,000 (31.7.2020, SA ₹ 2,00,000); (3) Mediclaim: A ₹ 30,000 (a/c payee cheque), B ₹ 15,000 (cash), C ₹ 20,000 (crossed cheque); (4) B paid housing loan interest ₹ 2,20,000 &amp; principal ₹ 1,70,000 to scheduled bank for self-occupied house; (5) A donated ₹ 30,000 by cheque to National Children’s Fund; (6) B donated ₹ 50,000 to BJP by crossed cheque &amp; ₹ 50,000 to Electoral Trust in cash.</p>",
+    "solution_html": "<p><strong>Total Income for T.Y. 2026-27:</strong></p>\n<ul>\n  <li><strong>Mr. A:</strong> GTI ₹ 10,00,000 − s. 123 PPF (₹ 1,50,000) − s. 126 Mediclaim (₹ 25,000) − s. 133 National Children’s Fund (₹ 30,000) = <strong>₹ 7,95,000</strong>.</li>\n  <li><strong>Mr. B:</strong> Salary ₹ 10,45,000 − SOP HP loss u/s 22 (₹ 2,00,000) + IFOS ₹ 85,000 = GTI ₹ 9,30,000 − s. 123 Principal (₹ 1,50,000) − s. 126 (Nil, paid in cash) − s. 137 BJP by cheque (₹ 50,000; cash to Electoral Trust Nil) = <strong>₹ 7,30,000</strong>.</li>\n  <li><strong>Mr. C:</strong> GTI ₹ 12,10,000 − s. 123 LIC (₹ 15,000 + ₹ 12,500 + ₹ 30,000 = ₹ 57,500) − s. 126 Mediclaim (₹ 20,000) = <strong>₹ 11,32,500</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch8_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income)",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Profit-Linked Deductions",
+      "Section 141",
+      "Section 143"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Advise Navi Ltd. for T.Y. 2026-27: (i) It has an undertaking eligible u/s 141 (profit) and another non-eligible undertaking (loss). Should it claim s. 141 deduction after setting off the other undertaking’s loss? (ii) Profits of a North-Eastern undertaking eligible u/s 143 include sale of import entitlement, duty drawback, and interest from customers for delayed payment. Which items qualify u/s 143?</p>",
+    "solution_html": "<ol type=\"i\">\n  <li>Following <em>Reliance Energy Ltd. (2022) 441 ITR 346 (SC)</em>, deduction u/s 141 is computed on the eligible undertaking’s profit <strong>without</strong> setting off losses of the non-eligible undertaking (subject to overall cap of Gross Total Income).</li>\n  <li>Following <em>Sterling Foods</em> and <em>Liberty India (SC)</em>, sale of import entitlement and duty drawback are <strong>not</strong> “derived from” the undertaking and do not qualify u/s 143. However, following <em>Phatela Cotgin Industries (P&amp;H)</em>, interest on delayed collection from customers <strong>is eligible</strong> u/s 143.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch8_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 1, Chapter 8 (Deductions from Gross Total Income)",
+    "chapter_name": [
+      "Deductions from Gross Total Income",
+      "Co-operative Societies",
+      "Section 149"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>PQR Co-operative Bank, a co-operative society confined to Gubbi Taluk whose principal object is providing long-term credit for agricultural and rural development, received in T.Y. 2026-27: (i) Interest ₹ 1,00,000 from members on loans; (ii) Interest ₹ 1,50,000 on deposits with other co-operative societies; (iii) Rent ₹ 2,00,000 from letting out godowns for storage of commodities. Advise on eligibility for deduction.</p>",
+    "solution_html": "<p>PQR Co-operative Bank qualifies as a <strong>primary co-operative agricultural and rural development bank</strong> u/s 149(6), so the exclusion u/s 149(5) does not apply. All three items are <strong>100% deductible u/s 149</strong>: (i) ₹ 1,00,000 u/s 149(2)(a); (ii) ₹ 1,50,000 u/s 149(2)(d); and (iii) ₹ 2,00,000 u/s 149(2)(e).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 1",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Minimum Alternate Tax (MAT)",
+      "Section 206(1)"
+    ],
+    "placement": 2,
+    "marks": 8,
+    "question_html": "<p>ABC Ltd., a domestic company (not required to comply with Ind AS; turnover T.Y. 2024-25 ₹ 390 crore; not opting for s. 200), furnishes for T.Y. 2026-27: (1) Profit as per Statement of P&amp;L ₹ 215 lakhs; (2) Credits: Dividend from Indian companies ₹ 20L, Excess realized on sale of land held as investment ₹ 30L; (3) Debits: SLM depreciation ₹ 100L, Provision for loss of subsidiary ₹ 60L; (4) Tax depreciation ₹ 150L; (5) STCG on sale of land u/s Income-tax Act ₹ 40L; (6) B/f losses (both books &amp; tax): Business loss ₹ 50L, Unabsorbed depreciation ₹ 60L. Compute total income, book profit u/s 206(1), and tax payable.</p>",
+    "solution_html": "<p><strong>1. Normal Total Income:</strong> Net profit (₹ 215L) + Book depreciation (₹ 100L) + Provision for subsidiary loss (₹ 60L) − Dividend (₹ 20L) − Profit on land (₹ 30L) − Tax depreciation (₹ 150L) = Business Income ₹ 175L − B/f business loss (₹ 50L) = ₹ 125L + STCG (₹ 40L) + Dividend (₹ 20L) − Unabsorbed depreciation (₹ 60L) = <strong>₹ 125 lakhs</strong>. Tax @ 25% + 7% SC + 4% HEC = <strong>₹ 34,77,500</strong>.</p>\n<p><strong>2. Book Profit u/s 206(1):</strong> ₹ 215L + ₹ 60L (subsidiary loss) + ₹ 100L − ₹ 100L (book dep) − ₹ 50L (lower of b/f business loss ₹ 50L or unabsorbed dep ₹ 60L) = <strong>₹ 225 lakhs</strong>. MAT @ 14% + 7% SC + 4% HEC = <strong>₹ 35,05,320</strong>.</p>\n<p><strong>Tax Payable = ₹ 35,05,320</strong> (MAT &gt; Normal tax).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 2",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "MAT & Advance Tax Interest",
+      "Section 206(1)",
+      "Section 424",
+      "Section 425"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Maitri Jeans (P) Ltd. paid tax @ 14% on its book profit u/s 206(1) for T.Y. 2026-27. The A.O. wants to charge interest u/s 424 and 425 as no advance tax was paid during T.Y. 2026-27. Examine the validity of the proposed levy of interest.</p>",
+    "solution_html": "<p>Following <em>Joint CIT v. Rolta India Ltd. (2011) 330 ITR 470 (SC)</em> and <strong>section 206(5)</strong> read with <strong>section 403</strong>, book profit u/s 206(1) is deemed to be total income and attracts advance tax liability. Since Maitri Jeans (P) Ltd. defaulted in paying advance tax, <strong>levy of interest u/s 424 and 425 is valid</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 3",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "MAT Book Profit",
+      "Section 206(1)"
+    ],
+    "placement": 4,
+    "marks": 8,
+    "question_html": "<p>Sona Ltd. (not Ind AS; ignoring s. 200) earned net profit of ₹ 15,00,000 for T.Y. 2026-27. Debits: Provision for loss of subsidiary ₹ 70,000; Provision for doubtful debts ₹ 75,000; Provision for income-tax ₹ 1,05,000 (includes ₹ 45,000 interest on IT); Provision for gratuity (actuarial) ₹ 2,00,000; Depreciation ₹ 3,60,000 (includes ₹ 1,50,000 on revaluation); Unpaid interest to FI ₹ 1,00,000; Penalty for infraction of law ₹ 50,000. Credits: SEZ unit profit ₹ 5,00,000; Share in income of AOP (taxed at MMR) ₹ 1,00,000; UTI income ₹ 75,000; LTCG on building ₹ 3,00,000. B/f book loss ₹ 10,00,000 (includes unabsorbed depreciation ₹ 4,00,000). Compute MAT u/s 206(1).</p>",
+    "solution_html": "<p><strong>Computation of Book Profit u/s 206(1) for T.Y. 2026-27:</strong></p>\n<ul>\n  <li>Net Profit: ₹ 15,00,000</li>\n  <li>Add: Subsidiary loss provision (₹ 70,000) + Doubtful debts provision (₹ 75,000) + Income-tax provision incl. interest (₹ 1,05,000) + Depreciation (₹ 3,60,000) = ₹ 6,10,000 → ₹ 21,10,000.</li>\n  <li>Less: Depreciation excl. revaluation (₹ 2,10,000) + Lower of b/f business loss ₹ 6L or unabsorbed dep ₹ 4L (₹ 4,00,000) + AOP share exempt u/s 310 (₹ 1,00,000) = ₹ 7,10,000.</li>\n  <li><strong>Book Profit = ₹ 14,00,000</strong>.</li>\n</ul>\n<p><strong>MAT Liability:</strong> 14% of ₹ 14,00,000 (₹ 1,96,000) + 4% HEC (₹ 7,840) = <strong>₹ 2,03,840</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 4",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Tonnage Tax Scheme"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Calculate tonnage income for T.Y. 2026-27 for four qualifying ships: Q1 (Net Tonnage 1,020; operated 120 days); Q2 (Net Tonnage 8,563; operated 70 days); Q3 (Net Tonnage 22,368; operated 250 days); Q4 (Net Tonnage 37,525; operated 100 days).</p>",
+    "solution_html": "<p><strong>Tonnage Income Computation (rounding net tonnage to nearest 100):</strong></p>\n<ul>\n  <li><strong>Q1:</strong> Rounded 1,000 tons → Daily tonnage ₹ 700 × 120 days = <strong>₹ 84,000</strong>.</li>\n  <li><strong>Q2:</strong> Rounded 8,600 tons → Daily tonnage ₹ 4,728 × 70 days = <strong>₹ 3,30,960</strong>.</li>\n  <li><strong>Q3:</strong> Rounded 22,400 tons → Daily tonnage ₹ 10,678 × 250 days = <strong>₹ 26,69,500</strong>.</li>\n  <li><strong>Q4:</strong> Rounded 37,500 tons → Daily tonnage ₹ 15,395 × 100 days = <strong>₹ 15,39,500</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 5",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Tonnage Tax Reserve",
+      "Section 232(1)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Dolphy Ltd., a tonnage tax company, provides for T.Y. 2026-27: Relevant Shipping Income ₹ 350 lakhs; Tonnage Income ₹ 180 lakhs; Book profits from core &amp; incidental activities ₹ 400 lakhs. Independently compute: (a) Minimum reserve requirement u/s 232(1); (b) Taxable amount if only ₹ 66 lakhs transferred to tonnage tax reserve; (c) Taxable amount if ₹ 12 lakhs misutilised out of ₹ 92 lakhs transferred.</p>",
+    "solution_html": "<ol type=\"a\">\n  <li><strong>Minimum reserve u/s 232(1):</strong> 20% of ₹ 400 lakhs = <strong>₹ 80 lakhs</strong>.</li>\n  <li><strong>Shortfall taxability:</strong> ₹ 350 lakhs × [(₹ 80L − ₹ 66L) / ₹ 80L] = <strong>₹ 61.25 lakhs</strong>.</li>\n  <li><strong>Misutilisation taxability:</strong> ₹ 350 lakhs × (₹ 12L / ₹ 92L) = <strong>₹ 45.65 lakhs</strong>.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 6",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Alternate Minimum Tax (AMT)",
+      "Section 206(2)"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Mr. Rajesh (shifting out of default regime u/s 202(1)) has PGBP income of ₹ 45 lakhs for T.Y. 2026-27, including ₹ 20 lakhs from a business eligible for 100% deduction u/s 141. Compute tax payable by Mr. Rajesh and AMT credit for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>1. Regular Tax:</strong> Total Income = ₹ 45L − ₹ 20L (s. 141) = ₹ 25,00,000. Tax = ₹ 5,62,500 + 4% HEC = <strong>₹ 5,85,000</strong>.</p>\n<p><strong>2. AMT u/s 206(2):</strong> Adjusted Total Income = ₹ 25L + ₹ 20L = ₹ 45,00,000. AMT @ 18.5% = ₹ 8,32,500 + 4% HEC = <strong>₹ 8,65,800</strong>.</p>\n<p><strong>Tax Payable = ₹ 8,65,800</strong> (AMT &gt; Regular tax). <strong>AMT Credit c/f = ₹ 2,80,800</strong> (₹ 8,65,800 − ₹ 5,85,000) for 15 succeeding tax years.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 7",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Partner Remuneration",
+      "Section 35(e)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>A and B entered into a partnership agreement on 1.4.2026 providing salary of ₹ 20,000 p.m. each. On 1.8.2026, they executed a supplementary deed increasing remuneration to ₹ 30,000 p.m. each with retrospective effect from 1.4.2026. Discuss the validity of the supplementary deed.</p>",
+    "solution_html": "<p>Under <strong>section 35(e)</strong>, remuneration is allowable only prospectively from the date of the partnership deed authorising it. Therefore, from 1.4.2026 to 31.7.2026, remuneration is allowable only at <strong>₹ 20,000 p.m.</strong> each, and the enhanced limit of <strong>₹ 30,000 p.m.</strong> is allowable only from <strong>1.8.2026</strong> onwards.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 8",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Partnership Firm Computation",
+      "Section 35(e)"
+    ],
+    "placement": 4,
+    "marks": 8,
+    "question_html": "<p>M/s. HIG (partners H, I, G in individual capacity) paid salary of ₹ 1,25,000 each to working partners H &amp; G per deed dated 1.4.2024. A new deed dated 1.10.2026 provided 12% p.a. simple interest on capital from 1.4.2026. Firm dissolved on 31.3.2027. Net profit after salary is ₹ 3,50,000 after: (i) ₹ 1,00,000 interest on capital (1.4.2026–31.3.2027); (ii) ₹ 50,000 interest on current accounts; (iii) ₹ 20,000 interest @ 18% to HUF of H; (iv) ₹ 25,000 crossed cheque for stock-in-trade; (v) ₹ 30,000 gold jewellery gift for sales target; (vi) ₹ 15,000 depreciation on car registered in H’s name; (vii) ₹ 37,500 normal dep on ₹ 5,00,000 new machinery installed 1.11.2026; (viii) ₹ 25,000 bank FD interest. Closing stock valued at cost ₹ 60,000 (NRV ₹ 65,000); B/f business loss (T.Y. 2025-26) ₹ 50,000. Compute total income for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of Total Income of M/s. HIG for T.Y. 2026-27:</strong></p>\n<ul>\n  <li>Net profit: ₹ 3,50,000 + Pre-deed capital interest (₹ 50,000) + Current A/c interest not in deed (₹ 50,000) + Crossed cheque cash disallowance u/s 36(4) (₹ 25,000) + Closing stock NRV uplift on dissolution per ICDS II (₹ 5,000) + Partner salary (₹ 2,50,000) = ₹ 7,30,000.</li>\n  <li>Less: Additional dep on machinery u/s 33(8) [50% of 20% of ₹ 5L] (₹ 50,000) − Bank FD interest (₹ 25,000) = <strong>Book Profit ₹ 6,55,000</strong>.</li>\n  <li>Less: Partner salary (lower of s. 35(e)(iii) limit ₹ 5,73,000 or actual ₹ 2,50,000) = ₹ 2,50,000 → ₹ 4,05,000 − B/f business loss (₹ 50,000) = <strong>Business Income ₹ 3,55,000</strong>.</li>\n  <li>Add: IFOS (Bank FD interest) = ₹ 25,000 → <strong>Total Income = ₹ 3,80,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 9",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Dissolved Firm Tax Recovery",
+      "Section 330(3)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Vijay Agencies, a firm of three equal partners, was dissolved on 1.3.2026 with outstanding tax demand of ₹ 15 lakhs. One partner was declared insolvent on 18.3.2027. The A.O. attached the bank accounts of the other two partners and recovered ₹ 6 lakhs from one partner. Examine the partners’ liability and validity of A.O.’s action.</p>",
+    "solution_html": "<p>Under <strong>section 330(3)</strong>, every partner at the time of dissolution is <strong>jointly and severally liable</strong> for tax, penalty or other sum payable by the firm. After one partner’s insolvency, the remaining two partners remain jointly and severally liable for the entire ₹ 15 lakhs. Hence, <strong>the A.O.’s action attaching the bank accounts and recovering ₹ 6 lakhs is justified</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 10",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Co-operative Housing Society",
+      "Principle of Mutuality"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Transfer fees are received by a co-operative housing society from its incoming and outgoing members. Are such transfer fees liable to tax in the hands of the co-operative society?</p>",
+    "solution_html": "<p>Following <em>Sind Co-operative Housing Society v. ITO (2009) 317 ITR 47 (Bom)</em>, transfer fees received from incoming or outgoing members are <strong>not taxable</strong> on the <strong>principle of mutuality</strong> (no taint of commerciality, and s. 26(2)(d) does not apply to a housing society).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 11",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Taxation of HUF",
+      "Section 315(8)",
+      "Section 99(3)"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Mr. Ram (aged 56) is Karta of his HUF (wife, major son Mr. C aged 28, minor son D aged 16). HUF business income is ₹ 5,00,000; Ram’s salary from a private company is ₹ 6,10,000. Answer independently: (i) Mr. C gave cash gift of ₹ 1,00,000 to HUF; (ii) HUF proposes partial partition of a let-out house (₹ 10,000 p.m.) to Mr. C; (iii) Minor D earned ₹ 70,000 using special talent; (iv) Ram’s personal car blended with HUF was leased at ₹ 10,000 p.m. from 1.10.2026.</p>",
+    "solution_html": "<ol type=\"i\">\n  <li><strong>Mr. C’s gift:</strong> Exempt u/s 92(2)(m) as C is a member (relative) of HUF; HUF Total Income = <strong>₹ 5,00,000</strong> (Ram’s salary taxed in Ram’s individual hands).</li>\n  <li><strong>Partial partition:</strong> Not recognized u/s 315(8); rental income continues to be assessed in HUF’s hands (<strong>not advisable</strong>).</li>\n  <li><strong>Minor D’s talent income (₹ 70,000):</strong> Taxed in <strong>Minor D’s individual hands</strong> (exception u/s 99(1)(c)(ii)).</li>\n  <li><strong>Car blended with HUF:</strong> Under s. 99(3), lease income of ₹ 60,000 (less depreciation) is clubbed in <strong>Mr. Ram’s hands</strong>.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 12",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Taxation of AOP",
+      "Section 310",
+      "Section 311"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>JK Associates is an AOP of J (60%, aged 40, other income ₹ 2.50L, shifts out of s. 202) and K (40%, aged 37, other income ₹ 2.90L, pays u/s 202). AOP income for T.Y. 2026-27 is ₹ 26 lakhs (AOP pays u/s 202). Compute tax liability of the AOP and its members J and K.</p>",
+    "solution_html": "<p>Since shares are known and neither member’s other income exceeds their BEL (₹ 2.50L for J, ₹ 4.00L for K), AOP is taxed at individual rates u/s 311, and members get rebate u/s 310 r.w.s. 190 at average tax rate:</p>\n<ul>\n  <li><strong>AOP Tax Liability (on ₹ 26L u/s 202):</strong> ₹ 3,60,000 + 4% HEC = <strong>₹ 3,74,400</strong>.</li>\n  <li><strong>J (Total Income ₹ 18,10,000, optional regime):</strong> Gross tax ₹ 3,69,720 (Avg rate 20.43%) − Rebate on ₹ 15.60L (₹ 3,18,708) = <strong>₹ 51,010</strong>.</li>\n  <li><strong>K (Total Income ₹ 13,30,000, default regime):</strong> Gross tax ₹ 82,680 (Avg rate 6.22%) − Rebate on ₹ 10.40L (₹ 64,688) = <strong>₹ 17,990</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill13",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 13",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Choice of Business Structure",
+      "Tax Planning"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>Mr. Gavaskar received VRS compensation of ₹ 40 lakhs on 28.2.2027 and plans to start an electronic goods dealership (requiring ₹ 15L security deposit @ 8% interest). His wife (graduate, 15 years MNC marketing manager experience) will join him expecting ₹ 5 lakhs p.a. Gavaskar wants ₹ 40,000 p.m. remuneration and 10% p.a. interest on capital. Discuss the key tax issues in choosing between sole proprietorship and partnership firm.</p>",
+    "solution_html": "<p>Key considerations for tax-efficient structuring:</p>\n<ul>\n  <li><strong>Proprietor vs. Firm (s. 35(e)):</strong> In a sole proprietorship, proprietor’s salary/interest is disallowed; in a partnership firm, partner interest (up to 12% simple) and working partner remuneration (within s. 35(e) book-profit limits) are deductible (unless opting for presumptive tax u/s 58). Partner profit share is exempt under Schedule III (Sl. No. 2).</li>\n  <li><strong>Mrs. Gavaskar’s remuneration (₹ 5L):</strong> Deductible u/s 34 (justified u/s 36(2) by 15 yrs MNC experience) and <strong>not clubbed u/s 99</strong> (experience counts as professional qualification per <em>Batta Kalyani v. CIT</em>).</li>\n  <li><strong>Tax rates:</strong> Individual has slab rates (s. 202 default vs. optional regime); Firm has flat 30% (+ 12% SC if TI &gt; ₹ 1 Cr) + 4% HEC.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch9_ill14",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities) - Illustration 14",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Domestic Company Tax Regime",
+      "Section 200"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>ABC Ltd. (incorporated 2016-17; T.Y. 2024-25 turnover ₹ 350 crores; not opted for s. 200/201) purchased new P&amp;M for ₹ 10 lakhs on 1.4.2026. Total income before additional depreciation is ₹ 20 lakhs. Compute tax liability in the most beneficial manner for T.Y. 2026-27 (ignore MAT).</p>",
+    "solution_html": "<ul>\n  <li><strong>Regular Provisions:</strong> Total Income = ₹ 20,00,000 − ₹ 2,00,000 (20% additional dep u/s 33(8)) = ₹ 18,00,000. Tax @ 25% (turnover ≤ ₹ 400 cr) + 4% HEC = <strong>₹ 4,68,000</strong>.</li>\n  <li><strong>Section 200:</strong> Total Income = ₹ 20,00,000 (no additional dep). Tax @ 22% + 10% SC + 4% HEC = <strong>₹ 5,03,360</strong>.</li>\n</ul>\n<p><strong>Conclusion:</strong> It is beneficial for ABC Ltd. <strong>not to opt for section 200</strong> (saves ₹ 35,360).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Profits and Gains of Business or Profession",
+      "Corporate Total Income"
+    ],
+    "placement": 1,
+    "marks": 14,
+    "question_html": "<p>XYZ Ltd. (manufacturing textiles since 1.4.2009; T.Y. 2024-25 turnover ₹ 405 crore) reports Statement of P&amp;L profit of ₹ 700 lakhs after debit/credit of:</p>\n<ol type=\"a\">\n  <li>Companies Act depreciation: ₹ 50 lakhs.</li>\n  <li>Employer’s EPF ₹ 2L &amp; Employees’ EPF ₹ 2L for March 2027 remitted on 30.6.2027 (employees’ contribution neither credited nor debited to P&amp;L).</li>\n  <li>Industrial power tariff concession ₹ 2.5L from State Govt credited to P&amp;L.</li>\n  <li>Fairly estimated provision for 3-year wage revision agreement: ₹ 25 lakhs.</li>\n  <li>Provision for doubtful debts @ 10% of debtors (total debtors ₹ 200 lakhs).</li>\n  <li>Insolvent debtor written off by debiting P&amp;L: ₹ 40 lakhs.</li>\n  <li>Creditor A &amp; Co. (₹ 50L for raw materials) settled at 75% discount on 31.3.2027; waived amount credited to P&amp;L.</li>\n  <li>Opening stock ₹ 200L and Closing stock ₹ 255L overvalued by 10%.</li>\n  <li>Provision for gratuity (actuarial) ₹ 500L; actual gratuity paid debited to provision A/c ₹ 300L.</li>\n  <li>Commission to recovery agent ₹ 1L (TDS deducted &amp; remitted).</li>\n  <li>Purchased 500 tons industrial paper @ ₹ 30,000/ton from PQR firm (directors are partners; market price ₹ 28,000/ton).</li>\n</ol>\n<p>Additional info: (i) New P&amp;M addition ₹ 50L on 10.6.2026 (&gt; 180 days); (ii) Normal tax depreciation ₹ 80L; (iii) Sub-contractor credited ₹ 10L on 31.3.2026, TDS remitted on 31.12.2026; (iv) GST ₹ 7L paid, High Court ordered ₹ 3L refund, ₹ 2L refunded to customers &amp; ₹ 1L in Current Liabilities. Compute total income and tax liability for T.Y. 2026-27 (ignore MAT &amp; s. 200).</p>",
+    "solution_html": "<p><strong>Computation of Total Income of XYZ Ltd. for T.Y. 2026-27 (₹ in lakhs)</strong></p>\n<table border=\"1\">\n  <tr><th>Particulars</th><th>₹ (in lakhs)</th></tr>\n  <tr><td>Profit as per Statement of P&amp;L</td><td>700.00</td></tr>\n  <tr><td>Add: Companies Act depreciation (50) + Provision for doubtful debts u/s 31(1) (20) + Net gratuity provision u/s 29(2) [500 − 300] (200) + Excess payment to related party PQR u/s 36(2) [500 × ₹ 2,000] (10) + Unrefunded GST refund u/s 38(1)(a) [3 − 2] (1)</td><td>281.00</td></tr>\n  <tr><td>Less: Over-valuation of net stock [₹ 55L × 10/110] (5) + Additional dep u/s 33(8) [20% of ₹ 50L] (10) + Normal tax dep (80) + 30% of ₹ 10L sub-contractor payment allowed on TDS remittance u/s 35(b)(i) (3)</td><td>(98.00)</td></tr>\n  <tr><td><strong>Total Income</strong></td><td><strong>883.00</strong></td></tr>\n</table>\n<p><strong>Tax Liability:</strong> Tax @ 30% on ₹ 883L (turnover &gt; ₹ 400 cr) = ₹ 2,64,90,000 + 7% SC (₹ 18,54,300) + 4% HEC (₹ 11,33,772) = <strong>₹ 2,94,78,070</strong> (rounded off).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Profits and Gains of Business or Profession",
+      "Corporate Total Income"
+    ],
+    "placement": 1,
+    "marks": 14,
+    "question_html": "<p>Parik Hospitality Ltd. (3-star hotels; not eligible u/s 46) shows P&amp;L profit of ₹ 152 lakhs for T.Y. 2026-27 after:</p>\n<ol type=\"a\">\n  <li>Cash payments on 3.12.2026 &amp; 10.12.2026 of ₹ 0.25L (to farmer Mr. Raja for raw corn) and ₹ 0.30L (to spice trader Mr. Khalid for masala).</li>\n  <li>Contribution to notified pension scheme u/s 124: ₹ 3L (12% of Basic + DA).</li>\n  <li>Payment of ₹ 6.50L to Bansal Transport (partnership firm opting for s. 58, furnished declaration &amp; PAN) without TDS.</li>\n  <li>Profit of ₹ 12L on sale of land (acquired 1.6.2025) to 100% domestic subsidiary Avimunya Ltd.</li>\n  <li>Contribution of ₹ 2.50L to IIT for approved scientific research programme.</li>\n  <li>Foreign travel of directors ₹ 10L for abandoned brewery project collaboration.</li>\n  <li>Independent directors’ sitting fees ₹ 1L without TDS u/s 393(1).</li>\n  <li>Book depreciation ₹ 10L.</li>\n  <li>Additional compensation ₹ 10L received from State Govt per Court interim order (land acquired in T.Y. 2024-25).</li>\n  <li>Dividend from foreign company (15% stake) ₹ 5L.</li>\n</ol>\n<p>Additional info: (i) Bank converted ₹ 10L unpaid interest into new loan; 1st instalment ₹ 2L paid in March 2027; (ii) Tax depreciation ₹ 15L; (iii) March 2027 vegetable bill ₹ 2L omitted in books, paid in April 2027; (iv) Dividend ₹ 7L distributed on 25.9.2027. Compute total income for T.Y. 2026-27 (ignore MAT &amp; s. 200).</p>",
+    "solution_html": "<p><strong>Computation of Total Income of Parik Hospitality Ltd. for T.Y. 2026-27 (₹)</strong></p>\n<ul>\n  <li><strong>PGBP:</strong> Net Profit ₹ 1,52,00,000 + Spice trader cash u/s 36(4) ₹ 30,000 (farmer exempt under Rule 26) + Abandoned brewery foreign travel (capital exp) ₹ 10,00,000 + 30% of ₹ 1L director fees without TDS u/s 35(b) ₹ 30,000 − Land sale profit to 100% subsidiary (exempt u/s 70(1)(c)) ₹ 12,00,000 − Additional tax depreciation (₹ 15L − ₹ 10L) ₹ 5,00,000 − Interim order compensation (taxable on final order u/s 67(12)(c)) ₹ 10,00,000 − Foreign dividend ₹ 5,00,000 − Funded interest paid u/s 37 ₹ 2,00,000 − Omitted March 2027 vegetable bill (<em>Kedarnath Jute</em>) ₹ 2,00,000 = <strong>₹ 1,26,60,000</strong>.</li>\n  <li><strong>IFOS:</strong> Foreign dividend = ₹ 5,00,000 → <strong>GTI = ₹ 1,31,60,000</strong>.</li>\n  <li><strong>Less: Deduction u/s 148:</strong> Lower of foreign dividend (₹ 5L) or dividend distributed 1 month before due date (₹ 7L) = <strong>₹ 5,00,000</strong>.</li>\n  <li><strong>Total Income = ₹ 1,26,60,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Minimum Alternate Tax (MAT)",
+      "Section 206(1)"
+    ],
+    "placement": 6,
+    "marks": 8,
+    "question_html": "<p>Hyper Ltd. (tax rate 30%, ignoring s. 200) earned profit of ₹ 14,25,000 for T.Y. 2026-27 after debits: Provision for loss of subsidiary ₹ 85,000; Provision for IT demand ₹ 1,05,000; Depreciation ₹ 3,60,000 (includes ₹ 1,50,000 on revaluation); Interest on buyers’ deposit credited 31.3.2027 (TDS deducted April 2027 &amp; deposited 31.7.2027) ₹ 1,00,000; and credits: LTCG on STT-paid equity shares (5.10.2026) ₹ 3,60,000; UTI income ₹ 75,000. Tax depreciation ₹ 2,80,000. B/f losses (F.Y. 2023-24 to 2025-26): Book Loss (2.5L, Nil, 3.5L = 6.00L), Book Dep (3.0L, 2.7L, 3.15L = 8.85L); Tax Loss (2.0L, 1.0L, 1.2L = 4.20L), Tax Dep (2.5L, 1.8L, 2.1L = 6.40L). Compute (i) Total income &amp; normal tax, and (ii) Book profit &amp; MAT u/s 206(1).</p>",
+    "solution_html": "<p><strong>(i) Normal Computation:</strong> PGBP = ₹ 14,25,000 + ₹ 85,000 + ₹ 1,05,000 + ₹ 30,000 (30% u/s 35(b)(i)) + ₹ 3,60,000 − ₹ 3,60,000 − ₹ 75,000 − ₹ 2,80,000 − ₹ 4,20,000 (b/f loss) − ₹ 6,40,000 (unabsorbed dep) = ₹ 2,30,000 + LTCG ₹ 3,60,000 + UTI ₹ 75,000 = <strong>Total Income ₹ 6,65,000</strong>. Normal Tax = ₹ 29,375 (12.5% on LTCG &gt; ₹ 1.25L) + ₹ 91,500 (30% on ₹ 3,05,000) + 4% HEC = <strong>₹ 1,25,710</strong>.</p>\n<p><strong>(ii) MAT u/s 206(1):</strong> Book Profit = ₹ 14,25,000 + ₹ 85,000 + ₹ 1,05,000 + ₹ 3,60,000 − ₹ 2,10,000 (dep excl. revaluation) − ₹ 6,00,000 (lower of b/f book loss ₹ 6L or book dep ₹ 8.85L) = <strong>₹ 11,65,000</strong>. MAT @ 14% + 4% HEC = <strong>₹ 1,69,624</strong> (payable since MAT &gt; Normal tax).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "MAT Book Profit",
+      "Section 206(1)"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Profit as per Statement of P&amp;L of XYZ Ltd. for year ended 31.3.2027 is ₹ 190 lakhs after: (i) Depreciation ₹ 100L (includes ₹ 40L on revaluation); (ii) Reserve for currency exchange fluctuation ₹ 50L; (iii) Provision for tax ₹ 40L (includes ₹ 2L interest on income-tax); (iv) Proposed dividend ₹ 120L. Further info: ₹ 50L credited to P&amp;L drawn from revaluation reserve; B/f P&amp;L debit balance as at 31.3.2026 was ₹ 30L (includes ₹ 10L unabsorbed depreciation). Compute book profit u/s 206(1).</p>",
+    "solution_html": "<p><strong>Computation of Book Profit u/s 206(1) (₹ in lakhs):</strong></p>\n<ul>\n  <li>Profit as per P&amp;L: ₹ 190</li>\n  <li>Add: Depreciation (100) + Currency reserve (50) + Provision for tax incl. interest (40) + Proposed dividend (120) = ₹ 310 → ₹ 500</li>\n  <li>Less: Depreciation excl. revaluation (60) + Revaluation reserve withdrawal restricted to revaluation dep (40) + Lower of b/f business loss ₹ 20L or unabsorbed dep ₹ 10L (10) = ₹ 110</li>\n  <li><strong>Book Profit = ₹ 390 lakhs</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Individual Total Income & Tax",
+      "Optional Tax Regime"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>Mr. Harish (aged 66, shifting out of s. 202) furnishes for T.Y. 2026-27: (a) Textile business net profit ₹ 3,65,500 after debiting personal travelling ₹ 12,750 and shop furniture bought on 13.6.2026 ₹ 25,000; (b) Two-floor identical house (ground self-occupied, first let out @ ₹ 8,500 p.m.), total municipal tax ₹ 2,500, total housing loan interest ₹ 52,000; (c) LIC premium: Self ₹ 12,500, Wife ₹ 13,500, Son &amp; Daughter ₹ 28,000; Housing loan principal repaid ₹ 50,000; Health insurance by credit card ₹ 55,000. Compute total income and tax liability.</p>",
+    "solution_html": "<ul>\n  <li><strong>House Property:</strong> SOP (50%) = (₹ 26,000); Let-out (50%) = [GAV ₹ 1,02,000 − Mun. tax ₹ 1,250 = ₹ 1,00,750 − 30% (₹ 30,225) − Int. ₹ 26,000] = ₹ 44,525 → Net HP = <strong>₹ 18,525</strong>.</li>\n  <li><strong>PGBP:</strong> ₹ 3,65,500 + ₹ 12,750 + ₹ 25,000 − 10% dep on furniture (₹ 2,500) = <strong>₹ 4,00,750</strong> → GTI = <strong>₹ 4,19,275</strong>.</li>\n  <li><strong>Less Chapter VIII:</strong> s. 123 (₹ 1,04,000) + s. 126 senior citizen (₹ 50,000) = ₹ 1,54,000 → <strong>Total Income = ₹ 2,65,280</strong> (rounded off).</li>\n  <li><strong>Tax Liability = Nil</strong> (below ₹ 3,00,000 senior citizen BEL).</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "LLP & Alternate Minimum Tax (AMT)",
+      "Section 206(2)",
+      "Section 144",
+      "Section 46"
+    ],
+    "placement": 4,
+    "marks": 8,
+    "question_html": "<p>PQR LLP set up an SEZ unit in F.Y. 2019-20 (T.Y. 2026-27 profit ₹ 40,00,000; export sales in convertible FX ₹ 80,00,000; domestic sales ₹ 20,00,000) and an agricultural produce warehouse u/s 46 operational from 1.4.2026 (capitalized ₹ 75 lakhs incl. ₹ 10 lakhs land; profit before s. 46: ₹ 1,05,00,000). Compute income-tax (including AMT u/s 206(2)) for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>1. Regular Tax:</strong> PGBP = SEZ (₹ 40L) + Warehouse (₹ 105L − ₹ 65L u/s 46 = ₹ 40L) = GTI ₹ 80L − s. 144 [₹ 40L × (80L/100L) × 50% = ₹ 16L] = <strong>Total Income ₹ 64,00,000</strong>. Regular Tax @ 30% + 4% HEC = <strong>₹ 19,96,800</strong>.</p>\n<p><strong>2. AMT u/s 206(2):</strong> Adjusted Total Income = ₹ 64L + ₹ 16L (s. 144) + ₹ 65L (s. 46) − ₹ 6.50L (10% notional dep on ₹ 65L building) = <strong>₹ 1,38,50,000</strong>. AMT @ 18.5% (₹ 25,62,250) + 12% SC (₹ 3,07,470) + 4% HEC (₹ 1,14,789) = <strong>₹ 29,84,510</strong>.</p>\n<p><strong>Tax Payable = ₹ 29,84,510</strong>; <strong>AMT Credit c/f = ₹ 9,87,710</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Mandatory Return Filing & AMT",
+      "Section 122(5)",
+      "Section 206(2)"
+    ],
+    "placement": 5,
+    "marks": 8,
+    "question_html": "<p>Victory Polyfibres, a partnership firm (subject to tax audit u/s 63; no international/SDT), has GTI ₹ 300 lakhs for T.Y. 2026-27 (includes eligible s. 138 deduction of ₹ 200 lakhs). It contemplates filing its return on 7.12.2027 instead of 31.10.2027 while awaiting expert clarifications. Compute total income and tax under both dates and suggest a practical solution.</p>",
+    "solution_html": "<ul>\n  <li><strong>If filed by 31.10.2027:</strong> Total Income = ₹ 300L − ₹ 200L = ₹ 100L → Regular tax = ₹ 31.20L. Adjusted TI = ₹ 300L → AMT @ 18.5% + 12% SC + 4% HEC = <strong>₹ 64.65 lakhs</strong> (AMT Credit c/f = ₹ 33.45L).</li>\n  <li><strong>If filed belatedly on 7.12.2027:</strong> Deduction u/s 138 is denied u/s 122(5) → Total Income = ₹ 300L → Tax @ 30% + 12% SC + 4% HEC = <strong>₹ 104.832 lakhs</strong>.</li>\n  <li><strong>Practical advice:</strong> File return by <strong>31.10.2027</strong> claiming s. 138 (saving ₹ 40.182L immediate cash outflow) and file a revised return u/s 263(5) later if needed.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Taxation of AOP",
+      "Section 35(f)",
+      "Section 310"
+    ],
+    "placement": 6,
+    "marks": 8,
+    "question_html": "<p>T (28) and Q (30) form an AOP (ratio 2:1). P&amp;L (₹ ‘000s): Credits: Sales 4,900; Dividend from Indian companies 25; LTCG 640. Debits: COGS 4,250; Remuneration to T 130 &amp; Q 170; Employees 256; Interest to T 48.3 &amp; Q 35.7; Other expenses 111.7 (includes ₹ 30k wrist watches to 12 dealers, ₹ 6k employer PF paid 14.1.2027, ₹ 30k cash to ad agency); GST penalty due (paid 15.10.2027 for late filing) 39; Net profit 524.3. Other income: T ₹ 4,60,000; Q ₹ 2,32,000. Compute AOP’s total income and discuss taxability in members’ hands.</p>",
+    "solution_html": "<p><strong>(i) Total Income of AOP (₹):</strong> Net profit ₹ 5,24,300 + Member interest (₹ 84,000) + Member remuneration (₹ 3,00,000) u/s 35(f) + Cash ad payment u/s 36(4) (₹ 30,000) + GST late-filing penalty (₹ 39,000) − LTCG (₹ 6,40,000) − Dividend (₹ 25,000) = Business Income <strong>₹ 3,12,300</strong> + LTCG <strong>₹ 6,40,000</strong> + Dividend <strong>₹ 25,000</strong> = <strong>Total Income ₹ 9,77,300</strong>.</p>\n<p><strong>(ii) Taxability of Members:</strong> Since T’s other income (₹ 4,60,000) exceeds the basic exemption limit, the AOP is taxed at <strong>Maximum Marginal Rate</strong>, and the share income of T and Q from the AOP is <strong>exempt u/s 310</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Co-operative Housing Society",
+      "Principle of Mutuality"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Pandey Co-operative Housing Society received ₹ 3 lakhs as transfer fees from transferor members and ₹ 3 lakhs from transferees (who were not members at the time of transfer) during T.Y. 2026-27. Discuss the taxability of ₹ 6 lakhs in the society’s hands.</p>",
+    "solution_html": "<p>Following <em>Sind Co-op Housing Society v. ITO (2009) 317 ITR 47 (Bom)</em>, transfer fees received by a co-operative housing society from outgoing or incoming members are <strong>not taxable</strong> on the <strong>principle of mutuality</strong>, and section 26(2)(d) does not apply. Hence, <strong>₹ 6 lakhs is not chargeable to tax</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "SEZ Unit & AMT",
+      "Section 144",
+      "Section 206(2)"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>M/s. Beta &amp; Co., a partnership firm, has an SEZ unit in Noida (commenced 1.4.2014) and a DTA unit. For T.Y. 2026-27 (₹ in lakhs): Turnover (SEZ 210, DTA 90); Export Turnover (SEZ 150 received in FX by 30.9.2027, DTA 50); P&amp;L Profit (SEZ 50, DTA 40); Debited to P&amp;L &amp; credited to SEZ Re-investment Reserve A/c: 20. Compute tax liability for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>1. Normal Tax:</strong> SEZ profit = ₹ 50L + ₹ 20L (reserve) = ₹ 70L + DTA ₹ 40L = GTI ₹ 110L. Deduction u/s 144 (13th year, 50% subject to reserve) = lower of [₹ 70L × (150/210) × 50% = ₹ 25L] or ₹ 20L = ₹ 20L → Total Income = <strong>₹ 90L</strong>. Regular tax @ 30% + 4% HEC = <strong>₹ 28.08 lakhs</strong>.</p>\n<p><strong>2. AMT u/s 206(2):</strong> Adjusted TI = ₹ 90L + ₹ 20L = ₹ 110L → AMT @ 18.5% + 12% SC + 4% HEC = <strong>₹ 23.704 lakhs</strong>.</p>\n<p><strong>Tax Payable = ₹ 28.08 lakhs</strong> (Regular tax &gt; AMT).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Profits and Gains of Business or Profession",
+      "Corporate Total Income"
+    ],
+    "placement": 1,
+    "marks": 14,
+    "question_html": "<p>Lambda Ltd. (manufacturing fabrics since 1.4.2014; ignoring MAT &amp; s. 200) shows Statement of P&amp;L profit of ₹ 750 lakhs after: (a) Companies Act depreciation ₹ 52L; (b) Industrial power tariff concession from Maharashtra Govt credited ₹ 4.80L; (c) Fairly estimated 3-year wage revision provision ₹ 18L; (d) US company dividend ₹ 12L; (e) Loss of ₹ 17L due to fire destruction of machine worth ₹ 24L (scrap ₹ 3L credited; insurer rejected claim); (f) Gratuity provision (actuarial) ₹ 320L (actual paid debited to provision ₹ 160L); (g) Political party souvenir advertisement by cheque ₹ 2.30L; (h) LTCG on STT-paid equity shares (12.4.2026) ₹ 3L. Additional info: (i) Normal tax depreciation ₹ 71L; (ii) GST ₹ 8L paid, High Court ordered ₹ 3L refund, ₹ 2L refunded to customers &amp; ₹ 1L in Current Liabilities. Compute total income.</p>",
+    "solution_html": "<p><strong>Computation of Total Income of Lambda Ltd. (₹):</strong></p>\n<ul>\n  <li><strong>PGBP:</strong> Net Profit ₹ 7,50,00,000 + Companies Act dep ₹ 52,00,000 + Capital loss of machine destroyed by fire ₹ 17,00,000 + Net gratuity provision u/s 29(2) (₹ 320L − ₹ 160L) ₹ 1,60,00,000 + Political party souvenir ad u/s 34(2)(c) ₹ 2,30,000 + Unrefunded GST refund ₹ 1,00,000 − US dividend ₹ 12,00,000 − Scrap value ₹ 3,00,000 − LTCG ₹ 3,00,000 − Tax depreciation ₹ 71,00,000 = <strong>₹ 8,93,30,000</strong>.</li>\n  <li><strong>Capital Gains:</strong> LTCG on STT-paid shares = <strong>₹ 3,00,000</strong>.</li>\n  <li><strong>IFOS:</strong> Dividend from US company = <strong>₹ 12,00,000</strong> → <strong>GTI = ₹ 9,08,30,000</strong>.</li>\n  <li><strong>Less: Deduction u/s 136:</strong> Political party souvenir ad by cheque = <strong>₹ 2,30,000</strong>.</li>\n  <li><strong>Total Income = ₹ 9,06,00,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Profits and Gains of Business or Profession",
+      "Partnership Firm Computation",
+      "Section 35(e)"
+    ],
+    "placement": 1,
+    "marks": 14,
+    "question_html": "<p>X, Y and HUF of Z (represented by Z) are equal working partners in M/s Popular Cine Vision. Deed revised on 1.6.2026 authorising ₹ 1L/month remuneration each and 15% p.a. simple interest on capital. Net profit for year ended 31.3.2027 is ₹ 10 lakhs after: (a) ₹ 5L each interest on capital (1.6.2026–31.3.2027); (b) Partner remuneration ₹ 30L; (c) Interest ₹ 2L @ 16% to Z on individual loan; (d) Royalty ₹ 5L to partner X for scripts (authorised by deed); (e) Cash payments: ₹ 18,000 &amp; ₹ 15,000 on 1.2.2027 to Altaf; ₹ 19,000 on 1.2.2027 &amp; ₹ 10,000 on 2.2.2027 to Priyam; (f) ₹ 5L remuneration to NR artist Shreya credited 31.3.2027 (TDS deposited 3.6.2027); (g) Gratuity provision ₹ 6L (actual paid ₹ 1.50L); (h) Interest on IT refund ₹ 1.20L. Compute total income for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of Total Income of M/s. Popular Cine Vision for T.Y. 2026-27 (₹):</strong></p>\n<ul>\n  <li>Net profit: ₹ 10,00,000 + Excess partner interest &gt; 12% [₹ 15L × 3/15] (₹ 3,00,000) + Cash disallowance u/s 36(4) [Altaf ₹ 33,000 + Priyam 1st Feb ₹ 19,000] (₹ 52,000) + Gratuity provision u/s 29(2) [₹ 6L − ₹ 1.50L] (₹ 4,50,000) + Partners’ remuneration (₹ 30,00,000) + Royalty to partner X (₹ 5,00,000) − IT refund interest (₹ 1,20,000) = <strong>Book Profit ₹ 51,82,000</strong>.</li>\n  <li>Less: Allowable remuneration u/s 35(e)(iii) [₹ 5,40,000 + 60% of ₹ 45,82,000 = ₹ 32,89,200, lower than actual ₹ 35,00,000] = <strong>₹ 32,89,200</strong> → <strong>PGBP = ₹ 18,92,800</strong>.</li>\n  <li>Add: IFOS (Interest on IT refund) = ₹ 1,20,000 → <strong>Total Income = ₹ 20,12,800</strong>.</li>\n</ul>\n<p><em>(Note: Interest @ 16% to Z in individual capacity is fully allowable u/s 35(e)(iv)(A)(I); Shreya’s TDS was deposited before due date u/s 263(1), hence allowable.)</em></p>"
+  },
+  {
+    "question_id": "dt_may27_ch9_tyk13",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 9 (Assessment of Various Entities)",
+    "chapter_name": [
+      "Assessment of Various Entities",
+      "Special Corporate Tax Regimes",
+      "Section 200",
+      "Section 201",
+      "Section 146"
+    ],
+    "placement": 4,
+    "marks": 8,
+    "question_html": "<p>Alpha Ltd. (set up 1.4.2021, steel, Bihar; turnover T.Y. 2024-25 ₹ 251 cr) and Beta Ltd. (set up 1.3.2024, leather, TN; turnover ₹ 60 cr) both installed new P&amp;M on 1.11.2026 (₹ 8 cr &amp; ₹ 5 cr) and have GTI of ₹ 5 cr for T.Y. 2026-27. Both employed 750 new employees on 1.4.2024 via ECS (Alpha: 250 @ ₹ 20k, 250 @ ₹ 25k, 250 @ ₹ 28k; Beta: 250 @ ₹ 21k, 250 @ ₹ 25k, 250 @ ₹ 27k). (i) Compute tax if Alpha opts for s. 200 and Beta continues s. 201; (ii) Examine if s. 200 is beneficial for Alpha Ltd. (ignore MAT).</p>",
+    "solution_html": "<p><strong>(i) Under Special Provisions (s. 200 / s. 201):</strong></p>\n<ul>\n  <li><strong>Alpha Ltd. (s. 200):</strong> GTI ₹ 5 cr − s. 146 [30% of (250×₹ 20k×12 + 250×₹ 25k×12) = ₹ 4.05 cr] = TI ₹ 95,00,000. Tax @ 22% + 10% SC + 4% HEC = <strong>₹ 23,90,960</strong>.</li>\n  <li><strong>Beta Ltd. (s. 201):</strong> GTI ₹ 5 cr − s. 146 [30% of (250×₹ 21k×12 + 250×₹ 25k×12) = ₹ 4.14 cr] = TI ₹ 86,00,000. Tax @ 15% + 10% SC + 4% HEC = <strong>₹ 14,75,760</strong>.</li>\n</ul>\n<p><strong>(ii) Alpha Ltd. under Regular Provisions:</strong> GTI ₹ 5 cr − Additional dep [10% of ₹ 8 cr = ₹ 80L] = ₹ 4.20 cr − s. 146 (₹ 4.05 cr) = TI ₹ 15,00,000. Tax @ 25% + 4% HEC = <strong>₹ 3,90,000</strong>. Hence, <strong>Alpha Ltd. should NOT opt for s. 200</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 1",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Educational Institution Exemption",
+      "Schedule VII"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>An educational institution having annual receipts of ₹ 3.80 crore during T.Y. 2026-27 availed exemption under Schedule VII (Table: S. No. 19). The Assessing Officer denied the exemption on the ground that the educational institution is not registered under the Income-tax Act. Examine the validity of the A.O.’s action.</p>",
+    "solution_html": "<p>Under <strong>Schedule VII (Table: S. No. 19)</strong>, income of any university or other educational institution existing solely for educational purposes and not for purposes of profit is exempt if aggregate annual receipts do not exceed <strong>₹ 5 crores</strong>, without requiring registration u/s 332. Hence, <strong>the action of the A.O. in denying exemption is not correct</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 2",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Educational & Medical Institutions",
+      "Schedule VII"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>A not-for-profit trust runs an educational institution (annual receipts ₹ 3 crores) and a hospital (annual receipts ₹ 4 crores) during T.Y. 2026-27. It claims exemption under Schedule VII (Table: S. No. 19) since individual receipts of each entity are below ₹ 5 crores. Can it do so? Examine.</p>",
+    "solution_html": "<p><strong>No.</strong> The ₹ 5 crore annual receipt limit under Schedule VII (Table: S. No. 19) applies <em>qua taxpayer</em> and not <em>qua activity</em>. Since aggregate annual receipts of the trust (₹ 3 crore + ₹ 4 crore = ₹ 7 crores) exceed ₹ 5 crores, <strong>exemption under Schedule VII (Table: S. No. 19) cannot be availed</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 3",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Registration of RNPO",
+      "Section 332"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>A public trust commenced providing “relief to poor” in 2024-25 and intends to claim benefits of Chapter XVII-B from T.Y. 2026-27 (approaches you in October 2026). Total income for T.Y. 2024-25 and T.Y. 2025-26 was ₹ 20 lakhs and ₹ 45 lakhs, respectively. Advise on time limit for application, time limit for grant of approval, and validity period.</p>",
+    "solution_html": "<ul>\n  <li><strong>Application (Table Sl. No. 2 of s. 332(3), Form 105):</strong> Since activities have commenced and it was not registered earlier, apply online at any time during T.Y. 2026-27 (on or before <strong>31.3.2027</strong>).</li>\n  <li><strong>Grant of registration by PCIT/CIT:</strong> Within <strong>6 months</strong> from the end of the quarter in which application is received.</li>\n  <li><strong>Validity period:</strong> Since total income without Chapter XVII-B did not exceed ₹ 5 crores in T.Y. 2024-25 and 2025-26, registration is valid for <strong>10 years</strong> effective from T.Y. 2026-27.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 4",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Provisional Registration",
+      "Section 332"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Help All, a trust created on 1st April, 2025 for providing relief to the poor, applied for registration u/s 332 on 28th February, 2026. The Commissioner denied registration on the ground that the trust had not commenced any charitable activity. Is the denial justified?</p>",
+    "solution_html": "<p><strong>No.</strong> Under <strong>section 332</strong>, a trust seeking registration for the first time is granted <strong>provisional registration for 3 years</strong> without detailed enquiry even where activities are yet to begin. Detailed enquiries are made only when converting provisional registration into final registration.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 5",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Application of Income - Payment Basis",
+      "Section 341(1)(a)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>VPS Foundation, an RNPO registered u/s 332, follows accrual accounting. During T.Y. 2026-27, it accrued March 2027 staff salary of ₹ 5 lakhs, which was paid in the first week of April 2027. Its tax advisor advised that the ₹ 5 lakhs will not be treated as application of income for T.Y. 2026-27. Examine.</p>",
+    "solution_html": "<p>Under <strong>section 341(1)(a)</strong>, any sum payable by an RNPO is considered an application of income <strong>only in the tax year in which it is actually paid</strong>, irrespective of the method of accounting followed. Hence, <strong>the tax advisor’s statement is correct</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 6",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Capital Expenditure & Loan Repayment",
+      "Section 341"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>MSO Foundation, an RNPO providing education in hotel management, acquired a building in July 2026 for classes and office activities. Advise on claiming cost of building and depreciation as application of income. Would your advice change if acquired out of a bank loan taken in July 2026 repayable over 7 years?</p>",
+    "solution_html": "<ul>\n  <li><strong>Out of income:</strong> Cost of building (capital expenditure for objects) is allowed as application u/s 341, but depreciation on it is <strong>not</strong> allowed u/s 341(3)(a).</li>\n  <li><strong>Out of bank loan:</strong> Cost of building is not allowed as application u/s 341(4); instead, loan repayment made within 5 years from the end of T.Y. 2026-27 (i.e., up to 31.3.2032) is treated as application u/s 341(2)(b) (repayments from 1.4.2032 onwards do not qualify).</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 7",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Accumulation of Income",
+      "Section 342"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>A charitable institution registered u/s 332 filed Form No. 109 to accumulate unapplied income u/s 342 for the objects of the institution without particularising each object. Can the Assessing Officer deny the benefit of accumulation?</p>",
+    "solution_html": "<p>Following <em>Bharat Krishak Samaj v. DIT (Exemption) (2008) 306 ITR 153 (Del)</em>, it is not necessary for a charitable trust to particularise each and every object for which accumulation is sought; seeking accumulation for the objects of the trust suffices. Hence, <strong>the A.O. cannot deny the benefit of accumulation</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 8",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Anonymous Donations",
+      "Section 337"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Examine whether anonymous donations received in T.Y. 2026-27 are exempt from tax u/s 337 for: (i) a charitable trust u/s 332 which applied the entire anonymous donations for its objects; (ii) a wholly religious trust which applied 85% of anonymous donations for its objects.</p>",
+    "solution_html": "<ol type=\"i\">\n  <li><strong>Charitable trust:</strong> Claim is <strong>not tenable</strong>. Under s. 337 (Table Sl. No. 1), anonymous donations exceeding higher of 5% of total donations or ₹ 1 lakh are “specified income” taxed @ 30% u/s 334 (application deduction applies only to Regular Income).</li>\n  <li><strong>Wholly religious trust:</strong> Excluded from s. 337 (Table Sl. No. 1). Anonymous donations are Regular Income, and since 85% is applied, <strong>nothing is taxable</strong>.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 9",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Unutilised Accumulated Income",
+      "Section 337",
+      "Section 342"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>An RNPO registered u/s 332 filed Form No. 109 for T.Y. 2026-27 to accumulate unapplied income for 5 years u/s 342, but could not utilise it within the 5-year period. Examine the tax consequences.</p>",
+    "solution_html": "<p>Under <strong>section 337 (Table Sl. No. 8)</strong>, any accumulated income not utilised within the specified 5-year period is treated as <strong>“specified income”</strong> in the 5th year (the last tax year of the accumulation period) and taxed <strong>@ 30% u/s 334</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 10",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Specified Income",
+      "Section 337"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>SR Trust (RNPO u/s 332) during T.Y. 2026-27 applied ₹ 5 lakh for the benefit of its trustee, ₹ 3 lakh for the benefit of Mr. Satish (who donated ₹ 15 lakh up to 31.3.2026), and donated ₹ 2 lakh out of T.Y. 2023-24 accumulated income to another registered charitable trust. Compute “specified income” taxable @ 30% u/s 337.</p>",
+    "solution_html": "<p>Both the trustee and Mr. Satish (substantial contributor &gt; ₹ 10,00,000 aggregate) are “related persons”, and donating accumulated income to another RNPO is also specified income (Table Sl. No. 9). Hence, <strong>specified income taxable @ 30% u/s 337 = ₹ 5L + ₹ 3L + ₹ 2L = ₹ 10 lakhs</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 11",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Incidental Commercial Activity",
+      "Section 345"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>NSN, a charitable educational trust u/s 332 running a school, operates a stationery shop outside the campus, earning ₹ 75 lakhs net income (separate books maintained) applied towards education objects in T.Y. 2026-27. Examine taxability.</p>",
+    "solution_html": "<p>Since education is a charitable purpose u/s 2(23), the stationery shop is incidental to its objects u/s 345, and separate books of account are maintained, the ₹ 75 lakhs is part of <strong>Regular Income u/s 335</strong>. If ≥ 85% of regular income is applied for charitable purposes, <strong>nothing is taxable</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 12",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "General Public Utility & 20% Cap",
+      "Section 346",
+      "Section 353"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>An institution with main object “advancement of general public utility” received ₹ 30 lakhs from trade out of total receipts of ₹ 140 lakhs in T.Y. 2026-27 and applied 85% for its main object. (i) What are the tax consequences? (ii) What if total receipts were ₹ 150 lakhs? (iii) What if the main object was “relief of the poor” (receipts ₹ 140 lakhs)?</p>",
+    "solution_html": "<ol type=\"i\">\n  <li>Commercial receipts (₹ 30L) exceed 20% of ₹ 140L (₹ 28L) → <strong>“other violations” u/s 353 r.w.s. 346</strong>; taxable regular income is computed u/s 353 allowing eligible expenditure u/s 353(3).</li>\n  <li>If total receipts are ₹ 150L, ₹ 30L = 20% (within limit), so no violation; since 85% is applied, <strong>no income is taxable</strong>.</li>\n  <li>For “relief of the poor”, s. 346 (20% cap) does not apply. Assuming compliance with s. 345 (incidental &amp; separate books) and 85% application, <strong>no income is taxable</strong>.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill13",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 13",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Political Party Exemption",
+      "Section 12",
+      "Schedule VIII"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Explain whether rent of ₹ 1,25,000 p.m. from a building let out to a bank from 1.6.2026 earned by a political party duly registered u/s 29A of the Representation of the People Act, 1951 is taxable in T.Y. 2026-27.</p>",
+    "solution_html": "<p>Under <strong>section 12 read with Schedule VIII</strong>, income from house property of a political party registered u/s 29A of the Representation of the People Act, 1951 is <strong>exempt from tax</strong>, provided the political party fulfills the conditions specified in Schedule VIII (books, audit, s. 29C report, timely return, donation mode limits).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill14",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 14",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Political Party Total Income",
+      "Section 12",
+      "Schedule VIII"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>A registered National Political Party discloses for year ended 31.3.2027: (a) Rent of property let out at Chennai ₹ 6,00,000; (b) Interest on non-bank deposits ₹ 5,00,000; (c) Contribution of ₹ 21,000 each from 100 persons who secreted their names (₹ 21,00,000); (d) Contribution from 10 persons by electoral bonds of ₹ 25,000 each (₹ 2,50,000); (e) Cash contribution @ ₹ 2,100 each from 1,000 members recorded in books (₹ 21,00,000); (f) Net profit of cafeteria at Delhi ₹ 3,00,000. Compute total income for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of Total Income of National Political Party (u/s 12 r.w.s. Schedule VIII):</strong></p>\n<ul>\n  <li>(a) Rent of property (₹ 6L): Exempt | (b) Interest on deposits (₹ 5L): Exempt | (d) Electoral bonds (₹ 2.5L): Exempt.</li>\n  <li>(c) Contributions of ₹ 21,000 each without donor records (&gt; ₹ 20,000): <strong>₹ 21,00,000 taxable</strong>.</li>\n  <li>(e) Cash contributions of ₹ 2,100 each (&gt; ₹ 2,000 cash limit): <strong>₹ 21,00,000 taxable</strong>.</li>\n  <li>(f) Net profit of cafeteria (PGBP not exempt under Schedule VIII): <strong>₹ 3,00,000 taxable</strong>.</li>\n  <li><strong>Total Income = ₹ 45,00,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill15",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 15",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Business Trust (REIT)",
+      "Section 223"
+    ],
+    "placement": 4,
+    "marks": 8,
+    "question_html": "<p>A SEBI-registered REIT (holding 70% in Indian SPV Beta Ltd.) earned in T.Y. 2026-27: (1) Interest from Beta Ltd. ₹ 4 cr; (2) Dividend from Beta Ltd. ₹ 2 cr; (3) STCG on listed shares of Beta Ltd. ₹ 1.5 cr; (4) STCG on developmental properties ₹ 1 cr; (5) Interest from unlisted debentures of real estate companies ₹ 10 lakh; (6) Rental income from directly owned real estate assets ₹ 2.50 cr. It distributed ₹ 10 cr to unitholders. Discuss tax consequences for the REIT and unitholders.</p>",
+    "solution_html": "<ul>\n  <li><strong>(1) SPV Interest (₹ 4 cr):</strong> Exempt for REIT (Schedule V Sl. 3); taxable for unitholders u/s 223(3) (proportion 4/11.1; TDS u/s 393 @ 10% resident / 5% NR).</li>\n  <li><strong>(2) SPV Dividend (₹ 2 cr):</strong> Exempt for both REIT and unitholders (Schedule V Sl. 3; no TDS).</li>\n  <li><strong>(3) STCG on listed shares of SPV (₹ 1.5 cr):</strong> Taxed @ 20% u/s 196 in REIT’s hands; exempt for unitholders (Schedule V Sl. 5).</li>\n  <li><strong>(4) STCG on developmental properties (₹ 1 cr) &amp; (5) Unlisted debenture interest (₹ 10L):</strong> Taxed at MMR in REIT’s hands u/s 223(2); exempt for unitholders (Schedule V Sl. 5).</li>\n  <li><strong>(6) Direct Rental Income (₹ 2.5 cr):</strong> Exempt for REIT (Schedule V Sl. 4; no TDS u/s 392); taxable for unitholders u/s 223(3) (TDS u/s 393 @ 10% resident / rates in force NR).</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch10_ill16",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities) - Illustration 16",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Investment Funds",
+      "Pass-through Taxation"
+    ],
+    "placement": 5,
+    "marks": 8,
+    "question_html": "<p>Four Investment Funds (20 unitholders each, holding 1 unit &gt; 24 months, no other income) report for T.Y. 2026-27 (₹ in lakhs): Fund A (PGBP 0, CG 16, IFOS 4); Fund B (PGBP 2, CG 14, IFOS 4); Fund C (PGBP -2, CG -6, IFOS 8); Fund D (PGBP 5, CG 20, IFOS -2). Compute total income of funds and each unitholder for T.Y. 2026-27. If Fund C has PGBP ₹ 2L, CG ₹ 9L, IFOS ₹ 8L in T.Y. 2027-28, compute T.Y. 2027-28 incomes.</p>",
+    "solution_html": "<p><strong>T.Y. 2026-27 Total Income:</strong></p>\n<ul>\n  <li><strong>Funds (taxable on PGBP):</strong> Fund A = Nil; Fund B = ₹ 2,00,000; Fund C = Nil (PGBP loss ₹ 2L set off against IFOS ₹ 8L); Fund D = ₹ 3,00,000 (₹ 5L − ₹ 2L IFOS loss).</li>\n  <li><strong>Per Unitholder (÷ 20):</strong> Fund A = ₹ 1,00,000 (CG ₹ 80k + IFOS ₹ 20k); Fund B = ₹ 90,000 (CG ₹ 70k + IFOS ₹ 20k); Fund C = ₹ 30,000 (IFOS only; CG loss ₹ 30,000/unitholder c/f); Fund D = ₹ 1,00,000 (CG).</li>\n</ul>\n<p><strong>Fund C in T.Y. 2027-28:</strong> Fund PGBP = ₹ 2,00,000; Per unitholder: CG = ₹ 45,000 − b/f CG loss ₹ 30,000 = <strong>₹ 15,000</strong> + IFOS <strong>₹ 40,000</strong> = <strong>₹ 55,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities)",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Charitable Purpose",
+      "Section 2(23)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Explain the meaning of “charitable purpose” under section 2(23) and examine whether rural reconstruction and upliftment of the masses through cottage industry would constitute a charitable purpose.</p>",
+    "solution_html": "<p>Under <strong>section 2(23)</strong>, “charitable purpose” includes relief of the poor, education, medical relief, yoga, preservation of environment, preservation of monuments/objects of artistic or historic interest, and advancement of any other object of general public utility. Following <em>Thiagarajar Charities v. Addl. CIT (1997) 225 ITR 1010 (SC)</em>, rural reconstruction and upliftment of the masses through cottage industry affords relief to the poor and hence <strong>constitutes a charitable purpose</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities)",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Accumulation & Return Filing",
+      "Section 342",
+      "Section 349"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Ramji Charitable Trust filed its return for T.Y. 2026-27 in December 2027, applied 50% of income, filed Form 109 in August 2027 for accumulating 35%, and deposited the money in post office savings bank account. The A.O. disallowed the 35% accumulation on the ground that the return was filed after the due date. Examine the validity of the A.O.’s action.</p>",
+    "solution_html": "<p>Under <strong>section 349</strong>, an RNPO may file its return within the time allowed u/s 263(1)(c) or 263(4) (i.e., up to 31.12.2027). Since Form 109 was filed before due date, money was deposited in a permitted mode u/s 350 (post office savings account), and the return was filed in December 2027 (within s. 263(4)), there is no violation. Hence, <strong>the A.O.’s action is not valid</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities)",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "RNPO Total Income",
+      "Section 336",
+      "Section 342"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>An educational institution registered u/s 332 furnishes for T.Y. 2026-27 (₹ in crores): Fees collected 14; Construction of new computer science lab 0.50; Land acquired for cricket field 2; Amount earmarked and set apart for arts block construction within next 4 years (assuming Form 109 &amp; s. 350 complied) 4. Compute total income for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of Total Income (₹ in crores):</strong></p>\n<ul>\n  <li>85% of Regular Income (85% of ₹ 14 cr) = ₹ 11.90 crores</li>\n  <li>Less: Capital application (Computer lab ₹ 0.50 + Cricket field land ₹ 2.00) + Accumulation u/s 342 (₹ 4.00) = ₹ 6.50 crores</li>\n  <li><strong>Taxable Regular Income / Total Income = ₹ 5.40 crores</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch10_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities)",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "RNPO Total Income & Loan Repayment",
+      "Section 341(4)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>A public charitable trust registered u/s 332 derived gross income of ₹ 21 lakhs in T.Y. 2026-27 (Property income ₹ 10L, Incidental business ₹ 4L, Voluntary contributions ₹ 7L). It applied ₹ 11.60 lakhs, which includes repayment of loan ₹ 3.60 lakhs taken for constructing an orphanage (whose construction cost was already allowed as application in T.Y. 2020-21). Determine taxable income for T.Y. 2026-27.</p>",
+    "solution_html": "<p><strong>Computation of Taxable Income:</strong> Total Regular Income = ₹ 21,00,000 → 85% = ₹ 17,85,000. Since orphanage construction was already allowed as application in T.Y. 2020-21 (prior to 31.3.2021), loan repayment of ₹ 3,60,000 is <strong>not</strong> allowed u/s 341(2)(b)(ii) (would cause double deduction). Eligible application = ₹ 11,60,000 − ₹ 3,60,000 = ₹ 8,00,000 → <strong>Taxable Regular Income = ₹ 9,85,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities)",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Capital Gains Reinvestment by Trust",
+      "Section 341"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Compute the capital gain deemed applied for charitable purposes u/s 341 on sale of a capital asset utilised for trust purposes to the extent of 60%: Cost of transferred asset ₹ 2,40,000; Sale consideration ₹ 3,60,000; Cost of new asset purchased ₹ 3,00,000.</p>",
+    "solution_html": "<p>Under <strong>section 341</strong>, deemed application on reinvestment of part of net consideration = (Cost of new asset − Cost of transferred asset) × % utilised for trust = (₹ 3,00,000 − ₹ 2,40,000) × 60% = ₹ 60,000 × 60% = <strong>₹ 36,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities)",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Electoral Trust",
+      "Section 12",
+      "Schedule VIII"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>“An electoral trust approved by the CBDT is not liable to income-tax in respect of voluntary contribution received and other income.” Examine the correctness of the statement.</p>",
+    "solution_html": "<p><strong>Incorrect.</strong> Under <strong>section 12 read with Schedule VIII (Table Sl. No. 2)</strong>, exemption is available <strong>only</strong> in respect of voluntary contributions received (if 95% of aggregate donations + b/f surplus is distributed to registered political parties during the year and Central Govt rules are followed), and <strong>not</strong> in respect of any other income of the electoral trust.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch10_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities)",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Exit Tax on Accreted Income",
+      "Section 352"
+    ],
+    "placement": 2,
+    "marks": 8,
+    "question_html": "<p>HelpAge (set up 1.4.2010; applied for registration on 1.9.2012, granted 1.2.2013 u/s 12AA) merged on 1.4.2026 with Poor Aid (ineligible u/s 332). Valuation on 1.4.2026: (i) Noida Land (bought 1.9.2010; SDV ₹ 55L, OMV ₹ 58L, Book ₹ 50L); Gurgaon Land (bought 1.9.2013; SDV ₹ 100L, OMV ₹ 120L, Book ₹ 110L); (ii) 5,000 quoted equity shares of A Ltd. (bought 1.5.2014; BSE High ₹ 320, Low ₹ 300); 2,000 preference shares of B Ltd. (bought 1.9.2015; OMV ₹ 180); (iii) Liabilities: Book value ₹ 120L (includes Corpus fund ₹ 12L, Tax provision ₹ 8L, Reserves &amp; Surplus ₹ 18L). Compute Exit Tax u/s 352.</p>",
+    "solution_html": "<p><strong>Computation of Accreted Income &amp; Exit Tax u/s 352:</strong></p>\n<ul>\n  <li><strong>FMV of Assets (B):</strong> Noida land excluded (bought before T.Y. 2012-13 registration) + Gurgaon land (higher of OMV ₹ 120L or SDV ₹ 100L = ₹ 120,00,000) + A Ltd. shares [5,000 × avg ₹ 310 = ₹ 15,50,000] + B Ltd. preference shares [2,000 × ₹ 180 = ₹ 3,60,000] = <strong>₹ 1,39,10,000</strong>.</li>\n  <li><strong>Liabilities (C):</strong> ₹ 120L − Corpus (₹ 12L) − Tax provision (₹ 8L) − Reserves (₹ 18L) = <strong>₹ 82,00,000</strong>.</li>\n  <li><strong>Accreted Income (B − C):</strong> ₹ 57,10,000. <strong>Tax @ 34.944% (MMR) = ₹ 19,95,300</strong> (rounded off).</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch10_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 10 (Assessment of Trusts and Institutions, Political Parties and Other Special Entities)",
+    "chapter_name": [
+      "Assessment of RNPOs & Special Entities",
+      "Exit Tax on Accreted Income",
+      "Section 352"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>“Serving the poor” (RNPO) merged on 1.4.2026 with an entity ineligible u/s 332. Valuation on 1.4.2026: (i) Land (SDV ₹ 15L, OMV ₹ 17L, Book ₹ 20L); (ii) 75,000 equity shares in Ink Ltd. (DSE Low ₹ 75, High ₹ 85; Book ₹ 67L); (iii) 55,000 preference shares in N Ltd. (OMV ₹ 44L; Book ₹ 25L); (iv) Corpus fund ₹ 15L; (v) Outside liabilities ₹ 90L; (vi) Provision for taxation ₹ 5L; (vii) Utility bill liabilities ₹ 6L. Compute Exit Tax u/s 352.</p>",
+    "solution_html": "<p><strong>Computation of Accreted Income &amp; Exit Tax u/s 352:</strong></p>\n<ul>\n  <li><strong>FMV of Assets (B):</strong> Land (higher of OMV ₹ 17L or SDV ₹ 15L = ₹ 17,00,000) + Ink Ltd. shares [75,000 × avg ₹ 80 = ₹ 60,00,000] + N Ltd. shares (₹ 44,00,000) = <strong>₹ 1,21,00,000</strong>.</li>\n  <li><strong>Liabilities (C):</strong> Outside liabilities (₹ 90,00,000) + Ascertained utility bills (₹ 6,00,000) = <strong>₹ 96,00,000</strong> (Corpus &amp; tax provision excluded).</li>\n  <li><strong>Accreted Income (B − C):</strong> ₹ 25,00,000. <strong>Tax @ 34.944% (MMR) = ₹ 8,73,600</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch11_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 11 (Tax Planning, Tax Avoidance and Tax Evasion)",
+    "chapter_name": [
+      "Tax Planning, Tax Avoidance and Tax Evasion",
+      "Tax Planning vs. Tax Evasion"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Distinguish between Tax Planning and Tax Evasion.</p>",
+    "solution_html": "<p><strong>Tax Planning</strong> is carried out within the framework of law by availing the deductions, exemptions, and concessions permitted by statute to minimise tax liability without violating legal provisions.</p>\n<p><strong>Tax Evasion</strong>, on the other hand, is an illegal attempt to reduce tax liability by dubious or artificial methods or downright fraud, denying the State its legitimate share of tax.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch11_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 11 (Tax Planning, Tax Avoidance and Tax Evasion)",
+    "chapter_name": [
+      "Tax Planning, Tax Avoidance and Tax Evasion",
+      "Tax Planning, Management & Evasion"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Specify with reason whether the following acts constitute (i) Tax planning, (ii) Tax management, or (iii) Tax evasion:</p>\n<ol type=\"i\">\n  <li>Mr. P deposits ₹ 1,00,000 in PPF account to reduce total income from ₹ 5,90,000 to ₹ 4,90,000.</li>\n  <li>SQL Ltd. maintains a TDS register to enable timely compliance.</li>\n  <li>An individual taxpayer makes a tax-saver deposit of ₹ 1,00,000 in a nationalised bank.</li>\n  <li>A partnership firm obtains Form No. 121 declarations from depositors and forwards them to tax authorities.</li>\n  <li>A company installs an AC costing ₹ 75,000 at a director’s residence per appointment terms, but treats it as fitted in the factory quality control section to claim 15% depreciation instead of 10%.</li>\n  <li>RR Ltd. issues a credit note for ₹ 80,000 as fictitious brokerage to Mr. Ramana (MD’s son, paying tax u/s 202) to raise his income from ₹ 11,20,000 to ₹ 12,00,000 (exempt via s. 156 rebate) and reduce RR Ltd.’s income.</li>\n  <li>A company remits employer and employee PF contributions monthly before the due date.</li>\n</ol>",
+    "solution_html": "<ol type=\"i\">\n  <li><strong>Tax planning:</strong> Depositing in PPF for deduction u/s 123 is permitted by law.</li>\n  <li><strong>Tax management:</strong> Maintaining a TDS register ensures statutory compliance.</li>\n  <li><strong>Tax planning:</strong> Making a tax-saver bank deposit for deduction u/s 123 is permitted by law.</li>\n  <li><strong>Tax management:</strong> Obtaining and forwarding Form No. 121 is compliance with statutory TDS obligations.</li>\n  <li><strong>Tax evasion:</strong> Furnishing false particulars to claim higher plant depreciation (15% vs. 10% furniture).</li>\n  <li><strong>Tax evasion:</strong> Recording a fictitious transaction to shift income to a zero-tax bracket (u/s 156 rebate).</li>\n  <li><strong>Tax management:</strong> Timely monthly remittance of PF contributions is statutory compliance.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch11_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 11 (Tax Planning, Tax Avoidance and Tax Evasion)",
+    "chapter_name": [
+      "Tax Planning, Tax Avoidance and Tax Evasion",
+      "Form vs. Substance",
+      "GAAR",
+      "Section 180"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Examine the doctrine of form and substance in the context of tax planning.</p>",
+    "solution_html": "<ul>\n  <li><strong>Form prevails in genuine transactions:</strong> Following <em>CIT v. Motor &amp; General Stores (P) Ltd. (1967) 66 ITR 692 (SC)</em>, where a transaction is genuine, its legal form governs taxability.</li>\n  <li><strong>True legal relation:</strong> Following <em>CIT v. B.M. Kharwar (1969) 72 ITR 603 (SC)</em>, authorities may pierce the corporate veil to determine the true legal relation.</li>\n  <li><strong>Substance over form (GAAR u/s 180):</strong> Under section 180, an arrangement whose substance differs significantly from its form is deemed to lack commercial substance and may attract GAAR (if aggregate tax benefit in the T.Y. exceeds ₹ 3 crores).</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch11_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 11 (Tax Planning, Tax Avoidance and Tax Evasion)",
+    "chapter_name": [
+      "Tax Planning, Tax Avoidance and Tax Evasion",
+      "GAAR vs. SAAR",
+      "Merger of Loss-Making Company"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>The merger of a loss-making company with a profit-making one results in losses setting off profits, a lower net profit and lower tax liability for the merged company. Would the losses be disallowed by applying GAAR?</p>",
+    "solution_html": "<p>Merger and amalgamation provisions already contain Specific Anti-Avoidance Rules (SAAR). Though GAAR and SAAR can co-exist (CBDT Circular No. 7/2017), GAAR need not be invoked where SAAR addresses the issue, and if the merger is sanctioned by the NCLT after explicitly and adequately considering tax implications, <strong>GAAR will not be invoked to disallow the losses</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch11_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 11 (Tax Planning, Tax Avoidance and Tax Evasion)",
+    "chapter_name": [
+      "Tax Planning, Tax Avoidance and Tax Evasion",
+      "GAAR",
+      "Lease vs. Purchase"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>A company chooses to acquire an asset on lease instead of outright purchase, claiming deduction for lease rentals rather than depreciation. Would the lease rent payment, being higher than depreciation, be disallowed under GAAR?</p>",
+    "solution_html": "<p><strong>No.</strong> GAAR provisions do not apply where a taxpayer merely selects among legitimate options available under the Act for which it is eligible and satisfies all stipulated conditions. Choosing lease over outright purchase is <strong>legitimate tax planning</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch11_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 11 (Tax Planning, Tax Avoidance and Tax Evasion)",
+    "chapter_name": [
+      "Tax Planning, Tax Avoidance and Tax Evasion",
+      "GAAR & Treaty Abuse"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>M/s Global Architects Inc. (incorporated in Country F1) received an offer from Lovely Resorts Pvt. Ltd. (India) for resort design services. Under the India–F1 treaty (which has no LOB clause), FTS paid to a company is taxable in India, whereas professional services by a firm/individual are taxable only if there is a fixed base or stay &gt; 180 days in India. Global Architects Inc. formed a partnership firm in F1 with a director having a nominal share, seconded its trained manpower to the firm, and routed the Indian contract through the firm to pay nil tax in India. Can this arrangement be examined under GAAR?</p>",
+    "solution_html": "<p><strong>Yes.</strong> Creating a paper partnership firm in F1 with no commercial necessity or substance (manpower was seconded from the company) solely to obtain favourable treaty treatment constitutes <strong>treaty abuse</strong> and an impermissible avoidance arrangement. Hence, <strong>GAAR may be invoked</strong> to disregard the firm and tax the payment as Fees for Technical Services in India.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch12_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 12 (Taxation of Digital Transactions) - Illustration 1",
+    "chapter_name": [
+      "Taxation of Digital Transactions",
+      "Virtual Digital Assets (VDA)",
+      "Section 194",
+      "Section 393(1)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Compute the net income-tax payable (after TDS) by Mr. Abhinav (aged 32, shifting out of default tax regime) for T.Y. 2026-27: (i) Interest on SBI FD (Gross) ₹ 1,10,000; (ii) Interest on SBI savings account ₹ 35,000; (iii) Consideration for transfer of VDA ₹ 4,62,000; (iv) Cost of acquisition of VDA ₹ 21,000; (v) Expenses on transfer of VDA ₹ 1,000.</p>",
+    "solution_html": "<ul>\n  <li>Other income (₹ 1,10,000 + ₹ 35,000 − s. 153 ₹ 10,000 = ₹ 1,35,000) is below BEL of ₹ 2,50,000 → Tax = Nil.</li>\n  <li><strong>VDA income:</strong> ₹ 4,62,000 − ₹ 21,000 = <strong>₹ 4,41,000</strong> (transfer expenses ₹ 1,000 not deductible). Tax @ 30% + 4% HEC (31.2%) = <strong>₹ 1,37,592</strong>.</li>\n  <li><strong>Less TDS:</strong> 10% on SBI FD interest u/s 393(1) [Table Sl. No. 5(ii)] (₹ 11,000) + 1% on VDA consideration u/s 393(1) [Table Sl. No. 8(vi)] (₹ 4,620) = ₹ 15,620.</li>\n  <li><strong>Net tax payable = ₹ 1,21,970</strong> (rounded off).</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch12_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 12 (Taxation of Digital Transactions) - Illustration 2",
+    "chapter_name": [
+      "Taxation of Digital Transactions",
+      "Virtual Digital Assets (VDA)",
+      "Section 156",
+      "Section 393(1)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Compute net income-tax payable (after TDS) by Mr. Siddhanth (aged 24, default tax regime) for T.Y. 2026-27: (i) Salaries (computed) ₹ 8,40,000; (ii) Axis Bank savings interest ₹ 12,000; (iii) Consideration on transfer of VDA to Mr. Harsh ₹ 50,000; (iv) Cost of acquisition ₹ 5,000. Mr. Harsh is salaried (₹ 50,000 p.m. + savings interest). Ignore TDS on income other than VDA.</p>",
+    "solution_html": "<ul>\n  <li>Non-VDA income = ₹ 8,40,000 + ₹ 12,000 = ₹ 8,52,000 → Tax u/s 202 = ₹ 25,200 − Rebate u/s 156 (₹ 25,200) = <strong>Nil</strong>.</li>\n  <li>VDA income = ₹ 50,000 − ₹ 5,000 = ₹ 45,000 → Tax @ 30% = ₹ 13,500 + 4% HEC (₹ 540) = <strong>₹ 14,040</strong>.</li>\n  <li>TDS u/s 393(1) [Table Sl. No. 8(vi)] = <strong>Nil</strong> (Mr. Harsh has no PGBP income and consideration does not exceed ₹ 50,000).</li>\n  <li><strong>Net tax payable = ₹ 14,040</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch12_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 12 (Taxation of Digital Transactions)",
+    "chapter_name": [
+      "Taxation of Digital Transactions",
+      "E-Commerce Taxation"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Explain the core reasons for difference between e-commerce transactions and traditional business transactions causing difficulty in taxing e-commerce income.</p>",
+    "solution_html": "<p>The core reasons are: (1) absence of national boundaries; (2) no requirement of physical presence of goods; and (3) no requirement of physical delivery (in certain cases). Since e-commerce transactions are completed in cyberspace, it is often unclear where the transaction is effected, making source-rule taxation difficult.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch12_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 12 (Taxation of Digital Transactions)",
+    "chapter_name": [
+      "Taxation of Digital Transactions",
+      "E-Commerce Taxation"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>E-commerce transactions have replaced concepts generally associated with international transactions traditionally. Discuss briefly the taxation issues involving such transactions.</p>",
+    "solution_html": "<p>The typical taxation issues relating to e-commerce are: (1) difficulty in characterising the nature of payment and establishing a nexus or link between the taxable transaction/activity and a taxing jurisdiction; and (2) difficulty in locating the transaction/activity and identifying the taxpayer for income-tax purposes.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch12_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 12 (Taxation of Digital Transactions)",
+    "chapter_name": [
+      "Taxation of Digital Transactions",
+      "Virtual Digital Assets (VDA)",
+      "Section 194"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Compute taxable VDA income of Mr. Mohan: Bought 5,000 Bitcoin on 15.6.2026 for ₹ 50,000; Sold 2,500 on 15.7.2026 for ₹ 25,500 &amp; 2,500 on 20.7.2026 for ₹ 28,750 (sale expenses ₹ 15,000). Bought 10,000 NFT on 1.8.2026 for ₹ 1,50,000; Sold 6,000 on 16.8.2026 for ₹ 89,000 &amp; 4,000 on 31.8.2026 for ₹ 56,000 (sale expenses ₹ 18,000).</p>",
+    "solution_html": "<ul>\n  <li><strong>Bitcoin:</strong> 15.7.2026 gain = ₹ 25,500 − ₹ 25,000 = <strong>₹ 500</strong>; 20.7.2026 gain = ₹ 28,750 − ₹ 25,000 = <strong>₹ 3,750</strong> (sale expenses not deductible).</li>\n  <li><strong>NFT:</strong> 16.8.2026 loss = (₹ 1,000); 31.8.2026 loss = (₹ 4,000). Under s. 194(1) [Table Sl. No. 4], VDA losses can neither be set off against Bitcoin gains nor carried forward.</li>\n  <li><strong>Taxable VDA Income = ₹ 4,250</strong> (taxed @ 30% u/s 194(1)).</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch12_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 2, Chapter 12 (Taxation of Digital Transactions)",
+    "chapter_name": [
+      "Taxation of Digital Transactions",
+      "Virtual Digital Assets (VDA)",
+      "Section 194",
+      "Section 393(1)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Compute net income-tax payable (after TDS) by Mr. Raj (aged 32) for T.Y. 2026-27: (i) Business loss (₹ 3,18,000); (ii) HDFC Bank FD interest ₹ 18,000; (iii) Consideration on transfer of VDA ₹ 6,20,000; (iv) Cost of acquisition of VDA ₹ 20,000.</p>",
+    "solution_html": "<ul>\n  <li>Business loss (₹ 3,18,000) is set off against FD interest (₹ 18,000) u/s 109. Balance business loss (₹ 3,00,000) <strong>cannot</strong> be set off against VDA income u/s 194(1) [Table Sl. No. 4] and is carried forward to T.Y. 2027-28.</li>\n  <li><strong>VDA Income:</strong> ₹ 6,20,000 − ₹ 20,000 = ₹ 6,00,000 → Tax @ 31.2% (30% + 4% HEC) = <strong>₹ 1,87,200</strong>.</li>\n  <li>Less: TDS @ 1% u/s 393(1) [Table Sl. No. 8(vi)] = ₹ 6,200.</li>\n  <li><strong>Net tax payable = ₹ 1,81,000</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 1",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TDS on Salary & LTC Proof",
+      "Section 392"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>LL Limited paid Leave Travel Concession (LTC) to its employees and allowed exemption under Schedule III (Table: Sl. No. 8) based solely on self-declarations furnished by employees (who opted out of default tax regime). The A.O. treated LL Ltd. as an assessee in default for not obtaining proof of actual expenditure. Examine the correctness of the A.O.’s action.</p>",
+    "solution_html": "<p>Under <strong>section 392(5)(b) read with Rule 205</strong>, an employer paying salary is responsible for obtaining evidence/proof of actual expenditure for claims like LTC to estimate income and compute TDS. Since LL Ltd. relied on mere self-declarations without obtaining proof, <strong>the action of the A.O. is correct in law</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 2",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TDS on Premature RPF Withdrawal",
+      "Section 392(7)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Mr. Sharma, an employee of M/s. ABC Ltd. since 10.04.2022, resigned on 31.03.2027 and withdrew ₹ 60,000, being the balance in his RPF account. Discuss whether TDS provisions are attracted and compute the net amount receivable by Mr. Sharma.</p>",
+    "solution_html": "<p>Since Mr. Sharma rendered continuous service of less than 5 years, the RPF withdrawal is taxable under Para 8 of Part A of Schedule XI. As the withdrawal (₹ 60,000) is ₹ 50,000 or more, <strong>TDS @ 10% u/s 392(7)</strong> is attracted = ₹ 6,000. Net amount receivable by Mr. Sharma = ₹ 60,000 − ₹ 6,000 = <strong>₹ 54,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 3",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TDS on Rent by Individual",
+      "Section 393(1)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mr. X, a salaried individual, pays rent of ₹ 55,000 p.m. to Mr. Y from June, 2026. Is he required to deduct TDS? When and how much? Would your answer change if (a) Mr. X vacated on 31.8.2026; (b) Mr. Y does not provide his PAN?</p>",
+    "solution_html": "<p>Since rent exceeds ₹ 50,000 p.m., Mr. X must deduct TDS @ 2% in the last month of the tax year (March 2027) or last month of tenancy:</p>\n<ul>\n  <li><strong>Normal case (10 months):</strong> ₹ 55,000 × 2% × 10 = <strong>₹ 11,000</strong> deducted in March 2027. (Without PAN @ 20%: ₹ 1,10,000, restricted to March rent <strong>₹ 55,000</strong>).</li>\n  <li><strong>Vacated on 31.8.2026 (3 months):</strong> ₹ 55,000 × 2% × 3 = <strong>₹ 3,300</strong> deducted in August 2026. (Without PAN @ 20%: <strong>₹ 33,000</strong>).</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 4",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TDS on Immovable Property",
+      "Section 393(1)",
+      "Section 78",
+      "Section 92(2)(m)"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>Mr. X sold his house property in Bangalore and rural agricultural land to Mr. Y on 1.8.2026 for ₹ 60 lakh and ₹ 15 lakh, respectively (purchased in 2025 for ₹ 40 lakh and ₹ 10 lakh; SDV on 1.8.2026: ₹ 85 lakh and ₹ 20 lakh). Both are residents. Examine tax and TDS implications for Mr. X and Mr. Y.</p>",
+    "solution_html": "<ul>\n  <li><strong>In Mr. X’s hands:</strong> House property STCG u/s 78 = ₹ 85L (SDV) − ₹ 40L = <strong>₹ 45 lakhs</strong>. Rural agricultural land is not a capital asset → <strong>Nil</strong>.</li>\n  <li><strong>In Mr. Y’s hands:</strong> House property inadequate consideration u/s 92(2)(m) = ₹ 85L − ₹ 60L = <strong>₹ 25 lakhs taxable under IFOS</strong>. Rural agricultural land → Nil.</li>\n  <li><strong>TDS u/s 393(1) [Table Sl. No. 3(i)]:</strong> Mr. Y must deduct 1% on higher of consideration or SDV for house property = 1% of ₹ 85L = <strong>₹ 85,000</strong>. Rural agricultural land is exempt from TDS.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 5",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TDS on Bank Interest",
+      "Section 393(1)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Examine TDS implications u/s 393(1) [Table Sl. No. 5(ii)] in T.Y. 2026-27: (i) Mr. Harish (45) made a 6-month FD of ₹ 12 lakh @ 9% p.a. on 1.10.2026 with ABC Co-operative Bank; (ii) Mr. Ganesh (35) made three 9-month FDs of ₹ 3 lakh each @ 9% p.a. on 1.6.2026 with three branches of XYZ Bank (CBS-enabled); (iii) Mr. Rajesh (40) started a 6-month RD of ₹ 2,00,000 p.m. @ 8% p.a. on 1.10.2026 with PQR Bank (interest ₹ 28,000).</p>",
+    "solution_html": "<ol type=\"i\">\n  <li><strong>ABC Co-op Bank:</strong> Interest = ₹ 54,000 (&gt; ₹ 50,000) → TDS @ 10% = <strong>₹ 5,400</strong>.</li>\n  <li><strong>XYZ Bank (CBS):</strong> Aggregate interest across branches = ₹ 3,00,000 × 3 × 9% × 9/12 = ₹ 60,750 (&gt; ₹ 50,000) → TDS @ 10% = <strong>₹ 6,075</strong>.</li>\n  <li><strong>PQR Bank (RD):</strong> Interest = ₹ 28,000 (≤ ₹ 50,000) → <strong>No TDS</strong>.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 6",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "CBS Provisioning Account TDS",
+      "Section 393(11)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Maya Bank credited ₹ 73,50,000 towards interest on deposits in a separate provisioning account for macro-monitoring using CBS software without deducting TDS (even where some depositors’ interest exceeded ₹ 50,000). The A.O. disallowed 30% of interest and levied penalty u/s 448. Examine the validity of the A.O.’s action.</p>",
+    "solution_html": "<p>As per <strong>CBDT Circular No. 3/2010</strong>, section 393(11) does not apply where banks credit interest to a provisioning account on a daily/monthly basis solely for macro-monitoring using CBS software (as no constructive credit to the payee occurs). TDS applies only on accrual at year-end/maturity/periodic credit. Hence, <strong>the A.O.’s disallowance and penalty u/s 448 are not valid</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 7",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TDS on Contractors",
+      "Section 393(1)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>ABC Ltd. made contract payments to Mr. X during T.Y. 2026-27: ₹ 20,000 (1.5.2026), ₹ 25,000 (1.8.2026), ₹ 28,000 (1.12.2026), and ₹ 30,000 due on 1.3.2027. Discuss ABC Ltd.’s TDS liability.</p>",
+    "solution_html": "<p>Though each single payment does not exceed ₹ 30,000, the aggregate during T.Y. 2026-27 reaches <strong>₹ 1,03,000</strong> (&gt; ₹ 1,00,000) on 1.3.2027. Hence, u/s 393(1) [Table Sl. No. 6(i)], ABC Ltd. must deduct TDS <strong>@ 1% on the entire ₹ 1,03,000 = ₹ 1,030</strong> from the last payment of ₹ 30,000 (paying net ₹ 28,970).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 8",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Contract of Work vs. Sale",
+      "Section 402(47)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Bharathi Cements Ltd. purchased jute bags worth ₹ 8,00,000 from Raj Kumar &amp; Co. with its logo and address printed on them (printing component ₹ 1,10,000). Raj Kumar &amp; Co. manufactured the bags using raw materials purchased from outsiders. Is Bharathi Cements Ltd. liable to deduct TDS?</p>",
+    "solution_html": "<p><strong>No.</strong> Under <strong>section 402(47)</strong>, “work” excludes manufacturing/supplying a product per customer specifications using raw materials purchased from a person <em>other than</em> the customer or its associate, regardless of printing/processing value. Since this is a contract of sale, <strong>no TDS is deductible</strong> u/s 393(1) [Table Sl. No. 6(i)].</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 9",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TDS on Contractors",
+      "Section 393(1)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Alap Ltd. paid Vilambit Ltd. for contract work in T.Y. 2026-27: ₹ 20,000 (5.5.2026), ₹ 15,000 (6.6.2026), ₹ 25,000 (8.8.2026), ₹ 25,000 (10.12.2026), and ₹ 17,000 (29.1.2027). Alap Ltd. claims no TDS applies. Examine its claim, and state the position if Contract 5 was ₹ 14,000.</p>",
+    "solution_html": "<p>Aggregate payments = ₹ 1,02,000 (&gt; ₹ 1,00,000 threshold u/s 393(1) [Table Sl. No. 6(i)]). Hence, Alap Ltd.’s claim is <strong>incorrect</strong> and TDS @ 2% must be deducted on the entire <strong>₹ 1,02,000 = ₹ 2,040</strong> from the ₹ 17,000 payment. If Contract 5 were ₹ 14,000, aggregate would be ₹ 99,000 (≤ ₹ 1,00,000), so <strong>no TDS</strong> would apply.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 10",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Broadcasting & Telecasting Work",
+      "Section 393(1)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Moon TV paid ₹ 50 lakhs to a production house for producing a programme per its specifications (with copyright transferred to Moon TV). Would TDS u/s 393(1) [Table Sl. No. 6(i)] apply? Would it differ if Moon TV paid for acquiring telecasting rights of already-produced content?</p>",
+    "solution_html": "<ul>\n  <li><strong>Programme produced per specifications:</strong> Falls under “work” (broadcasting/telecasting including programme production) u/s 402(47) → <strong>TDS @ 2% u/s 393(1) [Table Sl. No. 6(i)] applies</strong>.</li>\n  <li><strong>Acquiring rights of already-produced content:</strong> Not a contract for “carrying out any work” → <strong>no TDS u/s 393(1) [Table Sl. No. 6(i)]</strong>.</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 11",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TDS by Individuals & HUFs",
+      "Section 393(1)"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>Examine TDS applicability (payments to residents in T.Y. 2026-27): (1) Mr. Ganesh (business turnover T.Y. 2025-26 ₹ 2.5 cr) paid ₹ 5L for residential house repair &amp; ₹ 80,000 business commission to Mr. Vallish; (2) Mr. Rajesh (turnover ₹ 95L) paid ₹ 55L to a contractor for residential house reconstruction; (3) Mr. Satish (salaried) paid ₹ 51L brokerage for buying a residential house; (4) Mr. Dheeraj (pensioner) paid ₹ 48L for residential house reconstruction.</p>",
+    "solution_html": "<ol>\n  <li><strong>Mr. Ganesh:</strong> Residential repair ₹ 5L → <strong>No TDS</strong> (personal purpose, exempt u/s 393(4) &amp; ≤ ₹ 50L u/s 393(1)[6(ii)]). Business commission ₹ 80,000 → <strong>TDS @ 2% u/s 393(1)[1(ii)]</strong> (turnover &gt; ₹ 1 cr &amp; &gt; ₹ 20,000).</li>\n  <li><strong>Mr. Rajesh:</strong> Aggregate ₹ 55L (&gt; ₹ 50L) → <strong>TDS @ 2% u/s 393(1)[6(ii)]</strong>.</li>\n  <li><strong>Mr. Satish:</strong> Brokerage ₹ 51L (&gt; ₹ 50L) → <strong>TDS @ 2% u/s 393(1)[6(ii)]</strong>.</li>\n  <li><strong>Mr. Dheeraj:</strong> ₹ 48L (≤ ₹ 50L) → <strong>No TDS</strong>.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 12",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TDS on Sports Coach",
+      "Section 393(1)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>East Bengal Club engaged Raghu, a resident, as its coach at a remuneration of ₹ 6 lakhs per annum. Is the club liable to deduct TDS from such remuneration?</p>",
+    "solution_html": "<p><strong>Yes.</strong> Under CBDT Notification No. 88/2008, services of coaches and trainers in relation to sports activities are notified as “professional services” u/s 402(28). Since remuneration (₹ 6 lakhs) exceeds ₹ 50,000, the club must deduct TDS <strong>@ 10% u/s 393(1) [Table Sl. No. 6(iii)]</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill13",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 13",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TDS on Life Insurance Policy",
+      "Section 393(1)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Examine TDS u/s 393(1) [Table Sl. No. 8(i)] on LIC maturity proceeds: (i) Mr. X receives ₹ 4.50 lakhs on 30.6.2026 (policy 1.7.2023, Sum Assured ₹ 4L, annual premium ₹ 1,25,000, 3 premiums paid = ₹ 3,75,000, no s. 123 claimed); (ii) Mr. Y receives ₹ 3.95 lakhs on 31.12.2026 (policy 1.1.2012, SA ₹ 3.50L, annual premium ₹ 26,100); (iii) Mr. Z receives ₹ 95,000 on 1.8.2026 (policy 31.7.2018, SA ₹ 90,000, annual premium ₹ 10,000).</p>",
+    "solution_html": "<ol type=\"i\">\n  <li><strong>Mr. X:</strong> Annual premium &gt; 10% of SA (not exempt under Schedule II Sl. 2) and proceeds &gt; ₹ 1L → <strong>TDS @ 2% on income comprised</strong> = 2% of (₹ 4,50,000 − ₹ 3,75,000 = ₹ 75,000) = <strong>₹ 1,500</strong>.</li>\n  <li><strong>Mr. Y:</strong> Policy pre-1.4.2012 with premium &lt; 20% of SA → Exempt under Schedule II Sl. 2 → <strong>No TDS</strong>.</li>\n  <li><strong>Mr. Z:</strong> Not exempt, but maturity proceeds (₹ 95,000) are below ₹ 1,00,000 → <strong>No TDS</strong>.</li>\n</ol>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill14",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 14",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Specified Senior Citizen",
+      "Section 393(1)"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>Mr. Sharma (resident, aged 77) gets UP State Govt pension of ₹ 82,000 p.m. credited to SBI Lucknow, plus 8% interest on ₹ 40L FD with SBI (includes ₹ 2L 5-yr term deposit made 1.4.2026) and ₹ 9,500 savings interest. (I) Compute total income and tax (shifting out of s. 202); (II) State TDS by SBI and whether Sharma must file return; (III) What if the ₹ 40L FD was with Canara Bank instead of SBI?</p>",
+    "solution_html": "<p><strong>(I) Computation:</strong> Salary (₹ 9,84,000 − ₹ 50,000 SD = ₹ 9,34,000) + IFOS (₹ 3,20,000 + ₹ 9,500 = ₹ 3,29,500) = GTI ₹ 12,63,500 − s. 123 (₹ 1,50,000) − s. 153 (₹ 50,000) = <strong>Total Income ₹ 10,63,500</strong>. Tax + 4% HEC = <strong>₹ 1,34,210</strong> (exact ₹ 1,34,212).</p>\n<p><strong>(II)</strong> SBI (specified bank) deducts TDS of <strong>₹ 1,34,212 u/s 393(1) [Table Sl. No. 8(iii)]</strong>; Mr. Sharma is <strong>not required to file a return</strong> u/s 263.</p>\n<p><strong>(III)</strong> If FD is with Canara Bank, he is not a “specified senior citizen” and <strong>must file a return u/s 263(1)</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill15",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 15",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Lottery Winnings in Kind",
+      "Section 393(3)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Mr. Govind won the first prize in a lottery ticket, and the prize was a Maruti car worth ₹ 5 lakhs. What is the procedure to be adopted before handing over the Maruti car to Mr. Govind?</p>",
+    "solution_html": "<p>Under <strong>section 393(3) [Table Sl. No. 1]</strong> and <strong>CBDT Circular No. 763/1998</strong>, where lottery winnings (&gt; ₹ 10,000) are wholly in kind, the payer must ensure that tax @ 30% (<strong>₹ 1,50,000</strong>) is paid before releasing the car (either by collecting ₹ 1,50,000 from Mr. Govind and remitting it, or verifying direct tax payment by him).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill16",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 16",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Interest for TDS Default",
+      "Section 398(3)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>₹ 60,000 was paid to Mr. X on 1.7.2026 towards professional fees without deduction of tax at source. Another ₹ 50,000 was due on 28.2.2027, from which TDS @ 10% (₹ 11,000) on the entire ₹ 1,10,000 was deducted, and deposited on 22.6.2027. Compute interest chargeable u/s 398(3).</p>",
+    "solution_html": "<p><strong>Interest u/s 398(3):</strong></p>\n<ul>\n  <li>@ 1% p.m. for non-deduction on ₹ 6,000 for 8 months (July 2026 to Feb 2027): <strong>₹ 480</strong></li>\n  <li>@ 1.5% p.m. for late deposit on ₹ 11,000 for 4 months (Mar 2027 to June 2027): <strong>₹ 660</strong></li>\n  <li><strong>Total interest u/s 398(3) = ₹ 1,140</strong> (TRACES computes 5 months for late deposit).</li>\n</ul>"
+  },
+  {
+    "question_id": "dt_may27_ch13_ill17",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Illustration 17",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Notice of Demand & Interest",
+      "Section 289",
+      "Section 411(3)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>The A.O. issued a demand notice u/s 289 on 1.10.2028 for ₹ 15 lakhs (payable within 30 days). (a) Is a fresh notice of demand required if (i) CIT(A) reduces demand to ₹ 12L; (ii) ITAT enhances demand to ₹ 20L? (b) Compute interest u/s 411(3) if CIT(A) reduces to ₹ 12L and ITAT later restores it to ₹ 15L.</p>",
+    "solution_html": "<p><strong>(a)(i) Reduced to ₹ 12L:</strong> No fresh notice required; only intimation of reduction.<br><strong>(a)(ii) Enhanced to ₹ 20L:</strong> Fresh notice of demand required only for the enhanced ₹ 5 lakhs.</p>\n<p><strong>(b) Interest u/s 411(3):</strong> Payable on ₹ 15 lakhs @ 1% per month (or part of month) from <strong>1.11.2028</strong> until actual payment.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TDS Statement Late Fee",
+      "Section 397",
+      "Section 427"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Mr. Madhusudan deducted TDS of ₹ 80,000 from contractors during the quarter ended 31.12.2026. He filed the TDS statement u/s 397 on 23.3.2027. Compute the fee payable u/s 427 and state the remedy available to him for reduction/waiver of the fee.</p>",
+    "solution_html": "<p><strong>Due date u/s 397(3)(b) r.w. Rule 219:</strong> 31.1.2027. <strong>Actual filing:</strong> 23.3.2027 → <strong>Delay:</strong> 51 days (Feb: 28 + Mar: 23).</p>\n<p><strong>Fee u/s 427:</strong> ₹ 200 per day × 51 days = <strong>₹ 10,200</strong> (which is within the cap of TDS deductible ₹ 80,000).</p>\n<p><strong>Remedy:</strong> Mr. Madhusudan may apply to the <strong>CBDT u/s 239</strong> for reduction or waiver of the fee on grounds of genuine hardship.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Commission & Professional Fees",
+      "Section 393(1)[1(ii)]",
+      "Section 393(1)[6(ii)]"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Examine TDS applicability for Smt. Vijaya (turnover: T.Y. 2025-26 ₹ 210 lakhs; T.Y. 2026-27 ₹ 90 lakhs): (i) Paid ₹ 25,000 as purchase commission on 13.6.2026; (ii) Paid ₹ 5,00,000 to a civil engineer on 23.8.2026 for construction of her self-occupied residential house.</p>",
+    "solution_html": "<p><strong>(i) Purchase commission (₹ 25,000):</strong> Since T.Y. 2025-26 turnover exceeded ₹ 1 crore, Smt. Vijaya is liable to deduct TDS. Payment exceeds ₹ 20,000 → <strong>TDS @ 2% u/s 393(1)[1(ii)] = ₹ 500</strong>.</p>\n<p><strong>(ii) Civil engineer (₹ 5,00,000):</strong> Payment is for <strong>personal purposes</strong> (self-use residential house), so no TDS u/s 393(1)[6(iii)] (exempt u/s 393(4)[8]). Also, total payment does not exceed ₹ 50 lakhs u/s 393(1)[6(ii)]. Hence, <strong>no TDS</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "TCS on Timber & TDS on Provision",
+      "Section 394(1)[3]",
+      "Section 393(1)[6(iii)]"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Examine TDS/TCS implications in the following cases: (i) A partnership firm sells timber in September 2026 obtained under a forest lease; (ii) A nationalized bank makes a year-end provision of ₹ 25 lakhs on 31.3.2027 towards professional services rendered by a registered society.</p>",
+    "solution_html": "<p><strong>(i) Timber obtained under forest lease:</strong> Partnership firm must collect <strong>TCS @ 2% u/s 394(1)[3] r.w.s. 402</strong> on sale of timber obtained under a forest lease.</p>\n<p><strong>(ii) Provision for professional services (₹ 25 lakhs):</strong> Under <strong>section 393(1)[6(iii)]</strong>, TDS @ 10% is deductible at the time of <strong>credit or payment, whichever is earlier</strong> (even if credited to a suspense/provision account). Thus, <strong>TDS @ 10% = ₹ 2,50,000</strong> is deductible on 31.3.2027.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Landing Charges & Compulsory Acquisition",
+      "Section 393(1)[6(i)]",
+      "Section 393(1)[3(iii)]"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Examine TDS liability: (i) Wings Ltd. paid ₹ 15 lakhs to Airports Authority of India (AAI) towards landing and parking charges; (ii) Karnataka Government paid ₹ 4,45,000 on 1.2.2027 as compensation for compulsory acquisition of urban land (what if it were agricultural land?).</p>",
+    "solution_html": "<p><strong>(i) Landing &amp; parking charges (₹ 15L):</strong> Per Supreme Court in <em>Japan Airlines</em>, these are charges for services/facilities and not \"rent\" for land. Hence, <strong>TDS @ 2% u/s 393(1)[6(i)] (contract)</strong> applies, not 10% rent.</p>\n<p><strong>(ii) Compulsory acquisition compensation (₹ 4,45,000):</strong> Under <strong>section 393(1)[3(iii)]</strong>, no TDS if compensation ≤ ₹ 5,00,000 → <strong>No TDS</strong>. If it is <strong>agricultural land</strong>, no TDS applies regardless of the amount.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Landing & Parking Charges",
+      "Section 393(1)[6(i)]",
+      "Section 402(29)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Come Air Ltd. paid ₹ 12 lakhs to AAI towards landing and parking charges and deducted TDS @ 2% u/s 393(1)[6(i)]. The Assessing Officer contended that TDS should have been deducted @ 10% as rent u/s 393(1)[2(ii)]. Decide the correctness of the A.O.'s contention.</p>",
+    "solution_html": "<p><strong>A.O.'s contention is incorrect.</strong> Following <em>Japan Airlines Co. Ltd. / Singapore Airlines Ltd. (2015) 377 ITR 372 (SC)</em>, landing and parking charges are for navigational, safety, and traffic control services rather than mere use of land, and thus do not constitute \"rent\" u/s 402(29). Deduction of <strong>TDS @ 2% u/s 393(1)[6(i)]</strong> by Come Air Ltd. is valid.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q6",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Immovable Property & Stamp Duty Value",
+      "Section 78(1)",
+      "Section 92(2)(m)"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Mr. Harish (VP, ABC Bank) sold a Chennai house (bought Dec 2024 for ₹ 40L) for ₹ 60L and rural agricultural land (bought Dec 2024 for ₹ 10L) for ₹ 15L to Mr. Suresh on 10.10.2026 (SDV on 10.10.2026: ₹ 85L and ₹ 20L respectively). Agreement was entered on 1.7.2026 (SDV on 1.7.2026: ₹ 75L and ₹ 15L) with ₹ 5L paid by a/c payee cheque on 1.7.2026. Compute tax implications in hands of Harish and Suresh if (a) Harish is salaried; (b) Harish is a property dealer.</p>",
+    "solution_html": "<p><strong>Agreement-date SDV applies</strong> since ₹ 5L was paid by a/c payee cheque on 1.7.2026. Rural agricultural land is not a capital asset.</p>\n<p><strong>(a) Harish (salaried):</strong> STCG u/s 78(1) on Chennai house = ₹ 75L (SDV &gt; 110% of ₹ 60L) − ₹ 40L = <strong>₹ 35 lakhs</strong>. <strong>Suresh:</strong> IFOS u/s 92(2)(m) = ₹ 75L − ₹ 60L = <strong>₹ 15 lakhs</strong>. (TDS @ 1% u/s 393(1)[3(i)] on ₹ 75L = ₹ 75,000).</p>\n<p><strong>(b) Harish (property dealer):</strong> Business income u/s 53 = ₹ 75L − ₹ 40L = <strong>₹ 35 lakhs</strong>. <strong>Suresh:</strong> Remains <strong>₹ 15 lakhs</strong> IFOS u/s 92(2)(m).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q7",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Payments by TPAs to Hospitals",
+      "Section 393(1)[6(iii)]",
+      "Section 402(28)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Siddharth Hospitals Pvt. Ltd. receives cashless hospitalization payments from Third Party Administrators (TPAs) on behalf of insured corporate patients. State the applicable TDS section and rate for payments made by TPAs to the hospital.</p>",
+    "solution_html": "<p>Per <strong>CBDT Circular No. 8/2009</strong>, services rendered by hospitals to patients are <strong>medical/professional services u/s 402(28)</strong>. Accordingly, TPAs making payments to hospitals on behalf of insurance companies are liable to deduct <strong>TDS @ 10% u/s 393(1)[6(iii)]</strong> (and not 2% u/s 393(1)[6(i)]).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q8",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Event Managers & Director Commission",
+      "Section 393(1)[6(i)]",
+      "Section 393(1)[6(iii)]"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Compute TDS in the following cases: (i) JCP &amp; Co. paid ₹ 5,00,000 to Pingu Events Co. Ltd. on 4.9.2026 for organizing a debate competition; (ii) DAF Pvt. Ltd. paid ₹ 2,25,000 as sales commission to KD, a part-time director.</p>",
+    "solution_html": "<p><strong>(i) Event manager for debate competition:</strong> Only event managers in relation to <strong>sports activities</strong> are notified as professional services. A debate competition is not a sport → contract u/s 393(1)[6(i)]. <strong>TDS @ 2% = ₹ 10,000</strong>.</p>\n<p><strong>(ii) Commission to part-time director (₹ 2,25,000):</strong> Any remuneration/fee/commission paid to a director (not being salary) attracts <strong>TDS @ 10% u/s 393(1)[6(iii)]</strong> with no threshold limit → <strong>TDS = ₹ 22,500</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q9",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Job Work & Sports Commentator",
+      "Section 393(1)[6(i)]",
+      "Section 393(1)[6(iii)]"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Examine TDS applicability: (i) Max Ltd. pays ₹ 1,02,000 to Mini Ltd. under a contract dated 15.10.2026 to manufacture a product per Max Ltd.'s specifications using materials purchased from Max Ltd.; (ii) A TV channel pays ₹ 5,00,000 to a former Indian cricketer on 10.3.2027 for match commentary.</p>",
+    "solution_html": "<p><strong>(i) Manufacturing per specs using customer's materials:</strong> Constitutes \"work\" u/s 402(47) read with <strong>section 393(1)[6(i)]</strong>. <strong>TDS @ 2%</strong> is deductible on invoice value <strong>excluding material value</strong> if separately mentioned on the invoice; otherwise on the <strong>entire invoice value</strong>.</p>\n<p><strong>(ii) Commentary by former cricketer (₹ 5,00,000):</strong> Sports commentators are notified as professionals (Notification No. 88/2008). Payment exceeds ₹ 50,000 → <strong>TDS @ 10% u/s 393(1)[6(iii)] = ₹ 50,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q10",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Salary, Contractor & Separate Thresholds",
+      "Section 392",
+      "Section 393(1)[6]"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>Examine TDS in the following independent cases: (i) MNO Ltd. credited ₹ 15,40,000 March 2027 salary to employee Q on 31.3.2027 (not paid; no regime intimation); (ii) Mr. T (T.Y. 2025-26 sales ₹ 2.20 crore) paid ₹ 9,00,000 by cheque on 1.1.2027 to an individual contractor for factory building; (iii) BCD Ltd. credited ₹ 28,000 professional fees and ₹ 27,000 technical fees to HG on 6.10.2026 (paid 18.12.2026).</p>",
+    "solution_html": "<p><strong>(i) Salary credited but not paid:</strong> Under <strong>section 392</strong>, TDS on salary is deductible only at the time of <strong>payment</strong>. Hence, <strong>no TDS</strong> on mere credit on 31.3.2027 (if paid without intimation, deduct under default regime u/s 202(1)).</p>\n<p><strong>(ii) Individual contractor (₹ 9,00,000):</strong> T.Y. 2025-26 turnover &gt; ₹ 1 crore → <strong>TDS @ 1% u/s 393(1)[6(i)] = ₹ 9,000</strong>.</p>\n<p><strong>(iii) Professional + technical fees to HG:</strong> The ₹ 50,000 threshold u/s 393(1)[6(iii)] applies <strong>separately</strong> to professional fees and technical fees. Neither exceeds ₹ 50,000 → <strong>No TDS</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q11",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Rent, Catering & Non-Monetary Perquisites",
+      "Section 392",
+      "Section 393(1)[2(ii)]"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Examine TDS implications: (i) Mr. Anand (T.Y. 2025-26 turnover ₹ 202 lakhs) pays ₹ 15,000 p.m. office rent to Mr. R; (ii) A nationalised bank pays ₹ 50,000 p.m. to a catering organisation; (iii) An Indian company pays ₹ 12,30,000 gross salary/monetary perquisites and ₹ 1,20,000 non-monetary perquisites to its GM (no opt-out declaration).</p>",
+    "solution_html": "<p><strong>(i) Office rent (₹ 15,000 p.m.):</strong> Does not exceed ₹ 50,000 per month u/s 393(1)[2(ii)] → <strong>No TDS</strong>.</p>\n<p><strong>(ii) Catering organisation (₹ 50,000 p.m.):</strong> Catering is \"work\" u/s 402(47) &amp; exceeds ₹ 30,000 per payment → <strong>TDS u/s 393(1)[6(i)] @ 2%</strong> (1% if individual/HUF).</p>\n<p><strong>(iii) GM's salary &amp; non-monetary perquisites:</strong> Taxable salary u/s 202(1) = ₹ 13,50,000 − ₹ 75,000 SD u/s 19(1) = ₹ 12,75,000. Tax = ₹ 74,100 (avg rate 5.81%). Company may deduct ₹ 74,100, or pay <strong>₹ 6,972</strong> (5.81% of ₹ 1,20,000) directly on non-monetary perquisites (exempt for employee under Sch. III Sl. 10; disallowed for company u/s 35(a)(ii)) and deduct <strong>₹ 67,128</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q12",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Salary Arrears, Winnings & Exemptions",
+      "Section 392(4)",
+      "Section 393(3)"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>Examine TDS in each case: (a) Central Govt employee receives 3 years' salary arrears; (b) TV channel pays ₹ 10L quiz prize on 1.9.2026; (c) SBI pays ₹ 55,000 p.m. rent to Central Govt; (d) TV company pays ₹ 80,000 to a cameraman on 6.1.2027; (e) Maharashtra Govt pays ₹ 22,000 lottery commission on 2.7.2026; (f) Turf club pays ₹ 5L horse race jackpot on 1.2.2027.</p>",
+    "solution_html": "<p><strong>(a)</strong> Employee can claim relief u/s 157 by furnishing <strong>Form 39 u/s 392(4)(a)(ii)</strong>.<br><strong>(b)</strong> Quiz prize ₹ 10L → <strong>TDS @ 30% u/s 393(3)[1] = ₹ 3,00,000</strong>.<br><strong>(c)</strong> Rent to Central Govt → <strong>No TDS</strong> (exempt u/s 393(5)).<br><strong>(d)</strong> Cameraman ₹ 80,000 → <strong>s. 392</strong> if employee; else <strong>10% u/s 393(1)[6(iii)] = ₹ 8,000</strong>.<br><strong>(e)</strong> Lottery commission ₹ 22,000 (&gt; ₹ 20,000) → <strong>TDS @ 2% u/s 393(3)[4] = ₹ 440</strong>.<br><strong>(f)</strong> Horse race jackpot ₹ 5L → <strong>TDS @ 30% u/s 393(3)[3] = ₹ 1,50,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch13_tyk13",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 13 (Deduction, Collection and Recovery of Tax) - Test Your Knowledge Q13",
+    "chapter_name": [
+      "TDS, TCS and Recovery of Tax",
+      "Property, Consignee & Salary TDS",
+      "Section 393(1)[3(i)]",
+      "Section 392"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>Compute TDS: (i) Resident Mr. X bought on 20.6.2026: Mumbai house from Mr. Y for ₹ 90L (SDV ₹ 95L), Kolkata urban plot from Mr. C for ₹ 49.50L (SDV ₹ 48L), and rural agricultural land from Mr. D for ₹ 60L (SDV ₹ 65L); (ii) Consignee ABC Packaging Ltd. retained ₹ 50,000 commission from XYZ Developers on 17.6.2026; (iii) Raj (age 35, AB Ltd.) earns ₹ 85,000 p.m. salary, opted out u/s 202(4), and declared self-occupied HP interest loss ₹ 1,95,000.</p>",
+    "solution_html": "<p><strong>(i) Immovable properties:</strong> Mumbai house → <strong>1% u/s 393(1)[3(i)] on SDV ₹ 95L = ₹ 95,000</strong>; Kolkata plot → <strong>Nil</strong> (both consideration &amp; SDV &lt; ₹ 50L); Rural agri land → <strong>Nil</strong> (excluded).</p>\n<p><strong>(ii) Retained commission (₹ 50,000):</strong> Per Circular 619/1991, retention by consignee is constructive payment → XYZ Developers must deduct <strong>2% u/s 393(1)[1(ii)] = ₹ 1,000</strong>.</p>\n<p><strong>(iii) Raj's salary TDS (old regime):</strong> Gross salary ₹ 10,20,000 − SD ₹ 50,000 u/s 19(1) − HP loss ₹ 1,95,000 = ₹ 7,75,000. Tax = ₹ 67,500 + 4% HEC ₹ 2,700 = <strong>₹ 70,200</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch14_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 14 (Income Tax Authorities) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Income Tax Authorities",
+      "Condonation of Delay by CBDT/PCCIT",
+      "Section 239(3)(b)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>ABC Ltd. tried to e-file its return for T.Y. 2026-27 on 31.10.2027, but due to network problems succeeded only at 1 a.m. on 1.11.2027. The return claimed carry forward of business loss of ₹ 3.10 crores. It recorded this in an e-mail on 1.11.2027 and requested the Principal CCIT (PCCIT) for condonation of delay. Discuss whether the PCCIT has the power to condone the delay and permit carry forward of loss.</p>",
+    "solution_html": "<p><strong>Section 239(3)(b)</strong> empowers the CBDT to authorise any income-tax authority to admit a claim for exemption, deduction, refund, or any other relief after the due date to avoid genuine hardship. A claim for carry forward of loss falls under \"any other relief\" (<em>Lodhi Property Company Ltd. (2010) 323 ITR 441 (Del.)</em>).</p>\n<p>Per <strong>CBDT Circular No. 11/2024 dated 1.10.2024</strong>, where the claim exceeds <strong>₹ 3 crores</strong> for any one tax year, the <strong>Principal CCIT</strong> is the competent authority. Since the 1-hour delay was due to genuine network issues, the PCCIT has the power to condone the delay and allow carry forward of ₹ 3.10 crores loss.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch14_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 14 (Income Tax Authorities) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Income Tax Authorities",
+      "Objection to A.O. Jurisdiction",
+      "Section 242(4)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Examine the correctness of the statement: \"The jurisdiction of an Assessing Officer cannot be objected to by the assessee.\"</p>",
+    "solution_html": "<p><strong>Statement is incorrect.</strong> Under <strong>section 242(4)</strong>, an assessee can object to an A.O.'s jurisdiction within the prescribed time limits:</p>\n<ul><li><strong>Where return filed u/s 263(1):</strong> Within 1 month from service of notice u/s 268(1) or 270(8), or before completion of assessment, whichever is earlier.</li><li><strong>Where no return filed:</strong> Within time allowed by notice u/s 268(1) or 280(2), or show-cause notice u/s 271(2), whichever is earlier.</li><li><strong>Where search/requisition u/s 247/248:</strong> Within 1 month from notice u/s 294(1)(a), or before completion of assessment, whichever is earlier.</li></ul>\n<p>If not satisfied, the A.O. must refer the matter to the specified authority (PDGIT/DGIT/PCCIT/CCIT/PCIT/CIT) before making the assessment.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch14_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 14 (Income Tax Authorities) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Income Tax Authorities",
+      "Discovery vs. Search & Seizure Powers",
+      "Section 246(2)",
+      "Section 247(1)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>The Director General of Income-tax, on receiving information that Mr. Mogambo possesses unaccounted cash of ₹ 150 lakhs, issued orders invoking section 246(2) for its seizure. Is the order valid? If not, what other power does he have to seize such cash?</p>",
+    "solution_html": "<p><strong>Order u/s 246(2) is invalid.</strong> Section 246(2)(b) only empowers inquiry/investigation using section 246(1) powers (discovery, inspection, enforcing attendance, production of books, issuing commissions); it <strong>does not confer power of seizure</strong> of cash or assets.</p>\n<p><strong>Proper power:</strong> Under <strong>section 247(1)(b) &amp; (vii)</strong>, the Director General can authorise a Joint/Assistant Director, Joint/Assistant Commissioner, or ITO to enter the premises and seize undisclosed assets (other than stock-in-trade).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch14_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 14 (Income Tax Authorities) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Income Tax Authorities",
+      "Authorisation of Search",
+      "Section 247(1)",
+      "Section 261"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>The premises of Ganesh were searched u/s 247 based on a warrant authorised and signed by the Joint Commissioner of Income-tax having jurisdiction over him. Ganesh challenged the search contending that section 247(1) does not empower a Joint Commissioner to authorise a search. Decide.</p>",
+    "solution_html": "<p>Under <strong>section 247(1) read with section 261(a) and 261(d)</strong>, a Joint Commissioner is a \"competent authority\" who can form reason to believe based on information in his possession.</p>\n<p>However, the power to authorise a search rests with the <strong>Approving Authority u/s 261(a)</strong> (PDGIT/DGIT/PCCIT/CCIT/PDIT/DIT/PCIT/CIT), who may authorise a Joint DIT/Joint CIT/ADIT/ACIT/ITO. A <strong>Joint Commissioner</strong> can issue a warrant of authorisation <strong>only if specifically empowered</strong> to do so by the Approving Authority.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch14_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 14 (Income Tax Authorities) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Income Tax Authorities",
+      "Credible Information for Search",
+      "Section 247(1)(b)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Examine whether mere intimation regarding possession of unexplained assets and income received from the Central Bureau of Investigation (CBI), a Government agency, can constitute \"information\" for initiating search action under section 247.</p>",
+    "solution_html": "<p>Under <strong>section 247(1)(b)</strong>, credible information leading to \"reason to believe\" (and not mere suspicion or unverified material) is a condition precedent for authorising a search.</p>\n<p>As held by the Supreme Court in <em>UOI v. Ajit Jain [2003] 260 ITR 80</em>, <strong>mere intimation by the CBI</strong> that money found in the assessee's possession was undisclosed, without something more, <strong>does not constitute \"information\"</strong> u/s 247 for issuing a search warrant, rendering such search and consequential assessment invalid.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch14_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 14 (Income Tax Authorities) - Test Your Knowledge Q6",
+    "chapter_name": [
+      "Income Tax Authorities",
+      "Release of Seized Cash",
+      "Section 250(2)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Cash of ₹ 95 lakhs was seized on 12.9.2026 in a search u/s 247. The assessee applied on 27.10.2026 to release the cash after explaining its sources, which the Department rejected as unsatisfactory. (i) Can the Department withhold the money? (ii) If yes, to what extent and up to what period?</p>",
+    "solution_html": "<p>Under <strong>section 250(2)</strong>, seized assets can be released (after recovering existing liabilities other than advance tax, with prior approval of PCCIT/CCIT/PCIT/CIT) within <strong>120 days</strong> from execution of the last authorisation only if: (a) the assessee applies within <strong>30 days</strong> from the end of the month of seizure, AND (b) the nature and source of acquisition are explained to the <strong>satisfaction of the A.O.</strong></p>\n<p>Here, although the application on 27.10.2026 was within 30 days from 30.9.2026, the explanation was <strong>not satisfactory</strong> to the Department. Hence, the Department <strong>can withhold the entire cash</strong> and need not release it until assessment/recovery proceedings conclude u/s 250.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch14_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 14 (Income Tax Authorities) - Test Your Knowledge Q7",
+    "chapter_name": [
+      "Income Tax Authorities",
+      "Seizure of Third-Party Papers & Presumptions",
+      "Section 251",
+      "Section 247(7) / Section 524(1)"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>During search u/s 247 of Ram Bharose Ltd. and its directors (concluded 9.8.2026) by JDIT Delhi, the following were seized: (i) Papers of unrelated Shri Krishna Ltd., Mumbai; (ii) Jewellery worth ₹ 5L from a director's bedroom claimed to belong to his married daughter; (iii) Unrecorded business transaction papers for 16.4.2021 to search date. Answer: (a) Action regarding papers of Shri Krishna Ltd.; (b) Acceptability of director's jewellery claim; (c) Presumption regarding unrecorded papers.</p>",
+    "solution_html": "<p><strong>(a) Third-party papers (Shri Krishna Ltd.):</strong> Under <strong>section 251(1)</strong>, the authorised officer shall hand over the seized papers to the jurisdictional A.O. of Shri Krishna Ltd., Mumbai within <strong>180 days</strong> from the date of initiation of search u/s 247.</p>\n<p><strong>(b) Jewellery claim:</strong> Not acceptable unless rebutted with satisfactory evidence, since u/s <strong>247(7) / 524(1)</strong> assets found in possession/control during search are presumed to belong to that person.</p>\n<p><strong>(c) Presumption for unrecorded papers u/s 247(7) / 524(1):</strong> Presumed that: (i) documents belong to Ram Bharose Ltd.; (ii) contents are true; (iii) signatures/handwriting are of the purported persons; and (iv) stamping/execution/attestation is duly done (unless rebutted).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch14_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 14 (Income Tax Authorities) - Test Your Knowledge Q8",
+    "chapter_name": [
+      "Income Tax Authorities",
+      "Application of Seized Assets",
+      "Section 250"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>In the course of a search on 25.3.2027, assets were seized. Examine the procedure laid down under section 250 of the Income-tax Act, 2025 to deal with such seized assets.</p>",
+    "solution_html": "<p>Under <strong>section 250</strong>, seized assets are dealt with as follows:</p>\n<ul><li><strong>Application towards liabilities:</strong> Applied towards existing liabilities (excluding advance tax) under IT Act 2025 / IT Act 1961 / Black Money Act 2015, and liabilities determined on block assessment (Chapter XVI Part B) or regular/reassessment for the search year (including interest/penalty).</li><li><strong>Release on satisfactory explanation:</strong> If nature &amp; source are explained to A.O.'s satisfaction, assets are released after recovering existing liabilities within <strong>120 days</strong> of last authorisation, with prior approval of PCCIT/CCIT/PCIT/CIT.</li><li><strong>Money vs. other assets:</strong> Seized money is adjusted directly against liabilities; if insufficient, other seized assets may be sold/applied.</li><li><strong>Surplus:</strong> Remaining assets/sale proceeds are forthwith released to the person from whose custody they were seized.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch15_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Illustration",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Updated Return & Additional Tax",
+      "Section 263(6)",
+      "Section 267(5)"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>Mr. X wants to furnish an updated return for T.Y. 2026-27, under which he is liable to pay ₹ 2,50,000 towards tax and ₹ 35,000 towards interest (after adjusting earlier payments). Examine whether he can furnish an updated return as on (i) 31.3.2029, (ii) 28.2.2031, (iii) 31.5.2031, and compute the additional income-tax payable. Would your answer in (ii) change if he received a notice u/s 280 for T.Y. 2026-27 on 23.7.2030?</p>",
+    "solution_html": "<p>An updated return u/s 263(6) for T.Y. 2026-27 can be furnished within <strong>48 months</strong> from the end of the financial year succeeding the tax year (i.e., up to <strong>31.3.2032</strong>). Thus, Mr. X can file in all three cases. Base tax + interest = ₹ 2,50,000 + ₹ 35,000 = <strong>₹ 2,85,000</strong>.</p>\n<ul><li><strong>(i) On 31.3.2029</strong> (within 12 months from end of FY 2027-28): Additional tax @ 25% = <strong>₹ 71,250</strong>.</li><li><strong>(ii) On 28.2.2031</strong> (24–36 months from end of FY 2027-28): Additional tax @ 60% = <strong>₹ 1,71,000</strong>.</li><li><strong>(iii) On 31.5.2031</strong> (36–48 months from end of FY 2027-28): Additional tax @ 70% = <strong>₹ 1,99,500</strong>.</li></ul>\n<p><strong>If notice u/s 280 received on 23.7.2030:</strong> Where updated return is furnished pursuant to a notice u/s 280 within the specified period, additional income-tax increases by a further <strong>10%</strong> u/s 267(5)(ii): ₹ 1,71,000 + ₹ 17,100 = <strong>₹ 1,88,100</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Non-Profit Organisation & Specified Violation",
+      "Section 270(13)",
+      "Section 286(3)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Teachwell Education is a registered non-profit organisation running educational institutions. During assessment u/s 270(10), the A.O. finds that the trust applied its income for purposes other than its objects and wants to pass an order denying exemption under Schedule VIII [Table: Sl. No. 17]. (a) Can the A.O. pass such order directly? (b) Can the A.O. get additional time limit for completing this assessment?</p>",
+    "solution_html": "<p><strong>(a) No.</strong> Under <strong>section 270(13)</strong>, where the A.O. is satisfied that a registered NPO committed a specified violation u/s 351(1) (such as applying income outside objects), he must send a <strong>reference to the PCIT/CIT</strong> to withdraw registration/approval and cannot pass the assessment order without giving effect to the PCIT/CIT's order u/s 351(2)(ii).</p>\n<p><strong>(b) Yes.</strong> Under <strong>section 286(3)</strong>, the period from the date of reference to PCIT/CIT until the date the order cancelling or refusing to cancel approval is received by the A.O. is <strong>excluded</strong> from the limitation period (and if remaining period after exclusion is less than 60 days, it is extended to <strong>60 days</strong>).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Mandatory Filing of Return",
+      "Section 263(1)"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>State with reasons whether return of income is required for T.Y. 2026-27: (i) Mr. X (resident, age 80, normal regime) has total income ₹ 2,85,000 after claiming ₹ 1,50,000 u/s 123, plus ₹ 80,000 LTCG exempt u/s 198 (what if he paid ₹ 1,05,000 electricity bills?); (ii) ABC, a partnership firm, has loss ₹ 10,000; (iii) An educational institution eligible under Sch. III Sl. 17 has HP income ₹ 6,60,000; (iv) Mr. Y (age 45, employee) has salary ₹ 5,90,000 and FD interest ₹ 10,000.</p>",
+    "solution_html": "<p><strong>(i) Mr. X: No</strong> — GTI before Chapter VIII deduction = ₹ 2,85,000 + ₹ 1,50,000 = ₹ 4,35,000, which is below the ₹ 5,00,000 basic exemption limit for age ≥ 80. <strong>Yes</strong> if electricity expenditure exceeds ₹ 1,00,000 (₹ 1,05,000) u/s 263.</p>\n<p><strong>(ii) ABC (firm): Yes</strong> — Under <strong>section 263(1)(b)</strong>, a partnership firm must mandatorily file its return regardless of income or loss.</p>\n<p><strong>(iii) Educational institution: Yes</strong> — Under <strong>section 263(1)(a)(iv)</strong>, total income before s. 11 (₹ 6,60,000) exceeds the basic exemption limit.</p>\n<p><strong>(iv) Mr. Y: Yes</strong> — Salary after standard deduction (₹ 5,90,000 − ₹ 75,000 = ₹ 5,15,000) + FD interest ₹ 10,000 = GTI ₹ 5,25,000 &gt; ₹ 4,00,000 basic exemption limit under default regime u/s 202.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Return in Response to Notice u/s 268(1) & Loss Carry Forward",
+      "Section 121",
+      "Section 263(1)(a)(viii)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>The Assessing Officer issued a notice u/s 268(1) on 24.2.2028 calling upon the assessee to file return for T.Y. 2026-27. In response, the assessee furnished a return of loss claiming carry forward of business loss and unabsorbed depreciation. Decide entitlement.</p>",
+    "solution_html": "<p>Under <strong>section 263(1)(a)(viii) read with section 121</strong>, business loss (s. 112(1)), speculation loss (s. 113(2)), capital loss (s. 111(1)), specified business loss (s. 114), and race-horse loss (s. 115(3)) cannot be carried forward unless the return is filed within the due date u/s 263(1).</p>\n<p>Since the return was filed belatedly in response to notice u/s 268(1), the assessee is <strong>not entitled to carry forward business loss</strong>. However, he <strong>is entitled to carry forward unabsorbed depreciation u/s 33(11)</strong> as s. 121 does not restrict unabsorbed depreciation.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Return Filing by Public Trust Hospital",
+      "Section 263(1)(a)(iii)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>State whether a public trust hospital having aggregate annual receipts of ₹ 505 lakhs and total income of ₹ 2,40,000 after making application of ₹ 502.6 lakhs under Chapter XVII-B is required to file a return of income for T.Y. 2026-27, and if so, state the due date.</p>",
+    "solution_html": "<p>Under <strong>section 263(1)(a)(iii)</strong>, a person (other than a company or firm) is mandatorily required to file a return if its total income <strong>without giving effect to Chapter XVII-B</strong> exceeds the maximum amount not chargeable to tax.</p>\n<p>Since income before Chapter XVII-B application exceeds the basic exemption limit, the public trust hospital is <strong>required to file its return</strong> for T.Y. 2026-27 on or before <strong>31st October, 2027</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Failure to Quote PAN",
+      "Section 262(1)(f)",
+      "Section 467(1)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>What will be the consequences on Mr. Raghav for not quoting his PAN with respect to a cash payment of ₹ 1,75,000 to Shruti Hotel Ltd. for a five-day stay for business purposes?</p>",
+    "solution_html": "<p>Under <strong>section 262(1)(f) read with Rule 159</strong>, quoting PAN is mandatory for cash payments exceeding <strong>₹ 1,00,000</strong> to a hotel.</p>\n<p>Failure to comply attracts a penalty of <strong>₹ 10,000 u/s 467(1)</strong> imposed by the A.O. (after giving an opportunity of being heard), unless Mr. Raghav proves reasonable cause for the failure.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q6",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Dispute Resolution Panel (DRP)",
+      "Section 275"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>In the context of the alternate dispute resolution mechanism under the Income-tax Act, 2025: (i) Explain \"Dispute Resolution Panel\" and \"eligible assessee\"; (ii) When can an assessee file objections; (iii) What evidence/enquiry is considered by the Panel?</p>",
+    "solution_html": "<p><strong>(i) Definitions:</strong> <strong>DRP</strong> means a collegium of three Principal Commissioners or Commissioners constituted by the CBDT. <strong>Eligible assessee</strong> means any person in whose case variation u/s 275(1) arises from a TPO order u/s 166(6), and any non-corporate non-resident or foreign company (excluding persons u/s 292(1)/295 and Chapter XVI-B search proceedings u/s 275(19)).</p>\n<p><strong>(ii) Filing objections:</strong> Within <strong>30 days</strong> of receipt of the draft assessment order, with both the DRP and the A.O.</p>\n<p><strong>(iii) Enquiry &amp; directions:</strong> Under <strong>section 275(5)–(8)</strong>, the DRP may consider objections and make/cause further enquiry before issuing written directions (confirming, reducing, or enhancing variations, but cannot set aside any proposed variation for further enquiry).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q7",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Best Judgment Assessment",
+      "Section 271",
+      "Section 276(3)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>State the situations in which the Assessing Officer has the power to make a best judgment assessment under section 271 of the Income-tax Act, 2025.</p>",
+    "solution_html": "<p>Under <strong>section 271</strong>, the A.O. shall make a best judgment assessment where a person:</p>\n<ul><li>Fails to file a return u/s 263(1) and has not filed a belated (s. 263(4)), revised (s. 263(5)), or updated return (s. 263(6));</li><li>Fails to comply with a notice u/s 268(1) or direction for special audit u/s 268(5); or</li><li>Having filed a return, fails to comply with a notice u/s 270(8).</li></ul>\n<p>Also, u/s <strong>276(3)</strong>, the A.O. may assess u/s 271 if unsatisfied about correctness/completeness of accounts, regular method of accounting u/s 276(1) is not followed, or ICDS u/s 276(2) are not followed. Faceless assessment u/s 273 applies.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q8",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Block Assessment & Block Period",
+      "Section 294(1)(a)",
+      "Section 301(a)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>A search u/s 247 was conducted on Mr. Sanskar on 5.7.2026 and the last authorisation was executed on 10.8.2026. Documents revealed expenditure of ₹ 5 crores incurred in May 2020 for his daughter's marriage. Can the A.O. issue a notice u/s 294 for T.Y. 2020-21?</p>",
+    "solution_html": "<p><strong>Yes.</strong> Since search was initiated in T.Y. 2026-27, block assessment under <strong>Chapter XVI-B</strong> applies. Under <strong>section 301(a)</strong>, the block period comprises the <strong>6 tax years preceding T.Y. 2026-27</strong> (i.e., T.Y. 2020-21 to 2025-26) plus 1.4.2026 to 10.8.2026.</p>\n<p>Since May 2020 falls in <strong>T.Y. 2020-21</strong> (within the block period), the A.O. can issue notice u/s <strong>294(1)(a)</strong> for the block period and assess the ₹ 5 crore undisclosed expenditure.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q9",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Processing of Return & Adjustments",
+      "Section 270(1)"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Examine whether the Assessing Officer has the power to make any adjustment to income disclosed by the assessee in the return of income while processing the return under section 270(1).</p>",
+    "solution_html": "<p>Under <strong>section 270(1)</strong>, the A.O./CPC can make only specified adjustments to returned income/loss:</p>\n<ul><li>Arithmetical errors or incorrect claims apparent from information in the return;</li><li>Prescribed inconsistencies with preceding tax year's return;</li><li>Disallowance of loss if the return for the year of loss was filed beyond s. 263(1) due date;</li><li>Disallowance of expenditure or increase in income indicated in audit report but omitted in return;</li><li>Disallowance of Chapter VIII-C deduction if return is filed beyond s. 263(1) due date.</li></ul>\n<p>No adjustment can be made without prior intimation (written/electronic) to the assessee and considering any response received within <strong>30 days</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q10",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Time Limit for Notice u/s 270(8) & Deemed Service",
+      "Section 270(9)",
+      "Section 523"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Tai Ltd. filed its return for T.Y. 2026-27 on 26.9.2027. A notice u/s 270(8) for scrutiny assessment was served on 3.7.2028, and the company responded to it. Examine whether service of notice is within time and whether the assessment order can be challenged.</p>",
+    "solution_html": "<p>Under <strong>section 270(9)</strong>, notice u/s 270(8) must be served within <strong>3 months from the end of the financial year</strong> in which the return was furnished (i.e., by <strong>30.6.2028</strong> for FY 2027-28). Service on 3.7.2028 is <strong>time-barred</strong>.</p>\n<p>However, u/s <strong>523(1)</strong>, since Tai Ltd. appeared/co-operated, notice is deemed validly served unless Tai Ltd. raised the objection of delayed service <strong>before completion of assessment u/s 523(2)</strong>. If raised before completion, it can challenge the assessment; otherwise it is precluded.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q11",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Fresh Claim Before A.O. & Revised Return",
+      "Section 263(5)",
+      "Section 263(6)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Discuss the correctness of the proposition: \"A fresh claim before the Assessing Officer can be made only by filing a revised return and not otherwise.\"</p>",
+    "solution_html": "<p><strong>The proposition is correct</strong> (subject to updated return rules u/s 263(6), which cannot be used to reduce tax liability or increase refund).</p>\n<p>In <em>Goetze (India) Ltd. v. CIT (2006) 284 ITR 323 (SC)</em>, the Supreme Court held that the A.O. cannot entertain a fresh claim for deduction otherwise than by way of a <strong>revised return u/s 263(5)</strong> (filed within 12 months from the end of the tax year or before assessment completion, whichever is earlier; subject to fee u/s 428(b) if filed after 9 months). However, this restriction does not limit appellate authorities.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q12",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Special Audit Opportunity of Being Heard",
+      "Section 268(5)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>The A.O. ordered special audit of accounts of PNF Ltd. u/s 268(5). The company challenges the order on the ground that no opportunity of being heard was provided prior to passing the order. Decide.</p>",
+    "solution_html": "<p>Under <strong>section 268(5)</strong>, the Assessing Officer shall not direct the assessee to get accounts audited unless the assessee has been given a <strong>reasonable opportunity of being heard</strong>.</p>\n<p>Therefore, the A.O.'s order is <strong>not valid</strong> and PNF Ltd.'s challenge is justified.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk13",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q13",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Coffee Business & Foreign Travel Return Filing",
+      "Section 263(1)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Smt. Kanti (age 49) derives ₹ 6,00,000 from growing, curing, roasting, and grinding of coffee in India after mixing chicory (her only income for T.Y. 2026-27). Is she required to file a return u/s 263(1)? Would your answer change if she incurred ₹ 2.20 lakhs on travel to the USA during T.Y. 2026-27?</p>",
+    "solution_html": "<p>Per <strong>CBDT Circular No. 10/2006</strong> and Rule 271, only <strong>40%</strong> of income from growing, curing, roasting and grinding of coffee (with or without chicory) is taxable business income = 40% of ₹ 6,00,000 = <strong>₹ 2,40,000</strong>. Since ₹ 2,40,000 is below the basic exemption limit (₹ 4,00,000 u/s 202 / ₹ 2,50,000 normal regime), she is <strong>not required</strong> to file a return.</p>\n<p><strong>If she incurred ₹ 2.20 lakhs on USA travel (&gt; ₹ 2 lakhs):</strong> Yes, she is <strong>mandatorily required</strong> to file a return u/s 263 before the due date even though taxable income is below the exemption limit.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk14",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q14",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Claim via Letter vs. Revised Return",
+      "Section 263(5)",
+      "Section 123"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Ram filed his return for T.Y. 2026-27 on 15.6.2027 under the normal provisions, omitting a deduction u/s 123. He later claimed it through a letter to the A.O., who completed the assessment without allowing the deduction. Is the A.O. justified?</p>",
+    "solution_html": "<p><strong>Yes, the A.O. is justified.</strong> Per the Supreme Court in <em>Goetze (India) Ltd. v. CIT (2006) 284 ITR 323</em>, the A.O. has no power to entertain a fresh claim made after filing the return otherwise than by way of a <strong>revised return u/s 263(5)</strong>. A mere letter is not valid.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk15",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q15",
+    "chapter_name": [
+      "Assessment Procedure",
+      "A.O. Duty to Allow Brought Forward Loss Set-Off",
+      "Section 112"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Examine the correctness of the statement: \"The Assessing Officer is bound to allow the set-off of brought forward losses under section 112 even if the assessee has not claimed the same in the return filed.\"</p>",
+    "solution_html": "<p><strong>The statement is correct.</strong> In <em>CIT v. Mahalakshmi Sugar Mills Co. Ltd. (1986) 160 ITR 920 (SC)</em> and <strong>CBDT Circular No. 14 (XL-35) of 1955</strong>, the A.O. is duty-bound to compute true total income and assist taxpayers in claiming statutory reliefs. Moreover, section 112 uses \"<strong>shall</strong>\", making set-off mandatory even if not claimed in the return (provided the loss was determined in an earlier return filed u/s 263(1)).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch15_tyk16",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 15 (Assessment Procedure) - Test Your Knowledge Q16",
+    "chapter_name": [
+      "Assessment Procedure",
+      "Tax Return Preparer Eligibility",
+      "Section 264(1)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>X, an individual, has got his books of account for the year ended 31.3.2027 audited u/s 63. His total income for T.Y. 2026-27 is ₹ 5,20,000. Can he furnish his return of income through a Tax Return Preparer?</p>",
+    "solution_html": "<p><strong>No.</strong> Under <strong>section 264(1)</strong>, only a \"specified class or classes of persons\" can furnish returns through a Tax Return Preparer. Companies and persons whose accounts are required to be audited u/s 63 (or any other law) are <strong>excluded</strong> from the definition of specified persons. Since X's accounts are audited u/s 63, he cannot file through a Tax Return Preparer.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Appeals and Revision",
+      "Additional Claim Before Appellate Authority",
+      "Section 356",
+      "Section 357"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>\"SVS Propcon\" did not make a claim of ₹ 20 lakhs in its return for T.Y. 2027-28 (which had been disallowed u/s 37 in T.Y. 2026-27). The A.O. did not consider the claim during assessment since no revised return was filed. Can the assessee now make this claim before the appellate authority?</p>",
+    "solution_html": "<p><strong>Yes.</strong> While the Supreme Court in <em>Goetze (India) Ltd. v. CIT (2006) 284 ITR 323</em> held that an Assessing Officer cannot entertain a fresh claim otherwise than by a revised return, this restriction does <strong>not</strong> apply to appellate authorities.</p>\n<p>As held in <em>CIT v. Pruthvi Brokers &amp; Shareholders (2012) 349 ITR 336 (Bom.)</em> and endorsed by the Supreme Court in <em>Wipro Finance Ltd. v. CIT (2022) 443 ITR 250</em>, appellate authorities have the discretion and jurisdiction to permit additional claims even without a revised return.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Appeals and Revision",
+      "ITAT Difference of Opinion & High Court Review Power",
+      "Section 364(5)",
+      "Section 365(9)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Examine the correctness of the following statements under the Income-tax Act, 2025: (i) An appeal before the Appellate Tribunal cannot be decided in the event of difference of opinion between the Judicial Member and the Accountant Member on a particular ground; (ii) A High Court does not have an inherent power to review an earlier order passed by it on merits.</p>",
+    "solution_html": "<p><strong>(i) Incorrect:</strong> Under <strong>section 364(5)</strong>, if members are equally divided, they state the point(s) of difference and the President refers the case to one or more other ITAT members. The point is decided by the majority of all members who heard the case (including those who first heard it).</p>\n<p><strong>(ii) Incorrect:</strong> In <em>CIT v. Meghalaya Steels Ltd. (2015) 377 ITR 112 (SC)</em>, the Supreme Court held that High Courts are courts of record under Article 215 and have inherent plenary power of review to prevent miscarriage of justice or correct grave errors. Section 365(9) does not curtail this inherent jurisdiction.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Appeals and Revision",
+      "New Ground Before ITAT",
+      "Section 364"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Does the Appellate Tribunal have the power to allow the assessee to urge any ground of appeal which was not raised by him before the Commissioner (Appeals)?</p>",
+    "solution_html": "<p><strong>Yes.</strong> The Appellate Tribunal is not confined only to issues arising out of the CIT(A)'s order and has the power to entertain a question of law/ground raised for the first time, provided the <strong>relevant facts are already on record</strong> (<em>National Thermal Power Company Ltd. v. CIT (1998) 229 ITR 383 (SC)</em>).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Appeals and Revision",
+      "CBDT Monetary Limits for Departmental Appeals",
+      "Section 373"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>The Department did not file an ITAT appeal against a CIT(A) order in Alpi's case for T.Y. 2026-27 because the tax effect was below the CBDT monetary limit. In T.Y. 2027-28, a similar issue arose in the assessments of Alpi and her sister Palki, decided against the Department by CIT(A). Can the Department appeal to ITAT for T.Y. 2027-28 against both Alpi and Palki?</p>",
+    "solution_html": "<p><strong>Yes.</strong> Under <strong>section 373(2)</strong>, non-filing of an appeal due to CBDT monetary limit instructions u/s 373(1) does <strong>not preclude</strong> the income-tax authority from filing an appeal on the same issue for the <strong>same assessee in any other tax year</strong> or for <strong>any other assessee</strong> in the same or any other tax year. The assessee cannot contend that the Department acquiesced in the decision.</p>\n<p>Hence, the Department can validly appeal to the ITAT for T.Y. 2027-28 in both Alpi's and Palki's cases.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Appeals and Revision",
+      "ITAT Stay of Demand & Automatic Vacation",
+      "Section 364(11)"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>ITAT granted stay to XYZ Ltd. on 1.1.2027 for 180 days on deposit of 20% tax, and later extended it up to 31.12.2027. The bench functioned intermittently till 1.2.2028 so the appeal remained pending. On 5.1.2028, the A.O. attached XYZ Ltd.'s bank account and recovered ₹ 15 lakhs against ₹ 25 lakhs arrear demand, claiming stay stood automatically vacated after 31.12.2027. Examine the correctness of the A.O.'s action.</p>",
+    "solution_html": "<p><strong>The A.O.'s contention and recovery are incorrect.</strong> Under <strong>section 364(11)</strong>, stay can be granted up to 180 days (on 20% deposit/security) and extended up to an aggregate of <strong>365 days</strong> if delay is not attributable to the assessee.</p>\n<p>As held by the Supreme Court in <em>DCIT v. Pepsi Foods Ltd. (2021) 433 ITR 295</em>, automatic vacation of stay after 365 days applies <strong>only where delay in disposing of the appeal is attributable to the assessee</strong>. Since the delay here was due to intermittent functioning of the ITAT bench (not attributable to XYZ Ltd.), the stay did not stand vacated on 31.12.2027 and the recovery of ₹ 15 lakhs on 5.1.2028 is invalid.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q6",
+    "chapter_name": [
+      "Appeals and Revision",
+      "Revision Application by Assessee",
+      "Section 378(5)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>An assessee served with an assessment order u/s 270(10) on 1.11.2028 filed a revision application u/s 378 before the CIT on 11.11.2028. The CIT refused to entertain it as premature. Advise the assessee.</p>",
+    "solution_html": "<p><strong>The CIT's rejection is legally correct.</strong> Under <strong>section 378(5)</strong>, the Competent Authority cannot revise an order where an appeal lies to JCIT(A)/CIT(A)/ITAT and the <strong>time limit for filing such appeal has not expired</strong> and the assessee has <strong>not waived the right of appeal</strong>.</p>\n<p>Since the assessment order was served on 1.11.2028, the 30-day appeal window ran up to 1.12.2028. As on 11.11.2028, the appeal period had not expired nor had the assessee waived the right of appeal, making the revision application non-maintainable u/s 378(5).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q7",
+    "chapter_name": [
+      "Appeals and Revision",
+      "Revision u/s 377 & Additional Evidence u/r 192",
+      "Section 377(2)(b)",
+      "Rule 192"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>(a) CIT issued a notice u/s 377 to revise an assessment order u/s 270(10). During pendency, based on material gathered in a subsequent survey u/s 253, CIT issued a second notice on entirely different grounds. Is the second notice justified? (b) State the circumstances when an appellant can produce additional evidence before JCIT(A)/CIT(A).</p>",
+    "solution_html": "<p><strong>(a) Second notice u/s 377 is not justified:</strong> Under <strong>section 377(2)(b)</strong>, \"record\" includes all records available at the time of examination by the Competent Authority. Here, examination preceded the first notice; unrelated material gathered in a subsequent survey u/s 253 was not part of the record at the time of examination and cannot justify a fresh notice on different grounds.</p>\n<p><strong>(b) Additional evidence before JCIT(A)/CIT(A) (Rule 192):</strong> Permitted only if: (i) A.O. refused to admit evidence which ought to have been admitted; (ii) appellant was prevented by sufficient cause from producing evidence called for by A.O.; (iii) appellant was prevented by sufficient cause from producing relevant evidence; or (iv) A.O. passed order without sufficient opportunity. Reasons must be recorded in writing (Rule 192(2)) and A.O. must be given opportunity to examine/rebut (Rule 192(3)).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q8",
+    "chapter_name": [
+      "Appeals and Revision",
+      "Plenary Powers of JCIT(A)/CIT(A)",
+      "Section 359"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Examine the correctness of the proposition: \"The powers of the Joint Commissioner (Appeals) or the Commissioner (Appeals) to enhance the assessment are plenary and quite wide.\"</p>",
+    "solution_html": "<p><strong>The proposition is correct.</strong> As held by the Supreme Court in <em>CIT v. McMillan &amp; Co. (1958) 33 ITR 182</em>, <em>CIT v. Kanpur Coal Syndicate (1964) 53 ITR 225</em>, and <em>Jute Corporation of India Ltd. v. CIT (1991) 187 ITR 688</em>, the first appellate authority's powers are <strong>co-terminus with those of the Assessing Officer</strong>.</p>\n<p>He can travel over the entire assessment order, do what the A.O. could do or failed to do, and direct additions in respect of items not even considered by the A.O. (<em>CIT v. Kashi Nath Chandiwala (2006) 280 ITR 318 (All.)</em>).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q9",
+    "chapter_name": [
+      "Appeals and Revision",
+      "Rectification Power of ITAT",
+      "Section 363(2)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>\"At the time of hearing a rectification application, the Appellate Tribunal can re-appreciate the evidence produced during the proceedings of the appeal hearing.\" Examine.</p>",
+    "solution_html": "<p><strong>The statement is incorrect.</strong> Under <strong>section 363(2)</strong>, ITAT can amend its order within <strong>6 months</strong> from the end of the month of the order solely to rectify a <strong>mistake apparent from the record</strong> (requiring no elaborate inquiry or arguments).</p>\n<p>Re-appreciation of evidence or re-adjudication of the issue afresh under the guise of rectification is <strong>not permitted</strong> (<em>CIT v. Vardhman Spinning (1997) 226 ITR 296 (P&amp;H)</em>; <em>CIT v. Ballabh Prasad Agarwalla (1998) 233 ITR 354 (Cal.)</em>).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q10",
+    "chapter_name": [
+      "Appeals and Revision",
+      "High Court Appeal & Findings of Fact",
+      "Section 365"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>\"The High Court cannot interfere with the factual finding recorded by the lower authorities and the Tribunal without any valid reasons.\" Examine.</p>",
+    "solution_html": "<p><strong>The statement is correct.</strong> Under <strong>section 365</strong>, an appeal to the High Court lies only on a <strong>substantial question of law</strong>, as the Appellate Tribunal is the final fact-finding authority.</p>\n<p>As held in <em>CIT v. P. Mohanakala (2007) 291 ITR 278 (SC)</em> and <em>M. Janardhana Rao v. JCIT (2005) 273 ITR 50 (SC)</em>, the High Court cannot disturb findings of fact unless they are without evidence/material, contrary to evidence, perverse, or lack nexus with primary facts.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q11",
+    "chapter_name": [
+      "Appeals and Revision",
+      "Appellate & Revisionary Remedies and Time Limits",
+      "Section 356 / 357 / 362 / 365 / 378"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>State the available remedial recourse and time limit against orders passed: (i) u/s 270(10) by the A.O.; (ii) u/s 377 by the CIT; (iii) u/s 465 by the Director General; (iv) u/s 363 by the Appellate Tribunal.</p>",
+    "solution_html": "<ul><li><strong>(i) Order u/s 270(10) by A.O.:</strong> Appeal to JCIT(A) u/s 356 or CIT(A) u/s 357 within <strong>30 days</strong> of service of notice of demand; OR (if not appealing) revision petition to PCIT/CIT u/s 378 within <strong>1 year</strong> from communication/knowledge of order.</li><li><strong>(ii) Order u/s 377 by CIT:</strong> Appeal to ITAT u/s 362(1)(b) within <strong>2 months</strong> from end of the month in which order is communicated.</li><li><strong>(iii) Order u/s 465 by DG:</strong> Appeal to ITAT u/s 362(1)(c) within <strong>2 months</strong> from end of the month in which order is communicated.</li><li><strong>(iv) Order u/s 363 by ITAT:</strong> Appeal to High Court u/s 365 within <strong>120 days</strong> from receipt of ITAT order, only if a substantial question of law arises.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch16_tyk12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 16 (Appeals and Revision) - Test Your Knowledge Q12",
+    "chapter_name": [
+      "Appeals and Revision",
+      "Memorandum of Cross-Objections Before ITAT",
+      "Section 362(4)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Who can file a memorandum of cross-objections before the Appellate Tribunal? What is the time limit and the fee for filing it?</p>",
+    "solution_html": "<p>Under <strong>section 362(4)</strong>, the <strong>respondent</strong> (assessee or Assessing Officer) in any appeal filed before the ITAT can file a memorandum of cross-objections against any order of JCIT(A)/CIT(A), as an independent right in addition to the right of appeal.</p>\n<p><strong>Time limit:</strong> Within <strong>30 days</strong> of receipt of notice of appeal (condonable for sufficient cause). <strong>Fee:</strong> <strong>No fee</strong> is payable for filing a memorandum of cross-objections.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch17_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 17 (Dispute Resolution) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Dispute Resolution",
+      "Dispute Resolution Committee (DRC)",
+      "Section 379"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>What is the need for constitution of the Dispute Resolution Committee (DRC)? Can an assessee make an application before DRC against an order based on information received under an agreement referred to in section 159?</p>",
+    "solution_html": "<p><strong>Need for DRC:</strong> To provide <strong>early tax certainty to small and medium taxpayers</strong>, one or more Dispute Resolution Committees (DRCs) are constituted.</p>\n<p><strong>Order based on section 159 information:</strong> <strong>No.</strong> A \"specified order\" eligible for DRC excludes any order based on information received under an agreement referred to in section 159(1) or (2) (DTAA/TIEA). Hence, the assessee cannot approach DRC against such order.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch17_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 17 (Dispute Resolution) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Dispute Resolution",
+      "DRC Eligibility & Specified Conditions",
+      "Section 379"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Can an assessee opt for dispute resolution before the Dispute Resolution Committee (DRC) if prosecution for any offence punishable under the Bharatiya Nyaya Sanhita, 2023 has been instituted against him and he has been convicted in respect of the same?</p>",
+    "solution_html": "<p><strong>No.</strong> To opt for dispute resolution before DRC, the assessee must fulfil all \"specified conditions\", which require that the person must <strong>not</strong> be one against whom prosecution for any offence punishable under the <strong>Bharatiya Nyaya Sanhita, 2023</strong> has been instituted and who has been convicted of any offence thereunder.</p>\n<p>Therefore, such convicted person cannot opt for dispute resolution before DRC.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch17_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 17 (Dispute Resolution) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Dispute Resolution",
+      "DRC Application, Time Limit & Appeal",
+      "Section 379"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>Mr. Vijay filed his return for T.Y. 2026-27 declaring ₹ 28,00,000 and received an assessment order u/s 270(10) on 26.11.2028 enhancing income by ₹ 5,00,000. No detention order or prosecution exists against him, though penalty u/s 450 (for s. 185 non-compliance) was levied. (i) Can he apply to DRC, within what time limit, and can he appeal against DRC's order? (ii) Would your answer differ if the order is based on DTAA information u/s 159(1)/(2)?</p>",
+    "solution_html": "<p><strong>(i) Eligibility, time limit &amp; appeal:</strong> <strong>Yes</strong>, Mr. Vijay can apply to DRC because: (a) returned income (₹ 28L) ≤ ₹ 50 lakhs; (b) aggregate variation (₹ 5L) ≤ ₹ 10 lakhs; (c) order is not based on search/requisition/survey/DTAA; and (d) no detention order or prosecution exists (levy of penalty u/s 450 does not disqualify him). Time limit: within <strong>1 month</strong> from receipt of order (on or before <strong>25.12.2028</strong>). Once DRC passes a modified order, <strong>no appeal or revision</strong> lies against it.</p>\n<p><strong>(ii) If based on DTAA information u/s 159(1)/(2):</strong> <strong>Yes, answer differs</strong> — he is <strong>not eligible</strong> to apply to DRC since it is excluded from \"specified order\".</p>"
+  },
+  {
+    "question_id": "dt_may27_ch18_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 18 (Miscellaneous Provisions) - Illustration",
+    "chapter_name": [
+      "Miscellaneous Provisions",
+      "Statement of Financial Transaction (SFT) Delay",
+      "Section 508(1)",
+      "Section 508(7)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>A private bank did not file its Statement of Financial Transaction (SFT) or reportable account for F.Y. 2026-27 (due 31.5.2027). A notice was issued by the prescribed authority on 1.10.2027 requiring filing by 31.10.2027. The bank filed it on 15.11.2027. Compute the fee and/or penalty leviable.</p>",
+    "solution_html": "<ul><li><strong>Non-compliance u/s 508(1)</strong> (1.6.2027 to 31.10.2027 = 153 days): Fee @ ₹ 200 per day = 153 × ₹ 200 = <strong>₹ 30,600</strong>.</li><li><strong>Non-compliance u/s 508(7)</strong> (1.11.2027 to 15.11.2027 = 15 days): Penalty @ ₹ 1,000 per day = 15 × ₹ 1,000 = <strong>₹ 15,000</strong>.</li><li><strong>Total fee &amp; penalty:</strong> ₹ 30,600 + ₹ 15,000 = <strong>₹ 45,600</strong>.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch18_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 18 (Miscellaneous Provisions) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Miscellaneous Provisions",
+      "Cash Acceptance & Repayment of Deposits",
+      "Section 185",
+      "Section 188"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>Fearless General Finance &amp; Investment Ltd. (RNBC) recorded: (i) Mr. A deposited ₹ 15,000 on 1.5.2026 by bearer cheque and ₹ 15,000 on 30.6.2026 in cash for 48-month certificates; (ii) Mr. A withdrew prematurely ₹ 16,500 by bearer cheque on 23.3.2027 against the first certificate and ₹ 15,500 in cash on 25.3.2027 against the second. Discuss violations, penalties, and whether joint holding with Mrs. A affects repayment.</p>",
+    "solution_html": "<p><strong>(i) Acceptance of deposits (s. 185):</strong> First deposit of ₹ 15,000 on 1.5.2026 does not exceed ₹ 20,000 → no violation. Second cash deposit of ₹ 15,000 on 30.6.2026 takes the aggregate outstanding deposit to <strong>₹ 30,000</strong> (&gt; ₹ 20,000) → violation of <strong>s. 185</strong>, attracting penalty u/s <strong>450</strong> equal to the deposit taken.</p>\n<p><strong>(ii) Repayment of deposits (s. 188):</strong> First repayment of ₹ 16,500 by bearer cheque on 23.3.2027 violates <strong>s. 188</strong> because aggregate deposits with interest held on that date exceed ₹ 20,000 → penalty u/s <strong>453</strong> equal to the deposit repaid (joint holding with Mrs. A makes no difference). Second repayment of ₹ 15,500 on 25.3.2027 does not violate s. 188 as neither the repayment nor aggregate deposits held exceed ₹ 20,000.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch18_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 18 (Miscellaneous Provisions) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Miscellaneous Provisions",
+      "Authorised Representative",
+      "Section 515"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Who can be treated as an \"authorised representative\" of the assessee to attend proceedings before Income-tax Authorities under section 515? Mention any five such persons.</p>",
+    "solution_html": "<p>Under <strong>section 515</strong>, an authorised representative is a person authorised in writing by the assessee to appear on his behalf, including:</p>\n<ul><li>A relative or regular employee of the assessee;</li><li>An officer of a Scheduled Bank in which the assessee maintains a current account or has regular dealings;</li><li>A legal practitioner entitled to practise in any civil court in India;</li><li>A Chartered Accountant holding a valid certificate of practice;</li><li>Any person who has passed an accountancy examination recognised by the CBDT.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch18_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 18 (Miscellaneous Provisions) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Miscellaneous Provisions",
+      "Clerical Mistake in Assessment Order",
+      "Section 522"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>An assessment order u/s 270 for T.Y. 2026-27 mistakenly typed the tax year as \"T.Y. 2025-26\". The assessee claimed it was invalid, which CIT(A) rejected as a clerical error. Discuss the correctness of CIT(A)'s order.</p>",
+    "solution_html": "<p><strong>CIT(A)'s order is valid.</strong> Under <strong>section 522</strong>, no return, assessment, notice, or summons shall be invalid merely by reason of any mistake, defect, or omission if it is in substance and effect in conformity with the intent and purpose of the Act. A typographical/clerical error in mentioning the tax year does not invalidate an otherwise valid assessment.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch18_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 18 (Miscellaneous Provisions) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Miscellaneous Provisions",
+      "Service of Notice",
+      "Section 501"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>(i) What are the prescribed modes of service of notice u/s 501? (ii) On whom should notice be addressed and served where the assessee is (a) a dissolved firm, and (b) a partitioned HUF?</p>",
+    "solution_html": "<p><strong>(i) Modes of service u/s 501:</strong> (1) By post or CBDT-approved courier; (2) Manner provided in CPC, 1908 for summons; (3) Electronic record under Chapter IV of IT Act, 2000; or (4) Other prescribed electronic/transmission modes.</p>\n<p><strong>(ii) Service in special cases:</strong> (a) <strong>Dissolved firm:</strong> Any person who was a partner (not being a minor) immediately before dissolution; (b) <strong>Partitioned HUF:</strong> Last Manager of the HUF, or if dead, all adult members of the erstwhile HUF.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch18_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 18 (Miscellaneous Provisions) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Miscellaneous Provisions",
+      "Provisional Attachment of Property",
+      "Section 500"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Explain the circumstances under which the A.O. can resort to provisional attachment of property u/s 500, the duration/extension of such attachment, and when the A.O. must revoke it.</p>",
+    "solution_html": "<p><strong>Circumstances u/s 500:</strong> During pendency of assessment/reassessment proceedings or penalty proceedings u/s 444 (false entry in books) where likely penalty &gt; ₹ 2 crores, if necessary to protect Revenue's interest, the A.O. may provisionally attach property in writing with prior approval of PCCIT/CCIT/PCIT/CIT/PDGIT/DGIT/PDIT/DIT.</p>\n<p><strong>Duration:</strong> Valid for <strong>6 months</strong> from the order date; extendable for recorded reasons, but total extension cannot exceed <strong>2 years or 60 days after assessment/reassessment order</strong>, whichever is later.</p>\n<p><strong>Revocation:</strong> The A.O. shall revoke provisional attachment in writing if the assessee furnishes a <strong>scheduled bank guarantee</strong> for not less than the FMV of the attached property (or sufficient to protect Revenue's interest).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch18_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 18 (Miscellaneous Provisions) - Test Your Knowledge Q6",
+    "chapter_name": [
+      "Miscellaneous Provisions",
+      "Attachment of Stock Exchange Membership Card",
+      "Section 500"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Mr. Biswas, a stock broker, defaulted in tax payments and the A.O. attached his Stock Exchange membership card u/s 500. Mr. Biswas contends it is non-transferable and not his personal asset. Discuss the validity of attachment.</p>",
+    "solution_html": "<p><strong>The attachment is invalid.</strong> As held by the Supreme Court in <em>Stock Exchange, Ahmedabad v. ACIT (2001) 248 ITR 209</em>, a Stock Exchange membership right is merely a <strong>personal privilege</strong>, non-transferable and incapable of alienation except subject to exchange rules, with nomination vesting in the exchange upon default.</p>\n<p>Since the membership card is not the property of the assessee, it cannot be attached u/s 500.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch18_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 18 (Miscellaneous Provisions) - Test Your Knowledge Q7",
+    "chapter_name": [
+      "Miscellaneous Provisions",
+      "Penalty u/s 450 on Disbelieved Cash Loan",
+      "Section 185",
+      "Section 450"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>An assessee credited ₹ 50,000 in cash in Madan's account as a loan. The A.O. disbelieved the loan, taxed ₹ 50,000 as undisclosed income, and also levied a penalty of ₹ 60,000 u/s 450 for contravening section 185. Examine the correctness of the penalty levy.</p>",
+    "solution_html": "<p><strong>The levy of ₹ 60,000 penalty is incorrect on two counts:</strong></p>\n<ol><li>Penalty u/s 450 cannot exceed the loan taken (maximum ₹ 50,000, not ₹ 60,000).</li><li>As held in <em>Diwan Enterprises v. CIT (2000) 246 ITR 571 (Del.)</em>, the A.O. cannot simultaneously treat ₹ 50,000 as undisclosed income and as a loan for s. 185/450. Once treated as undisclosed income, it ceases to be a loan, removing the foundation for penalty u/s 450.</li></ol>"
+  },
+  {
+    "question_id": "dt_may27_ch19_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Illustration 1",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Penalty for Under-Reporting of Income (Firm)",
+      "Section 439"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>M/s. XYZ, a firm liable to tax @ 30%, has the following particulars for T.Y. 2026-27: (1) Returned income u/s 263(1): ₹ 50,00,000; (2) Determined u/s 270(1): ₹ 60,00,000; (3) Assessed u/s 270(10): ₹ 75,00,000; (4) Reassessed u/s 279: ₹ 95,00,000. Can penalty be levied u/s 439? If yes, compute the penalty (assuming no s. 439(8) exclusions and no misreporting).</p>",
+    "solution_html": "<p><strong>Yes, penalty u/s 439 is leviable</strong> on both assessment and reassessment:</p>\n<ul><li><strong>Assessment u/s 270(10):</strong> Under-reported income = ₹ 75L − ₹ 60L = ₹ 15,00,000. Tax on ₹ 75L (30% + 4% HEC = ₹ 23,40,000) − Tax on ₹ 60L (₹ 18,72,000) = ₹ 4,68,000. Penalty @ 50% = <strong>₹ 2,34,000</strong>.</li><li><strong>Reassessment u/s 279:</strong> Under-reported income = ₹ 95L − ₹ 75L = ₹ 20,00,000. Tax on ₹ 95L (₹ 29,64,000) − Tax on ₹ 75L (₹ 23,40,000) = ₹ 6,24,000. Penalty @ 50% = <strong>₹ 3,12,000</strong>.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch19_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Illustration 2",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Penalty for Under-Reporting (Non-Filer)",
+      "Section 439"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Mr. Ram, a resident individual aged 55 years, did not furnish his return of income for T.Y. 2026-27. His total income assessed u/s 271 is ₹ 14,00,000. Compute penalty u/s 439 (assuming no misreporting).</p>",
+    "solution_html": "<p>Mr. Ram is deemed to have under-reported his entire assessed income of <strong>₹ 14,00,000</strong> as no return was filed. Since he did not opt out of default regime u/s 202 with a return, tax u/s 202 applies:</p>\n<p>Up to ₹ 4L: Nil; ₹ 4L–8L @ 5%: ₹ 20,000; ₹ 8L–12L @ 10%: ₹ 40,000; ₹ 12L–14L @ 15%: ₹ 30,000 → Tax = ₹ 90,000 + 4% HEC ₹ 3,600 = ₹ 93,600.</p>\n<p><strong>Penalty u/s 439 @ 50%</strong> = 50% × ₹ 93,600 = <strong>₹ 46,800</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch19_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Illustration 3",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Penalty for Under-Reporting (Loss Reduction/Conversion)",
+      "Section 439"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>ABC Ltd. (domestic company liable to tax @ 25%) has the following particulars for T.Y. 2026-27: (1) Returned loss u/s 263(1): (₹ 15,00,000); (2) Determined u/s 270(1): (₹ 8,00,000); (3) Assessed u/s 270(10): (₹ 5,00,000); (4) Reassessed u/s 279: ₹ 4,00,000. Compute penalty u/s 439.</p>",
+    "solution_html": "<p><strong>Penalty u/s 439 is leviable</strong> since assessment reduced the loss and reassessment converted loss into income:</p>\n<ul><li><strong>Assessment u/s 270(10):</strong> Under-reported income = (−₹ 5L) − (−₹ 8L) = ₹ 3,00,000. Tax @ 25% + 4% HEC = ₹ 78,000. Penalty @ 50% = <strong>₹ 39,000</strong>.</li><li><strong>Reassessment u/s 279:</strong> Under-reported income = ₹ 4L − (−₹ 5L) = ₹ 9,00,000. Tax @ 25% + 4% HEC = ₹ 2,34,000. Penalty @ 50% = <strong>₹ 1,17,000</strong>.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch19_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Fees & Penalties for Audit/Report/Direction Defaults",
+      "Section 428",
+      "Section 465(1)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>State the quantum of fee/penalty leviable for: (i) Failure to get books audited u/s 63 within prescribed time; (ii) Failure to comply with a direction u/s 268(5); (iii) Failure to furnish accountant's report u/s 172.</p>",
+    "solution_html": "<ul><li><strong>(i) Tax audit failure u/s 63:</strong> Fee u/s <strong>428(c)</strong> = <strong>₹ 75,000</strong> for delay up to 1 month; <strong>₹ 1,50,000</strong> for delay thereafter.</li><li><strong>(ii) Non-compliance with s. 268(5) direction:</strong> Penalty u/s <strong>465(1)</strong> = <strong>₹ 10,000</strong>.</li><li><strong>(iii) Transfer pricing report failure u/s 172:</strong> Fee u/s <strong>428(d)</strong> = <strong>₹ 50,000</strong> for delay up to 1 month; <strong>₹ 1,00,000</strong> thereafter.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch19_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Waiver/Reduction of Penalty by PCIT/CIT",
+      "Section 469(5)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>State the conditions to be satisfied by an assessee for waiver/reduction of penalty u/s 469(5). Can the PCIT/CIT refuse relief when all conditions are complied with?</p>",
+    "solution_html": "<p><strong>Conditions u/s 469(5):</strong> (i) Payment of penalty would cause <strong>genuine hardship</strong> (existing both at application and order dates per Circular 784); and (ii) Assessee <strong>co-operated</strong> in assessment/recovery proceedings. (If penalty &gt; ₹ 1L, prior approval of PCCIT/CCIT/PDGIT/DGIT is needed u/s 469(6); order to be passed within 12 months from end of application month).</p>\n<p><strong>Refusal:</strong> Per <em>K.S.N. Murthy v. Chairman, CBDT (2001) 252 ITR 269 (AP)</em>, once statutory conditions are satisfied, PCIT/CIT <strong>cannot arbitrarily refuse</strong> to exercise discretion; satisfaction must be objective.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch19_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Penalty for TDS Failure & Non-Furnishing Info",
+      "Section 448",
+      "Section 465(2)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Examine penalty liability: (i) Raman &amp; Associates made payments exceeding limits to labour contractors without deducting TDS u/s 393(1)[Table 6(i)]; (ii) Hotels and Hotels failed to furnish tourist bill details (&gt; ₹ 10,000) sought by ADIT with PDIT's prior approval.</p>",
+    "solution_html": "<p><strong>(i) Failure to deduct TDS:</strong> Liable to penalty u/s <strong>448</strong> equal to the <strong>amount of tax failed to be deducted</strong> (in addition to 30% expenditure disallowance u/s 35(b)(i)).</p>\n<p><strong>(ii) Failure to furnish information u/s 252(1)(a):</strong> Liable to penalty u/s <strong>465(2)</strong> of <strong>₹ 500 per day</strong> during which the failure continues.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch19_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Transfer Pricing Documentation Penalty",
+      "Section 457"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Fox Limited failed to furnish information and documents sought by the Transfer Pricing Officer (TPO). Can the TPO levy penalty for such failure, and what is the quantum of penalty?</p>",
+    "solution_html": "<p><strong>Yes.</strong> Under <strong>section 457</strong>, if a person fails to furnish information/documents required u/s 171(2) sought by the TPO, the <strong>TPO</strong> (as well as A.O. or CIT(A)) is competent to levy penalty.</p>\n<p><strong>Quantum:</strong> <strong>2% of the value</strong> of each international transaction or specified domestic transaction for each such failure.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch19_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Penalty u/s 439 for Firm & Company",
+      "Section 439"
+    ],
+    "placement": 5,
+    "marks": 8,
+    "question_html": "<p>Compute penalty u/s 439 for T.Y. 2026-27 (assuming no s. 439(8) exclusions and no misreporting):<br><strong>M/s. Alpha (resident firm):</strong> Return u/s 263(1): ₹ 35L; u/s 270(1): ₹ 45L; u/s 270(10): ₹ 62L; u/s 279: ₹ 81L.<br><strong>Beta Ltd. (trading company; T.Y. 2024-25 turnover ₹ 401 cr; no s. 200 option):</strong> Return: (₹ 12L); u/s 270(1): (₹ 6L); u/s 270(10): (₹ 2L); u/s 279: ₹ 6L.</p>",
+    "solution_html": "<p><strong>M/s. Alpha (30% + 4% HEC):</strong><br>• Assessment u/s 270(10): Under-reported = ₹ 62L − ₹ 45L = ₹ 17L. Tax on ₹ 62L (₹ 19,34,400) − Tax on ₹ 45L (₹ 14,04,000) = ₹ 5,30,400 → Penalty @ 50% = <strong>₹ 2,65,200</strong>.<br>• Reassessment u/s 279: Under-reported = ₹ 81L − ₹ 62L = ₹ 19L. Tax on ₹ 81L (₹ 25,27,200) − Tax on ₹ 62L (₹ 19,34,400) = ₹ 5,92,800 → Penalty @ 50% = <strong>₹ 2,96,400</strong>.</p>\n<p><strong>Beta Ltd. (30% + 4% HEC, as T.Y. 2024-25 turnover &gt; ₹ 400 cr):</strong><br>• Assessment u/s 270(10): Under-reported = (−₹ 2L) − (−₹ 6L) = ₹ 4L. Tax = ₹ 1,24,800 → Penalty @ 50% = <strong>₹ 62,400</strong>.<br>• Reassessment u/s 279: Under-reported = ₹ 6L − (−₹ 2L) = ₹ 8L. Tax = ₹ 2,49,600 → Penalty @ 50% = <strong>₹ 1,24,800</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch19_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Test Your Knowledge Q6",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Prosecution Provisions & Punishments",
+      "Section 474",
+      "Section 477",
+      "Section 481"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>Can prosecution be launched for the following defaults, and if yes, state the section and punishment? (i) Restraining an authorised officer u/s 247(1)(ii) from inspecting electronic records and books; (ii) Deliberate failure to comply with s. 268(5) special audit direction; (iii) Deliberate failure to deposit TCS u/s 397(3)(a).</p>",
+    "solution_html": "<ul><li><strong>(i) Failure to afford inspection facility (s. 247(1)(ii)):</strong> Prosecution u/s <strong>474</strong> — simple imprisonment up to <strong>6 months</strong>, or fine, or both.</li><li><strong>(ii) Wilful failure u/s 268(5):</strong> Prosecution u/s <strong>481</strong> — simple imprisonment up to <strong>6 months</strong>, or fine, or both.</li><li><strong>(iii) Deliberate failure to deposit TCS u/s 397(3)(a):</strong> Prosecution u/s <strong>477</strong> — if tax &gt; ₹ 50L: imprisonment up to <strong>2 years</strong> or fine or both; if &gt; ₹ 10L to ₹ 50L: imprisonment up to <strong>6 months</strong> or fine or both; if ≤ ₹ 10L: <strong>fine only</strong>.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch19_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Test Your Knowledge Q7",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Prosecution for Failure to File Return",
+      "Section 479"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>A.O. lodged a prosecution complaint u/s 479 against M/s. KLM (a firm) for failure to file return for T.Y. 2026-27 (assessed tax after TDS/advance tax was ₹ 60,000). On appeal, CIT(A) allowed relief and the A.O. passed an appeal-effect order reducing net tax payable to ₹ 8,900 (not appealed further). Are prosecution proceedings maintainable? Would the answer change for KLM Ltd. (a company)?</p>",
+    "solution_html": "<p><strong>For M/s. KLM (firm): Not maintainable.</strong> Under <strong>section 479(2)(b)</strong>, a person (not being a company) cannot be prosecuted for failure to file return u/s 263(1) if net tax payable on regular assessment (after advance tax, self-assessment tax before s. 263(4) period, and TDS/TCS) does not exceed <strong>₹ 10,000</strong>. Since final tax payable after CIT(A) order is ₹ 8,900 (≤ ₹ 10,000), prosecution is unwarranted (<em>Guru Nanak Enterprises v. ITO (2005) 279 ITR 30 (SC)</em>).</p>\n<p><strong>For KLM Ltd. (company): Yes, answer changes.</strong> The ₹ 10,000 immunity u/s 479(2)(b) does not apply to companies; prosecution is maintainable (punishable with <strong>fine only</strong> since tax evaded ≤ ₹ 10 lakhs).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch19_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Test Your Knowledge Q8",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Offences by HUFs",
+      "Section 488"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Explain section 488 applicable in respect of offences committed by Hindu Undivided Families (HUFs).</p>",
+    "solution_html": "<p>Under <strong>section 488</strong>, where an offence is committed by an HUF, the <strong>Karta</strong> is deemed guilty and liable to be proceeded against and punished, unless he proves the offence was committed without his knowledge or that he exercised all due diligence to prevent it.</p>\n<p>Under <strong>section 488(3)</strong>, if it is proved that the offence was committed with the consent, connivance, or neglect of any other <strong>member</strong> of the HUF, such member is also deemed guilty and punishable.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch19_tyk9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Test Your Knowledge Q9",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Black Money Act – Valuation of Foreign Immovable Property",
+      "Rule 3 of BM Rules, 2015"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>An apartment in Country X was bought in 1988 for ₹ 10L and sold in 2003 for ₹ 30L (deposited in a Country X bank account). In 2004, a new apartment was bought for ₹ 45L from that bank account, and its open market value on the valuation date is ₹ 55L. If the foreign bank account value under Rule 3(1)(e) is ₹ 70L, what is the FMV of the new apartment under Rule 3 of the Black Money Rules, 2015?</p>",
+    "solution_html": "<p>Under Rule 3 of the Black Money (Undisclosed Foreign Income and Assets) Imposition of Tax Rules, 2015, the FMV of the new apartment is the <strong>higher of</strong>:</p>\n<ul><li>Cost of acquisition: ₹ 45 lakhs, OR</li><li>Open market price on the valuation date: ₹ 55 lakhs.</li></ul>\n<p>Therefore, FMV of the new apartment = <strong>₹ 55 lakhs</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch19_tyk10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 19 (Provisions to Counteract Unethical Tax Practices) - Test Your Knowledge Q10",
+    "chapter_name": [
+      "Penalties, Offences & Black Money",
+      "Black Money Act – Assessee & Undisclosed Foreign Asset",
+      "Black Money Act, 2015"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Deepak (age 45, Indian citizen) settled in California since 2015 (earlier always resident in India). He acquired a California house on 25.6.2009 for USD 20,000 and kept USD 10,000 in a New York bank since 15.4.2010. Notice under Black Money Act, 2015 was issued on 20.10.2026. House FMV: 1.4.2026 USD 25,000; 20.10.2026 USD 30,000; 1.4.2027 USD 32,000. Bank balance with interest: 1.4.2026 USD 12,500; 20.10.2026 USD 12,700. RBI rates: 1.4.2026 ₹ 71; 20.10.2026 ₹ 72; 1.4.2027 ₹ 73. Compute undisclosed foreign asset value.</p>",
+    "solution_html": "<p>Deepak is an \"assessee\" under the Black Money Act since he was <strong>resident in India when the foreign assets were acquired</strong> (P.Y. 2009-10 / 2010-11), even though he is a non-resident in P.Y. 2026-27 when notice was issued. Valuation date is <strong>1.4.2026</strong> (rate ₹ 71/USD):</p>\n<ul><li><strong>California house:</strong> Higher of cost (USD 20,000) and FMV on 1.4.2026 (USD 25,000) = USD 25,000 × ₹ 71 = <strong>₹ 17,75,000</strong>.</li><li><strong>New York bank account:</strong> Sum of all deposits made since opening = USD 10,000 × ₹ 71 = <strong>₹ 7,10,000</strong>.</li><li><strong>Total value of undisclosed foreign asset:</strong> <strong>₹ 24,85,000</strong>.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch20_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 20 (Tax Audit and Ethical Compliances) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Tax Audit & Ethical Compliances",
+      "Mandatory Tax Audit Threshold (5% Cash Condition)",
+      "Section 63",
+      "Section 58"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Sunlight &amp; Co. (partnership firm, trading in electronics) has T.Y. 2026-27 turnover of ₹ 2,65,00,000; aggregate receipts ₹ 3,25,00,000 (cash receipts ₹ 16,00,000, including ₹ 14,00,000 out of turnover); aggregate payments ₹ 1,35,00,000 (cash payments ₹ 6,95,000). Examine whether tax audit u/s 63 is mandatory. Would your answer change if cash receipts out of turnover were ₹ 13 lakhs instead of ₹ 14 lakhs?</p>",
+    "solution_html": "<p>Under <strong>section 63</strong>, tax audit is not required if turnover ≤ ₹ 10 crore AND both cash receipts ≤ 5% of aggregate receipts AND cash payments ≤ 5% of aggregate payments.</p>\n<ul><li>Cash receipts % = ₹ 16L / ₹ 325L = <strong>4.92%</strong> (≤ 5%).</li><li>Cash payments % = ₹ 6.95L / ₹ 135L = <strong>5.148%</strong> (&gt; 5%).</li></ul>\n<p>Since cash payments exceed 5%, <strong>tax audit u/s 63 is mandatory</strong>. Also, presumptive taxation u/s 58 is unavailable because cash turnover receipts (₹ 14L / ₹ 265L = 5.28%) exceed 5%.</p>\n<p><strong>If cash turnover receipts were ₹ 13 lakhs:</strong> Cash turnover % = ₹ 13L / ₹ 265L = <strong>4.91%</strong> (≤ 5%), so Sunlight &amp; Co. can opt for <strong>presumptive taxation u/s 58</strong> (turnover ≤ ₹ 3 crore), in which case tax audit u/s 63 is <strong>not required</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch20_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 20 (Tax Audit and Ethical Compliances) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Tax Audit & Ethical Compliances",
+      "Travel Agency Presumptive Eligibility & Tax Audit",
+      "Section 63",
+      "Section 58"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Mr. Abhinav Ahuja runs a travel agency with commission receipts of ₹ 287 lakhs for T.Y. 2026-27 (including bearer cheque ₹ 13,35,000 and cash ₹ 52,500; remaining via UPI/NEFT/a/c payee cheque). Aggregate payments are ₹ 2,58,00,000, including cash expenditure of ₹ 20,58,000 (each ≤ ₹ 10,000). He contends he is not liable to tax audit u/s 63 since turnover ≤ ₹ 3 crore and he is eligible for s. 58. Examine.</p>",
+    "solution_html": "<p><strong>Mr. Abhinav's contention is incorrect:</strong></p>\n<ol><li>Persons carrying on <strong>agency business</strong> are <strong>ineligible</strong> for presumptive taxation u/s 58.</li><li>For the ₹ 10 crore enhanced limit u/s 63: cash receipts = ₹ 13,35,000 (bearer cheque) + ₹ 52,500 = ₹ 13,87,500 (<strong>4.83%</strong> of ₹ 287L ≤ 5%), but cash payments = ₹ 20,58,000 / ₹ 258L = <strong>7.98%</strong> (&gt; 5%).</li></ol>\n<p>Since cash payments exceed 5%, he must compulsorily get his accounts audited u/s <strong>63</strong> and furnish the tax audit report before the specified date.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch20_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 20 (Tax Audit and Ethical Compliances) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Tax Audit & Ethical Compliances",
+      "Excess Interest Limitation & Tax Auditor Reporting",
+      "Section 177",
+      "Form 26 Clause 41(a)"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>X Ltd. (India) paid ₹ 95L interest to non-resident AE X Inc. and also borrowed ₹ 5 crore @ 10% p.a. on 1.4.2026 from Y Inc. (in which X Ltd. holds 20% voting power). X Inc. deposited ₹ 2 crore with Y Inc. X Ltd. contends s. 177 is not attracted as X Inc. did not deposit a matching ₹ 5 crore. The tax auditor thinks ₹ 20L interest (10% of ₹ 2 cr) must be included, taking total interest above ₹ 1 crore. Examine the tax auditor's reporting duty.</p>",
+    "solution_html": "<p>Under <strong>section 177(2)</strong>, where an AE deposits a corresponding and matching amount with a non-AE lender, the debt is deemed issued by an AE. Here, total interest including ₹ 20L on the ₹ 2 crore deposited by X Inc. equals <strong>₹ 115 lakhs</strong> (&gt; ₹ 1 crore threshold u/s 177(1)).</p>\n<p><strong>Reporting in Form 26:</strong> Under <strong>Clause 41(a) of Part D of Form 26</strong>, the auditor reports interest &gt; ₹ 1 crore u/s 177(1). Per paras 18.6 &amp; 19.3 of the Guidance Note on Tax Audit, where there is a difference of opinion with the assessee, the auditor should state <strong>both viewpoints in Clause 41(a)</strong> and report the difference of opinion as an <strong>observation in Para 5 of Part A or Part B of Form 26</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch20_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 20 (Tax Audit and Ethical Compliances) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Tax Audit & Ethical Compliances",
+      "TDS Difference of Opinion & Ethical Implications",
+      "Form 26 Clause 50(a) & 51(a)",
+      "CA Act Second Schedule"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>ABC Ltd. hired dumpers for transporting building materials/goods and did not deduct TDS, claiming it is not machinery rent u/s 393(1)[2(ii)]. The tax auditor, relying on <em>CIT (TDS) v. Shree Mahalaxmi Transport Co. (2011) 339 ITR 484 (Guj.)</em>, views it as a works contract attracting TDS u/s 393(1)[6(i)]. Examine the tax auditor's reporting responsibility and ethical implications.</p>",
+    "solution_html": "<p><strong>Reporting responsibility:</strong> Under <strong>Clause 50(a) of Form 26</strong> (Chapter XIX-B TDS compliance) and <strong>Clause 51(a)</strong> (inadmissible amount u/s 35(b)(i)), where the tax auditor has a difference of opinion with the assessee on TDS applicability, he must report the difference of opinion as an <strong>observation in Para 5 of Part A of Form 26</strong> per the Guidance Note on Tax Audit.</p>\n<p><strong>Ethical implication:</strong> Failing to report these details and the difference of opinion in Para 5 of Part A would attract <strong>Clause (7) of Part I of the Second Schedule</strong> to the Chartered Accountants Act, 1949 (failure to exercise due diligence).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch20_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 20 (Tax Audit and Ethical Compliances) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Tax Audit & Ethical Compliances",
+      "Cash Purchases u/s 36(4) & Tax Audit Due Diligence",
+      "Section 36(4)",
+      "Form 26 Clause 30"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Post-search analysis of billing software of LMN Jewellers (P) Ltd. revealed ₹ 20 crores of cash purchases of old gold exceeding ₹ 10,000 per person per day in violation of s. 36(4). However, the tax auditor reported \"No\" against Clause 30 of Form 26, relying on management's standing instructions, a management representation, and test checks. Examine the ethical implications and consequences.</p>",
+    "solution_html": "<p><strong>Ethical failure:</strong> Under <strong>Clause 30 of Form 26</strong>, the tax auditor must report expenditure disallowable u/s <strong>36(4)</strong> (cash payments &gt; ₹ 10,000 to a person in a day). Given the jewellery business's high risk of cash purchases of old gold, mere reliance on management representation/instructions is unacceptable; the auditor should have used audit tools on the billing software to verify voluminous data (and if relying on a certificate, had to report that fact in Para 5 of Part A/B of Form 26).</p>\n<p><strong>Consequences:</strong> The tax auditor failed to exercise due diligence and failed to obtain sufficient information, attracting <strong>Clauses (7) and (8) of Part I of the Second Schedule</strong> to the Chartered Accountants Act, 1949.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch20_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 20 (Tax Audit and Ethical Compliances) - Test Your Knowledge Q6",
+    "chapter_name": [
+      "Tax Audit & Ethical Compliances",
+      "Additional Employee Cost u/s 146 & Form 34",
+      "Section 146",
+      "Form 26 Clause 38"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>XYZ &amp; Co. employed 20 new employees on 1.4.2026 at ₹ 25,000 p.m. by a/c payee cheque, plus 10% employer PF contribution and ₹ 3,000 p.m. transport allowance in cash. The CA (also tax auditor) issued Form 34 certifying ₹ 18L deduction u/s 146 (30% of ₹ 60L), contending PF is excluded from emoluments and cash allowance is excluded from additional employee cost. Is he correct? Examine ethical implications.</p>",
+    "solution_html": "<p><strong>The CA's contention is incorrect.</strong> While employer PF contribution is excluded from \"emoluments\", the <strong>₹ 3,000 p.m. cash transport allowance IS part of emoluments</strong>, taking total emoluments per employee to <strong>₹ 28,000 p.m.</strong> (&gt; ₹ 25,000 p.m. ceiling). Thus, none of the 20 employees qualify as \"additional employees\" u/s <strong>146</strong>, and XYZ &amp; Co. gets <strong>Nil deduction</strong>.</p>\n<p><strong>Ethical implication:</strong> By wrongly certifying Form 34 and failing to verify Chapter VIII deduction eligibility under <strong>Clause 38 of Part D of Form 26</strong>, the CA is liable under <strong>Clause (7) of Part I of the Second Schedule</strong> to the CA Act, 1949 (lack of due diligence).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch20_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 3, Chapter 20 (Tax Audit and Ethical Compliances) - Test Your Knowledge Q7",
+    "chapter_name": [
+      "Tax Audit & Ethical Compliances",
+      "Form 146 Certification & Due Diligence",
+      "CA Act Second Schedule Clauses 7 & 8"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>A CA issued 120 certificates in Form 146 for Alpha Travels involving foreign remittances of ₹ 30 crores (charging ₹ 3,000/certificate, mostly in cash). Enquiries revealed bogus invoices and FEMA violations; passengers denied travelling. The CA submitted he only verified invoices and signatory KYC (without retaining invoices) and did not check books as he was not the statutory auditor. Examine ethical implications.</p>",
+    "solution_html": "<p><strong>Severe professional misconduct:</strong> In <strong>Form 146</strong>, an accountant explicitly certifies that he has examined the <strong>agreement between remitter and beneficiary</strong> as well as <strong>relevant documents and books of account</strong> to ascertain the nature of remittance and TDS rate.</p>\n<p>Simply checking KYC and unretained invoices without examining books or agreements shows gross negligence and lack of basis for certification. Consequently, <strong>Clauses (7) and (8) of Part I of the Second Schedule</strong> to the Chartered Accountants Act, 1949 (failure to exercise due diligence and failure to obtain sufficient information) may be invoked.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 1",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Residential Status of Individuals",
+      "Section 6(2)",
+      "Section 6(13)"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>Keshav Maharaj (KM), a South African cricket player, visits India for 102 days every financial year for the past 10 tax years. (a) Determine his residential status for T.Y. 2026-27. (b) Would your answer change if the facts relate to Dinesh Karthik (DK), an Indian citizen residing in South Africa representing SA? (c) What if DK visited India for 120 days every year including T.Y. 2026-27?</p>",
+    "solution_html": "<p><strong>(a) Mr. KM (foreign citizen):</strong> Stay in T.Y. 2026-27 = 102 days (&ge; 60 days) and in 4 preceding years = 408 days (&ge; 365 days) → <strong>Resident</strong> u/s 6(2). Stay in 7 preceding years = 714 days (&le; 729 days) → satisfies s. 6(13)(ii) → <strong>Resident but Not Ordinarily Resident (RNOR)</strong>.</p>\n<p><strong>(b) Mr. DK (Indian citizen residing abroad visiting India, 102 days):</strong> Since stay is &lt; 120 days in T.Y. 2026-27, he is <strong>Non-Resident</strong> irrespective of Indian income.</p>\n<p><strong>(c) Mr. DK visiting for 120 days:</strong> If total income (excluding foreign sources) <strong>&gt; ₹ 15 lakhs</strong> → <strong>RNOR</strong> (120 days in T.Y. + 480 days in 4 preceding years). If total income (excluding foreign sources) <strong>&le; ₹ 15 lakhs</strong> → <strong>Non-Resident</strong> (stay &lt; 182 days).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 2",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Residential Status of Foreign Company & POEM",
+      "Section 6(10)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>ABC Inc., a Swedish company headquartered at Stockholm with no PE in India, set up a liaison office in Mumbai in April 2026 to handle routine day-to-day operations and preparatory/auxiliary support functions. Significant management and commercial decisions are made by the Board of Directors in Sweden. Determine its residential status for T.Y. 2026-27.</p>",
+    "solution_html": "<p>Under <strong>section 6(10)</strong>, a foreign company is resident in India only if its <strong>Place of Effective Management (POEM)</strong> in that year is in India (where key management and commercial decisions necessary for the business as a whole are in substance made).</p>\n<p>Since key decisions are made by the Board in Sweden and the Mumbai liaison office only handles routine/auxiliary functions, ABC Inc.'s POEM is outside India. Hence, ABC Inc. is a <strong>Non-Resident</strong> for T.Y. 2026-27.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 3",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Government Salary & Allowances Outside India",
+      "Section 9(3)",
+      "Schedule III Sl. 9"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>J, an Indian citizen employed in the Indian Embassy at Tokyo, Japan, received salary, allowances, and perquisites from the Government of India for services rendered in Tokyo during T.Y. 2026-27. He is a non-resident for T.Y. 2026-27. Examine their taxability.</p>",
+    "solution_html": "<p><strong>Salary:</strong> Under <strong>section 9(3)</strong>, salary payable by the Government to a citizen of India for services rendered outside India is <strong>deemed to accrue or arise in India</strong> → <strong>taxable</strong> even though J is non-resident.</p>\n<p><strong>Allowances &amp; perquisites:</strong> Under <strong>Schedule III (Table Sl. No. 9)</strong>, all allowances and perquisites paid/allowed outside India by the Government to an Indian citizen for services rendered outside India are <strong>exempt</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 4",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Fees for Technical Services Utilised in India",
+      "Section 9(7)",
+      "Section 9(11)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Miss Vivitha (resident in India) paid USD 5,000 in Colombo to Mr. Kulasekhara, a non-resident management consultant practising in Colombo, for consultancy relating to project financing of a project in India. Is this payment chargeable to tax in India in Mr. Kulasekhara's hands?</p>",
+    "solution_html": "<p><strong>Yes, chargeable to tax in India.</strong> Payment to a management consultant for project financing constitutes <strong>Fees for Technical Services (FTS)</strong> u/s 9.</p>\n<p>Under <strong>section 9(11)</strong>, FTS is deemed to accrue or arise in India regardless of whether services are rendered in India or whether the non-resident has a residence/place of business/business connection in India, as long as the services are <strong>utilised in India</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 5",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Scope of Total Income (ROR vs RNOR vs NR)",
+      "Section 5",
+      "Section 153"
+    ],
+    "placement": 2,
+    "marks": 8,
+    "question_html": "<p>Compute total income of an individual (age 55, opted out of default regime) as ROR, RNOR, and NR for T.Y. 2026-27: UK Dev. Bonds interest ₹ 10,000 (50% recd in India); Chennai business ₹ 20,000 (50% recd in India); STCG Indian shares recd in London ₹ 20,000; UK Co. dividend recd in London ₹ 5,000; LTCG Germany plant ₹ 40,000 (50% recd in India); Germany business controlled from Delhi ₹ 70,000 (₹ 40,000 recd in India); Delhi business managed from London ₹ 15,000; London HP (computed) ₹ 50,000; Indian Co. debenture interest recd in London ₹ 12,000; FTS rendered in India recd in London ₹ 8,000; Bombay business managed from London ₹ 26,000; Pension for India service recd in London ₹ 4,000; Pakistan HP ₹ 16,000; Past untaxed foreign income brought to India ₹ 5,000; Nepal agri income ₹ 18,000; Kenya profession set up in India ₹ 5,000; Wedding gift ₹ 20,000; SBI savings interest ₹ 12,000; Russia business ₹ 20,000; Indian Co. dividend ₹ 5,000; Rajasthan agri income ₹ 15,000.</p>",
+    "solution_html": "<p><strong>Summary of Total Income (after s. 153 deduction of ₹ 10,000 on SBI savings interest):</strong></p>\n<ul><li><strong>ROR:</strong> GTI = ₹ 3,56,000 (all incomes except past untaxed foreign income ₹ 5,000, wedding gift ₹ 20,000, and exempt Rajasthan agri income ₹ 15,000) − ₹ 10,000 (s. 153) = <strong>₹ 3,46,000</strong>.</li><li><strong>RNOR:</strong> GTI = ₹ 2,22,000 (Indian-accrued/received incomes + full ₹ 70,000 Germany business controlled from Delhi + ₹ 5,000 Kenya profession set up in India; excludes foreign passive/uncontrolled incomes) − ₹ 10,000 (s. 153) = <strong>₹ 2,12,000</strong>.</li><li><strong>Non-Resident:</strong> GTI = ₹ 1,87,000 (only Indian-accrued/deemed/received incomes: ₹ 5k UK bond + ₹ 20k Chennai + ₹ 20k STCG + ₹ 20k Germany LTCG recd + ₹ 40k Germany biz recd + ₹ 15k Delhi biz + ₹ 12k Indian deb + ₹ 8k FTS + ₹ 26k Bombay biz + ₹ 4k pension + ₹ 12k SBI + ₹ 5k Indian div) − ₹ 10,000 (s. 153) = <strong>₹ 1,77,000</strong>.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 6",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Head Office Expenditure Deduction",
+      "Section 60"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>The net result of a branch of a foreign company in India for the year ended 31.3.2027 was a loss of ₹ 100 lakhs after debiting head office expenses of ₹ 200 lakhs allocated to the branch. Compute the income to be declared by the branch for T.Y. 2026-27 u/s 60.</p>",
+    "solution_html": "<p>Under <strong>section 60</strong>, head office expenses are allowable up to the <strong>lower of</strong>: (i) 5% of adjusted total income, or (ii) actual attributable HO expenses.</p>\n<ul><li>Net loss = (₹ 100 lakhs) + HO expenses debited ₹ 200 lakhs = <strong>Adjusted Total Income: ₹ 100 lakhs</strong>.</li><li>Allowable HO expenses = lower of 5% of ₹ 100 lakhs (<strong>₹ 5 lakhs</strong>) or ₹ 200 lakhs = <strong>₹ 5 lakhs</strong>.</li><li><strong>Income to be declared in return</strong> = ₹ 100 lakhs − ₹ 5 lakhs = <strong>₹ 95 lakhs</strong>.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 7",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Presumptive Shipping Business (Non-Resident)",
+      "Section 61(2) Table Sl. 1"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Sea Port Shipping Line, a non-resident foreign company carrying goods shipped at Mumbai port, collected freight ₹ 100 lakhs, demurrage ₹ 20 lakhs, and handling charges ₹ 10 lakhs during T.Y. 2026-27. Operating expenses were ₹ 110 lakhs. Compute its presumptive income u/s 61(2) [Table: Sl. No. 1].</p>",
+    "solution_html": "<p>Under <strong>section 61(2) [Table: Sl. No. 1]</strong>, presumptive profits of a non-resident's shipping business (other than cruise ships) = <strong>7.5%</strong> of gross receipts (including freight, demurrage, handling charges), with no deduction for actual expenses.</p>\n<p>Total receipts = ₹ 100L + ₹ 20L + ₹ 10L = ₹ 130 lakhs.<br><strong>Deemed PGBP income</strong> = 7.5% × ₹ 130 lakhs = <strong>₹ 9.75 lakhs</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 8",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Presumptive Aircraft Operation (Non-Resident)",
+      "Section 61(2) Table Sl. 3"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Mr. Q (non-resident) operates aircraft between Singapore and Chennai and received in T.Y. 2026-27: (i) ₹ 2 cr in India for passengers from Chennai; (ii) ₹ 1 cr in India for goods from Chennai; (iii) ₹ 3 cr in India for passengers from Singapore; (iv) ₹ 1 cr in Singapore for passengers from Chennai. Total expenses were ₹ 6.75 cr. Compute PGBP u/s 61(2) [Table: Sl. No. 3]. Would the answer change if carried on by Q Airlines (P) Ltd., a foreign company?</p>",
+    "solution_html": "<p>Under <strong>section 61(2) [Table: Sl. No. 3]</strong>, deemed PGBP = <strong>5% of (A + B)</strong>, where A = carriage from any place in India (paid/payable anywhere) and B = carriage from outside India (received/deemed received in India).</p>\n<p>All four items qualify: ₹ 2 cr + ₹ 1 cr + ₹ 3 cr + ₹ 1 cr = <strong>₹ 7,00,00,000</strong>. Expenses are ignored.<br><strong>Deemed PGBP</strong> = 5% × ₹ 7 cr = <strong>₹ 35,00,000</strong>.</p>\n<p><strong>If foreign company Q Airlines (P) Ltd.:</strong> Answer remains <strong>the same (₹ 35,00,000)</strong> as s. 61(2) applies uniformly to all non-residents.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 9",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Non-Resident Sportsman Taxation",
+      "Section 211"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Nadal (Spanish citizen, non-resident tennis professional) won ₹ 15L prize money in India, ₹ 1L for newspaper articles on the tournament, and ₹ 5L for a TV soft-drink ad, incurring ₹ 3L travel costs. Compute his Indian tax liability for T.Y. 2026-27 and state whether he must file a return.</p>",
+    "solution_html": "<p>Under <strong>section 211</strong>, all three items (₹ 15L + ₹ 1L + ₹ 5L = <strong>₹ 21,00,000</strong>) are taxable @ <strong>20% + 4% HEC = 20.8%</strong> without any expense deduction (₹ 3L travel disallowed).</p>\n<p><strong>Tax liability</strong> = 20.8% × ₹ 21,00,000 = <strong>₹ 4,36,800</strong>.</p>\n<p><strong>Return filing:</strong> Exempt from filing u/s 211 if total income consists only of s. 211 income and full TDS has been deducted.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 10",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Sportsman vs. Match Referee Taxation",
+      "Section 211",
+      "Section 194(1)"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Smith (Australian cricketer, non-resident) earned in India during T.Y. 2026-27: ₹ 5L from matches, ₹ 1L from TV ad, ₹ 10,000 for newspaper articles, and ₹ 20,000 from horse racing in Mumbai. (i) Compute his tax liability; (ii) Is TDS applicable? (iii) Must he file a return? (iv) What would be his tax liability had he been a match referee under s. 202 default regime?</p>",
+    "solution_html": "<p><strong>(i) Tax liability:</strong> s. 211 income (₹ 6,10,000) @ 20% = ₹ 1,22,000 + Horse race (₹ 20,000) u/s 194(1) @ 30% = ₹ 6,000 → ₹ 1,28,000 + 4% HEC ₹ 5,120 = <strong>₹ 1,33,120</strong>.</p>\n<p><strong>(ii) TDS:</strong> Yes, @ 20% + 4% HEC u/s 393(2)[1] on ₹ 6,10,000 and @ 30% + 4% HEC u/s 393(3)[3] on ₹ 20,000.</p>\n<p><strong>(iii) Return filing:</strong> <strong>Yes</strong>, he must file a return because he has horse race income in addition to s. 211 income.</p>\n<p><strong>(iv) If match referee (s. 202):</strong> Per <em>Indcom v. CIT (TDS) (2011) 335 ITR 485 (Cal.)</em>, match referee is not a \"sportsman\" u/s 211. Horse race ₹ 20,000 @ 30% = ₹ 6,000; ₹ 6,10,000 at s. 202 slabs (₹ 4L–6.1L @ 5% = ₹ 10,500) → ₹ 16,500 + 4% HEC ₹ 660 = <strong>₹ 17,160</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 11",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Capital Gains in Foreign Currency vs. Listed Equity",
+      "Section 72(6)",
+      "Section 198"
+    ],
+    "placement": 3,
+    "marks": 6,
+    "question_html": "<p>Mr. A (NRI) remitted USD 40,000 on 16.9.2006 and bought 10,000 equity shares of Indian Co. A Ltd. on 3.10.2006 @ ₹ 12/share, sold on 30.3.2027 @ ₹ 64/share (FMV on 31.1.2018: ₹ 35/share). SBI TT buying/selling rates: 16.9.2006 (18/20), 3.10.2006 (19/21), 30.3.2027 (79/81). Compute LTCG assuming shares are (a) not sold through RSE; (b) bought &amp; sold through RSE (ignore s. 212–217).</p>",
+    "solution_html": "<p><strong>(a) Not sold through RSE (s. 72(6) currency conversion):</strong><br>Sale consideration = ₹ 6,40,000 / avg rate 80 = USD 8,000; Cost = ₹ 1,20,000 / avg rate 20 = USD 6,000 → LTCG = USD 2,000 × TT buying rate ₹ 79 = <strong>₹ 1,58,000</strong>.</p>\n<p><strong>(b) Bought &amp; sold through RSE (s. 198):</strong><br>Sale consideration ₹ 6,40,000 − Cost (higher of ₹ 1,20,000 or lower of FMV ₹ 3,50,000 &amp; FVC ₹ 6,40,000 = ₹ 3,50,000) = <strong>LTCG ₹ 2,90,000</strong> (excess over ₹ 1,25,000, i.e., ₹ 1,65,000 taxable @ 12.5% u/s 198).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill12",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 12",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "NRI Capital Gains Exemption & Withdrawal",
+      "Section 215"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>An NRI acquired Indian company shares on 1.1.2009 for ₹ 1,00,000 in foreign currency, sold them on 1.1.2027 for ₹ 3,00,000, invested ₹ 3,00,000 in new shares on 31.3.2027, and sold the new shares on 30.6.2027 for ₹ 3,50,000. Discuss tax implications (ignore s. 72(6)).</p>",
+    "solution_html": "<p><strong>T.Y. 2026-27:</strong> LTCG = ₹ 3,00,000 − ₹ 1,00,000 = ₹ 2,00,000. Entire ₹ 2,00,000 is exempt u/s <strong>215</strong> since full net consideration (₹ 3,00,000) is reinvested in specified assets within 6 months → <strong>Taxable LTCG = Nil</strong>.</p>\n<p><strong>T.Y. 2027-28:</strong> Since the new shares are transferred within <strong>3 years</strong> (on 30.6.2027), earlier exempt LTCG of <strong>₹ 2,00,000</strong> becomes taxable in T.Y. 2027-28, along with STCG of <strong>₹ 50,000</strong> (₹ 3,50,000 − ₹ 3,00,000).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_ill13",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Illustration 13",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "NRI Proportionate Exemption u/s 215",
+      "Section 215"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Mr. John (NRI) bought unlisted Indian shares on 1.7.2010 for ₹ 70,000 in foreign currency and sold them on 1.8.2026 for ₹ 2,50,000 (transfer expenses ₹ 10,000). He invested ₹ 1,50,000 in a specified asset. Compute taxable LTCG (ignore s. 72(6)).</p>",
+    "solution_html": "<p>Net consideration = ₹ 2,50,000 − ₹ 10,000 = ₹ 2,40,000. LTCG = ₹ 2,40,000 − ₹ 70,000 = <strong>₹ 1,70,000</strong>.</p>\n<p>Proportionate exemption u/s <strong>215</strong> = ₹ 1,70,000 × (₹ 1,50,000 / ₹ 2,40,000) = <strong>₹ 1,06,250</strong>.<br><strong>Taxable LTCG</strong> = ₹ 1,70,000 − ₹ 1,06,250 = <strong>₹ 63,750</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "RNOR Scope & Clubbing of Minor's Income",
+      "Section 5(1)",
+      "Section 99(1)(c)"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>Peeyush returned to India permanently on 12.6.2026 after 20 years in UK. Examine taxability in T.Y. 2026-27: (i) Rent from London flat (let from July 2026) deposited in London bank; (ii) Dividends on German company shares collected in London with RBI permission; (iii) His two sons (aged 12 &amp; 19) staying in London each earn ₹ 75,000 in UK (not received in India) and ₹ 20,000 in India; (iv) Repatriation of profit from 1,000 shares sold in UK in preceding year.</p>",
+    "solution_html": "<p>Peeyush stayed 293 days in T.Y. 2026-27 (Resident), but after 20 years in UK he is <strong>RNOR</strong> u/s 6(13). Under s. 5(1), foreign income not derived from a business controlled/profession set up in India is not taxable:</p>\n<ul><li><strong>(i) London flat rent &amp; (ii) German dividends:</strong> Not taxable (accrued &amp; received outside India).</li><li><strong>(iii) Sons' income:</strong> Major son (19) not clubbed. Minor son's (12) UK income (₹ 75,000) not taxable/clubbed; Indian income of <strong>₹ 20,000</strong> is clubbed u/s 99(1)(c) (₹ 18,500 if old regime after ₹ 1,500 exemption under Sch. III Sl. 17).</li><li><strong>(iv) Repatriation of prior-year share sale:</strong> Not taxable (not income of T.Y. 2026-27).</li></ul>\n<p>Since total income (₹ 20,000 / ₹ 18,500) is below basic exemption limit, <strong>tax liability is Nil</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Non-Resident Government Servant GTI",
+      "Section 9(3)(b)",
+      "Schedule III Sl. 9"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Mr. David (Indian citizen, Ministry of External Affairs) was transferred to the Indian Embassy in Canada on 31.3.2026 and did not visit India in T.Y. 2026-27. He received: Salary (computed) ₹ 5,00,000; Foreign Allowance ₹ 4,00,000; Indian bank FD interest ₹ 1,00,000; Country X agriculture income ₹ 2,00,000; Country X HP income ₹ 2,50,000. Compute his GTI for T.Y. 2026-27.</p>",
+    "solution_html": "<p>Mr. David is a <strong>Non-Resident</strong> (0 days in India). Country X agriculture and HP incomes are not taxable in India.</p>\n<ul><li><strong>Salary (computed):</strong> ₹ 5,00,000 (deemed to accrue in India u/s 9(3)(b)).</li><li><strong>Foreign Allowance:</strong> Exempt under <strong>Schedule III (Table Sl. No. 9)</strong>.</li><li><strong>Indian FD interest:</strong> ₹ 1,00,000 (accrued in India).</li></ul>\n<p><strong>Gross Total Income</strong> = ₹ 5,00,000 + ₹ 1,00,000 = <strong>₹ 6,00,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Interest Paid by One NR to Another NR",
+      "Section 9(5)(a)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Mr. A (Indian citizen) left for USA for employment on 1.5.2026 and did not return. He borrowed ₹ 10 lakhs from his friend Mr. B (who left India a week earlier for employment) to buy shares in Indian company X Ltd. Discuss taxability of 10% interest in Mr. B's hands if received in New York.</p>",
+    "solution_html": "<p>Both Mr. A and Mr. B are <strong>Non-Residents</strong> for T.Y. 2026-27 (stay &lt; 182 days when leaving India for employment).</p>\n<p>Under <strong>section 9(5)(a)</strong>, interest payable by a non-resident is deemed to accrue in India <strong>only if</strong> the borrowed money is used for a <strong>business or profession carried on in India</strong>. Since Mr. A used the loan to buy shares (investment, not business/profession in India), the interest received in New York is <strong>not deemed to accrue in India</strong> and is <strong>not taxable</strong> in Mr. B's hands.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Off-Shore & On-Shore Technical Services",
+      "Section 9(7)(a)",
+      "Section 9(11)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>JJ Ltd. (Australia) agreed to render technical services to KK Ltd. (India) for setting up a fertilizer plant in Orissa: off-shore services fee ₹ 1 crore and on-shore services fee ₹ 1.5 crore. JJ Ltd. contends ₹ 1 crore is not taxable in India as services were rendered outside India. Decide.</p>",
+    "solution_html": "<p><strong>JJ Ltd.'s view is incorrect.</strong> Under <strong>section 9(7)(a) read with section 9(11)</strong>, Fees for Technical Services utilised in India are deemed to accrue or arise in India regardless of whether services are rendered in India or outside India.</p>\n<p>Since the off-shore services were utilised for setting up the fertilizer plant in Orissa (India), the entire fee of <strong>₹ 2.5 crore</strong> (including ₹ 1 crore off-shore fee) is taxable in India.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Deemed Accrual u/s 9 (FTS, Business Connection, Royalty, Interest)",
+      "Section 9"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Examine taxability in India u/s 9: (i) Non-resident German co. (no PE) received \"Engineering Fee\" for drawings &amp; designs for electrical work in India; (ii) Mumbai solicitors paid 5,000 pounds to a UK barrister for arguing a case before the Supreme Court of India; (iii) Royalty paid by Govt. of India to NR Mr. A for patent use; (iv) NR Sai Engineering received 8% debentures of ₹ 20L from an Indian co. for technical know-how used in Mumbai plus debenture interest.</p>",
+    "solution_html": "<ul><li><strong>(i) Engineering fee:</strong> Taxable in India as FTS u/s <strong>9(7)(a) r.w.s. 9(11)</strong> (services utilised in India; PE not required — <em>Aeg Aktiengesellschaft v. CIT</em>).</li><li><strong>(ii) UK barrister (5,000 pounds):</strong> Taxable u/s <strong>9(2)</strong> as professional connection constitutes \"business connection\" (<em>Barendra Prasad Roy v. ITO (1981) 129 ITR 295 (SC)</em>).</li><li><strong>(iii) Patent royalty by Govt. of India:</strong> Deemed to accrue in India u/s <strong>9(6)(a)</strong> → taxable.</li><li><strong>(iv) ₹ 20L debentures &amp; interest:</strong> ₹ 20L debentures = FTS u/s <strong>9(7)(a)</strong>; debenture interest = deemed to accrue u/s <strong>9(5)(a)</strong> → both taxable in India.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch21_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Test Your Knowledge Q6",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Residential Status of Tourist / PIO",
+      "Section 6(2)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Z, an American tourist, comes to India for the first time on 17.6.2026 and leaves on 29.9.2026. Determine his residential status for T.Y. 2026-27. Would your answer change if he is a person of Indian origin with Indian income of ₹ 16 lakhs?</p>",
+    "solution_html": "<p>Stay in India in T.Y. 2026-27 = 14 + 31 + 31 + 29 = <strong>105 days</strong> (first visit, 0 days in preceding 4 years) → <strong>Non-Resident</strong>.</p>\n<p><strong>If PIO with Indian income ₹ 16 lakhs (&gt; ₹ 15L):</strong> Answer remains <strong>Non-Resident</strong> because he neither stayed &ge; 120 days in T.Y. 2026-27 nor &ge; 365 days in the 4 preceding years.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Test Your Knowledge Q7",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Foreign Airlines Presumptive Income",
+      "Section 61(2) Table Sl. 3"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>M/s. Global Airlines (USA company) collected ₹ 125 lakhs during T.Y. 2026-27 for carriage of passengers/cargo, out of which ₹ 65 lakhs were received in New York in USD for fares booked from New York to Mumbai. Total flight expenses were ₹ 95 lakhs. Compute chargeable income u/s 61(2) [Table: Sl. No. 3].</p>",
+    "solution_html": "<p>Under <strong>section 61(2) [Table: Sl. No. 3]</strong>, only receipts from carriage from India (₹ 125L − ₹ 65L = <strong>₹ 60,00,000</strong>) and receipts from outside India <em>received in India</em> (here Nil, as ₹ 65L was received in New York) are included.</p>\n<p><strong>Deemed income @ 5%</strong> = 5% × ₹ 60,00,000 = <strong>₹ 3,00,000</strong> (expenses ignored).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Test Your Knowledge Q8",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Embedded Software vs. Royalty",
+      "Section 9(6)(a)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Atlant France SAS supplied GSM hardware and embedded software (having no independent functional existence) to Indian entities. The A.O. treated the consideration for embedded software as \"royalty\" u/s 9(6)(a). Examine the correctness of the A.O.'s action.</p>",
+    "solution_html": "<p><strong>The A.O.'s action is incorrect.</strong> Per the Delhi High Court in <em>CIT v. Alcatel Lucent Canada (2015) 372 ITR 476</em>, where software is an integral part of hardware/system and has <strong>no independent functional existence</strong>, no independent use of software is possible and no part of the consideration can be attributed as \"royalty\" u/s 9(6)(a).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_tyk9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Test Your Knowledge Q9",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "POEM & Active Business Outside India (ABOI)",
+      "Section 6(10)"
+    ],
+    "placement": 4,
+    "marks": 8,
+    "question_html": "<p>Singtel Ltd. (Singapore co.; 55% held by Indian co.) has for T.Y. 2026-27 (India / Singapore): Fixed assets ₹ 120/80 cr; Intangibles ₹ 50/200 cr; Other assets ₹ 40/120 cr; Trading income ₹ 25/50 cr (including AE purchases &amp; AE sales ₹ 5/10 cr); Interest &amp; dividend ₹ 20/15 cr; Employees 70/90; Payroll ₹ 8/12 cr. Board meetings: 3 in India, 5 in Singapore. Determine residential status.</p>",
+    "solution_html": "<p><strong>ABOI Test (all 4 conditions must be met):</strong></p>\n<ol><li><strong>Passive income &le; 50%:</strong> (AE-to-AE trading ₹ 15 cr + Interest/dividend ₹ 35 cr) = ₹ 50 cr / Total ₹ 110 cr = <strong>45.45%</strong> (&le; 50%) — Met.</li><li><strong>Indian assets &lt; 50%:</strong> ₹ 210 cr / ₹ 610 cr = <strong>34.43%</strong> (&lt; 50%) — Met.</li><li><strong>Indian employees &lt; 50%:</strong> 70 / 160 = <strong>43.75%</strong> (&lt; 50%) — Met.</li><li><strong>Indian payroll &lt; 50%:</strong> ₹ 8 cr / ₹ 20 cr = <strong>40%</strong> (&lt; 50%) — Met.</li></ol>\n<p>Since Singtel Ltd. is engaged in <strong>Active Business Outside India (ABOI)</strong> and majority of Board meetings (5 out of 8) were held outside India, its POEM is outside India → <strong>Non-Resident</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch21_tyk10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 21 (Non-Resident Taxation) - Test Your Knowledge Q10",
+    "chapter_name": [
+      "Non-Resident Taxation",
+      "Taxation of Foreign Institutional Investor (FII)",
+      "Section 210"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>STYLE Inc. (foreign co., notified FII) derived in T.Y. 2026-27: (1) Dividend from Indian listed shares ₹ 6,20,000; (2) Interest on securities ₹ 17,32,000 (expenses ₹ 26,000); (3) Sale of J Ltd. bonds (bought 5.5.2020 ₹ 32L, sold 7.6.2026 ₹ 47L); (4) Sale of listed STT-paid shares of E Ltd. (bought 2.5.2026 ₹ 7.80L, sold 9.2.2027 ₹ 12.40L); (5) Sale of unlisted equity shares of M Ltd. (bought 1.7.2026 ₹ 3.72L, sold 7.3.2027 ₹ 8.40L). Compute total income and tax liability u/s 210.</p>",
+    "solution_html": "<p><strong>Total Income u/s 210:</strong> Dividend ₹ 6,20,000 + Interest on securities ₹ 17,32,000 (expenses ₹ 26,000 disallowed) + LTCG on bonds ₹ 15,00,000 (no indexation) + STCG STT-paid shares ₹ 4,60,000 + STCG unlisted shares ₹ 4,68,000 = <strong>₹ 47,80,000</strong>.</p>\n<p><strong>Tax Liability:</strong><br>• Dividend + Interest (₹ 23,52,000) @ 20% = ₹ 4,70,400<br>• LTCG on bonds (₹ 15,00,000) @ 12.5% = ₹ 1,87,500<br>• STCG STT-paid shares (₹ 4,60,000) @ 20% = ₹ 92,000<br>• STCG unlisted shares (₹ 4,68,000) @ 30% = ₹ 1,40,400<br>Total Tax = ₹ 8,90,300 + 4% HEC ₹ 35,612 = ₹ 9,25,912 → <strong>₹ 9,25,910</strong> (rounded off).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch22_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Illustration 1",
     "chapter_name": [
       "Double Taxation Relief",
-      "Section 91",
-      "Profits and Gains of Business or Profession (PGBP)",
-      "Income from House Property"
+      "DTAA Override Over Domestic Law",
+      "Section 159(4)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Examine the correctness of the statement with reference to the Income-tax Act, 2025: \"The double taxation avoidance treaties entered into by the Government of India override the domestic law.\"</p>",
+    "solution_html": "<p><strong>The statement is correct.</strong> Under <strong>section 159(4)</strong>, where a DTAA is entered into by the Central Government, the provisions of the Income-tax Act, 2025 apply only to the extent they are <strong>more beneficial</strong> to the assessee.</p>\n<p>In case of any conflict between the DTAA and the Income-tax Act, 2025, the DTAA prevails over the Act to the extent it is more beneficial to the assessee (<em>CIT v. P.V.A.L. Kulandagan Chettiar (2004) 267 ITR 654 (SC)</em>).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch22_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Illustration 2",
+    "chapter_name": [
+      "Double Taxation Relief",
+      "Unilateral Relief u/s 160 (Senior Citizen)",
+      "Section 160",
+      "Section 126"
     ],
     "placement": 2,
     "marks": 6,
-    "question_html": "<p>Mr. Pradhyuman, aged 48 years, a resident individual has furnished the following details of income earned during the previous year 2024-25:</p>\n<p><strong>India</strong></p>\n<ol type=\"i\">\n  <li>Income from a sole-proprietary business in Indore ₹ 80 lakhs.</li>\n  <li>Share of profit from a partnership firm in Bhopal ₹ 20 lakhs.</li>\n</ol>\n<p><strong>Country G</strong></p>\n<ol type=\"i\" start=\"3\">\n  <li>Agricultural Income (gross) from tea gardens of CGD 40000. Taxable @20%.</li>\n  <li>Brought forward business loss of F.Y.2019-20 in Country G was CGD 5,200 which is not permitted to be set off against other income as per the laws of that country.</li>\n</ol>\n<p><strong>Country M</strong></p>\n<ol type=\"i\" start=\"5\">\n  <li>Dividend income (gross) of CMD 30,000. Taxable @10%.</li>\n  <li>Rental Income of CMD 52,000 from house property. Taxable @15%. CMD 6,000 paid towards Municipal taxes in Country M. Municipal taxes are not allowed as deduction in Country M.</li>\n</ol>\n<p><strong>Other Information</strong></p>\n<ul>\n  <li>Mr. Pradhyuman has deposited ₹ 1,50,000 in public provident fund and paid medical insurance premium of ₹ 28,000 by account payee cheque to insure the health of himself and his wife (aged 48 years).</li>\n  <li>India has no DTAA with Country G and Country M.</li>\n</ul>\n<p>Compute total income and tax liability of Mr. Pradhyuman for the A.Y. 2025-26 after providing for deduction under section 91, assuming that 1 CGD/CMD = ₹ 70.<br>Mr. Pradhyuman is opting out of the default tax regime and paying tax under normal provisions of the Act.</p>",
-    "solution_html": "<p><strong>Computation of total income and tax liability of Mr. Pradhyuman for A.Y. 2025-26</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>₹</th>\n    <th>₹</th>\n  </tr>\n  <tr>\n    <td><strong>Income from house property</strong><br>Gross annual value<sup>1</sup> of house property in Country M [CMD 52,000 x ₹ 70/CMD]</td>\n    <td>36,40,000</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Less: Municipal taxes [CMD 6,000 x ₹ 70/CMD]</td>\n    <td>4,20,000</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Net Annual value</td>\n    <td>32,20,000</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Less: Deduction @30%</td>\n    <td>9,66,000</td>\n    <td>22,54,000</td>\n  </tr>\n  <tr>\n    <td><strong>Profits and gains from business and profession</strong><br>Income from sole proprietary concern in India</td>\n    <td>80,00,000</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Share of profit from a partnership firm in India of ₹ 20 lakhs, is exempt under section 10(2A)</td>\n    <td>Nil</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Business profit</td>\n    <td>80,00,000</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Less: Business Loss<sup>2</sup> in Country G (CGD 5200 x ₹ 70/CGD)</td>\n    <td>3,64,000</td>\n    <td>76,36,000</td>\n  </tr>\n  <tr>\n    <td><strong>Income from Other Sources</strong><br>Agricultural income from tea gardens in Country G, is taxable in India (CGD 40000 x ₹ 70/CGD)</td>\n    <td>28,00,000</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Dividend income from Country M (CMD 30000 x ₹ 70/CGD)</td>\n    <td>21,00,000</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td><strong>Gross Total Income</strong></td>\n    <td></td>\n    <td><strong>1,47,90,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Less: Deductions under Chapter VI-A</strong><br>Under section 80C [deposit in PPF]</td>\n    <td>1,50,000</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Under section 80D<br>[Medi-claim premium paid ₹ 28,000, restricted to ₹ 25,000]</td>\n    <td>25,000</td>\n    <td>1,75,000</td>\n  </tr>\n  <tr>\n    <td><strong>Total Income</strong></td>\n    <td></td>\n    <td><strong>1,46,15,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Tax on total income</strong><br>Tax on ₹ 1,46,15,000 [(30% x ₹ 1,36,15,000) plus ₹ 1,12,500]</td>\n    <td></td>\n    <td>41,97,000</td>\n  </tr>\n  <tr>\n    <td>Add: Surcharge@15%, since total income exceeds ₹ 1 crore but does not exceed ₹ 2 crore</td>\n    <td></td>\n    <td>6,29,550</td>\n  </tr>\n  <tr>\n    <td><strong>Sub-Total</strong></td>\n    <td></td>\n    <td><strong>48,26,550</strong></td>\n  </tr>\n  <tr>\n    <td>Add: HEC@4%</td>\n    <td></td>\n    <td>1,93,062</td>\n  </tr>\n  <tr>\n    <td><strong>Total Tax Payable</strong></td>\n    <td></td>\n    <td><strong>50,19,612</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Average rate of tax in India</strong><br>[i.e., ₹ 50,19,612 / ₹ 1,46,15,000 x 100]</td>\n    <td></td>\n    <td><strong>34.3456%</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Rebate u/s 91 in respect of income in Country G</strong><br>Average rate of tax in Country G</td>\n    <td>20%</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Doubly taxed income [₹ 28,00,000 - ₹ 3,64,000]</td>\n    <td>24,36,000</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Rebate under section 91 on ₹ 24,36,000 @20%<br><em>(lower of average Indian tax rate and rate of tax in Country G)</em></td>\n    <td></td>\n    <td>4,87,200</td>\n  </tr>\n  <tr>\n    <td><strong>Rebate u/s 91 in respect of income in Country M</strong><br>Average rate of tax in Country M<br>[CMD 3,000 (30,000 x 10%) + CMD 7800 (52,000 x 15%) / CMD 82,000] x 100</td>\n    <td>13.1707%</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Doubly taxed income [₹ 22,54,000 + ₹ 21,00,000]</td>\n    <td>43,54,000</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Rebate under section 91 on ₹ 43,54,000 @13.1707%<br><em>(lower of average Indian tax rate and rate of tax in Country M)</em></td>\n    <td></td>\n    <td>5,73,452</td>\n  </tr>\n  <tr>\n    <td><strong>Tax liability in India</strong></td>\n    <td></td>\n    <td><strong>39,58,960</strong></td>\n  </tr>\n</table>\n<p><em>Notes:<br><sup>1</sup> In absence of any information regarding fair rent and standard rent, actual rent is considered as gross annual value.<br><sup>2</sup> Since the eight year has not expired from the assessment year in which such business loss was incurred, such business loss can be set-off against current year business income.</em></p>"
+    "question_html": "<p>Nandita (resident, age 60, opted out of default regime) earned ₹ 1,10,000 from theatrical plays abroad (no DTAA; foreign tax deducted ₹ 11,000) and ₹ 6,10,000 in India during T.Y. 2026-27. She deposited ₹ 1,50,000 in PPF, ₹ 32,000 in LIC pension fund, ₹ 28,000 in CGHS, and paid ₹ 26,000 medical insurance for her non-resident mother aged 84. Compute her tax payable.</p>",
+    "solution_html": "<p><strong>Total Income:</strong> GTI ₹ 7,20,000 − s. 123 (PPF + LIC restricted) ₹ 1,50,000 − s. 126 (CGHS ₹ 28,000 + NR mother's medical insurance capped at ₹ 25,000) ₹ 53,000 = <strong>₹ 5,17,000</strong>.</p>\n<p><strong>Tax before relief:</strong> ₹ 13,400 + 4% HEC ₹ 536 = <strong>₹ 13,936</strong>. Avg Indian tax rate = 13,936 / 5,17,000 = <strong>2.70%</strong>; Foreign tax rate = 11,000 / 1,10,000 = <strong>10%</strong>.</p>\n<p><strong>Relief u/s 160:</strong> ₹ 1,10,000 × 2.70% = ₹ 2,970. <strong>Tax payable:</strong> ₹ 13,936 − ₹ 2,966 = ₹ 10,966 → <strong>₹ 10,970</strong> (rounded off).</p>"
   },
   {
-    "question_id": "dt_aprmtp25_II_3a",
-    "source": "Mock Test Paper - Series II: April 2025",
+    "question_id": "dt_may27_ch22_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Test Your Knowledge Q1",
     "chapter_name": [
-      "Taxation of Trusts",
-      "Section 10(23C)(iiiad)",
-      "Section 10(23C)(iiiae)",
-      "Section 11",
-      "Section 12AB"
+      "Double Taxation Relief",
+      "Non-Discrimination Clause vs. Foreign Company Tax Rate",
+      "Section 159(5)"
     ],
     "placement": 3,
-    "marks": 8,
-    "question_html": "<p><strong>(i)</strong> A not-for-profit trust, engaged in philanthropic activities, operates both an educational institution and a hospital. During P.Y. 2024-25, the trust recorded annual receipts of ₹ 4.5 crores from its educational institution and ₹ 4.5 crores from its hospital.</p>\n<p>The trust seeks to claim exemption separately under section 10(23C)(iiiad) for the educational institution and section 10(23C)(iiiae) for the hospital, on the basis that the receipts for each entity individually do not exceed ₹ 5 crores, the threshold specified for exemption under the respective provisions. Can it do so? Examine. <strong>(4 Marks)</strong></p>\n<br>\n<p><strong>(ii)</strong> A public charitable trust, registered under section 12AB, earned a gross income of ₹ 21 lakhs during the previous year ending 31st March 2025, comprising</p>\n<ul>\n  <li>₹ 14 lakhs from properties held by the trust,</li>\n  <li>₹ 6 lakhs as net income from a business incidental to its main objectives,</li>\n  <li>₹ 9 lakhs from voluntary contributions received from the public</li>\n</ul>\n<p>The trust applied a sum of ₹ 12.80 lakhs towards charitable purposes during the year which includes repayment of loan taken for construction of orphanage ₹ 4.80 lakhs. The entire expenditure incurred on construction of orphanage was allowed as application of income in the P.Y. 2020-21.</p>\n<p>Determine the taxable income of the trust for the assessment year 2025-26. <strong>(4 Marks)</strong></p>",
-    "solution_html": "<p><strong>(i)</strong> As per Explanation below to section 10(23C)(iiiae), it has been clarified that the limit of annual receipts of ₹ 5 crore is <strong>qua 'taxpayer'</strong> and not <strong>qua 'activity'</strong>. Therefore, if the aggregate annual receipts from educational activity and medical activity exceeds ₹ 5 crores, then exemption under sub-clause (iiiad) and (iiiae) cannot be availed.</p>\n<p>Since, in the present case, the aggregate annual receipt of ₹ 9 crores (₹ 4.5 crores of educational institution and ₹ 4.5 crores from hospital) exceeds the threshold of ₹ 5 crores, exemption under section 10(23C)(iiiad) and (iiiae) cannot be availed, even though the individual receipts have not exceeded ₹ 5 crores.</p>\n<br>\n<p><strong>(ii) Computation of taxable income of public charitable trust</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>₹</th>\n  </tr>\n  <tr>\n    <td>(i) Income from property held under trust (net)</td>\n    <td>14,00,000</td>\n  </tr>\n  <tr>\n    <td>(ii) Income (net) from business (incidental to main objects)</td>\n    <td>6,00,000</td>\n  </tr>\n  <tr>\n    <td>(iii) Voluntary contributions from public <em>[Voluntary contribution made with a specific direction towards corpus are alone to be excluded under section 11(1)(d). In this case, there is no such direction and hence, included]</em></td>\n    <td>9,00,000</td>\n  </tr>\n  <tr>\n    <td><strong>Gross Income</strong></td>\n    <td><strong>29,00,000</strong></td>\n  </tr>\n  <tr>\n    <td>Less: 15% of the income eligible for retention / accumulation without any conditions</td>\n    <td>4,35,000</td>\n  </tr>\n  <tr>\n    <td><strong>Sub-Total</strong></td>\n    <td><strong>24,65,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Less: Amount applied for the objects of the trust</strong></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>(i) Amount spent for charitable purposes (₹ 12,80,000 - ₹ 4,80,000)</td>\n    <td>8,00,000</td>\n  </tr>\n  <tr>\n    <td>(ii) Repayment of loan for construction of orphan home</td>\n    <td>Nil</td>\n  </tr>\n  <tr>\n    <td><strong>Taxable Income</strong></td>\n    <td><strong>16,65,000</strong></td>\n  </tr>\n</table>\n<p><strong>Note:</strong> As per Explanation 4(ii) to section 11(1), any application for charitable or religious purposes, from any loan or borrowing in the concerned year, shall not be treated as application of income for charitable or religious purposes. However, the amount not so treated as application, shall be treated as application in the year in which the loan is repaid. The Fourth proviso to Explanation 4(ii) to section 11(1) clarifies that this provision will, however, not apply where application from loan or borrowing is made on or before 31.3.2021.</p>\n<p>Since the amount spent on construction of orphanage was allowed as deduction in the P.Y. 2020-21, repayment of loan taken for such purposes will not be allowed as application since it would be tantamount to double deduction.</p>"
+    "marks": 4,
+    "question_html": "<p>Cosmos Ltd. (incorporated in Mauritius) has an Indian branch with T.Y. 2026-27 income of ₹ 50 lakhs. It paid tax @ 30% + 4% HEC relying on the Non-Discrimination Article of India-Mauritius DTAA, whereas the A.O. levied 35% + 4% HEC (foreign company rate). Is the A.O.'s action valid?</p>",
+    "solution_html": "<p><strong>Yes, the A.O.'s action is valid.</strong> Under <strong>section 159(5)</strong>, charging tax on a foreign company at a rate higher than that applicable to a domestic company shall <strong>not be regarded as a less favourable charge or levy of tax</strong> under a DTAA non-discrimination clause. Hence, the 35% foreign company rate (+ 4% HEC) applies.</p>"
   },
   {
-    "question_id": "dt_aprmtp25_II_3b",
-    "source": "Mock Test Paper - Series II: April 2025",
+    "question_id": "dt_may27_ch22_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Double Taxation Relief",
+      "Unilateral Relief u/s 160 (Default Tax Regime)",
+      "Section 160",
+      "Section 202"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>Kalpesh Kumar (resident musician, default tax regime) earned ₹ 7,50,000 from concerts abroad (no DTAA; foreign TDS ₹ 1,00,000) and ₹ 30,00,000 in India during T.Y. 2026-27. He deposited ₹ 1,50,000 in PPF and paid ₹ 52,000 medical insurance for his resident father aged 65. Compute his net tax liability.</p>",
+    "solution_html": "<p><strong>Total Income:</strong> ₹ 30,00,000 + ₹ 7,50,000 = <strong>₹ 37,50,000</strong> (no Chapter VIII deductions allowed under default regime u/s 202).</p>\n<p><strong>Tax before relief:</strong> ₹ 7,05,000 + 4% HEC ₹ 28,200 = <strong>₹ 7,33,200</strong>. Avg Indian rate = 7,33,200 / 37,50,000 = <strong>19.552%</strong>; Foreign rate = 1,00,000 / 7,50,000 = <strong>13.333%</strong>.</p>\n<p><strong>Relief u/s 160:</strong> ₹ 7,50,000 × 13.333% = <strong>₹ 1,00,000</strong>. <strong>Net tax liability</strong> = ₹ 7,33,200 − ₹ 1,00,000 = <strong>₹ 6,33,200</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch22_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Double Taxation Relief",
+      "Unilateral Relief u/s 160 (Default Regime)",
+      "Section 160",
+      "Section 202"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Miss Vivitha (resident, age 25, default tax regime) earned ₹ 12.00 lakhs from snooker matches in Country L (no DTAA; tax paid ₹ 1.80 lakhs) and ₹ 19.20 lakhs in India during T.Y. 2026-27. She paid LIC ₹ 1.10 lakhs and father's medical insurance ₹ 0.54 lakhs. Compute her total income and net tax liability.</p>",
+    "solution_html": "<p><strong>Total Income:</strong> ₹ 19,20,000 + ₹ 12,00,000 = <strong>₹ 31,20,000</strong> (Chapter VIII deductions unavailable under default regime).</p>\n<p><strong>Tax before relief:</strong> ₹ 5,16,000 + 4% HEC ₹ 20,640 = <strong>₹ 5,36,640</strong>. Avg Indian rate = 5,36,640 / 31,20,000 = <strong>17.20%</strong>; Foreign rate = 1,80,000 / 12,00,000 = <strong>15.00%</strong>.</p>\n<p><strong>Relief u/s 160:</strong> ₹ 12,00,000 × 15% = <strong>₹ 1,80,000</strong>. <strong>Net tax liability</strong> = ₹ 5,36,640 − ₹ 1,80,000 = <strong>₹ 3,56,640</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch22_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Double Taxation Relief",
+      "Permanent Establishment (PE) vs. Business Connection",
+      "Section 173(c)",
+      "Section 159(4)"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Examine the significance of the concept of \"Permanent Establishment\" (PE) in determining tax implications of cross-border transactions governed by Double Taxation Avoidance Agreements (DTAAs).</p>",
+    "solution_html": "<p>Under <strong>section 173(c)</strong>, \"Permanent Establishment\" includes a fixed place of business through which the business of an enterprise is wholly or partly carried on. While domestic law (s. 9(2)) taxes business income based on \"business connection\", DTAAs provide that business profits are taxable in the source country <strong>only if the enterprise has a PE there</strong> (and only to the extent attributable to the PE).</p>\n<p>Since the PE concept is narrower than \"business connection\" and DTAA overrides the Act where more beneficial (s. 159(4)), without a PE in India, business income is not taxable in India.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch22_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Double Taxation Relief",
+      "Unilateral Foreign Tax Credit",
+      "Section 160",
+      "Rule 76"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>A resident individual earned income outside India in a country with which India has no DTAA u/s 159. Examine whether credit for foreign tax paid will be allowed against his Indian income-tax liability.</p>",
+    "solution_html": "<p>Under <strong>section 160 read with Rule 76</strong>, a resident who has paid tax on foreign-accrued income (not deemed to accrue in India) in a non-DTAA country is not given direct full credit for foreign tax paid, but is allowed a <strong>deduction from Indian income-tax</strong> computed on the doubly taxed income at the <strong>lower of the Indian rate of tax or the foreign rate of tax</strong> (or Indian rate if equal).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch22_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Test Your Knowledge Q6",
+    "chapter_name": [
+      "Double Taxation Relief",
+      "DTAA Override & TRC / Form 41 Requirement",
+      "Section 159(4)",
+      "Section 159(8)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>The Income-tax Act, 2025 taxes certain Indian income of non-resident Mr. X, whereas the applicable DTAA allocates taxing rights solely to the country of residence. Is Mr. X liable to pay tax in India?</p>",
+    "solution_html": "<p><strong>No</strong>, provided he complies with section 159(8). Under <strong>section 159(4)</strong> and <em>CIT v. P.V.A.L. Kulandagan Chettiar (2004) 267 ITR 654 (SC)</em>, DTAA prevails over the Act where more beneficial.</p>\n<p>However, u/s <strong>159(8)</strong>, Mr. X must obtain a <strong>Tax Residence Certificate (TRC)</strong> from the foreign Government and furnish prescribed particulars in <strong>Form No. 41</strong> (uploading TRC as annexure) to claim DTAA relief.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch22_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Test Your Knowledge Q7",
+    "chapter_name": [
+      "Double Taxation Relief",
+      "Tie-Breaker Rule & Centre of Vital Interests",
+      "Section 159(4)",
+      "Section 159(8)"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>Arif is resident of both India and a foreign country in T.Y. 2026-27, owning residential houses in both countries. He earned ₹ 50L from rubber estates and ₹ 10L STCG on house sale in the foreign country, and ₹ 6L rent from an Indian property (no PE in India). Under the DTAA tie-breaker (permanent home → centre of vital interests), can the foreign business income and STCG be taxed in India?</p>",
+    "solution_html": "<p><strong>No, not taxable in India</strong> (subject to furnishing TRC u/s 159(8)). Arif has a permanent home in both countries; since his rubber estates (PE) and immovable property are in the foreign country (and he has no PE in India), his <strong>centre of vital interests</strong> lies in the foreign country, making him a treaty resident of that foreign country.</p>\n<p>Per <em>CIT v. P.V.A.L. Kulandagan Chettiar (2004) 267 ITR 654 (SC)</em>, DTAA overrides domestic law u/s 159(4); thus only Indian-sourced income (₹ 6L rent) is taxable in India.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch22_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Test Your Knowledge Q8",
+    "chapter_name": [
+      "Double Taxation Relief",
+      "Unilateral Relief Across Multiple Countries (X & Y)",
+      "Section 160",
+      "Section 151"
+    ],
+    "placement": 5,
+    "marks": 8,
+    "question_html": "<p>Mr. Kamesh (resident, age 52, opted out of default regime) earned in T.Y. 2026-27: Indian profession ₹ 7,50,000; Country X (tax 10%): agri income ₹ 50,000, literary book royalty ₹ 6,00,000 (expenses ₹ 50,000); Country Y (tax 20%): dividend ₹ 1,50,000, proprietary business loss ₹ 65,000 (not set off in Y), house rent ₹ 2,40,000 (municipal tax ₹ 10,000, not allowed in Y). No DTAA with X or Y. Compute total income and net tax liability.</p>",
+    "solution_html": "<p><strong>Total Income:</strong> HP (Country Y: ₹ 2,30,000 − 30%) ₹ 1,61,000 + PGBP (₹ 7,50,000 + ₹ 5,50,000 − ₹ 65,000 loss) ₹ 12,35,000 + IFOS (₹ 50,000 + ₹ 1,50,000) ₹ 2,00,000 = GTI ₹ 15,96,000 − s. 151 (literary royalty) ₹ 3,00,000 = <strong>₹ 12,96,000</strong>.</p>\n<p><strong>Tax before relief:</strong> ₹ 2,01,300 + 4% HEC ₹ 8,052 = <strong>₹ 2,09,352</strong> (Avg Indian rate = <strong>16.15%</strong>).</p>\n<p><strong>Relief u/s 160:</strong><br>• Country X doubly taxed = ₹ 50,000 + (₹ 5,50,000 − ₹ 3,00,000 u/s 151) = ₹ 3,00,000 × 10% (lower of 16.15% &amp; 10%) = <strong>₹ 30,000</strong>.<br>• Country Y doubly taxed = ₹ 1,61,000 + ₹ 1,50,000 − ₹ 65,000 = ₹ 2,46,000 × 16.15% (lower of 16.15% &amp; 20%) = <strong>₹ 39,729</strong>.<br>Total relief = ₹ 69,729 → <strong>Net tax liability</strong> = ₹ 2,09,352 − ₹ 69,729 = ₹ 1,39,623 → <strong>₹ 1,39,620</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch22_tyk9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Test Your Knowledge Q9",
+    "chapter_name": [
+      "Double Taxation Relief",
+      "Unilateral Relief u/s 160 with Literary Royalty & Loss",
+      "Section 160",
+      "Section 151"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>Mr. Anil (resident, age 49, opted out of default regime) earned in T.Y. 2026-27: Mumbai profession ₹ 8,50,000; Country N (no DTAA, tax 18%): agri income ₹ 1,30,000, dividend ₹ 85,000, literary book royalty ₹ 6,25,000 (expenses ₹ 75,000), business loss ₹ 1,10,000 (set-off not allowed in N). Compute total income and net tax liability.</p>",
+    "solution_html": "<p><strong>Total Income:</strong> PGBP (₹ 8,50,000 + ₹ 5,50,000 − ₹ 1,10,000) ₹ 12,90,000 + IFOS (₹ 1,30,000 + ₹ 85,000) ₹ 2,15,000 = GTI ₹ 15,05,000 − s. 151 ₹ 3,00,000 = <strong>₹ 12,05,000</strong>.</p>\n<p><strong>Tax before relief:</strong> ₹ 1,74,000 + 4% HEC ₹ 6,960 = <strong>₹ 1,80,960</strong> (Avg Indian rate = <strong>15.02%</strong> &lt; 18%).</p>\n<p><strong>Doubly taxed income (Country N):</strong> ₹ 1,30,000 + (₹ 5,50,000 − ₹ 3,00,000) + ₹ 85,000 − ₹ 1,10,000 = <strong>₹ 3,55,000</strong>. Relief u/s 160 @ 15.02% = <strong>₹ 53,321</strong>.<br><strong>Net tax liability</strong> = ₹ 1,80,960 − ₹ 53,321 = ₹ 1,27,639 → <strong>₹ 1,27,640</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch22_tyk10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 22 (Double Taxation Relief) - Test Your Knowledge Q10",
+    "chapter_name": [
+      "Double Taxation Relief",
+      "Unilateral Relief Across Countries S & T (Default Regime)",
+      "Section 160",
+      "Section 202"
+    ],
+    "placement": 2,
+    "marks": 8,
+    "question_html": "<p>Mr. Ravi (resident, age 45, default tax regime) earned in T.Y. 2026-27: Mumbai business ₹ 4,40,000; ICICI savings interest ₹ 42,000; Country S (no DTAA, tax 16%): agri income ₹ 94,000, art book royalty ₹ 7,80,000 (expenses ₹ 50,000); Country T (no DTAA, tax 20%): dividend ₹ 2,65,000, house rent ₹ 3,30,000 (municipal tax ₹ 10,000, not allowed in T). Compute total income and net tax liability.</p>",
+    "solution_html": "<p><strong>Total Income:</strong> HP (Country T: ₹ 3,20,000 − 30%) ₹ 2,24,000 + PGBP (₹ 4,40,000 + ₹ 7,30,000) ₹ 11,70,000 + IFOS (₹ 42,000 + ₹ 94,000 + ₹ 2,65,000) ₹ 4,01,000 = <strong>₹ 17,95,000</strong> (no Chapter VIII deduction under default regime).</p>\n<p><strong>Tax before relief:</strong> ₹ 1,59,000 + 4% HEC ₹ 6,360 = <strong>₹ 1,65,360</strong> (Avg Indian rate = <strong>9.21%</strong>).</p>\n<p><strong>Relief u/s 160:</strong><br>• Country S (₹ 94,000 + ₹ 7,30,000 = ₹ 8,24,000) @ 9.21% = <strong>₹ 75,890</strong>.<br>• Country T (₹ 2,24,000 + ₹ 2,65,000 = ₹ 4,89,000) @ 9.21% = <strong>₹ 45,037</strong>.<br>Total relief = ₹ 1,20,927 → <strong>Net tax liability</strong> = ₹ 1,65,360 − ₹ 1,20,927 = ₹ 44,433 → <strong>₹ 44,430</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch23_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 23 (Advance Rulings) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Advance Rulings",
+      "Withdrawal of BAR Application",
+      "Section 383(3)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Q, a non-resident, made an application to the Board for Advance Rulings (BAR) on 3.4.2026 regarding a proposed transaction. On 1.5.2026, he decides to withdraw the application. Can he withdraw it on 1.5.2026?</p>",
+    "solution_html": "<p><strong>Yes.</strong> Under <strong>section 383(3)</strong>, an applicant may withdraw an advance ruling application within <strong>30 days</strong> from the date of the application. Since 30 days from 3.4.2026 (i.e., up to 3.5.2026) have not elapsed on 1.5.2026, Q can validly withdraw the application.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch23_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 23 (Advance Rulings) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Advance Rulings",
+      "Advance Ruling Declared Void Ab Initio",
+      "Section 386"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Examine when an advance ruling pronounced by the Board for Advance Rulings can be declared void and state the consequences thereof.</p>",
+    "solution_html": "<p>Under <strong>section 386</strong>, the BAR may declare an advance ruling <strong>void ab initio</strong> (on representation by PCIT/CIT or otherwise) if it finds that the ruling was obtained by <strong>fraud or misrepresentation of facts</strong>.</p>\n<p><strong>Consequence:</strong> All provisions of the Act apply as if no advance ruling had been made (after excluding the period from the date of the advance ruling to the date of the s. 386 order). Copies of the order are sent to the applicant and PCIT/CIT.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch23_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 23 (Advance Rulings) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Advance Rulings",
+      "Powers of BAR (Civil Court Powers)",
+      "Section 387",
+      "Section 246"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Examine the correctness of the statement: \"The Board for Advance Rulings has the powers of compelling the production of books of account.\"</p>",
+    "solution_html": "<p><strong>The statement is correct.</strong> Under <strong>section 387</strong>, the BAR has all powers vested in a Civil Court under the Code of Civil Procedure, 1908 as referred to in section 246, namely: (1) discovery and inspection; (2) enforcing attendance and examining on oath; (3) <strong>compelling production of books of account and other documents</strong>; and (4) issuing commissions.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch23_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 23 (Advance Rulings) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Advance Rulings",
+      "Scope of Advance Ruling",
+      "Section 380"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Examine the correctness of the statement: \"The term 'Advance Ruling' includes within its scope a determination by the Board for Advance Rulings only in relation to a transaction undertaken by a non-resident applicant.\"</p>",
+    "solution_html": "<p><strong>The statement is incorrect.</strong> Under <strong>section 380</strong>, \"advance ruling\" also includes determinations by BAR in relation to:</p>\n<ul><li>Tax liability of a non-resident arising from a transaction undertaken/proposed by a <strong>resident applicant</strong> with such non-resident;</li><li>Tax liability of a <strong>resident applicant</strong> (law or fact) arising from a transaction undertaken/proposed by such applicant;</li><li>An issue relating to computation of total income pending before an income-tax authority or ITAT; and</li><li>Whether an arrangement proposed by a resident or non-resident is an <strong>impermissible avoidance arrangement</strong> under Chapter XI (GAAR).</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch23_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 23 (Advance Rulings) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Advance Rulings",
+      "Appeal Against BAR Ruling",
+      "Section 389"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>What is the remedy available to an applicant aggrieved by the ruling of the Board for Advance Rulings, and what is the time limit for exercising this remedy?</p>",
+    "solution_html": "<p>Under <strong>section 389</strong>, an aggrieved applicant may file an <strong>appeal to the High Court</strong> against a ruling of the BAR within <strong>60 days</strong> from the date of communication of the ruling.</p>\n<p>The High Court may condone a further delay of up to <strong>30 days</strong> if satisfied that the appellant was prevented by sufficient cause from presenting the appeal within 60 days.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch23_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 23 (Advance Rulings) - Test Your Knowledge Q6",
+    "chapter_name": [
+      "Advance Rulings",
+      "Rectification Power of BAR",
+      "Rule 15 of e-Advance Rulings Scheme, 2022"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Whether the Board for Advance Rulings has the power to rectify its own ruling?</p>",
+    "solution_html": "<p><strong>Yes.</strong> Under <strong>Rule 15 of the e-Advance Rulings Scheme, 2022</strong>, the BAR may amend any order passed by it to rectify any <strong>mistake apparent from the record</strong>, <strong>before the ruling has been given effect to by the Assessing Officer</strong>.</p>\n<p>Such amendment may be made <em>suo motu</em> or on application by the applicant or PCIT/CIT, after giving both parties a reasonable opportunity of being heard.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Illustration 1",
     "chapter_name": [
       "Transfer Pricing",
-      "International Taxation",
-      "Section 92A",
-      "Section 92B",
-      "Secondary Adjustment",
-      "Section 92CE"
+      "CUP Method & Warranty Adjustment",
+      "Section 165"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>US Ltd. (USA) sells 50,000 computer monitors to its Indian subsidiary IND Ltd. @ ₹ 11,000/unit (warranty handled by IND Ltd.) and also sells identical monitors to unrelated CMI Ltd. @ ₹ 10,000/unit (with 3-month warranty by US Ltd.; standard extended warranty is ₹ 1,000 p.a.). Compute the ALP and addition to IND Ltd.'s income.</p>",
+    "solution_html": "<p>Using <strong>CUP Method</strong>: Sale price to CMI Ltd. = ₹ 10,000 less 3-month warranty cost (₹ 1,000 × 3/12 = ₹ 250) = <strong>ALP ₹ 9,750/unit</strong>.</p>\n<p>Actual price paid by IND Ltd. = ₹ 11,000/unit → Excess = ₹ 1,250/unit.<br><strong>Addition to total income of IND Ltd.</strong> = ₹ 1,250 × 50,000 units = <strong>₹ 6,25,00,000</strong> (no Chapter VIII deduction allowable on enhanced income).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Illustration 2",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Resale Price Method (RPM)",
+      "Section 165",
+      "Rule 79"
+    ],
+    "placement": 5,
+    "marks": 6,
+    "question_html": "<p>Earth (P) Ltd. bought electronic goods from its AE Sun Pte. Ltd. (Singapore) and sold them for ₹ 20 crores (GP 15%; 6-month warranty; international brand value benefit 1% of sale price). Similar goods from unrelated Oceania Ltd. (UK) were sold for ₹ 15 crores (GP 20%; 12-month warranty; warranty cost 2% of sale price). Compute ALP under Resale Price Method.</p>",
+    "solution_html": "<p>Resale price of Sun Pte. Ltd. goods = ₹ 20,00,00,000<br>Less: Normal GP margin (20% of ₹ 20 cr) = (₹ 4,00,00,000) → ₹ 16,00,00,000<br>Add: Brand value benefit (1% of ₹ 20 cr) = ₹ 20,00,000<br>Less: Warranty difference (6 months vs. 12 months: 2% × 6/12 × ₹ 20 cr) = (₹ 20,00,000)<br><strong>Arm's Length Price (ALP)</strong> = <strong>₹ 16,00,00,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_ill3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Illustration 3",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Cost Plus Method (CPM)",
+      "Section 165",
+      "Rule 79"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>ABC Ltd. (Canada, holds 35% in LMN Ltd., India) was billed by LMN Ltd. for 120 man-hours @ ₹ 1,800/hr (cost ₹ 2,25,000). LMN Ltd. billed unrelated XYZ Ltd. @ ₹ 2,800/hr (GP 50% on cost). Differences: ABC provides technology support (18% of GP), quantity discount (10% of GP), no marketing risk/cost for LMN (12% of GP), and LMN gives 1-month credit to ABC (2% of GP). Compute ALP and income increase under Cost Plus Method.</p>",
+    "solution_html": "<p>Unrelated GP mark-up = 50%. Adjustments (as % of 50% GP):<br>Less: Technology support (18% × 50% = 9%), Quantity discount (10% × 50% = 5%), Marketing risk/cost saved (12% × 50% = 6%) → 50% − 20% = 30%.<br>Add: 1-month credit cost (2% × 50% = 1%) → <strong>Arm's length GP mark-up = 31%</strong>.</p>\n<p>ALP billed value = ₹ 2,25,000 + 31% (₹ 69,750) = <strong>₹ 2,94,750</strong>.<br>Actual billed = 120 × ₹ 1,800 = ₹ 2,16,000 → <strong>Income to be increased by ₹ 78,750</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_ill4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Illustration 4",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Transactional Net Margin Method (TNMM)",
+      "Section 162",
+      "Section 165"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>Andes Inc. (Malaysia) advanced MD 1,60,000 (1 MD = ₹ 45) to Andes Ltd. (India; total assets book value ₹ 125L). Andes Ltd. spent 50,000 man-hours providing software backup to Andes Inc. (cost MD 75/hr; billed MD 90.75/hr). Comparable unrelated Gama Ltd. had Direct cost ₹ 600L, Indirect cost ₹ 200L, Operating profit ₹ 200L. Compute ALP under TNMM and income adjustment.</p>",
+    "solution_html": "<p>Loan = MD 1,60,000 × ₹ 45 = ₹ 72L = <strong>57.6%</strong> (&ge; 51%) of ₹ 125L assets → AEs u/s 162(1)(b).</p>\n<p>Gama Ltd. operating profit to cost = 200 / 800 = <strong>25%</strong>.<br>Andes Ltd. cost/hr = MD 75 × ₹ 45 = ₹ 3,375 → ALP/hr = ₹ 3,375 + 25% (₹ 843.75) = <strong>₹ 4,218.75</strong>.<br>Total ALP (50,000 hrs) = <strong>₹ 21,09,37,500</strong>; Actual billed (MD 90.75 × ₹ 45 × 50,000) = ₹ 20,41,87,500 → <strong>Income adjustment = ₹ 67,50,000</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_ill5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Illustration 5",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Advance Pricing Agreement (APA) Applicability",
+      "Section 168"
     ],
     "placement": 3,
-    "marks": 6,
-    "question_html": "<p><strong>(i)</strong> Laurus Labs Limited specializes in providing scientific research services to various non-resident clients, including Meta Inc. A key aspect of this arrangement is that Meta Inc. extends a guarantee for 12% of Laurus Labs Limited’s total loans. The primary consideration here is whether this financial guarantee constitutes an “international transaction” under the transfer pricing provisions of the Income-tax Act, 1961. <strong>(2 Marks)</strong></p>\n<br>\n<p><strong>(ii)</strong> Without prejudice to the answer to (i) above, if transfer pricing provisions are applicable and the Assessing Officer has made a primary adjustment of ₹ 310 lakhs to the transfer price for P.Y. 2022-23 through an order dated 01.04.2024, which has been accepted by Laurus Labs Limited, what are the statutory compliance requirements under the Income-tax Act, 1961?</p>\n<p>Furthermore, if the transaction is denominated in Indian Rupees and the adjusted amount is not repatriated as on 31.03.2025, what would be the tax implications for non-compliance. Given that the one year marginal cost of fund lending rate of State Bank of India as on 1.4.2024 is 9%. <strong>(4 Marks)</strong></p>",
-    "solution_html": "<p><strong>(i)</strong> Provision of scientific research services falls within the scope of international transaction under section 92B. Laurus Labs Limited and Meta Inc. are deemed to be associated enterprises as per section 92A(2)(d), since Meta Inc. guarantees not less than 10% of the total borrowings of Laurus Labs Limited. Since there is an international transaction between associated enterprises, transfer pricing provisions are attracted in this case.</p>\n<br>\n<p><strong>(ii)</strong> Where the Assessing Officer has made a primary adjustment of ₹ 310 lakhs to the transfer price and the same has been accepted by Laurus Labs Limited, secondary adjustment has to be made in the books of account as per section 92CE, since the primary adjustment made by the Assessing Officer and accepted by Laurus Labs Limited exceeds ₹ 100 lakhs and the primary adjustment is in relation to P.Y.2022-23.</p>\n<p>The excess money determined based on the primary adjustment has to be repatriated to India within 90 days from the date of order, failing which the same would be deemed as an advance and interest would be attracted at the one-year marginal cost of fund lending rate of State Bank of India as on 1.4.2024 + 3.25%, since the international transaction has been denominated in Indian Rupees.</p>\n<p>In this case, since the excess money has not been repatriated within 90 days, the same would be deemed to be an advance made by Laurus Labs Limited to Meta Inc. and interest would be attracted@12.25% (9% + 3.25%) from 1.4.2024, being the date of the order of the Assessing Officer. The interest would amount to <strong>₹ 37.975 lakhs</strong> (i.e., 12.25% of ₹ 310 lakhs) for the P.Y.2024-25.</p>\n<p>Alternatively, Laurus Labs Limited can opt to pay additional income-tax@20.9664% (tax@18% plus surcharge@12% plus cess@4%) on ₹ 310 lakhs, which would amount to <strong>₹ 65 lakhs</strong>. In such a case, secondary adjustment is not required to be made.</p>"
+    "marks": 4,
+    "question_html": "<p>XYZ (P) Ltd. has been supplying goods to its foreign AE (continuing transactions). It filed an APA application on 15.3.2026 and signed the APA on 2.6.2026. From which tax year would the APA be applicable?</p>",
+    "solution_html": "<p>Since the APA application is for transactions of a continuing nature already occurring and was filed on <strong>15th March, 2026</strong> (before 1.4.2026), the APA would be applicable from <strong>T.Y. 2026-27</strong>.</p>"
   },
   {
-    "question_id": "dt_aprmtp25_II_4a",
-    "source": "Mock Test Paper - Series II: April 2025",
+    "question_id": "dt_may27_ch24_ill6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Illustration 6",
     "chapter_name": [
-      "Tax Deduction at Source (TDS)",
-      "Section 194A",
-      "Section 40(a)(ia)",
-      "Section 271C",
-      "Section 194D",
-      "Section 194J"
-    ],
-    "placement": 4,
-    "marks": 8,
-    "question_html": "<p><strong>(i)</strong> Vijaya Bank credited ₹ 65,50,000 as interest on deposits into a separate account for macro-monitoring purposes using its Core-branch Banking Solutions (CBS) software. However, no tax was deducted at source (TDS) on the credited interest, even in cases where the interest on certain deposits exceeded ₹ 40,000.</p>\n<p>The Assessing Officer disallowed 30% of interest expenditure, where interest on time deposits exceeded ₹ 40,000 and further levied a penalty under section 271C for non-deduction of TDS.</p>\n<p>Examine whether the action taken by the Assessing Officer is justified. <strong>(4 Marks)</strong></p>\n<br>\n<p><strong>(ii)</strong> Examine in the context of provisions contained in Chapter XVII of the Act and also work out the amount of tax to be deducted by the payer of income in the following cases:</p>\n<ol type=\"I\">\n  <li>\"Profit Commission\" of ₹ 1 lakh paid on 18.7.2024 by a re-insurance company to the insurer company after the expiry of the term of insurance and where there was no claim during the treaty.</li>\n  <li>Amrish, a part time director of Krish Pvt. Ltd. was paid an amount of ₹ 3,10,000 as fees which was actually in the nature of commission on sales for the period 1.4.2024 to 30.6.2024.</li>\n</ol>\n<p><strong>(4 Marks)</strong></p>",
-    "solution_html": "<p><strong>(i)</strong> The Explanation below section 194A(1) provides that where any income by way of interest other than interest on securities is credited to any account, whether called 'interest payable account' or 'suspense account' or by any other name, in the books of account of the person liable to pay such income, such crediting shall be deemed to be credit of such income to the account of the payee and provisions of section 194A, shall, thus, apply.</p>\n<p>However, the CBDT has, vide Circular No.3/2010 dated 2.3.2010, clarified that Explanation below section 194A(1) will not apply in cases of banks where credit is made to provisioning account on daily/monthly basis for the purpose of macro monitoring only by the use of CBS software.</p>\n<p>Since no constructive credit to the depositor's / payee's account takes place while calculating interest on daily / monthly basis in the CBS software used by banks, tax need not be deducted at source on such provisioning of interest by banks for the purposes of macro monitoring only.</p>\n<p>In such cases, tax shall be deducted at source on accrual of interest at the end of the financial year or at periodic intervals as per practice of the bank or as per the depositor's or payee’s requirement or on maturity or on encashment of time deposit, whichever event takes place earlier and wherever the aggregate amount of interest income credited or paid or likely to be credited or paid during the financial year by the bank exceeds the limits specified in section 194A i.e., ₹ 40,000.</p>\n<p>In view of the above, the action of the Assessing Officer in disallowing the interest expenditure credited in a separate account for macro monitoring purpose is not valid and consequent initiation of penalty proceedings under section 271C is not tenable in law.</p>\n<br>\n<p><strong>(ii) (I)</strong> Section 194D requires deduction of tax at source @10% from insurance commission, where the commission exceeds ₹ 15,000.</p>\n<p>Reinsurance is different from insurance since there is no direct contractual relationship between the person insured and the re-insurer. In order to attract section 194D, the commission or any other payment covered under the section should be a remuneration or reward for soliciting or procuring the insurance business. The insurance companies do not procure business for the reinsurance company nor does the reinsurer pay commission or other payment for soliciting the business from the insurance companies. Therefore, section 194D has no application.</p>\n<p>Hence, when profit commission is paid by a reinsurance company to an insurance company, after the expiry of the term of insurance, in respect of cases where there is no claim during the operation of the reinsurance treaty, tax deduction under section 194D is not attracted.</p>\n<p><strong>(II)</strong> Section 194J provides for deduction of tax at source @10% on any remuneration or fees or commission, by whatever name called, paid to a director, which is not in the nature of salary in respect of which tax is deductible at source under section 192.</p>\n<p>Hence, tax is to be deducted at source under section 194J @10% by Krish Pvt. Ltd. on the commission of ₹ 3,10,000 paid to Amrish, a part-time director. The tax deductible under section 194J would be <strong>₹ 31,000</strong>, being 10% of ₹ 3,10,000.</p>"
-  },
-  {
-    "question_id": "dt_aprmtp25_II_4b",
-    "source": "Mock Test Paper - Series II: April 2025",
-    "chapter_name": [
-      "Equalisation Levy",
-      "Section 40(a)(ib)",
-      "Advance Rulings",
-      "Section 245U"
+      "Transfer Pricing",
+      "Primary & Secondary Adjustment",
+      "Section 162(1)(b)",
+      "Section 170"
     ],
     "placement": 4,
     "marks": 6,
-    "question_html": "<p><strong>(i)</strong> Tekken Ltd., an Indian company engaged in the manufacturing and trading of video games under the brand name \"TIMETODIE\", undertook a large-scale publicity campaign in overseas markets to boost export sales. As part of its online advertising strategy, the company hired Moonland Inc., an Australian-based company with no permanent establishment (PE) in India, for digital advertising services. Tekken Ltd. paid ₹ 20 lakhs to Moonland Inc. for its services in the previous year 2024-25.</p>\n<p>Discuss the tax and TDS implications of such transaction both in the hands of Tekken Ltd. and Moonland Inc. <strong>(3 Marks)</strong></p>\n<br>\n<p><strong>(ii)</strong> The Board for Advance Rulings has the powers of issuing commissions – Examine the correctness or otherwise of this statement. <strong>(3 Marks)</strong></p>",
-    "solution_html": "<p><strong>(i)</strong> Chapter VIII of the Finance Act, 2016, \"Equalisation Levy\", provides for an equalisation levy of 6% of the amount of consideration for specified services received or receivable by a non-resident not having permanent establishment in India, from a resident in India who carries out business or profession, or from a non-resident having permanent establishment in India.</p>\n<p><strong>“Specified Service” means</strong></p>\n<ol>\n  <li>online advertisement;</li>\n  <li>any provision for digital advertising space or any other facility or service for the purpose of online advertisement and</li>\n  <li>any other service as may be notified by the Central Government.</li>\n</ol>\n<p>However, equalisation levy shall not be levied -</p>\n<ul>\n  <li>where the non-resident providing the specified services has a permanent establishment in India and the specified service is effectively connected with such permanent establishment.</li>\n  <li>the aggregate amount of consideration for specified service received or receivable during the previous year does not exceed ₹ 1 lakh.</li>\n  <li>where the payment for specified service is not for the purposes of carrying out business or profession.</li>\n</ul>\n<p>In the present case, equalisation levy @6% is chargeable on the amount of ₹ 20,00,000 received by Moonland Inc., a non-resident not having a PE in India from Tekken Ltd., an Indian company. Accordingly, Tekken Ltd. is required to deduct equalisation levy of <strong>₹ 1,20,000</strong> i.e., @6% of ₹ 20 lakhs, being the amount paid towards online advertisement services provided by Moonland Inc., a non-resident having no permanent establishment in India. Non-deduction of equalisation levy would attract disallowance under section 40(a)(ib) of 100% of the amount paid while computing business income.</p>\n<br>\n<p><strong>(ii)</strong> The statement is <strong>correct</strong>.</p>\n<p>Under section 245U, the Board for Advance Rulings shall have all the powers vested in the Civil Court under the Code of Civil Procedure, 1908 as are referred to in section 131.</p>\n<p>Accordingly, the Board for Advance Rulings shall have the same powers as are vested in a court under the Code of Civil Procedure, 1908, when trying a suit in respect of the following matters, namely -</p>\n<ol>\n  <li>discovery and inspection;</li>\n  <li>enforcing the attendance of any person, including any officer of a banking company and examining him on oath;</li>\n  <li>compelling the production of books of account and other documents; and</li>\n  <li>issuing commissions.</li>\n</ol>\n<p>Therefore, the Board for Advance Ruling has the powers of issuing commissions.</p>"
+    "question_html": "<p>On 1.4.2026, PQR Ltd. (India) lent ₹ 6 cr to XYZ Inc. (Singapore; total assets book value ₹ 10 cr) and sold 20,000 medical equipments to XYZ Inc. @ ₹ 7,400/unit. PQR Ltd. sells identical equipment to unrelated Y Ltd. @ ₹ 9,000/unit and X LLP @ ₹ 9,500/unit. (1) Are they AEs? (2) Compute ALP and income addition. (3) What are PQR Ltd.'s options on accepting the adjustment?</p>",
+    "solution_html": "<p><strong>(1) AEs:</strong> Loan ₹ 6 cr is <strong>60%</strong> (&ge; 51%) of ₹ 10 cr book value of assets → AEs u/s 162(1)(b).</p>\n<p><strong>(2) ALP (CUP):</strong> Dataset has 2 entries → Arithmetic mean = (₹ 9,000 + ₹ 9,500) / 2 = <strong>₹ 9,250/unit</strong>. Deviation (25%) &gt; 3% tolerance → Addition = (₹ 9,250 − ₹ 7,400) × 20,000 = <strong>₹ 3.7 crores</strong>.</p>\n<p><strong>(3) Secondary adjustment (s. 170):</strong> Since primary adjustment &ge; ₹ 1 cr, excess money of <strong>₹ 3.7 crores</strong> must be repatriated within <strong>90 days</strong> of A.O.'s order; otherwise deemed an advance attracting interest at 1-year MCLR (+ option to pay 18% + surcharge + HEC additional tax).</p>"
   },
   {
-    "question_id": "dt_aprmtp25_II_5a",
-    "source": "Mock Test Paper - Series II: April 2025",
+    "question_id": "dt_may27_ch24_ill7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Illustration 7",
     "chapter_name": [
-      "Return of Income",
-      "Section 139(1)",
-      "Section 56(2)(x)",
-      "Appeals and Revision",
-      "Section 254(2)",
-      "Section 260A"
+      "Transfer Pricing",
+      "Notified Jurisdictional Area (NJA) & TP",
+      "Section 176",
+      "Section 165"
     ],
     "placement": 5,
     "marks": 4,
-    "question_html": "<p><strong>(i)</strong> Examine whether the following persons are required to file return of income for A.Y.2025-26, giving brief reasons for your answer –</p>\n<ol type=\"I\">\n  <li>Mr. Govind, 28 years old, started his business in P.Y. 2024-25, making it his first year of operations. During the year, his turnover from business amounted to ₹ 70 lakhs, and his total income, as computed from his books of account is ₹ 2 lakhs. He has no other sources of income and has not claimed any deductions under Chapter VI-A or Section 10AA of the Income-tax Act, 1961.</li>\n  <li>Mr. Vicky, aged 54 years, received a gift of ₹ 50 lakhs from his son, Mr. Shravan (aged 26 years), who is employed in a company. He deposited the entire amount in his savings bank account with IDFC Bank on 28th March 2025. Subsequently, on 25th April 2025, he utilized ₹ 30 lakhs from the said sum to purchase a residential flat for self-occupation, while the remaining balance was transferred to a one-year fixed deposit on 28th April 2025. Mr. Vicky does not maintain any other bank account and does not have any additional sources of income, except for the interest accrued on the fixed deposit.</li>\n</ol>\n<p style=\"text-align: center;\"><strong>OR</strong></p>\n<p><strong>(ii)</strong> Examine the correctness or otherwise of the following propositions in the context of the Income-tax Act, 1961:</p>\n<ol type=\"I\">\n  <li>At the time of hearing of rectification application, the Income-tax Appellate Tribunal can re-appreciate the evidence produced during the proceedings of the appeal hearing.</li>\n  <li>The High Court cannot interfere with the factual finding recorded by the lower authorities and the Tribunal, without any valid reasons.</li>\n</ol>",
-    "solution_html": "<p><strong>(i) (I)</strong> As per section 139(1)(b), an individual is required to file his return if his total income, without giving effect to deductions under, inter alia, Chapter VI-A and section 10AA, exceeds the basic exemption limit. In this case, Mr. Govind’s total income of ₹ 2,00,000 is lower than the basic exemption limit of ₹ 3,00,000 / ₹ 2,50,000, as the case may be.</p>\n<p>However, such a person who is not required to file his return on account of his total income being lower than the basic exemption limit, would be required to file return of income if, inter alia, his turnover in business exceeds ₹ 60 lakhs during the previous year. In this case, since Mr. Govind’s turnover from business for the P.Y.2024-25 is ₹ 70 lakhs, <strong>he has to file return of his income for A.Y.2025-26.</strong></p>\n<p><strong>(II)</strong> Gift of ₹ 50 lakhs received from son is not taxable under section 56(2)(x) in the hands of Mr. Vicky, since his son is his relative, and gifts from a relative are excluded from the applicability of section 56(2)(x). The only income of Mr. Vicky for the P.Y.2024-25 would be interest on savings account for a period of 4 days from 28th March, 2025 to 31st March, 2025 on ₹ 50 lakhs, which would be lower than the basic exemption limit. As per section 139(1)(b), an individual is required to file his return if his total income exceeds the basic exemption limit. In this case, Mr. Vicky’s total income is lower than the basic exemption limit of ₹ 3,00,000 / ₹ 2,50,000, as the case may be.</p>\n<p>However, such a person who is not required to file his return on account of his total income being lower than the basic exemption limit, would be required to file return of income if, inter alia, the deposit in his savings account is ₹ 50 lakhs or more during the previous year.</p>\n<p>Since a deposit of ₹ 50 lakhs has been made in the savings account of Mr. Vicky in the P.Y.2024-25, <strong>he is required to file his return of income for A.Y.2025-26.</strong></p>\n<br>\n<p style=\"text-align: center;\"><strong>OR</strong></p>\n<p><strong>(ii) (I)</strong> The proposition is <strong>not correct</strong> as per law. This is because section 254(2) specifically empowers the Appellate Tribunal to amend any order passed by it, either suo-moto or on an application made by the assessee or Assessing Officer, with a view to rectify any mistake apparent from record, at any time within 6 months from the end of the month of the order sought to be amended.</p>\n<p>The powers of the Tribunal under section 254(2) relating to rectification of its order are very limited. Such powers are confined to rectifying any mistake apparent from the record. The mistake has to be such that for which no elaborate reasons or inquiry is necessary. Accordingly, the re-appreciation of evidence placed before the Tribunal during the course of the appeal hearing is not permitted. It cannot re-adjudicate the issue afresh under the garb of rectification <em>[CIT vs. Vardhman Spinning (1997) 226 ITR 296 (P & H), CIT v. Ballabh Prasad Agarwalla (1998) 233 ITR 354 (Cal.) & Niranjan & Co. Ltd. v. ITAT (1980) 122 ITR 519 (Cal.)]</em></p>\n<p><strong>(II)</strong> The proposition is <strong>correct</strong> in law. A finding of fact cannot be disturbed by the High Court in exercise of its powers under section 260A. The Income-tax Appellate Tribunal is the final fact finding authority and the findings of fact recorded by the Tribunal can be interfered with by the High Court under section 260A only on the ground that the same were without evidence or material, or if the finding is contrary to the evidence, or is perverse or there is no direct nexus between conclusion of fact and the primary fact upon which that conclusion is based.</p>\n<p>In CIT vs. P. Mohanakala (2007) 291 ITR 278 and M. Janardhana Rao v. Joint CIT (2005) 273 ITR 50, the Apex Court observed that the High Court had set aside the factual findings of the lower authorities and the Tribunal without any valid reason. The Apex Court held that the findings of fact could not be interfered with by the High Court without carefully considering the facts on record, the surrounding circumstances and the material evidence. There is no scope for interference with the factual findings, unless the findings are per se without reason or basis, perverse and/or contrary to the material on record.</p>\n<p>Hence, only if the issue gives rise to a substantial question of law, an appeal shall lie before the High Court.</p>"
+    "question_html": "<p>A Ltd. (India) provided technical services to XYZ Inc. (located in a Notified Jurisdictional Area) for ₹ 40 lakhs in Oct 2026, while charging ₹ 42 lakhs for similar services to unrelated PQR Inc. (non-NJA). Discuss tax implications u/s 176 r.w.s. 165.</p>",
+    "solution_html": "<p>Under <strong>section 176</strong>, any transaction with a person in an NJA is deemed an international transaction and both parties are deemed AEs. Taking ₹ 42 lakhs charged to PQR Inc. as ALP under CUP, A Ltd.'s income is increased by <strong>₹ 2 lakhs</strong> (no 3% tolerance band benefit is available for NJA transactions).</p>"
   },
   {
-    "question_id": "dt_aprmtp25_II_5b",
-    "source": "Mock Test Paper - Series II: April 2025",
+    "question_id": "dt_may27_ch24_ill8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Illustration 8",
     "chapter_name": [
-      "Penalties",
-      "Section 270A"
-    ],
-    "placement": 5,
-    "marks": 4,
-    "question_html": "<p>Determine the penalty leviable under section 270A of the Income-tax Act, 1961, in the case of Alibaba Ltd., an Indian company, considering that none of the additions or disallowances made during the assessment or reassessment fall under section 270A(6) and that the under-reported income does not result from misreporting.</p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars of total income of A.Y.2025-26</th>\n    <th>Alibaba Ltd., an Indian company (₹)</th>\n  </tr>\n  <tr>\n    <td>(1) As per the return of income furnished u/s 139(1)</td>\n    <td>(12,00,000)</td>\n  </tr>\n  <tr>\n    <td>(2) Determined under section 143(1)(a)</td>\n    <td>(7,50,000)</td>\n  </tr>\n  <tr>\n    <td>(3) Assessed under section 143(3)</td>\n    <td>(5,00,000)</td>\n  </tr>\n  <tr>\n    <td>(4) Reassessed under section 147</td>\n    <td>4,50,000</td>\n  </tr>\n</table>\n<p><em>Note - The total turnover of Alibaba Ltd. for the P.Y.2022-23 was ₹ 350 crore. The company has not opted for special provisions under section 115BAA or 115BAB.</em></p>",
-    "solution_html": "<p>Alibaba Ltd. is deemed to have under-reported its income since:</p>\n<ol>\n  <li>the assessment under 143(3) has the effect of reducing the loss determined in a return processed under section 143(1)(a); and</li>\n  <li>the reassessment under section 147 has the effect of converting the loss assessed under section 143(3) into income.</li>\n</ol>\n<p>Therefore, penalty is leviable under section 270A for under-reporting of income.</p>\n<p><strong>Computation of penalty leviable under section 270A</strong></p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>₹</th>\n    <th>₹</th>\n  </tr>\n  <tr>\n    <td><strong>Assessment under section 143(3)</strong><br>Under-reported income:</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Loss assessed u/s 143(3)</td>\n    <td>(5,00,000)</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>(-) Loss determined under section 143(1)(a)</td>\n    <td>(7,50,000)</td>\n    <td>2,50,000</td>\n  </tr>\n  <tr>\n    <td>Tax payable on under-reported income @ 25%</td>\n    <td></td>\n    <td>62,500</td>\n  </tr>\n  <tr>\n    <td>Add: HEC@4%</td>\n    <td></td>\n    <td>2,500</td>\n  </tr>\n  <tr>\n    <td><strong>Sub-Total</strong></td>\n    <td></td>\n    <td><strong>65,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Penalty leviable@50% of tax payable</strong></td>\n    <td></td>\n    <td><strong>32,500</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Reassessment under section 147</strong><br>Under-reported income:</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Total income reassessed under section 147</td>\n    <td>4,50,000</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>(-) Loss assessed under section 143(3)</td>\n    <td>(5,00,000)</td>\n    <td>9,50,000</td>\n  </tr>\n  <tr>\n    <td>Tax payable on under-reported income @ 25%</td>\n    <td></td>\n    <td>2,37,500</td>\n  </tr>\n  <tr>\n    <td>Add: HEC@4%</td>\n    <td></td>\n    <td>9,500</td>\n  </tr>\n  <tr>\n    <td><strong>Sub-Total</strong></td>\n    <td></td>\n    <td><strong>2,47,000</strong></td>\n  </tr>\n  <tr>\n    <td><strong>Penalty leviable@50% of tax payable</strong></td>\n    <td></td>\n    <td><strong>1,23,500</strong></td>\n  </tr>\n</table>\n<p><em>Note – The applicable rate of tax for Alibaba Ltd. for A.Y.2025-26 is 25%, since its turnover for the P.Y.2022-23 does not exceed ₹ 400 crores.</em></p>"
-  },
-  {
-    "question_id": "dt_aprmtp25_II_5c",
-    "source": "Mock Test Paper - Series II: April 2025",
-    "chapter_name": [
-      "Interpretation of Tax Treaties",
-      "Principle of Contemporanea Expositio",
-      "Teleological Interpretation"
-    ],
-    "placement": 5,
-    "marks": 6,
-    "question_html": "<p>Explain the following terms in the context of interpretation of tax treaties:</p>\n<ol type=\"i\">\n  <li>Principle of Contemporanea Expositio</li>\n  <li>Teleological Interpretation.</li>\n</ol>",
-    "solution_html": "<p><strong>(i) Principle of Contemporanea Expositio</strong></p>\n<p>A treaty’s terms are normally to be interpreted on the basis of their meaning at the time the treaty was concluded. However, this is not a universal principle.</p>\n<p>In Abdul Razak A. Meman’s (2005) 276 ITR 306, the AAR observed that “there can be little doubt that while interpreting treaties, regard should be had to material contemporanea expositio. This proposition is embodied in article 32 of the Vienna Convention and is also referred to in the decision of the Hon’ble Supreme Court in K. P. Varghese v. ITO [1981] 131 ITR 597.</p>\n<br>\n<p><strong>(ii) Teleological Interpretation</strong></p>\n<p>In this approach the treaty is to be interpreted so as to facilitate the attainment of the aims and objectives of the treaty. This approach is also known as the ‘objects and purpose’ method.</p>\n<p>In case of Union of India v. Azadi Bachao Andolan 263 ITR 706, the Supreme Court observed that “the principles adopted for interpretation of treaties are not the same as those in interpretation of statutory legislation. The interpretation of provisions of an international treaty, including one for double taxation relief, is that the treaties are entered into at a political level and have several considerations as their bases.”</p>\n<p>One instance is where the Apex Court agreed with the contention of the Appellant that “the preamble to the Indo-Mauritius DTAA recites that it is for ‘encouragement of mutual trade and investment’ and this aspect of the matter cannot be lost sight of while interpreting the treaty.</p>"
-  },
-  {
-    "question_id": "dt_aprmtp25_II_6a",
-    "source": "Mock Test Paper - Series II: April 2025",
-    "chapter_name": [
-      "Search and Seizure",
-      "Section 132B",
-      "General Anti-Avoidance Rule (GAAR)",
-      "International Taxation"
+      "Transfer Pricing",
+      "Higher TDS Rate for NJA Resident",
+      "Section 176(5)",
+      "Section 207"
     ],
     "placement": 6,
+    "marks": 4,
+    "question_html": "<p>Non-resident Mr. X (resident of an NJA) is due to receive ₹ 5 lakhs interest in March 2027 from a notified infrastructure debt fund (expenses ₹ 10,000). Discuss tax liability and TDS implications u/s 176 r.w.s. 207 and 393.</p>",
+    "solution_html": "<p><strong>Tax liability u/s 207:</strong> Concessional rate of 5% on gross ₹ 5L + 4% HEC = <strong>₹ 26,000</strong> (expenses ₹ 10,000 disallowed).</p>\n<p><strong>TDS u/s 176(5):</strong> Notwithstanding the 5% rate u/s 393(2)[5], for a person in an NJA, TDS must be deducted at the highest of rates in force, Act rate, or <strong>30%</strong> (+ 4% HEC = 31.2%, i.e., ₹ 1,56,000). Mr. X can claim refund of excess TDS in his return.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_ill9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Illustration 9",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Limitation of Interest Deduction (Thin Capitalisation)",
+      "Section 177",
+      "Section 162"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>ND Ltd. (India) borrowed ₹ 90 cr on 1.4.2026 @ 10% p.a. from TM Inc. (London), guaranteed by TY Inc. (UK). TD Inc. (NR) holds 40% voting power in both ND Ltd. and TY Inc. Net profit of ND Ltd. for T.Y. 2026-27 was ₹ 11 cr after debiting this interest (₹ 9 cr), depreciation ₹ 5 cr, and income-tax ₹ 4 cr. Compute allowable interest u/s 177 and treatment of disallowed interest.</p>",
+    "solution_html": "<p>ND Ltd. and TY Inc. are AEs u/s 162(1)(a)(iii) (40% common voting power). Since AE TY Inc. guaranteed the loan, it is deemed issued by an AE u/s <strong>177</strong>.</p>\n<p><strong>EBITDA</strong> = ₹ 11 cr + ₹ 9 cr (interest) + ₹ 5 cr (dep.) + ₹ 4 cr (tax) = <strong>₹ 29 crores</strong>. 30% of EBITDA = <strong>₹ 8.70 crores</strong>.<br>Disallowed interest = lower of excess over 30% EBITDA (₹ 9 cr − ₹ 8.70 cr = <strong>₹ 0.30 cr / ₹ 30 lakhs</strong>) or AE interest (₹ 9 cr) = <strong>₹ 30 lakhs</strong>.<br><strong>Allowable interest</strong> = <strong>₹ 8.70 crores</strong>. Disallowed ₹ 30 lakhs can be carried forward for <strong>8 succeeding tax years</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Consequences & Remedies for ALP Adjustment",
+      "Section 165",
+      "Section 275"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Examine the consequences if the A.O. makes an ALP adjustment following a TPO order resulting in an increase in taxable income, and state the remedies available to the assessee to dispute such adjustment.</p>",
+    "solution_html": "<p><strong>Consequences:</strong> (1) No Chapter VIII deduction is allowed on the enhanced income; (2) No corresponding downward adjustment is made to the other AE's income (for payments subject to TDS).</p>\n<p><strong>Remedies:</strong> (1) File objections before <strong>DRP u/s 275</strong> within 30 days of draft order (then ITAT); OR (2) Appeal to <strong>CIT(A) u/s 357</strong> within 30 days of demand notice; OR (3) Revision petition to PCIT/CIT <strong>u/s 378</strong> within 1 year (after waiving appeal right).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Associated Enterprises Criteria",
+      "Section 162(1)(d)",
+      "Section 162(1)(g)"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>ABC Inc. can appoint 6 non-executive directors out of 12 on the Board of XYZ Ltd. (India). Further, out of ₹ 500 crores raw materials/consumables needed by XYZ Ltd. in T.Y. 2026-27, ₹ 48 crores are sourced locally and the balance ₹ 452 crores is supplied by ABC Inc. at prices and conditions fixed by ABC Inc. Are ABC Inc. and XYZ Ltd. Associated Enterprises?</p>",
+    "solution_html": "<p><strong>Director test (s. 162(1)(d)):</strong> Not met — ABC Inc. appoints 6 of 12 (exactly half, not <em>more than half</em>) and none is an executive director.</p>\n<p><strong>Raw material test (s. 162(1)(g)):</strong> Met — ABC Inc. supplies ₹ 452 cr / ₹ 500 cr = <strong>90.4%</strong> (&ge; 90%) and determines prices and conditions. Hence, ABC Inc. and XYZ Ltd. are <strong>Associated Enterprises u/s 162(1)(g)</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Transfer Pricing",
+      "CUP Method (FOB vs. CIF)",
+      "Section 165"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>I. Ltd. (India) supplied billets to its UK holding company U. Ltd. @ Euro 500/MT (FOB) and to unrelated UK company V. Ltd. @ Euro 700/MT (CIF), where insurance and freight are Euro 200/MT. Compute the ALP for the transaction with U. Ltd.</p>",
+    "solution_html": "<p>Under <strong>CUP Method</strong>, adjusting V. Ltd.'s CIF price to FOB: Euro 700 − Euro 200 (insurance &amp; freight) = <strong>Euro 500 per MT</strong>.</p>\n<p>Since the ALP (Euro 500/MT) equals the actual price charged to U. Ltd. (Euro 500/MT), the transaction is at <strong>arm's length</strong> (no adjustment required).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Penalties & Fees for TP Non-Compliance",
+      "Section 439(11)",
+      "Section 442(1)",
+      "Section 428(d)"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>Yen Ltd. (Japan) holds 55% in X Ltd. (India) and appoints 4 of 7 directors. For international transactions of ₹ 300 lakhs, X Ltd. failed to maintain records u/s 171, did not report the transaction, and failed to furnish Form u/s 172. The A.O. added ₹ 30,00,000 and issued penalty notices. Advise X Ltd.</p>",
+    "solution_html": "<p>Yen Ltd. and X Ltd. are AEs u/s 162. X Ltd. loses penalty immunity u/s 439(8)(d) and faces:</p>\n<ul><li><strong>Misreporting penalty u/s 439(11)(f) r.w.s. 439(10):</strong> <strong>200% of tax payable</strong> on the ₹ 30,00,000 addition for failure to report the international transaction.</li><li><strong>Record/reporting penalty u/s 442(1)(a)/(b):</strong> <strong>2% of ₹ 300 lakhs = ₹ 6,00,000</strong> (single 2% levy even if multiple limbs apply).</li><li><strong>Accountant's report fee u/s 428(d) (for s. 172 default):</strong> <strong>₹ 50,000</strong> (delay up to 1 month) or <strong>₹ 1,00,000</strong> (thereafter).</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch24_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Comprehensive TP Adjustments (CUP)",
+      "Section 162",
+      "Section 165"
+    ],
+    "placement": 2,
     "marks": 8,
-    "question_html": "<p><strong>(i)</strong> In a search operation conducted under section 132 of the Income-tax Act on 31.10.2024, the department seized cash amounting to ₹ 25 lakhs. The assessee, after duly explaining the source of the seized cash, submitted an application on 15.12.2024 requesting its release. However, the department declined the request. The assessee seeks your opinion on, the following issues:</p>\n<ol type=\"i\">\n  <li>Can the department retain the seized cash even after the assessee has explained its source?</li>\n  <li>If yes, then to what extent and upto what period?</li>\n</ol>\n<p><strong>(4 Marks)</strong></p>\n<br>\n<p><strong>(ii)</strong> Under the tax treaty between India and Country X, capital gains from the sale of shares of Red Chilies Ltd., an Indian company, are taxable only in Country X, provided the transferor is a resident of Country X, except when the transferor holds more than 10% equity in Red Chilies Ltd. X Ltd., a resident of Country X, invests in Red Chilies Ltd. through its two wholly owned subsidiaries, Lalit Ltd. and Mohan Ltd., both incorporated in Country X. Each subsidiary individually holds 9.95% shares, resulting in a combined holding of 19.9% in Red Chilies Ltd. The subsidiaries sell the shares of Red Chilies Ltd and claim exemption as each is holding less than 10% equity shares in the Indian company. Examine whether GAAR be invoked to deny treaty benefit?</p>\n<p><strong>(4 Marks)</strong></p>",
-    "solution_html": "<p><strong>(i)</strong> The proviso to section 132B(1)(i) provides that where the person concerned makes an application to the Assessing Officer, within 30 days from the end of the month in which the asset was seized, for release of the asset and the nature and source of acquisition of the asset is explained to the satisfaction of the Assessing Officer, then, the Assessing Officer may, with the prior approval of the Principal Chief Commissioner or Chief Commissioner or Principal Commissioner or Commissioner, release the asset after recovering the existing liability under the Income-tax Act, 1961, etc. out of such asset. ‘Existing liability’, however, does not include advance tax payable. Such asset or portion thereof has to be released within 120 days from the date on which the last of the authorisations for search under section 132 was executed.</p>\n<p>In this case, since the application was made to the Assessing Officer within 30 days from the end of the month in which search was conducted, the department may retain only the amount of existing liability, if any, and the balance may have to be released within 120 days from the date on which the last of the authorisations for search under section 132 was executed.</p>\n<p><strong>Note:</strong> It may be noted that one of the conditions mentioned above for release of an asset is that the nature and source of acquisition of the asset should be explained to the satisfaction of the Assessing Officer. However, in this case, it has been given that the assessee’s application for release of the asset, explaining the sources thereof, was turned down by the Department. If the application was turned down by the Department due to the reason that it was not satisfied with the explanation given by the assessee as to the nature and source of acquisition of the asset, then, the asset (in this case, cash) cannot be released, since the condition mentioned above is not satisfied.</p>\n<br>\n<p><strong>(ii)</strong> The above arrangement of splitting the investment through two subsidiaries appears to be with the intention of obtaining tax benefit under the treaty. Further, there appears to be no commercial substance in creating two subsidiaries as they do not change the economic condition of investor X Ltd. in any manner (i.e. on business risks or cash flow), and reveals a tainted element of abuse of tax laws.</p>\n<p>Hence, the arrangement can be treated as an impermissible avoidance arrangement by invoking GAAR. Consequently, treaty benefit would be denied by ignoring Lalit Ltd. and Mohan Ltd., the two subsidiaries, or by treating Lalit Ltd. and Mohan Ltd. as one and the same company for tax computation purposes.</p>"
+    "question_html": "<p>Anush Motors Ltd. (India) declared ₹ 300 cr PGBP income before: (i) 10,000 cars sold to Rida Ltd. (US, 30% voting power) at $ 200/car less than unrelated Shingto Ltd.; (ii) $ 1,20,00,000 royalty paid to Kyoto Ltd. (US, sole owner of manufacturing tech) vs. $ 90,00,000 charged to another Indian co.; (iii) Euro 1,000 cr loan @ 10% p.a. from Dorf Ltd. (Germany; total assets ₹ 90,000 cr) vs. 9% p.a. charged to another Indian co. (1 $ = ₹ 83; 1 Euro = ₹ 94; ignore s. 177). Compute total income.</p>",
+    "solution_html": "<p>All three are AEs (Rida: 30% voting power; Kyoto: sole tech owner u/s 162(1)(f); Dorf: Euro 1,000 cr × ₹ 94 = ₹ 94,000 cr &gt; 51% of ₹ 90,000 cr assets u/s 162(1)(b)):</p>\n<ul><li>Declared income: ₹ 300.00 cr</li><li>(i) Cars underpricing ($ 200 × 10,000 × ₹ 83): + ₹ 16.60 cr</li><li>(ii) Excess royalty ($ 30,00,000 × ₹ 83): + ₹ 24.90 cr</li><li>(iii) Excess interest (1% × Euro 1,000 cr × ₹ 94): + ₹ 940.00 cr</li><li><strong>Total Income</strong> = <strong>₹ 1,281.50 crores</strong>.</li></ul>"
   },
   {
-    "question_id": "dt_aprmtp25_II_6b",
-    "source": "Mock Test Paper - Series II: April 2025",
+    "question_id": "dt_may27_ch24_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Test Your Knowledge Q6",
     "chapter_name": [
-      "Place of Effective Management (POEM)",
-      "Residential Status",
-      "Active Business Outside India (ABOI)"
+      "Transfer Pricing",
+      "Legislative Objective of Transfer Pricing",
+      "Chapter X"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Examine the legislative objective of introducing transfer pricing provisions in relation to international transactions under Chapter X of the Income-tax Act, 2025.</p>",
+    "solution_html": "<p>Multinational groups can manipulate intra-group prices for goods, services, or intangibles to shift profits from high-tax jurisdictions like India to low-tax/tax-haven jurisdictions, eroding India's tax base.</p>\n<p>Chapter X provides a statutory framework to compute income from international transactions at <strong>Arm's Length Price (ALP)</strong>, thereby <strong>preventing tax avoidance through profit shifting</strong> and safeguarding India's rightful tax revenue.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_tyk7",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Test Your Knowledge Q7",
+    "chapter_name": [
+      "Transfer Pricing",
+      "TP Adjustments & Denial of Section 144 SEZ Deduction",
+      "Section 165(7)",
+      "Section 144"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>XE Ltd. (SEZ unit; income before TP ₹ 1,200L; Zilla Inc. holds 28%): (i) Sold 1,00,000 T-shirts to Zilla Inc. @ $ 2 vs. $ 3 to unrelated Kennedy Inc.; (ii) Paid $ 10,000 guarantee fee to Zilla Inc. vs. $ 7,000 to unrelated party; (iii) Paid $ 15,000 for customer details vs. $ 10,000 to unrelated party (1 $ = ₹ 64). Compute TP adjustments and state whether s. 144 deduction is available on the enhanced income.</p>",
+    "solution_html": "<p><strong>TP Adjustments (CUP Method):</strong><br>• (i) T-shirts ($ 1 × 1,00,000 × ₹ 64) = ₹ 64.00 lakhs<br>• (ii) Guarantee fee ($ 3,000 × ₹ 64) = ₹ 1.92 lakhs<br>• (iii) Market research ($ 5,000 × ₹ 64) = ₹ 3.20 lakhs<br><strong>Total enhancement</strong> = <strong>₹ 69.12 lakhs</strong> → Enhanced income = <strong>₹ 1,269.12 lakhs</strong>.</p>\n<p><strong>Section 144 deduction:</strong> Under <strong>section 165(7)</strong>, <strong>no deduction under Chapter VIII (including s. 144)</strong> is allowable in respect of the enhanced income of ₹ 69.12 lakhs.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_tyk8",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Test Your Knowledge Q8",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Associated Enterprises Tests",
+      "Section 162(1)"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Examine whether the enterprises are Associated Enterprises u/s 162(1): (i) PQR Inc. (USA) lent ₹ 170 cr to Mahanadi Ltd. (book value of assets ₹ 300 cr; market value ₹ 320 cr); (ii) Queenland plc (France) can appoint 3 non-executive directors out of 8 on Godavari Ltd.'s Board; (iii) Zoel GmbH (Germany) supplies ₹ 830 cr out of ₹ 900 cr raw materials of Saraswati Ltd. at prices and terms decided by Zoel GmbH.</p>",
+    "solution_html": "<ul><li><strong>(i) Yes (s. 162(1)(b)):</strong> Loan ₹ 170 cr / Book value ₹ 300 cr = <strong>56.67%</strong> (&ge; 51%; market value is irrelevant).</li><li><strong>(ii) No (s. 162(1)(d)):</strong> 3 out of 8 = <strong>37.50%</strong> (not &gt; 50%) and none is an executive director.</li><li><strong>(iii) Yes (s. 162(1)(g)):</strong> Supplies = ₹ 830 cr / ₹ 900 cr = <strong>92.22%</strong> (&ge; 90%) and prices/terms are decided by Zoel GmbH.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch24_tyk9",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Test Your Knowledge Q9",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Section 177 Interest Disallowance (Guaranteed Loan)",
+      "Section 177",
+      "Section 162"
     ],
     "placement": 6,
     "marks": 6,
-    "question_html": "<p>Mischief Ltd. is a company incorporated in Maldives and 55% of its shares are held by Kaveri (P) Ltd., an Indian company. Mischief Ltd. has its presence in India also. The details relating to Mischief Ltd. for the P.Y.2024-25, are as under:</p>\n<table border=\"1\">\n  <tr>\n    <th>Particulars</th>\n    <th>India</th>\n    <th>Maldives</th>\n  </tr>\n  <tr>\n    <td colspan=\"3\"><strong>1. Assets</strong></td>\n  </tr>\n  <tr>\n    <td>Fixed assets at depreciated values for tax purposes (₹ in crores)</td>\n    <td>120</td>\n    <td>80</td>\n  </tr>\n  <tr>\n    <td>Intangible assets (₹ in crores)</td>\n    <td>50</td>\n    <td>200</td>\n  </tr>\n  <tr>\n    <td>Other assets (value as per books of account) (₹ in crores)</td>\n    <td>40</td>\n    <td>120</td>\n  </tr>\n  <tr>\n    <td colspan=\"3\"><strong>2. Income</strong></td>\n  </tr>\n  <tr>\n    <td>Income from trading operations (₹ in crores)<br>The above figure includes:</td>\n    <td>25</td>\n    <td>50</td>\n  </tr>\n  <tr>\n    <td>(i) Income from transactions where purchases are from associated enterprises and sales are to unrelated parties</td>\n    <td>2</td>\n    <td>4</td>\n  </tr>\n  <tr>\n    <td>(ii) Income from transactions where sales are to associated enterprises and purchases are from unrelated parties</td>\n    <td>3</td>\n    <td>5</td>\n  </tr>\n  <tr>\n    <td>(iii) Income from transactions where both purchases and sales are from/to associated enterprises</td>\n    <td>5</td>\n    <td>10</td>\n  </tr>\n  <tr>\n    <td>Interest and dividend from investments (₹ in crores)</td>\n    <td>20</td>\n    <td>15</td>\n  </tr>\n  <tr>\n    <td colspan=\"3\"><strong>3. Employment Details</strong></td>\n  </tr>\n  <tr>\n    <td>Number of employees (Residents in respective countries)</td>\n    <td>70</td>\n    <td>90</td>\n  </tr>\n  <tr>\n    <td>Payroll expenses on employees (₹ in crores)</td>\n    <td>8</td>\n    <td>12</td>\n  </tr>\n</table>\n<p>Determine the residential status of Mischief Ltd. for A.Y.2025-26, if during the F.Y.2024-25, eight board meetings were held – 3 in India and 5 in Maldives.</p>",
-    "solution_html": "<p>The residential status of a foreign company is determined on the basis of place of effective management (POEM) of the company.</p>\n<p>For determining the POEM of a foreign company, the important criteria is whether the company is engaged in active business outside India or not.<br>A company shall be said to be engaged in “Active Business Outside India” (ABOI) for POEM, if</p>\n<ul>\n  <li>the passive income is not more than 50% of its total income; and</li>\n  <li>less than 50% of its total assets are situated in India; and</li>\n  <li>less than 50% of total number of employees are situated in India or are resident in India; and</li>\n  <li>the payroll expenses incurred on such employees is less than 50% of its total payroll expenditure.</li>\n</ul>\n<p>Mischief Ltd. shall be regarded as a company engaged in active business outside India for P.Y. 2024-25 for POEM purpose only if it satisfies all the four conditions cumulatively.</p>\n<p><strong>Condition 1: The passive income of Mischief Ltd. should not be more than 50% of its total income</strong><br>Total income of Mischief Ltd. during the P.Y. 2024-25 is ₹ 110 crores [(₹ 25 crores + ₹ 50 crores) + (₹ 20 crores + ₹ 15 crores)]<br>Passive income is the aggregate of,</p>\n<ol type=\"i\">\n  <li>income from the transactions where both the purchase and sale of goods is from/to its associated enterprises; and</li>\n  <li>income by way of royalty, dividend, capital gains, interest or rental income whether or not involving associated enterprises;</li>\n</ol>\n<p>Passive Income of Mischief Ltd. is ₹ 50 crores, being sum total of:</p>\n<ol type=\"i\">\n  <li>₹ 15 crores, income from transactions where both purchases and sales are from/to associated enterprises (₹ 5 crores in India and ₹ 10 crores in Maldives)</li>\n  <li>₹ 35 crores, being interest and dividend from investment (₹ 20 crores in India and ₹ 15 crores in Maldives)</li>\n</ol>\n<p>Percentage of passive income to total income = ₹ 50 crore / ₹ 110 crore x 100 = <strong>45.45%</strong><br>Since passive income of Mischief Ltd. is 45.45%, which is not more than 50% of its total income, the first condition is satisfied.</p>\n<p><strong>Condition 2: Mischief Ltd. should have less than 50% of its total assets situated in India</strong><br>Value of total assets of Mischief Ltd. during the P.Y. 2024-25 is ₹ 610 crores [₹ 210 crores, in India + ₹ 400 crores, in Maldives]<br>Value of total assets of Mischief Ltd. in India during the P.Y. 2024-25 is ₹ 210 crores<br>Percentage of assets situated in India to total assets = ₹ 210 crores / ₹ 610 crores x 100 = <strong>34.43%</strong><br>Since the value of assets of Mischief Ltd. situated in India is less than 50% of its total assets, the second condition for ABOI test is satisfied.</p>\n<p><strong>Condition 3: Less than 50% of the total number of employees of Mischief Ltd. should be situated in India or should be resident in India</strong><br>Number of employees situated in India or are resident in India is 70<br>Total number of employees of Mischief Ltd. is 160 [ 70 + 90]<br>Percentage of employees situated in India or are resident in India to total number of employees is 70/160 x 100 = <strong>43.75%</strong><br>Since employees situated in India or are residents in India of Mischief Ltd. are less than 50% of its total employees, the third condition for ABOI test is satisfied.</p>\n<p><strong>Condition 4: The payroll expenses incurred on employees situated in India or resident in India should be less than 50% of its total payroll expenditure</strong><br>Payroll expenses on employees employed in and resident of India = ₹ 8 crores.<br>Total payroll expenses = ₹ 20 crores (₹ 8 crores + ₹ 12 crores)<br>Percentage of payroll expenses of employees situated in India or are resident in India to the total payroll expenses = 8 x 100 / 20 = <strong>40%</strong><br>Since the payroll expenses incurred on employees situated in India or resident in India is less than 50% of its total payroll expenditure, the fourth condition for ABOI test is also satisfied.</p>\n<p>Thus, since Mischief Ltd. has satisfied all the four conditions, the company would be said to be engaged in “active business outside India” during the P.Y. 2024-25.</p>\n<p>POEM of a company engaged in active business outside India shall be presumed to be outside India, if the majority of the board meetings are held outside India.<br>Since Mischief Ltd. is engaged in active business outside India in the P.Y. 2024-25 and majority of its board meetings i.e., 5 out of 8, were held outside India, POEM of Mischief Ltd. would be outside India.</p>\n<p>Therefore, <strong>Mischief Ltd. would be non-resident in India for the P.Y. 2024-25.</strong></p>"
+    "question_html": "<p>NP Ltd. (India) borrowed ₹ 80 cr on 1.4.2026 @ 10% p.a. from TL Inc. (London), guaranteed by ST Inc. (UK). Tweed Inc. (NR) holds 40% voting power in both NP Ltd. and ST Inc. NP Ltd.'s net profit for T.Y. 2026-27 was ₹ 7 cr after debiting this interest (₹ 8 cr), depreciation ₹ 6 cr, and income-tax ₹ 4 cr. Compute interest disallowed u/s 177.</p>",
+    "solution_html": "<p>NP Ltd. and ST Inc. are AEs (40% common voting power). Since AE ST Inc. guaranteed the loan, s. <strong>177</strong> applies.</p>\n<p><strong>EBITDA</strong> = ₹ 7 cr + ₹ 8 cr + ₹ 6 cr + ₹ 4 cr = <strong>₹ 25 crores</strong>. 30% of EBITDA = <strong>₹ 7.50 crores</strong>.<br><strong>Interest disallowed</strong> = lower of excess over 30% EBITDA (₹ 8 cr − ₹ 7.50 cr = <strong>₹ 50,00,000</strong>) or AE interest (₹ 8 cr) = <strong>₹ 50,00,000</strong>.</p>"
   },
-
-
+  {
+    "question_id": "dt_may27_ch24_tyk10",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Test Your Knowledge Q10",
+    "chapter_name": [
+      "Transfer Pricing",
+      "CUP Method with Royalty & Credit Period Adjustment",
+      "Section 165"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>MNO Ltd. (India) bought 10 lakh branded mobile phones from parent ABC Inc. for ₹ 2,600 crores (including ₹ 100/phone royalty; 2-month credit). ABC Inc. would bill ₹ 2,400 crores to unrelated Indian customers for identical quantity (no royalty; 1-month credit). Cost of capital is 10% p.a.; all phones sold by 31.3.2027. Compute ALP and income adjustment.</p>",
+    "solution_html": "<p>Under <strong>CUP Method</strong>:<br>• Unrelated price: ₹ 2,400 crores<br>• Add: Royalty (₹ 100 × 10 lakh phones): ₹ 10 crores<br>• Add: Cost of 1-month extra credit (10% × ₹ 2,400 cr × 1/12): ₹ 20 crores<br><strong>Arm's Length Price (ALP)</strong> = <strong>₹ 2,430 crores</strong>.</p>\n<p>Actual purchase price = ₹ 2,600 crores → <strong>Addition to MNO Ltd.'s total income</strong> = ₹ 2,600 cr − ₹ 2,430 cr = <strong>₹ 170 crores</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch24_tyk11",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 24 (Transfer Pricing) - Test Your Knowledge Q11",
+    "chapter_name": [
+      "Transfer Pricing",
+      "Reference to TPO & Scope Expansion",
+      "Section 166(1)",
+      "Section 166(5)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Beta Ltd. has a manufacturing unit at Hyderabad and a trading unit at Surat, both having international transactions with AEs. The A.O. referred only the Hyderabad unit to the TPO, who also called for details of the Surat trading unit. Examine the procedure for TPO reference and whether the TPO can expand his scope to Surat.</p>",
+    "solution_html": "<p><strong>Procedure u/s 166(1):</strong> The A.O. may refer ALP computation to the TPO only with the <strong>prior approval of the PCIT/CIT</strong>.</p>\n<p><strong>TPO's scope u/s 166(5):</strong> The TPO can determine ALP of any other international/specified domestic transaction (not originally referred or not reported u/s 172) that <strong>comes to his notice during proceedings</strong>. Thus, the TPO may call for Surat unit details <strong>only in respect of international/specified domestic transactions</strong> coming to his notice u/s 166(5), not unrestrictedly for every activity of the Surat unit.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch25_ill1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 25 (Fundamentals of BEPS) - Illustration 1",
+    "chapter_name": [
+      "Fundamentals of BEPS",
+      "MLI Entry into Effect",
+      "BEPS Action Plan 15"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>An Indian company intends to withhold taxes on a payment to be made to an Italian Company on 10th April, 2026. Examine whether the provisions of the Multilateral Instrument (MLI) are applicable to modify the India-Italy DTAA.</p>",
+    "solution_html": "<p>Although the MLI entered into force for India on 1 October 2019, its entry into effect for a particular treaty depends on both Contracting Jurisdictions under Article 35. Since <strong>Italy had not deposited its instrument of ratification, acceptance, or approval</strong> as on 10 April 2026, the MLI had not entered into force for Italy.</p>\n<p>Hence, the MLI does <strong>not</strong> modify the India-Italy DTAA, and the Indian company must apply the existing India-Italy DTAA without MLI modifications.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch25_ill2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 25 (Fundamentals of BEPS) - Illustration 2",
+    "chapter_name": [
+      "Fundamentals of BEPS",
+      "MLI Covered Tax Agreement (CTA) & Ratification",
+      "BEPS Action Plan 15"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Whether MLI provisions apply in the following scenarios? (a) Country A and Country B ratified MLI; Country A notified their DTAA as a Covered Tax Agreement (CTA), but Country B did not notify it; (b) Both notified the DTAA as a CTA, Country A ratified and deposited its instrument, but Country B has not ratified MLI yet, and Country A wants to invoke MLI.</p>",
+    "solution_html": "<p><strong>(a) No:</strong> Under Article 2 of the MLI, <strong>both Contracting States</strong> must notify the DTAA as a Covered Tax Agreement (CTA). Since Country B did not notify it, MLI does not apply.</p>\n<p><strong>(b) No (Country A's action is invalid):</strong> Under Article 34 (Entry into Force), MLI enters into force for a jurisdiction only after it deposits its instrument of ratification. Since Country B has not ratified MLI, the Country A–Country B CTA is not yet in force under MLI.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch25_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 25 (Fundamentals of BEPS) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Fundamentals of BEPS",
+      "Concept & Adverse Effects of BEPS",
+      "OECD BEPS"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>What do you understand by Base Erosion and Profit Shifting (BEPS)? Describe briefly its adverse effects.</p>",
+    "solution_html": "<p><strong>BEPS</strong> refers to tax planning strategies that exploit gaps and mismatches in tax rules to make profits \"disappear\" for tax purposes or shift profits to low/no-tax jurisdictions with little or no real economic activity, resulting in little or no overall corporate tax.</p>\n<p><strong>Adverse effects:</strong> (1) Lower government tax revenue and higher compliance costs; (2) Under-funding of public investment in developing countries; (3) Undermining tax fairness/integrity as domestic/individual taxpayers bear a higher burden; (4) Distorting fair competition against purely domestic/family-owned businesses.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch25_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 25 (Fundamentals of BEPS) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Fundamentals of BEPS",
+      "BEPS Action Plan 1 & Significant Economic Presence",
+      "Section 9(9)"
+    ],
+    "placement": 2,
+    "marks": 6,
+    "question_html": "<p>What are the significant OECD Recommendations under BEPS Action Plan 1 (Digital Economy), and which recommendation has been adopted in Indian tax laws?</p>",
+    "solution_html": "<p><strong>OECD Action Plan 1 Recommendations:</strong> (1) Modifying PE rules for significant digital presence; (2) Virtual fixed place of business PE (website on local server); (3) Final withholding tax or Equalisation Levy on digital transactions.</p>\n<p><strong>Indian adoption — Significant Economic Presence (SEP) u/s 9(9):</strong> Constitutes \"business connection\" in India if: (a) aggregate payments for goods/services/property (including download of data/software) in India exceed <strong>₹ 2 crores</strong> in a tax year; OR (b) systematic &amp; continuous soliciting/interaction with at least <strong>3 lakh users</strong> in India (regardless of agreement place, Indian residence/PE, or place of rendering services; excludes purchases for export).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch25_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 25 (Fundamentals of BEPS) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Fundamentals of BEPS",
+      "BEPS Action Plan 4 & Interest Limitation",
+      "Section 177"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>Discuss the provisions contained in the Income-tax Act, 2025 in line with the OECD recommendations under BEPS Action Plan 4.</p>",
+    "solution_html": "<p>In line with <strong>BEPS Action Plan 4</strong>, <strong>section 177</strong> caps interest deduction for an Indian company or PE of a foreign company on debt issued (or guaranteed/matched) by a non-resident AE where interest exceeds <strong>₹ 1 crore</strong>.</p>\n<p>Excess interest over <strong>30% of EBITDA</strong> (or total interest to AE, whichever is lower) is disallowed and can be carried forward for <strong>8 succeeding tax years</strong>. Banks, insurance businesses, IFSC finance companies, notified NBFCs, and interest on debt from an Indian banking PE of a non-resident are excluded.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch25_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 25 (Fundamentals of BEPS) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Fundamentals of BEPS",
+      "Three-Tier TP Documentation (Action Plan 13)",
+      "BEPS Action Plan 13"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Describe the three-tier structure for transfer pricing documentation mandated by BEPS Action Plan 13.</p>",
+    "solution_html": "<p>BEPS Action Plan 13 mandates a three-tiered standardized TP documentation structure:</p>\n<ul><li><strong>Master File:</strong> High-level overview of MNE's global business operations and TP policies (filed directly with local tax administrations).</li><li><strong>Local File:</strong> Detailed country-specific transactional data on related-party transactions, amounts, comparability analysis, and most appropriate method (filed directly with local tax administrations).</li><li><strong>Country-by-Country (CbC) Report:</strong> Annual report of economic indicators (revenue, PBT, tax paid/accrued) per jurisdiction, filed in the ultimate parent entity's residence jurisdiction and shared via automatic exchange of information.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch25_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 25 (Fundamentals of BEPS) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Fundamentals of BEPS",
+      "Nexus Approach & Patent Royalty Taxation",
+      "Section 194(1) Table Sl. 2",
+      "BEPS Action Plan 5"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>Explain the nexus approach recommended by OECD in BEPS Action Plan 5 which has been adopted in the Income-tax Act, 2025.</p>",
+    "solution_html": "<p>The <strong>nexus approach</strong> (BEPS Action Plan 5) requires IP income to be taxed in the jurisdiction where substantial R&amp;D activities are undertaken rather than legal ownership.</p>\n<p>Adopted in <strong>section 194(1) [Table: Sl. No. 2]</strong>: royalty income of an eligible resident (true and first inventor registered as patentee under Patents Act, 1970) from a patent <strong>developed and registered in India</strong> is taxed at a concessional <strong>10%</strong> (+ surcharge &amp; cess). \"Developed\" means at least <strong>75% of the expenditure</strong> for the invention is incurred in India.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch25_tyk6",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 25 (Fundamentals of BEPS) - Test Your Knowledge Q6",
+    "chapter_name": [
+      "Fundamentals of BEPS",
+      "Hybrid Mismatch Arrangements",
+      "BEPS Action Plan 2"
+    ],
+    "placement": 6,
+    "marks": 4,
+    "question_html": "<p>What are the ways in which hybrid mismatch arrangements are used to achieve unintended double non-taxation or long-term tax deferral?</p>",
+    "solution_html": "<p>Hybrid mismatch arrangements achieve unintended double non-taxation or long-term tax deferral through:</p>\n<ol><li>Creation of two deductions for a single borrowal (double deduction);</li><li>Generation of deductions without corresponding income inclusions (deduction/no inclusion);</li><li>Misuse of foreign tax credit; and</li><li>Misuse of participation exemption regimes.</li></ol>"
+  },
+  {
+    "question_id": "dt_may27_ch26_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 26 (Application and Interpretation of Tax Treaties) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Application & Interpretation of Tax Treaties",
+      "Double Taxation & Connecting Factors",
+      "Section 9(9)"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>What do you mean by double taxation? Discuss the connecting factors which lead to double taxation.</p>",
+    "solution_html": "<p><strong>Connecting factors</strong> determine taxing jurisdiction: <strong>Residence</strong> (doing business <em>with</em> a country → taxed in home country) and <strong>Source</strong> (doing business <em>in</em> a country, e.g., via branch or Significant Economic Presence u/s 9(9)(d) → taxed in host country as well).</p>\n<ul><li><strong>Juridical double taxation:</strong> Same taxpayer taxed by two or more States on the same income for the same period (resolved via DTAA u/s 159 or unilateral relief u/s 160).</li><li><strong>Economic double taxation:</strong> Same transaction/income taxed in two or more States in the hands of <em>different</em> persons.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch26_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 26 (Application and Interpretation of Tax Treaties) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Application & Interpretation of Tax Treaties",
+      "Considerations in Entering Tax Treaties",
+      "Tax Neutrality & Equity"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>\"In addition to allocating the taxing rights and elimination of double taxation, there are various other important considerations while entering into a tax treaty.\" Elucidate.</p>",
+    "solution_html": "<p>Other key considerations include: (1) Ensuring <strong>non-discrimination</strong> between residents and non-residents; (2) Resolution of disputes on treaty interpretation; (3) Assistance in collection of taxes; (4) <strong>Equity and fairness</strong> (similarly situated taxpayers receive similar treatment); (5) <strong>Neutrality and efficiency</strong> — Capital Export Neutrality (CEN) and Capital Import Neutrality (CIN); and (6) Promotion of mutual economic relations, trade, and investment.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch26_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 26 (Application and Interpretation of Tax Treaties) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Application & Interpretation of Tax Treaties",
+      "Vienna Convention General Rule of Interpretation",
+      "VCLT Article 31"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>What is the General Rule of Interpretation under Article 31 of the Vienna Convention on the Law of Treaties (VCLT)?</p>",
+    "solution_html": "<p>Under <strong>Article 31 of the VCLT</strong>:</p>\n<ul><li>A treaty shall be interpreted in <strong>good faith</strong> according to the ordinary meaning of its terms in their context and in light of its object and purpose.</li><li><strong>Context</strong> includes the text, preamble, annexures, and any agreement/instrument made by parties in connection with concluding the treaty.</li><li>Along with context, consider: subsequent agreements/practice establishing parties' interpretation, and relevant rules of international law.</li><li>A <strong>special meaning</strong> shall be given to a term if established that the parties so intended.</li></ul>"
+  },
+  {
+    "question_id": "dt_may27_ch26_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 26 (Application and Interpretation of Tax Treaties) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Application & Interpretation of Tax Treaties",
+      "Extrinsic Aids to Treaty Interpretation",
+      "VCLT Article 32"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>What are the Extrinsic Aids to interpretation of a tax treaty?</p>",
+    "solution_html": "<p>Under Article 32 of the VCLT (preparatory work and circumstances of conclusion) and Prof. Starke, extrinsic aids (where clear words are not contradicted) include: (1) Interpretative Protocols, Resolutions, and Committee Reports; (2) Subsequent agreements/conduct of State parties; (3) Treaties <em>in pari materia</em> / parallel tax treaties; (4) International articles, essays, and commentaries (e.g., Klaus Vogel, Phillip Baker); (5) <strong>Protocol</strong> (integral part with same binding force, e.g., MFN clause); (6) <strong>Preamble</strong> (post-MLI includes anti-treaty-shopping intent); and (7) <strong>Mutual Agreement Procedure (MAP)</strong> resolutions.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch26_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 26 (Application and Interpretation of Tax Treaties) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Application & Interpretation of Tax Treaties",
+      "Most Favoured Nation (MFN) Clause & CBDT Circular 3/2022",
+      "Section 159(1)"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>Matrix Inc. (Country X, OECD member since 2015) holds 26% in Pilu Ltd. (India), which declared ₹ 50,00,000 dividend in T.Y. 2026-27. India–Country X DTAA (in force 1.1.2018; has MFN protocol) taxes dividend @ 15%. India–Country Y DTAA (in force 15.5.2018; Country Y is OECD member since 2017) taxes dividend @ 10%. Can Matrix Inc. avail 10% under MFN, and what conditions apply? Would your answer change if Country Y joined OECD only in 2020?</p>",
+    "solution_html": "<p>Per <strong>CBDT Circular No. 3/2022 dated 3.2.2022</strong>, MFN benefit (10% rate) applies only if all 4 conditions are met: (i) Second treaty (Country Y) is entered into after India–Country X treaty (met: 15.5.2018 &gt; 1.1.2018); (ii) Country Y was an OECD member <strong>at the time of signing</strong> (met: member since 2017); (iii) Second treaty limits dividend rate to 10% (met); AND (iv) <strong>India has issued a separate notification u/s 159(1)</strong> importing Country Y's benefit into India–Country X DTAA. Thus, 10% applies <strong>only if such notification is issued</strong>.</p>\n<p><strong>If Country Y joined OECD in 2020:</strong> Answer changes — 10% <strong>cannot be availed</strong> since Country Y was not an OECD member on 15.5.2018; dividend is taxable @ <strong>15%</strong>.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch27_tyk1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 27 (Overview of Model Tax Conventions) - Test Your Knowledge Q1",
+    "chapter_name": [
+      "Model Tax Conventions",
+      "OECD vs. UN Model Tax Convention",
+      "Residence vs. Source Taxation"
+    ],
+    "placement": 2,
+    "marks": 4,
+    "question_html": "<p>Explain briefly the significant difference between the UN and OECD Model Tax Conventions.</p>",
+    "solution_html": "<p>The <strong>OECD Model</strong> generally places greater emphasis on <strong>Residence-State taxation</strong> (while allowing Source-State taxation in specified cases).</p>\n<p>The <strong>UN Model</strong> was developed with particular attention to developing countries and seeks to balance Residence and Source taxing rights while generally giving <strong>greater weight to Source-State taxation</strong> than the OECD Model (and its 2025 title reflects broader use beyond developed–developing treaties).</p>"
+  },
+  {
+    "question_id": "dt_may27_ch27_tyk2",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 27 (Overview of Model Tax Conventions) - Test Your Knowledge Q2",
+    "chapter_name": [
+      "Model Tax Conventions",
+      "Tie-Breaker Rule for Individuals",
+      "Article 4(2)"
+    ],
+    "placement": 3,
+    "marks": 4,
+    "question_html": "<p>When does it become necessary to apply the tie-breaker rule under Article 4(2) of Model Tax Conventions? Discuss the sequential manner of applying the tie-breaker rule.</p>",
+    "solution_html": "<p>The tie-breaker rule under <strong>Article 4(2)</strong> applies when an individual is a <strong>resident of both Contracting States</strong> under their respective domestic tax laws. It is applied sequentially:</p>\n<ol><li><strong>Permanent Home:</strong> State where he has a permanent home available;</li><li><strong>Centre of Vital Interests:</strong> If permanent home in both, State with closer personal and economic relations;</li><li><strong>Habitual Abode:</strong> If vital interests cannot be determined (or permanent home in neither), State of habitual abode;</li><li><strong>Nationality:</strong> If habitual abode in both or neither, State of which he is a national;</li><li><strong>Mutual Agreement:</strong> If national of both or neither, settled by competent authorities.</li></ol>"
+  },
+  {
+    "question_id": "dt_may27_ch27_tyk3",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 27 (Overview of Model Tax Conventions) - Test Your Knowledge Q3",
+    "chapter_name": [
+      "Model Tax Conventions",
+      "Interest & Royalty Under UN Model Convention",
+      "UN Model Articles 11 & 12"
+    ],
+    "placement": 4,
+    "marks": 4,
+    "question_html": "<p>Explain the meaning of \"interest\" (Article 11) and \"royalty\" (Article 12) under the UN Model Tax Convention.</p>",
+    "solution_html": "<p><strong>Interest (Article 11):</strong> Income from debt claims of every kind (whether or not secured by mortgage or carrying profit-participation rights), including government securities, bonds, debentures, and attached premiums/prizes (excludes penalty charges for late payment).</p>\n<p><strong>Royalties (Article 12):</strong> Payments for: (a) use/right to use copyright (including cinematograph films and radio/TV films/tapes), patent, trademark, design/model, plan, secret formula/process, or industrial/commercial/scientific equipment; (b) industrial/commercial/scientific experience (know-how); and (c) use/right to use software or acquisition of a software copy for use.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch27_tyk4",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 27 (Overview of Model Tax Conventions) - Test Your Knowledge Q4",
+    "chapter_name": [
+      "Model Tax Conventions",
+      "Automated Digital Services (Article 12B)",
+      "UN Model Article 12B"
+    ],
+    "placement": 5,
+    "marks": 4,
+    "question_html": "<p>What is the meaning of \"Automated Digital Services\" under Article 12B of the UN Model Convention? Elucidate.</p>",
+    "solution_html": "<p>Under <strong>Article 12B of the UN Model Convention</strong>, \"Automated digital services\" means any service provided on the Internet or another electronic network requiring <strong>minimal human involvement</strong> from the service provider.</p>\n<p>It specifically includes: (a) online advertising; (b) supply of user data; (c) online search engines; (d) online intermediation platforms; (e) social media platforms; (f) digital content services; (g) online gaming; (h) cloud computing; and (i) standardized online teaching services.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch27_tyk5",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 27 (Overview of Model Tax Conventions) - Test Your Knowledge Q5",
+    "chapter_name": [
+      "Model Tax Conventions",
+      "Taxation of Royalties: OECD vs. UN Model",
+      "Article 12"
+    ],
+    "placement": 6,
+    "marks": 6,
+    "question_html": "<p>Explain the provisions relating to taxation of royalties under Article 12 of the OECD Model Convention and the UN Model Convention, highlighting the key differences between the two Models.</p>",
+    "solution_html": "<p><strong>1. Taxing rights:</strong> Under the <strong>OECD Model</strong>, royalties beneficially owned by a resident of the other State are taxable <strong>only in the Residence State</strong>. Under the <strong>UN Model</strong>, royalties may be taxed in <strong>both</strong> Residence and Source States (Source State tax capped at a bilaterally negotiated percentage of gross royalties).</p>\n<p><strong>2. Scope of \"royalties\":</strong> The UN Model includes rentals of radio/TV films or tapes, industrial/commercial/scientific equipment, and (under <strong>Article 12(3)(c) of the 2025 UN Model</strong>) consideration for use/right to use software or acquiring a software copy for use (even without copyright use). The OECD Model excludes equipment rentals, radio/TV film/tape rentals, and lacks an equivalent software provision.</p>"
+  },
+  {
+    "question_id": "dt_may27_ch28_ex1",
+    "source": "ICAI DT Study Material (Sept 2026 Ed., Income-tax Act, 2025) - Module 4, Chapter 28 (Latest Developments in International Taxation) - Worked Example (GloBE Rules)",
+    "chapter_name": [
+      "Latest Developments in International Taxation",
+      "Pillar Two GloBE Rules – ETR, SBIE & Top-up Tax",
+      "OECD Pillar Two"
+    ],
+    "placement": 4,
+    "marks": 6,
+    "question_html": "<p>UPE Co. (Country A) has two wholly owned subsidiaries in Country B: Company B and Company C. For Fiscal Year beginning in 2026 (SBIE rates: 9.4% of eligible payroll costs and 7.4% of eligible tangible assets), particulars are (in euros):<br><strong>Company B:</strong> GloBE income 5,000,000; Adjusted covered taxes 1,000,000; Eligible payroll 4,000,000; Eligible tangible assets 6,000,000.<br><strong>Company C:</strong> GloBE income 10,000,000; Adjusted covered taxes 1,000,000; Eligible payroll 6,000,000; Eligible tangible assets 14,000,000.<br>Compute the Jurisdictional ETR, Substance-based Income Exclusion (SBIE), Excess Profit, and Top-up Tax for Country B under OECD Pillar Two GloBE Rules (assuming no Additional Current Top-up Tax or Domestic Top-up Tax).</p>",
+    "solution_html": "<ul><li><strong>Jurisdictional ETR (Jurisdictional Blending):</strong> Total Adjusted Covered Taxes = 1,000,000 + 1,000,000 = 2,000,000 euros. Net GloBE Income = 5,000,000 + 10,000,000 = 15,000,000 euros. ETR = 2,000,000 / 15,000,000 = <strong>13.3333%</strong> (&lt; 15% minimum rate).</li><li><strong>SBIE (2026 transitional rates):</strong> 9.4% of total payroll (10,000,000) = 940,000 + 7.4% of total tangible assets (20,000,000) = 1,480,000 → Total SBIE = <strong>2,420,000 euros</strong>.</li><li><strong>Excess Profit:</strong> 15,000,000 − 2,420,000 = <strong>12,580,000 euros</strong>.</li><li><strong>Top-up Tax Percentage:</strong> 15% − 13.3333% = <strong>1.6667%</strong>.</li><li><strong>Jurisdictional Top-up Tax for Country B:</strong> 1.6667% × 12,580,000 = <strong>209,667 euros</strong> (approx.).</li></ul>"
+  }
 ];
